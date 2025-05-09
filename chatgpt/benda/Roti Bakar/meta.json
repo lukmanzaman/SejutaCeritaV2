@@ -1,0 +1,3526 @@
+{
+  "name": "Roti Bakar",
+  "path": "chatgpt/benda/Roti Bakar",
+  "files": [
+    {
+      "name": "Roti-Bakar-Ayam.md",
+      "title": "Restoran Ayam Roti Bakar yang Membingungkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.057959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Balon-Udara.md",
+      "title": "Misteri Roti Bakar yang Terbang Tinggi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.057959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Ban-Bekas.md",
+      "title": "Kisah Lembaga Sertifikasi Roti Bakar dan Ban Bekas",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.059392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Bantal-Guling.md",
+      "title": "Ketika Roti Bakar dan Bantal Guling Menjadi Alasan Revolusi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.059392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Batu-Bata.md",
+      "title": "Kompetisi Roti Bakar Tercepat dalam Peradaban Batu Bata",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.060396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Bawang-Putih.md",
+      "title": "Revolusi Roti Bakar dan Sekutu Bawang Putih",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.061542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Bebek.md",
+      "title": "Misteri Roti Bakar yang Selalu Hilang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.062150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Beras.md",
+      "title": "Misteri Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.062150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Botol-Kaca.md",
+      "title": "Misteri Besar di Balik Kompetisi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.062150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Buku-Catatan.md",
+      "title": "Rencana Luar Biasa untuk Menyelamatkan Dunia dengan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.063621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Bunga-Mawar.md",
+      "title": "Kompetisi Roti Bakar dan Mawar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.064092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Cendol.md",
+      "title": "Misteri Kompetisi Kuliner Paling Nyeleneh di Kampung Cendana",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.064641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Cermin.md",
+      "title": "Roti Bakar Dan Refleksi Kehidupan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.065126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Cokelat-Batangan.md",
+      "title": "Roti Bakar dan Cokelat Batangan dalam Misi Penyelamatan Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.065672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Daftar-belanja.md",
+      "title": "Petualangan Roti Bakar dan Daftar Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.065672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Roti Bakar dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.065672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Donat.md",
+      "title": "Persekongkolan di Balik Roti Bakar dan Donat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.066674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Drama-Radio.md",
+      "title": "Petualangan Radio dan Roti Bakar di Pagi yang Salah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.067980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Ember-air.md",
+      "title": "Petualangan Epik Roti Bakar dan Ember Air di Desa Bakarmasak",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.068565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Gamelan.md",
+      "title": "Festival Roti Bakar dan Gamelan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.068565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Gelas.md",
+      "title": "Konspirasi Roti Bakar dan Gelas di Kafe Pojok",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.069492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Gudang.md",
+      "title": "Misteri Gudang dan Roti Bakar yang Tak Pernah Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.069492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Halaman-rumah.md",
+      "title": "Misteri Roti Bakar dan Halaman Rumah yang Terlalu Rapi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.070443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Ikan-tuna.md",
+      "title": "Operasi Rahasia Roti Bakar Tuna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.070937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Jalan-Setapak.md",
+      "title": "Roti Bakar dan Jalan Setapak yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.070937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Jam-Dinding.md",
+      "title": "Misteri Roti Bakar dan Jam Dinding di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.071939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Jendela.md",
+      "title": "Masalah Besar di Balik Roti Bakar dan Jendela",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.071939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Jeruk.md",
+      "title": "Kompetisi Mencari Sarapan Terbaik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.071939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kacang.md",
+      "title": "Klub Roti Bakar dan Kacang: Misteri Kompetisi Teraneh Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.073349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kalkulator.md",
+      "title": "Penemuan Revolusioner di Dunia Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.073846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kambing.md",
+      "title": "Kambing, Roti Bakar, dan Misteri yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.073846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kasur.md",
+      "title": "Misteri Roti Bakar Hotel Bintang Satu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.074848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kebun-binatang.md",
+      "title": "Kucing, Roti Bakar, dan Kebun Binatang yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.074848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Keju.md",
+      "title": "Revolusi Roti Bakar dan Keju di Tangan Pak Surya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.074848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Roti Bakar dan Kendi Tanah Liat yang Mengguncang Desa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.074848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kentang-Goreng.md",
+      "title": "Dilema Kuliner di Warung Pak Suradi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.076248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Kerajinan-tangan.md",
+      "title": "Klub Roti Bakar dan Seni Rajutan Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.076248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Keranjang.md",
+      "title": "Konspirasi Roti Bakar dan Keranjang di Pagi yang Aneh",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.077744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kereta-Api.md",
+      "title": "Misteri Roti Panggang Kereta Cepat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.078245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kertas.md",
+      "title": "Roti Bakar dan Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.078245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kipas-Angin.md",
+      "title": "Misteri Roti Bakar dan Kipas Angin di Balik Kejujuran yang Berangin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.078245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kopi-Bubuk.md",
+      "title": "Misteri Roti Bakar dan Kopi Bubuk Sang Ahli Gastronomi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.079558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Korek-Api.md",
+      "title": "Klub Roti Bakar dan Korek Api yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.080059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kue-lebaran.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.080600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Kunci-Gembok.md",
+      "title": "Misteri Roti Bakar Berkode",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.080600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Lampu-Minyak.md",
+      "title": "Klub Roti Bakar dan Konspirasi Lampu Minyak",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.081667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Lem-Uhu.md",
+      "title": "Klub Eksklusif Roti Bakar dan Lem Uhu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.081667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Lilin.md",
+      "title": "Teori Konspirasi Roti Bakar dan Lilin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.081667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Lonceng.md",
+      "title": "Kompetisi Roti Bakar Paling Berbunyi di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.083406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Madu-Murni.md",
+      "title": "Konspirasi Sarapan di Balik Roti Bakar dan Madu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.083406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Mainan-Anak-anak.md",
+      "title": "Roti Bakar dan Rahasia Balok-Balok Mainan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.084387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Mangga.md",
+      "title": "Ketika Roti Bakar dan Mangga Menjadi Bahan Diskusi di Kafe Filosofi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.084387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Meja.md",
+      "title": "Roti Bakar dan Meja dalam Kompetisi Kuliner Terselubung",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.084387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Menu-sarapan.md",
+      "title": "Misteri Besar di Balik Roti Bakar yang Sempurna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.086027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Mie-Instan.md",
+      "title": "Roti Bakar dan Mie Instan dalam Misi Kuliner Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.086579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Nanas-Kaleng.md",
+      "title": "Kompetisi Kuliner Roti Bakar dan Nanas Kaleng",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.086579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Nyamuk.md",
+      "title": "Roti Bakar dan Nyamuk dalam Perang Dapur yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.087483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Obeng.md",
+      "title": "Misteri Roti Bakar yang Terjebak di Dunia Perbengkelan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.087483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Oreo.md",
+      "title": "Kompetisi Lari Roti Bakar versus Oreo",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.088444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Pakan-Ternak.md",
+      "title": "Revolusi Pagi di Desa Rotibakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.088444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Paku.md",
+      "title": "Roti Bakar Filosofis dan Paku yang Tidak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.088444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Panci.md",
+      "title": "Roti Bakar Termahal di Dunia dan Panci yang Memulai Revolusi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.089870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Patung.md",
+      "title": "Kejuaraan Roti Bakar Nasional dan Misteri Patung yang Hilang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.090342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Pelelangan.md",
+      "title": "Lelang Roti Bakar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.090342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Permen-Karet.md",
+      "title": "Misi Rahasia di Balik Roti Bakar dan Permen Karet",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.091347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Piring.md",
+      "title": "Revolusi Roti Bakar dan Piring Harapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.092350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Pisang.md",
+      "title": "Harapan Pisang dan Dilema Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.092874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Pohon-kelapa.md",
+      "title": "Misteri Besar Roti Bakar di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.092874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Roti-Tawar.md",
+      "title": "Perang Dingin di Toko Roti",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.094376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sabun.md",
+      "title": "Pemburu Roti Bakar Sabun",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.094980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sandal-Jepit.md",
+      "title": "Misteri Roti Bakar dan Sandal Jepit yang Menghebohkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.095476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sapi.md",
+      "title": "Petualangan Roti Bakar dan Sapi di Festival Keju Gunung Kembar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.095976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sapu-Lidi.md",
+      "title": "Misteri Roti Bakar dan Sapu Lidi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.096503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Selai-Kacang.md",
+      "title": "Konspirasi Sarapan: Misteri di Balik Roti Bakar dan Selai Kacang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.097051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Selang-Air.md",
+      "title": "Pagi yang Kacau di Balik Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.097051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Semangka.md",
+      "title": "Misteri Kafe Roti Bakar dan Semangka",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.097051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Sendok-garpu.md",
+      "title": "Misteri Sarapan yang Mengancam Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.098382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sepatu.md",
+      "title": "Roti Bakar Dan Sepatu Sebagai Solusi Masalah Sosial",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.099928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sepeda.md",
+      "title": "Sepeda, Roti Bakar, dan Rencana Revolusi Tepung",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.100619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Setrika.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Sarapan Internasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.101180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sikat-Gigi.md",
+      "title": "Ritual Sarapan Terlarang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.101180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Sisir.md",
+      "title": "Roti Bakar dan Sisir: Sebuah Kisah Pagi yang Tidak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.102386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Sofa.md",
+      "title": "Konspirasi Sarapan di Atas Sofa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.102799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Sosis.md",
+      "title": "Strategi Sosis dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.103290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Sprei.md",
+      "title": "Persaingan Usaha Laundry dan Toko Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.103842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Susu-Kaleng.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.104362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Tanaman-hias.md",
+      "title": "Misteri Roti Bakar dan Tanaman Hias yang Mencurigakan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.104921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Tas-Sekolah.md",
+      "title": "Roti Bakar dan Rahasia Tas Sekolah yang Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.104921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Teh-Hijau.md",
+      "title": "Rahasia Akademi Teh Hijau dan Roti Bakar yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.104921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Telur-Asin.md",
+      "title": "Misteri Kejuaraan Roti Bakar dan Telur Asin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.106500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Tempe-Bacem.md",
+      "title": "Persaingan Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.106500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Terompet.md",
+      "title": "Simfoni Sarapan yang Gagal Total",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.107502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Roti Bakar yang Terlalu Berbakat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.108145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Uang-receh.md",
+      "title": "Roti Bakar dan Misteri Uang Receh yang Tak Terelakkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.108695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-Udang-Goreng.md",
+      "title": "Kompetisi Kuliner Antar Pegawai Kantor dengan Hasil yang Menggelikan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.109471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Wortel.md",
+      "title": "Kompetisi Roti Bakar dan Wortel Terhebat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.109471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-Yoghurt.md",
+      "title": "Akademi Seni Filosofis Yoghurt dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.110503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-action-figure.md",
+      "title": "Operasi Roti Bakar Rahasia di Balik Layar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.111007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-akrobat.md",
+      "title": "Akrobatik Roti Bakar: Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.111556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-akuarium.md",
+      "title": "Seminar Revolusi Roti Bakar di Akuarium Tropis",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.112121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-album-foto.md",
+      "title": "Misteri Roti Bakar di Album Foto Keluarga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.112121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-alien-miskroskopis.md",
+      "title": "Konspirasi Roti Bakar dan Alien Mikro",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.113025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-alternatif-dari-internet.md",
+      "title": "Revolusi Roti Bakar dan Internet Alternatif",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.113025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-alun-alun.md",
+      "title": "Kompetisi Roti Bakar Alun-Alun yang Menghebohkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.113025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-alur-cerita.md",
+      "title": "Misteri Roti Bakar yang Selalu Hangus",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.114510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-anggota-DPR.md",
+      "title": "Konspirasi Roti Bakar di Gedung Legislatif",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.115069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-angin-ribut.md",
+      "title": "Kompetisi Roti Bakar dan Angin Ribut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.115560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-angin.md",
+      "title": "Roti Bakar dan Angin di Tengah Keabsurdan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.116065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-anjing-laut.md",
+      "title": "Seminar Roti Bakar dan Anjing Laut: Sebuah Keajaiban Gastronomi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.116065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-arsip-digital.md",
+      "title": "Arsip Digital, Roti Bakar, dan Masalah Seukuran Kehidupan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.116977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-arsip-rahasia.md",
+      "title": "Konspirasi Roti Bakar dan Arsip Yang Membingungkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.117553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-asam-cuka.md",
+      "title": "Akademi Roti Bakar dan Asam Cuka",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.117553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-asuransi-yang-tidak-umum.md",
+      "title": "Polis Roti Bakar dan Asuransi Rasa Kehangatan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.117553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-audisi-superhero.md",
+      "title": "Superhero dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.119141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-awan-mendung.md",
+      "title": "Roti Bakar dan Ramalan Cuaca Mendung yang Nyeleneh",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.119679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ayam-goreng.md",
+      "title": "Konspirasi Roti Bakar dan Ayam Goreng",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.120227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-badai-salju.md",
+      "title": "Roti Bakar Penyelamat di Tengah Badai Salju",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.120780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Roti Bakar Terakhir",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.121278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-baju-baru.md",
+      "title": "Baju Baru dan Roti Bakar di Tengah Kekacauan Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.121278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-baju-bekas.md",
+      "title": "Roti Bakar dan Revolusi Pasar Loak",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.122279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-baju-hazmat.md",
+      "title": "Bukan Sekadar Sarapan: Kisah Roti Bakar dan Para Penyelamat Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.122279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bakso.md",
+      "title": "Misteri di Balik Kompetisi Kuliner Roti Bakar dan Bakso",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.123610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-balsem-gosok.md",
+      "title": "Kompetisi Roti Bakar Internasional dan Misteri Aroma Balsem Gosok",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.124071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-banjir.md",
+      "title": "Banjir Roti Bakar dan Misteri di Dapur Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.124071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Petualangan Roti Bakar dan Rak Penyimpanan Tidak Berguna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.125073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-barang-retro.md",
+      "title": "Klub Roti Bakar dan Misteri Jam Retro",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.125445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Revolusi Roti Bakar dan Sepatu Anti-Gravity",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.125445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bayangan.md",
+      "title": "Misteri Bayangan Roti Bakar di Kafe Sudut Kenyataan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.126383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bedak-talkum.md",
+      "title": "Misteri Roti Bakar dan Bedak Talkum",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.126383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bekal-makanan.md",
+      "title": "Bekal Makanan Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.126383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bekal-piknik.md",
+      "title": "Piknik Roti Bakar dan Dilema Filosofis di Bukit Seribu Semut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.127613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-belalang.md",
+      "title": "Roti Bakar dan Belalang Serta Konspirasi di Dapur Desa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.128376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-belanja-bulanan.md",
+      "title": "Rahasia Roti Bakar dan Kuota Belanja yang Hilang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.128376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-benda-luar-angkasa-supermassive.md",
+      "title": "Roti Bakar dan Lubang Hitam yang Sebenarnya Tidak Lapar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.129299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berenang.md",
+      "title": "Klub Roti Bakar Bawah Air",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.129299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berita-dunia.md",
+      "title": "Krisis Internasional dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.130322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berjalan-mundur.md",
+      "title": "Misteri Klub Jalan Mundur dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.130322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-berkedip.md",
+      "title": "Misteri Kompetisi Berkedip dan Roti Bakar di Balai Desa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.130322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berkemah.md",
+      "title": "Rahasia Roti Bakar Terbaik di Tengah Hutan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.131616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berkeringat.md",
+      "title": "Kompetisi Roti Bakar Paling Menggelikan di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.132307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-berlari.md",
+      "title": "Marathon Roti Bakar: Perjalanan Absurd Menuju Renyah Sempurna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.132866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bernyanyi.md",
+      "title": "Festival Lagu dan Roti Bakar Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.133361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bersih-bersih-mingguan.md",
+      "title": "Ketika Roti Bakar Mengatur Jadwal Bersih-Bersih",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.133361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bersin.md",
+      "title": "Roti Bakar, Bersin, dan Konspirasi Tepung Gandum",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.134298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-beruang.md",
+      "title": "Klub Sarapan dan Insiden Beruang yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.134298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bicara-cepat.md",
+      "title": "Roti Bakar dan Perdebatan Tercepat di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.134298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bintang-jatuh.md",
+      "title": "Roti Bakar di Tengah Kejatuhan Tunggal Bintang Langit",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.135773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bintang-laut.md",
+      "title": "Akademi Roti Bakar dan Bintang Laut: Sebuah Keajaiban Kuliner Pantai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.135773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-biografi.md",
+      "title": "Biografi Seorang Maestro Roti Bakar yang Tak Pernah Dilupakan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.136924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bioluminescence.md",
+      "title": "Misteri Cahaya Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.137423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-biskuit.md",
+      "title": "Konspirasi Roti Bakar dan Biskuit Klub Minggu Pagi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.137423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bisnis-kripto-abal-abal.md",
+      "title": "Roti Bakar dan Revolusi Kripto yang Melelehkan Logika",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.137423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-bola-plastik.md",
+      "title": "Persekongkolan Roti Bakar dan Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.138425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bonus-pembelian.md",
+      "title": "Roti Bakar dan Bonus Pembelian yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.138425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-buah-ara.md",
+      "title": "Kompetisi Roti Bakar Nasional dan Dilema Buah Ara",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.139644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-buah-labu.md",
+      "title": "Roti Bakar, Buah Labu, dan Sekte Sarapan Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.139644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-buah-segar.md",
+      "title": "Revolusi Gastronomi Ala Klub Roti Bakar Buah Segar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.139644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-budaya-amerika-americana.md",
+      "title": "Konvensi Roti Bakar Terbesar di Amerika",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.141144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-budaya-jepang.md",
+      "title": "Roti Bakar Samurai dan Filosofi Butter Jepang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.142281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-budaya-mesir-kuno.md",
+      "title": "Misteri Roti Bakar Firaun Ramses yang Terlupakan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.142818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Roti Bakar dan Simposium Mesopotamia Kuno",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.142818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-budaya-mseopotamia-kuno.md",
+      "title": "Roti Bakar Mesopotamia dan Misteri Para Pembuat Ragi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.143895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-budaya-viking.md",
+      "title": "Petualangan Roti Bakar dalam Festival Viking",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.143895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Revolusioner Roti Bakar 101 yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.144840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-bulan-purnama.md",
+      "title": "Misteri Roti Bakar di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.144840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-burung-bangau.md",
+      "title": "Kelas Memasak Roti Bakar Burung Bangau",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.144840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-burung-merak.md",
+      "title": "Burung Merak di Tengah Konferensi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.146284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-burung-merpati-pos.md",
+      "title": "Konspirasi Sarapan dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.146284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Roti Bakar di Tengah Kekacauan Festival Kuliner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.146284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-burung-unta.md",
+      "title": "Misi Roti Bakar dan Burung Unta di Desa Lipatan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.147621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-cabai.md",
+      "title": "Akademi Roti Bakar Level Mahir dan Cabai Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.147621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-catatan-kecil.md",
+      "title": "Roti Bakar dan Misteri Catatan Kecil di Kantor Bos",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.148577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-cegukan.md",
+      "title": "Klub Roti Bakar dan Cegukan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.148577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Roti Bakar dan Rahasia Dapur Gandalf",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.149724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-cerita-pendek.md",
+      "title": "Rahasia Besar di Balik Kompetisi Roti Bakar Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.149724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Roti Bakar yang Tidak Sengaja",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.149724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Roti Bakar, dan Konspirasi Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.151208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-danau.md",
+      "title": "Misteri Roti Bakar dan Danau yang Menguap",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.151208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-daur-ulang.md",
+      "title": "Klub Daur Ulang Roti Bakar dan Revolusi Oven Toaster",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.152041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-desain-font.md",
+      "title": "Roti Bakar Sans dan Revolusi Tipografi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.152560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-desain-logo.md",
+      "title": "Roti Bakar dan Identitas Visual yang Melelahkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.153116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-dinding-tembok.md",
+      "title": "Roti Bakar dan Dinding Tembok yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.153621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-donasisumbangan.md",
+      "title": "Kegilaan Amal Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.154200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-dosen-filsafat.md",
+      "title": "Roti Bakar dan Dosen Filsafat dalam Seminar Pencerahan Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.154200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-drama-berseri.md",
+      "title": "Misteri Roti Bakar yang Selalu Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.154200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-drama-sekolah.md",
+      "title": "Kompetisi Roti Bakar dan Rahasia Gelap Seorang Kepala Sekolah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.155593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-drum-alat-musik.md",
+      "title": "Kompetisi Seni Roti Bakar dan Drum",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.156210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ekonomi-global.md",
+      "title": "Roti Bakar yang Mengubah Ekonomi Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.156736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ensiklopedia.md",
+      "title": "Misteri Roti Bakar dan Ensiklopedia yang Terlalu Detail",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.157234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-es-krim.md",
+      "title": "Kompetisi Kuliner Teraneh Sepanjang Masa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.157234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-es-teh.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Roti Bakar Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.158209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-etalase-toko.md",
+      "title": "Roti Bakar di Etalase yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.158209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-fairytaledongeng.md",
+      "title": "Kerajaan Gandum dan Roti Bakar Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.158209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-fans-club.md",
+      "title": "Klub Roti Bakar dan Misteri Mentega Lenyap",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.159878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Roti Bakar yang Tidak Pernah Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.159878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-film-berbiaya-murah.md",
+      "title": "Petualangan Sinematik Roti Bakar dan Anggaran Pas-Pasan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.160880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-film-kartun.md",
+      "title": "Dilema Roti Bakar dan Klub Film Kartun",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.161417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-firaun-mesir.md",
+      "title": "Misteri Roti Bakar Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.161980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-fosil.md",
+      "title": "Misteri Roti Bakar Tertua di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.161980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-funitur-jenis-baru.md",
+      "title": "Revolusi Meja Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.163200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-galaksi-bintang.md",
+      "title": "Roti Bakar yang Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.163770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-game-komputer.md",
+      "title": "Kompetisi Roti Bakar di Dunia Game",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.163770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gang-kecil.md",
+      "title": "Operasi Rahasia di Gang Sempit",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.163770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-garam-himalaya.md",
+      "title": "Akademi Roti Bakar Himalaya: Sebuah Petualangan Renyah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.165207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gas-mulia.md",
+      "title": "Penemuan yang Membakar Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.165749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gaun-malam.md",
+      "title": "Gaun Malam dan Roti Bakar: Sebuah Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.165749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gaya-hidup-alternatif.md",
+      "title": "Klub Roti Bakar dan Manifesto Margarin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.166766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gaya-potongan-rambut.md",
+      "title": "Salon Roti Bakar dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.166766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-gedung-bertingkat.md",
+      "title": "Roti Bakar dan Gedung Bertingkat: Sebuah Kecelakaan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.167676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-gelembung-sabun.md",
+      "title": "Konspirasi Roti Bakar di Festival Sabun Tahunan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.167676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-geografi.md",
+      "title": "Peta Dunia Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.167676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-gerakan-lambat.md",
+      "title": "Kompetisi Roti Bakar Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.168887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gerhana-bulan.md",
+      "title": "Misteri Roti Bakar dan Gerhana Bulan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.168887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gerimis.md",
+      "title": "Roti Bakar, Gerimis, dan Konspirasi Besar di Tepi Taman",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.170097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-gitar.md",
+      "title": "Kompetisi Gitar Akustik dan Roti Bakar Tercepat di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.170097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Strategi Roti Bakar di Lapangan Golf",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.170097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-gosip-selebriti.md",
+      "title": "Misteri Roti Bakar dan Skandal Selebriti",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.171527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-gunung-berapi.md",
+      "title": "Misteri Gunung Berapi dan Roti Bakar Termahal Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.172037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-halilintar.md",
+      "title": "Roti Bakar dan Halilintar di Pusat Pelatihan Cuaca",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.172037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-halte-bus.md",
+      "title": "Halte Bus Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.172945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-hantu.md",
+      "title": "Misteri Roti Bakar di Rumah Tua Pojok Jalan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.172945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-harapan.md",
+      "title": "Harapan yang Terpanggang Sempurna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.174100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-harmonika.md",
+      "title": "Harmonika dan Roti Bakar: Sebuah Kisah Kompetisi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.174100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-harta-karun.md",
+      "title": "Misteri Besar di Balik Roti Bakar Keju Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.174960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-helm.md",
+      "title": "Helm Roti Bakar Klub dan Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.175472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-hewan-purba.md",
+      "title": "Klub Roti Bakar dan Misteri Kuda Nil Purba",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.176081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-hujan-es.md",
+      "title": "Roti Bakar dan Hujan Es",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.176862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-hukum-fisika.md",
+      "title": "Dunia Roti Bakar dan Misteri Hukum Fisika",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.176862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Roti Bakar Revolusioner dan Alfabet yang Kehilangan Akal",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.176862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-hutan-lebat.md",
+      "title": "Petualangan Satu Roti Bakar di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.178103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-hutan-yang-lebat.md",
+      "title": "Misteri Roti Bakar di Jantung Hutan Tropis",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.178103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-ikan-asin.md",
+      "title": "Perseteruan Epik di Warung Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.179483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-ikan-hias.md",
+      "title": "Toko Akuarium dan Pemanggang Roti yang Tidak Sengaja Terkenal",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.180005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ikan-hiu.md",
+      "title": "Petualangan Roti Bakar di Laut Dalam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.180005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-ikan-mas.md",
+      "title": "Roti Bakar yang Terlalu Renyah dan Ikan Mas yang Terlalu Bijak",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.180941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-isi-dompet.md",
+      "title": "Sekolah Roti Bakar dan Dompet Kosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.180941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-isi-kulkas.md",
+      "title": "Misteri Roti Bakar yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.181944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-isyarat-tangan.md",
+      "title": "Roti Bakar dan Isyarat Tangan di Balik Revolusi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.182513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-iuran-warga.md",
+      "title": "Konspirasi Roti Bakar dan Kas Dana Warga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.182513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-jalan-buntu.md",
+      "title": "Misteri Roti Bakar di Jalan Buntu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.182513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-jasa-pencucian.md",
+      "title": "Revolusi Roti Bakar dan Jasa Pencucian: Perjalanan Menuju Kesempurnaan Renyah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.183914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-jejak-kaki.md",
+      "title": "Misteri Jejak Roti Bakar di Taman Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.184395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-joged-dangdut.md",
+      "title": "Kompetisi Roti Bakar dan Dangdut Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.184395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-junk-food.md",
+      "title": "Simposium Rahasia di Balik Kejayaan Roti Bakar dan Junk Food",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.185324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kabut-tebal.md",
+      "title": "Misteri Sarapan di Tengah Kabut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.185912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kacamata-baca.md",
+      "title": "Misteri Roti Bakar dan Kacamata di Kafe Rindu Pagi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.185912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kacamata.md",
+      "title": "Revolusi Sarapan di Balik Lensa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.185912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kaligrafi.md",
+      "title": "Kaligrafi Roti Bakar: Sebuah Revolusi Kuliner yang Tertunda",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.187307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kamus.md",
+      "title": "Kamus Roti Bakar dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.187307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Roti Bakar Terhebat Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.188544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kantong-baju.md",
+      "title": "Petualangan Misterius Roti Bakar dan Kantong Baju",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.189154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Roti Bakar Termahal Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.189672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kapal-pesiar.md",
+      "title": "Roti Bakar, Kapal Pesiar, dan Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.190511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kapal-selam.md",
+      "title": "Kapal Selam dan Roti Bakar yang Terlalu Serius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.191018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-karakter-NPC.md",
+      "title": "Akademi NPC Roti Bakar dan Misi Pagi yang Mustahil",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.191018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kaset-pita.md",
+      "title": "Kafe Rahasia dan Konspirasi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.191018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-keadaan-distopia.md",
+      "title": "Roti Tawar dan Revolusi Tepian Kehangusan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.192580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-keadaan-utopia.md",
+      "title": "Revolusi Roti Bakar di Negeri Tanpa Kekurangan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.193135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kebahagiaan.md",
+      "title": "Roti Bakar Filosofis dan Kebahagiaan yang Meleleh",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.193633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kebijakan-pajak-baru.md",
+      "title": "Roti Bakar dan Reformasi Pajak Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.194216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kebingungan.md",
+      "title": "Roti Bakar Rahasia dan Konferensi Sarapan yang Gagal Total",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.194726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kebosanan.md",
+      "title": "Strategi Mengatasi Kebosanan dengan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.195233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kebun-sayur.md",
+      "title": "Misteri Roti Panggang di Kebun Sayur Pak Dasiman",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.195233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kecambah.md",
+      "title": "Kompetisi Roti Bakar Teraneh Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.195233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kedinginan.md",
+      "title": "Roti Bakar dan Kompetisi Kedinginan yang Mengguncang Desa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.196739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kegalauan.md",
+      "title": "Kegalauan Seorang Ahli Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.197247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kegiatan-merambah-pantai.md",
+      "title": "Roti Bakar yang Mengubah Dunia: Petualangan Pantai yang Tidak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.197827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kehabisan-persediaan.md",
+      "title": "Roti Bakar dan Krisis Nasional: Sebuah Kisah Penuh Keju",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.198338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kehausan.md",
+      "title": "Roti Bakar dan Rahasia Kehausan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.198338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kehidupan-santai.md",
+      "title": "Klub Roti Bakar dan Filosofi Santai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.199340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kekenyangan.md",
+      "title": "Misteri Roti Bakar yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.199753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kelaparan.md",
+      "title": "Roti Bakar Sang Penyelamat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.199753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kelelawar.md",
+      "title": "Roti Bakar dan Kelelawar: Sebuah Misteri di Kafe Malam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.200742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kelomanghermit-crab.md",
+      "title": "Roti Bakar dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.200742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kendang-alat-musik.md",
+      "title": "Kompetisi Roti Bakar dan Kendang Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.200742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kepanasan.md",
+      "title": "Misteri Roti Bakar dan Keajaiban Kepanasan yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.202165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kepiting.md",
+      "title": "Roti Bakar dan Kepiting di Tengah Konspirasi Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.202165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Dilema Roti Panggang dan Kerang di Pantai Utara",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.203460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-keripik.md",
+      "title": "Seminar Rahasia Roti Bakar dan Keripik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.203460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kerupuk.md",
+      "title": "Akademi Pemanah Roti Bakar dan Kerupuk Internasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.204462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kesepian.md",
+      "title": "Klub Roti Bakar dan Filosofi Kesepian",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.204462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kisah-petualangan.md",
+      "title": "Petualangan Roti Bakar dan Komplotan Sepiring Kacau",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.205834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kliping-berita.md",
+      "title": "Klub Roti Bakar dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.206366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-koboi.md",
+      "title": "Duel di Padang Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.206884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-koleksi-perangko.md",
+      "title": "Misteri Roti Bakar dan Klub Filateli Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.207408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kombinasi-warna.md",
+      "title": "Persaingan Roti Bakar Pelangi di Kota Tanpa Warna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.207964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-komputer-kuantum.md",
+      "title": "Roti Bakar Dalam Revolusi Kuantum",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.208477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kopi-instan.md",
+      "title": "Konspirasi Roti Bakar dan Kopi Instan: Sebuah Investigasi yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.208477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kosmetik.md",
+      "title": "Sekolah Kecantikan dan Roti Bakar: Revolusi Dua Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.209648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kota-bawah-tanah.md",
+      "title": "Pengungkap Misteri Aroma Hangus di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.209648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kriteria-barang-mewah.md",
+      "title": "Roti Bakar dan Eksklusivitas: Ketika Sarapan Mendapat Status Barang Mewah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.210669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kuda-terbang.md",
+      "title": "Kuda Terbang dan Roti Bakar: Sebuah Kisah yang Mengenyangkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.210669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kuliner-ekstrim.md",
+      "title": "Roti Bakar Terakhir di Akhir Dunia Kuliner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.211689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kunang-kunang.md",
+      "title": "Sebuah Festival Roti Bakar dan Kunang-Kunang yang Mencurigakan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.212215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-kura-kura.md",
+      "title": "Roti Bakar dan Kura-Kura: Kasus Kompetisi Sarapan Paling Lambat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.212799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-kursi-yg-nyaman.md",
+      "title": "Sebuah Perlombaan Epik Antara Roti Bakar dan Kursi yang Nyaman",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.213350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lagu-pengantar-tidur.md",
+      "title": "Konser Insomnia dan Roti Panggang Tengah Malam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.213350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lampu-hemat-energi.md",
+      "title": "Roti Bakar Terakhir dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.213350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lapangan-kosong.md",
+      "title": "Misteri Kompetisi Roti Bakar di Lapangan Kosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.214864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lauk-pauk.md",
+      "title": "Kompetisi Roti Bakar Nasional dan Kejadian Tak Terduga di Meja Samping",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.214864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-laut-dalam.md",
+      "title": "Penyelam dan Roti Bakar yang Menantang Laut Dalam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.215866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lelucon.md",
+      "title": "Klub Roti Bakar dan Misteri Segitiga Mentega",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.216318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lemari-besi.md",
+      "title": "Roti Bakar dan Kasus Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.216881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-libur-panjang.md",
+      "title": "Roti Bakar Liburan dan Konspirasi Libur Panjang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.216881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.216881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.218322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lukisan-gua.md",
+      "title": "Misteri Arkeologi dan Roti Bakar Paling Berpengaruh dalam Sejarah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.218813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-lumba-lumba.md",
+      "title": "Lumba-Lumba, Roti Bakar, dan Masalah yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.218813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-lupa.md",
+      "title": "Misteri Besar di Balik Roti Bakar yang Hilang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.219815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-makan.md",
+      "title": "Kompetisi Roti Bakar Teraneh di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.219815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-makanan-fermentasi.md",
+      "title": "Akademi Roti Bakar dan Fermentasi: Revolusi Sarapan atau Sekadar Seni Menunggu?",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.221206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mandi.md",
+      "title": "Misteri Roti Bakar di Kamar Mandi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.221783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-manusia-masa-depan.md",
+      "title": "Revolusi Roti Bakar dan Masa Depan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.222285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-manusia-purba.md",
+      "title": "Misteri Roti Bakar di Zaman Batu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.222858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-marketing.md",
+      "title": "Strategi Jenius Roti Bakar Ganda",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.223422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-martabak.md",
+      "title": "Konferensi Perdamaian Roti Bakar dan Martabak",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.223422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mata-uang-kuno.md",
+      "title": "Misteri Roti Bakar dan Koin Perak Terkutuk",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.223422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-matahari-terbenam.md",
+      "title": "Petualangan Toast di Waktu Senja",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.224851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-matahari-terbit.md",
+      "title": "Roti Bakar dan Matahari yang Tertunda",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.224851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-matematika.md",
+      "title": "Persamaan Roti Bakar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.224851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-memasak.md",
+      "title": "Dapur Misterius dan Roti Bakar yang Selalu Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.226307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-membaca-terbalik.md",
+      "title": "Klub Rahasia Roti Bakar Terbalik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.227010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-membaca.md",
+      "title": "Klub Buku dan Roti Panggang Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.227570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mengantuk.md",
+      "title": "Roti Bakar dan Masyarakat Kantuk",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.228082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mengetik.md",
+      "title": "Rahasia Dibalik Roti Bakar dan Skrip Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.228082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-menguap-ngantuk.md",
+      "title": "Klub Roti Bakar Pagi Buta",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.229059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mental-baja.md",
+      "title": "Akademi Mental Baja dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.229059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mikroskop.md",
+      "title": "Misteri Ilmiah Roti Bakar dan Mikroskop",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.229059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mimpi-buruk.md",
+      "title": "Roti Bakar dan Rahasia Mimpi Buruk",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.230312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-mimpi.md",
+      "title": "Roti Bakar di Balik Dunia Mimpi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.230312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-miniatur-hewan-plastik.md",
+      "title": "Museum Roti Bakar dan Skandal Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.231665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Roti Bakar dan Lemonade",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.231665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-minuman-soda.md",
+      "title": "Festival Roti Bakar dan Soda: Ketika Kompetisi Menjadi Perang Dingin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.232666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-minyak-angin.md",
+      "title": "Roti Bakar Antik dan Rahasia Minyak Angin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.232666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Roti Bakar dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.234042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-msg-monosodium-glutamat.md",
+      "title": "Misteri Kompetisi Roti Bakar dengan Sentuhan MSG",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.235063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-mumi-mesir.md",
+      "title": "Roti Bakar dan Mumi yang Tersangkut di Hotel Luxor",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.235063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-musik-instrumental.md",
+      "title": "Konser Roti Bakar Terspektakuler Sepanjang Masa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.236414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-musim-gugur.md",
+      "title": "Misteri Daun Gugur dan Roti Bakar Paling Renyah di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.237008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-nada-musik.md",
+      "title": "Orkestra Sarapan Pagi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.237578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-nafsu-makan.md",
+      "title": "Roti Bakar dan Persaingan Nafsu Makan di Klub Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.238086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-nasi.md",
+      "title": "Kompetisi Kuliner Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.238591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-naskah-kuno.md",
+      "title": "Misteri Roti Bakar Berlapis Naskah Kuno",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.239163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-nelayan.md",
+      "title": "Nelayan dan Kompetisi Roti Bakar Terbaik di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.239163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-nostalgia.md",
+      "title": "Kenangan Roti Bakar dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.240273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-novel-klasik.md",
+      "title": "Klub Roti Bakar dan Misteri Jane Austen",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.240861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-obat-batuk-sirup.md",
+      "title": "Kafe Roti Bakar Sirup Nirbatuk",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.241370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-obat-nyamuk.md",
+      "title": "Dilema Roti Bakar dan Obat Nyamuk di Warung Tengah Malam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.241370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-olahraga-tinju.md",
+      "title": "Kompetisi Tinju Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.242370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-otak-yang-cerdas.md",
+      "title": "Revolusi Roti Bakar dan Otak Jenius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.242942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Roti Bakar dan Pacuan Siput: Kisah Absurd dari Tepi Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.242942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-papan-reklame.md",
+      "title": "Misteri Roti Bakar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.242942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-paracetamol.md",
+      "title": "Konspirasi Roti Bakar dan Parasetamol",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.244277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pasar-tradisional.md",
+      "title": "Kronik Roti Bakar Pasar Tradisional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.245118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pedang-plastik.md",
+      "title": "Kompetisi Duel Sarapan Pagi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.245623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pejalan-kaki.md",
+      "title": "Misteri Roti Bakar dan Pejalan Kaki yang Hilang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.246200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pelangi-sore.md",
+      "title": "Keajaiban Roti Bakar Saat Senja",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.246200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pembaca-berita.md",
+      "title": "Roti Bakar dan Pembaca Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.247181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-penemuan-bersejarah.md",
+      "title": "Misteri Roti Bakar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.247181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pengetahuan-trivia.md",
+      "title": "Misteri Kompetisi Roti Bakar dan Kuis Trivia di Kafe Renyah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.248283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-penggemukan-ternak.md",
+      "title": "Operasi Roti Bakar dan Sapi Super",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.249295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-penghuni-apartemen.md",
+      "title": "Ketika Roti Bakar Menjadi Mata Uang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.249295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-penghuni-gua.md",
+      "title": "Keajaiban Roti Bakar di Zaman Batu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.250403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-penjual-kaki-lima.md",
+      "title": "Misteri Roti Bakar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.250403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-penyakit-karangan.md",
+      "title": "Klinik Roti Bakar dan Sindrom Tepian Renyah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.251458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-penyu.md",
+      "title": "Penyu dan Misteri Roti Bakar yang Selalu Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.251969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perang-makanan.md",
+      "title": "Kekacauan di Balik Revolusi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.251969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perayaan-tahun-baru.md",
+      "title": "Pesta Roti Bakar Malam Tahun Baru",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.251969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perbaikan-jalan.md",
+      "title": "Perayaan Roti Bakar dan Misteri Lubang Jalan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.253298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perbaikan-rumah.md",
+      "title": "Renovasi dengan Aroma Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.253298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Roti Bakar dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.254478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perikanan.md",
+      "title": "Strategi Roti Panggang Dalam Bisnis Perikanan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.255025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-perisa-makanan-buatan.md",
+      "title": "Roti Bakar Rasa Hampa dan Teori Konspirasi Koki Kota Kecil",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.255580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perjalaman-antariksa.md",
+      "title": "Ekspedisi Roti Bakar ke Luar Angkasa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.255580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perjalanan-darat.md",
+      "title": "Petualangan Roti Bakar di Jalan Raya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.256582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perjalanan-laut.md",
+      "title": "Petualangan Roti Bakar di Atas Lautan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.256998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-perjalanan-udara.md",
+      "title": "Sekolah Penerbangan dan Misteri Roti Bakar yang Menghanguskan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.256998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-permainan-kartu.md",
+      "title": "Turnamen Roti Bakar di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.258002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-permainan-sulap.md",
+      "title": "Rahasia Roti Bakar dan Pesulap yang Terobsesi dengan Mentega",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.258002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-permainan-ular-tangga.md",
+      "title": "Turnamen Roti Bakar dan Ular Tangga yang Membingungkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.259112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-permen-coklat.md",
+      "title": "Revolusi Sarapan dari Toastington dan Willy Chocobrick",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.259112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-permen-rasa-baru.md",
+      "title": "Inovasi Roti Bakar dan Permen Rasa Baru yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.260082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-persaingan-antar-kementrian.md",
+      "title": "Roti Bakar dan Diplomasi Kementerian",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.260082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-persilangan-hewan-antar-spesies.md",
+      "title": "Roti Bakar dan Pangolin Bebek",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.261000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Roti Bakar dan Revolusi Genetik Tumbuhan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.261000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pesawat-antik.md",
+      "title": "Skandal Roti Bakar dan Pesawat Antik di Balik Lomba Udara Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.261939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pesta-tidak-jelas.md",
+      "title": "Pesta Roti Bakar dan Komplotan Penghancur Selai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.261939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-peta-dunia.md",
+      "title": "Persekutuan Roti Bakar dan Peta Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.263117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-petir-menyambar.md",
+      "title": "Misteri Roti Bakar dan Petir di Kafe Sudut Hujan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.263117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-piano.md",
+      "title": "Konser Roti Bakar dan Piano yang Tidak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.264181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pikiran.md",
+      "title": "Filosofi Roti Bakar dan Pikiran yang Terpanggang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.264181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pintu-gerbang.md",
+      "title": "Gerbang Roti Bakar dan Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.264181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-piring-terbang.md",
+      "title": "Misteri Roti Bakar dan Klub UFO Kabupaten Tepi Angin",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.265666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pisau.md",
+      "title": "Misteri Pisau Antik dan Roti Bakar yang Sempurna",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.265666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pistol-air.md",
+      "title": "Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.266666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pizza.md",
+      "title": "Pertarungan Epik di Kafe Roti Bakar dan Pizza",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.266666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-plester-luka.md",
+      "title": "Konspirasi Roti Bakar dan Plester Luka",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.267718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pohon-tertinggi.md",
+      "title": "Misteri Roti Bakar dan Perkara Pohon Tertinggi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.267718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-politik-nasional.md",
+      "title": "Revolusi Roti Bakar dan Konspirasi Mentega Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.268746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-pomade.md",
+      "title": "Rahasia Besar di Balik Kompetisi Roti Bakar dan Pomade Tahunan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.268746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Misteri Roti Bakar yang Tak Pernah Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.269700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-printer-makanan-3D.md",
+      "title": "Revolusi Roti Bakar di Era Printer Makanan 3D",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.269700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-procrastination.md",
+      "title": "Pemberontakan Roti Bakar: Sebuah Perang Melawan Penundaan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.270620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-protein-shake.md",
+      "title": "Perdebatan Epik di Antara Roti Bakar dan Protein Shake",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.270620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-pupuk-kandang.md",
+      "title": "Ketika Roti Bakar dan Pupuk Kandang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.270620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-putri-duyung.md",
+      "title": "Putri Duyung dan Misteri Roti Bakar yang Selalu Gosong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.271721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-rakit.md",
+      "title": "Ekspedisi Roti Bakar: Petualangan di Sungai yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.272560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rambu-lalu-lintas-baru.md",
+      "title": "Roti Bakar dan Revolusi Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.272560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rambut-palsu.md",
+      "title": "Konspirasi Roti Bakar di Salon Rambut Palsu",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.273562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-ramuan-minuman.md",
+      "title": "Kafe Filosofi Roti Bakar dan Ramuan Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.273973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-ransum-makanan.md",
+      "title": "Strategi Roti Bakar dan Ransum Makanan untuk Selamat dari Perang Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.274486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rasa-malas.md",
+      "title": "Filosofi Santai Roti Bakar dan Kursi Reklinasi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.274486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rasa-penasaran.md",
+      "title": "Misteri Roti Bakar yang Selalu Hangus di Sisi Kiri",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.275724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rasi-bintang.md",
+      "title": "Konspirasi Kosmik di Atas Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.275724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rawa-yang-seram.md",
+      "title": "Misteri Roti Bakar di Rawa Lembab",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.275724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-rejeki-nomplok.md",
+      "title": "Roti Bakar dan Rejeki Nomplok di Toko Kelontong Pak Dadang",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.277436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-reklamasi-pantai.md",
+      "title": "Konspirasi Roti Bakar di Pantai Pasir Lembut",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.277436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-rempah-rempah.md",
+      "title": "Misteri Kompetisi Memasak Roti Bakar Paling Pedas di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.277436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rental-kendaraan-aneh.md",
+      "title": "Rahasia Roti Bakar dan Bisnis Rental Kendaraan Paling Nyeleneh di Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.278781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-resep-nenek.md",
+      "title": "Resep Rahasia Roti Bakar Nenek yang Mengubah Sejarah Pasar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.279294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-restoran.md",
+      "title": "Restoran Roti Bakar yang Dikelola dengan Kode Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.279294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ribuan-akun-gmail.md",
+      "title": "Konspirasi Roti Bakar dan Gmail yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.280296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-robot.md",
+      "title": "Robot dan Roti Bakar: Revolusi Renyah di Kafe Pojok Kota",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.280296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Ritual Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.281542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-rusa.md",
+      "title": "Roti Bakar yang Tersesat di Hutan Rusa",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.282232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sambal-pedas.md",
+      "title": "Kompetisi Roti Bakar Terpedas di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.282232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Roti Bakar Samurai: Sebuah Petualangan dengan Margarin di Tengah Malam",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.283226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sarung-tangan.md",
+      "title": "Misteri Roti Bakar dan Sarung Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.283804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-science-fiction.md",
+      "title": "Teknologi Roti Bakar dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.284321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sejarah.md",
+      "title": "Persekongkolan Roti Bakar yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.284321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Roti Bakar dan Calon Supervillain",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.284321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-selfie.md",
+      "title": "Misteri Roti Bakar dengan Selfie Tanpa Filter",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.285546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-semak-belukar.md",
+      "title": "Kompetisi Roti Bakar dan Semak Belukar Terbesar di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.285546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-semboyan-perusahaan.md",
+      "title": "Roti Bakar dan Semboyan Perusahaan yang Membingungkan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.286674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-senapan-mainan.md",
+      "title": "Operasi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.286674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Filosofi Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.287745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sepatu-berhak-tinggi.md",
+      "title": "Perlombaan Roti Bakar dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.287745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sepatu-roda.md",
+      "title": "Kompetisi Roti Bakar Sepatu Roda",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.288698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Roti Bakar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.288698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-serangan-hama.md",
+      "title": "Revolusi Roti Bakar dan Tikus-Tikus Filosofis",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.289792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-serangga.md",
+      "title": "Konspirasi Roti Bakar dan Serangga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.290677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-siaran-radio.md",
+      "title": "Konspirasi Sarapan dan Siaran Radio",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.290677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sinar-laser.md",
+      "title": "Konspirasi Roti Bakar dan Laser Pancaran Cahaya Rendah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.291605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-singkongubi.md",
+      "title": "Kompetisi Nasional Membuat Roti Bakar Dari Singkong",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.292171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sinyal-asap.md",
+      "title": "Strategi Roti Bakar dan Sinyal Asap untuk Mengakhiri Kekacauan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.292707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sirkus.md",
+      "title": "Sirkus Roti Bakar dan Rahasia Dibaliknya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.292707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sistem-operasi-DOS.md",
+      "title": "Roti Panggang yang Dihitung dengan DOS",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.293710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sketsa-wajah.md",
+      "title": "Sketsa Roti Bakar yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.293710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-skripsi-mahasiswa.md",
+      "title": "Pengaruh Roti Bakar terhadap Kecepatan Penyelesaian Skripsi",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.293710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-soto-jenis-baru.md",
+      "title": "Sebuah Restoran dengan Roti Bakar dan Soto yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.295084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-sound-effects.md",
+      "title": "Kompetisi Roti Bakar Terbising di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.295084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-spidol-warna.md",
+      "title": "Roti Bakar dan Spidol Warna dalam Petualangan Menuju Kompetisi Seni Paling Absurd",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.295084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Roti Bakar di Museum Margarin Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.296570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-suara-atau-jejak-hewan.md",
+      "title": "Investigasi Roti Bakar dengan Jejak Misterius",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.296570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-suara-bising.md",
+      "title": "Konferensi Roti Bakar dan Misteri Kebisingan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.297921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-suara-jangkrik.md",
+      "title": "Konferensi Nasional Roti Bakar dan Suara Jangkrik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.297921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sumber-energi.md",
+      "title": "Revolusi Energi dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.297921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sumpit.md",
+      "title": "Revolusi Sarapan di Kafe Roti & Sumpit",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.299087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sungai.md",
+      "title": "Strategi Roti Panggang di Tepi Sungai",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.299087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-sunyi-senyap.md",
+      "title": "Roti Bakar dan Misteri Sunyi Senyap",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.300595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-supermarket.md",
+      "title": "Revolusi Roti Bakar di Lorong 12",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.301159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-supernova-bintang.md",
+      "title": "Ketika Roti Bakar Menjadi Penyelamat Kosmik",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.301713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-surat-dalam-botol.md",
+      "title": "Misteri Roti Bakar dan Botol Pesan yang Tertukar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.302279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-surplus-panen.md",
+      "title": "Revolusi Roti Tawar di Desa Surplus",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.302804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-suvenir-wisata.md",
+      "title": "Misteri Roti Bakar dan Suvenir Paling Dicari",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.303336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-taman-bunga-liar.md",
+      "title": "Petualangan Roti Bakar di Taman Bunga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.303336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tambak-ikan.md",
+      "title": "Misteri Roti Bakar dan Tambak Ikan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.304806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tanaman-karnivora.md",
+      "title": "Taman Botani dan Kecelakaan Kuliner",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.304806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tanaman-langka.md",
+      "title": "Roti Bakar Misterius dan Misteri Tanaman Langka",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.305804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Selembar Roti Bakar dan Kebun GMO",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.306358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tanda-baca-tambahan.md",
+      "title": "Rahasia Tersembunyi di Balik Roti Bakar dan Tanda Baca yang Berlebihan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.306358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tanda-tangan.md",
+      "title": "Rahasia Roti Bakar Bertanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.307346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tarian-hujan.md",
+      "title": "Festival Roti Bakar dan Tarian Hujan di Desa Soggybottom",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.307346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tas-belanja.md",
+      "title": "Petualangan Epik di Antara Roti Bakar dan Tas Belanja",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.308500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tata-bahasa.md",
+      "title": "Akademi Bahasa dan Roti Bakar: Petualangan Pagi yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.308500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-teka-teki.md",
+      "title": "Misteri Roti Bakar dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.309685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-telegram.md",
+      "title": "Roti Bakar dan Telegram yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.310205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-telepati.md",
+      "title": "Kompetisi Telepati Roti Bakar Terhebat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.310774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-telur-mata-sapi.md",
+      "title": "Roti Bakar Dan Telur Mata Sapi Versus Federasi Sarapan Nasional",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.311353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tenaga-nuklir.md",
+      "title": "Revolusi Energi di Tangan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.311918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-teropong.md",
+      "title": "Misteri Roti Bakar dan Teropong di Taman Nasional Cecak Panjat",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.311918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tersandung.md",
+      "title": "Roti Bakar dan Misteri Sandungan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.311918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-tidur.md",
+      "title": "Revolusi Jam Tidur dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.313340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Misteri Roti Bakar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.313340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tokoh-figuran.md",
+      "title": "Kompetisi Roti Bakar Terbesar di Dunia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.314412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Revolusi Sarapan Digital yang Tak Disangka",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.314412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-traktiran.md",
+      "title": "Klub Roti Bakar dan Perjamuan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.315562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-traktor.md",
+      "title": "Traktor Roti Bakar dan Revolusi Pertanian Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.315562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-trenggiling.md",
+      "title": "Akademi Pelatihan Trenggiling dan Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.316570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-tulisan-sandi.md",
+      "title": "Misteri Roti Bakar dan Sandi yang Menggila",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.316570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-turis-dari-planet-lain.md",
+      "title": "Roti Bakar dan Turis Antarplanet",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.317655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-udara-pegunungan.md",
+      "title": "Misteri Megah Roti Bakar di Udara Gunung",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.317655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-ukiran-tangan.md",
+      "title": "Kompetisi Roti Bakar dan Seni Ukiran Tangan di Desa Tak Berdaya",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.318743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-vampir.md",
+      "title": "Ketika Roti Bakar Menjadi Senjata Rahasia",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.318743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-vitamin-C.md",
+      "title": "Misteri Persatuan Roti Bakar dan Vitamin C",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.319820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-waktu.md",
+      "title": "Warung Waktu dan Keajaiban Roti Bakar",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.319820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-warung-pojok.md",
+      "title": "Roti Bakar dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.320888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Roti Panggang dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.320888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-wisata-alam.md",
+      "title": "Trekking dan Roti Bakar: Petualangan di Lembah Sarapan",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.321927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-wisata-kota.md",
+      "title": "Turisme Roti Bakar dan Misteri Kota yang Renyah",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.321927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-zebra.md",
+      "title": "Roti Bakar Filosofis dan Zebra yang Berjuang Melawan Stereotip",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.323051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-zombie.md",
+      "title": "Peradaban Roti Bakar dan Kebangkitan Zombie",
+      "path": "chatgpt/benda/Roti Bakar/Roti-Bakar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.323051+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1672,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1672,
+  "lastUpdated": "2025-05-09T03:23:42.878795+00:00"
+}

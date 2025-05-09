@@ -1,0 +1,3512 @@
+{
+  "name": "Traktor",
+  "path": "chatgpt/benda/Traktor",
+  "files": [
+    {
+      "name": "traktor-Ayam.md",
+      "title": "Ayam, Traktor, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.644365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Balon-Udara.md",
+      "title": "Strategi Taktis Balon Udara dan Traktor yang Janggal",
+      "path": "chatgpt/benda/Traktor/traktor-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.644365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Ban-Bekas.md",
+      "title": "Klub Traktor dan Filosofi Ban Bekas",
+      "path": "chatgpt/benda/Traktor/traktor-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.645367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Bantal-Guling.md",
+      "title": "Operasi Rahasia Bantal Guling dan Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.645367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Batu-Bata.md",
+      "title": "Traktor Batu Bata dan Kompetisi Absurd di Desa Melonjak",
+      "path": "chatgpt/benda/Traktor/traktor-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.645367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Bawang-Putih.md",
+      "title": "Traktor, Bawang Putih, dan Konspirasi di Desa Mentimun",
+      "path": "chatgpt/benda/Traktor/traktor-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.646733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Bebek.md",
+      "title": "Traktor Bebek dan Kompetisi yang Mengejutkan",
+      "path": "chatgpt/benda/Traktor/traktor-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.646733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Beras.md",
+      "title": "Traktor yang Membajak Ambisi",
+      "path": "chatgpt/benda/Traktor/traktor-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.646733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Botol-Kaca.md",
+      "title": "Traktor yang Membenci Botol Kaca",
+      "path": "chatgpt/benda/Traktor/traktor-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.648188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Buku-Catatan.md",
+      "title": "Traktor yang Terjebak di Paradoks Perencanaan Pertanian",
+      "path": "chatgpt/benda/Traktor/traktor-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.648188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Bunga-Mawar.md",
+      "title": "Traktor, Mawar, dan Keajaiban di Ladang Penuh Drama",
+      "path": "chatgpt/benda/Traktor/traktor-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.649606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Cendol.md",
+      "title": "Traktor dan Cendol di Balik Misteri Ladang Hijau",
+      "path": "chatgpt/benda/Traktor/traktor-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.649606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Cermin.md",
+      "title": "Refleksi yang Menggilas",
+      "path": "chatgpt/benda/Traktor/traktor-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.649606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Cokelat-Batangan.md",
+      "title": "Traktor dan Cokelat Batangan di Ladang Penuh Misteri",
+      "path": "chatgpt/benda/Traktor/traktor-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.650999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Daftar-belanja.md",
+      "title": "Traktor yang Membawa Daftar Belanja ke Level Baru",
+      "path": "chatgpt/benda/Traktor/traktor-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.650999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Dasi-Kupu-kupu.md",
+      "title": "Traktor, Dasi Kupu-kupu, dan Kompetisi Paling Kacau di Desa Trantopo",
+      "path": "chatgpt/benda/Traktor/traktor-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.652000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Donat.md",
+      "title": "Traktor Donat dan Konspirasi Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.652000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Drama-Radio.md",
+      "title": "Traktor yang Berbisik di Tengah Drama Radio",
+      "path": "chatgpt/benda/Traktor/traktor-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.653220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Ember-air.md",
+      "title": "Kompetisi Traktor dan Ember Air di Desa Morose",
+      "path": "chatgpt/benda/Traktor/traktor-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.654306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Gamelan.md",
+      "title": "Opera Traktor dan Simfoni Gamelan",
+      "path": "chatgpt/benda/Traktor/traktor-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.654306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Gelas.md",
+      "title": "Kompetisi Nasional Mengemudi Traktor Sambil Membawa Gelas",
+      "path": "chatgpt/benda/Traktor/traktor-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.654306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Gudang.md",
+      "title": "Traktor Gudang dan Misteri Tumpukan Jerami yang Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.655721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Halaman-rumah.md",
+      "title": "Traktor di Balik Misteri Halaman yang Selalu Hijau",
+      "path": "chatgpt/benda/Traktor/traktor-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.655721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Ikan-tuna.md",
+      "title": "Traktor Tuna dan Dilema di Ladang Berair",
+      "path": "chatgpt/benda/Traktor/traktor-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.656722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Jalan-Setapak.md",
+      "title": "Traktor Ketika Jalan Setapak Membawa Masalah",
+      "path": "chatgpt/benda/Traktor/traktor-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.656722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Jam-Dinding.md",
+      "title": "Kompetisi Traktor dan Jam Dinding di Desa Penuh Logika",
+      "path": "chatgpt/benda/Traktor/traktor-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.657790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Jendela.md",
+      "title": "Traktor, Jendela, dan Insiden yang Tidak Terelakkan",
+      "path": "chatgpt/benda/Traktor/traktor-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.657790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Jeruk.md",
+      "title": "Traktor, Jeruk, dan Kompetisi Luar Biasa di Kota Jerugem",
+      "path": "chatgpt/benda/Traktor/traktor-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.657790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kacang.md",
+      "title": "Ketika Traktor dan Kacang Membawa Kehancuran (dan Mungkin Sedikit Kehormatan)",
+      "path": "chatgpt/benda/Traktor/traktor-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.659271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Kalkulator.md",
+      "title": "Traktor yang Mencintai Statistik",
+      "path": "chatgpt/benda/Traktor/traktor-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.659271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kambing.md",
+      "title": "Traktor yang Bingung dan Kambing yang Terlalu Pintar",
+      "path": "chatgpt/benda/Traktor/traktor-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.660275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kasur.md",
+      "title": "Traktor Kasur dan Misteri Pabrik Tua",
+      "path": "chatgpt/benda/Traktor/traktor-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.660275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kebun-binatang.md",
+      "title": "Misteri Traktor yang Terjebak di Kebun Binatang",
+      "path": "chatgpt/benda/Traktor/traktor-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.661314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Keju.md",
+      "title": "Traktor Keju dan Misteri Sabana",
+      "path": "chatgpt/benda/Traktor/traktor-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.661314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kendi-Tanah-Liat.md",
+      "title": "Traktor yang Haus dan Rahasia Kendi Tanah Liat",
+      "path": "chatgpt/benda/Traktor/traktor-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.662442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Kentang-Goreng.md",
+      "title": "Misteri Traktor dan Kentang Goreng yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Traktor/traktor-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.662442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kerajinan-tangan.md",
+      "title": "Traktor, Tangan, dan Tepung Kertas",
+      "path": "chatgpt/benda/Traktor/traktor-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.662442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Keranjang.md",
+      "title": "Kompetisi Traktor dan Keranjang di Desa Telaga Kecil",
+      "path": "chatgpt/benda/Traktor/traktor-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.663947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kereta-Api.md",
+      "title": "Traktor yang Menguasai Jalur Rel",
+      "path": "chatgpt/benda/Traktor/traktor-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.663947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kertas.md",
+      "title": "Traktor yang Kehilangan Pekerjaan",
+      "path": "chatgpt/benda/Traktor/traktor-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.664949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kipas-Angin.md",
+      "title": "Traktor yang Tertukar dan Kipas Angin Revolusioner",
+      "path": "chatgpt/benda/Traktor/traktor-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.664949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kopi-Bubuk.md",
+      "title": "Traktor Kopi Bubuk dan Misteri Pagi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Traktor/traktor-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.666118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Korek-Api.md",
+      "title": "Traktor yang Tidak Pernah Berhenti dan Korek Api yang Terlalu Berarti",
+      "path": "chatgpt/benda/Traktor/traktor-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.666118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kue-lebaran.md",
+      "title": "Traktor Kue dan Misi Rahasia Desa Hujan Lebat",
+      "path": "chatgpt/benda/Traktor/traktor-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.667119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Kunci-Gembok.md",
+      "title": "Traktor dan Misteri Kunci Gembok di Ladang Pak Jono",
+      "path": "chatgpt/benda/Traktor/traktor-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.667119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Lampu-Minyak.md",
+      "title": "Traktor Lampu Minyak dan Misteri Ladang Tengah Malam",
+      "path": "chatgpt/benda/Traktor/traktor-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.668300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Lem-Uhu.md",
+      "title": "Persekongkolan Traktor dan Lem Uhu di Festival Jerami",
+      "path": "chatgpt/benda/Traktor/traktor-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.668300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Lilin.md",
+      "title": "Traktor Lilin dan Revolusi Desa yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Traktor/traktor-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.668300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Lonceng.md",
+      "title": "Traktor Lonceng dan Misteri di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.669771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Madu-Murni.md",
+      "title": "Traktor, Madu Murni, dan Kekacauan di Ladang Lebah",
+      "path": "chatgpt/benda/Traktor/traktor-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.669771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Mainan-Anak-anak.md",
+      "title": "Traktor yang Terjebak di Dunia Mainan",
+      "path": "chatgpt/benda/Traktor/traktor-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.670770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Mangga.md",
+      "title": "Traktor Mangga dan Kompetisi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Traktor/traktor-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.670770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Meja.md",
+      "title": "Kompetisi Lari Marathon Traktor dan Meja",
+      "path": "chatgpt/benda/Traktor/traktor-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.670770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Menu-sarapan.md",
+      "title": "Pancake di Atas Traktor: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.672124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Mie-Instan.md",
+      "title": "Operasi Traktor dan Mie Instan di Lahan Misterius",
+      "path": "chatgpt/benda/Traktor/traktor-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.672124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Nanas-Kaleng.md",
+      "title": "Traktor dan Konspirasi Nanas Kaleng",
+      "path": "chatgpt/benda/Traktor/traktor-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.672124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Nyamuk.md",
+      "title": "Kompetisi Nyamuk dan Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.673540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Obeng.md",
+      "title": "Misteri Traktor yang Selalu Miring",
+      "path": "chatgpt/benda/Traktor/traktor-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.673540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Oreo.md",
+      "title": "Traktor, Oreo, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.674545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Pakan-Ternak.md",
+      "title": "Traktor yang Terjebak dalam Dilema Pakan Ternak",
+      "path": "chatgpt/benda/Traktor/traktor-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.674545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Paku.md",
+      "title": "Traktor yang Melawan Hukum Tarikan Paku",
+      "path": "chatgpt/benda/Traktor/traktor-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.675970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Panci.md",
+      "title": "Traktor dan Panci dalam Kompetisi Masak Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.675970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Patung.md",
+      "title": "Traktor yang Salah Parkir dan Misteri Patung yang Tertukar",
+      "path": "chatgpt/benda/Traktor/traktor-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.676983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Pelelangan.md",
+      "title": "Traktor Kuno dan Pelelangan Paling Aneh di Desa Tersebut",
+      "path": "chatgpt/benda/Traktor/traktor-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.676983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Permen-Karet.md",
+      "title": "Traktor dan Konspirasi Permen Karet di Desa Cempluk",
+      "path": "chatgpt/benda/Traktor/traktor-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.678306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Piring.md",
+      "title": "Traktor Biru dan Piring yang Selalu Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.678306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Pisang.md",
+      "title": "Ketika Traktor Bertemu Pisang di Tengah Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.679307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Pohon-kelapa.md",
+      "title": "Traktor Dan Pohon Kelapa di Desa Tepi Hutan",
+      "path": "chatgpt/benda/Traktor/traktor-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.679307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Roti-Bakar.md",
+      "title": "Traktor Roti Bakar dan Misteri Pagi di Desa Sempurna",
+      "path": "chatgpt/benda/Traktor/traktor-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.680340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Roti-Tawar.md",
+      "title": "Revolusi Traktor dan Roti Tawar di Desa Plengkong",
+      "path": "chatgpt/benda/Traktor/traktor-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.680340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sabun.md",
+      "title": "Traktor Sabun dan Kompetisi Paling Bersih di Desa Blubur",
+      "path": "chatgpt/benda/Traktor/traktor-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.681345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sandal-Jepit.md",
+      "title": "Petualangan Sandal Jepit dan Traktor yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.681345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Sapi.md",
+      "title": "Traktor yang Memimpin Revolusi Peternakan",
+      "path": "chatgpt/benda/Traktor/traktor-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.681345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sapu-Lidi.md",
+      "title": "Traktor dan Sapu Lidi dalam Perburuan Misteri Sawah",
+      "path": "chatgpt/benda/Traktor/traktor-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.682773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Selai-Kacang.md",
+      "title": "Traktor Selai dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.683370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Selang-Air.md",
+      "title": "Operasi Penyemprotan yang Jauh dari Biasa",
+      "path": "chatgpt/benda/Traktor/traktor-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.684373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Semangka.md",
+      "title": "Traktor dan Semangka dalam Kompetisi Terbesar Desa",
+      "path": "chatgpt/benda/Traktor/traktor-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.684373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Sendok-garpu.md",
+      "title": "Traktor Sombong dan Kompetisi Sendok Garpu",
+      "path": "chatgpt/benda/Traktor/traktor-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.685373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sepatu.md",
+      "title": "Traktor Sepatu dan Misteri Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.685373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Setrika.md",
+      "title": "Traktor dan Setrika di Tengah Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.686373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Sikat-Gigi.md",
+      "title": "Traktor di Ladang dan Sikat Gigi Misterius",
+      "path": "chatgpt/benda/Traktor/traktor-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.686373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sisir.md",
+      "title": "Sisir Traktor dan Kompetisi Kecantikan Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.687374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sofa.md",
+      "title": "Traktor dan Sofa dalam Pertempuran yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.687374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Sosis.md",
+      "title": "Traktor Pancake dan Sosis Pemberontak",
+      "path": "chatgpt/benda/Traktor/traktor-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.688373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Sprei.md",
+      "title": "Misteri Sprei yang Hilang di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.688373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Susu-Kaleng.md",
+      "title": "Misteri Traktor dan Susu Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.689374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Tanaman-hias.md",
+      "title": "Traktor Misterius dan Ladang Tanaman Hias yang Tidak Biasa",
+      "path": "chatgpt/benda/Traktor/traktor-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.689374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Tas-Sekolah.md",
+      "title": "Traktor dan Tas Sekolah di Tengah Revolusi Pertanian Modern",
+      "path": "chatgpt/benda/Traktor/traktor-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.690374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Teh-Hijau.md",
+      "title": "Traktor Hijau dan Rahasia Teh Daun Tujuh",
+      "path": "chatgpt/benda/Traktor/traktor-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.690374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Telur-Asin.md",
+      "title": "Traktor, Telur Asin, dan Revolusi Pertanian yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.690374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Tempe-Bacem.md",
+      "title": "Traktor Tempe Bacem dan Konspirasi Warisan Desa",
+      "path": "chatgpt/benda/Traktor/traktor-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.691597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Terompet.md",
+      "title": "Kompetisi Traktor Terompet di Ladang Kacau",
+      "path": "chatgpt/benda/Traktor/traktor-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.692597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Topi-Jerami.md",
+      "title": "Di Balik Traktor dan Topi Jerami",
+      "path": "chatgpt/benda/Traktor/traktor-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.692597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Uang-receh.md",
+      "title": "Traktor Misterius dan Misteri Uang Receh",
+      "path": "chatgpt/benda/Traktor/traktor-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.693597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Udang-Goreng.md",
+      "title": "Traktor Udang dan Revolusi Kuliner Desa",
+      "path": "chatgpt/benda/Traktor/traktor-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.693597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-Wortel.md",
+      "title": "Operasi Panen yang Hampir Membunuh Karakter Utama",
+      "path": "chatgpt/benda/Traktor/traktor-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.694595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-Yoghurt.md",
+      "title": "Revolusi Yogurt dan Traktor di Ladang Binar",
+      "path": "chatgpt/benda/Traktor/traktor-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.694595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-action-figure.md",
+      "title": "Kompetisi Traktor dan Konspirasi Action Figure",
+      "path": "chatgpt/benda/Traktor/traktor-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.695663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-akrobat.md",
+      "title": "Sirkus Traktor dan Lompatan Berbahaya",
+      "path": "chatgpt/benda/Traktor/traktor-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.695663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-akuarium.md",
+      "title": "Traktor dan Akuarium di Tengah Kompetisi Peternakan Paling Kontroversial",
+      "path": "chatgpt/benda/Traktor/traktor-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.696664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-album-foto.md",
+      "title": "Traktor Nostalgia dan Album Foto yang Mengungkap Rahasia",
+      "path": "chatgpt/benda/Traktor/traktor-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.696664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-alien-miskroskopis.md",
+      "title": "Traktor, Alien Mikroskopis, dan Konspirasi Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.696664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-alternatif-dari-internet.md",
+      "title": "Revolusi Traktor dan Koneksi Desa Sibadung",
+      "path": "chatgpt/benda/Traktor/traktor-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.697985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-alun-alun.md",
+      "title": "Revolusi Traktor di Alun-Alun Kota",
+      "path": "chatgpt/benda/Traktor/traktor-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.698990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-alur-cerita.md",
+      "title": "Traktor yang Tak Sengaja Menciptakan Festival",
+      "path": "chatgpt/benda/Traktor/traktor-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.698990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-anggota-DPR.md",
+      "title": "Traktor, Proposal, dan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.699990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-angin-ribut.md",
+      "title": "Traktor Bermotif Zebra dan Konspirasi Angin Ribut",
+      "path": "chatgpt/benda/Traktor/traktor-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.700991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-angin.md",
+      "title": "Traktor yang Berusaha Menaklukkan Angin",
+      "path": "chatgpt/benda/Traktor/traktor-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.700991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-anjing-laut.md",
+      "title": "Traktor di Ladang Garam dan Anjing Laut yang Terjebak Pajak",
+      "path": "chatgpt/benda/Traktor/traktor-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.702063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-arsip-digital.md",
+      "title": "Traktor yang Menyimpan Rahasia Digital",
+      "path": "chatgpt/benda/Traktor/traktor-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.702063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.703068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-asam-cuka.md",
+      "title": "Traktor Terbang dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Traktor/traktor-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.703068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-asuransi-yang-tidak-umum.md",
+      "title": "Traktor Asuransi dan Misteri Ladang Tak Berujung",
+      "path": "chatgpt/benda/Traktor/traktor-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.704067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-audisi-superhero.md",
+      "title": "Traktor Di Tengah Audisi Superhero",
+      "path": "chatgpt/benda/Traktor/traktor-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.704067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-awan-mendung.md",
+      "title": "Traktor yang Menantang Awan",
+      "path": "chatgpt/benda/Traktor/traktor-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.705068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ayam-goreng.md",
+      "title": "Traktor Ayam Goreng dan Misteri Ladang Sempurna",
+      "path": "chatgpt/benda/Traktor/traktor-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.705068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-badai-salju.md",
+      "title": "Traktor yang Menolak Bersalju",
+      "path": "chatgpt/benda/Traktor/traktor-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.706068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-bajak-laut.md",
+      "title": "Bajak Laut dan Traktor di Desa Kapak Kusam",
+      "path": "chatgpt/benda/Traktor/traktor-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.706068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-baju-baru.md",
+      "title": "Traktor dan Jas Biru yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Traktor/traktor-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.707364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-baju-bekas.md",
+      "title": "Traktor dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Traktor/traktor-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.707364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-baju-hazmat.md",
+      "title": "Operasi Rahasia di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.708368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bakso.md",
+      "title": "Traktor Dengan Ambisi Restoran Bakso",
+      "path": "chatgpt/benda/Traktor/traktor-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.708368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-balsem-gosok.md",
+      "title": "Misteri Perburuan Traktor yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Traktor/traktor-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.709369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-banjir.md",
+      "title": "Petualangan Traktor di Tengah Banjir yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Traktor/traktor-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.709369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Traktor, Barang Tak Berguna, dan Revolusi Desa Digital",
+      "path": "chatgpt/benda/Traktor/traktor-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.710368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-barang-retro.md",
+      "title": "Traktor Nostalgia dan Misteri Pemutar Kaset Ajaib",
+      "path": "chatgpt/benda/Traktor/traktor-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.710368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-barang-teraneh-yang-dijual-online.md",
+      "title": "Traktor dan Petualangan Panci Anti-Gravitasi",
+      "path": "chatgpt/benda/Traktor/traktor-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.711370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bayangan.md",
+      "title": "Traktor Dalam Bayangan Misterius",
+      "path": "chatgpt/benda/Traktor/traktor-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.712368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bedak-talkum.md",
+      "title": "Pertarungan Epos di Antara Traktor dan Bedak Talkum",
+      "path": "chatgpt/benda/Traktor/traktor-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.712368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bekal-makanan.md",
+      "title": "Traktor, Bekal Makanan, dan Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.713370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bekal-piknik.md",
+      "title": "Traktor Piknik dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.713370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-belalang.md",
+      "title": "Petualangan Traktor yang Menjadi Ahli Strategi Belalang",
+      "path": "chatgpt/benda/Traktor/traktor-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.714370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-belanja-bulanan.md",
+      "title": "Traktor dan Belanja Bulanan yang Tidak Pernah Sederhana",
+      "path": "chatgpt/benda/Traktor/traktor-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.714370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-benda-luar-angkasa-supermassive.md",
+      "title": "Traktor dan Misteri Lubang Supermassive di Ladang Pak Darmin",
+      "path": "chatgpt/benda/Traktor/traktor-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.715370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-berenang.md",
+      "title": "Festival Renang Traktor yang Hampir Membuat Desa Bangkrut",
+      "path": "chatgpt/benda/Traktor/traktor-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.716370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-berita-dunia.md",
+      "title": "Traktor yang Mengubah Geopolitik Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.716370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-berjalan-mundur.md",
+      "title": "Traktor, Mundur, dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.717370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-berkedip.md",
+      "title": "Misteri Traktor Berkedip di Desa Penuh Curiga",
+      "path": "chatgpt/benda/Traktor/traktor-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.717370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-berkemah.md",
+      "title": "Camping dan Traktor yang Membingungkan",
+      "path": "chatgpt/benda/Traktor/traktor-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.718371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-berkeringat.md",
+      "title": "Traktor Paling Dinamis di Desa Wonosengit",
+      "path": "chatgpt/benda/Traktor/traktor-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.718371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-berlari.md",
+      "title": "Kejar-kejaran di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.719372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bernyanyi.md",
+      "title": "Konser Sopran di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.719372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bersih-bersih-mingguan.md",
+      "title": "Traktor dan Filosofi Lap Mikrofiber",
+      "path": "chatgpt/benda/Traktor/traktor-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.720371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bersin.md",
+      "title": "Petualangan di Balik Traktor yang Bersin",
+      "path": "chatgpt/benda/Traktor/traktor-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.720371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-beruang.md",
+      "title": "Traktor dan Beruang dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.721371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bicara-cepat.md",
+      "title": "Traktor yang Gravitasi Hidupnya Bergantung pada Bicara Cepat",
+      "path": "chatgpt/benda/Traktor/traktor-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.721371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bintang-jatuh.md",
+      "title": "Traktor Dan Bintang Jatuh Di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.722372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-bintang-laut.md",
+      "title": "Traktor di Tengah Persidangan Bintang Laut",
+      "path": "chatgpt/benda/Traktor/traktor-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.723371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-biografi.md",
+      "title": "Sang Traktor dan Warisan Keluarga",
+      "path": "chatgpt/benda/Traktor/traktor-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.723371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-bioluminescence.md",
+      "title": "Traktor Fosfor dan Rahasia Ladang Cahaya",
+      "path": "chatgpt/benda/Traktor/traktor-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.723371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-biskuit.md",
+      "title": "Traktor yang Memecahkan Krisis Biskuit Nasional",
+      "path": "chatgpt/benda/Traktor/traktor-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.724372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bisnis-kripto-abal-abal.md",
+      "title": "Traktor, Kripto, dan Kebangkrutan di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.725372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bola-plastik.md",
+      "title": "Traktor Bola Plastik dan Revolusi di Lapangan Golf",
+      "path": "chatgpt/benda/Traktor/traktor-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.725372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup Pak Rafi",
+      "path": "chatgpt/benda/Traktor/traktor-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.726373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-buah-ara.md",
+      "title": "Traktor Ara dan Kompetisi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Traktor/traktor-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.726373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-buah-labu.md",
+      "title": "Traktor yang Merajut Kisah Labu",
+      "path": "chatgpt/benda/Traktor/traktor-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.727495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-buah-segar.md",
+      "title": "Petualangan Traktor di Perkebunan Buah Segar",
+      "path": "chatgpt/benda/Traktor/traktor-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.727495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-budaya-amerika-americana.md",
+      "title": "Mitos Traktor yang Tak Pernah Maju",
+      "path": "chatgpt/benda/Traktor/traktor-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.727495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-budaya-jepang.md",
+      "title": "Pertanian Modern dan Seni Tradisional",
+      "path": "chatgpt/benda/Traktor/traktor-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.728508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-budaya-mesir-kuno.md",
+      "title": "Traktor Firaun dan Misteri Ladang Pasir",
+      "path": "chatgpt/benda/Traktor/traktor-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.728508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-budaya-mesopotamia-kuno.md",
+      "title": "Keajaiban Irigasi, Traktor, dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Traktor/traktor-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.729625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-budaya-viking.md",
+      "title": "Traktor Saga di Ladang Fjord",
+      "path": "chatgpt/benda/Traktor/traktor-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.729625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Traktor yang Mengubah Hidup",
+      "path": "chatgpt/benda/Traktor/traktor-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.730634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-bulan-purnama.md",
+      "title": "Traktor, Bulan Purnama, dan Klub Rahasia Pembajak Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.730634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-burung-bangau.md",
+      "title": "Traktor Yang Takut pada Burung Bangau",
+      "path": "chatgpt/benda/Traktor/traktor-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.731913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-burung-merak.md",
+      "title": "Traktor Dan Burung Merak Di Tengah Ladang Masalah",
+      "path": "chatgpt/benda/Traktor/traktor-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.731913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-burung-merpati-pos.md",
+      "title": "Operasi Traktor dan Perangko Merpati",
+      "path": "chatgpt/benda/Traktor/traktor-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.732918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-burung-pemakan-bangkai.md",
+      "title": "Satu Traktor, Tiga Burung Pemakan Bangkai, dan Kompetisi Paling Aneh di Desa Beringin Kuning",
+      "path": "chatgpt/benda/Traktor/traktor-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.732918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-burung-unta.md",
+      "title": "Pertemuan Tak Sengaja di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.733919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-cabai.md",
+      "title": "Kompetisi Traktor dan Cabai Terbesar di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.733919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-catatan-kecil.md",
+      "title": "Traktor yang Memendam Rahasia Kertas Kecil",
+      "path": "chatgpt/benda/Traktor/traktor-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.734796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-cegukan.md",
+      "title": "Traktor Cegukan dan Revolusi Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.734796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-cerita-The-Lord-of-the-Rings.md",
+      "title": "Traktor Gandalf dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.735799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-cerita-pendek.md",
+      "title": "Hari Ketika Traktor Menjadi Bintang",
+      "path": "chatgpt/benda/Traktor/traktor-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.735799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-cerobong-asap.md",
+      "title": "Traktor yang Tak Pernah Berhenti dan Cerobong Asap Termegah di Desa",
+      "path": "chatgpt/benda/Traktor/traktor-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.736799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-daging-sapi-wagyu-termahal.md",
+      "title": "Traktor Wagyu dan Kompetisi Kuliner Terheboh Sepanjang Masa",
+      "path": "chatgpt/benda/Traktor/traktor-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.736799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-danau.md",
+      "title": "Traktor Danau dan Misteri Kursi Plastik",
+      "path": "chatgpt/benda/Traktor/traktor-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.737952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-daur-ulang.md",
+      "title": "Traktor Hijau dan Revolusi Plastik",
+      "path": "chatgpt/benda/Traktor/traktor-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.737952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-desain-font.md",
+      "title": "Traktor Helvetica dan Misteri Lahan Pertanian",
+      "path": "chatgpt/benda/Traktor/traktor-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.738951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-desain-logo.md",
+      "title": "Traktor dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.738951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-dinding-tembok.md",
+      "title": "Traktor dan Tembok yang Membuat Hidup Lebih Rumit",
+      "path": "chatgpt/benda/Traktor/traktor-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.739978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-donasisumbangan.md",
+      "title": "Traktor Penyumbang dan Festival Amal yang Hampir Gagal",
+      "path": "chatgpt/benda/Traktor/traktor-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.739978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-dosen-filsafat.md",
+      "title": "Seminar Filsafat di Ladang Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.741031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-drama-berseri.md",
+      "title": "Traktor dan Rahasia Sabun Opera Desa",
+      "path": "chatgpt/benda/Traktor/traktor-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.741031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-drama-sekolah.md",
+      "title": "Traktor di Tengah Panggung Drama",
+      "path": "chatgpt/benda/Traktor/traktor-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.742036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-drum-alat-musik.md",
+      "title": "Kompetisi Traktor Drum dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.742036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ekonomi-global.md",
+      "title": "Traktor yang Mengguncang Bursa Saham Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.743206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ensiklopedia.md",
+      "title": "Traktor yang Mencari Jawaban Ensiklopedis",
+      "path": "chatgpt/benda/Traktor/traktor-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.743206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-es-krim.md",
+      "title": "Traktor Es Krim dan Misteri Festival Desa",
+      "path": "chatgpt/benda/Traktor/traktor-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.744211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-es-teh.md",
+      "title": "Traktor dan Es Teh yang Mengubah Desa",
+      "path": "chatgpt/benda/Traktor/traktor-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.744211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-etalase-toko.md",
+      "title": "Kejadian Tak Terduga di Toko Sembako dan Traktor yang Tidak Pergi-Pergi",
+      "path": "chatgpt/benda/Traktor/traktor-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.745230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-fairytaledongeng.md",
+      "title": "Traktor Ajaib dan Putri yang Tak Suka Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.745230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-fans-club.md",
+      "title": "Klub Traktor dan Misteri Penggemar yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Traktor/traktor-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.746235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-fenomena-pasang-surut.md",
+      "title": "Traktor Amfibi dan Misteri Pasang Surut",
+      "path": "chatgpt/benda/Traktor/traktor-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.746235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-film-berbiaya-murah.md",
+      "title": "Traktor dan Ambisi Film Berbiaya Murah",
+      "path": "chatgpt/benda/Traktor/traktor-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.746235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-film-kartun.md",
+      "title": "Traktor, Film Kartun, dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.747727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-firaun-mesir.md",
+      "title": "Traktor Firaun dan Misteri Ladang Padi Mesir",
+      "path": "chatgpt/benda/Traktor/traktor-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.747727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-fosil.md",
+      "title": "Traktor yang Menemukan Rahasia Paleontologi",
+      "path": "chatgpt/benda/Traktor/traktor-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.748959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-funitur-jenis-baru.md",
+      "title": "Revolusi Traktor IKEA di Peternakan Modern",
+      "path": "chatgpt/benda/Traktor/traktor-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.748959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-galaksi-bintang.md",
+      "title": "Traktor yang Membajak Bintang",
+      "path": "chatgpt/benda/Traktor/traktor-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.748959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-game-komputer.md",
+      "title": "Traktor Simulator dan Kompetisi Ladang Digital",
+      "path": "chatgpt/benda/Traktor/traktor-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.749959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-gang-kecil.md",
+      "title": "Misteri Traktor di Gang Buntu",
+      "path": "chatgpt/benda/Traktor/traktor-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.749959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-garam-himalaya.md",
+      "title": "Traktor Garam dan Misteri Ladang Merah Muda",
+      "path": "chatgpt/benda/Traktor/traktor-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.751159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-gas-mulia.md",
+      "title": "Traktor dan Konspirasi Gas Mulia",
+      "path": "chatgpt/benda/Traktor/traktor-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.751159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gaun-malam.md",
+      "title": "Gala Perjamuan Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.751159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gaya-hidup-alternatif.md",
+      "title": "Traktor dan Filosofi Hidup dari Ladang Tomat",
+      "path": "chatgpt/benda/Traktor/traktor-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.752579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-gaya-potongan-rambut.md",
+      "title": "Traktor dan Potongan Rambut: Revolusi di Ladang Rambut",
+      "path": "chatgpt/benda/Traktor/traktor-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.752579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gedung-bertingkat.md",
+      "title": "Traktor di Tengah Kota",
+      "path": "chatgpt/benda/Traktor/traktor-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.753583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-gelembung-sabun.md",
+      "title": "Traktor Sabun dan Revolusi di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.753583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-geografi.md",
+      "title": "Peta yang Salah dan Traktor yang Tersesat",
+      "path": "chatgpt/benda/Traktor/traktor-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.753583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gerakan-lambat.md",
+      "title": "Traktor, Gerakan Lambat, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.754981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gerhana-bulan.md",
+      "title": "Traktor Pemberontak di Tengah Gerhana Bulan",
+      "path": "chatgpt/benda/Traktor/traktor-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.754981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gerimis.md",
+      "title": "Hujan yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Traktor/traktor-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.754981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-gitar.md",
+      "title": "Festival Traktor dan Gitar yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.756395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf Traktor di Klub Eksekutif Ternama",
+      "path": "chatgpt/benda/Traktor/traktor-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.756395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gosip-selebriti.md",
+      "title": "Traktor, Selebriti, dan Skandal di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.757401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-gunung-berapi.md",
+      "title": "Traktor di Lereng Gunung Api",
+      "path": "chatgpt/benda/Traktor/traktor-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.757401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-halilintar.md",
+      "title": "Traktor Halilintar dan Konspirasi Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.758468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-halte-bus.md",
+      "title": "Traktor Halte dan Filosofi Menunggu",
+      "path": "chatgpt/benda/Traktor/traktor-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.758468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-hantu.md",
+      "title": "Misteri Traktor yang Berhantu di Ladang Pak Sastro",
+      "path": "chatgpt/benda/Traktor/traktor-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.759469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-harapan.md",
+      "title": "Traktor Harapan dan Keajaiban Ladang Tertinggal",
+      "path": "chatgpt/benda/Traktor/traktor-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.759469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-harmonika.md",
+      "title": "Harmoni Traktor di Tengah Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.760704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-harta-karun.md",
+      "title": "Traktor, Harta Karun, dan Misteri Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.760704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-helm.md",
+      "title": "Traktor di Ladang Kesalahpahaman",
+      "path": "chatgpt/benda/Traktor/traktor-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.761704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-hewan-purba.md",
+      "title": "Dinosaurus dan Traktor yang Salah Parkir",
+      "path": "chatgpt/benda/Traktor/traktor-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.762800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-hujan-es.md",
+      "title": "Traktor dan Misteri Hujan Es Terencana",
+      "path": "chatgpt/benda/Traktor/traktor-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.762800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-hukum-fisika.md",
+      "title": "Traktor yang Menantang Gravitasi",
+      "path": "chatgpt/benda/Traktor/traktor-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.763803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-huruf-huruf-baru-di-alfabet.md",
+      "title": "Traktor, Alfabet Baru, dan Hari Ketika Dunia Mencoba Menjadi Lebih Efisien",
+      "path": "chatgpt/benda/Traktor/traktor-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.763803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-hutan-lebat.md",
+      "title": "Traktor yang Tak Pernah Mundur",
+      "path": "chatgpt/benda/Traktor/traktor-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.764802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-hutan-yang-lebat.md",
+      "title": "Traktor Misterius dalam Hutan yang Tak Tersentuh",
+      "path": "chatgpt/benda/Traktor/traktor-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.764802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-ikan-asin.md",
+      "title": "Misteri Terbesar di Ladang Pak Kus",
+      "path": "chatgpt/benda/Traktor/traktor-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.765899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ikan-hias.md",
+      "title": "Traktor yang Mengubah Takdir Akuarium Desa",
+      "path": "chatgpt/benda/Traktor/traktor-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.765899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-ikan-hiu.md",
+      "title": "Traktor yang Mencari Hiu",
+      "path": "chatgpt/benda/Traktor/traktor-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.766898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-ikan-mas.md",
+      "title": "Traktor Ikan Mas dan Rahasia Ladang Berkilauan",
+      "path": "chatgpt/benda/Traktor/traktor-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.766898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-isi-dompet.md",
+      "title": "Traktor yang Membawa Dompet ke Tengah Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.768080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-isi-kulkas.md",
+      "title": "Petualangan Epik dalam Dunia Traktor dan Kulkas",
+      "path": "chatgpt/benda/Traktor/traktor-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.768080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-isyarat-tangan.md",
+      "title": "Traktor, Isyarat Tangan, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.769081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-iuran-warga.md",
+      "title": "Traktor Solidaritas dan Drama Iuran Desa",
+      "path": "chatgpt/benda/Traktor/traktor-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.769081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-jalan-buntu.md",
+      "title": "Traktor, Jalan Buntu, dan Kegagalan GPS yang Elegan",
+      "path": "chatgpt/benda/Traktor/traktor-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.770164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-jasa-pencucian.md",
+      "title": "Traktor dan Sabun: Kisah Heroik di Lahan Lumpur",
+      "path": "chatgpt/benda/Traktor/traktor-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.770164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.771165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-joged-dangdut.md",
+      "title": "Traktor di Tengah Panggung Dangdut",
+      "path": "chatgpt/benda/Traktor/traktor-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.771165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-junk-food.md",
+      "title": "Traktor Nugget dan Burger Terculik di Desa Siluman",
+      "path": "chatgpt/benda/Traktor/traktor-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.772370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kabut-tebal.md",
+      "title": "Kabut Tebal dan Traktor yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Traktor/traktor-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.772370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.773371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kacamata.md",
+      "title": "Traktor dan Kacamata: Sebuah Konspirasi yang Myopia",
+      "path": "chatgpt/benda/Traktor/traktor-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.773371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kaligrafi.md",
+      "title": "Traktor dan Tinta Emas di Ladang Misteri",
+      "path": "chatgpt/benda/Traktor/traktor-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.774529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kamus.md",
+      "title": "Traktor Dan Kamus Dalam Insiden Paling Membingungkan Di Desa Kumbang Buntung",
+      "path": "chatgpt/benda/Traktor/traktor-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.774529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kantin-sekolah.md",
+      "title": "Traktor di Tengah Kantin dan Kejadian yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.775541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kantong-baju.md",
+      "title": "Traktor dengan Kantong Baju yang Mengubah Dunia Pertanian",
+      "path": "chatgpt/benda/Traktor/traktor-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.776766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kapal-karam.md",
+      "title": "Traktor Penyelamat dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Traktor/traktor-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.777789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kapal-pesiar.md",
+      "title": "Traktor yang Mendahului Kapal Pesiar",
+      "path": "chatgpt/benda/Traktor/traktor-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.778858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kapal-selam.md",
+      "title": "Traktor yang Menyelam dan Kapal Selam yang Membajak Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.779864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-karakter-NPC.md",
+      "title": "Traktopedia dan Misteri Ladang yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Traktor/traktor-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.779864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kaset-pita.md",
+      "title": "Traktor yang Terjebak dalam Revolusi Musik Desa",
+      "path": "chatgpt/benda/Traktor/traktor-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.780876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-keadaan-distopia.md",
+      "title": "Traktor Dalam Dunia Tanpa Kopi",
+      "path": "chatgpt/benda/Traktor/traktor-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.781882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-keadaan-utopia.md",
+      "title": "Traktor dan Kebahagiaan Abadi di Lembah Tujuh Roda",
+      "path": "chatgpt/benda/Traktor/traktor-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.782936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kebahagiaan.md",
+      "title": "Traktor yang Menyelamatkan Desa dari Krisis Kebahagiaan",
+      "path": "chatgpt/benda/Traktor/traktor-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.782936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kebijakan-pajak-baru.md",
+      "title": "Traktor Pajak dan Pemberontakan Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.783947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kebingungan.md",
+      "title": "Traktor yang Membuat Orang-Orang Berlari",
+      "path": "chatgpt/benda/Traktor/traktor-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.784960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kebosanan.md",
+      "title": "Traktor Filosofis dan Paradoks Kebosanan",
+      "path": "chatgpt/benda/Traktor/traktor-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.786161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kebun-sayur.md",
+      "title": "Traktor dan Kebun Sayur yang Hampir Mengubah Sejarah Lokal",
+      "path": "chatgpt/benda/Traktor/traktor-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.786161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kecambah.md",
+      "title": "Petualangan Epik Kecambah dan Traktor yang Salah Paham",
+      "path": "chatgpt/benda/Traktor/traktor-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.787224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kedinginan.md",
+      "title": "Traktor yang Membeku dan Dilema Kulkas Raksasa",
+      "path": "chatgpt/benda/Traktor/traktor-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.788315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kegalauan.md",
+      "title": "Traktor dan Dilema Romantis di Ladang Kacau",
+      "path": "chatgpt/benda/Traktor/traktor-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.789351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kegiatan-merambah-pantai.md",
+      "title": "Traktor, Pasir Pantai, dan Logika yang Nyaris Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.790445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kehabisan-persediaan.md",
+      "title": "Traktor Hilang di Tengah Kehampaan Persediaan",
+      "path": "chatgpt/benda/Traktor/traktor-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.790445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kehausan.md",
+      "title": "Traktor Susu dan Kehausan yang Tak Berujung",
+      "path": "chatgpt/benda/Traktor/traktor-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.791607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kehidupan-santai.md",
+      "title": "Traktor dan Misteri Kehidupan Santai di Desa Pojok Tebu",
+      "path": "chatgpt/benda/Traktor/traktor-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.792613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kekenyangan.md",
+      "title": "Traktor Penyebab Revolusi Makan Siang",
+      "path": "chatgpt/benda/Traktor/traktor-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.793683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kelaparan.md",
+      "title": "Traktor yang Tidak Pernah Berhenti Berpikir",
+      "path": "chatgpt/benda/Traktor/traktor-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.793683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kelelawar.md",
+      "title": "Traktor yang Berisik dan Masalah Kelelawar di Desa",
+      "path": "chatgpt/benda/Traktor/traktor-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.794692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang Pengemudi Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.796115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kendang-alat-musik.md",
+      "title": "Konser Kendang di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.796115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kepanasan.md",
+      "title": "Ketika Traktor Memutuskan Takdir di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Traktor/traktor-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.797174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kepiting.md",
+      "title": "Kepiting di Ladang yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Traktor/traktor-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.798303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Traktor dan Kerang yang Menyusun Sejarah Baru",
+      "path": "chatgpt/benda/Traktor/traktor-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.799325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-keripik.md",
+      "title": "Traktor Keripik dan Politik Desa",
+      "path": "chatgpt/benda/Traktor/traktor-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.800326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kerupuk.md",
+      "title": "Traktor dan Kerupuk: Inovasi Penuh Kejutan di Ladang Kehidupan",
+      "path": "chatgpt/benda/Traktor/traktor-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.801359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kesepian.md",
+      "title": "Traktor dan Kesunyian di Lembah Terpencil",
+      "path": "chatgpt/benda/Traktor/traktor-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.801359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kisah-petualangan.md",
+      "title": "Petualangan Traktor dan Sekantong Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.802550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kliping-berita.md",
+      "title": "Traktor Yang Selalu Masuk Berita",
+      "path": "chatgpt/benda/Traktor/traktor-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.802550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-koboi.md",
+      "title": "Traktor Koboi dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.803729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-koleksi-perangko.md",
+      "title": "Misteri Traktor dan Perangko Langka",
+      "path": "chatgpt/benda/Traktor/traktor-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.803729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kombinasi-warna.md",
+      "title": "Festival Traktor dan Warna yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.804742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-komputer-kuantum.md",
+      "title": "Traktor Penghasil Teori Kuantum",
+      "path": "chatgpt/benda/Traktor/traktor-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.804742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kopi-instan.md",
+      "title": "Traktor Kopi dan Kompetisi Terbesar di Desa Suka Ngopi",
+      "path": "chatgpt/benda/Traktor/traktor-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.805750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kosmetik.md",
+      "title": "Traktor Kecantikan dan Revolusi Lipstik",
+      "path": "chatgpt/benda/Traktor/traktor-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.805750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kota-bawah-tanah.md",
+      "title": "Traktor di Balik Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Traktor/traktor-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.806754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kriteria-barang-mewah.md",
+      "title": "Traktor Sultan dan Kursi Beludru Peradaban",
+      "path": "chatgpt/benda/Traktor/traktor-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.806754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kuda-terbang.md",
+      "title": "Traktor dan Kuda Terbang serta Keajaiban di Desa Tanjung Angin",
+      "path": "chatgpt/benda/Traktor/traktor-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.807755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kuliner-ekstrim.md",
+      "title": "Traktor dan Resep Rahasia Sup Mesin Diesel",
+      "path": "chatgpt/benda/Traktor/traktor-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.807755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kunang-kunang.md",
+      "title": "Traktor di Ladang Kunang-Kunang",
+      "path": "chatgpt/benda/Traktor/traktor-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.808860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-kura-kura.md",
+      "title": "Misteri Traktor yang Selalu Terlambat",
+      "path": "chatgpt/benda/Traktor/traktor-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.808860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-kursi-yg-nyaman.md",
+      "title": "Traktor Kursi Nyaman dan Konspirasi Desa Semi Modern",
+      "path": "chatgpt/benda/Traktor/traktor-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.809864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-lagu-pengantar-tidur.md",
+      "title": "Traktor Lullaby dan Revolusi Ladang yang Tenang",
+      "path": "chatgpt/benda/Traktor/traktor-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.809864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lampu-hemat-energi.md",
+      "title": "Revolusi Traktor dan Lampu Hemat Energi di Desa Waras-Waras",
+      "path": "chatgpt/benda/Traktor/traktor-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.810863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lapangan-kosong.md",
+      "title": "Traktor, Lapangan Kosong, dan Misteri Terbesar Desa Gumpalan",
+      "path": "chatgpt/benda/Traktor/traktor-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.810863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lauk-pauk.md",
+      "title": "Traktor Bisu dan Revolusi Nasi Goreng",
+      "path": "chatgpt/benda/Traktor/traktor-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.810863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-laut-dalam.md",
+      "title": "Traktor Laut Dalam dan Misteri Celana Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.812283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lelucon.md",
+      "title": "Traktor yang Mengubah Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.812283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-lemari-besi.md",
+      "title": "Misteri Besar Traktor Hijau dan Lemari Besi yang Terjebak",
+      "path": "chatgpt/benda/Traktor/traktor-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.813287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-libur-panjang.md",
+      "title": "Traktor di Tengah Libur Panjang",
+      "path": "chatgpt/benda/Traktor/traktor-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.814323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-lorong-bawah-tanah.md",
+      "title": "Traktor dan Lorong Bawah Tanah: Operasi Penggalian yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.814323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lukisan-abstrak.md",
+      "title": "Traktor yang Melukis dengan Ban",
+      "path": "chatgpt/benda/Traktor/traktor-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.815343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lukisan-gua.md",
+      "title": "Traktor Kuno dan Misteri Seni Purba",
+      "path": "chatgpt/benda/Traktor/traktor-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.815343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-lumba-lumba.md",
+      "title": "Traktor, Lumba-Lumba, dan Misteri Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.815343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-lupa.md",
+      "title": "Traktor yang Terlupakan di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Traktor/traktor-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.816795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-makan.md",
+      "title": "Traktor, Makan, dan Keajaiban Sup Ayam di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.816795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-makanan-fermentasi.md",
+      "title": "Lomba Traktor dan Keju Bau yang Menghebohkan",
+      "path": "chatgpt/benda/Traktor/traktor-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.817799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-mandi.md",
+      "title": "Traktor di Tengah Ritual Mandi Desa Bunga Mawar",
+      "path": "chatgpt/benda/Traktor/traktor-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.817799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-manusia-masa-depan.md",
+      "title": "Traktor yang Dirindukan Masa Depan",
+      "path": "chatgpt/benda/Traktor/traktor-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.818867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-manusia-purba.md",
+      "title": "Revolusi Pertanian di Era Batu",
+      "path": "chatgpt/benda/Traktor/traktor-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.818867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-marketing.md",
+      "title": "Revolusi Traktor dan Strategi Marketing yang Mengubah Desa",
+      "path": "chatgpt/benda/Traktor/traktor-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.819871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-martabak.md",
+      "title": "Traktor Martabak dan Rahasia di Balik Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.819871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mata-uang-kuno.md",
+      "title": "Traktor yang Berbisnis dengan Velin Kuno",
+      "path": "chatgpt/benda/Traktor/traktor-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.820881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-matahari-terbenam.md",
+      "title": "Traktor dan Matahari Terbenam yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Traktor/traktor-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.820881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-matahari-terbit.md",
+      "title": "Pagi yang Ajaib dan Traktor Berperan Ganda",
+      "path": "chatgpt/benda/Traktor/traktor-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.821885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-matematika.md",
+      "title": "Traktor Paling Jenius di Desa Rata-Rata",
+      "path": "chatgpt/benda/Traktor/traktor-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.821885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-memasak.md",
+      "title": "Traktor yang Membajak Ladang Resep Rahasia",
+      "path": "chatgpt/benda/Traktor/traktor-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.822901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-membaca-terbalik.md",
+      "title": "Traktor Terbalik dan Misteri Membaca Mundur",
+      "path": "chatgpt/benda/Traktor/traktor-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.822901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-membaca.md",
+      "title": "Seminar Traktor dan Seni Membaca yang Penuh Kejutan",
+      "path": "chatgpt/benda/Traktor/traktor-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.823905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mengantuk.md",
+      "title": "Operator Traktor yang Mengantuk dan Misteri Ladang Abadi",
+      "path": "chatgpt/benda/Traktor/traktor-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.823905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mengetik.md",
+      "title": "Traktor yang Mengetikkan Memo",
+      "path": "chatgpt/benda/Traktor/traktor-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.823905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-menguap-ngantuk.md",
+      "title": "Traktor dan Dilema Menguap di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.825303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mental-baja.md",
+      "title": "Revolusi Traktor dan Kekuatan Mental di Desa Bajaklandia",
+      "path": "chatgpt/benda/Traktor/traktor-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.825303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mikroskop.md",
+      "title": "Misteri Besar di Ladang Kecil",
+      "path": "chatgpt/benda/Traktor/traktor-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.826303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mimpi-buruk.md",
+      "title": "Traktor yang Mengusik Mimpi",
+      "path": "chatgpt/benda/Traktor/traktor-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.826303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-mimpi.md",
+      "title": "Traktor yang Hanya Muncul di Dalam Mimpi",
+      "path": "chatgpt/benda/Traktor/traktor-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.827330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Traktor dan Miniatur Hewan Plastik di Desa Kuda Terbang",
+      "path": "chatgpt/benda/Traktor/traktor-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.827330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-minuman-non-alkohol.md",
+      "title": "Traktor, Jus Jeruk, dan Kompetisi Paling Aneh di Desa",
+      "path": "chatgpt/benda/Traktor/traktor-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.828333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-minuman-soda.md",
+      "title": "Traktor yang Haus dan Kompetisi Soda",
+      "path": "chatgpt/benda/Traktor/traktor-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.828333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-minyak-angin.md",
+      "title": "Klub Traktor dan Minyak Angin",
+      "path": "chatgpt/benda/Traktor/traktor-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.829588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-monitor-CRT-hitam-putih.md",
+      "title": "Petualangan Traktor dan Monitor CRT di Tengah Ladang Digital",
+      "path": "chatgpt/benda/Traktor/traktor-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.829588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-msg-monosodium-glutamat.md",
+      "title": "Traktor MSG dan Revolusi Kuliner Desa Cemplung",
+      "path": "chatgpt/benda/Traktor/traktor-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.829588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-mumi-mesir.md",
+      "title": "Traktor dan Misteri Perban Emas",
+      "path": "chatgpt/benda/Traktor/traktor-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.831072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-musik-instrumental.md",
+      "title": "Traktor Sonata di Tengah Ladang Kehidupan",
+      "path": "chatgpt/benda/Traktor/traktor-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.831072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-musim-gugur.md",
+      "title": "Perjalanan Traktor Menuju Festival Daun Gugur",
+      "path": "chatgpt/benda/Traktor/traktor-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.832076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-nada-musik.md",
+      "title": "Konser Nada Traktor di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.832076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-nafsu-makan.md",
+      "title": "Traktor, Nafsu Makan, dan Kompetisi Paling Aneh di Desa Kembang Kacang",
+      "path": "chatgpt/benda/Traktor/traktor-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.832076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-nasi.md",
+      "title": "Traktor di Ladang Nasi dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.833583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Balik Suara Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.833583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-nelayan.md",
+      "title": "Traktor yang Tenggelam dan Nelayan yang Tidak Mau Basah",
+      "path": "chatgpt/benda/Traktor/traktor-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.834585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-nostalgia.md",
+      "title": "Traktor dan Masa Lalu yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Traktor/traktor-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.834585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-novel-klasik.md",
+      "title": "Misteri Traktor yang Membajak Wuthering Heights",
+      "path": "chatgpt/benda/Traktor/traktor-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.835738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-obat-batuk-sirup.md",
+      "title": "Traktor Batuk dan Sirup yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Traktor/traktor-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.835738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-obat-nyamuk.md",
+      "title": "Traktor yang Menyemprotkan Aroma Lavender",
+      "path": "chatgpt/benda/Traktor/traktor-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.836739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-olahraga-tinju.md",
+      "title": "Kompetisi Tinju Traktor yang Mengubah Hidup",
+      "path": "chatgpt/benda/Traktor/traktor-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.836739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-otak-yang-cerdas.md",
+      "title": "Traktor, Otak, dan Sebuah Kompetisi yang Tidak Biasa",
+      "path": "chatgpt/benda/Traktor/traktor-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.837811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Traktor dan Kejuaraan Lari Bekicot Nasional",
+      "path": "chatgpt/benda/Traktor/traktor-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.837811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-papan-reklame.md",
+      "title": "Traktor, Papan Reklame, dan Konspirasi Cacing Tanah",
+      "path": "chatgpt/benda/Traktor/traktor-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.838957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-paracetamol.md",
+      "title": "Traktor, Paracetamol, dan Konspirasi Petani Modern",
+      "path": "chatgpt/benda/Traktor/traktor-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.838957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pasar-tradisional.md",
+      "title": "Traktor yang Mengubah Harga Cabai",
+      "path": "chatgpt/benda/Traktor/traktor-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.840154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pedang-plastik.md",
+      "title": "Duel Epik di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.840154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pejalan-kaki.md",
+      "title": "Traktor, Pejalan Kaki, dan Sebuah Tanda Bahaya yang Terlupakan",
+      "path": "chatgpt/benda/Traktor/traktor-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.841408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pelangi-sore.md",
+      "title": "Traktor, Pelangi, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Traktor/traktor-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.841408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pembaca-berita.md",
+      "title": "Traktor, Pembaca Berita, dan Misteri Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.842412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-penemuan-bersejarah.md",
+      "title": "Misteri Ladang Kentang dan Traktor Penemu Sejarah",
+      "path": "chatgpt/benda/Traktor/traktor-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.842412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pengetahuan-trivia.md",
+      "title": "Traktor Trivia dan Misteri Ladang Misterius",
+      "path": "chatgpt/benda/Traktor/traktor-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.842412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-penggemukan-ternak.md",
+      "title": "Traktor Cerdas dan Sapi dengan Selera Tinggi",
+      "path": "chatgpt/benda/Traktor/traktor-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.843904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-penghuni-apartemen.md",
+      "title": "Traktor dan Misteri Penghuni Lantai Lima",
+      "path": "chatgpt/benda/Traktor/traktor-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.843904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-penghuni-gua.md",
+      "title": "Traktor yang Membelah Sejarah",
+      "path": "chatgpt/benda/Traktor/traktor-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.844908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-penjual-kaki-lima.md",
+      "title": "Operasi Traktor dan Martabak Misterius",
+      "path": "chatgpt/benda/Traktor/traktor-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.844908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-penyakit-karangan.md",
+      "title": "Traktor yang Membawa Penyakit",
+      "path": "chatgpt/benda/Traktor/traktor-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.846055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-penyu.md",
+      "title": "Traktor, Penyu, dan Konferensi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Traktor/traktor-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.846055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perang-makanan.md",
+      "title": "Traktor, Tomat, dan Taktik Perang Makanan di Festival Desa",
+      "path": "chatgpt/benda/Traktor/traktor-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.847059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perayaan-tahun-baru.md",
+      "title": "Traktor yang Membawa Resolusi Tahun Baru",
+      "path": "chatgpt/benda/Traktor/traktor-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.847059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-perbaikan-jalan.md",
+      "title": "Traktor Biru dan Filosofi Perbaikan Lubang",
+      "path": "chatgpt/benda/Traktor/traktor-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.847059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perbaikan-rumah.md",
+      "title": "Traktor Sepuh dan Misteri Genteng Hilang",
+      "path": "chatgpt/benda/Traktor/traktor-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.848516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Percabangan dan Traktor yang Tidak Pernah Tiba",
+      "path": "chatgpt/benda/Traktor/traktor-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.848516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perikanan.md",
+      "title": "Misi Rahasia Traktor dan Perikanan",
+      "path": "chatgpt/benda/Traktor/traktor-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.849515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perisa-makanan-buatan.md",
+      "title": "Revolusi Rasa di Ladang Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.850586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perjalaman-antariksa.md",
+      "title": "Traktor Kosmik dan Konspirasi Kentang Raksasa",
+      "path": "chatgpt/benda/Traktor/traktor-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.851589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perjalanan-darat.md",
+      "title": "Petualangan Traktor dan Filosofi Ban Kempes",
+      "path": "chatgpt/benda/Traktor/traktor-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.851589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perjalanan-laut.md",
+      "title": "Traktor yang Menjadi Kapten Perjalanan Laut",
+      "path": "chatgpt/benda/Traktor/traktor-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.852592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-perjalanan-udara.md",
+      "title": "Traktor yang Terjebak di Bandara",
+      "path": "chatgpt/benda/Traktor/traktor-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.852592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-permainan-kartu.md",
+      "title": "Liga Poker dan Traktor Desa Palung Hijau",
+      "path": "chatgpt/benda/Traktor/traktor-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.853600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-permainan-sulap.md",
+      "title": "Traktor, Sulap, dan Misteri Besar Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.853600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-permainan-ular-tangga.md",
+      "title": "Kompetisi Traktor dan Kejayaan Ular Tangga",
+      "path": "chatgpt/benda/Traktor/traktor-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.854600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-permen-coklat.md",
+      "title": "Traktor, Permen Coklat, dan Konspirasi Lintasan Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.854600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-permen-rasa-baru.md",
+      "title": "Traktor dan Rasa Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.855723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-persaingan-antar-kementrian.md",
+      "title": "Traktor yang Mengubah Nasib Bangsa",
+      "path": "chatgpt/benda/Traktor/traktor-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.855723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-persilangan-hewan-antar-spesies.md",
+      "title": "Traktor dan Peternakan Genetik dengan Sentuhan Humor",
+      "path": "chatgpt/benda/Traktor/traktor-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.857066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Pertanian yang Nyaris Membuat Semua Orang Pingsan",
+      "path": "chatgpt/benda/Traktor/traktor-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.857066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pesawat-antik.md",
+      "title": "Traktor Sejuta Mil dan Pesawat Antik",
+      "path": "chatgpt/benda/Traktor/traktor-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.858067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pesta-tidak-jelas.md",
+      "title": "Traktor Merah dan Pesta yang Tidak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Traktor/traktor-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.858067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-peta-dunia.md",
+      "title": "Traktor yang Menemukan Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.858067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-petir-menyambar.md",
+      "title": "Traktor yang Menantang Hukum Kekacauan",
+      "path": "chatgpt/benda/Traktor/traktor-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.859396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-piano.md",
+      "title": "Konser Piano di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.859396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pikiran.md",
+      "title": "Traktor dan Pikiran di Tengah Ladang Misteri",
+      "path": "chatgpt/benda/Traktor/traktor-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.860399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pintu-gerbang.md",
+      "title": "Traktor yang Tertahan oleh Filosofi Pintu Gerbang",
+      "path": "chatgpt/benda/Traktor/traktor-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.860399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-piring-terbang.md",
+      "title": "Traktor dan Piring Terbang di Ladang Kentang Pak Karyo",
+      "path": "chatgpt/benda/Traktor/traktor-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.860399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pisau.md",
+      "title": "Seminar Traktor dan Pisau untuk Kehidupan Lebih Efisien",
+      "path": "chatgpt/benda/Traktor/traktor-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.861792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pistol-air.md",
+      "title": "Traktor, Pistol Air, dan Konspirasi Petani Modern",
+      "path": "chatgpt/benda/Traktor/traktor-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.861792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-pizza.md",
+      "title": "Traktor Pizza dan Misteri Ladang Gandum",
+      "path": "chatgpt/benda/Traktor/traktor-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.862792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-plester-luka.md",
+      "title": "Traktor, Plester Luka, dan Konspirasi Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.862792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pohon-tertinggi.md",
+      "title": "Traktor, Pohon Tertinggi, dan Kompetisi yang Tak Disangka",
+      "path": "chatgpt/benda/Traktor/traktor-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.863847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-politik-nasional.md",
+      "title": "Traktor Revolusi dan Kemenangan Nasional",
+      "path": "chatgpt/benda/Traktor/traktor-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.863847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pomade.md",
+      "title": "Misteri Pomade dan Traktor di Desa Wonosari",
+      "path": "chatgpt/benda/Traktor/traktor-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.863847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-poster-pengumuman.md",
+      "title": "Traktor dan Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Traktor/traktor-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.865240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-printer-makanan-3D.md",
+      "title": "Traktor di Ladang Kuliner Masa Depan",
+      "path": "chatgpt/benda/Traktor/traktor-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.865240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-procrastination.md",
+      "title": "Traktor di Ladang Ide yang Tertunda",
+      "path": "chatgpt/benda/Traktor/traktor-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.866354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-protein-shake.md",
+      "title": "Traktor Protein Shake dan Misteri Ladang Serba Hijau",
+      "path": "chatgpt/benda/Traktor/traktor-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.866354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-pupuk-kandang.md",
+      "title": "Traktor dan Pupuk Kandang yang Membawa Revolusi Desa",
+      "path": "chatgpt/benda/Traktor/traktor-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.867400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-putri-duyung.md",
+      "title": "Traktor, Putri Duyung, dan Rahasia Lumpur Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.867400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rakit.md",
+      "title": "Rakit di Ladang Jagung: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.868404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-rambu-lalu-lintas-baru.md",
+      "title": "Traktor, Rambu Baru, dan Kebingungan Kolektif Desa Banyutenggelam",
+      "path": "chatgpt/benda/Traktor/traktor-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.868404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rambut-palsu.md",
+      "title": "Traktor di Ladang dan Revolusi Rambut Palsu",
+      "path": "chatgpt/benda/Traktor/traktor-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.869467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-ramuan-minuman.md",
+      "title": "Petualangan Traktor dan Ramuan Minuman di Lembah Ladang Lupa",
+      "path": "chatgpt/benda/Traktor/traktor-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.870473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ransum-makanan.md",
+      "title": "Traktor Penyelamat dan Ransum Revolusi",
+      "path": "chatgpt/benda/Traktor/traktor-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.870473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rasa-malas.md",
+      "title": "Traktor Itu Bukan Untuk Bersantai",
+      "path": "chatgpt/benda/Traktor/traktor-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.870473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rasa-penasaran.md",
+      "title": "Traktor Misterius di Ladang Pak Suroto",
+      "path": "chatgpt/benda/Traktor/traktor-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.871882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-rasi-bintang.md",
+      "title": "Misteri Traktor yang Menyukai Zodiak",
+      "path": "chatgpt/benda/Traktor/traktor-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.871882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rawa-yang-seram.md",
+      "title": "Tragedi di Tengah Lumpur yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Traktor/traktor-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.872886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rejeki-nomplok.md",
+      "title": "Traktor, Rejeki Nomplok, dan Sebuah Desa yang Kebingungan",
+      "path": "chatgpt/benda/Traktor/traktor-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.872886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-reklamasi-pantai.md",
+      "title": "Traktor Filosofis dan Laut yang Enggan",
+      "path": "chatgpt/benda/Traktor/traktor-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.874031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rempah-rempah.md",
+      "title": "Petualangan Traktor dan Rempah-Rempah di Ladang Misteri",
+      "path": "chatgpt/benda/Traktor/traktor-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.874031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-rental-kendaraan-aneh.md",
+      "title": "Rental Kendaraan dan Traktor yang Hampir Menjadi Revolusi Ekonomi Desa",
+      "path": "chatgpt/benda/Traktor/traktor-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.875035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-resep-nenek.md",
+      "title": "Traktor Ajaib dan Rahasia Resep Kue Nenek",
+      "path": "chatgpt/benda/Traktor/traktor-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.875035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-restoran.md",
+      "title": "Traktor Salad dan Restoran Berkonsep Aneh",
+      "path": "chatgpt/benda/Traktor/traktor-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.876266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ribuan-akun-gmail.md",
+      "title": "Traktor Email dan Konspirasi Ladang Digital",
+      "path": "chatgpt/benda/Traktor/traktor-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.876266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-robot.md",
+      "title": "Traktor yang Berbisik dan Robot yang Mendengar",
+      "path": "chatgpt/benda/Traktor/traktor-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.877270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-rumah-kosong.md",
+      "title": "Traktor Rahasia dan Misteri di Rumah Tua",
+      "path": "chatgpt/benda/Traktor/traktor-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.877270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-rusa.md",
+      "title": "Kompetisi Traktor dan Rusa yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.878431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sambal-pedas.md",
+      "title": "Traktor Tercepat di Kampung Sambal",
+      "path": "chatgpt/benda/Traktor/traktor-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.878431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Traktor di Ladang Samurai",
+      "path": "chatgpt/benda/Traktor/traktor-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.879435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sarung-tangan.md",
+      "title": "Traktor dan Sarung Tangan: Sebuah Petualangan yang Mengejutkan di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.879435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-science-fiction.md",
+      "title": "Traktor yang Menangkap Sinyal Alien",
+      "path": "chatgpt/benda/Traktor/traktor-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.880521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-sejarah.md",
+      "title": "Misteri Traktor dan Sejarah yang Menyeret Pencuri Angin",
+      "path": "chatgpt/benda/Traktor/traktor-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.880521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Traktor Pemberontak",
+      "path": "chatgpt/benda/Traktor/traktor-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.881526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-selfie.md",
+      "title": "Petualangan Selfie Terhebat di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.881526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-semak-belukar.md",
+      "title": "Traktor, Semak Belukar, dan Gagasan Revolusi yang Tak Sengaja",
+      "path": "chatgpt/benda/Traktor/traktor-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.882807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-semboyan-perusahaan.md",
+      "title": "Traktor yang Mengubah Dunia Korporasi",
+      "path": "chatgpt/benda/Traktor/traktor-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.882807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-senapan-mainan.md",
+      "title": "Traktor yang Berisik dan Senapan Mainan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.883810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-seniman-jalanan.md",
+      "title": "Traktor dan Seniman: Sebuah Kolaborasi yang Mengguncang Trotoar",
+      "path": "chatgpt/benda/Traktor/traktor-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.883810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Traktor Glamour dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Traktor/traktor-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.885181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-sepatu-roda.md",
+      "title": "Traktor Bersepatu Roda dan Festival Hari Panen",
+      "path": "chatgpt/benda/Traktor/traktor-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.885181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sepeda-onthel.md",
+      "title": "Traktor dan Sepeda Onthel di Tengah Drama Tanah Warisan",
+      "path": "chatgpt/benda/Traktor/traktor-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.885181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-serangan-hama.md",
+      "title": "Traktor dan Pengkhianatan Ulat-Ulat Keju",
+      "path": "chatgpt/benda/Traktor/traktor-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.886181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-serangga.md",
+      "title": "Seminar Serangga dan Traktor yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Traktor/traktor-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.886181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-siaran-radio.md",
+      "title": "Traktor FM dan Misteri Lahan Basah",
+      "path": "chatgpt/benda/Traktor/traktor-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.887529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sinar-laser.md",
+      "title": "Operasi Traktor Laser di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.887529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-singkongubi.md",
+      "title": "Traktor Singkong dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Traktor/traktor-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.887529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sinyal-asap.md",
+      "title": "Traktor yang Menjadi Diplomat dan Sinyal Asap yang Salah Paham",
+      "path": "chatgpt/benda/Traktor/traktor-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.888958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-sirkus.md",
+      "title": "Traktor, Sirkus, dan Sebuah Kesalahan Logistik",
+      "path": "chatgpt/benda/Traktor/traktor-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.889965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sistem-operasi-DOS.md",
+      "title": "Traktor yang Membajak dengan DOS",
+      "path": "chatgpt/benda/Traktor/traktor-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.889965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sketsa-wajah.md",
+      "title": "Kompetisi Traktor dan Sketsa Wajah: Seni atau Kebutuhan?",
+      "path": "chatgpt/benda/Traktor/traktor-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.890969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-skripsi-mahasiswa.md",
+      "title": "Traktor, Skripsi, dan Rahasia Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.890969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Traktor dalam Satu Desa",
+      "path": "chatgpt/benda/Traktor/traktor-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.892354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sound-effects.md",
+      "title": "Traktor Opera dan Simfoni Ladang yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.892354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-spidol-warna.md",
+      "title": "Traktor Hijau dan Spidol Warna-Warni dalam Petualangan Menanam Lobak",
+      "path": "chatgpt/benda/Traktor/traktor-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.893354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-studi-tur-murid-murid-SD.md",
+      "title": "Traktor Misterius dan Misteri Studi Tur",
+      "path": "chatgpt/benda/Traktor/traktor-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.893354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-suara-atau-jejak-hewan.md",
+      "title": "Traktor yang Berbisik di Tengah Ladang",
+      "path": "chatgpt/benda/Traktor/traktor-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.894410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-suara-bising.md",
+      "title": "Konspirasi Traktor dan Simfoni Suara Bising",
+      "path": "chatgpt/benda/Traktor/traktor-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.894410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-suara-jangkrik.md",
+      "title": "Traktor, Jangkrik, dan Misteri Sawah Tengah Malam",
+      "path": "chatgpt/benda/Traktor/traktor-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.895410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-sumber-energi.md",
+      "title": "Revolusi Traktor Tenaga Tawa: Petualangan di Ladang yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.895410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sumpit.md",
+      "title": "Traktor Sushi dan Misteri Ladang Padi",
+      "path": "chatgpt/benda/Traktor/traktor-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.896509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sungai.md",
+      "title": "Traktor, Sungai, dan Misteri Inspektur Salak",
+      "path": "chatgpt/benda/Traktor/traktor-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.896509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-sunyi-senyap.md",
+      "title": "Traktor di Tengah Keheningan Desa",
+      "path": "chatgpt/benda/Traktor/traktor-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.897509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-supermarket.md",
+      "title": "Operasi Traktor di Tengah Belanja Diskon",
+      "path": "chatgpt/benda/Traktor/traktor-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.897509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-supernova-bintang.md",
+      "title": "Traktor yang Meramalkan Supernova",
+      "path": "chatgpt/benda/Traktor/traktor-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.898834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-surat-dalam-botol.md",
+      "title": "Traktor yang Menemukan Surat dalam Botol",
+      "path": "chatgpt/benda/Traktor/traktor-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.899837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-surplus-panen.md",
+      "title": "Traktor dan Surplus Panen Memecahkan Krisis Sosial Desa",
+      "path": "chatgpt/benda/Traktor/traktor-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.899837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-suvenir-wisata.md",
+      "title": "Traktor dan Suvenir Wisata: Sebuah Kisah Absurd di Desa Lembah Mulus",
+      "path": "chatgpt/benda/Traktor/traktor-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.900840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-taman-bunga-liar.md",
+      "title": "Traktor yang Tersesat di Ladang Bunga",
+      "path": "chatgpt/benda/Traktor/traktor-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.901841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tambak-ikan.md",
+      "title": "Traktor di Tambak dan Keanehan yang (Hampir) Logis",
+      "path": "chatgpt/benda/Traktor/traktor-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.901841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tanaman-karnivora.md",
+      "title": "Kebun Misterius dan Masalah Traktor",
+      "path": "chatgpt/benda/Traktor/traktor-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.901841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tanaman-langka.md",
+      "title": "Traktor dan Kebun Tanaman Langka yang Hampir Membuat Dunia Berhenti",
+      "path": "chatgpt/benda/Traktor/traktor-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.903339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Ladang dan Traktor Takdir",
+      "path": "chatgpt/benda/Traktor/traktor-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.903339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tanda-baca-tambahan.md",
+      "title": "Traktor yang Dituduh Melakukan Tanda Baca Berlebihan",
+      "path": "chatgpt/benda/Traktor/traktor-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.904343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-tanda-tangan.md",
+      "title": "Traktor Konstitusional dan Tanda Tangan Terhilang",
+      "path": "chatgpt/benda/Traktor/traktor-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.904343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tarian-hujan.md",
+      "title": "Traktor yang Mencuri Tarian Hujan",
+      "path": "chatgpt/benda/Traktor/traktor-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.905531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tas-belanja.md",
+      "title": "Traktor, Tas Belanja, dan Revolusi yang Tak Terduga di Pasar Tumpah",
+      "path": "chatgpt/benda/Traktor/traktor-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.905531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-tata-bahasa.md",
+      "title": "Traktor Tata Bahasa dan Perpustakaan Desa Terkutuk",
+      "path": "chatgpt/benda/Traktor/traktor-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.906534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-teka-teki.md",
+      "title": "Misteri di Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.906534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-telegram.md",
+      "title": "Traktor dan Telegram yang Mengubah Takdir Desa",
+      "path": "chatgpt/benda/Traktor/traktor-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.906534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-telepati.md",
+      "title": "Traktor Pikiran dan Ladang Rahasia",
+      "path": "chatgpt/benda/Traktor/traktor-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.907977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-telur-mata-sapi.md",
+      "title": "Misteri Sarapan di Ladang Jagung",
+      "path": "chatgpt/benda/Traktor/traktor-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.907977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tenaga-nuklir.md",
+      "title": "Revolusi Nuklir di Lahan Pertanian",
+      "path": "chatgpt/benda/Traktor/traktor-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.907977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-teropong.md",
+      "title": "Misteri Traktor yang Hilang di Tengah Hari",
+      "path": "chatgpt/benda/Traktor/traktor-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.909371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tersandung.md",
+      "title": "Traktor Dan Teknik Tersandung Yang Revolusioner",
+      "path": "chatgpt/benda/Traktor/traktor-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.909371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-tidur.md",
+      "title": "Traktor Insomnia dan Dilema Pekerja Malam",
+      "path": "chatgpt/benda/Traktor/traktor-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.910374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-toko-buku-loak.md",
+      "title": "Traktor, Buku Bekas, dan Kedai Kopi yang Tertukar",
+      "path": "chatgpt/benda/Traktor/traktor-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.910374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-tokoh-figuran.md",
+      "title": "Traktor, Tokoh Figuran, dan Konspirasi Ladang Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.911469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Traktor Tombol Setuju dan Sebuah Aplikasi yang Mengubah Dunia Pertanian",
+      "path": "chatgpt/benda/Traktor/traktor-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.911469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-traktiran.md",
+      "title": "Traktor Traktiran dan Kompetisi yang Mengubah Desa",
+      "path": "chatgpt/benda/Traktor/traktor-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.912473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-trenggiling.md",
+      "title": "Antara Traktor dan Trenggiling: Sebuah Kisah Perlawanan",
+      "path": "chatgpt/benda/Traktor/traktor-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.912473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-tulisan-sandi.md",
+      "title": "Misteri Traktor dan Sandal Gagal di Desa Lugu",
+      "path": "chatgpt/benda/Traktor/traktor-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.912473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-turis-dari-planet-lain.md",
+      "title": "Traktor yang Terganggu oleh Turis Berwajah Biru",
+      "path": "chatgpt/benda/Traktor/traktor-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.913892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-udara-pegunungan.md",
+      "title": "Traktor di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Traktor/traktor-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.913892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-ukiran-tangan.md",
+      "title": "Traktor yang Penuh Seni",
+      "path": "chatgpt/benda/Traktor/traktor-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.913892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-vampir.md",
+      "title": "Traktor, Vampir, dan Masalah Minyak Solar di Desa Malam",
+      "path": "chatgpt/benda/Traktor/traktor-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.915248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-vitamin-C.md",
+      "title": "Traktor Jeruk dan Revolusi Pertanian yang Tak Terduga",
+      "path": "chatgpt/benda/Traktor/traktor-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.915248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-waktu.md",
+      "title": "Traktor, Waktu, dan Misteri Kalender Panen",
+      "path": "chatgpt/benda/Traktor/traktor-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.916251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-warung-pojok.md",
+      "title": "Traktor Misterius dan Warung Pojok yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Traktor/traktor-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.916251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Traktor yang Disalahgunakan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Traktor/traktor-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.916251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-wisata-alam.md",
+      "title": "Wisata Tersesat di Lintasan Traktor Kusuma Farm",
+      "path": "chatgpt/benda/Traktor/traktor-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.917739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-wisata-kota.md",
+      "title": "Wisata Kota Dengan Traktor yang Menaklukkan Asfalto",
+      "path": "chatgpt/benda/Traktor/traktor-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.917739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-zebra.md",
+      "title": "Klub Traktor dan Zebra yang Tersesat di Kebun Kentang",
+      "path": "chatgpt/benda/Traktor/traktor-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.918739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "traktor-zombie.md",
+      "title": "Traktor Tua dan Persahabatan Zombie",
+      "path": "chatgpt/benda/Traktor/traktor-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.918739+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1688,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1688,
+  "lastUpdated": "2025-05-09T03:24:33.447308+00:00"
+}

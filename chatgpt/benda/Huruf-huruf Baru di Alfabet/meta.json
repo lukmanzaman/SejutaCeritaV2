@@ -1,0 +1,3512 @@
+{
+  "name": "Huruf-huruf Baru di Alfabet",
+  "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet",
+  "files": [
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Ayam.md",
+      "title": "Revolusi Ayam dan Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.473207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Balon-Udara.md",
+      "title": "Alfabet Baru dan Balon Udara di Langit Cendekia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.474507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Ban-Bekas.md",
+      "title": "Konspirasi Huruf Baru dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.475222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Bantal-Guling.md",
+      "title": "Huruf Baru di Alfabet dan Bantal Guling yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.475740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Batu-Bata.md",
+      "title": "Batu Bata dan Alfabet Baru yang Revolusioner",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.475740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Bawang-Putih.md",
+      "title": "Penemuan Huruf Baru dan Peradaban Bawang Putih",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.475740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Bebek.md",
+      "title": "Konspirasi Huruf Baru dan Kode Rahasia Bebek",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.477210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Beras.md",
+      "title": "Alfabet Baru dan Misteri Beras Mutakhir",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.477210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Botol-Kaca.md",
+      "title": "Botol Kaca dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.477210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Buku-Catatan.md",
+      "title": "Kekacauan Abjad dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.478551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Bunga-Mawar.md",
+      "title": "Alfabet Rahasia dan Persekutuan Mawar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.478551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Cendol.md",
+      "title": "Huruf Baru dan Konspirasi Rahasia di Warung Cendol",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.478551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Cermin.md",
+      "title": "Alfabet Baru dan Cermin: Revolusi Bahasa yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.479824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Cokelat-Batangan.md",
+      "title": "Dilema Alfabet Baru dan Revolusi Cokelat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.479824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Daftar-belanja.md",
+      "title": "Kacau Balau di Pasar Karena Huruf Baru dalam Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.480810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Dasi Kupu-Kupu dan Alfabet Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.481283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Donat.md",
+      "title": "Seminar Alfabet Baru dan Donat yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.481283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Drama-Radio.md",
+      "title": "Drama Radio dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.482285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Ember-air.md",
+      "title": "Kamus Baru dan Ember yang Terlalu Penuh",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.482285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Gamelan.md",
+      "title": "Huruf Baru yang Menyanyikan Nada Gamelan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.482285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Gelas.md",
+      "title": "Revolusi Huruf dan Gelas: Sebuah Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.483698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Gudang.md",
+      "title": "Gudang Rahasia dan Huruf-Huruf yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.483698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Halaman-rumah.md",
+      "title": "Misteri Huruf-Huruf Baru dan Halaman Rumah yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.483698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Ikan-tuna.md",
+      "title": "Revolusi Alfabet dan Tuna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.484698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.485372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Jam-Dinding.md",
+      "title": "Rahasia Huruf Baru dan Jam Dinding Profesor Gruttenbaum",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.485372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Jendela.md",
+      "title": "Alphabet Baru dan Jendela Kebenaran",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.486299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Jeruk.md",
+      "title": "Akademi Bahasa Jeruk dan Revolusi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.486762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kacang.md",
+      "title": "Penemuan Huruf Baru dan Revolusi Kacang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.486762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kalkulator.md",
+      "title": "Konspirasi Huruf-Huruf Rahasia di Kalkulator Kantor",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.487701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kambing.md",
+      "title": "Akademi Huruf Baru dan Peternakan Pionir",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.487701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kasur.md",
+      "title": "Konspirasi Besar Huruf Baru dan Kasur yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.489041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kebun-binatang.md",
+      "title": "Kebun Binatang Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.489041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Keju.md",
+      "title": "Konspirasi Absurditas Huruf Rahasia dan Keju yang Menguap",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.489041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Huruf Baru yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.490551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kentang-Goreng.md",
+      "title": "Revolusi Huruf dan Kentang Goreng yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.490551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kerajinan-tangan.md",
+      "title": "Alfabet Baru dan Kerajinan Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.490551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Keranjang.md",
+      "title": "Konspirasi Huruf Baru dan Keranjang Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.491986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kereta-Api.md",
+      "title": "Masalah Huruf Baru dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.491986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kertas.md",
+      "title": "Revolusi Huruf yang Tertunda",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.492920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kipas-Angin.md",
+      "title": "Revolusi Alfabet dan Kipas Angin",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.493402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kopi-Bubuk.md",
+      "title": "Akademi Kopi dan Reformasi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.493402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Korek-Api.md",
+      "title": "Alfabet Baru dan Korek Api di Tengah Kekacauan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.494341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kue-lebaran.md",
+      "title": "Revolusi Alfabet dan Kue Nastar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.494341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Kunci-Gembok.md",
+      "title": "Absurditas Alfabet Baru dan Kunci Gembok Hilang Akal",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.494341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Lampu-Minyak.md",
+      "title": "Kursus Rahasia dan Huruf-Huruf Tersembunyi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.495753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Lem-Uhu.md",
+      "title": "Konspirasi Huruf Baru dan Lem Uhu",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.495753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Lilin.md",
+      "title": "Akademi Lilin dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.496775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Lonceng.md",
+      "title": "Lonceng Kebingungan dan Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.497168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Madu-Murni.md",
+      "title": "Revolusi Alfabet dan Dampak Madu Murni",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.497665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Mainan-Anak-anak.md",
+      "title": "Alfabet Misterius dan Revolusi Pasar Mainan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.498252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Mangga.md",
+      "title": "Mangga dan Alfabet Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.498252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Meja.md",
+      "title": "Seminar Rahasia di Balik Huruf Baru dan Meja yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.499290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Menu-sarapan.md",
+      "title": "Sarapan dan Revolusi Alfabet: Panduan Bertahan Hidup di Era Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.499775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Mie-Instan.md",
+      "title": "Alfabet Baru dan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.499775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Nanas-Kaleng.md",
+      "title": "Konspirasi Rahasia Huruf dan Revolusi Nanas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.500996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Nyamuk.md",
+      "title": "Konspirasi Nyamuk dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.500996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Obeng.md",
+      "title": "Misteri Huruf Baru dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.501903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Oreo.md",
+      "title": "Konspirasi Huruf Baru dan Biskuit Misteri",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.501903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Pakan-Ternak.md",
+      "title": "Revolusi Pakan dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.502906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Paku.md",
+      "title": "Proyek Alfabet Baru dan Paku yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.502906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Panci.md",
+      "title": "Reformasi Alfabet dan Panci Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.503654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Patung.md",
+      "title": "Misteri Huruf Baru dan Patung yang Menyebalkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.503654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Pelelangan.md",
+      "title": "Lelang Huruf Baru dan Kekacauan Tata Bahasa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.503654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Permen-Karet.md",
+      "title": "Misteri Huruf Ke-27 dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.504999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Piring.md",
+      "title": "Piring dan Huruf Baru yang Mengubah Tata Bahasa Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.504999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Pisang.md",
+      "title": "Misteri Pisang dengan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.504999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Pohon-kelapa.md",
+      "title": "Petualangan Alfabet Baru dan Pohon Kelapa yang Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.506382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Roti-Bakar.md",
+      "title": "Konspirasi Huruf Baru dan Roti Panggang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.506382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Roti-Tawar.md",
+      "title": "Revolusi Alfabet dan Roti Tawar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.507612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sabun.md",
+      "title": "Persekongkolan Huruf Baru dan Sabun Multiguna",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.507612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sandal-Jepit.md",
+      "title": "Revolusi Alfabet di Toko Sandal Pak Bibit",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.507612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sapi.md",
+      "title": "Konferensi Huruf Baru dan Sapi di Ladang Tersembunyi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.509003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sapu-Lidi.md",
+      "title": "Penemuan Alfabet Baru dan Revolusi Sapu Lidi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.509003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Selai-Kacang.md",
+      "title": "Konspirasi Huruf Rahasia dan Selai Kacang Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.509003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Selang-Air.md",
+      "title": "Selang Air dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.510341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Semangka.md",
+      "title": "Alfabet Baru dan Misteri Semangka di Tengah Kota",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.510341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sendok-garpu.md",
+      "title": "Akademi Sendok Garpu dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.511343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sepatu.md",
+      "title": "Konspirasi Sepatu Dan Huruf-Huruf Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.511715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Setrika.md",
+      "title": "Misteri Huruf Baru dan Setrika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.511715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sikat-Gigi.md",
+      "title": "Konspirasi Alfabet Baru dan Sikat Gigi Seharga Millionaire",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.512898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sisir.md",
+      "title": "Revolusi Huruf Baru yang Mengubah Ejaan dan Gaya Rambut",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.512898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sofa.md",
+      "title": "Konspirasi Sofa dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.514009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sosis.md",
+      "title": "Misteri Huruf Baru dan Sosis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.514349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Sprei.md",
+      "title": "Penemuan Huruf-Huruf Baru dan Revolusi Sprei",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.514349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Susu-Kaleng.md",
+      "title": "Alfabet Baru dan Revolusi Susu Kaleng",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.515244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Tanaman-hias.md",
+      "title": "Alphabet Garden: Krisis Huruf dan Tanaman Hias",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.515774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Tas-Sekolah.md",
+      "title": "Tas Sekolah Misterius dan Revolusi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.515774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Teh-Hijau.md",
+      "title": "Revolusi Alfabet dan Teh Hijau di Kafe Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.516777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Telur-Asin.md",
+      "title": "Revolusi Huruf Baru dan Kasus Telur Asin",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.516777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Tempe-Bacem.md",
+      "title": "Penemuan Huruf Baru dan Dilema Tempe Bacem",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.516777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Terompet.md",
+      "title": "Kode Rahasia di Balik Huruf Baru dan Terompet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.518208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Topi-Jerami.md",
+      "title": "Revolusi Alfabet dan Topi Jerami: Sebuah Kisah yang Tidak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.518208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Uang-receh.md",
+      "title": "Revolusi Alfabet dan Koin yang Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.519124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Udang-Goreng.md",
+      "title": "Alfabet Baru dan Revolusi Udang Goreng",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.519124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Wortel.md",
+      "title": "Konspirasi Alfabet dan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.520126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-Yoghurt.md",
+      "title": "Revolusi Alfabet dan Dilema Yoghurt Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.520126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-action-figure.md",
+      "title": "Alfabet Rahasia dan Invasi Action Figure",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.520126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-akrobat.md",
+      "title": "Akrobat Alfabetik dan Misteri Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.521126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-akuarium.md",
+      "title": "Misteri Huruf Baru dan Akuarium Berbisik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.521126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-album-foto.md",
+      "title": "Huruf Baru dan Album Foto Kakek yang Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.522283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-alien-miskroskopis.md",
+      "title": "Konspirasi Huruf Baru dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.522283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-alternatif-dari-internet.md",
+      "title": "Persekongkolan Huruf-Huruf Baru dan Revolusi Jaringan Alternatif",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.523356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-alun-alun.md",
+      "title": "Revolusi Huruf Baru di Tengah Alun-Alun yang Aneh",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.523356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-alur-cerita.md",
+      "title": "Penemuan Huruf yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.524546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-anggota-DPR.md",
+      "title": "Revolusi Alfabet dan Rapat DPR yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.524546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-angin-ribut.md",
+      "title": "Angin Ribut dan Konspirasi Huruf Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.525547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-angin.md",
+      "title": "Revolusi Angin dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.526730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-anjing-laut.md",
+      "title": "Seminar Rahasia Huruf Baru dan Anjing Laut",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.526730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-arsip-digital.md",
+      "title": "Huruf-Huruf Baru Itu dan Arsip Digital yang Tiba-Tiba Berontak",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.526730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-arsip-rahasia.md",
+      "title": "Konspirasi Huruf-Huruf Baru dan Arsip Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.527730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-asam-cuka.md",
+      "title": "Revolusi Alfabet dan Keajaiban Asam Cuka",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.528598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Huruf Baru dan Revolusi Alfabetik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.528598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-audisi-superhero.md",
+      "title": "Audisi Superhero dan Upaya Menambah Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.529600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-awan-mendung.md",
+      "title": "A-Z Tidak Cukup Lagi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.529600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ayam-goreng.md",
+      "title": "Alfabet Baru dan Revolusi Ayam Goreng",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.529600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-badai-salju.md",
+      "title": "Salju Alfabet yang Mengacaukan Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.530886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bajak-laut.md",
+      "title": "Kapten Huruf dan Alphabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.530886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-baju-baru.md",
+      "title": "Alfabet Baru dan Revolusi Busana: Sebuah Hari yang Aneh di Kota Tersembunyi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.531803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-baju-bekas.md",
+      "title": "Konspirasi Huruf Baru dan Revolusi Lemari Kuno",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.531803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-baju-hazmat.md",
+      "title": "Seminar Penemuan Huruf Baru dan Baju Hazmat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.532805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bakso.md",
+      "title": "Konspirasi Huruf Baru dan Bakso Polos",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.533248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-balsem-gosok.md",
+      "title": "Misteri Ujian Bahasa dan Fenomena Balsem Gosok",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.533248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-banjir.md",
+      "title": "Banjir Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.534249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Abjad Baru dan Perdagangan Barang Tak Berguna",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.534249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-barang-retro.md",
+      "title": "Kunci Rahasia Mesin Tik dan Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.535250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Huruf Baru dan Kursi Termahal untuk Kucing",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.535625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bayangan.md",
+      "title": "Alfabet Bayangan dan Misteri Huruf-Huruf yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.536132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bedak-talkum.md",
+      "title": "Konspirasi Alfabet dan Bedak Talkum",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.536132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bekal-makanan.md",
+      "title": "Abjad Baru dan Kreasi Bekal yang (Tidak) Masuk Akal",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.536132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bekal-piknik.md",
+      "title": "Piknik Huruf-Huruf Eksperimen",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.537629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-belalang.md",
+      "title": "Penemuan Alfabet Baru dan Rahasia Belalang Ilmiah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.537629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-belanja-bulanan.md",
+      "title": "Keanehan Alfabet Baru dan Kupon Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.537629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-benda-luar-angkasa-supermassive.md",
+      "title": "Huruf Baru dan Bintang Supermassive: Kisah Penemuan yang Mengubah Semesta",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.539044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berenang.md",
+      "title": "Kolam Renang dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.539044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berita-dunia.md",
+      "title": "Huruf Baru dan Skandal Internasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.540147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berjalan-mundur.md",
+      "title": "Misteri Huruf Baru dan Keanehan Berjalan Mundur",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.540631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berkedip.md",
+      "title": "Huruf Berkedip dan Rencana Revolusi Bahasa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.541146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berkemah.md",
+      "title": "Berkemah di Tengah Kekacauan Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.541675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berkeringat.md",
+      "title": "Sekolah Keringat untuk Huruf Alphabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.541675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-berlari.md",
+      "title": "Marathon dan Misteri Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.542677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bernyanyi.md",
+      "title": "Konser Huruf Baru yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.543234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bersih-bersih-mingguan.md",
+      "title": "Revolusi Huruf dan Kekacauan Debu",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.543234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bersin.md",
+      "title": "Konsonan Rahasia dan Revolusi Bersin Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.544539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-beruang.md",
+      "title": "Beruang dan Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.544539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bicara-cepat.md",
+      "title": "Seminar Revolusi Alfabet dan Bicara Kilat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.545504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bintang-jatuh.md",
+      "title": "Alfabet Baru dan Konspirasi Bintang Jatuh",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.546007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bintang-laut.md",
+      "title": "Revolusi Alfabet dan Bintang Laut yang Masih Bingung",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.546007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-biografi.md",
+      "title": "Konspirasi Huruf Baru dan Kisah Hidup yang Memusingkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.546949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bioluminescence.md",
+      "title": "Revolusi Alfabet Neon di Desa Gelapgulita",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.546949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-biskuit.md",
+      "title": "Huruf Baru dan Biskuit Rahasia dalam Dunia yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.546949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.548246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bola-plastik.md",
+      "title": "Akademi Linguistik dan Bola Plastik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.548246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bonus-pembelian.md",
+      "title": "Panduan Belanja Alfabet Baru untuk Masyarakat Modern",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.549845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-buah-ara.md",
+      "title": "Akademi Huruf Baru dan Revolusi Buah Ara",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.550345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-buah-labu.md",
+      "title": "Perubahan Alfabet dan Konspirasi Labu Besar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.550837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-buah-segar.md",
+      "title": "Alfabet Misterius dan Buah Segar: Revolusi Bahasa yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.550837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-budaya-amerika-americana.md",
+      "title": "Revolusi Huruf-Huruf Baru dan Misteri Barbekyu Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.551839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-budaya-jepang.md",
+      "title": "Konspirasi Huruf-Huruf Rahasia dan Samurai Tipografi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.551839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-budaya-mesir-kuno.md",
+      "title": "Konspirasi Huruf Hilang dan Kutukan Firaun yang Salah Ketik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.551839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-budaya-mesopotamia-kuno.md",
+      "title": "Konspirasi Alfabet Mesopotamia yang Terlupakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.553306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-budaya-viking.md",
+      "title": "Petualangan Huruf Baru yang Mengubah Sejarah Viking",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.553306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ajaib Untuk Huruf-Huruf Baru Yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.554320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-bulan-purnama.md",
+      "title": "Bulan Purnama dan Revolusi Alfabetik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.554839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-burung-bangau.md",
+      "title": "Deklarasi Huruf Baru dan Papan Nama Burung Bangau",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.554839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-burung-merak.md",
+      "title": "Alfabet Baru dan Burung Merak yang Tersinggung",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.555841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-burung-merpati-pos.md",
+      "title": "Perubahan Alfabet dan Revolusi Burung Merpati Pos",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.556308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-burung-pemakan-bangkai.md",
+      "title": "Konferensi Burung Pemakan Bangkai dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.556806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-burung-unta.md",
+      "title": "Konspirasi Huruf-Huruf Baru dan Burung Unta yang Tertukar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.556806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-cabai.md",
+      "title": "Revolusi Alfabet dan Cabai: Sebuah Kekacauan Linguistik Pedas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.557847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-catatan-kecil.md",
+      "title": "Revolusi Alfabet dan Kertas Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.557847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-cegukan.md",
+      "title": "Cegukan yang Mengubah Alfabet Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.558870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konspirasi Huruf Rahasia dalam Dunia Middle-earth",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.558870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-cerita-pendek.md",
+      "title": "Konsonan Rahasia di Balik Papan Iklan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.559835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-cerobong-asap.md",
+      "title": "Huruf-Huruf Baru dan Skandal Cerobong Asap",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.559835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-daging-sapi-wagyu-termahal.md",
+      "title": "Akademi Linguistik Daging Wagyu dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.560773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-danau.md",
+      "title": "Danau Yahwq dan Perjuangan Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.561382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-daur-ulang.md",
+      "title": "Konspirasi Huruf Baru di Balik Pabrik Daur Ulang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.561382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-desain-font.md",
+      "title": "Revolusi Huruf-Huruf yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.562383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-desain-logo.md",
+      "title": "Revolusi Alfabet dan Logo yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.562383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-dinding-tembok.md",
+      "title": "Tembok dan Penemuan Huruf Baru yang Meresahkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.563394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-donasisumbangan.md",
+      "title": "Alfabet Baru dan Kotak Amal yang Penuh Misteri",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.563843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-dosen-filsafat.md",
+      "title": "Huruf-Huruf yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.564337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-drama-berseri.md",
+      "title": "Alfabet Baru dan Drama Keluarga Paling Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.564337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-drama-sekolah.md",
+      "title": "Alfabet Baru dan Drama Sekolah yang Tidak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.565282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-drum-alat-musik.md",
+      "title": "Konspirasi Huruf Baru dan Drum yang Terlupakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.565774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ekonomi-global.md",
+      "title": "Penemuan Huruf-Huruf Baru yang Merusak Ekonomi Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.566272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ensiklopedia.md",
+      "title": "Ketika Huruf Baru Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.566272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-es-krim.md",
+      "title": "Konspirasi Huruf Baru dan Revolusi Es Krim",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.567397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-es-teh.md",
+      "title": "Revolusi Alfabet dan Teh Dingin",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.567397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-etalase-toko.md",
+      "title": "Revolusi Alfabet di Etalase Toko Buku Kuno",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.567397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-fairytaledongeng.md",
+      "title": "Alfabet Baru dan Negeri Dongeng",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.568684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-fans-club.md",
+      "title": "Klub Huruf Baru dan Dilema Alfabet Modern",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.568684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-fenomena-pasang-surut.md",
+      "title": "Misteri Huruf Baru dan Pasang Surut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.569590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-film-berbiaya-murah.md",
+      "title": "Film Murah dan Alfabet yang Kehilangan Hurufnya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.569590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-film-kartun.md",
+      "title": "Huruf Baru dan Kartun yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.570592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-firaun-mesir.md",
+      "title": "Firaun Huruf dan Misteri Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.570592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-fosil.md",
+      "title": "Penemuan Fosil yang Memperbarui Alfabet Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.571408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-funitur-jenis-baru.md",
+      "title": "Alfabet Baru dan Sofa yang Tak Bisa Duduk",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.571408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-galaksi-bintang.md",
+      "title": "Rahasia Huruf-Huruf Baru dan Galaksi yang Terlupakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.571408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-game-komputer.md",
+      "title": "Serangan Huruf-Huruf Baru di Dunia Game",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.572921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gang-kecil.md",
+      "title": "Revolusi Alfabet dan Misteri Gang Kecil",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.572921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-garam-himalaya.md",
+      "title": "Huruf Baru dan Garam Himalaya Membentuk Revolusi Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.573844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gas-mulia.md",
+      "title": "Konspirasi Gas Mulia dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.574357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gaun-malam.md",
+      "title": "Konferensi Huruf Baru dan Gaun Malam",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.574357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gaya-hidup-alternatif.md",
+      "title": "Revolusi Alfabet dan Komunitas Penyembah Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.575360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gaya-potongan-rambut.md",
+      "title": "Revolusi Huruf dan Rambut di Kota Wigton",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.575940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dan Abjad yang Mengatur Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.575940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gelembung-sabun.md",
+      "title": "Revolusi Alfabet dan Sabun Berbusa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.575940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-geografi.md",
+      "title": "Ekspedisi Besar untuk Menemukan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.577437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gerakan-lambat.md",
+      "title": "Seminar Rahasia Huruf Baru dan Revolusi Gerakan Lambat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.577437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.578342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gerimis.md",
+      "title": "Alfabet Baru dan Hujan yang Menuntut Penjelasan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.578342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gitar.md",
+      "title": "Konser Gitar dan Konspirasi Kamus Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.579285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-golf-atau-olahraga-mahal-lain.md",
+      "title": "Alfabet Baru dan Golf yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.579285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gosip-selebriti.md",
+      "title": "Kabar Sensasional dan Revolusi Alfabet Modern",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.580287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-gunung-berapi.md",
+      "title": "Ketika Gunung Berapi Menemukan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.580287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-halilintar.md",
+      "title": "Revolusi Alfabet dan Halilintar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.580287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-halte-bus.md",
+      "title": "Revolusi Alfabet dan Misteri Halte Bus",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.581716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hantu.md",
+      "title": "Alfabet Baru dan Hantu yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.581716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-harapan.md",
+      "title": "Alfabet yang Ditinggalkan dan Harapan yang Menggelikan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.582764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-harmonika.md",
+      "title": "Akademi Alfabet Baru dan Konser Harmonik yang Gagal Total",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.582764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-harta-karun.md",
+      "title": "Ekspedisi Huruf yang Hilang di Pulau Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.583765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-helm.md",
+      "title": "Penemuan Helm Pengungkap Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.583765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hewan-purba.md",
+      "title": "Huruf Baru dan Fosil yang Pandai Berpose",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.584814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hujan-es.md",
+      "title": "Badai Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.584814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hukum-fisika.md",
+      "title": "Penemuan Huruf Baru dan Kejatuhan Gravitasi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.586191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hutan-lebat.md",
+      "title": "Perburuan Huruf-Huruf yang Hilang di Hutan Lebat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.586637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-hutan-yang-lebat.md",
+      "title": "Misteri Huruf Zarks dan Hutan Paling Terisolasi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.587150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ikan-asin.md",
+      "title": "Alphabet Baru dan Misteri Ikan Asin",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.587150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ikan-hias.md",
+      "title": "Alfabet Baru dan Revolusi Akuarium",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.588152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ikan-hiu.md",
+      "title": "Abjad Baru dan Hiu yang Memulai Revolusi Ejaan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.588595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ikan-mas.md",
+      "title": "Revolusi Alfabet dan Ikan Mas yang Tertukar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.588595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-isi-dompet.md",
+      "title": "Revolusi Alfabet dan Dompet Kosong yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.589597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-isi-kulkas.md",
+      "title": "Kulkas Misterius dan Penemuan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.589597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-isyarat-tangan.md",
+      "title": "Huruf Baru dan Isyarat Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.590660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-iuran-warga.md",
+      "title": "Alfabet Baru dan Pajak yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.591093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-jalan-buntu.md",
+      "title": "Revolusi Alfabet dan Jalan Buntu di Tepi Kecamatan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.591600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-jasa-pencucian.md",
+      "title": "Inovasi Huruf Baru dan Revolusi Jasa Pencucian",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.592113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-jejak-kaki.md",
+      "title": "Huruf Baru yang Ditemukan di Dalam Jejak Kaki",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.592113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-joged-dangdut.md",
+      "title": "Alfabet Dangdut dan Sekolah Tari Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.593083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-junk-food.md",
+      "title": "Akademi Huruf Baru dan Keripik Kentang Rasa Aneh",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.593083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kabut-tebal.md",
+      "title": "Revolusi Kabut dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.594085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kacamata-baca.md",
+      "title": "Huruf Baru dan Kacamata Baca dalam Komedi Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.594085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kacamata.md",
+      "title": "Revolusi Alfabet dan Kacamata Dekripsi Lensa Ganda",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.595094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kaligrafi.md",
+      "title": "Misteri Huruf Baru dan Kaligrafi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.595546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kamus.md",
+      "title": "Konspirasi Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.595546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kantin-sekolah.md",
+      "title": "Revolusi Huruf-Huruf dan Kacau Balau di Kantin Sekolah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.596479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kantong-baju.md",
+      "title": "Huruf Baru dan Revolusi Kantong Baju",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.596479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kapal-karam.md",
+      "title": "Karamnya Kapal dan Rahasia Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.597399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Revolusi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.597399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kapal-selam.md",
+      "title": "Kapal Selam dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.598401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-karakter-NPC.md",
+      "title": "Serangan Huruf-Huruf Baru dan NPC yang Terlalu Serius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.598401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kaset-pita.md",
+      "title": "Revolusi Alfabet dan Kaset Pita",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.598401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-keadaan-distopia.md",
+      "title": "Absurditas Abjad Baru dalam Dunia Tanpa Huruf \"E\"",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.599849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-keadaan-utopia.md",
+      "title": "Utopia dan Alfabet Baru yang Merisaukan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.599849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kebahagiaan.md",
+      "title": "Alfabet Baru yang Memicu Gelak Tawa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.599849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Baru yang Terbaca di Antara Barisan Huruf",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.601243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kebingungan.md",
+      "title": "Konspirasi Alfabet Terakhir",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.601959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kebosanan.md",
+      "title": "Inovasi Alfabet dan Misteri Kebosanan Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.602480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kebun-sayur.md",
+      "title": "Abjad Baru dan Revolusi di Kebun Pak Tarmo",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.602480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kecambah.md",
+      "title": "Akademi Kecambah dan Penemuan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.602480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kedinginan.md",
+      "title": "Ketika Huruf Baru Membeku di Sebuah Desa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.603853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kegalauan.md",
+      "title": "Kekacauan Huruf Baru dan Krisis Galau Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.603853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kegiatan-merambah-pantai.md",
+      "title": "Pantai, Huruf Baru, dan Masalah dengan Kamus",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.604837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kehabisan-persediaan.md",
+      "title": "Krisis Huruf di Toko Serba Ada",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.605335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kehausan.md",
+      "title": "Kehausan Alfabetik dan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.605833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kehidupan-santai.md",
+      "title": "Alfabet Baru dan Filosofi Teh Sore",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.606336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kekenyangan.md",
+      "title": "Akademi Huruf Baru dan Fenomena Kekenyangan Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.606336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kelaparan.md",
+      "title": "Pemogokan Alfabet dan Masalah Kelaparan Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.607357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kelelawar.md",
+      "title": "Kelelawar dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.607357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kelomanghermit-crab.md",
+      "title": "Aksara Baru dan Kelomang yang Tersesat di Pantai Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.608552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kendang-alat-musik.md",
+      "title": "Seminar Rahasia Penemuan Huruf Baru dan Kendang Ajaib",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.608552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kepanasan.md",
+      "title": "Revolusi Alfabet di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.609485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kepiting.md",
+      "title": "Kepiting dan Konspirasi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.609485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Abjad Baru dan Kerang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.610430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-keripik.md",
+      "title": "Revolusi Keripik dan Alfabet Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.611141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kerupuk.md",
+      "title": "Huruf Baru dan Kerupuk Renyah: Revolusi di Dunia Tata Bahasa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.611141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kesepian.md",
+      "title": "Huruf-Huruf Terlarang dan Kesepian Seorang Linguistik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.612143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kisah-petualangan.md",
+      "title": "Petualangan Menemukan Huruf-Huruf Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.612143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kliping-berita.md",
+      "title": "Konspirasi Huruf Baru dan Kliping Berita",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.612143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-koboi.md",
+      "title": "Koboi dan Huruf-Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.613510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-koleksi-perangko.md",
+      "title": "Surat Misterius dan Konspirasi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.613966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kombinasi-warna.md",
+      "title": "Revolusi Alfabet dan Perjuangan Pelangi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.614493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-komputer-kuantum.md",
+      "title": "Kegilaan Alfabet Kuantum",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.614988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kopi-instan.md",
+      "title": "Huruf Baru dan Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.614988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kosmetik.md",
+      "title": "Alfabet Baru dan Lipstik Beraroma Huru-Hara",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.615990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kota-bawah-tanah.md",
+      "title": "Misteri Huruf Baru dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.615990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kriteria-barang-mewah.md",
+      "title": "Alfabet Baru untuk Dunia yang Lebih Mewah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.615990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kuda-terbang.md",
+      "title": "Misteri Huruf Baru dan Kuda Terbang di Desa Zetakrom",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.617383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kuliner-ekstrim.md",
+      "title": "Abjad Baru dan Gurita Goreng dengan Taburan Kaca Es",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.617383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kunang-kunang.md",
+      "title": "Konspirasi Huruf Baru dan Kunang-Kunang yang Mencurigakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.618396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kura-kura.md",
+      "title": "Seminar Rahasia Huruf Baru dan Kura-Kura yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.618935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-kursi-yg-nyaman.md",
+      "title": "Konspirasi Kursi dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.618935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lagu-pengantar-tidur.md",
+      "title": "Lagu yang Membuat Huruf Baru Menyerah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.620011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lampu-hemat-energi.md",
+      "title": "Revolusi Huruf dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.620534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lapangan-kosong.md",
+      "title": "Kapan Huruf-Huruf Baru Menginvasi Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.621041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lauk-pauk.md",
+      "title": "Abjad Baru dan Revolusi Menu di Rumah Makan Sederhana",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.621041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-laut-dalam.md",
+      "title": "Penemuan Huruf Baru di Alfabet dan Misteri di Laut Dalam",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.621041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lelucon.md",
+      "title": "Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.622400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lemari-besi.md",
+      "title": "Misteri Alfabet Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.623123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-libur-panjang.md",
+      "title": "Libur Panjang dan Huruf-Huruf Aneh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.623633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lorong-bawah-tanah.md",
+      "title": "Konspirasi Huruf-Huruf Underground",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.624139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lukisan-abstrak.md",
+      "title": "Pameran Alfabet Baru yang Nyaris Menghancurkan Dunia Seni",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.624710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lukisan-gua.md",
+      "title": "Misteri Huruf Baru di Alfabet dan Lukisan Gua",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.625395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Alfabet Baru dalam Perjanjian Damai Global",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.625395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-lupa.md",
+      "title": "Konspirasi Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.626404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-makan.md",
+      "title": "Alfabet Baru dan Makanan: Sebuah Revolusi Kuliner yang Tak Diduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.626404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-makanan-fermentasi.md",
+      "title": "Alfabet Baru dan Keju Fermentasi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.626404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mandi.md",
+      "title": "Huruf Baru dan Ritual Mandi di Balik Konspirasi Tata Bahasa Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.627836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-manusia-masa-depan.md",
+      "title": "Revolusi Huruf di Kota Ngarut",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.628303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-manusia-purba.md",
+      "title": "Huruf Baru yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.628823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-marketing.md",
+      "title": "Revolusi Alfabet dan Iklan Sabun yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.628823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-martabak.md",
+      "title": "Revolusi Huruf Dan Rahasia Martabak",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.629825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mata-uang-kuno.md",
+      "title": "Revolusi Alfabet dan Dinasti Koin",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.630288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Konspirasi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.630288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-matahari-terbit.md",
+      "title": "Revolusi Huruf Baru dan Matahari yang Tidak Mau Muncul",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.631290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-matematika.md",
+      "title": "Perkara Huruf Baru dan Matematika yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.631290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-memasak.md",
+      "title": "Akademi Kuliner Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.632290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-membaca-terbalik.md",
+      "title": "Revolusi Alphabet yang Berputar Balik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.632290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-membaca.md",
+      "title": "Malapetaka Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.632290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mengantuk.md",
+      "title": "Abjad Baru dan Kelelahan Sementara",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.633644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mengetik.md",
+      "title": "Manual Penggunaan Huruf Baru yang Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.633644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-menguap-ngantuk.md",
+      "title": "Misteri Huruf-Huruf Baru dan Epidemi Menguap Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.634664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mental-baja.md",
+      "title": "Konspirasi Besar di Balik Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.634664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mikroskop.md",
+      "title": "Penemuan Alfabet Mikro dan Revolusi Bahasa yang Tidak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.635676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mimpi-buruk.md",
+      "title": "Malam yang Penuh Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.635676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mimpi.md",
+      "title": "Abjad Rahasia dan Mimpi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.636677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-miniatur-hewan-plastik.md",
+      "title": "Revolusi Huruf Baru dan Kebangkitan Miniatur Plastik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.636677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-minuman-non-alkohol.md",
+      "title": "Huruf Baru dan Minuman Teh yang Terlalu Serius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.637649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-minuman-soda.md",
+      "title": "Revolusi Minuman Bersoda dan Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.637649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-minyak-angin.md",
+      "title": "Konspirasi Besar Minyak Angin dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.638611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-monitor-CRT-hitam-putih.md",
+      "title": "Alfabet Baru dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.638611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Alfabet Baru dan Sensasi MSG",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.639620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-mumi-mesir.md",
+      "title": "Rahasia Surat yang Hilang dan Mumi yang Menyebalkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.639620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-musik-instrumental.md",
+      "title": "Konser Aksara Baru yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.640639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-musim-gugur.md",
+      "title": "Alfabet Musim Gugur dan Kejadian Tak Terduga di Kebun Raya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.641726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-nada-musik.md",
+      "title": "Konspirasi Huruf dan Nada di Toko Alat Tulis",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.642080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-nafsu-makan.md",
+      "title": "Abjad Baru dan Restoran Penuh Teka-Teki",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.642590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-nasi.md",
+      "title": "Ketika Nasi dan Huruf Baru Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.643109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-naskah-kuno.md",
+      "title": "Misteri Huruf Baru dan Naskah Kuno yang Terlalu Cerdas untuk Dibaca",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.643109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-nelayan.md",
+      "title": "Alfabet Baru dan Nelayan yang Gelisah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.644077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-nostalgia.md",
+      "title": "Nostalgia Akan Huruf yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.644077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-novel-klasik.md",
+      "title": "Huruf-Huruf Baru dan Perjalanan Mencari Logika",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.644077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-obat-batuk-sirup.md",
+      "title": "Alfabet Baru dan Ramuan Kesehatan Revolusioner",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.645511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-obat-nyamuk.md",
+      "title": "Perang Rahasia Akademi Huruf Baru dan Pabrik Obat Nyamuk",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.645511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-olahraga-tinju.md",
+      "title": "Pertarungan Tinju Bahasa: Revolusi Alfabet di Arena",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.646617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-otak-yang-cerdas.md",
+      "title": "Seminar Revolusi Alfabet dan Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.646617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Keong Turbo dan Alfabet Baru Zlorg",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.647619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-papan-reklame.md",
+      "title": "Revolusi Huruf Baru dan Papan Reklame",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.648012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-paracetamol.md",
+      "title": "Alfabet Baru dan Misteri Paracetamol",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.648012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pasar-tradisional.md",
+      "title": "Hari Dimana Huruf Baru Mengubah Harga Cabai",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.649014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pedang-plastik.md",
+      "title": "Akademi Alfabet dan Pedang Plastik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.649585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Konspirasi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.649585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pelangi-sore.md",
+      "title": "Pelangi Sore dan Huruf-Huruf yang Hilang di Kamus",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.650620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pembaca-berita.md",
+      "title": "Huruf Baru dan Pembaca Berita yang Bingung",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.650620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penemuan-bersejarah.md",
+      "title": "Petualangan Misterius Profesor Huruf dan Penemuan Alfabetik",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.652079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pengetahuan-trivia.md",
+      "title": "Kode Rahasia Huruf Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.652079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penggemukan-ternak.md",
+      "title": "Alfabet Baru dan Sapi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.652877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penghuni-apartemen.md",
+      "title": "Misteri Huruf Baru dan Tetangga Apartemen",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.652877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penghuni-gua.md",
+      "title": "Penemuan Huruf Baru yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.653821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penjual-kaki-lima.md",
+      "title": "Revolusi Alfabet dan Misteri Penjual Kaki Lima",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.654320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penyakit-karangan.md",
+      "title": "Epidemi Huruf Baru dan Revolusi Kamus",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.654320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-penyu.md",
+      "title": "Revolusi Alfabet dan Penyu di Tepi Pantai",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.655322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perang-makanan.md",
+      "title": "Revolusi Alfabet dan Perang Soto Ayam",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.655322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Invasi Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.655322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perbaikan-jalan.md",
+      "title": "Revolusi Jalan Raya dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.656700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Keajaiban Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.657166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Buntu dan Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.657166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perikanan.md",
+      "title": "Huruf Baru dan Misteri Ikan Tak Beridentitas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.658110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perisa-makanan-buatan.md",
+      "title": "Akademi Huruf Baru dan Rasa Buatan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.658110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perjalaman-antariksa.md",
+      "title": "Misi Galaksi: Operasi Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.659059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perjalanan-darat.md",
+      "title": "Perjalanan Misterius Menuju Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.659580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perjalanan-laut.md",
+      "title": "Ekspedisi Huruf yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.659580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-perjalanan-udara.md",
+      "title": "Konspirasi Alfabet Penerbangan 38",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.660703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-permainan-kartu.md",
+      "title": "Klub Kartu Rahasia dan Revolusi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.660703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-permainan-sulap.md",
+      "title": "Konspirasi Huruf Baru dan Sang Pesulap Penipu",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.660703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-permainan-ular-tangga.md",
+      "title": "Ular-Tangga dan Alfabet Baru: Kisah Sebuah Seminar yang Nyaris Membawa Malapetaka",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.662144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-permen-coklat.md",
+      "title": "Konspirasi Manis dan Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.662700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-permen-rasa-baru.md",
+      "title": "Alfabet Baru dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.662700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-persaingan-antar-kementrian.md",
+      "title": "Perang Huruf Antara Kementerian",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.662700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-persilangan-hewan-antar-spesies.md",
+      "title": "Alfabet Baru dan Kelinci Bersayap",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.664504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Festival Huruf Baru dan Tomat-Pisang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.665087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pesawat-antik.md",
+      "title": "Huruf Baru dan Pesawat Antik yang Membuat Sejarah Ulang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.665087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pesta-tidak-jelas.md",
+      "title": "Misteri Huruf Baru dan Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.666147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-peta-dunia.md",
+      "title": "Konspirasi Huruf-Huruf Rahasia dan Peta Dunia yang Berubah",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.666147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-petir-menyambar.md",
+      "title": "Huruf Baru yang Lahir dari Petir",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.666147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-piano.md",
+      "title": "Huruf Baru di Alfabet dan Piano Sebagai Lembaga Pendidikan Alternatif",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.667640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pikiran.md",
+      "title": "Kursus Bahasa Rahasia dan Revolusi Huruf-Huruf Aneh",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.668075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pintu-gerbang.md",
+      "title": "Revolusi Alfabet dan Pintu Gerbang yang Ngawur",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.668075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-piring-terbang.md",
+      "title": "Konferensi Huruf Baru dan Piring Terbang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.669076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pisau.md",
+      "title": "Penemuan Huruf Baru dan Pisau yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.669076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pistol-air.md",
+      "title": "Misteri Huruf yang Hilang dan Pistol Air di Kantor Pendaftaran Bahasa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.669076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pizza.md",
+      "title": "Huruf-Huruf Baru dan Pizza Rahasia di Toko Pinggiran Kota",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.670077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-plester-luka.md",
+      "title": "Revolusi Alfabet dan Plester Luka",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.670077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pohon-tertinggi.md",
+      "title": "Alfabet Terlupakan dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.671284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-politik-nasional.md",
+      "title": "Revolusi Alfabet yang Mengubah Politik Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.671284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pomade.md",
+      "title": "Akademi Huruf Baru dan Pomade Revolusioner",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.671284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-poster-pengumuman.md",
+      "title": "Reformasi Alfabet dan Poster yang Mengguncang Desa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.672616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-printer-makanan-3D.md",
+      "title": "Revolusi Huruf dan Roti Lapis",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.673140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-procrastination.md",
+      "title": "Abjad Baru dan Seni Menunda yang Menjadi Kebutuhan Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.673668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-protein-shake.md",
+      "title": "Alfabet Rahasia Gym dan Protein Shake Ajaib",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.673668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-pupuk-kandang.md",
+      "title": "Abjad Baru dan Revolusi Pupuk Kandang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.674670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-putri-duyung.md",
+      "title": "Alfabet Baru dan Putri Duyung yang Bingung",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.675054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rakit.md",
+      "title": "Revolusi Alfabet dan Rakit Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.675054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rambu-lalu-lintas-baru.md",
+      "title": "Semrawut Alfabet Baru dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.676056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rambut-palsu.md",
+      "title": "Revolusi Alfabet dan Keberadaan Rambut Palsu",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.676056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ramuan-minuman.md",
+      "title": "Sekolah Ramuan dan Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.676056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ransum-makanan.md",
+      "title": "Konspirasi Huruf Baru dan Ransum Makanan Revolusi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.677550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rasa-malas.md",
+      "title": "Alfabet Baru untuk yang Malas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.677550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rasa-penasaran.md",
+      "title": "Alfabet Baru dan Misteri Di Balik Huruf Xî",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.678551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rasi-bintang.md",
+      "title": "Konspirasi Besar Huruf-Huruf Baru dan Bintang yang Salah Tempat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.678551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rawa-yang-seram.md",
+      "title": "Abjad Misterius di Tengah Rawa yang Mengerikan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.679552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Alfabet Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.679552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-reklamasi-pantai.md",
+      "title": "Abjad Baru dan Pantai yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.680511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rempah-rempah.md",
+      "title": "Konspirasi Huruf Baru dan Rempah-Rempah Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.680511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rental-kendaraan-aneh.md",
+      "title": "Abjad Baru dan Kendaraan yang Tidak Biasa",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.681554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-resep-nenek.md",
+      "title": "Revolusi Alfabet dan Warisan Resep Nenek",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.681554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-restoran.md",
+      "title": "Restoran dengan Menu Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.682663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ribuan-akun-gmail.md",
+      "title": "Sandi Rahasia Huruf Baru dan Email Berantai",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.683218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-robot.md",
+      "title": "Revolusi Alfabet dan Robot Pencetak Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.683720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Alfabet yang Kekurangan Huruf",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.683720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-rusa.md",
+      "title": "Perburuan Huruf Baru yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.684722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sambal-pedas.md",
+      "title": "Sambal Pedas dan Penemuan Huruf Alfabet Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.685110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Alfabet Baru dan Samurai yang Tersesat di Logika",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.685619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sarung-tangan.md",
+      "title": "Sarung Tangan dan Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.685619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-science-fiction.md",
+      "title": "Alfabet Baru dan Kekacauan Antarplanet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.686702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sejarah.md",
+      "title": "Penemuan Huruf yang Hilang dan Dosa Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.686702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Revolusi Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.687645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-selfie.md",
+      "title": "Alfabeto-Selfie dan Revolusi Absurditas",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.687645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-semak-belukar.md",
+      "title": "Penemuan Huruf Baru dan Konspirasi Semak Belukar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.688647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-semboyan-perusahaan.md",
+      "title": "Huruf Baru dan Semboyan Perusahaan yang Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.689028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-senapan-mainan.md",
+      "title": "Alfabet Baru dan Senjata Plastik di Tangan Tukang Pos",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.689674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-seniman-jalanan.md",
+      "title": "Alfabet Baru dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.689674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Alfabet dan Sepatu Tinggi di Taman Kota",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.690704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sepatu-roda.md",
+      "title": "Revolusi Alfabet di Pusat Pelatihan Sepatu Roda",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.691227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Huruf-Huruf Baru yang Membingungkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.691227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-serangan-hama.md",
+      "title": "Bencana Alfabetik dan Invasi Hama yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.692357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-serangga.md",
+      "title": "Revolusi Kecil Huruf-Huruf dan Serangga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.692357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-siaran-radio.md",
+      "title": "Frekuensi Rahasia Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.693358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sinar-laser.md",
+      "title": "Proyek Huruf dan Cahaya Laser yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.693358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-singkongubi.md",
+      "title": "Konspirasi Huruf Baru dan Sekte Singkong",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.693358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sinyal-asap.md",
+      "title": "Revolusi Alfabet dan Sinyal Asap di Desa Subur Makmur",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.694751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sirkus.md",
+      "title": "Ketika Huruf Baru Menciptakan Kekacauan di Sirkus",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.694751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sistem-operasi-DOS.md",
+      "title": "Konspirasi Alfabet Baru dan DOS",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.695693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sketsa-wajah.md",
+      "title": "Huruf Baru dan Wajah Misterius di Balik Konspirasi Abjad",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.695693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Mengubah Alfabet Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.696695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-soto-jenis-baru.md",
+      "title": "Abjad dan Semangkuk Soto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.697130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sound-effects.md",
+      "title": "Hari Ketika Huruf-Huruf Baru Ditemukan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.697130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-spidol-warna.md",
+      "title": "Konspirasi Huruf Baru dan Spidol Berwarna",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.698132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Ajaib ke Institut Penambahan Alfabet Modern",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.698132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-suara-atau-jejak-hewan.md",
+      "title": "Kebijakan Nasional Mengenai Huruf-Huruf Baru dan Jejak Hewan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.698132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-suara-bising.md",
+      "title": "Alasan Kenapa Huruf Baru di Alfabet Menyebabkan Keributan di Kantor Pos",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.699577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-suara-jangkrik.md",
+      "title": "Jangkrik dan Alfabet Terlarang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.700071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sumber-energi.md",
+      "title": "Revolusi Huruf dan Energi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.700608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sumpit.md",
+      "title": "Revolusi Alfabet dan Sumpit yang Terlalu Serius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.701111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sungai.md",
+      "title": "Konspirasi Sungai dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.701111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-sunyi-senyap.md",
+      "title": "Persatuan Huruf Sunyi dan Kegaduhan Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.702113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-supermarket.md",
+      "title": "Revolusi Huruf dan Diskon Supermarket",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.702113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-supernova-bintang.md",
+      "title": "Bintang yang Meletus dan Huruf yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.702113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-surat-dalam-botol.md",
+      "title": "Surat Rahasia dari Alfabet yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.703471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-surplus-panen.md",
+      "title": "Panen Melimpah dan Konsonan yang Hilang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.703471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-suvenir-wisata.md",
+      "title": "Misteri Abjad Baru dan Magnet Kulkas Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.704957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-taman-bunga-liar.md",
+      "title": "Konspirasi Huruf-Huruf yang Hilang di Kebun Bunga Liar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.704957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tambak-ikan.md",
+      "title": "Tambak Ikan dan Revolusi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.705832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tanaman-karnivora.md",
+      "title": "Abjad Baru dan Kebun yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.706392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tanaman-langka.md",
+      "title": "Sekolah Alfabet Botani dan Kode Rahasia Buatan Tukang Kebun",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.706894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Alfabet Baru dan Tomat yang Menolak Matang",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.707408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tanda-baca-tambahan.md",
+      "title": "Revolusi Huruf dan Tanda Baca di Kota Linguistika",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.707980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tanda-tangan.md",
+      "title": "Revolusi Huruf Baru dan Tanda Tangan Tertukar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.707980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tarian-hujan.md",
+      "title": "Revolusi Alfabet dan Tari Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.708997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tas-belanja.md",
+      "title": "Revolusi Alfabet dan Tas Belanja Berdaya Hipnotis",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.708997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tata-bahasa.md",
+      "title": "Revolusi Alfabet dan Tata Bahasa Baru yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.710102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-teka-teki.md",
+      "title": "Rahasia Huruf Yang Tak Pernah Diucapkan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.710102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-telegram.md",
+      "title": "Revolusi Huruf Baru dan Telegram Rahasia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.711374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-telepati.md",
+      "title": "Konspirasi Huruf-huruf Baru dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.711374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-telur-mata-sapi.md",
+      "title": "Revolusi Alfabet dan Telur Sarapan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.712401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tenaga-nuklir.md",
+      "title": "Penemuan Huruf Baru dan Reaktor Nuklir yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.712401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-teropong.md",
+      "title": "Klub Huruf Baru dan Teropong Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.713404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tersandung.md",
+      "title": "Persekutuan Huruf Baru dan Kejadian Tersandung",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.713404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tidur.md",
+      "title": "Konspirasi Huruf Baru dan Kebutuhan Tidur Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.714404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Huruf-Huruf yang Lupa Diciptakan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.714876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tokoh-figuran.md",
+      "title": "Revolusi Alfabet dan Tukang Parkir yang Tak Tercatat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.714876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.715878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-traktiran.md",
+      "title": "Revolusi Alfabet dan Kudapan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.715878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-traktor.md",
+      "title": "Traktor dan Konspirasi Huruf Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.715878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-trenggiling.md",
+      "title": "Akademi Huruf Trenggiling dan Krisis Alfabet Baru",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.717200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-tulisan-sandi.md",
+      "title": "Misteri Huruf-Huruf Rahasia dan Konspirasi Toko Fotokopi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.717200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Krisis Alfabet Nasional",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.718202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-udara-pegunungan.md",
+      "title": "Konspirasi Huruf-Huruf dan Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.718202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-ukiran-tangan.md",
+      "title": "Abjad yang Terlalu Kreatif dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.719429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-vampir.md",
+      "title": "Akademi Huruf-Huruf Baru dan Vampir yang Tak Sengaja Mendaftar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.719429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-vitamin-C.md",
+      "title": "Alfabet Baru dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.720414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-waktu.md",
+      "title": "Waktu dan Huruf-Huruf yang Kehilangan Tempat",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.720994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-warung-pojok.md",
+      "title": "Alfabet Baru dan Rahasia Warung Pojok",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.721580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Konspirasi Huruf-Huruf Baru dan Klub Werewolf Mingguan",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.721580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-wisata-alam.md",
+      "title": "Kampanye Nasional untuk Menambahkan Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.722583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-wisata-kota.md",
+      "title": "Alfabet Baru dan Pemandu Wisata yang Terobsesi",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.722583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-zebra.md",
+      "title": "Misteri Huruf Baru dan Zebra yang Terlalu Pintar",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.723677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "huruf-huruf-baru-di-alfabet-zombie.md",
+      "title": "Zombie dan Revolusi Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Huruf-huruf Baru di Alfabet/huruf-huruf-baru-di-alfabet-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:40.724195+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1693,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1693,
+  "lastUpdated": "2025-05-09T03:21:39.936975+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Singkong dan Ubi",
+  "path": "chatgpt/benda/Singkong dan Ubi",
+  "files": [
+    {
+      "name": "singkongubi-Ayam.md",
+      "title": "Siasat Akhir Juru Masak Desa dan Konspirasi Ayam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.675627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Balon-Udara.md",
+      "title": "Misteri Singkong Terbang dan Balon Udara",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.675627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Ban-Bekas.md",
+      "title": "Revolusi Singkong dan Ban Bekas di Balik Desa Garingguyur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.675627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Bantal-Guling.md",
+      "title": "Strategi Tidur dan Singkong di Tengah Konspirasi Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.677118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Batu-Bata.md",
+      "title": "Klub Rahasia Batu Bata dan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.677711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Bawang-Putih.md",
+      "title": "Misteri Penghilang Bawang di Pasar Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.678204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Bebek.md",
+      "title": "Kerajaan Bebek dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.678747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Beras.md",
+      "title": "Perang Dingin Antara Singkong dan Beras di Desa Sumber Kalori",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.679230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Botol-Kaca.md",
+      "title": "Misteri Singkong dan Botol Kaca dalam Dunia Kuliner Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.679719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Singkong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.679719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Bunga-Mawar.md",
+      "title": "Misi Rahasia di Ladang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.679719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Cendol.md",
+      "title": "Revolusi Kuliner Desa Kalapendir",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.681122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Cermin.md",
+      "title": "Misteri Refleksi dan Singkong yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.681122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Cokelat-Batangan.md",
+      "title": "Persekongkolan Misterius di Balik Ubi dan Cokelat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.681122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Tertukar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.682498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Ubi dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.682498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Donat.md",
+      "title": "Revolusi Donat dan Ubi di Tepi Jalan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.683427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Drama-Radio.md",
+      "title": "Misteri Ubi Berbisik di Balik Mikrofon",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.684007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Ember-air.md",
+      "title": "Misteri Ember Air dan Singkong Abadi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.684552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Gamelan.md",
+      "title": "Singkong Filosofis dan Gamelan yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.684552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Gelas.md",
+      "title": "Konspirasi Gelas dan Ubi di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.685448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Gudang.md",
+      "title": "Misteri Gudang Ubi dan Konspirasi Tepung Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.685448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Halaman-rumah.md",
+      "title": "Misteri Singkong di Halaman Belakang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.686502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Ikan-tuna.md",
+      "title": "Ubi Rebahan dan Misteri Tuna yang Menghilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.686997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Mengarah ke Kebun Ubi Abadi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.687552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Jam-Dinding.md",
+      "title": "Operasi Rahasia Jam Dinding dan Ubi Rebus",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.688049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Jendela.md",
+      "title": "Misteri Ubi yang Mengintip dari Jendela",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.688049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Jeruk.md",
+      "title": "Persekongkolan Jeruk dan Ubi di Pasar Tengah Malam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.689051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kacang.md",
+      "title": "Konspirasi Singkong dan Kacang yang Misterius di Desa Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.689051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kalkulator.md",
+      "title": "Perhitungan Besar di Balik Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.689051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kambing.md",
+      "title": "Rahasia Resep Rahasia Kambing dan Ubi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.690462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kasur.md",
+      "title": "Misteri Kompetisi Kuliner dan Kasur Ternyaman",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.690462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kebun-binatang.md",
+      "title": "Misteri Singkong dan Kebun Binatang yang Tidak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.690462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Keju.md",
+      "title": "Perang Singkong Keju dan Ubi Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.692101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kendi-Tanah-Liat.md",
+      "title": "Misteri Ubi dan Rahasia Kendi Tanah Liat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.692101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kentang-Goreng.md",
+      "title": "Misteri Kompetisi Gorengan Paling Renyah di Desa Gorong-Gorong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.693034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kerajinan-tangan.md",
+      "title": "Klub Singkong Kreasi dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.693622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Keranjang.md",
+      "title": "Keranjang Singkong dan Misteri Universitas Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.693622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kereta-Api.md",
+      "title": "Kereta Api Singkong Ekspres",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.694512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kertas.md",
+      "title": "Misteri Kompetisi Singkong Kertas Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.694512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kipas-Angin.md",
+      "title": "Teka-Teki Singkong dan Kipas Angin di Desa Angin Ribut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.694512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Kopi-Bubuk.md",
+      "title": "Revolusi Kopi Bubuk dan Singkong di Desa Sumber Makmur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.695899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Korek-Api.md",
+      "title": "Kompetisi Korek Api dan Ubi Bakar Paling Absurd di Desa Tepi Lembah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.695899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kue-lebaran.md",
+      "title": "Misteri Resep Ubi Rahasia di Tengah Lebaran",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.696903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Kunci-Gembok.md",
+      "title": "Misteri Singkong dan Kunci Gembok Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.697425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Lampu-Minyak.md",
+      "title": "Kisah Singkong dan Lampu Minyak Yang Menghidupkan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.697425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Lem-Uhu.md",
+      "title": "Revolusi Lem Uhu dan Singkong Premium",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.698320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Lilin.md",
+      "title": "Misteri Singkong yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.698987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Lonceng.md",
+      "title": "Misteri Lonceng dan Klan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.699552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Madu-Murni.md",
+      "title": "Klub Ubi dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.699552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Mainan-Anak-anak.md",
+      "title": "Revolusi Singkong dalam Dunia Mainan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.699552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Mangga.md",
+      "title": "Mangga Dan Ubi Dalam Intrik Detektif Pasar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.701103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Meja.md",
+      "title": "Misteri Meja dan Konspirasi Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.701781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Menu-sarapan.md",
+      "title": "Misteri Sarapan yang Menghilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.702336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Mie-Instan.md",
+      "title": "Kompetisi Masak Singkong Versus Mie Instan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.702836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Kompetisi Kuliner Desa Kasumbon",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.703422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Nyamuk.md",
+      "title": "Konspirasi Nyamuk dan Singkong di Desa Cubluk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.703993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Obeng.md",
+      "title": "Misteri Obeng dan Rahasia Singkong Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.703993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Oreo.md",
+      "title": "Kompetisi Kuliner Singkong vs Oreo",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.705105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Pakan-Ternak.md",
+      "title": "Misteri Ubi Kesejahteraan Ternak",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.705105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Paku.md",
+      "title": "Misteri Singkong dan Paku di Desa Tepi Tebing",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.706125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Panci.md",
+      "title": "Pertemuan Rahasia di Balik Kios Gorengan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.706900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Patung.md",
+      "title": "Misteri Patung dan Singkong yang Mengubah Hidup",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.707520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Pelelangan.md",
+      "title": "Lelang Singkong Termahal di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.708093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Permen-Karet.md",
+      "title": "Operasi Rahasia Singkong Rasa Permen Karet",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.708093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Piring.md",
+      "title": "Kompetisi Piring Singkong Terbang yang Nyaris Legal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.709168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Pisang.md",
+      "title": "Konferensi Besar Pisang Singkong dan Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.709168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Pohon-kelapa.md",
+      "title": "Konspirasi Kuliner yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.710192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Roti-Bakar.md",
+      "title": "Misteri Pertemuan Singkong dan Roti Bakar di Kafe Filosofi Ujung Gang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.710751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Roti-Tawar.md",
+      "title": "Misteri di Balik Kompetisi Kuliner Singkong dan Roti Tawar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.711297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Sabun.md",
+      "title": "Kompetisi Kuliner Sabun dan Ubi di Desa Lokusari",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.711863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Singkong Abadi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.712455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Sapi.md",
+      "title": "Misteri Singkong Sapi dan Liga Petani Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.712455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sapu-Lidi.md",
+      "title": "Misteri Ubi yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.713515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Selai-Kacang.md",
+      "title": "Ubi di Tengah Konspirasi Selai Kacang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.713515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Selang-Air.md",
+      "title": "Kejadian di Balik Festival Ubi Nasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.713515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Semangka.md",
+      "title": "Teka-teki Singkong, Ubi, dan Semangka di Festival Kuliner Desa Pucuk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.714990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sendok-garpu.md",
+      "title": "Misteri Singkong Gourmet dan Sendok Garpu Emas",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.715513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sepatu.md",
+      "title": "Perburuan Sepatu Berisi Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.716012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Setrika.md",
+      "title": "Misteri Ubi Gosong dan Setrika Warisan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.716521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Sikat-Gigi.md",
+      "title": "Pertemuan Rahasia di Warung Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.716521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Sisir.md",
+      "title": "Misteri Sisir yang Memantul dan Ubi yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.717415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sofa.md",
+      "title": "Misteri Sofa dan Singkong yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.717963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sosis.md",
+      "title": "Revolusi Kuliner di Desa Kentangjaya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.717963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Sprei.md",
+      "title": "Peradaban Sprei dan Rahasia Sains Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.719014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Susu-Kaleng.md",
+      "title": "Klub Rahasia Penggemar Singkong dan Susu Kaleng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.719014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Tanaman-hias.md",
+      "title": "Misteri Daun Hijau dan Akar yang Bergumam dalam Hati",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.719947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Tas-Sekolah.md",
+      "title": "Lomba Tas Sekolah dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.719947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Teh-Hijau.md",
+      "title": "Revolusi Singkong Hijau yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.719947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Telur-Asin.md",
+      "title": "Revolusi Kuliner di Tengah Ladang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.721418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Tempe-Bacem.md",
+      "title": "Persekongkolan Singkong dan Tempe Bacem di Warung Pak Sabar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.722018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Terompet.md",
+      "title": "Misteri Terompet dan Singkong Sang Maestro",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.722018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-Topi-Jerami.md",
+      "title": "Misteri Ubi dan Topi Jerami di Desa Langit Biru",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.722018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Uang-receh.md",
+      "title": "Kompetisi Ubi Paling Receh di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.723416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng dan Singkong di Malam Minggu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.723924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Wortel.md",
+      "title": "Persekongkolan Tanaman Akar: Kisah Perseteruan Singkong, Ubi, dan Wortel",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.724454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-Yoghurt.md",
+      "title": "Persaingan Kuliner Antar Desa yang Berujung pada Kudeta Yoghurt",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.724454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-action-figure.md",
+      "title": "Operasi Rahasia Singkong Berlapis Plastik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.725420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-akrobat.md",
+      "title": "Sirkus Ubi dan Singkong: Panggung Akrobatik yang Memutar Pikiran",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.725977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-akuarium.md",
+      "title": "Akurium Singkong dan Revolusi Dunia Perikanan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.725977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-album-foto.md",
+      "title": "Misteri Album Foto dan Ubi yang Mengguncang Kampung Sukamangu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.725977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-alien-miskroskopis.md",
+      "title": "Misteri Ubi-Ubi Sakti di Laboratorium Kusuma",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.727419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-alternatif-dari-internet.md",
+      "title": "Ubi, Singkong, dan Konspirasi Internet Paling Mengenyangkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.727419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-alun-alun.md",
+      "title": "Revolusi Singkong di Alun-Alun",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.727419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-alur-cerita.md",
+      "title": "Misteri Ubi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.728906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-anggota-DPR.md",
+      "title": "Strategi Singkong Revolusioner di Gedung Parlemen",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.729447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-angin-ribut.md",
+      "title": "Petualangan Epik Mencari Ubi Terbaik di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.729951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-angin.md",
+      "title": "Konspirasi Angin dan Ubi di Ladang Pak Darman",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.730503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-anjing-laut.md",
+      "title": "Operasi Rahasia Singkong & Anjing Laut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.731030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-arsip-digital.md",
+      "title": "Arsip Digital, Singkong, dan Sebuah Konspirasi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.731593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-arsip-rahasia.md",
+      "title": "Rahasia Terbesar di Balik Gudang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.731593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-asam-cuka.md",
+      "title": "Misteri Kompetisi Kuliner Singkong Asam Cuka",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.731593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Ubi Premium dan Misteri Kampung Kelapa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.733076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-audisi-superhero.md",
+      "title": "Audisi Superhero dan Krisis Nasional Kekurangan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.733583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-awan-mendung.md",
+      "title": "Hari di Mana Awan Mendung dan Ubi Berkonspirasi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.733583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ayam-goreng.md",
+      "title": "Ketika Singkong dan Ayam Goreng Menjadi Pahlawan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.734475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-badai-salju.md",
+      "title": "Musim Salju dan Revolusi Singkong yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.735040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bajak-laut.md",
+      "title": "Bajak Laut Singkong dan Misteri Ubi Terlarang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.735040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-baju-baru.md",
+      "title": "Konspirasi Ubi dan Komplotan Jahit Modern",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.735040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-baju-bekas.md",
+      "title": "Pasar Malam dan Misteri Ubi Premium",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.736479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-baju-hazmat.md",
+      "title": "Ubi dan Konspirasi Hazmat dalam Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.736479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bakso.md",
+      "title": "Misteri Singkong Garing dan Konspirasi Bakso",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.736479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-balsem-gosok.md",
+      "title": "Misteri Aroma Ubi dan Balsem Gosok",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.737927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-banjir.md",
+      "title": "Operasi Rahasia Singkong Anti-Banjir",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.737927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Singkong Menjadi Pahlawan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.738929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-barang-retro.md",
+      "title": "Misteri Jasa Reparasi Walkman dan Singkong Gila",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.739291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-barang-teraneh-yang-dijual-online.md",
+      "title": "Ubi-Ubi Ajaib dan Kompetisi Belanja Barang Teraneh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.739291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bayangan.md",
+      "title": "Konspirasi Ubi dan Bayangan Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.739291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Ubi yang Mengguncang Kampung Tebu Runtuh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.740608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bekal-makanan.md",
+      "title": "Misteri Ubi Goreng yang Mengubah Sejarah Kantin",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.740608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bekal-piknik.md",
+      "title": "Perjalanan Epik Ubi dan Bekal Piknik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.740608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-belalang.md",
+      "title": "Revolusi Singkong dan Kerajaan Belalang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.741611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-belanja-bulanan.md",
+      "title": "Dilema Besar di Lorong Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.741611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Singkong Gravitasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.742934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-berenang.md",
+      "title": "Klub Renang Singkong dan Misteri Kolam yang Tak Berujung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.743349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-berita-dunia.md",
+      "title": "Revolusi Ubi dan Konferensi Pers Paling Ambigu di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.743349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-berjalan-mundur.md",
+      "title": "Misteri Kompetisi Jalan Mundur dan Singkong Berhadiah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.743349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-berkedip.md",
+      "title": "Misteri Kompetisi Berkedip dan Ubi Tercepat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.744351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-berkemah.md",
+      "title": "Perkemahan Singkong Terlarang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.745114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-berkeringat.md",
+      "title": "Konspirasi Ubi Dan Keringat di Desa Sumber Peluh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.745114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-berlari.md",
+      "title": "Perlombaan Lari Singkong Antar Kampung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.745114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bernyanyi.md",
+      "title": "Festival Ubi Bernyanyi dan Misteri Suara Merdu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.746116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bersih-bersih-mingguan.md",
+      "title": "Klub Sabtu Bersih dan Misteri Ubi Melengkung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.746116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bersin.md",
+      "title": "Singkong Bersin dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.747422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-beruang.md",
+      "title": "Strategi Mengolah Singkong dan Beruang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.747422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bicara-cepat.md",
+      "title": "Klub Singkong Rahasia dan Misteri Ubi yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.748286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bintang-jatuh.md",
+      "title": "Malam Tanpa Rasa Tahu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.748286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bintang-laut.md",
+      "title": "Misteri Singkong Berpati Bintang Laut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.748286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-biografi.md",
+      "title": "Biografi Seorang Visioner yang Mengubah Dunia dengan Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.749288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bioluminescence.md",
+      "title": "Misteri Singkong Fosfor",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.750114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-biskuit.md",
+      "title": "Persekutuan Rahasia Singkong dan Biskuit",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.750114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bisnis-kripto-abal-abal.md",
+      "title": "Konspirasi Ubi dan Kripto Abal-Abal di Desa Sukatertipu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.750114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bola-plastik.md",
+      "title": "Misteri Kompetisi Bola Plastik dan Singkong Terhebat Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.751426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-bonus-pembelian.md",
+      "title": "Bonus Singkong Misterius di Supermarket Paling Aneh di Kota",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.751426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-buah-ara.md",
+      "title": "Konsorsium Singkong dan Kasus Buah Ara yang Mematikan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.751426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-buah-labu.md",
+      "title": "Singkong, Ubi, dan Buah Labu dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.752920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-buah-segar.md",
+      "title": "Kompetisi Memahat Singkong di Pasar Buah Tropis",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.752920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-budaya-amerika-americana.md",
+      "title": "Festival Singkong Kansas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.754095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-budaya-jepang.md",
+      "title": "Samurai dan Misteri Singkong Legendaris",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.754095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-budaya-mesir-kuno.md",
+      "title": "Misteri Ubi Firaun dan Sekte Pengupas Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.755099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-budaya-mesopotamia-kuno.md",
+      "title": "Penemuan Singkong di Mesopotamia yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.755099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-budaya-viking.md",
+      "title": "Saga Ubi Thorvaldson: Penemuan Kuliner yang Mengguncang Nordik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.755099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Penggunaan Singkong Modern",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.756571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-bulan-purnama.md",
+      "title": "Misteri Singkong di Bawah Cahaya Purnama",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.756571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-burung-bangau.md",
+      "title": "Misteri Singkong dan Bangau yang Menolak Migrasi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.756571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-burung-merak.md",
+      "title": "Ubi yang Menyelamatkan Kehormatan Burung Merak",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.757979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-burung-merpati-pos.md",
+      "title": "Revolusi Singkong dan Merpati Pos",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.757979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Budidaya Singkong dan Misteri Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.757979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-burung-unta.md",
+      "title": "Strategi Rahasia Burung Unta dan Ubi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.758981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-cabai.md",
+      "title": "Kompetisi Kuliner dan Misteri Singkong Pedas",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.759773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Singkong yang Menghilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.759773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-cegukan.md",
+      "title": "Misteri Cegukan Singkong yang Mengubah Hidup",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.759773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.760776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-cerita-pendek.md",
+      "title": "Misteri Terselubung di Pasar Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.760776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Singkong Berasap",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.761993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Steak Wagyu dan Ubi Sakti di Desa Tersembunyi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.761993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-danau.md",
+      "title": "Misteri Ubi di Tengah Danau",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.762996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-daur-ulang.md",
+      "title": "Revolusi Ubi dan Misteri Plastik yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-desain-font.md",
+      "title": "Tipografi Baru Ubi: Revolusi Font di Desa Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.763465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-desain-logo.md",
+      "title": "Logo Singkong Termahal di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-dinding-tembok.md",
+      "title": "Misteri Ubi yang Tak Kunjung Matang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.764467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-donasisumbangan.md",
+      "title": "Donasi Singkong untuk Masa Depan yang Lebih Lezat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.764467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-dosen-filsafat.md",
+      "title": "Seminar Singkong dan Ubi: Sebuah Studi Filsafat Paling Mengenyangkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.765671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-drama-berseri.md",
+      "title": "Misteri Ubi-Ubi yang Melarikan Diri",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.765671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-drama-sekolah.md",
+      "title": "Misteri Singkong dan Drama di Balik Panggung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.765671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-drum-alat-musik.md",
+      "title": "Festival Drum dan Polah Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.767032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ekonomi-global.md",
+      "title": "Keajaiban Ubi di Balik Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.767032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-ensiklopedia.md",
+      "title": "Ensiklopedia Ubi dan Kejayaan yang Tak Terlihat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.768034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-es-krim.md",
+      "title": "Revolusi Singkong di Tangan Es Krim",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.768034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-es-teh.md",
+      "title": "Dilema Filosofis di Warung Singkong dan Es Teh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.768034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-etalase-toko.md",
+      "title": "Misteri Ubi Biru dan Etalase yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.769288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-fairytaledongeng.md",
+      "title": "Putri Ubi dan Persekutuan Celoteh Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.769288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-fans-club.md",
+      "title": "Klub Rahasia Pecinta Ubi dan Perkara Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.770451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-fenomena-pasang-surut.md",
+      "title": "Ketika Pasang Surut Menjadi Ancaman Bagi Singkong Nasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.771454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-film-berbiaya-murah.md",
+      "title": "Singkong Menyelamatkan Sinema Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.771454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-film-kartun.md",
+      "title": "Ubi dan Kartun di Tengah Konspirasi Katering Sekolah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.772455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-firaun-mesir.md",
+      "title": "Misteri Singkong Agung dan Firaun yang Terobsesi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.772455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-fosil.md",
+      "title": "Misteri Fosil dan Keajaiban Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.773303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-funitur-jenis-baru.md",
+      "title": "Revolusi Perabotan Ubi: Kursi Empuk dari Ladang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.773303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-galaksi-bintang.md",
+      "title": "Klub Astronomi dan Misteri Singkong Galaktik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.774256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-game-komputer.md",
+      "title": "Ubi Jalar dan Kode Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.774256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gang-kecil.md",
+      "title": "Klub Rahasia Pecinta Singkong di Gang Cempluk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.774256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-garam-himalaya.md",
+      "title": "Dilema Kuliner di Desa Himalaya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.775458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-gas-mulia.md",
+      "title": "Keajaiban Balai Kota dan Lomba Singkong Helium",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.775458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gaun-malam.md",
+      "title": "Gaun Malam dan Misteri Singkong Berkilau",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.776461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-gaya-hidup-alternatif.md",
+      "title": "Revolusi Ubi dan Gaya Hidup Minimalis di Desa Cingkrong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.777062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gaya-potongan-rambut.md",
+      "title": "Salon Singkong dan Rahasia Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.777062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Terkepung Revolusi Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.777062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gelembung-sabun.md",
+      "title": "Klub Gelembung Sabun dan Ubi-Ubi Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.778064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-geografi.md",
+      "title": "Misteri Besar Peta Ubi Lintas Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.778064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gerakan-lambat.md",
+      "title": "Rahasia Ubi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.779301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-gerhana-bulan.md",
+      "title": "Konspirasi Gerhana dan Ubi Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.779301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gerimis.md",
+      "title": "Misteri Singkong di Tengah Gerimis",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.779301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-gitar.md",
+      "title": "Konser Akbar di Ladang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.780714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.780714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-gosip-selebriti.md",
+      "title": "Festival Ubi dan Rahasia Terlarang Diva Pop",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.781716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-gunung-berapi.md",
+      "title": "Misteri Letusan Singkong di Gunung Sukamundur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.781716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-halilintar.md",
+      "title": "Petir Ubi dan Misteri Festival Gorengan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.782474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-halte-bus.md",
+      "title": "Misteri Ubi yang Tak Pernah Sampai di Halte",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.782474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-hantu.md",
+      "title": "Misteri Singkong yang Tidak Pernah Matang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.782474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-harapan.md",
+      "title": "Strategi Harapan di Ladang Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.783477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-harmonika.md",
+      "title": "Misteri Singkong Leleh dan Harmonika Penghipnotis",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.783477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-harta-karun.md",
+      "title": "Misteri Harta Karun di Lahan Ubi Pak Gendut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.784686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-helm.md",
+      "title": "Revolusi Helm Anti Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.784686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-hewan-purba.md",
+      "title": "Misteri Fosil Singkong dan Ubi yang Menghebohkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.784686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-hujan-es.md",
+      "title": "Hujan Es dan Misteri Singkong yang Tumbuh Terbalik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.786054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-hukum-fisika.md",
+      "title": "Revolusi Ubi Simpang Gravitasi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.786054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akademi Singkong Internasional dan Revolusi Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.787074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-hutan-lebat.md",
+      "title": "Misteri Lembaga Kartografi Singkong Nasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.788077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-hutan-yang-lebat.md",
+      "title": "Misteri Ubi-Ubi Peramal di Dalam Hutan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.788077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-ikan-asin.md",
+      "title": "Klub Rahasia Pecinta Singkong dan Ikan Asin",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.788077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-ikan-hias.md",
+      "title": "Misteri Aroma Singkong di Akuarium Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.789502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-ikan-hiu.md",
+      "title": "Rahasia Sup Singkong Hiu di Balik Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.789502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ikan-mas.md",
+      "title": "Misteri Klub Ubi dan Ikan Mas Pertama di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.790378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-isi-dompet.md",
+      "title": "Misteri Ubi Lembut dan Dompet Kosong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.790378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-isi-kulkas.md",
+      "title": "Misteri Ubi Hilang di Kulkas Berukuran Normal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.790378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-isyarat-tangan.md",
+      "title": "Parade Isyarat Tangan dan Kudeta Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.791380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-iuran-warga.md",
+      "title": "Ubi, Iuran, dan Revolusi Warga Waras-Waras",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.792179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-jalan-buntu.md",
+      "title": "Teka-Teki Ubi di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.792179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-jasa-pencucian.md",
+      "title": "Revolusi Singkong dan Bisnis Laundry Tertunda",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.792179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Ubi yang Menghilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.793506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-joged-dangdut.md",
+      "title": "Festival Ubi Nasional dan Misteri Joged Dangdut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.793946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-junk-food.md",
+      "title": "Revolusi Junk Food Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.793946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kabut-tebal.md",
+      "title": "Misteri Kabut dan Singkong di Desa Sempurna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.793946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kacamata-baca.md",
+      "title": "Akar Masalah di Balik Kacamata Buram",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.794948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kacamata.md",
+      "title": "Misteri Ubi Visioner dan Kacamata yang Membingungkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.795773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kaligrafi.md",
+      "title": "Misteri Ubi Berukir Seni Tinggi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.795773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kamus.md",
+      "title": "Dunia Kamus dan Singkong yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.795773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kantin-sekolah.md",
+      "title": "Ujian Praktikum Singkong di Kantin Sekolah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.796775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Konspirasi Singkong Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.796775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.798040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Festival Ubi Internasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.798510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kapal-selam.md",
+      "title": "Rahasia Ubi Tahan Tekanan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.798510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-karakter-NPC.md",
+      "title": "Misteri Kebun Ubi dan Para Penghuni Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.799512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Singkong Ajaib",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.799512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-keadaan-distopia.md",
+      "title": "Republik Terakhir dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.800513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-keadaan-utopia.md",
+      "title": "Republik Singkong yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.800513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kebahagiaan.md",
+      "title": "Sekolah Kebahagiaan dan Klub Eksklusif Penggemar Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.801513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kebijakan-pajak-baru.md",
+      "title": "Revolusi Singkong dan Pajak: Sebuah Kisah Ekonomi yang Menggugah Selera",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.801513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kebingungan.md",
+      "title": "Singkong, Ubi, dan Misteri Besar di Warung Pak Jembar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.802611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kebosanan.md",
+      "title": "Klub Singkong dan Rapat Tak Berujung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.803611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kebun-sayur.md",
+      "title": "Misteri Ubi yang Tak Pernah Tumbuh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.803611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kecambah.md",
+      "title": "Masalah Konferensi Ubi Internasional dan Kecambah yang Tak Diundang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.804855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kedinginan.md",
+      "title": "Misteri Ubi Beku dan Kompetisi Paling Dingin",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.804855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kegalauan.md",
+      "title": "Petualangan Filosofis Ubi yang Kekeuh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.804855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kegiatan-merambah-pantai.md",
+      "title": "Misteri Ubi Pantai dan Operasi Rahasia Pasukan Tuberosa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.805855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kehabisan-persediaan.md",
+      "title": "Strategi Brilian Ala Desa Kalapanik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.805855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kehausan.md",
+      "title": "Misteri Kompetisi Ubi Terbaik dan Kehausan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.807129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kehidupan-santai.md",
+      "title": "Misteri Ubi Goreng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.807129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kekenyangan.md",
+      "title": "Misteri Ubi-Ubi Raksasa dan Klub Perut Kenyang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.808031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kelaparan.md",
+      "title": "Revolusi Ubi-Ubi Sang Penyelamat Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.808031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kelelawar.md",
+      "title": "Persekongkolan Singkong dan Kelelawar di Tengah Malam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.808031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kelomanghermit-crab.md",
+      "title": "Misteri Lomba Ubi dan Kelomang Paling Epik di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.809033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Ubi Internasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.809815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kepanasan.md",
+      "title": "Misteri Singkong Yang Meleleh",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.809815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kepiting.md",
+      "title": "Persekutuan Rahasia Singkong dan Kepiting",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.809815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perkara Singkong, Ubi, dan Kerang yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.811132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-keripik.md",
+      "title": "Kompetisi Keripik dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.811626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kerupuk.md",
+      "title": "Perang Dingin Singkong dan Kerupuk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.811626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kesepian.md",
+      "title": "Perjuangan Ubi Melawan Kesepian yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.812629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kisah-petualangan.md",
+      "title": "Operasi Ubi Rahasia di Desa Kentang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.812629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kliping-berita.md",
+      "title": "Misteri Kliping Berita dan Ubi yang Terlalu Terkenal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.813433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-koboi.md",
+      "title": "Legenda Ubi Koboi dan Misteri Ladang yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.813433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-koleksi-perangko.md",
+      "title": "Misteri Ubi dan Perangko yang Mengguncang Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.813433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kombinasi-warna.md",
+      "title": "Klub Singkong dan Revolusi Warna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.814436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-komputer-kuantum.md",
+      "title": "Ubi Kuantum dan Revolusi Teknik Gorengan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.814436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kopi-instan.md",
+      "title": "Perang Dingin di Warung Kopi Instan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.815697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kosmetik.md",
+      "title": "Revolusi Kecantikan Singkong di Desa Kuningan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.816222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kota-bawah-tanah.md",
+      "title": "Revolusi Singkong di Bawah Tanah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.816222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Singkong Emas",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.817773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kuda-terbang.md",
+      "title": "Akademi Singkong Terbang dan Kuda yang Tak Pernah Mendarat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.817773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kuliner-ekstrim.md",
+      "title": "Kompetisi Kuliner Ekstrem dengan Singkong Lapis Legenda",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.818774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kunang-kunang.md",
+      "title": "Malam Misterius di Ladang Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.818774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kura-kura.md",
+      "title": "Revolusi Kuliner di Balik Tempurung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.819787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-kursi-yg-nyaman.md",
+      "title": "Kompetisi Ubi Dunia dan Kursi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.819787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lagu-pengantar-tidur.md",
+      "title": "Misteri Lullaby Singkong dan Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.819787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-lampu-hemat-energi.md",
+      "title": "Rahasia Energi Terang dari Desa Singkong Jaya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.820803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lapangan-kosong.md",
+      "title": "Misteri Kejuaraan Singkong di Lapangan Kosong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.821513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-lauk-pauk.md",
+      "title": "Operasi Rahasia Singkong dan Lauk Pauk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.821513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-laut-dalam.md",
+      "title": "Misteri Singkong di Dasar Laut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.822515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lelucon.md",
+      "title": "Sekte Rahasia yang Memuja Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.822515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-lemari-besi.md",
+      "title": "Misteri Singkong dan Lemari Besi di Balik Gudang Tua",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.822515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-libur-panjang.md",
+      "title": "Festival Ubi dan Libur Panjang yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.823851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lorong-bawah-tanah.md",
+      "title": "Lorong Rahasia dan Taktik Ubi Strategis",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.824375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lukisan-abstrak.md",
+      "title": "Misteri Galeri Absurditas dan Ubi Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.824375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lukisan-gua.md",
+      "title": "Misteri Ubi dan Seni Prasejarah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.825699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-lumba-lumba.md",
+      "title": "Misteri Klub Penyelam dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.825699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-lupa.md",
+      "title": "Misteri Kejuaraan Singkong Sedunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.826629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-makan.md",
+      "title": "Misi Rahasia Klub Pecinta Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.826629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-makanan-fermentasi.md",
+      "title": "Rahasia Singkong dan Fermentasi yang Membawa Peradaban ke Tepi Kekacauan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.826629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-mandi.md",
+      "title": "Ketika Singkong Bertemu Sabun",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.827854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-manusia-masa-depan.md",
+      "title": "Ubi dalam Konferensi Teknologi Masa Depan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.827854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-manusia-purba.md",
+      "title": "Revolusi Singkong di Zaman Batu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.828857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-marketing.md",
+      "title": "Revolusi Pemasaran Singkong yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.829408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-martabak.md",
+      "title": "Kejadian Misterius di Warung Martabak dan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.829408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-mata-uang-kuno.md",
+      "title": "Misteri Pencuri Singkong di Pasar Matraman",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.829408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-matahari-terbenam.md",
+      "title": "Klub Rahasia Pengamat Matahari Terbenam dan Singkong Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.830861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-matahari-terbit.md",
+      "title": "Misteri Klub Pagi dan Singkong Berkabut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.830861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-matematika.md",
+      "title": "Matematika Singkong dan Misteri Fungsi Linear",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.832202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-memasak.md",
+      "title": "Akademi Masak Singkong Revolusioner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.832202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-membaca-terbalik.md",
+      "title": "Konspirasi Singkong dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.832202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-membaca.md",
+      "title": "Klub Membaca dan Misteri Singkong yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.833838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-mengantuk.md",
+      "title": "Misteri Besar Ubi Lelah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.833838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-mengetik.md",
+      "title": "Misteri Spesimen Singkong yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.834839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-menguap-ngantuk.md",
+      "title": "Klub Menguap dan Misteri Singkong Terlarang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.834839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-mental-baja.md",
+      "title": "Persekutuan Baja dan Singkong: Sebuah Kisah Epik Tanpa Dimensi Lain",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.834839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-mikroskop.md",
+      "title": "Misteri Ubi Raksasa dan Mikroskop yang Tidak Berguna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.836270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-mimpi-buruk.md",
+      "title": "Klub Pecinta Singkong dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.836270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-mimpi.md",
+      "title": "Misteri di Balik Ubi Bermuka Dua",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.836270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Kuliner Singkong dengan Juri Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.837589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-minuman-non-alkohol.md",
+      "title": "Ubi dan Teh Jahe di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.838164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-minuman-soda.md",
+      "title": "Festival Singkong Berkarbonasi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.838745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-minyak-angin.md",
+      "title": "Misteri Aroma Ubi dan Konspirasi Minyak Angin",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.839275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-monitor-CRT-hitam-putih.md",
+      "title": "Detektif Singkong dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.839275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-msg-monosodium-glutamat.md",
+      "title": "Revolusi Singkong Berbumbu MSG di Kampung Glutamat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.841140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-mumi-mesir.md",
+      "title": "Misteri Resep Rahasia Ubi Firaun",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.841694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-musik-instrumental.md",
+      "title": "Konser Orkestra Singkong di Balik Festival Ubi Nasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.841694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-musim-gugur.md",
+      "title": "Misteri Besar Rontoknya Daun dan Perburuan Singkong Ajaib",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.842693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-nada-musik.md",
+      "title": "Simfoni Ubi dalam Kompetisi Musik Lokal",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.842693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-nafsu-makan.md",
+      "title": "Misteri Singkong yang Tak Bisa Dihabiskan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.843693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-nasi.md",
+      "title": "Revolusi Gastronomi di Kampung Karbohidrat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.843693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Konspirasi Singkong Tak Terguling",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.844769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-nelayan.md",
+      "title": "Nelayan Ubi dan Misteri Jaring Kosong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.844769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-nostalgia.md",
+      "title": "Nostalgia Singkong dan Ubi dalam Kompetisi Kuliner Paling Aneh di Desa Karton",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.844769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-novel-klasik.md",
+      "title": "Misteri Besar di Balik Resep Singkong Madame Bovary",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.846195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-obat-batuk-sirup.md",
+      "title": "Singkong, Ubi, dan Obat Batuk: Kronik Kompetisi Kuliner yang Tidak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.846195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-obat-nyamuk.md",
+      "title": "Strategi Epic Melawan Nyamuk Berbasis Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.847279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-olahraga-tinju.md",
+      "title": "Pertarungan Tinju di Balik Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.847279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-otak-yang-cerdas.md",
+      "title": "Misteri Ubi Ungu dan Klub Otak Jenius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.848664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput dengan Taruhan Singkong Raksasa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.849667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-papan-reklame.md",
+      "title": "Agen Pemasaran Ubi dan Singkong Global",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.849667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-paracetamol.md",
+      "title": "Paracetamol dan Singkong dalam Revolusi Kesehatan Desa Cibubur Kidul",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.851075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pasar-tradisional.md",
+      "title": "Misteri Singkong Sakti di Pasar Tradisional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.851594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pedang-plastik.md",
+      "title": "Muslihat Ubi dan Pedang Plastik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.852212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pejalan-kaki.md",
+      "title": "Misteri Pejalan Kaki dan Ubi yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.852795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pelangi-sore.md",
+      "title": "Keberadaan Ubi Misterius dan Pelangi Sore yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.853332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pembaca-berita.md",
+      "title": "Pengungkapan Skandal Nasional Ubi-Ubian di Balik Meja Berita",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.853332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-penemuan-bersejarah.md",
+      "title": "Misteri di Balik Penemuan Keripik Singkong yang Merubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.853332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pengetahuan-trivia.md",
+      "title": "Rahasia Besar di Balik Ubi Goreng dan Kuda-Kuda Sejarah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.855060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-penggemukan-ternak.md",
+      "title": "Revolusi Ubi dan Sapi yang Gagal Diet",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.855566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-penghuni-apartemen.md",
+      "title": "Misteri Ubi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.856130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-penghuni-gua.md",
+      "title": "Misteri Besar Singkong Ungu dan Klub Gua Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.856130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-penjual-kaki-lima.md",
+      "title": "Misteri Ubi yang Tidak Pernah Masak",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.857102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-penyakit-karangan.md",
+      "title": "Klub Penggemar Ubi dan Epidemi Misterius di Desa Lembah Kentang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.857632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-penyu.md",
+      "title": "Klub Penyu dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.857632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-perang-makanan.md",
+      "title": "Konflik Singkong dan Strategi Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.858689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Singkong Terkutuk",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.858689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perbaikan-jalan.md",
+      "title": "Jalan Licin dan Ubi Ajaib: Solusi Aspal yang Menggoyang Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.859725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Singkong yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.859725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Ubi-Ubian dan Misteri Percabangan Tak Berujung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.860769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perikanan.md",
+      "title": "Misteri Singkong dalam Perikanan Desa Laras",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.860769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-perisa-makanan-buatan.md",
+      "title": "Revolusi Ubi Goreng Rasa Stroberi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.860769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perjalaman-antariksa.md",
+      "title": "Misi Singkong Antarplanet",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.862035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-perjalanan-darat.md",
+      "title": "Petualangan Singkong dan Sebuah Mobil Bekas yang Bau Terasi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.862035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perjalanan-laut.md",
+      "title": "Ekspedisi Ubi dan Mitos Laut yang Salah Kaprah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.862035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-perjalanan-udara.md",
+      "title": "Petualangan Epik Ubi-Ubi Terbang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.863283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-permainan-kartu.md",
+      "title": "Turnamen Kartu Singkong Ubi yang Mengubah Perdagangan Desa Selamanya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.863283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-permainan-sulap.md",
+      "title": "Misteri Singkong Ajaib di Turnamen Sulap Desa Banyu Ceria",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.864929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-permainan-ular-tangga.md",
+      "title": "Strategi Ular Tangga dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.865915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-permen-coklat.md",
+      "title": "Kompetisi Kuliner Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.866537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-permen-rasa-baru.md",
+      "title": "Misteri Ubi Rahasia dan Fenomena Permen Rasa Baru",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.867050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-persaingan-antar-kementrian.md",
+      "title": "Singkong Diplomasi dan Perang Ubi Antar Kementerian",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.867050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Eksperimen dan Misteri Ubi Berkaki Empat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.867050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan Ubi dan Pisang yang Berakhir di Pasar Malam",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.868518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pesawat-antik.md",
+      "title": "Ubi dalam Kokpit: Sebuah Misteri Penerbangan yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.868518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pesta-tidak-jelas.md",
+      "title": "Ubi Panggang Misterius dan Pesta Paling Membingungkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.869520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-peta-dunia.md",
+      "title": "Peta Dunia dan Konspirasi Mencurigakan dari Singkong Raksasa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.869957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-petir-menyambar.md",
+      "title": "Petir Menyambar Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.869957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-piano.md",
+      "title": "Kompetisi Ubi vs Piano yang Mengubah Hidup",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.870959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pikiran.md",
+      "title": "Ubi dan Pikiran di Balik Kekacauan Sore Hari",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.871534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.871534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Revolusi Singkong Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.872451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pisau.md",
+      "title": "Pisau Berkarat dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.872451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pistol-air.md",
+      "title": "Persekongkolan Singkong dan Misteri Pistol Air",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.873523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pizza.md",
+      "title": "Persekutuan Singkong dan Pizza: Sebuah Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.873523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-plester-luka.md",
+      "title": "Misteri Plester Luka dan Ubi Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.874361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pohon-tertinggi.md",
+      "title": "Misteri Singkong Abadi dan Pohon Tertinggi Kampung Sempurna",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.874361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-politik-nasional.md",
+      "title": "Revolusi Singkong dan Ubi di Negeri Kepo-Kepo",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.875351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-pomade.md",
+      "title": "Misteri Pomade Singkong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.875351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-poster-pengumuman.md",
+      "title": "Misteri Singkong Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.875351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-printer-makanan-3D.md",
+      "title": "Revolusi Singkong Digital",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.876754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-procrastination.md",
+      "title": "Ubi Rebahan dan Filosofi Menunda",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.876754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-protein-shake.md",
+      "title": "Konspirasi Protein Shake dan Rahasia Singkong Tertinggi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.876754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-pupuk-kandang.md",
+      "title": "Misteri Ubi Berbulu dan Pupuk Kandang Ajaib",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.878248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-putri-duyung.md",
+      "title": "Restoran Pinggir Pantai dan Misteri Singkong Ajaib",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.878248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rakit.md",
+      "title": "Perahu Ubi dan Misi Rahasia ke Tengah Danau",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.879651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Ubi di Persimpangan Jalan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.880230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rambut-palsu.md",
+      "title": "Misteri Ubi-Ubi dan Rambut Palsu di Desa Lempuyangan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.880230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-ramuan-minuman.md",
+      "title": "Ramuan Ubi dan Rahasia Kompetisi Minuman Paling Enak Sejagad Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.881251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ransum-makanan.md",
+      "title": "Konspirasi Besar di Balik Ransum Singkong Militer",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.881251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rasa-malas.md",
+      "title": "Peradaban Singkong yang Hampir Punah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.881251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rasa-penasaran.md",
+      "title": "Misteri Ubi yang Tak Kunjung Masak",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.882655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rasi-bintang.md",
+      "title": "Misteri Singkong Kosmis dan Ramalan Rasi Bintang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.883169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Kultus Singkong Tak Terkalahkan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.883169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Ladang Singkong Pak Jemadi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.884131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-reklamasi-pantai.md",
+      "title": "Misteri Singkong Reklamasi dan Ubi Visioner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.884131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rempah-rempah.md",
+      "title": "Konspirasi Rahasia Klub Pecinta Singkong dan Rempah-Rempah",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.884131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-rental-kendaraan-aneh.md",
+      "title": "Ubi Berbisik di Balik Rental Kendaraan Unik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.885513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-resep-nenek.md",
+      "title": "Persekutuan Rahasia Ubi dan Strategi Nenek",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.885513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-restoran.md",
+      "title": "Restoran Ubi yang Mengubah Definisi Kenyataan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.886514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Singkong Global",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.886514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-robot.md",
+      "title": "Revolusi Ubi dan Robot di Desa Singkong Jaya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.887581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Singkong yang Terlalu Serius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.888252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-rusa.md",
+      "title": "Misteri Ubi dan Rusa di Desa Tepi Hutan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.888765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sambal-pedas.md",
+      "title": "Perang Sambal dan Singkong di Balik Seminar Kuliner",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.889375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Persekutuan Rahasia Ninja Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.889375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Singkong Kembar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.890378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-science-fiction.md",
+      "title": "Revolusi Singkong Bertenaga Listrik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.890378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sejarah.md",
+      "title": "Misteri Besar di Balik Revolusi Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.890378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Maniok untuk Penjahat Hebat",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.891715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-selfie.md",
+      "title": "Revolusi Singkong di Era Swafoto",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.891715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-semak-belukar.md",
+      "title": "Misteri Luar Biasa di Celah Semak Belukar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.893013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-semboyan-perusahaan.md",
+      "title": "Strategi Pemasaran Revolusi Ubi Internasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.893013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-senapan-mainan.md",
+      "title": "Operasi Rahasia: Ubi dan Senapan Mainan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.894036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-seniman-jalanan.md",
+      "title": "Festival Ubi dan Misteri Seniman Jalanan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.894645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi di Ladang Singkong: Sebuah Revolusi Agrikultur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.895238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Singkong Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.895809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Singkong yang Tak Pernah Direbus",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.895809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-serangan-hama.md",
+      "title": "Konspirasi Ubi dan Sekte Rahasia Kumbang Kumbara",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.897008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-serangga.md",
+      "title": "Ketika Singkong dan Jangkrik Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.897613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-siaran-radio.md",
+      "title": "Ubi Bercerita di Frekuensi 98.7 FM",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.897613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sinar-laser.md",
+      "title": "Penemuan Spektakuler di Desa Telo Ngendang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.898615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sinyal-asap.md",
+      "title": "Ubi, Sinyal Asap, dan Konspirasi di Balik Desa Tersembunyi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.899077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sirkus.md",
+      "title": "Misteri Sirkus Ubi dan Kompetisi Monumen Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.899077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sistem-operasi-DOS.md",
+      "title": "Petualangan Singkong dan Sistem Operasi DOS",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.899077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sketsa-wajah.md",
+      "title": "Misteri Wajah di Ubi Goreng",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.900080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-skripsi-mahasiswa.md",
+      "title": "Skripsi Singkong dan Misteri Kelapa Parut yang Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.900080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-soto-jenis-baru.md",
+      "title": "Revolusi Soto Singkong di Warung Pak Gembul",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.901469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sound-effects.md",
+      "title": "Operasi Rahasia Ubi dan Simfoni Suara",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.901469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-spidol-warna.md",
+      "title": "Misteri Singkong Pelangi dan Insiden Spidol Hilang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.902308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Perkebunan Ubi Raksasa dan Kelas Lima yang Gagal Tenang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.902308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-suara-atau-jejak-hewan.md",
+      "title": "Pemburu Misteri Jejak Kudapan Akar",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.903339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-suara-bising.md",
+      "title": "Festival Ubi dan Misteri Mesin Pemarut",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.903339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-suara-jangkrik.md",
+      "title": "Misteri Singkong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.904352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sumber-energi.md",
+      "title": "Revolusi Singkong di Tengah Krisis Energi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.904352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sumpit.md",
+      "title": "Strategi Memasak Rahasia di Balik Perang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.904352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-sungai.md",
+      "title": "Misteri Ubi yang Menyebrangi Sungai",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.905474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-sunyi-senyap.md",
+      "title": "Misteri Menggelegar di Ladang Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.905474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-supermarket.md",
+      "title": "Penemuan Revolusioner di Lorong Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.906670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-supernova-bintang.md",
+      "title": "Klub Astronomi dan Misteri Singkong Kosmik",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.906670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-surat-dalam-botol.md",
+      "title": "Misteri Ubi dan Surat Terkutuk di Pantai Kecil",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.906670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-surplus-panen.md",
+      "title": "Kampung Surplus dan Misteri Gunung Ubi Agung",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.908318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-suvenir-wisata.md",
+      "title": "Misteri Besar di Balik Ubi Perak dan Suvenir Ulin",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.908318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-taman-bunga-liar.md",
+      "title": "Misteri Rahasia di Balik Taman Bunga dan Ubi Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.909321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tambak-ikan.md",
+      "title": "Misteri Besar di Tambak Ubi Ikan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.909321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Klub Pecinta Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.910337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tanaman-langka.md",
+      "title": "Misteri Ubi yang Tidak Mau Direbus",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.910337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ubi Super Cerdas dan Kompetisi Panen Antar Desa",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.911484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tanda-baca-tambahan.md",
+      "title": "Ubi yang Mengubah Dunia Lalu Tanda Baca Mengacaukannya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.911484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan dan Singkong Ajaib",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.912520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tarian-hujan.md",
+      "title": "Rahasia Ubi yang Menari di Bawah Hujan",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.913084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Ubi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.913646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tata-bahasa.md",
+      "title": "Klub Kebahasaan dan Ubi Misterius",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.913646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-teka-teki.md",
+      "title": "Misteri Singkong Ungu di Desa Gado-Gado",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.914649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-telegram.md",
+      "title": "Telegram Ubi dan Misteri Lelang Singkong Rahasia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.914649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-telepati.md",
+      "title": "Misteri Telepatik di Warung Singkong Rebus",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.916066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-telur-mata-sapi.md",
+      "title": "Klub Eksklusif Sarapan Singkong Telur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.916789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tenaga-nuklir.md",
+      "title": "Revolusi Energi dan Singkong Super",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.917410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-teropong.md",
+      "title": "Misteri Teropong dan Ubi di Malam Tanpa Bintang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.917976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tersandung.md",
+      "title": "Tersandung di Ladang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.918502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tidur.md",
+      "title": "Tidur Nyenyak di Antara Ladang Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.918502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-toko-buku-loak.md",
+      "title": "Misteri Singkong yang Mengubah Sejarah Literatur",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.918502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-tokoh-figuran.md",
+      "title": "Ubi-Ubi yang Mengubah Dunia (Atau Setidaknya Mencoba)",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.919882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi yang Mengubah Hidup dengan Tombol \"Setuju\" dan Ubi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.919882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-traktiran.md",
+      "title": "Strategi Singkong dan Traktiran yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.921233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-traktor.md",
+      "title": "Konspirasi Rahasia di Ladang Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.921233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-trenggiling.md",
+      "title": "Trenggiling dan Revolusi Singkong di Pasar Kaget",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.922235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-tulisan-sandi.md",
+      "title": "Klub Rahasia Penggemar Ubi dan Misteri Tulisan Sandi",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.922235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-turis-dari-planet-lain.md",
+      "title": "Misteri Turis Luar Angkasa di Lahan Singkong",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.922235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-udara-pegunungan.md",
+      "title": "Misteri Singkong Ungu di Desa Puncak Sukun",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.923645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-ukiran-tangan.md",
+      "title": "Misteri Ukiran Singkong di Pasar Tradisional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.923645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-vampir.md",
+      "title": "Ubi di Tengah Krisis Vampir",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.924597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Revolusi Ubi Nasional",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.924597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-waktu.md",
+      "title": "Sekolah Singkong dan Ubi Waktu",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.925657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Singkong yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.926303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Ubi dan Masalah Bulan Purnama di Desa Lumpang Jaya",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.926303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-wisata-alam.md",
+      "title": "Misteri Wisata Alam dan Ubi-Ubi yang Tak Terduga",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.927253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-wisata-kota.md",
+      "title": "Misteri Tur Singkong Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.927253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "singkongubi-zebra.md",
+      "title": "Zebra dan Misteri Singkong Terlarang",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.927253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "singkongubi-zombie.md",
+      "title": "Revolusi Singkong dan Zombie: Mitos atau Kudeta Kuliner?",
+      "path": "chatgpt/benda/Singkong dan Ubi/singkongubi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:54.928256+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1748,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1748,
+  "lastUpdated": "2025-05-09T03:24:02.915264+00:00"
+}

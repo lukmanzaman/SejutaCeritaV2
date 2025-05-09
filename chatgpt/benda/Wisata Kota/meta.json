@@ -1,0 +1,3512 @@
+{
+  "name": "Wisata Kota",
+  "path": "chatgpt/benda/Wisata Kota",
+  "files": [
+    {
+      "name": "wisata-kota-Ayam.md",
+      "title": "Tur Kota dengan Ayam Sebagai Pemandu Wisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.998483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Balon-Udara.md",
+      "title": "Panduan Tur Kota dari Balon Udara yang Sedikit Salah Arah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.999686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Ban-Bekas.md",
+      "title": "Wisata Kota dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.999686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Bantal-Guling.md",
+      "title": "Tur Kota dan Bantal Guling yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.000901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Batu-Bata.md",
+      "title": "Panduan Wisata Unik dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.000901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih dan Tur Wisata Berujung Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.000901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Bebek.md",
+      "title": "Panduan Wisata Bebek dan Kesalahpahaman Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.001903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Beras.md",
+      "title": "Wisata Beras dan Misteri Pemandu yang Tak Pernah Lapar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.002554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Botol-Kaca.md",
+      "title": "Botol Kaca dan Tur Paling Aneh di Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.002554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Buku-Catatan.md",
+      "title": "Jalan-Jalan Kota dengan Buku Catatan yang Salah Informasi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.002554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Bunga-Mawar.md",
+      "title": "Tur Kota Paling Absurd dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.003557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Cendol.md",
+      "title": "Wisata Cendol dan Rahasia Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.003557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Cermin.md",
+      "title": "Tur Kota dan Misteri Cermin Ajaib",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.004724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Cokelat-Batangan.md",
+      "title": "Tur Kota dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.004724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Daftar-belanja.md",
+      "title": "Panduan Wisata Kota dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.004724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Dasi-Kupu-kupu.md",
+      "title": "Rahasia Panduan Wisata dan Dasi Kupu-Kupu Menggila",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.005726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Donat.md",
+      "title": "Wisata Kota dan Donat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.007208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Drama-Radio.md",
+      "title": "Tur Kota dan Misi Radio yang Mengguncang Nalar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.007208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Ember-air.md",
+      "title": "Misteri Ember Air Tur Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.007208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Gamelan.md",
+      "title": "Tur Misterius dan Gamelan yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.008644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Gelas.md",
+      "title": "Tur Gelas dan Sebuah Kota yang Tak Pernah Paham",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.008644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Gudang.md",
+      "title": "Kota Wisata dan Gudang Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.008644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Halaman-rumah.md",
+      "title": "Panduan Wisata Kota dan Halaman Rumah: Sebuah Kesalahan yang Fantastis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.009646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Ikan-tuna.md",
+      "title": "Tur Tuna Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.009646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Jalan-Setapak.md",
+      "title": "Wisata Kota dan Jalan Setapak Menuju Ketidakjelasan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.010802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Jam-Dinding.md",
+      "title": "Wisata Kota dan Misteri Jam Dinding",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.010802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Jendela.md",
+      "title": "Tur Kota dan Jendela yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.010802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Jeruk.md",
+      "title": "Tur Kota dan Misteri Jeruk yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.012058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kacang.md",
+      "title": "Wisata Kota yang Didominasi Kacang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.012058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kalkulator.md",
+      "title": "Perjalanan Wisata yang Tersandung Perhitungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.012058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kambing.md",
+      "title": "Tur Misterius dan Kambing Super Ambisius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.013060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kasur.md",
+      "title": "Kasur Berjalan dan Panduan Wisata Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.013753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kebun-binatang.md",
+      "title": "Wisata Kota yang Berujung pada Pertemuan dengan Zebra Filosofis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.013753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Keju.md",
+      "title": "Misteri Keju Raksasa dan Tur Kota yang Salah Rute",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.014805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kendi-Tanah-Liat.md",
+      "title": "Tur Kendi Tanah Liat dan Panduan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.014805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kentang-Goreng.md",
+      "title": "Wisata Kota yang Terlalu Serius dan Kentang Goreng Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.015538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kerajinan-tangan.md",
+      "title": "Wisata Kota dan Misteri Seniman Anyaman",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.016049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Keranjang.md",
+      "title": "Tur Kota dan Keranjang Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.016049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kereta-Api.md",
+      "title": "Tur Kota dan Kereta Api yang Tidak Meninggalkan Stasiun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.016049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kertas.md",
+      "title": "Tur Kota dan Misteri Peta Panduan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.017312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kipas-Angin.md",
+      "title": "Tur Kota dan Revolusi Kipas Angin",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.017312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kopi-Bubuk.md",
+      "title": "Pemandu Wisata dan Konspirasi Kopi Bubuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.018314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Korek-Api.md",
+      "title": "Tur Kota dan Misteri Korek Api yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.018314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Kue-lebaran.md",
+      "title": "Tur Kota dan Kue Lebaran yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.019400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Kunci-Gembok.md",
+      "title": "Tur Kota dan Gembok Cinta yang Berujung Tangkap Tangan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.019400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Lampu-Minyak.md",
+      "title": "Wisata Kota dan Misteri Lampu Minyak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.019400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Lem-Uhu.md",
+      "title": "Lem Uhu dan Misteri Pemandu Wisata yang Terobsesi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.020402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Lilin.md",
+      "title": "Lilin dan Wisata Kota yang Tersesat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.020402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Lonceng.md",
+      "title": "Misteri Lonceng Kota yang Tak Pernah Berdentang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.021520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Madu-Murni.md",
+      "title": "Wisata Kota dan Madu Murni",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.021520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Mainan-Anak-anak.md",
+      "title": "Perjalanan Wisata yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.022523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Mangga.md",
+      "title": "Mangga dan Misteri Wisata Kota yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.022523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Meja.md",
+      "title": "Wisata Kota dan Kursus Meja Portabel",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.022523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Menu-sarapan.md",
+      "title": "Tur Kota dan Misteri Menu Sarapan yang Menggila",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.024019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Mie-Instan.md",
+      "title": "Wisata Kota dan Mie Instan Rahasia Agung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.024019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Nanas-Kaleng.md",
+      "title": "Wisata Kota dan Misteri Besar Nanas Kaleng",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.024900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Nyamuk.md",
+      "title": "Kota Turistik Untuk Nyamuk dan Manusia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.024900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Obeng.md",
+      "title": "Misteri Wisata Kota dan Obeng dengan Panduan yang Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.024900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Oreo.md",
+      "title": "Tur Kota dan Misteri Oreo Gigantis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.025902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Pakan-Ternak.md",
+      "title": "Wisata Kota dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.026621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Paku.md",
+      "title": "Tur Misterius Paku-Pakuan Kota Lemo",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.026621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Panci.md",
+      "title": "Tur Kota dan Panci yang Terlalu Dinamis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.026621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Patung.md",
+      "title": "Misteri Wisata Kota dan Patung yang Menolak Difoto",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.026621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Pelelangan.md",
+      "title": "Wisata Kota dan Lelang yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.028698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Permen-Karet.md",
+      "title": "Misteri Besar di Wisata Kota Karet Chewsville",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.028698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Piring.md",
+      "title": "Tur Kota dan Piring: Panduan Aneh yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.029717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Pisang.md",
+      "title": "Tur Kota dengan Panduan Pisang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.029717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Pohon-kelapa.md",
+      "title": "Ketika Pohon Kelapa Menjadi Panduan Wisata Profesional",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.030523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Roti-Bakar.md",
+      "title": "Wisata Roti Bakar dan Rahasia Kota Tersembunyi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.030523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Roti-Tawar.md",
+      "title": "Tur Misteri Roti Tawar di Kota Krumbel",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.030523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sabun.md",
+      "title": "Tur Sabun dan Kebingungan Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.031944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Sandal-Jepit.md",
+      "title": "Wisata Kota dan Sandal Jepit yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.031944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Sapi.md",
+      "title": "Kota Sapi dan Wisata yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.033069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sapu-Lidi.md",
+      "title": "Tur Kota dengan Sapu Lidi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.033069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Selai-Kacang.md",
+      "title": "Tur Kota yang Terlalu Kaya Akan Selai Kacang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.033069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Selang-Air.md",
+      "title": "Kejadian Luar Biasa di Wisata Kota Lembah Selang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.034312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Semangka.md",
+      "title": "Misteri Tur Kota dan Kompetisi Semangka",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.034312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sendok-garpu.md",
+      "title": "Wisata Kota dan Kompetisi Sendok Garpu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.035314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sepatu.md",
+      "title": "Sepatu yang Tahu Jalan Tanpa GPS",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.035691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Setrika.md",
+      "title": "Tur Pemandangan dan Setrika: Panduan Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.035691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Sikat-Gigi.md",
+      "title": "Misteri Tur Kota dan Rahasia Sikat Gigi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.036693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sisir.md",
+      "title": "Tur Kota yang Nyaris Dikuasai Sisir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.036693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sofa.md",
+      "title": "Wisata Sofa dan Kota yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.036693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Sosis.md",
+      "title": "Rahasia Sosis dan Panduan Kota yang Kebingungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.038000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Sprei.md",
+      "title": "Kota Wisata Sprei dan Panduan yang Lupa Nama Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.038000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Susu-Kaleng.md",
+      "title": "Tur Kota dan Misteri Susu Kaleng yang Mengguncang Dunia Wisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.038000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Tanaman-hias.md",
+      "title": "Wisata Kota dan Tanaman Hias yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.039002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Tur Misteri Kota yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.039683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Teh-Hijau.md",
+      "title": "Tur Misterius di Kota dan Pahlawan Teh Hijau",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.039683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Telur-Asin.md",
+      "title": "Perjalanan Misterius Telur Asin di Kota Tersembunyi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.039683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Tempe-Bacem.md",
+      "title": "Misteri Wisata Kota dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.040684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Terompet.md",
+      "title": "Parade Terompet dan Panduan Kota yang Bingung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.040684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-Topi-Jerami.md",
+      "title": "Tur Kota dan Topi Jerami yang Tidak Pernah Ada di Mana yang Seharusnya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.042018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Uang-receh.md",
+      "title": "Tur Kota dan Misteri Uang Receh yang Melayang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.042018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Udang-Goreng.md",
+      "title": "Udang Goreng dan Destinasi Wisata di Balik Kebingungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.042857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Wortel.md",
+      "title": "Tur Wortel yang Membuat Bingung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.043337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-Yoghurt.md",
+      "title": "Tur Kota dengan Panduan Yogurt",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.043337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-action-figure.md",
+      "title": "Tur Kota dan Konferensi Perang Plastik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.044246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-akrobat.md",
+      "title": "Pemandu Tur Kota dan Akrobat yang Tak Sengaja",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.044246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-akuarium.md",
+      "title": "Misteri Ikan Mas yang Memimpin Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.045249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-album-foto.md",
+      "title": "Liburan Sempurna yang Berantakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.045249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-alien-miskroskopis.md",
+      "title": "Wisata Kota dan Misteri Pemandu Berkaca Pembesar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.046261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-alternatif-dari-internet.md",
+      "title": "Panduan Wisata Kota dengan Teknologi Wajah Tetangga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.046261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-alun-alun.md",
+      "title": "Wisata Kota dan Misteri Panduan yang Terlalu Pandai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.047107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-alur-cerita.md",
+      "title": "Panduan Wisata Kota yang Mengubah Hidup (dan Sepatu)",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.047107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-anggota-DPR.md",
+      "title": "Tamasya Kota dan Misteri Durian Astral",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.047107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-angin-ribut.md",
+      "title": "Paket Wisata Angin Ribut: Panduan Bertahan Hidup dan Tawa",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.048109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-angin.md",
+      "title": "Kota Angin yang Tidak Pernah Bersikap Netral",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.048809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-anjing-laut.md",
+      "title": "Tur Kota dan Anjing Laut yang Tidak Pernah Tercatat dalam Brosur Resmi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.048809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-arsip-digital.md",
+      "title": "Tur Kota dan Arsip Digital yang Nyaris Mengguncang Realitas",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.048809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dalam Wisata Kota yang Memikat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.048809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-asam-cuka.md",
+      "title": "Tur Asam Cuka: Panduan Wisata Kota Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.050265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-asuransi-yang-tidak-umum.md",
+      "title": "Wisata Kota dan Keajaiban Asuransi Tersenyum",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.050265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-audisi-superhero.md",
+      "title": "Ketika Wisata Kota Bertemu Kompetisi Jubah Ajaib",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.051500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-awan-mendung.md",
+      "title": "Tur Kota dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.051500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-ayam-goreng.md",
+      "title": "Tur Kota dan Fenomena Ayam Goreng yang Melampaui Logika",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.051500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-badai-salju.md",
+      "title": "Tur Kota Paling Membingungkan di Tengah Badai Salju",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.052749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bajak-laut.md",
+      "title": "Paket Wisata Kota Bersama Kapten Bajak Laut dengan Kacamata Hitam",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.052749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-baju-baru.md",
+      "title": "Tur Kota dengan Keajaiban Kain Anti-Pudar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.052749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-baju-bekas.md",
+      "title": "Tur Misterius dan Romansa Jaket Berbulu Nasib",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.053751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-baju-hazmat.md",
+      "title": "Tur Kota dan Misteri Baju Hazmat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.053751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bakso.md",
+      "title": "Petualangan Bakso dan Wisata Kota yang Hampir Tak Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.053751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-balsem-gosok.md",
+      "title": "Wisata Kota dan Insiden Balsem Gosok",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.054991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-banjir.md",
+      "title": "Tur Kota dan Banjir yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.054991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Tur Kota dan Ballpoint yang Tidak Bisa Menulis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.056324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-barang-retro.md",
+      "title": "Tur Kota Retro dan Misteri Pancuran Air Berbicara",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.056324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-barang-teraneh-yang-dijual-online.md",
+      "title": "Menelusuri Kota dengan Panduan Sikat Gigi Pintar Bekas",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.057325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bayangan.md",
+      "title": "Misteri Bayangan Kota yang Melibatkan Pemandu Wisata yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.057325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bedak-talkum.md",
+      "title": "Rahasia Bedak Talkum di Balik Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.058334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bekal-makanan.md",
+      "title": "Tur Kota dengan Kejutan Sandwich",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.058334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bekal-piknik.md",
+      "title": "Piknik Misterius di Tengah Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.058334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-belalang.md",
+      "title": "Misteri Belalang Turis dan Pemandu Wisata yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.059337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-belanja-bulanan.md",
+      "title": "Kota yang Membenci Belanja Bulanan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.059337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-benda-luar-angkasa-supermassive.md",
+      "title": "Tur Kota dan Lubang Hitam yang Salah Tempat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.059337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-berenang.md",
+      "title": "Tur Kota dan Kolam Rahasia yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.060544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-berita-dunia.md",
+      "title": "Wisatawan Kota dan Misteri Papan Berita Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.060544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-berjalan-mundur.md",
+      "title": "Wisata Kota Terbalik: Kejadian Paling Absurd di Balik Trotoar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.061783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-berkedip.md",
+      "title": "Tur Misterius dan Kedipan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.061783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-berkemah.md",
+      "title": "Liburan Kota dan Berkemah yang Tak Mungkin Terjadi Lagi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.061783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-berkeringat.md",
+      "title": "Petualangan Wisata Pemandu dengan Masalah Keringat Kronis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.062785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-berlari.md",
+      "title": "Lari Wisata dan Misteri Patung Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.062785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bernyanyi.md",
+      "title": "Harmoni Kota dan Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.062785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bersih-bersih-mingguan.md",
+      "title": "Tur Kota dengan Vacuum Cleaner Kolosal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.064040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bersin.md",
+      "title": "Wisata Kota dan Bersin yang Mengguncang Dunia Lokal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.064040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-beruang.md",
+      "title": "Beruang Turis dan Misteri Pemandu Wisata Hilang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.065279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bicara-cepat.md",
+      "title": "Tur Cepat Kota dengan Panduan yang Lebih Cepat Lagi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.065279+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "wisata-kota-bintang-jatuh.md",
+      "title": "Wisata Kota dan Bintang Jatuh yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.065279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bintang-laut.md",
+      "title": "Petualangan Luar Biasa Pak Sastro dan Bintang Laut Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.066281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-biografi.md",
+      "title": "Wisata Kota dan Biografi yang Berakhir di Tempat Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.066281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bioluminescence.md",
+      "title": "Malam Kota yang Bercahaya Sendiri",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.067498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-biskuit.md",
+      "title": "Tur Kota dan Biskuit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.067498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-bisnis-kripto-abal-abal.md",
+      "title": "Paket Wisata dan Koin Kripto Terhebat yang Pernah Tidak Anda Butuhkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.067498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bola-plastik.md",
+      "title": "Bola Plastik dan Panduan Wisata Paling Bingung Sedunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.068974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bonus-pembelian.md",
+      "title": "Bonus Wisata Kota yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.068974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-buah-ara.md",
+      "title": "Tur Kota dan Buah Ara: Panduan yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.069977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-buah-labu.md",
+      "title": "Tur Misterius Kota dan Labu Ikonik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.070390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-buah-segar.md",
+      "title": "Festival Jeruk yang Hampir Menghancurkan Ekonomi Lokal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.070390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-budaya-amerika-americana.md",
+      "title": "Perjalanan Misterius di Kota yang Terlalu Amerika untuk Tidak Dicurigai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.071326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-budaya-jepang.md",
+      "title": "Panduan Wisata Kota dengan Pemandu yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.071326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-budaya-mesir-kuno.md",
+      "title": "Misteri Wisata Kota dan Kode Rahasia Firaun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.072254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-budaya-mesopotamia-kuno.md",
+      "title": "Wisata Kota yang Sulit Dimengerti dan Budaya Mesopotamia yang Tidak Pernah Minta Dilibatkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.072254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-budaya-viking.md",
+      "title": "Panduan Wisata yang Tersesat di Zaman Viking",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.072254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Wisata Kota dengan Instruksi yang Tidak Dapat Dipatuhi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.073256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-bulan-purnama.md",
+      "title": "Tur Kota Malam Purnama dan Misteri Panduan Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.073256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-burung-bangau.md",
+      "title": "Wisata Kota yang Tersesat di Antara Bangau dan Panduan yang Menyebalkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.074508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-burung-merak.md",
+      "title": "Pengalaman Wisata Kota yang Terganggu oleh Dinasti Burung Merak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.074508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-burung-merpati-pos.md",
+      "title": "Wisata Kota dan Burung Merpati yang Tak Konsisten",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.074508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-burung-pemakan-bangkai.md",
+      "title": "Tur Kota dan Burung yang Suka Mengomentari Gaya Busana",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.075767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-burung-unta.md",
+      "title": "Wisata Kota dan Burung Unta yang Tidak Pernah Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.075767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-cabai.md",
+      "title": "Misteri Wisata Cabai Merah Kota Lado",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.076769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-catatan-kecil.md",
+      "title": "Panduan Wisata yang Meragukan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.076769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-cegukan.md",
+      "title": "Tur Kota dan Cegukan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.076769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Tour Kota dan Cincin Parkir Terlarang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.078268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-cerita-pendek.md",
+      "title": "Panduan Wisata Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.078268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-cerobong-asap.md",
+      "title": "Tur Misterius dan Dilema Asap",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.079271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-daging-sapi-wagyu-termahal.md",
+      "title": "Tur Kota Wagyu dan Misteri Steak Tak Terbeli",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.080026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-danau.md",
+      "title": "Tur Kota Dan Danau yang Berujung di Kekacauan Logistik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.080026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-daur-ulang.md",
+      "title": "Tur Kota dengan Panduan yang Terobsesi Sampah Plastik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.080026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-desain-font.md",
+      "title": "Tur Kota yang Berakhir di Tipografi Revolusi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.081028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-desain-logo.md",
+      "title": "Wisata Kota dengan Panduan Desain Logo Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.081747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-dinding-tembok.md",
+      "title": "Wisata Kota dan Tembok yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.081747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-donasisumbangan.md",
+      "title": "Wisata Kota dan Misteri Kotak Sumbangan yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.081747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-dosen-filsafat.md",
+      "title": "Tur Kota dan Dosen dengan Teori yang Mencurigakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.082749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-drama-berseri.md",
+      "title": "Panduan Wisata Kota yang Membingungkan dan Drama Dua Tukang Parkir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.082749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-drama-sekolah.md",
+      "title": "Kompetisi Teater di Tengah Tur Kota yang Mengguncang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.083981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-drum-alat-musik.md",
+      "title": "Misteri Panduan Wisata dan Konspirasi Drum",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.083981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-ekonomi-global.md",
+      "title": "Tur Kota dan Krisis Ekonomi yang Dimulai dari Sebuah Panduan Wisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.083981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ensiklopedia.md",
+      "title": "Misteri Wisata Kota dan Ensiklopedia Ajaib",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.084984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-es-krim.md",
+      "title": "Tur Kota dan Misteri Rasa Es Krim yang Hilang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.086358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-es-teh.md",
+      "title": "Tur Misterius dan Rahasia Es Teh Kota Tersembunyi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.086358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-etalase-toko.md",
+      "title": "Wisata Kota dan Misteri Etalase Toko yang Selalu Berubah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.086358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-fairytaledongeng.md",
+      "title": "Tur Kota Bersama Pemandu Penyihir yang Bukan Penyihir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.087384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-fans-club.md",
+      "title": "Klub Penggemar Angsa dan Tur Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.087384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-fenomena-pasang-surut.md",
+      "title": "Tur Kota dan Gelombang Pasang yang Tidak Pernah Diundang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.088387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-film-berbiaya-murah.md",
+      "title": "Tur Kota Ajaib dan Film 3,5 Juta",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.088387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-film-kartun.md",
+      "title": "Tur Wisata Kota Teraneh dan Film Kartun yang Tak Sengaja Terjadi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.089387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-firaun-mesir.md",
+      "title": "Liburan Firaun dan Panduan Wisata yang Malang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.089934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-fosil.md",
+      "title": "Misteri Fosil dan Tur Kota yang Mengguncang Logika",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.089934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-funitur-jenis-baru.md",
+      "title": "Wisata Kota dan Revolusi Sofa Anti-Gravitasi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.089934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-galaksi-bintang.md",
+      "title": "Tur Kota Yang Berakhir di Bintang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.091299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-game-komputer.md",
+      "title": "Tur Kota dan Rahasia Game yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.091299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gang-kecil.md",
+      "title": "Misteri Tur Wisata dan Gang Menyesatkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.092391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-garam-himalaya.md",
+      "title": "Wisata Kota dan Konspirasi Garam Himalaya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.092391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-gas-mulia.md",
+      "title": "Wisata Kota dan Gas Mulia Teraneh di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.093384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gaun-malam.md",
+      "title": "Misteri Gaun Malam dalam Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.093384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-gaya-hidup-alternatif.md",
+      "title": "Tur Misteri Bangku Taman dan Klub Filosofi Payung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.093384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut dan Wisata Kota yang Melibatkan Pemandu Terburuk di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.094386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gedung-bertingkat.md",
+      "title": "Tur Kota dan Misteri Lift yang Tak Kunjung Tiba",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.095106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Misteri Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.095106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-geografi.md",
+      "title": "Misteri Peta Kota yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.095106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gerakan-lambat.md",
+      "title": "Wisata Kota yang Terjebak dalam Gerakan Lambat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.096395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-gerhana-bulan.md",
+      "title": "Malam di Mana Gerhana Jadi Alasan yang Salah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.096395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gerimis.md",
+      "title": "Wisata Kota dan Gerimis yang Direncanakan dengan Kegagalan Elegan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.096395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-gitar.md",
+      "title": "Wisata Kota dan Misteri Gitar dengan Nada yang Absurd",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.096395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-golf-atau-olahraga-mahal-lain.md",
+      "title": "Panduan Wisata Kota yang Terganggu Oleh Golf dan Seekor Burung yang Sangat Licik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.097832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-gosip-selebriti.md",
+      "title": "Wisata Kota dengan Panduan Berbentuk Gosip",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.098593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-gunung-berapi.md",
+      "title": "Wisata Kota dan Misteri Lava yang Salah Alamat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.098593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-halilintar.md",
+      "title": "Tur Kota Paling Membahayakan Nyawa",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.098593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-halte-bus.md",
+      "title": "Halte Bus dan Wisata Kota yang Meleset dari Rencana",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.099595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-hantu.md",
+      "title": "Tur Misterius dan Pemandu yang Tak Terlihat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.099595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-harapan.md",
+      "title": "Tur Misteri Kota dan Harapan yang Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.100810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-harmonika.md",
+      "title": "Wisata Harmoni Kota dan Harmonika yang Tak Sengaja",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.100810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-harta-karun.md",
+      "title": "Peta Kota dan Misteri Uang Koin Terkutuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.101813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-helm.md",
+      "title": "Helm Wisata dan Misteri Panduan Kota Paling Tidak Berguna",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.101813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-hewan-purba.md",
+      "title": "Tur Kota yang Tak Pernah Diharapkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.102908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-hujan-es.md",
+      "title": "Tur Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.102908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-hukum-fisika.md",
+      "title": "Misteri Wisata Kota dan Hukum Fisika yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.102908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-huruf-huruf-baru-di-alfabet.md",
+      "title": "Tur Kota dan Huruf-Huruf Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.104167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-hutan-lebat.md",
+      "title": "Tur Misteri Kota dan Hutan: Sebuah Kisah Panduan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.104673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-hutan-yang-lebat.md",
+      "title": "Tur Misteri Terselubung Antara Beton dan Rimbun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.104673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-ikan-asin.md",
+      "title": "Petualangan Aroma Wisata Kota dan Perdebatan Ikan Asin",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.105675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ikan-hias.md",
+      "title": "Wisata Kota dan Misteri Ikan Hias yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.105675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ikan-hiu.md",
+      "title": "Kejutan Wisata dan Misteri di Kota Tanpa Laut",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.105675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ikan-mas.md",
+      "title": "Kota Turis dan Misteri Kolam Ikan Mas",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.107141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-isi-dompet.md",
+      "title": "Dompet Kosong dan Tur Misterius di Kota Sendiri",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.107141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-isi-kulkas.md",
+      "title": "Misteri Tur Kota dan Kulkas yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.107958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-isyarat-tangan.md",
+      "title": "Panduan Wisata Kota dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.107958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-iuran-warga.md",
+      "title": "Rapat Warga dan Tur Misterius yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.108960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-jalan-buntu.md",
+      "title": "Wisata Kota yang Berakhir di Jalan Buntu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.109323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-jasa-pencucian.md",
+      "title": "Tur Kota dan Mesin Cuci Legendaris",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.109884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-jejak-kaki.md",
+      "title": "Tur Kota dan Misteri Jejak Kaki Tak Bertuan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.109884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-joged-dangdut.md",
+      "title": "Wisata Kota dan Joged Dangdut yang (Tidak Sengaja) Mengubah Sejarah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.109884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-junk-food.md",
+      "title": "Tur Kota, Burger Misterius, dan Pemandu yang Tahu Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.111144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kabut-tebal.md",
+      "title": "Tur Kabut dan Misteri Panduan Kota yang Tersesat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.111144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca yang Memimpin Wisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.111144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kacamata.md",
+      "title": "Misteri Kacamata Turis dan Panduan Wisata yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.112622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kaligrafi.md",
+      "title": "Wisata Kota yang Berujung pada Kompetisi Kaligrafi Paling Serius di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.112622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kamus.md",
+      "title": "Wisata Kota yang Disponsori oleh Kamus",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.113394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kantin-sekolah.md",
+      "title": "Wisata Kota dan Misteri Kantin yang Menghilang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.113394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Tur Kota yang Tak Terlupakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.114396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kapal-karam.md",
+      "title": "Tur Kota dengan Panduan Kapal Karam",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.114396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kapal-pesiar.md",
+      "title": "Kapten Pemandu Wisata dan Misteri Kota yang Sebenarnya Tidak Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.114396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kapal-selam.md",
+      "title": "Panduan Wisata Kota dengan Kapal Selam",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.115653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-karakter-NPC.md",
+      "title": "Wisata Kota dan Misteri Pemandu yang Tak Bisa Dihentikan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.115653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kaset-pita.md",
+      "title": "Tur Panduan Kota dengan Kaset Pita yang Nyaris Epik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.115653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-keadaan-distopia.md",
+      "title": "Wisata Kota di Tengah Distopia yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.116995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-keadaan-utopia.md",
+      "title": "Tur Kota dan Misteri Utopia yang Melelahkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.116995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kebahagiaan.md",
+      "title": "Tur Bahagia Kota Kecil dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.118286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kebijakan-pajak-baru.md",
+      "title": "Panduan Wisata Kota dan Misteri Pajak yang Menggelikan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.118286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kebingungan.md",
+      "title": "Tur Misterius yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.119099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kebosanan.md",
+      "title": "Panduan Wisata Kota untuk Mereka yang Terlalu Bosan untuk Peduli",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.119099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kebun-sayur.md",
+      "title": "Wisata Kota dan Misteri Labu di Tengah Kebun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.120100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kecambah.md",
+      "title": "Tur Kota dan Rahasia di Balik Kecambah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.120100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kedinginan.md",
+      "title": "Petualangan Wisata yang Membeku di Tengah Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.120100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kegalauan.md",
+      "title": "Pelancong yang Galau di Kota Tempat Waktu Tak Pernah Benar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.121366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kegiatan-merambah-pantai.md",
+      "title": "Survei Kota yang Berakhir dengan Kepiting",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.121366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kehabisan-persediaan.md",
+      "title": "Wisata Kota dan Fenomena Kehabisan Segala Hal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.121366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kehausan.md",
+      "title": "Kehausan Epik di Tur Kota yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.122626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kehidupan-santai.md",
+      "title": "Petualangan Wisata Kota dan Kursi Lipat Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.122626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kekenyangan.md",
+      "title": "Tur Kota yang Terlalu Mengenyangkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.123627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kelaparan.md",
+      "title": "Tur Misterius Kota dengan Perut Keroncongan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.123627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kelelawar.md",
+      "title": "Kelelawar dan Panduan Wisata Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.123627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kelomanghermit-crab.md",
+      "title": "Pemandu Wisata Kota yang Kebingungan dengan Kelomang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.124896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kendang-alat-musik.md",
+      "title": "Percintaan Kendang dan Tur Misterius Kota Kecil",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.124896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kepanasan.md",
+      "title": "Wisata Kota Paling Panas yang Pernah Ada",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.124896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kepiting.md",
+      "title": "Wisata Kota dan Misteri Kepiting Bersorban",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.126138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Jalan-Jalan Kota dan Sebuah Kerang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.126138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-keripik.md",
+      "title": "Tur Misterius dan Keripik yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.127140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kerupuk.md",
+      "title": "Tur Kota dan Misteri Kerupuk Pelangi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.127140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kesepian.md",
+      "title": "Pemandu Wisata Yang Kesepian",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.127871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kisah-petualangan.md",
+      "title": "Tur Kota yang Berubah Jadi Perburuan Sate Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.128365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kliping-berita.md",
+      "title": "Tur Misteri Kota dan Kliping Koran yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.128365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-koboi.md",
+      "title": "Wisata Kota dan Koboi yang Terjebak dalam Tur Panduan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.129368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-koleksi-perangko.md",
+      "title": "Perangko, Pemandu Wisata, dan Misteri Kebijakan Kota Yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.129368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kombinasi-warna.md",
+      "title": "Kota Pelangi yang Tak Pernah Sepi dari Kesalahan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.130383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-komputer-kuantum.md",
+      "title": "Tur Kota dan Misteri Komputer Kuantum",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.130383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kopi-instan.md",
+      "title": "Kopi Instan dan Wisata Kota: Panduan Bertahan Hidup untuk Turis Modern",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.130383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kosmetik.md",
+      "title": "Tur Kecantikan dan Fenomena Lipstik Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.131386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kota-bawah-tanah.md",
+      "title": "Tur Misterius ke Kota Atas dan Bawah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.131386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kriteria-barang-mewah.md",
+      "title": "Wisata Eksklusif dan Sepatu Berlian yang Tak Terlihat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.132653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kuda-terbang.md",
+      "title": "Tur Kota yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.132653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kuliner-ekstrim.md",
+      "title": "Tur Kuliner dan Misteri Sup yang Tidak Pernah Berhenti Mendidih",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.132653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-kunang-kunang.md",
+      "title": "Tur Malam Penuh Cahaya dan Kebingungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.134047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kura-kura.md",
+      "title": "Kota Wisata dan Revolusi Lambat Kura-Kura",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.134047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-kursi-yg-nyaman.md",
+      "title": "Petualangan Kursi Lipat di Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.134047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lagu-pengantar-tidur.md",
+      "title": "Wisata Kota yang Berujung pada Kompetisi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.135049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-lampu-hemat-energi.md",
+      "title": "Tur Kota Misterius dan Lampu Hemat Energi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.135049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lapangan-kosong.md",
+      "title": "Panduan Wisata dan Lapangan Kosong Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.136339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-lauk-pauk.md",
+      "title": "Petualangan Kuliner dan Misteri Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.136339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-laut-dalam.md",
+      "title": "Wisata Kota dan Laut Dalam: Panduan untuk Menghindari Kehancuran",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.137238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lelucon.md",
+      "title": "Panduan Wisata Kota yang Ternyata Merupakan Panduan Bertahan Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.137238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lemari-besi.md",
+      "title": "Wisata Kota dan Lemari Besi yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.137238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Patung Kambing Berkacamata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.138239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-lorong-bawah-tanah.md",
+      "title": "Jalan-Jalan ke Lorong Bawah Tanah dengan Pemandu yang Pikun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.138239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lukisan-abstrak.md",
+      "title": "Misteri Pemandu Wisata yang Melukis Abstrak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.139513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-lukisan-gua.md",
+      "title": "Misteri Tur Kota dan Lukisan Gua yang Tak Mengenal Waktu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.140011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Misteri Tur Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.140011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-lupa.md",
+      "title": "Wisata Kota dan Misteri Tas yang Menguap",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.141050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-makan.md",
+      "title": "Perjalanan Kuliner di Kota yang Tak Pernah Lapar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.141050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-makanan-fermentasi.md",
+      "title": "Wisata Kota dan Rahasia Makanan Fermentasi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.141050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mandi.md",
+      "title": "Tur Kota dengan Panduan yang Mandinya Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.142052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-manusia-masa-depan.md",
+      "title": "Tur Kota dengan Panduan Masa Depan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.142904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-manusia-purba.md",
+      "title": "Tur Kota Berujung Zaman Batu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.142904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-marketing.md",
+      "title": "Panduan Nyeleneh Wisata Kota dan Marketing yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.142904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-martabak.md",
+      "title": "Wisatawan, Martabak, dan Rahasia Kota yang Terlupakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.143905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-mata-uang-kuno.md",
+      "title": "Liburan di Kota dengan Kupon Kuno",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.144701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-matahari-terbenam.md",
+      "title": "Matahari Terbenam yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.144701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-matahari-terbit.md",
+      "title": "Wisata Kota Paling Spektakuler yang Dimulai Jam 3 Pagi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.145703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-matematika.md",
+      "title": "Tur Kota yang Dibimbing oleh Teorema Pythagoras",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.145703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-memasak.md",
+      "title": "Panduan Wisata Kuliner dengan Panduan yang Bukan Pemandu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.146508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-membaca-terbalik.md",
+      "title": "Panduan Wisata Terbalik yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.146508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-membaca.md",
+      "title": "Panduan Wisata Kota dan Klub Membaca untuk Para Pecinta Kebingungan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.146508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mengantuk.md",
+      "title": "Panduan Wisata Kota dengan Efek Samping Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.147909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-mengetik.md",
+      "title": "Tour Kota dan Perang Tik Keyboard",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.148362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-menguap-ngantuk.md",
+      "title": "Tur Kota dan Misteri Menguap yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.148362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mental-baja.md",
+      "title": "Pemandu Wisata dengan Mental Baja",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.149364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mikroskop.md",
+      "title": "Tur Kota dan Mikroskop: Panduan Antara Lensa dan Chaos",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.149364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mimpi-buruk.md",
+      "title": "Tur Kota yang Berakhir di Lorong Mimpi Terburuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.150153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-mimpi.md",
+      "title": "Tur Kota yang Berakhir di Alam Mimpi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.150153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-miniatur-hewan-plastik.md",
+      "title": "Miniatur Hewan Plastik dan Rahasia Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.151155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-minuman-non-alkohol.md",
+      "title": "Tur Kota dan Misteri Jus Jeruk Ekstra Rahasia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.151155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-minuman-soda.md",
+      "title": "Tur Misterius dan Soda Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.152337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-minyak-angin.md",
+      "title": "Misteri Aroma Mentol di Balik Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.152337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-monitor-CRT-hitam-putih.md",
+      "title": "Wisata Kota dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.152337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-msg-monosodium-glutamat.md",
+      "title": "Tur Kota MSG dan Misteri Rasa Umami",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.153339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-mumi-mesir.md",
+      "title": "Tur Kota dan Kejadian Mumi yang Mengejutkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.153931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-musik-instrumental.md",
+      "title": "Tur Misterius dan Konduktor yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.153931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-musim-gugur.md",
+      "title": "Misteri Daun Gugur dan Tur Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.154933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-nada-musik.md",
+      "title": "Simfoni Kota yang Berantakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.154933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-nafsu-makan.md",
+      "title": "Tur Kota dan Misteri Lapar Tak Terpuaskan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.154933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-nasi.md",
+      "title": "Tur Kota yang Membawa Nasi ke Level Baru",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.156219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Pemandu Wisata yang Tak Konsisten",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.156219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-nelayan.md",
+      "title": "Tur Kota dan Nelayan yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.156219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-nostalgia.md",
+      "title": "Tur Nostalgia Kota yang Berakhir di Jalan Buntu Logika",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.157222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-novel-klasik.md",
+      "title": "Tur Misteri Kota dan Novel yang Menggila",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.157222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-obat-batuk-sirup.md",
+      "title": "Tur Kota dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.157222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-obat-nyamuk.md",
+      "title": "Tur Kota dan Dilema Obat Nyamuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.158447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-olahraga-tinju.md",
+      "title": "Petualangan Wisata Tinju Kota yang Penuh Drama",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.159162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-otak-yang-cerdas.md",
+      "title": "Tur Kota yang Tidak Menyadari Kejeniusan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.159162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Keajaiban Wisata Kota dan Pacuan Keong Raksasa",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.160164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-papan-reklame.md",
+      "title": "Tur Kota dan Misteri Papan Reklame yang Tidak Konsisten",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.160164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-paracetamol.md",
+      "title": "Tur Kota dan Dosis Paracetamol Ajaib",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.160164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pasar-tradisional.md",
+      "title": "Petualangan Wisatawan dan Misteri Kerupuk Berbunyi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.161519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pedang-plastik.md",
+      "title": "Wisata Kota dan Pedang Plastik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.161519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pejalan-kaki.md",
+      "title": "Tur Kota yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.161519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pelangi-sore.md",
+      "title": "Tur Pemandu Kota dan Fenomena Pelangi yang Mencurigakan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.162522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pembaca-berita.md",
+      "title": "Wisata Kota dengan Panduan Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.162522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-penemuan-bersejarah.md",
+      "title": "Tur Misterius dan Penemuan Peninggalan yang Nyaris Tidak Penting",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.162522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pengetahuan-trivia.md",
+      "title": "Liburan Penuh Trivia dan Pengemudi yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.164500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-penggemukan-ternak.md",
+      "title": "Tur Kota dan Sapi Gemuk di Balik Misteri Papan Petunjuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.164500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-penghuni-apartemen.md",
+      "title": "Tur Kota dan Misteri Madu Kamar Sebelah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.164500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-penghuni-gua.md",
+      "title": "Panduan Wisata Gua dan Kacau Balau Kota Tepi Sungai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.165522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-penjual-kaki-lima.md",
+      "title": "Misteri Tur Kota dan Penjual Serba Ada",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.165522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-penyakit-karangan.md",
+      "title": "Tur Misterius dan Wabah Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.166759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-penyu.md",
+      "title": "Wisata Penyu dan Panduan Kota yang Terlalu Antusias",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.166759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-perang-makanan.md",
+      "title": "Tur Kota dan Perang Makanan yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.166759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-perayaan-tahun-baru.md",
+      "title": "Panduan Wisata Kota yang Berakhir dengan Kembang Api Kegagalan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.168032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-perbaikan-jalan.md",
+      "title": "Perjalanan Wisata yang Terganggu oleh \"Operasi Besar-Besaran\"",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.168032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-perbaikan-rumah.md",
+      "title": "Panduan Tur Kota dan Renovasi Bohongan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.169033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-percabangan-jalan-yang-membingungkan.md",
+      "title": "Wisata Kota dan Misteri Jalan yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.169033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-perikanan.md",
+      "title": "Panduan Wisata Kota Khusus Pecinta Ikan dan Keanehan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.169033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-perisa-makanan-buatan.md",
+      "title": "Wisata Kota dan Keajaiban Perisa Buatan di Tourisme Aroma-Ville",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.170342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-perjalaman-antariksa.md",
+      "title": "Tur Kota dengan Tiket ke Orbit",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.170342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-perjalanan-darat.md",
+      "title": "Petualangan Wisatawan dan Bus yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.170342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Tur Kota yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.171649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-perjalanan-udara.md",
+      "title": "Tur Kota dan Koper yang Dicurigai Sebagai Alien",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.171649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-permainan-kartu.md",
+      "title": "Panduan Wisata Kota Rahasia dan Kartu Takdir Setumpuk",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.171649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-permainan-sulap.md",
+      "title": "Tur Kota dan Pesulap yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.172651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-permainan-ular-tangga.md",
+      "title": "Wisata Kota dan Ular Tangga Terbesar di Seantero Negeri",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.173377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-permen-coklat.md",
+      "title": "Tur Coklat dan Rahasia di Balik Bangunan Berkubah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.173377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-permen-rasa-baru.md",
+      "title": "Tur Rahasia dan Permen Rasa Misteri",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.174326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-persaingan-antar-kementrian.md",
+      "title": "Destinasi Kota dan Kementerian yang Saling Tikam",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.174326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan di Kota dengan Seekor Lemur-Kuda",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.175348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tur Kota dan Tanaman yang Merasa Punya Identitas Krisis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.175348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pesawat-antik.md",
+      "title": "Tur Kota dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.176333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pesta-tidak-jelas.md",
+      "title": "Petualangan Absurd di Kota dengan Pesta Tanpa Definisi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.176333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-peta-dunia.md",
+      "title": "Peta Dunia Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.177464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-petir-menyambar.md",
+      "title": "Panduan Wisata Kota yang Berakhir dengan Petir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.177464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-piano.md",
+      "title": "Tur Kota dan Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.178466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pikiran.md",
+      "title": "Wisata Kota dan Misteri Pikiran",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.178466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pintu-gerbang.md",
+      "title": "Wisata Gerbang Kota dengan Panduan yang Tak Kenal Takdir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.178466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-piring-terbang.md",
+      "title": "Piring Terbang dan Tur Kota: Sebuah Kolaborasi Wisata yang Tidak Biasa",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.179696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pisau.md",
+      "title": "Wisata Kota dan Pisau yang Menciptakan Kekacauan Tidak Sengaja",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.179696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pistol-air.md",
+      "title": "Tur Kota dan Insiden Pistol Air yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.179696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pizza.md",
+      "title": "Panduan Wisata Kota dan Pizza Teraneh di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.180988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-plester-luka.md",
+      "title": "Wisata Kota dan Plester Luka yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.180988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pohon-tertinggi.md",
+      "title": "Wisata Kota dan Pohon Tertinggi yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.181990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-politik-nasional.md",
+      "title": "Tur Misterius di Kota Sembarang dengan Menteri Pariwisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.181990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-pomade.md",
+      "title": "Perjalanan Wisata Kota yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.181990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-poster-pengumuman.md",
+      "title": "Tur Kota yang Terjebak dalam Poster",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.183295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-printer-makanan-3D.md",
+      "title": "Tur Kota dan Printer Makanan 3D: Sebuah Perjalanan Rasa dan Logika yang Melelahkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.183295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-procrastination.md",
+      "title": "Wisata Kota yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.183295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-protein-shake.md",
+      "title": "Tur Kota dan Misteri Protein Shake yang Menghilang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.184298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-pupuk-kandang.md",
+      "title": "Petualangan Aneh Paket Wisata Kota dan Pupuk Kandang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.184298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-putri-duyung.md",
+      "title": "Tur Kota yang Berakhir di Sirip Putri Duyung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.185521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rakit.md",
+      "title": "Wisata Kota dan Misteri Rakit yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.185521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rambu-lalu-lintas-baru.md",
+      "title": "Tanda Arah Misterius dan Turis yang Terlalu Taat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.186337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rambut-palsu.md",
+      "title": "Jalan-Jalan Dengan Rambut Palsu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.186337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-ramuan-minuman.md",
+      "title": "Misteri Panduan Wisata dan Esensi Jeruk Kebahagiaan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.187339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ransum-makanan.md",
+      "title": "Wisata Kota dan Ransum Makanan: Panduan Tak Terlihat untuk Turis yang Mudah Bingung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.187339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rasa-malas.md",
+      "title": "Panduan Wisata Malas Kota Paling Tidak Efisien Sedunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.187339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rasa-penasaran.md",
+      "title": "Satu Hari dengan Pemandu Wisata yang Tidak Menemukan Jalan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.188668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rasi-bintang.md",
+      "title": "Panduan Tur Wisata Kota dan Rasi Bintang oleh Pemandu yang Tak Pernah Melihat Bintang",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.188668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rawa-yang-seram.md",
+      "title": "Rawa Misteri dan Pemandu Wisata yang Tidak Pernah Menjawab Pertanyaan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.189725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-rejeki-nomplok.md",
+      "title": "Tur Kota dengan Bonus Uang yang Tidak Bisa Ditolak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.189725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-reklamasi-pantai.md",
+      "title": "Tur Kota Terbaik dan Keajaiban Dataran Lumpur yang Diragukan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.189725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rempah-rempah.md",
+      "title": "Pemandu Wisata dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.190727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rental-kendaraan-aneh.md",
+      "title": "Wisata Kota dan Kendaraan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.190727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-resep-nenek.md",
+      "title": "Tur Kota dan Misteri Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.192220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-restoran.md",
+      "title": "Misteri Tur Kota dan Restoran Tak Terlihat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.192220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-ribuan-akun-gmail.md",
+      "title": "Wisata Kota dan Misteri Ribuan Email",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.192220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-robot.md",
+      "title": "Kota Turistik dan Robot Pandu Ingin Pensiun",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.193222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rumah-kosong.md",
+      "title": "Tur Misterius dan Rumah Kosong yang Tiba-tiba Penuh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.193222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-rusa.md",
+      "title": "Rusa Rambu-Rambu dan Panduan Wisata Kota yang Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.194470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sambal-pedas.md",
+      "title": "Sambal Pedas yang Mengubah Peta Wisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.194470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tur Kota dengan Panduan Samurai yang Bingung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.194470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sarung-tangan.md",
+      "title": "Tur Kota yang Hampir Membinasakan Industri Sarung Tangan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.195960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-science-fiction.md",
+      "title": "Tur Misterius Kota dengan Pemandu Waktu-Tertinggal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.196982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sejarah.md",
+      "title": "Tur Misteri Sejarah Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.196982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Tur Kota Keabsurdan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.198009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-selfie.md",
+      "title": "Panduan Wisata Kota yang Mengubah Hidup (Sesuai Janji Brosurnya)",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.198009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-semak-belukar.md",
+      "title": "Tur Kota dan Semak Belukar: Kombinasi yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.198009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-semboyan-perusahaan.md",
+      "title": "Kota yang Hidup dengan Semboyan yang Salah Paham",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.199043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-senapan-mainan.md",
+      "title": "Tur Kota dan Senapan Mainan: Panduan Bertahan Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.199043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-seniman-jalanan.md",
+      "title": "Tur Penuh Keajaiban dengan Pemandu yang Salah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.200068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sepatu-berhak-tinggi.md",
+      "title": "Tur Misteri dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.200068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-sepatu-roda.md",
+      "title": "Kota yang Terlalu Datar untuk Sepatu Roda",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.201095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Panduan Wisata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.201095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-serangan-hama.md",
+      "title": "Wisata Kota dan Para Lalat yang Menyabotase Pemandu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.202122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-serangga.md",
+      "title": "Kota Turis dan Kumbang Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.202122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-siaran-radio.md",
+      "title": "Panduan Ajaib Wisata Kota yang Disiarkan Langsung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.203156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-sinar-laser.md",
+      "title": "Tur Kota yang Berakhir dengan Kebakaran Laser",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.203156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-singkongubi.md",
+      "title": "Petualangan Pemandu Wisata dan Misteri Ubi Raksasa",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.204183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sinyal-asap.md",
+      "title": "Tur Kota dan Sinyal Asap: Panduan Wisata yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.204183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sirkus.md",
+      "title": "Perjalanan Kota dan Misteri Gajah Berkacamata",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.204183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-sistem-operasi-DOS.md",
+      "title": "Perjalanan Kota dan Kegilaan DOS",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.205209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sketsa-wajah.md",
+      "title": "Tur Kota dan Sketsa Wajah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.205209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-skripsi-mahasiswa.md",
+      "title": "Petualangan Skripsi dan Wisata Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.206257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-soto-jenis-baru.md",
+      "title": "Soto Wisata dan Misteri Panduan Kota Aneh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.206257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sound-effects.md",
+      "title": "Tur Kota dan Misteri Suara yang Menggelegar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.207291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-spidol-warna.md",
+      "title": "Misteri Tur Kota dan Spidol Warna-Warni",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.207291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pemandu Wisata yang Selalu Tahu Segalanya",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.207291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-suara-atau-jejak-hewan.md",
+      "title": "Panduan Wisata Kota dan Misteri Jejak Kaki Burung Onta",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.208318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-suara-bising.md",
+      "title": "Panduan Wisata Kota Paling Bising Sedunia",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.208318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-suara-jangkrik.md",
+      "title": "Misteri Wisata Kota dan Jangkrik yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.209345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sumber-energi.md",
+      "title": "Tur Misterius dan Energi yang Tidak Mungkin Habis",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.209345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-sumpit.md",
+      "title": "Misteri Sumpit dan Tur Kota Penuh Intrik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.210358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sungai.md",
+      "title": "Tur Sungai Penuh Drama dan Pemandu yang Tidak Terlalu Kompeten",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.210358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-sunyi-senyap.md",
+      "title": "Tur Kota dan Misteri Keheningan Absolut",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.210358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-supermarket.md",
+      "title": "Panduan Wisata Kota Termewah yang Berakhir di Lorong Diskon Supermarket",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.211389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-supernova-bintang.md",
+      "title": "Tur Kota yang Berakhir dengan Supernova",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.211389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-surat-dalam-botol.md",
+      "title": "Misteri Wisata Kota dan Surat dalam Botol",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.212624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-surplus-panen.md",
+      "title": "Panen Tebu, Turis Asing, dan Misteri Gudang Gula",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.212624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-suvenir-wisata.md",
+      "title": "Petualangan Pemandu Wisata dan Misteri Kaos Bertuliskan Nama Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.213647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-taman-bunga-liar.md",
+      "title": "Tur Misterius dan Taman Bunga Liar yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.213647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tambak-ikan.md",
+      "title": "Panduan Tanpa Petunjuk Menuju Tambak Ikan Misterius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.214673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tanaman-karnivora.md",
+      "title": "Perjalanan Wisata yang Menjebak dan Tanaman Pemakan Segala",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.214673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tanaman-langka.md",
+      "title": "Tur Unik dan Misterius ke Taman Tanaman yang Hampir Punah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.215707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tur Kota dan Tomat Berbulu: Keajaiban Masa Depan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.215707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tanda-baca-tambahan.md",
+      "title": "Tur Kota dan Drama Tanda Baca yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.215707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tanda-tangan.md",
+      "title": "Tanda Tangan yang Menyelamatkan Pariwisata Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.216734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tarian-hujan.md",
+      "title": "Wisata Kota dan Tarian Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.216734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tas-belanja.md",
+      "title": "Tas Belanja Misterius di Tengah Tur Kota",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.217762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tata-bahasa.md",
+      "title": "Tur Kota dan Tata Bahasa yang Melenceng",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.217762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-teka-teki.md",
+      "title": "Tur Misterius di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.218786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-telegram.md",
+      "title": "Telegram Kota dan Tur Pemandu yang Meragukan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.218786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-telepati.md",
+      "title": "Tur Misterius di Kota dengan Sentuhan Telepati",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.218786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-telur-mata-sapi.md",
+      "title": "Wisata Kota dan Konspirasi Telur Mata Sapi",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.219819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tenaga-nuklir.md",
+      "title": "Wisata Kota dan Reaktor Nuklir: Kombinasi yang Menggelegar",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.219819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-teropong.md",
+      "title": "Melihat Kota dengan Cara yang Salah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.220846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tersandung.md",
+      "title": "Wisata yang Tersandung oleh Takdir",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.220846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-tidur.md",
+      "title": "Panduan Wisata Kota yang Tidak Sengaja Berubah Menjadi Panduan Tidur Nyenyak",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.221893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-toko-buku-loak.md",
+      "title": "Petualangan Pemandu Wisata Berhidung Tajam dan Buku yang Tidak Pernah Laku",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.221893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tokoh-figuran.md",
+      "title": "Tur Kota dan Misteri Pemandu Tak Terlihat",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.222920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kota Tanpa Jejak dan Tombol Setuju yang Mengintai",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.222920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-traktiran.md",
+      "title": "Petualangan Kuliner dengan Panduan Kota yang Bingung",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.222920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-traktor.md",
+      "title": "Wisata Traktor dan Kota yang Tidak Sengaja Menjadi Hit Internasional",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.223954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-trenggiling.md",
+      "title": "Wisata Kota dan Trenggiling yang Mempertanyakan Tujuan Hidup (Tapi Tidak Secara Serius)",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.223954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-tulisan-sandi.md",
+      "title": "Misteri Wisata Kota dan Tulisan Sandi yang Tidak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.224981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-turis-dari-planet-lain.md",
+      "title": "Tur Kota dan Turis Antarplanet yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.224981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-udara-pegunungan.md",
+      "title": "Festival Angin yang Salah Paham",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.226007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-ukiran-tangan.md",
+      "title": "Perjalanan Ukiran Misterius di Kota Tangan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.226007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-vampir.md",
+      "title": "Wisata Kota dan Vampir yang Tidak Sengaja Jadi Pemandu Tur",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.227036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-vitamin-C.md",
+      "title": "Tur Jeruk dan Misteri Kota yang Menggelitik",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.227786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-waktu.md",
+      "title": "Tur Kota yang Menyebabkan Jet Lag Waktu Lokal",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.227786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-warung-pojok.md",
+      "title": "Wisata Kota dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.228788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Tur Misteri dan Rahasia Pemandu Berbulu",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.228788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-wisata-alam.md",
+      "title": "Paket Wisata Dua Dunia yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.229538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-kota-zebra.md",
+      "title": "Tur Kota dengan Zebra dan Panduan yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.229538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-kota-zombie.md",
+      "title": "Tur Kota Penuh Daya Tarik dan Jari yang Jatuh",
+      "path": "chatgpt/benda/Wisata Kota/wisata-kota-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.229538+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1783,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1783,
+  "lastUpdated": "2025-05-09T03:24:39.972657+00:00"
+}

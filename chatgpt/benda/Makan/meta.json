@@ -1,0 +1,3512 @@
+{
+  "name": "Makan",
+  "path": "chatgpt/benda/Makan",
+  "files": [
+    {
+      "name": "makan-Ayam.md",
+      "title": "Restoran Ayam yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.925469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Balon-Udara.md",
+      "title": "Restoran Terapung dan Chef Berjiwa Penerbang",
+      "path": "chatgpt/benda/Makan/makan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.926808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Ban-Bekas.md",
+      "title": "Restoran Ban dan Rasa",
+      "path": "chatgpt/benda/Makan/makan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.926808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Bantal-Guling.md",
+      "title": "Hidangan Tengah Malam dan Klub Rahasia Bantal Guling",
+      "path": "chatgpt/benda/Makan/makan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.927808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Batu-Bata.md",
+      "title": "Sebuah Restoran dengan Menu Batu Bata",
+      "path": "chatgpt/benda/Makan/makan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.927808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Bawang-Putih.md",
+      "title": "Restoran Rahasia dan Kultus Bawang Putih",
+      "path": "chatgpt/benda/Makan/makan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.928845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Bebek.md",
+      "title": "Bebek Panggang dan Misteri Restoran Tanpa Koki",
+      "path": "chatgpt/benda/Makan/makan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.928845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Beras.md",
+      "title": "Klub Beras dan Rahasia Nasi Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.928845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Botol-Kaca.md",
+      "title": "Strategi Makan Rahasia Botol Kaca",
+      "path": "chatgpt/benda/Makan/makan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.930163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Buku-Catatan.md",
+      "title": "Restoran Misterius dan Buku Catatan Menu Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.930163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Bunga-Mawar.md",
+      "title": "Restoran Mawar dan Kecanggungan yang Tidak Terduga",
+      "path": "chatgpt/benda/Makan/makan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.930163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Cendol.md",
+      "title": "Ketika Cendol Menyelamatkan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Makan/makan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.931523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Cermin.md",
+      "title": "Restoran Pantulan dan Masalah Identitas Kuliner",
+      "path": "chatgpt/benda/Makan/makan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.931523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan dan Restoran Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.931523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Panduan Hidup",
+      "path": "chatgpt/benda/Makan/makan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.932831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-kupu dan Seni Makan yang Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.932831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Donat.md",
+      "title": "Donat Keramat dan Konferensi Nasional Pemakan Serius",
+      "path": "chatgpt/benda/Makan/makan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.932831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Drama-Radio.md",
+      "title": "Jamuan Rahasia di Studio Radio",
+      "path": "chatgpt/benda/Makan/makan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.933833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Ember-air.md",
+      "title": "Restoran Ember dan Filosofi Makan Basah",
+      "path": "chatgpt/benda/Makan/makan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.933833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Gamelan.md",
+      "title": "Kompetisi Makan Nasi Pecel Sambil Main Gamelan",
+      "path": "chatgpt/benda/Makan/makan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.934968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Gelas.md",
+      "title": "Kompetisi Gelas Kosong Paling Serius di Dunia",
+      "path": "chatgpt/benda/Makan/makan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.934968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Gudang.md",
+      "title": "Gudang Pasta Palsu dan Misteri Saus yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Makan/makan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.935968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Halaman-rumah.md",
+      "title": "Pesta Makanan Halaman yang Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.935968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Ikan-tuna.md",
+      "title": "Restoran Tuna yang Gagal Paham",
+      "path": "chatgpt/benda/Makan/makan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.937022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Jalan-Setapak.md",
+      "title": "Makan di Jalan Setapak yang Memicu Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Makan/makan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.937022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding Restoran 24 Jam",
+      "path": "chatgpt/benda/Makan/makan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.937022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Jendela.md",
+      "title": "Restoran dengan Pemandangan Jendela Paling Tidak Berguna",
+      "path": "chatgpt/benda/Makan/makan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.938215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Jeruk.md",
+      "title": "Misteri Jeruk yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Makan/makan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.938215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kacang.md",
+      "title": "Misteri Kacang yang Tidak Pernah Dikunyah",
+      "path": "chatgpt/benda/Makan/makan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.938215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kalkulator.md",
+      "title": "Restoran dengan Kalkulator di Setiap Meja",
+      "path": "chatgpt/benda/Makan/makan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.939218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kambing.md",
+      "title": "Restoran Eksklusif Kambing Gourmet",
+      "path": "chatgpt/benda/Makan/makan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.939218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kasur.md",
+      "title": "Restoran Kasur: Tempat Tidur yang Mengenyangkan",
+      "path": "chatgpt/benda/Makan/makan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.939218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kebun-binatang.md",
+      "title": "Restoran Rasa Hutan di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Makan/makan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.940358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Keju.md",
+      "title": "Keju Terakhir di Dunia dan Kompetisi Paling Aneh dalam Sejarah",
+      "path": "chatgpt/benda/Makan/makan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.940358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Restoran dengan Aturan Gila",
+      "path": "chatgpt/benda/Makan/makan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.941566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng Tak Pernah Dingin",
+      "path": "chatgpt/benda/Makan/makan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.941566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kerajinan-tangan.md",
+      "title": "Kreasi Kue dari Resep yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.942711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Keranjang.md",
+      "title": "Revolusi Keranjang Piknik di Desa Nasi Hangat",
+      "path": "chatgpt/benda/Makan/makan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.942711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kereta-Api.md",
+      "title": "Perjalanan Kereta Api Tanpa Menu Tapi Penuh Rasa",
+      "path": "chatgpt/benda/Makan/makan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.942711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Kertas.md",
+      "title": "Misteri Restoran Menu Kertas",
+      "path": "chatgpt/benda/Makan/makan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.944148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kipas-Angin.md",
+      "title": "Kompetisi Makan dan Kipas Angin",
+      "path": "chatgpt/benda/Makan/makan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.944148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk dan Katering Pernikahan Terburuk",
+      "path": "chatgpt/benda/Makan/makan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.944148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Korek-Api.md",
+      "title": "Restoran Api dan Menu yang Menggugah Imajinasi",
+      "path": "chatgpt/benda/Makan/makan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.944148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kue-lebaran.md",
+      "title": "Teka-Teki Kue Lebaran yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.945503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Kunci-Gembok.md",
+      "title": "Restoran Terkunci dan Hidangan Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.946206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Lampu-Minyak.md",
+      "title": "Restoran Lampu Minyak dan Makan Malam yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Makan/makan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.946206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Lem-Uhu.md",
+      "title": "Lem Uhu dan Seni Gastronomi yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Makan/makan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.946206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Lilin.md",
+      "title": "Lilin, Makan Malam, dan Filosofi Kejujuran yang Terbakar",
+      "path": "chatgpt/benda/Makan/makan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.947513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Lonceng.md",
+      "title": "Masakan Misterius dan Lonceng Kesabaran",
+      "path": "chatgpt/benda/Makan/makan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.947513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Madu-Murni.md",
+      "title": "Madu Murni dan Misteri Restoran Tersembunyi",
+      "path": "chatgpt/benda/Makan/makan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.948515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Mainan-Anak-anak.md",
+      "title": "Festival Kue dan Mainan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Makan/makan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.948515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Mangga.md",
+      "title": "Mangga yang Menentukan Nasib Festival Makan",
+      "path": "chatgpt/benda/Makan/makan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.948515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Meja.md",
+      "title": "Konferensi Meja Bundar dan Ritus Makan Malam",
+      "path": "chatgpt/benda/Makan/makan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.950182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Menu-sarapan.md",
+      "title": "Revolusi Omelet di Kantin Sudut Jalan",
+      "path": "chatgpt/benda/Makan/makan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.950182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Mie-Instan.md",
+      "title": "Konferensi Tingkat Tinggi Mie Instan dan Kehidupan yang Terlalu Serius",
+      "path": "chatgpt/benda/Makan/makan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.951184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Nanas-Kaleng.md",
+      "title": "Grand Kompetisi Nanas Kaleng dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.951184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Nyamuk.md",
+      "title": "Nyamuk Makan Malam yang Bingung",
+      "path": "chatgpt/benda/Makan/makan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.951184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Obeng.md",
+      "title": "Restoran dengan Menu Reparasi",
+      "path": "chatgpt/benda/Makan/makan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.952534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Oreo.md",
+      "title": "Kompetisi Oreo Tanpa Gigitan",
+      "path": "chatgpt/benda/Makan/makan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.952534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Pakan-Ternak.md",
+      "title": "Revolusi Kuliner di Ladang Ternak",
+      "path": "chatgpt/benda/Makan/makan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.953535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Paku.md",
+      "title": "Restoran Paku dan Sajian Renyah yang Menggugah Selera",
+      "path": "chatgpt/benda/Makan/makan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.953535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Panci.md",
+      "title": "Panci Misterius dan Klub Makan Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.953535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Patung.md",
+      "title": "Patung yang Menjadi Menu Utama",
+      "path": "chatgpt/benda/Makan/makan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.954652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Pelelangan.md",
+      "title": "Lelang Makan Yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.954652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Permen-Karet.md",
+      "title": "Kompetisi Kuliner Permen Karet",
+      "path": "chatgpt/benda/Makan/makan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.956038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Piring.md",
+      "title": "Seni Menguasai Piring",
+      "path": "chatgpt/benda/Makan/makan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.956038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Pisang.md",
+      "title": "Pisang yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Makan/makan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.956038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Pohon-kelapa.md",
+      "title": "Makan Siang di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Makan/makan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.957300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Roti-Bakar.md",
+      "title": "Perdebatan Roti Bakar di Meja Bundar",
+      "path": "chatgpt/benda/Makan/makan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.957300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Roti-Tawar.md",
+      "title": "Roti Tawar dan Konspirasi Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Makan/makan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.957300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sabun.md",
+      "title": "Restoran Gourmet Sabun: Revolusi Rasa yang Membuihkan Dunia",
+      "path": "chatgpt/benda/Makan/makan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.958301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Sup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.958301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Sapi.md",
+      "title": "Festival Makan Sapi yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Makan/makan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.959584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Sapu-Lidi.md",
+      "title": "Akademi Kuliner dan Sapu Lidi Revolusioner",
+      "path": "chatgpt/benda/Makan/makan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.959584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Selai-Kacang.md",
+      "title": "Selai Kacang dan Konspirasi Restoran All You Can Eat",
+      "path": "chatgpt/benda/Makan/makan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.959584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Selang-Air.md",
+      "title": "Restoran Dengan Selang Air Otomatis",
+      "path": "chatgpt/benda/Makan/makan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.960755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Semangka.md",
+      "title": "Klub Rahasia Makan Semangka Tengah Malam",
+      "path": "chatgpt/benda/Makan/makan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.960755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sendok-garpu.md",
+      "title": "Restoran dengan Aturan Meja yang Menggelikan",
+      "path": "chatgpt/benda/Makan/makan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.961756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sepatu.md",
+      "title": "Restoran Sepatu Rasa Empat Musim",
+      "path": "chatgpt/benda/Makan/makan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.962106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Setrika.md",
+      "title": "Restoran Setrika dan Hidangan ala Tekstil",
+      "path": "chatgpt/benda/Makan/makan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.962106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sikat-Gigi.md",
+      "title": "Restoran Gigi Bersih: Revolusi Kuliner dan Kebersihan Gusi",
+      "path": "chatgpt/benda/Makan/makan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.963108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sisir.md",
+      "title": "Misteri Sisir Restoran Tiga Gigi",
+      "path": "chatgpt/benda/Makan/makan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.963108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Sofa.md",
+      "title": "Sofa dan Strategi Makan yang Tak Berujung",
+      "path": "chatgpt/benda/Makan/makan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.963108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sosis.md",
+      "title": "Kompetisi Sosis Terpanjang di Dunia yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Makan/makan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.964373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Sprei.md",
+      "title": "Masalah Besar Di Restoran Bertema Sprei",
+      "path": "chatgpt/benda/Makan/makan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.964373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Susu-Kaleng.md",
+      "title": "Revolusi Susu Kaleng di Desa Lelah Makan",
+      "path": "chatgpt/benda/Makan/makan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.965172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Tanaman-hias.md",
+      "title": "Restoran yang Menghidangkan Tanaman Hias",
+      "path": "chatgpt/benda/Makan/makan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.965172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misi Kuliner Rahasia",
+      "path": "chatgpt/benda/Makan/makan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.966065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Teh-Hijau.md",
+      "title": "Restoran Teh Hijau dan Kebangkitan Revolusi Serbet",
+      "path": "chatgpt/benda/Makan/makan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.966816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Telur-Asin.md",
+      "title": "Kompetisi Kuliner Telur Asin Paling Inovatif (dan Tak Masuk Akal)",
+      "path": "chatgpt/benda/Makan/makan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.966816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Konspirasi Klub Penikmat Makanan Tidak Biasa",
+      "path": "chatgpt/benda/Makan/makan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.966816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Terompet.md",
+      "title": "Grand Orkestra Makan Siang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.967818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Restoran Tanpa Meja",
+      "path": "chatgpt/benda/Makan/makan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.967818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-Uang-receh.md",
+      "title": "Restoran Uang Receh dan Filosofi Hidangan Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.969003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Krisis Identitas di Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Makan/makan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.969003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Wortel.md",
+      "title": "Perjamuan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.969003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-Yoghurt.md",
+      "title": "Perang Yoghurt di Kantin Kantor",
+      "path": "chatgpt/benda/Makan/makan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.970005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-action-figure.md",
+      "title": "Restoran yang Menghidangkan Perang Miniatur",
+      "path": "chatgpt/benda/Makan/makan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.970005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-akrobat.md",
+      "title": "Sirkus Kuliner dan Misteri Roti Lenyap",
+      "path": "chatgpt/benda/Makan/makan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.971173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-akuarium.md",
+      "title": "Restoran Akuarium dan Misteri Ikan Goreng yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Makan/makan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.971173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-album-foto.md",
+      "title": "Kisah Kuliner Kenangan dan Keajaiban Pencahayaan",
+      "path": "chatgpt/benda/Makan/makan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.971978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-alien-miskroskopis.md",
+      "title": "Restoran Mikroba dan Bahaya Salad Kosmik",
+      "path": "chatgpt/benda/Makan/makan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.971978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-alternatif-dari-internet.md",
+      "title": "Layanan Makan Digital dan Revolusi Nasi yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.971978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-alun-alun.md",
+      "title": "Festival Makan Tak Terlihat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Makan/makan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.973006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-alur-cerita.md",
+      "title": "Restoran dengan Menu Tak Kelihatan",
+      "path": "chatgpt/benda/Makan/makan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.973006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-anggota-DPR.md",
+      "title": "Rapat Rahasia dan Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.974209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-angin-ribut.md",
+      "title": "Restoran Angin Topan",
+      "path": "chatgpt/benda/Makan/makan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.974209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-angin.md",
+      "title": "Restoran Angin dan Misteri Makanannya",
+      "path": "chatgpt/benda/Makan/makan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.974209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-anjing-laut.md",
+      "title": "Restoran dengan Menu yang Sangat Basah",
+      "path": "chatgpt/benda/Makan/makan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.975444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-arsip-digital.md",
+      "title": "Arsip Digital Makanan dengan Rasa yang Diragukan",
+      "path": "chatgpt/benda/Makan/makan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.975444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-arsip-rahasia.md",
+      "title": "Sup Ayam dan Arsip Rahasia",
+      "path": "chatgpt/benda/Makan/makan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.975444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-asam-cuka.md",
+      "title": "Restoran Asam Cuka dan Misteri Meja Empat Belas",
+      "path": "chatgpt/benda/Makan/makan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.976741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Makan Siang Berjangka Panjang",
+      "path": "chatgpt/benda/Makan/makan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.976741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-audisi-superhero.md",
+      "title": "Restoran yang Mencari Pahlawan",
+      "path": "chatgpt/benda/Makan/makan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.977743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-awan-mendung.md",
+      "title": "Restoran Langit Mendung",
+      "path": "chatgpt/benda/Makan/makan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.977743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-ayam-goreng.md",
+      "title": "Menu Rahasia Ayam Goreng Pak Gunadi",
+      "path": "chatgpt/benda/Makan/makan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.977743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-badai-salju.md",
+      "title": "Restoran Salju dan Misteri Sup Tak Berbatas",
+      "path": "chatgpt/benda/Makan/makan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.979045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bajak-laut.md",
+      "title": "Kapten Kroket dan Perjamuan Terlarang",
+      "path": "chatgpt/benda/Makan/makan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.979045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-baju-baru.md",
+      "title": "Rahasia Restoran Lima Bintang dan Pesta Baju Baru",
+      "path": "chatgpt/benda/Makan/makan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.980046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-baju-bekas.md",
+      "title": "Warung Makan Serba Baju",
+      "path": "chatgpt/benda/Makan/makan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.980510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-baju-hazmat.md",
+      "title": "Restoran Teraman di Dunia",
+      "path": "chatgpt/benda/Makan/makan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.980510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bakso.md",
+      "title": "Misteri Bakso Terbesar di Dunia",
+      "path": "chatgpt/benda/Makan/makan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.980510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-balsem-gosok.md",
+      "title": "Restoran Terapi dan Teknik Gosok-Gosok",
+      "path": "chatgpt/benda/Makan/makan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.981511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-banjir.md",
+      "title": "Restoran Terapung dan Tragedi Sepiring Sup",
+      "path": "chatgpt/benda/Makan/makan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.981511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Restoran dengan Menu Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Makan/makan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.982708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-barang-retro.md",
+      "title": "Klub Sandwich dan Mesin Ketik di Tengah Kekacauan Kuliner",
+      "path": "chatgpt/benda/Makan/makan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.982708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-barang-teraneh-yang-dijual-online.md",
+      "title": "Makan Malam dengan Kursi Anti-Gravitasi dan Sendok Pemutar Otomatis",
+      "path": "chatgpt/benda/Makan/makan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.982708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bayangan.md",
+      "title": "Bayangan di Atas Piring",
+      "path": "chatgpt/benda/Makan/makan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.983710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bedak-talkum.md",
+      "title": "Revolusi Kuliner Bedak Talkum",
+      "path": "chatgpt/benda/Makan/makan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.983710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bekal-makanan.md",
+      "title": "Revolusi Bekal Kerja yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.984911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-bekal-piknik.md",
+      "title": "Piknik Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Makan/makan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.984911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-belalang.md",
+      "title": "Kursus Kuliner Belalang dan Kebangkitan Restoran Serangga",
+      "path": "chatgpt/benda/Makan/makan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.984911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-belanja-bulanan.md",
+      "title": "Strategi Belanja Bulanan dan Salad yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.986142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-benda-luar-angkasa-supermassive.md",
+      "title": "Restoran Terbesar di Alam Semesta",
+      "path": "chatgpt/benda/Makan/makan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.986142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berenang.md",
+      "title": "Restoran Renang Berkonsep Unik",
+      "path": "chatgpt/benda/Makan/makan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.986142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berita-dunia.md",
+      "title": "Kabar Dunia dan Makaroni yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Makan/makan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.987145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berjalan-mundur.md",
+      "title": "Klub Makan Mundur dan Filosofi Kacang Hijau",
+      "path": "chatgpt/benda/Makan/makan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.987145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berkedip.md",
+      "title": "Sekolah Kedip Kuliner dan Seni Mengunyah yang Terkontrol",
+      "path": "chatgpt/benda/Makan/makan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.988381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berkemah.md",
+      "title": "Piknik Gourmet di Tengah Hutan yang Salah",
+      "path": "chatgpt/benda/Makan/makan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.988381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-berkeringat.md",
+      "title": "Klub Makan Berkeringat di Balik Tembok Gym",
+      "path": "chatgpt/benda/Makan/makan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.988381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-berlari.md",
+      "title": "Lari Pagi dan Sandwich Pembalap",
+      "path": "chatgpt/benda/Makan/makan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.989746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bernyanyi.md",
+      "title": "Orkestra Makan Siang Terbesar di Dunia",
+      "path": "chatgpt/benda/Makan/makan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.989746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bersih-bersih-mingguan.md",
+      "title": "Komedi Mingguan di Tengah Kekacauan Pembersihan dan Makan Malam",
+      "path": "chatgpt/benda/Makan/makan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.990880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bersin.md",
+      "title": "Restoran dengan Larangan Bersin Paling Ketat di Dunia",
+      "path": "chatgpt/benda/Makan/makan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.990880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-beruang.md",
+      "title": "Restoran dengan Menu Khusus untuk Beruang",
+      "path": "chatgpt/benda/Makan/makan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.991882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bicara-cepat.md",
+      "title": "Restoran Cepat Bicara",
+      "path": "chatgpt/benda/Makan/makan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.991882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bintang-jatuh.md",
+      "title": "Perjamuan Kosmik dan Pertaruhan Sup Bawang",
+      "path": "chatgpt/benda/Makan/makan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.991882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bintang-laut.md",
+      "title": "Restoran Rasa Laut yang Tidak Sengaja",
+      "path": "chatgpt/benda/Makan/makan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.993170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-biografi.md",
+      "title": "Kisah Hidup Pak Gunawan Sang Ahli Sup Rasa Masa Lalu",
+      "path": "chatgpt/benda/Makan/makan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.993170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bioluminescence.md",
+      "title": "Restoran Cahaya Malam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.993170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-biskuit.md",
+      "title": "Biskuit yang Harus Dibuktikan",
+      "path": "chatgpt/benda/Makan/makan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.994394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bisnis-kripto-abal-abal.md",
+      "title": "Hidangan Tanpa Rasa dan Kripto Tanpa Nilai",
+      "path": "chatgpt/benda/Makan/makan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.994394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bola-plastik.md",
+      "title": "Makan Siang di Lapangan Olahraga Plastik",
+      "path": "chatgpt/benda/Makan/makan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.994394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-bonus-pembelian.md",
+      "title": "Restoran dengan Bonus yang Salah Paham",
+      "path": "chatgpt/benda/Makan/makan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.995696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-buah-ara.md",
+      "title": "Buah Ara dan Revolusi Menu Kantin",
+      "path": "chatgpt/benda/Makan/makan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.995696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-buah-labu.md",
+      "title": "Petualangan Kuliner Klub Penggemar Labu",
+      "path": "chatgpt/benda/Makan/makan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.995696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-buah-segar.md",
+      "title": "Klub Eksklusif Salad Buah dan Misteri Mangga Tak Berujung",
+      "path": "chatgpt/benda/Makan/makan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.996697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-budaya-amerika-americana.md",
+      "title": "Kompetisi Taco Terakhir di Kota Sumbang",
+      "path": "chatgpt/benda/Makan/makan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.996697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-budaya-jepang.md",
+      "title": "Sushi Rasa Melon dan Es Krim Wasabi",
+      "path": "chatgpt/benda/Makan/makan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.997894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-budaya-mesir-kuno.md",
+      "title": "Rahasia Sebuah Resep di Piramida Tertutup",
+      "path": "chatgpt/benda/Makan/makan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.997894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-budaya-mesopotamia-kuno.md",
+      "title": "Sup Kuah Misteri dari Sungai Tigris",
+      "path": "chatgpt/benda/Makan/makan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.998708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-budaya-viking.md",
+      "title": "Misi Mustahil: Festival Raksasa Viking dan Sup Ikan yang Nyaris Legendaris",
+      "path": "chatgpt/benda/Makan/makan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.998708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Keselamatan Makan Nasi yang Sudah Matang",
+      "path": "chatgpt/benda/Makan/makan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.998708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-bulan-purnama.md",
+      "title": "Rahasia Sup Bulan Purnama di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Makan/makan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.999711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-burung-bangau.md",
+      "title": "Restoran Eksklusif dan Burung Bangau yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Makan/makan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.000437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-burung-merak.md",
+      "title": "Misteri Sup Burung Merak di Restoran Rahasia",
+      "path": "chatgpt/benda/Makan/makan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.000437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-burung-merpati-pos.md",
+      "title": "Revolusi Makan Siang di Era Burung Merpati Pos",
+      "path": "chatgpt/benda/Makan/makan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.000437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-burung-pemakan-bangkai.md",
+      "title": "Restoran Eksklusif dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Makan/makan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.001898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-burung-unta.md",
+      "title": "Restoran Eksklusif Burung Unta Gourmet",
+      "path": "chatgpt/benda/Makan/makan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.001898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-cabai.md",
+      "title": "Cabai Terakhir di Bumi",
+      "path": "chatgpt/benda/Makan/makan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.003025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-catatan-kecil.md",
+      "title": "Restoran Catatan Kecil yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Makan/makan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.003025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-cegukan.md",
+      "title": "Restoran Cegukan Abadi",
+      "path": "chatgpt/benda/Makan/makan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.004100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjamuan Agung di Pelataran Gondor",
+      "path": "chatgpt/benda/Makan/makan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.004100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-cerita-pendek.md",
+      "title": "Restoran Misteri dengan Menu yang Selalu Salah",
+      "path": "chatgpt/benda/Makan/makan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.004100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-cerobong-asap.md",
+      "title": "Restoran Asap dan Rahasia Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.005457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-daging-sapi-wagyu-termahal.md",
+      "title": "Strategi Wagyu Rahasia yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Makan/makan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.006063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-danau.md",
+      "title": "Danau dan Dilema Sandwiche",
+      "path": "chatgpt/benda/Makan/makan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.006063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-daur-ulang.md",
+      "title": "Restoran Gourmet dan Revolusi Sampah",
+      "path": "chatgpt/benda/Makan/makan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.006063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-desain-font.md",
+      "title": "Festival Font dan Fondue",
+      "path": "chatgpt/benda/Makan/makan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.007415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-desain-logo.md",
+      "title": "Restoran Tanpa Nama dan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.007415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-dinding-tembok.md",
+      "title": "Restoran Tembok dan Paradoks Meja Makan",
+      "path": "chatgpt/benda/Makan/makan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.007415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-donasisumbangan.md",
+      "title": "Festival Makan Amal dengan Menu Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.008417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-dosen-filsafat.md",
+      "title": "Seminar Filsafat yang Berakhir di Piring Kosong",
+      "path": "chatgpt/benda/Makan/makan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.009153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-drama-berseri.md",
+      "title": "Rasa Rahasia dalam Kompetisi Masak Terselubung",
+      "path": "chatgpt/benda/Makan/makan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.009153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-drama-sekolah.md",
+      "title": "Akademi Kuliner untuk Drama Gengsi dan Resep yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.009153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-drum-alat-musik.md",
+      "title": "Konser Dinner yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Makan/makan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.010154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-ekonomi-global.md",
+      "title": "Krisis Nasi Goreng Dunia",
+      "path": "chatgpt/benda/Makan/makan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.010154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ensiklopedia.md",
+      "title": "Ensiklopedia Gastronomika dan Misteri Nasi Goreng Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.011331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-es-krim.md",
+      "title": "Es Krim dan Misteri Piring Kosong",
+      "path": "chatgpt/benda/Makan/makan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.011331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-es-teh.md",
+      "title": "Lomba Makan Siang Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Makan/makan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.012133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-etalase-toko.md",
+      "title": "Makan Siang di Etalase Mimpi",
+      "path": "chatgpt/benda/Makan/makan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.012133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-fairytaledongeng.md",
+      "title": "Keju yang Hilang dan Putri yang Lapar",
+      "path": "chatgpt/benda/Makan/makan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.012133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-fans-club.md",
+      "title": "Klub Makan Keripik Paling Serius di Dunia",
+      "path": "chatgpt/benda/Makan/makan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.013464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-fenomena-pasang-surut.md",
+      "title": "Restoran Tepi Laut dan Misteri Menu Pasang Surut",
+      "path": "chatgpt/benda/Makan/makan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.014170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-film-berbiaya-murah.md",
+      "title": "Bioskop Rasa Tempe: Revolusi Hiburan Hemat",
+      "path": "chatgpt/benda/Makan/makan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.014170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-film-kartun.md",
+      "title": "Restoran Rahasia dan Parade Kartun yang Absurditasnya Tak Terbantahkan",
+      "path": "chatgpt/benda/Makan/makan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.014170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-firaun-mesir.md",
+      "title": "Firaun dan Revolusi Kue Kering",
+      "path": "chatgpt/benda/Makan/makan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.015334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-fosil.md",
+      "title": "Kompetisi Kuliner Paleo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.015334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-funitur-jenis-baru.md",
+      "title": "Kursi Makan yang Bisa Dimakan dan Revolusi Restoran Modern",
+      "path": "chatgpt/benda/Makan/makan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.016377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-galaksi-bintang.md",
+      "title": "Restoran Bintang-Bintang dan Supernova Santapan",
+      "path": "chatgpt/benda/Makan/makan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.016377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-game-komputer.md",
+      "title": "Turnamen Nasi Goreng Virtual",
+      "path": "chatgpt/benda/Makan/makan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.016377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-gang-kecil.md",
+      "title": "Gang Sempit dan Misteri Aroma yang Menggoda",
+      "path": "chatgpt/benda/Makan/makan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.017379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-garam-himalaya.md",
+      "title": "Restoran Rahasia di Kaki Himalaya",
+      "path": "chatgpt/benda/Makan/makan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.017379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gas-mulia.md",
+      "title": "Restoran Fine Dining dengan Menu Berbasis Gas Mulia",
+      "path": "chatgpt/benda/Makan/makan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.018573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gaun-malam.md",
+      "title": "Pesta Gaun Malam dan Sup Misterius",
+      "path": "chatgpt/benda/Makan/makan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.018573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-gaya-hidup-alternatif.md",
+      "title": "Klub Vegan Penganut Tanaman yang Tersinggung",
+      "path": "chatgpt/benda/Makan/makan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.018573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gaya-potongan-rambut.md",
+      "title": "Warung Bakso dan Salon Rambut Kombinasi Paling Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.019573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gedung-bertingkat.md",
+      "title": "Restoran Bertingkat Tertinggi di Kota",
+      "path": "chatgpt/benda/Makan/makan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.019573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-gelembung-sabun.md",
+      "title": "Restoran Sabun dan Kelezatan yang Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.019573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-geografi.md",
+      "title": "Peta Rahasia Rasa Nusantara",
+      "path": "chatgpt/benda/Makan/makan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.020814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gerakan-lambat.md",
+      "title": "Festival Makan Lambat: Revolusi Kuliner yang Tak Terburu-buru",
+      "path": "chatgpt/benda/Makan/makan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.021562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gerhana-bulan.md",
+      "title": "Makan Malam Gerhana Bulan dan Revolusi Keju",
+      "path": "chatgpt/benda/Makan/makan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.021562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gerimis.md",
+      "title": "Restoran Payung dan Gerimis Sup",
+      "path": "chatgpt/benda/Makan/makan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.021562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gitar.md",
+      "title": "Restoran Rhapsody dan Sang Gitaris yang Lapar",
+      "path": "chatgpt/benda/Makan/makan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.022564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Makan Malam yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.023228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-gosip-selebriti.md",
+      "title": "Eksklusif Menu Rahasia Restoran Selebriti",
+      "path": "chatgpt/benda/Makan/makan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.023228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-gunung-berapi.md",
+      "title": "Restoran Puncak Lava dan Rahasia Resep Gunung Berapi",
+      "path": "chatgpt/benda/Makan/makan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.023228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-halilintar.md",
+      "title": "Restoran Petir Lezat",
+      "path": "chatgpt/benda/Makan/makan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.024230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-halte-bus.md",
+      "title": "Halte Bus dengan Menu Rasa Filosofi",
+      "path": "chatgpt/benda/Makan/makan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.024230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-hantu.md",
+      "title": "Restoran Misterius dan Kasus Sup Hantu",
+      "path": "chatgpt/benda/Makan/makan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.025437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-harapan.md",
+      "title": "Restoran Harapan dan Menu Tak Kasatmata",
+      "path": "chatgpt/benda/Makan/makan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.025437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-harmonika.md",
+      "title": "Harmoni Harmonik dan Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.026517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-harta-karun.md",
+      "title": "Restoran Rahasia di Ujung Utara",
+      "path": "chatgpt/benda/Makan/makan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.026517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-helm.md",
+      "title": "Helm dan Protokol Makan yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Makan/makan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.027520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-hewan-purba.md",
+      "title": "Restoran Prasejarah dan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.027520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-hujan-es.md",
+      "title": "Restoran Hujan Es, Sensasi Penuh Gigitan",
+      "path": "chatgpt/benda/Makan/makan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.028519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-hukum-fisika.md",
+      "title": "Restoran Gravitasi Terkendali",
+      "path": "chatgpt/benda/Makan/makan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.028519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Baru dan Restoran dengan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.029541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-hutan-lebat.md",
+      "title": "Klub Rahasia Para Pecinta Kuliner di Kedalaman Hutan",
+      "path": "chatgpt/benda/Makan/makan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.029541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-hutan-yang-lebat.md",
+      "title": "Perjamuan Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Makan/makan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.030288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ikan-asin.md",
+      "title": "Restoran Rahasia Si Raja Asin",
+      "path": "chatgpt/benda/Makan/makan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.030288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ikan-hias.md",
+      "title": "Restoran Eksklusif Ikan Hias dan Dilema Sup Rahasia",
+      "path": "chatgpt/benda/Makan/makan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.030288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-ikan-hiu.md",
+      "title": "Restoran Laut Penuh Kejutan",
+      "path": "chatgpt/benda/Makan/makan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.031594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ikan-mas.md",
+      "title": "Restoran Eksklusif Ikan Mas Ala Carte",
+      "path": "chatgpt/benda/Makan/makan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.032108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-isi-dompet.md",
+      "title": "Ketika Dompet Kosong Membuat Revolusi Kuliner",
+      "path": "chatgpt/benda/Makan/makan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.032108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-isi-kulkas.md",
+      "title": "Ketika Kulkas Menjadi Filosofis Tentang Sisa Sup Brokoli",
+      "path": "chatgpt/benda/Makan/makan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.032108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-isyarat-tangan.md",
+      "title": "Restoran Tanda Tangan",
+      "path": "chatgpt/benda/Makan/makan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.032108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-iuran-warga.md",
+      "title": "Kue Solidaritas dan Dilema Serbet Warga",
+      "path": "chatgpt/benda/Makan/makan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.033544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-jalan-buntu.md",
+      "title": "Restoran Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Makan/makan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.033544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-jasa-pencucian.md",
+      "title": "Layanan Cuci Piring dan Restoran Makanan Kosong",
+      "path": "chatgpt/benda/Makan/makan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.034760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-jejak-kaki.md",
+      "title": "Misteri Jejak Sambal di Kantin Kampus",
+      "path": "chatgpt/benda/Makan/makan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.034760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-joged-dangdut.md",
+      "title": "Festival Dangdut dan Kepanikan Lomba Makan Sambal Level 12",
+      "path": "chatgpt/benda/Makan/makan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.034760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-junk-food.md",
+      "title": "Rahasia di Balik Kompetisi Cepat Saji Terhebat",
+      "path": "chatgpt/benda/Makan/makan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.036047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kabut-tebal.md",
+      "title": "Restoran Kabut dan Menu yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.036047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kacamata-baca.md",
+      "title": "Restoran Eksklusif dengan Menu yang Hanya Bisa Dibaca",
+      "path": "chatgpt/benda/Makan/makan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.036047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kacamata.md",
+      "title": "Restoran Kacamata dan Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.037048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kaligrafi.md",
+      "title": "Restoran Kaligrafi dan Rahasia Saus Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.038272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kamus.md",
+      "title": "Restoran Sinonim dan Pertarungan Lidah",
+      "path": "chatgpt/benda/Makan/makan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.038272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kantin-sekolah.md",
+      "title": "Rahasia Sup Kental di Kantin Sekolah",
+      "path": "chatgpt/benda/Makan/makan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.038272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kantong-baju.md",
+      "title": "Restoran Kantong Baju: Inovasi Kuliner yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.039468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kapal-karam.md",
+      "title": "Resep Rahasia Sup Kapal Karam",
+      "path": "chatgpt/benda/Makan/makan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.039468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kapal-pesiar.md",
+      "title": "Kapal Pesiar Prasmanan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.040470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kapal-selam.md",
+      "title": "Restoran Kapal Selam yang Tidak Sengaja Beroperasi di Dasar Laut",
+      "path": "chatgpt/benda/Makan/makan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.040470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-karakter-NPC.md",
+      "title": "Restoran Paling Sibuk di Dunia dengan Pelanggan yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Makan/makan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.040470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kaset-pita.md",
+      "title": "Restoran Kaset Pita dan Misteri Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.041838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-keadaan-distopia.md",
+      "title": "Menu yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Makan/makan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.041838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-keadaan-utopia.md",
+      "title": "Hidangan Utopia yang Tak Pernah Bisa Ditolak",
+      "path": "chatgpt/benda/Makan/makan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.041838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kebahagiaan.md",
+      "title": "Restoran Porsi Bahagia",
+      "path": "chatgpt/benda/Makan/makan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.043113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kebijakan-pajak-baru.md",
+      "title": "Hari Ketika Pajak Rasa Diperkenalkan",
+      "path": "chatgpt/benda/Makan/makan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.043113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kebingungan.md",
+      "title": "Restoran yang Tidak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.043113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kebosanan.md",
+      "title": "Restoran Teraneh di Dunia yang Melawan Kebosanan",
+      "path": "chatgpt/benda/Makan/makan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.044438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kebun-sayur.md",
+      "title": "Kebun Sayur dan Restoran Rahasia Pak Dalimun",
+      "path": "chatgpt/benda/Makan/makan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.044438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kecambah.md",
+      "title": "Kursus Menikmati Hidangan Kecambah Tak Tersentuh",
+      "path": "chatgpt/benda/Makan/makan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.044438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kedinginan.md",
+      "title": "Restoran Paling Dingin Sedunia",
+      "path": "chatgpt/benda/Makan/makan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.045716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kegalauan.md",
+      "title": "Restoran dan Rasa yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Makan/makan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.045716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kegiatan-merambah-pantai.md",
+      "title": "Festival Tiram Misterius dan Kejadian yang Tidak Disangka",
+      "path": "chatgpt/benda/Makan/makan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.045716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kehabisan-persediaan.md",
+      "title": "Restoran Paling Lapar di Dunia",
+      "path": "chatgpt/benda/Makan/makan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.047029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kehausan.md",
+      "title": "Restoran Air dan Gurihnya Ketidakjelasan",
+      "path": "chatgpt/benda/Makan/makan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.047029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kehidupan-santai.md",
+      "title": "Kejadian Ajaib di Kedai Nasi Goreng Pinggir Jalan",
+      "path": "chatgpt/benda/Makan/makan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.047922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kekenyangan.md",
+      "title": "Restoran yang Menyediakan Kekenyangan Sebelum Suapan Pertama",
+      "path": "chatgpt/benda/Makan/makan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.047922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kelaparan.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Makan/makan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.047922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kelelawar.md",
+      "title": "Dapur Tengah Malam dan Seminar Kelelawar",
+      "path": "chatgpt/benda/Makan/makan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.048925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kelomanghermit-crab.md",
+      "title": "Restoran Eksklusif Kelomang Gourmet",
+      "path": "chatgpt/benda/Makan/makan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.048925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Santapan Rahasia",
+      "path": "chatgpt/benda/Makan/makan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.050205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kepanasan.md",
+      "title": "Restoran Terpanas di Dunia",
+      "path": "chatgpt/benda/Makan/makan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.050205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kepiting.md",
+      "title": "Restoran Kepiting yang Tidak Pernah Menyajikan Kepiting",
+      "path": "chatgpt/benda/Makan/makan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.051302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Rahasia Kerang di Tengah Sawah",
+      "path": "chatgpt/benda/Makan/makan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.051302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-keripik.md",
+      "title": "Kompetisi Keripik Terhambar di Desa Lapar",
+      "path": "chatgpt/benda/Makan/makan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.052172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kerupuk.md",
+      "title": "Kerupuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.052172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kesepian.md",
+      "title": "Sup Malam Minggu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.053175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kisah-petualangan.md",
+      "title": "Perjalanan Epik Menuju Resep Sambal yang Hilang",
+      "path": "chatgpt/benda/Makan/makan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.053175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kliping-berita.md",
+      "title": "Kantin Kliping dan Badai Resensi Tak Berujung",
+      "path": "chatgpt/benda/Makan/makan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.053927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-koboi.md",
+      "title": "Revolusi Steak di Tengah Padang Gurun",
+      "path": "chatgpt/benda/Makan/makan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.053927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-koleksi-perangko.md",
+      "title": "Klub Filateli dan Sandwich Misterius",
+      "path": "chatgpt/benda/Makan/makan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.053927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kombinasi-warna.md",
+      "title": "Warna-Warni di Balik Mangkuk Sup",
+      "path": "chatgpt/benda/Makan/makan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.055306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-komputer-kuantum.md",
+      "title": "Restoran yang Memesan Masa Depan",
+      "path": "chatgpt/benda/Makan/makan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.055787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-kopi-instan.md",
+      "title": "Kompetisi Kopi Instan dan Dapur Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.055787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kosmetik.md",
+      "title": "Krim Wajah dengan Rasa Sambal",
+      "path": "chatgpt/benda/Makan/makan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.055787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kota-bawah-tanah.md",
+      "title": "Perjamuan Rahasia di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Makan/makan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.057076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kriteria-barang-mewah.md",
+      "title": "Klub Makan Malam dan Kursi Emas yang Menghancurkan",
+      "path": "chatgpt/benda/Makan/makan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.057076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kuda-terbang.md",
+      "title": "Festival Kudapan Langit yang Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.057076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kuliner-ekstrim.md",
+      "title": "Restoran Rahasia di Balik Lemari Pendingin",
+      "path": "chatgpt/benda/Makan/makan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.058078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kunang-kunang.md",
+      "title": "Makan Malam Dengan Menu Kunang-Kunang",
+      "path": "chatgpt/benda/Makan/makan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.058078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kura-kura.md",
+      "title": "Rahasia Restoran Kura-Kura Tercepat di Kota",
+      "path": "chatgpt/benda/Makan/makan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.059348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-kursi-yg-nyaman.md",
+      "title": "Kursi yang Terlalu Nyaman untuk Restoran yang Terlalu Lezat",
+      "path": "chatgpt/benda/Makan/makan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.059348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lagu-pengantar-tidur.md",
+      "title": "Restoran Terbaik yang Tidak Membiarkanmu Lapar atau Terjaga",
+      "path": "chatgpt/benda/Makan/makan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.059348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Sup Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Makan/makan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.060349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-lapangan-kosong.md",
+      "title": "Piknik Paling Kosong Sepanjang Sejarah",
+      "path": "chatgpt/benda/Makan/makan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.060998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lauk-pauk.md",
+      "title": "Menu Misteri di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Makan/makan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.060998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-laut-dalam.md",
+      "title": "Sushi di Laut Dalam",
+      "path": "chatgpt/benda/Makan/makan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.062163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lelucon.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.062163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lemari-besi.md",
+      "title": "Rahasia Restoran Terenkripsi",
+      "path": "chatgpt/benda/Makan/makan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.063044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-libur-panjang.md",
+      "title": "Resep Liburan Terbaik: Salad Kebosanan dengan Taburan Kejutan",
+      "path": "chatgpt/benda/Makan/makan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.063044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lorong-bawah-tanah.md",
+      "title": "Hidangan Di Lorong Penggantian Pipa",
+      "path": "chatgpt/benda/Makan/makan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.063044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lukisan-abstrak.md",
+      "title": "Festival Seni Rasa dan Warna",
+      "path": "chatgpt/benda/Makan/makan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.064353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lukisan-gua.md",
+      "title": "Dilema Kokoh di Gua Penuh Lukisan dan Nasi Goreng",
+      "path": "chatgpt/benda/Makan/makan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.064353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lumba-lumba.md",
+      "title": "Restoran Lumba-Lumba dan Filosofi Makan di Bawah Air",
+      "path": "chatgpt/benda/Makan/makan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.065355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-lupa.md",
+      "title": "Akademi Kuliner Seni Hidangan yang Hilang",
+      "path": "chatgpt/benda/Makan/makan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.065815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-makanan-fermentasi.md",
+      "title": "Klub Rahasia Penggemar Fermentasi",
+      "path": "chatgpt/benda/Makan/makan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.065815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mandi.md",
+      "title": "Restoran Terendam: Makan Sambil Mandi dengan Gaya",
+      "path": "chatgpt/benda/Makan/makan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.066855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-manusia-masa-depan.md",
+      "title": "Ketika Makan Malam Menjadi Kompetisi Olimpiade",
+      "path": "chatgpt/benda/Makan/makan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.066855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-manusia-purba.md",
+      "title": "Seminar Kuliner Zaman Batu yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.066855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-marketing.md",
+      "title": "Kursus Kilat Menjual Makanan yang Tidak Ada",
+      "path": "chatgpt/benda/Makan/makan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.068356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-martabak.md",
+      "title": "Misteri Martabak dengan Dua Sisi",
+      "path": "chatgpt/benda/Makan/makan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.068356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-mata-uang-kuno.md",
+      "title": "Sajian Koin Emas dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Makan/makan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.069417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-matahari-terbenam.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Tiba",
+      "path": "chatgpt/benda/Makan/makan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.069825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-matahari-terbit.md",
+      "title": "Sarapan Filosofis di Ujung Dunia",
+      "path": "chatgpt/benda/Makan/makan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.069825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-matematika.md",
+      "title": "Persamaan Linear dan Pie Rasa Misteri di Desa Pithagor",
+      "path": "chatgpt/benda/Makan/makan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.070725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-memasak.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Makan/makan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.070725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-membaca-terbalik.md",
+      "title": "Restoran Rahasia dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Makan/makan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.071659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-membaca.md",
+      "title": "Klub Pembaca dan Pengunyah",
+      "path": "chatgpt/benda/Makan/makan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.071659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mengantuk.md",
+      "title": "Restoran yang Mengantuk",
+      "path": "chatgpt/benda/Makan/makan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.071659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mengetik.md",
+      "title": "Kursus Mengetik Sambil Makan dan Misteri Keyboard Tak Bernoda",
+      "path": "chatgpt/benda/Makan/makan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.072661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-menguap-ngantuk.md",
+      "title": "Restoran dengan Hidangan Spesial yang Membuat Ngantuk",
+      "path": "chatgpt/benda/Makan/makan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.072661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-mental-baja.md",
+      "title": "Kompetisi Makan Paling Mustahil Sepanjang Sejarah",
+      "path": "chatgpt/benda/Makan/makan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.073848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mikroskop.md",
+      "title": "Mikroskop Rasa dan Misteri Sup Molekuler",
+      "path": "chatgpt/benda/Makan/makan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.074558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mimpi-buruk.md",
+      "title": "Restoran Mimpi Buruk Ibu Rati",
+      "path": "chatgpt/benda/Makan/makan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.074558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mimpi.md",
+      "title": "Akademi Mimpi Kuliner dan Kelezatan Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.075453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-miniatur-hewan-plastik.md",
+      "title": "Restoran Miniatur dan Misteri Sup Plastik",
+      "path": "chatgpt/benda/Makan/makan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.075934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-minuman-non-alkohol.md",
+      "title": "Ketika Jus Jeruk Menjadi Mata Uang",
+      "path": "chatgpt/benda/Makan/makan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.075934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-minuman-soda.md",
+      "title": "Petualangan Soda dan Menu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.075934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-minyak-angin.md",
+      "title": "Restoran Terapi Aromatik: Aroma Kecap vs Eukaliptus",
+      "path": "chatgpt/benda/Makan/makan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.076936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-monitor-CRT-hitam-putih.md",
+      "title": "Restoran Sinyal Monokrom",
+      "path": "chatgpt/benda/Makan/makan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.076936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-msg-monosodium-glutamat.md",
+      "title": "Misteri Restoran Tanpa Nama di Tengah Kota",
+      "path": "chatgpt/benda/Makan/makan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.078214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-mumi-mesir.md",
+      "title": "Restoran Mumi dan Rahasia Resep Firaun",
+      "path": "chatgpt/benda/Makan/makan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.078577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-musik-instrumental.md",
+      "title": "Orkestra Makan Malam: Konduktor Saus dan Simfoni Sendok",
+      "path": "chatgpt/benda/Makan/makan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.078577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-musim-gugur.md",
+      "title": "Festival Daun Gugur dan Sup Misterius",
+      "path": "chatgpt/benda/Makan/makan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.079468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-nada-musik.md",
+      "title": "Simfoni Rasa di Restoran Sonata",
+      "path": "chatgpt/benda/Makan/makan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.079936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-nafsu-makan.md",
+      "title": "Keajaiban Diet Tanpa Makan",
+      "path": "chatgpt/benda/Makan/makan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.079936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-nasi.md",
+      "title": "Misteri di Balik Nasi yang Tidak Pernah Masak",
+      "path": "chatgpt/benda/Makan/makan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.080938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-naskah-kuno.md",
+      "title": "Makan Naskah Kuno di Konferensi Arkeologi dan Kuliner",
+      "path": "chatgpt/benda/Makan/makan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.080938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-nelayan.md",
+      "title": "Misteri Hidangan Rahasia di Tepi Dermaga",
+      "path": "chatgpt/benda/Makan/makan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.080938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-nostalgia.md",
+      "title": "Warung Nasi Uduk dan Pesta Nostalgia Rasa yang Aneh",
+      "path": "chatgpt/benda/Makan/makan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.082439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-novel-klasik.md",
+      "title": "Klub Bacaan dan Puding Misterius",
+      "path": "chatgpt/benda/Makan/makan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.082792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-obat-batuk-sirup.md",
+      "title": "Restoran Sirup Batuk dan Sup Ayam yang Salah Paham",
+      "path": "chatgpt/benda/Makan/makan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.082792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-obat-nyamuk.md",
+      "title": "Restoran Anti-Nyamuk dan Filosofi Makan Malam",
+      "path": "chatgpt/benda/Makan/makan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.082792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-olahraga-tinju.md",
+      "title": "Tinju Gourmet di Arena Rasa",
+      "path": "chatgpt/benda/Makan/makan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.084092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-otak-yang-cerdas.md",
+      "title": "Menu Rahasia Restoran Paling Pintar di Dunia",
+      "path": "chatgpt/benda/Makan/makan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.084092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Keong Goreng dan Lomba Pacuan Keong Super Cepat",
+      "path": "chatgpt/benda/Makan/makan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.084092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-papan-reklame.md",
+      "title": "Revolusi Kuliner di Atas Papan Reklame",
+      "path": "chatgpt/benda/Makan/makan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.085384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-paracetamol.md",
+      "title": "Restoran Resep Rahasia dan Misteri Parasetamol",
+      "path": "chatgpt/benda/Makan/makan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.085384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Seni Memanipulasi Sambal Terbang",
+      "path": "chatgpt/benda/Makan/makan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.085384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pedang-plastik.md",
+      "title": "Duel Pedang Plastik di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Makan/makan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.086442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pejalan-kaki.md",
+      "title": "Festival Jalan Kaki dan Makan Siang Terpanjang Dunia",
+      "path": "chatgpt/benda/Makan/makan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.086442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pelangi-sore.md",
+      "title": "Resep Rahasia Warung Pelangi Sore",
+      "path": "chatgpt/benda/Makan/makan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.086442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pembaca-berita.md",
+      "title": "Kabar Sarapan Pagi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Makan/makan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.087961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-penemuan-bersejarah.md",
+      "title": "Rahasia Sandwich Napoleon",
+      "path": "chatgpt/benda/Makan/makan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.087961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pengetahuan-trivia.md",
+      "title": "Klub Makan Trivia dan Kejadian Ajaib di Restoran Samping Gudang",
+      "path": "chatgpt/benda/Makan/makan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.088963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-penggemukan-ternak.md",
+      "title": "Revolusi Kuliner di Lumbung dengan Sapi yang Menolak Diet",
+      "path": "chatgpt/benda/Makan/makan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.088963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-penghuni-apartemen.md",
+      "title": "Misteri Odol yang Menghilang dan Pesta Makan Malam yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Makan/makan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.089796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-penghuni-gua.md",
+      "title": "Masalah Besar dengan Sup Kecil",
+      "path": "chatgpt/benda/Makan/makan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.089796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-penjual-kaki-lima.md",
+      "title": "Misteri Soto Ayam Tak Tertandingi",
+      "path": "chatgpt/benda/Makan/makan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.089796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-penyakit-karangan.md",
+      "title": "Klinik Diet Karbohidrat Negatif dan Keajaiban yang Tidak Sengaja",
+      "path": "chatgpt/benda/Makan/makan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.090798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-penyu.md",
+      "title": "Restoran Penyu dan Seni Menghindar",
+      "path": "chatgpt/benda/Makan/makan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.090798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-perang-makanan.md",
+      "title": "Sup dan Strategi di Medan Perang Makanan",
+      "path": "chatgpt/benda/Makan/makan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.092265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Konspirasi Salad Kentang",
+      "path": "chatgpt/benda/Makan/makan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.092265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Sup Misterius di Warung Pinggir Trotoar",
+      "path": "chatgpt/benda/Makan/makan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.092265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perbaikan-rumah.md",
+      "title": "Renovasi dan Resep: Sebuah Petualangan Mengarah ke Dapur",
+      "path": "chatgpt/benda/Makan/makan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.093550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petunjuk Jalan dan Menu Rasa Pilihan",
+      "path": "chatgpt/benda/Makan/makan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.093550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perikanan.md",
+      "title": "Restoran Ikan dengan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.094552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perisa-makanan-buatan.md",
+      "title": "Masalah Besar dalam Dunia Perisa Buatan",
+      "path": "chatgpt/benda/Makan/makan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.094878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perjalaman-antariksa.md",
+      "title": "Restoran Orbit dan Penyajian Sup Antigravitasi",
+      "path": "chatgpt/benda/Makan/makan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.094878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-perjalanan-darat.md",
+      "title": "Perjalanan Epik Demi Nasi Goreng Terbaik di Tengah Padang Gurun",
+      "path": "chatgpt/benda/Makan/makan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.095880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-perjalanan-laut.md",
+      "title": "Kapten, Kapal, dan Kasus Sup yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Makan/makan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.095880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-perjalanan-udara.md",
+      "title": "Katering Udara dan Misteri Keju yang Hilang",
+      "path": "chatgpt/benda/Makan/makan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.095880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-permainan-kartu.md",
+      "title": "Kasino Rempah-Rempah dan Kompetisi Pasta Bernyawa",
+      "path": "chatgpt/benda/Makan/makan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.096880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-permainan-sulap.md",
+      "title": "Restoran Sulap Saji: Sensasi Rasa yang Menghilang",
+      "path": "chatgpt/benda/Makan/makan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.096880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-permainan-ular-tangga.md",
+      "title": "Restoran Ular Tangga dengan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.098279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-permen-coklat.md",
+      "title": "Seminar Rahasia di Balik Coklat dan Makan Malam yang Menghilang",
+      "path": "chatgpt/benda/Makan/makan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.098279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru yang Membingungkan Penduduk Kota",
+      "path": "chatgpt/benda/Makan/makan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.099613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-persaingan-antar-kementrian.md",
+      "title": "Pertempuran Kuliner Antar Kementerian",
+      "path": "chatgpt/benda/Makan/makan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.099613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-persilangan-hewan-antar-spesies.md",
+      "title": "Restoran Eksperimen Rasa dan Kaki Empat",
+      "path": "chatgpt/benda/Makan/makan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.100932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Salad Terbaik Dunia dan Misteri Pohon Kentang-Tomat",
+      "path": "chatgpt/benda/Makan/makan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.100932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pesawat-antik.md",
+      "title": "Restoran di Sayap Pesawat",
+      "path": "chatgpt/benda/Makan/makan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.100932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pesta-tidak-jelas.md",
+      "title": "Pesta Makan Malam di Balik Gorden",
+      "path": "chatgpt/benda/Makan/makan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.102262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-peta-dunia.md",
+      "title": "Peta Dunia dan Restoran Dengan Hidangan yang Tidak Pernah Anda Pahami",
+      "path": "chatgpt/benda/Makan/makan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.102603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-petir-menyambar.md",
+      "title": "Restoran Petir dan Dilema Makan di Tengah Badai",
+      "path": "chatgpt/benda/Makan/makan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.102603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-piano.md",
+      "title": "Simfoni Kue dan Kekacauan di Restoran Lantai Dua",
+      "path": "chatgpt/benda/Makan/makan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.103487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pikiran.md",
+      "title": "Restoran Psikologis dan Kepuasan Rasa Pikiran",
+      "path": "chatgpt/benda/Makan/makan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.103487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pintu-gerbang.md",
+      "title": "Pintu Gerbang Gastronomi dan Misteri Nasi Goreng Abadi",
+      "path": "chatgpt/benda/Makan/makan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.104489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-piring-terbang.md",
+      "title": "Piring Terbang Jamuan Makan Malam",
+      "path": "chatgpt/benda/Makan/makan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.104489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pisau.md",
+      "title": "Restoran Pisau dan Menu Misteri",
+      "path": "chatgpt/benda/Makan/makan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.105253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-pistol-air.md",
+      "title": "Revolusi Kuliner Basah di Kafe Aquaforia",
+      "path": "chatgpt/benda/Makan/makan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.105253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pizza.md",
+      "title": "Pizza dan Kebingungan yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Makan/makan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.105253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-plester-luka.md",
+      "title": "Restoran Plester Luka dan Roti Panggang",
+      "path": "chatgpt/benda/Makan/makan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.106265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pohon-tertinggi.md",
+      "title": "Festival Makan di Atas Pohon Tertinggi Dunia",
+      "path": "chatgpt/benda/Makan/makan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.106265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-politik-nasional.md",
+      "title": "Revolusi Gado-Gado di Meja Kabinet",
+      "path": "chatgpt/benda/Makan/makan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.107583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pomade.md",
+      "title": "Restoran Pomade dan Mitos Steak Licin",
+      "path": "chatgpt/benda/Makan/makan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.107583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Misteri Sandwich Hilang",
+      "path": "chatgpt/benda/Makan/makan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.108495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-printer-makanan-3D.md",
+      "title": "Revolusi Printer Makanan 3D dan Pertarungan Memasak Paling Absurd",
+      "path": "chatgpt/benda/Makan/makan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.108495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-procrastination.md",
+      "title": "Sekolah Khayalan untuk Penunda Makan Profesional",
+      "path": "chatgpt/benda/Makan/makan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.108495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-protein-shake.md",
+      "title": "Protein Shake dan Tantangan Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.109497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-pupuk-kandang.md",
+      "title": "Kuliner Revolusioner dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Makan/makan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.109497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-putri-duyung.md",
+      "title": "Restoran Tepi Laut dan Koki yang Tidak Tahan Air",
+      "path": "chatgpt/benda/Makan/makan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.110798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rakit.md",
+      "title": "Rakit Makan dan Makan di Atas Rakit",
+      "path": "chatgpt/benda/Makan/makan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.110798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rambu-lalu-lintas-baru.md",
+      "title": "Restoran Cepat Saji dan Rambu Lalu Lintas Rahasia",
+      "path": "chatgpt/benda/Makan/makan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.110798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rambut-palsu.md",
+      "title": "Restoran Rambut Palsu dan Sup yang Sulit Dipercaya",
+      "path": "chatgpt/benda/Makan/makan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.111798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-ramuan-minuman.md",
+      "title": "Kompetisi Makan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Makan/makan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.111798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ransum-makanan.md",
+      "title": "Perusahaan Ransum Termahal di Dunia dan Kekacauan Makan Siang Itu",
+      "path": "chatgpt/benda/Makan/makan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.113043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rasa-malas.md",
+      "title": "Restoran Cepat Saji Dengan Kecepatan Lambat",
+      "path": "chatgpt/benda/Makan/makan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.113043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rasa-penasaran.md",
+      "title": "Klub Rahasia Penggemar Kuliner Tak Kasatmata",
+      "path": "chatgpt/benda/Makan/makan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.113043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rasi-bintang.md",
+      "title": "Restoran Zodiak dan Hidangan Kosmik",
+      "path": "chatgpt/benda/Makan/makan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.114355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rawa-yang-seram.md",
+      "title": "Festival Kuliner Rawa dan Misteri Sup Hijau",
+      "path": "chatgpt/benda/Makan/makan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.114355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-rejeki-nomplok.md",
+      "title": "Hidangan Misterius dan Rejeki Dadakan di Warung Ompong",
+      "path": "chatgpt/benda/Makan/makan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.114355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-reklamasi-pantai.md",
+      "title": "Menu Rahasia di Tengah Reklamasi",
+      "path": "chatgpt/benda/Makan/makan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.114355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rempah-rempah.md",
+      "title": "Pertarungan Epik di Pasar Rempah",
+      "path": "chatgpt/benda/Makan/makan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.116038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rental-kendaraan-aneh.md",
+      "title": "Warung Makan Berjalan dan Penyewaan Kendaraan yang Tidak Merasa",
+      "path": "chatgpt/benda/Makan/makan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.116038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-resep-nenek.md",
+      "title": "Rahasia Resep Nenek yang Selalu Tidak Sengaja Meledak",
+      "path": "chatgpt/benda/Makan/makan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.116038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-restoran.md",
+      "title": "Rahasia Restoran Piring Kosong",
+      "path": "chatgpt/benda/Makan/makan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.117039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-ribuan-akun-gmail.md",
+      "title": "Hidangan Lezat Bernama Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Makan/makan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.117754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-robot.md",
+      "title": "Restoran Robot dan Spaghetti yang Menghitung Kalori Sendiri",
+      "path": "chatgpt/benda/Makan/makan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.117754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-rumah-kosong.md",
+      "title": "Makan Malam di Rumah Tanpa Penghuni",
+      "path": "chatgpt/benda/Makan/makan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.117754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-rusa.md",
+      "title": "Rusa dan Makan Malam yang Mengatur Takdir",
+      "path": "chatgpt/benda/Makan/makan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.118756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sambal-pedas.md",
+      "title": "Festival Sambal: Perutmu, Medan Perangmu",
+      "path": "chatgpt/benda/Makan/makan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.118756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Nasi Goreng Ninja",
+      "path": "chatgpt/benda/Makan/makan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.120062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sarung-tangan.md",
+      "title": "Dilema Sarung Tangan di Restoran Michelin",
+      "path": "chatgpt/benda/Makan/makan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.120062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-science-fiction.md",
+      "title": "Restoran Bintang Lima yang Tidak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.120062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sejarah.md",
+      "title": "Festival Sejarah dan Makan Malam Tanpa Makanan",
+      "path": "chatgpt/benda/Makan/makan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.121540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kuliner untuk Supervillain yang Tak Tertandingi",
+      "path": "chatgpt/benda/Makan/makan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.121540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-selfie.md",
+      "title": "Restoran Selfie Makan Dulu Baru Ada Makanannya",
+      "path": "chatgpt/benda/Makan/makan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.122542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-semak-belukar.md",
+      "title": "Perjamuan di Kebun Semak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Makan/makan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.122919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-semboyan-perusahaan.md",
+      "title": "Kampanye Semboyan Perusahaan dan Makan Malam Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Makan/makan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.122919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-senapan-mainan.md",
+      "title": "Restoran Tempur dengan Menu Kejutan",
+      "path": "chatgpt/benda/Makan/makan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.123921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-seniman-jalanan.md",
+      "title": "Lukisan Rasa di Trotoar",
+      "path": "chatgpt/benda/Makan/makan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.123921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Tinggi Membawa Restoran ke Level Baru",
+      "path": "chatgpt/benda/Makan/makan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.123921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sepatu-roda.md",
+      "title": "Restoran Beroda Cepat di Taman Kota",
+      "path": "chatgpt/benda/Makan/makan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.125376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia Kuliner Tersembunyi",
+      "path": "chatgpt/benda/Makan/makan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.125376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-serangan-hama.md",
+      "title": "Perjamuan Tikus dan Strategi Serangan Piring Kosong",
+      "path": "chatgpt/benda/Makan/makan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.125376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-serangga.md",
+      "title": "Restoran Eksklusif untuk Pecinta Serangga",
+      "path": "chatgpt/benda/Makan/makan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.126744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-siaran-radio.md",
+      "title": "Masak Mimpi di Frekuensi FM",
+      "path": "chatgpt/benda/Makan/makan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.127121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sinar-laser.md",
+      "title": "Restoran Laser dan Kejutan Kuliner",
+      "path": "chatgpt/benda/Makan/makan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.127121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-singkongubi.md",
+      "title": "Revolusi Ubi di Desa Ngemil",
+      "path": "chatgpt/benda/Makan/makan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.127121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sinyal-asap.md",
+      "title": "Makan Malam di Restoran Sinyal Asap",
+      "path": "chatgpt/benda/Makan/makan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.128123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sirkus.md",
+      "title": "Sirkus Saus dan Salad yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Makan/makan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.128123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-sistem-operasi-DOS.md",
+      "title": "Restoran DOStopia: Makan dengan Perintah",
+      "path": "chatgpt/benda/Makan/makan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.129360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-sketsa-wajah.md",
+      "title": "Kelas Sketsa Kuliner: Seni Menggambar Makanan yang Tak Ada",
+      "path": "chatgpt/benda/Makan/makan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.129360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-skripsi-mahasiswa.md",
+      "title": "Restoran Skripsi dan Hidangan Tiga Bab",
+      "path": "chatgpt/benda/Makan/makan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.129360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-soto-jenis-baru.md",
+      "title": "Revolusi Soto Transparan",
+      "path": "chatgpt/benda/Makan/makan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.130601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sound-effects.md",
+      "title": "Festival Kuliner Suara dan Makanan Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.130601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-spidol-warna.md",
+      "title": "Restoran Spidol Warna dan Makan Malam yang Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.131603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Akademi Masak Tak Kasatmata",
+      "path": "chatgpt/benda/Makan/makan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.131603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-suara-atau-jejak-hewan.md",
+      "title": "Masakan Lacak Jejak",
+      "path": "chatgpt/benda/Makan/makan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.132362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-suara-bising.md",
+      "title": "Restoran Silentium dan Misteri Sendok Gergaji",
+      "path": "chatgpt/benda/Makan/makan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.132362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-suara-jangkrik.md",
+      "title": "Restoran Eksklusif dengan Menu Jangkrik",
+      "path": "chatgpt/benda/Makan/makan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.132362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-sumber-energi.md",
+      "title": "Revolusi Energi Dari Restoran All You Can Eat",
+      "path": "chatgpt/benda/Makan/makan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.133365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-sumpit.md",
+      "title": "Kompetisi Sumpit Tercepat di Dunia",
+      "path": "chatgpt/benda/Makan/makan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.133365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-sungai.md",
+      "title": "Dilema Kuliner di Sungai Rasa",
+      "path": "chatgpt/benda/Makan/makan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.134848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-sunyi-senyap.md",
+      "title": "Restoran Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Makan/makan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.134848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-supermarket.md",
+      "title": "Perburuan Besar Roti Gandum Diskon",
+      "path": "chatgpt/benda/Makan/makan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.134848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-supernova-bintang.md",
+      "title": "Restoran Supernova: Makan Malam Terakhir di Antara Bintang",
+      "path": "chatgpt/benda/Makan/makan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.136036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-surat-dalam-botol.md",
+      "title": "Restoran Terapung dan Misteri Botol",
+      "path": "chatgpt/benda/Makan/makan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.136036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-surplus-panen.md",
+      "title": "Festival Panen dan Dilema Pisang yang Overdosis",
+      "path": "chatgpt/benda/Makan/makan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.136036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-suvenir-wisata.md",
+      "title": "Restoran Suvenir dan Seni Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Makan/makan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.137038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-taman-bunga-liar.md",
+      "title": "Piknik di Antara Kelopak dan Keju yang Sulit Dimengerti",
+      "path": "chatgpt/benda/Makan/makan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.137733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tambak-ikan.md",
+      "title": "Kafe Terapung dan Misteri Ikan yang Tersenyum",
+      "path": "chatgpt/benda/Makan/makan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.137733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tanaman-karnivora.md",
+      "title": "Restoran Vegan yang Tiba-Tiba Karnivora",
+      "path": "chatgpt/benda/Makan/makan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.137733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tanaman-langka.md",
+      "title": "Klub Pecinta Daun Gorila dan Kompetisi Kuliner Terheboh",
+      "path": "chatgpt/benda/Makan/makan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.138852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Salad: Kisah Tomat Berprotein Tinggi dan Kentang Rasa Es Krim",
+      "path": "chatgpt/benda/Makan/makan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.138852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tanda-baca-tambahan.md",
+      "title": "Restoran dengan Menu Penuh Tanda Tanya",
+      "path": "chatgpt/benda/Makan/makan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.139951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tanda-tangan.md",
+      "title": "Restoran Kontrak Makan Satu Gigitan",
+      "path": "chatgpt/benda/Makan/makan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.139951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tarian-hujan.md",
+      "title": "Resep Rahasia Hujan Menari",
+      "path": "chatgpt/benda/Makan/makan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.139951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tas-belanja.md",
+      "title": "Tas Belanja dan Kue Keju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Makan/makan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.141206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Perjamuan Pesta Pasta",
+      "path": "chatgpt/benda/Makan/makan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.141206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-teka-teki.md",
+      "title": "Misteri Sup Transparan dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Makan/makan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.142208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-telegram.md",
+      "title": "Telegram Makan Malam yang Membingungkan",
+      "path": "chatgpt/benda/Makan/makan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.142208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-telepati.md",
+      "title": "Restoran Rasa dalam Pikiran",
+      "path": "chatgpt/benda/Makan/makan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.142208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-telur-mata-sapi.md",
+      "title": "Seminar Telur dan Teori Konspirasi Sarapan",
+      "path": "chatgpt/benda/Makan/makan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.143456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-tenaga-nuklir.md",
+      "title": "Makaroni Reaktor dan Kisah Chef Nuklir Terbaik Dunia",
+      "path": "chatgpt/benda/Makan/makan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.143456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-teropong.md",
+      "title": "Restoran Rahasia di Puncak Bukit",
+      "path": "chatgpt/benda/Makan/makan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.143456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tersandung.md",
+      "title": "Pertarungan Sendok Sup dan Sepatu Licin",
+      "path": "chatgpt/benda/Makan/makan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.144458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tidur.md",
+      "title": "Restoran Bantal Lezat: Di Mana Tidur dan Makan Berpadu",
+      "path": "chatgpt/benda/Makan/makan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.144458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-toko-buku-loak.md",
+      "title": "Resep Rahasia dan Toko Buku Loak Misterius",
+      "path": "chatgpt/benda/Makan/makan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.145665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tokoh-figuran.md",
+      "title": "Makan Siang di Restoran Hanya untuk Tokoh Figuran",
+      "path": "chatgpt/benda/Makan/makan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.145665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Makan Dulu Baru Setuju",
+      "path": "chatgpt/benda/Makan/makan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.146668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-traktiran.md",
+      "title": "Traktiran Misterius di Restoran Paling Tidak Nyata",
+      "path": "chatgpt/benda/Makan/makan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.146668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-traktor.md",
+      "title": "Traktor yang Memasak Lebih Cepat dari Chef Bintang Lima",
+      "path": "chatgpt/benda/Makan/makan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.147671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-trenggiling.md",
+      "title": "Trenggiling dan Dilema Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Makan/makan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.147671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-tulisan-sandi.md",
+      "title": "Restoran Rahasia di Balik Tulisan Sandi",
+      "path": "chatgpt/benda/Makan/makan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.147671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-turis-dari-planet-lain.md",
+      "title": "Restoran Antarplanet dan Masalah Kecap Asing",
+      "path": "chatgpt/benda/Makan/makan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-udara-pegunungan.md",
+      "title": "Restoran di Atas Awan",
+      "path": "chatgpt/benda/Makan/makan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-ukiran-tangan.md",
+      "title": "Restoran Ukiran Tangan: Seni dan Rasa dalam Satu Gigitan",
+      "path": "chatgpt/benda/Makan/makan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-vampir.md",
+      "title": "Restoran Terbaik untuk Vampir yang Menghargai Kuliner",
+      "path": "chatgpt/benda/Makan/makan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.150153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-vitamin-C.md",
+      "title": "Perang Dingin Jeruk dan Cabai di Kantin Universitas",
+      "path": "chatgpt/benda/Makan/makan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.150153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-waktu.md",
+      "title": "Restoran Dengan Menu Berdurasi",
+      "path": "chatgpt/benda/Makan/makan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.150153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-warung-pojok.md",
+      "title": "Warung Pojok dan Kompetisi Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Makan/makan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.151155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Restoran All-You-Can-Eat dan Insiden dengan Pelanggan Bertaring",
+      "path": "chatgpt/benda/Makan/makan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.151903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-wisata-alam.md",
+      "title": "Piknik Lezat di Hutan Rasa yang Tak Kasatmata",
+      "path": "chatgpt/benda/Makan/makan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.151903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-wisata-kota.md",
+      "title": "Tur Misteri Rasa di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Makan/makan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.151903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-zebra.md",
+      "title": "Zebra di Restoran Gourmet",
+      "path": "chatgpt/benda/Makan/makan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.152927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-zombie.md",
+      "title": "Restoran All-You-Can-Eat untuk Zombie",
+      "path": "chatgpt/benda/Makan/makan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.152927+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1619,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1619,
+  "lastUpdated": "2025-05-09T03:22:36.193581+00:00"
+}

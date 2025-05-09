@@ -1,0 +1,3512 @@
+{
+  "name": "Kombinasi Warna",
+  "path": "chatgpt/benda/Kombinasi Warna",
+  "files": [
+    {
+      "name": "kombinasi-warna-Ayam.md",
+      "title": "Ayam Pelangi di Festival Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.720409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Palet Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.721584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Ban-Bekas.md",
+      "title": "Kota Ban-Ban dan Misteri Warna-Warni Ombre",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.723380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Bantal-Guling.md",
+      "title": "Kompetisi Bantal Guling Paling Modis di Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.724091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Batu-Bata.md",
+      "title": "Konstruksi Warna-Warni di Tengah Kekacauan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.724091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Bawang-Putih.md",
+      "title": "Festival Warna dan Bawang Putih",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.724091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Bebek.md",
+      "title": "Misteri Bebek Hijau dan Oranye di Danau Cemplung",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.725093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Beras.md",
+      "title": "Festival Beras Pelangi dan Dilema Sains Lapar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.726363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Botol-Kaca.md",
+      "title": "Klub Kombinasi Warna dan Botol Kaca",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.726872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Buku-Catatan.md",
+      "title": "Warna Misterius dan Buku Catatan Penuh Rahasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.727336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Bunga-Mawar.md",
+      "title": "Perang Mawar dan Teori Warna yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.727336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Cendol.md",
+      "title": "Festival Cendol dan Misteri Warna-Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.728208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Cermin.md",
+      "title": "Warna-Warni Refleksi dan Persekongkolan Kaca",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.728208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Cokelat-Batangan.md",
+      "title": "Akademi Cokelat Warna-Warni dan Masalah Telapak Tangan Hijau",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.728208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Daftar-belanja.md",
+      "title": "Sang Ahli Warna di Pasar Tradisional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.729210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Misteri Kombinasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.729210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Donat.md",
+      "title": "Donat dan Teori Konspirasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.730550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Drama-Radio.md",
+      "title": "Radio Pelangi dan Misteri Warna Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.730957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Ember-air.md",
+      "title": "Klub Warna-Warni Ember Tertutup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.730957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Gamelan.md",
+      "title": "Orkestra Warna dan Gamelan yang Mengubah Pemilu Desa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.730957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Gelas.md",
+      "title": "Warna-Warni Gelas di Balik Kompetisi Jus Paling Absurd Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.731976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Gudang.md",
+      "title": "Gudang Cat dan Misteri Oranye Neon yang Membandel",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.731976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Halaman-rumah.md",
+      "title": "Kompetisi Warna di Halaman Rumah Pak Guntur",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.733001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Ikan-tuna.md",
+      "title": "Palet Warna Tuna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.733001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Jalan-Setapak.md",
+      "title": "Warna-Warni Kekacauan di Jalan Setapak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.734026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Kombinasi Warna yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.734026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Jendela.md",
+      "title": "Pengejaran Warna di Balik Jendela",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.735037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Jeruk.md",
+      "title": "Jeruk dan Konspirasi Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.735537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kacang.md",
+      "title": "Klub Warna dan Kacang yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.735537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kalkulator.md",
+      "title": "Misteri Warna-Warni dan Kalkulator Ajaib",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.736539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kambing.md",
+      "title": "Petualangan Kambing Pelangi dan Revolusi Cat Tembok",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.736539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kasur.md",
+      "title": "Warna-Warni Kasur dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.737643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kebun-binatang.md",
+      "title": "Safari dengan Nuansa Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.737643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Keju.md",
+      "title": "Kompetisi Keju Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.738674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kendi-Tanah-Liat.md",
+      "title": "Rapat Komite Kendi Tanah Liat dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.738674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kentang-Goreng.md",
+      "title": "Warna Misterius di Festival Kentang Goreng",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.740111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan Menyelamatkan Dunia Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.740111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Keranjang.md",
+      "title": "Keranjang Pelangi dan Misteri Warna-Warna Yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.741085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kereta-Api.md",
+      "title": "Stasiun Warna dan Masinis Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.741966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kertas.md",
+      "title": "Skandal Di Balik Toko Kertas Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.741966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kipas-Angin.md",
+      "title": "Klub Kipas Angin dan Teori Warna yang Memecah Belah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.742843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kopi-Bubuk.md",
+      "title": "Keajaiban Palet Warna dan Kopi Bubuk",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.742843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Korek-Api.md",
+      "title": "Kasus Misteri Warna dan Korek Api di Klub Eksentrik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.742843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Kue-lebaran.md",
+      "title": "Misteri Kue Pelangi Lebaran",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.744063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Kunci-Gembok.md",
+      "title": "Misteri Kombinasi Warna dan Kunci Gembok",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.744727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Lampu-Minyak.md",
+      "title": "Seni Cahaya Warna-Warni dan Persekutuan Rahasia Lampu Minyak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.744727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu dan Revolusi Warna di Balik Poster Kampanye",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.745842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Lilin.md",
+      "title": "Lilin Berwarna dan Misteri Pesta Pencahayaan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.746411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Lonceng.md",
+      "title": "Misteri Lonceng Pelangi di Desa Pencoleng",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.746411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Madu-Murni.md",
+      "title": "Festival Warna dan Madu di Tepi Bukit Langka",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.747471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Mainan-Anak-anak.md",
+      "title": "Revolusi Crayon dan Komedi Playground",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.747471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Mangga.md",
+      "title": "Misteri Penemuan Mangga Ultrawarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.747471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Meja.md",
+      "title": "Meja Yang Mengubah Dunia Interior",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.748943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Menu-sarapan.md",
+      "title": "Sarapan Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.749401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Mie-Instan.md",
+      "title": "Perang Mie Instan dan Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.750173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Nanas-Kaleng.md",
+      "title": "Misteri Kompetisi Nanas Kaleng dan Kode Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.751102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Nyamuk.md",
+      "title": "Festival Warna dan Nyamuk yang Salah Sasaran",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.751581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Obeng.md",
+      "title": "Warna, Obeng, dan Teori Konspirasi Tukang Ledeng",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.751581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Oreo.md",
+      "title": "Warna-Warni Misteri Dalam Dunia Oreo",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.752583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Pakan-Ternak.md",
+      "title": "Warna-Warni Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.752583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Paku.md",
+      "title": "Seni Kombinasi Warna dan Paku yang Mengubah Desa Kecil",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.752583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Panci.md",
+      "title": "Kejadian Aneh di Kelas Seni dan Kuliner",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.754065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Patung.md",
+      "title": "Warna-Warni Patung di Kompetisi Seni Paling Nyeleneh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.754612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Pelelangan.md",
+      "title": "Lelang Warna dan Dosa Pengecatan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.754612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Permen-Karet.md",
+      "title": "Misteri Kompetisi Permen Karet Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.755661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Piring.md",
+      "title": "Rahasia Piring Berwarna dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.755661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Pisang.md",
+      "title": "Pisang Biru dan Misteri Pameran Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.756572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Pohon-kelapa.md",
+      "title": "Misteri Pekebun Kelapa dan Palet Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.757056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar Paling Berwarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.757056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Roti-Tawar.md",
+      "title": "Roti Tawar Pelangi dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.758069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sabun.md",
+      "title": "Kompetisi Sabun Warna-Warni Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.758069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Misteri Kombinasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.758069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Sapi.md",
+      "title": "Warna-Warni Misteri di Ladang Sapi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.759508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sapu-Lidi.md",
+      "title": "Kompetisi Sapu Lidi Warna-warni dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.759508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Selai-Kacang.md",
+      "title": "Warna-Warni Selai Kacang dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.759508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Selang-Air.md",
+      "title": "Festival Air dan Warna yang Mengacaukan Logika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.760806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Semangka.md",
+      "title": "Semangka dan Spektrum Warna yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.761332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sendok-garpu.md",
+      "title": "Restoran dengan Kombinasi Warna dan Sendok Garpu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.761332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Sepatu.md",
+      "title": "Pemberontakan Sepatu di Kompetisi Warna Tahunan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.762235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Setrika.md",
+      "title": "Misteri Setrika dan Warna yang Hampir Membakar Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.762235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sikat-Gigi.md",
+      "title": "Warna-Warni Kegilaan di Konferensi Sikat Gigi Internasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.763511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Sisir.md",
+      "title": "Kejadian Aneh di Lomba Sisir Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.763511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Sofa.md",
+      "title": "Warna-Warna Sofa dan Konferensi Desain Interior yang Berujung Kacau",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.763511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sosis.md",
+      "title": "Kompetisi Sosis Berwarna dan Misteri di Balik Piring Plastik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.765123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Sprei.md",
+      "title": "Sprei Misterius dan Konspirasi Warna-Warni di Laundry Mart",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.765609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Susu-Kaleng.md",
+      "title": "Klub Kombinasi Warna dan Susu Kaleng yang Melelahkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.765609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Tanaman-hias.md",
+      "title": "Warna-Warni Tanaman dan Klub Kebun Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.766507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Tas-Sekolah.md",
+      "title": "Warna-Warni Tas Sekolah dan Konspirasi Kode Rahasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.766507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Teh-Hijau.md",
+      "title": "Warna-Warna Teh Hijau yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.767447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Telur-Asin.md",
+      "title": "Kejadian Aneh di Kompetisi Kombinasi Warna Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.767447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Misteri Warna yang Memusingkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.767447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Terompet.md",
+      "title": "Orkestra Warna dan Terompet Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.768884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Topi-Jerami.md",
+      "title": "Revolusi Topi Jerami dan Teori Warna yang Nyeleneh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.768884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Uang-receh.md",
+      "title": "Petualangan di Toko Warna dan Uang Receh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.770002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-Udang-Goreng.md",
+      "title": "Kompetisi Udang Goreng dan Spektrum Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.770476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Wortel.md",
+      "title": "Teori Warna dan Wortel: Sebuah Eksperimen yang Tidak Sengaja Memecahkan Masalah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.770476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-Yoghurt.md",
+      "title": "Warna Yoghurt dan Kekacauan Kelas Memasak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.771415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-action-figure.md",
+      "title": "Warna Warni Konspirasi Pasar Action Figure",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.771415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-akrobat.md",
+      "title": "Akrobat dan Rahasia Kode Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.772339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-akuarium.md",
+      "title": "Keajaiban Akuarium Warna-Warni dan Insiden Celana Oranye",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.772339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-album-foto.md",
+      "title": "Misteri Buku Album dan Perburuan Warna yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.772339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-alien-miskroskopis.md",
+      "title": "Laboratorium Cat dan Perang Alien Mikroskopis",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.773766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-alternatif-dari-internet.md",
+      "title": "Warna-Warna Alternatif dan Kecerdasan Internet",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.773766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-alun-alun.md",
+      "title": "Konspirasi Warna di Alun-Alun Cerah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.773766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-alur-cerita.md",
+      "title": "Warna Hijau Kalah Taruhan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.775161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-anggota-DPR.md",
+      "title": "Warna-Warni Demokrasi dan DPR yang Kebingungan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.775161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-angin-ribut.md",
+      "title": "Toko Cat yang Memprovokasi Angin Ribut",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.775161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-angin.md",
+      "title": "Toko Cat dan Angin Segar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.776724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-anjing-laut.md",
+      "title": "Klub Warna dan Seekor Anjing Laut Bernama Terry",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.776724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-arsip-digital.md",
+      "title": "Arsip Digital Pelangi dan Misteri Data Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.777726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-arsip-rahasia.md",
+      "title": "Warna-Warni Rahasia di Arsip Lantai Tiga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.777726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-asam-cuka.md",
+      "title": "Warna-Warni Keajaiban di Laboratorium Asam Cuka",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.777726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-asuransi-yang-tidak-umum.md",
+      "title": "Klub Asuransi Pelangi dan Kisah Si Hijau Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.779056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-audisi-superhero.md",
+      "title": "Warna-Warni Audisi Superhero di Balik Layar Kekacauan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.779056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-awan-mendung.md",
+      "title": "Warna Terlarang dan Kehebohan Langit Mendung",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.780077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ayam-goreng.md",
+      "title": "Kompetisi Ayam Goreng Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.780077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-badai-salju.md",
+      "title": "Klub Cat Warna di Tengah Badai Salju",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.781078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bajak-laut.md",
+      "title": "Bajak Laut dan Kejadian Spektrum Warna yang Mencurigakan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.781440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-baju-baru.md",
+      "title": "Konferensi Warna dan Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.781440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-baju-bekas.md",
+      "title": "Sekolah Desain Revolusioner untuk Baju Bekas",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.782459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-baju-hazmat.md",
+      "title": "Baju Hazmat dan Teori Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.782459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bakso.md",
+      "title": "Bakso Pelangi dan Teori Warna Rahasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.782459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-balsem-gosok.md",
+      "title": "Konspirasi Pelangi di Balik Balsem Gosok",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.783462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-banjir.md",
+      "title": "Banjir Warna di Kota Gradasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.783462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Warna-Warni Kehidupan dan Barang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.784687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-barang-retro.md",
+      "title": "Klub Palet Retro dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.784687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-barang-teraneh-yang-dijual-online.md",
+      "title": "Festival Warna dan Rahasia Barang Aneh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.785690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bayangan.md",
+      "title": "Perburuan Warna yang Tersesat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.786262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bedak-talkum.md",
+      "title": "Kasus Misterius Bedak Talkum Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.786262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bekal-makanan.md",
+      "title": "Piknik Pelangi dan Bekal Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.786262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bekal-piknik.md",
+      "title": "Piknik Pelangi dan Misteri Salad Ungu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.787581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-belalang.md",
+      "title": "Belalang yang Menjadi Konsultan Desain Interior",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.787581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-belanja-bulanan.md",
+      "title": "Belanja Bulanan dan Misteri Warna yang Memusingkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.788690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Warna Kosmis di Nebula Supermassive",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.788690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berenang.md",
+      "title": "Kolam Renang Penuh Warna dan Teori Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.790202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berita-dunia.md",
+      "title": "Konferensi Pers Kaus Kaki Ungu dan Genderuwo Ekonomi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.790202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berjalan-mundur.md",
+      "title": "Festival Warna yang Tersandung Logika Terbalik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.791106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berkedip.md",
+      "title": "Klub Rahasia dan Kode Warna Berkedip",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.791106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-berkemah.md",
+      "title": "Perkemahan Pelangi dan Rahasia Tenda Ungu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.792016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berkeringat.md",
+      "title": "Kompetisi Warna Keringat di Balik Misteri Sauna Tropis",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.792505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-berlari.md",
+      "title": "Kompetisi Lari Warna-Warni Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.792505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bernyanyi.md",
+      "title": "Kompetisi Warna Suara Terhebat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.793507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bersih-bersih-mingguan.md",
+      "title": "Warna-Warni Skema Kebersihan Mingguan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.793507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bersin.md",
+      "title": "Lomba Mewarnai dengan Teknik Bersin",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.793507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-beruang.md",
+      "title": "Beruang dan Revolusi Spektrum Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.794938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bicara-cepat.md",
+      "title": "Kompetisi Desain Warna-Warni dan Kegagalan Bicara Cepat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.795386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bintang-jatuh.md",
+      "title": "Warna Kosmis dan Sebuah Kafe yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.795886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bintang-laut.md",
+      "title": "Misteri Tinta Neon dan Konferensi Bintang Laut",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.796367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-biografi.md",
+      "title": "Warna-Warna yang Mencuri Masa Lalu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.796863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bioluminescence.md",
+      "title": "Kompetisi Seni Rupa Bioluminesensi di Desa yang Tak Ada di Peta",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.797341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-biskuit.md",
+      "title": "Kompetisi Biskuit Berwarna dan Rahasia Besar di Baliknya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.797341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bisnis-kripto-abal-abal.md",
+      "title": "Warna-Warni Skema Abal-Abal",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.798342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-bola-plastik.md",
+      "title": "Klub Bola Plastik dan Misteri Warna Tak Masuk Akal",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.798342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bonus-pembelian.md",
+      "title": "Kombinasi Warna dan Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.798342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-buah-ara.md",
+      "title": "Kompetisi Kombinasi Warna dan Buah Ara di Desa Plumbon",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.799778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-buah-labu.md",
+      "title": "Misteri Labu Memecah Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.799778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-buah-segar.md",
+      "title": "Klub Buah Tropis dan Konspirasi Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.800780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-budaya-amerika-americana.md",
+      "title": "Pesta Barbekyu dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.800780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-budaya-jepang.md",
+      "title": "Perburuan Kimono Pelangi yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.800780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-budaya-mesir-kuno.md",
+      "title": "Firaun Pelukis dan Cat yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.802210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-budaya-mesopotamia-kuno.md",
+      "title": "Warna-Warni Mesopotamia dan Misteri Selembar Kain",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.802812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-budaya-viking.md",
+      "title": "Festival Helm Pink di Desa Nordik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.802812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Warna dan Kekacauan di Toko Cat Lestari",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.804001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-bulan-purnama.md",
+      "title": "Klub Pengamat Bulan Purnama dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.804803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-burung-bangau.md",
+      "title": "Misteri Burung Bangau dan Palet Warna yang Ajaib",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.804803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-burung-merak.md",
+      "title": "Lomba Desain Warna Burung Merak Terunik di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.804803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-burung-merpati-pos.md",
+      "title": "Klub Merpati dan Misteri Kode Warna yang Menggila",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.806116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-burung-pemakan-bangkai.md",
+      "title": "Festival Warna dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.806116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-burung-unta.md",
+      "title": "Burung Unta dan Misteri Warna Pelangi yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.807118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-cabai.md",
+      "title": "Warna-Warni Cabai dan Misteri Klub Gastronomik Rahasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.807118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-catatan-kecil.md",
+      "title": "Kombinasi Warna dan Catatan Kecil yang Merubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.807118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-cegukan.md",
+      "title": "Warna Hijau Mint dan Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.808575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pesta Warna dan Cincin yang Salah Alamat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.808575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-cerita-pendek.md",
+      "title": "Pelangi di Kantor Cat Rachmat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.808575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-cerobong-asap.md",
+      "title": "Misteri Asap Warna-Warni di Atas Pabrik Cokelat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.809922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Biru dan Drama Warna di Balik Restoran Eksentrik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.809922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-danau.md",
+      "title": "Danau Pelangi dan Misteri Biru yang Aneh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.810881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-daur-ulang.md",
+      "title": "Manifesto Revolusi Warna Daur Ulang di Kota Catatonia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.811386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-desain-font.md",
+      "title": "Perjalanan Lelucon Tipografi di Kantor Desain",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.811386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-desain-logo.md",
+      "title": "Warna-Warni Kekacauan Di Balik Logo Restoran Cepat Saji",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.811386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-dinding-tembok.md",
+      "title": "Konspirasi Tembok Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.812578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-donasisumbangan.md",
+      "title": "Warna-Warni Amal dan Kekacauan Spektrum",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.812578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-dosen-filsafat.md",
+      "title": "Seminar Kombinasi Warna dan Krisis Dosen Filsafat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.813911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-drama-berseri.md",
+      "title": "Operasi Cat Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.814366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-drama-sekolah.md",
+      "title": "Kisah Absurd Akademi Warna dan Drama",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.814366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-drum-alat-musik.md",
+      "title": "Paduan Jenaka Antara Warna dan Drum",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.815271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ekonomi-global.md",
+      "title": "Warna-Warni Ekonomi Global dan Rahasia Biru Tua yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.816034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ensiklopedia.md",
+      "title": "Ensiklopedia Warna-Warni dan Misteri di Balik Catatan Kaki",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.816034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-es-krim.md",
+      "title": "Strategi Warna Es Krim dan Misteri Kompetisi yang Kacau",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.816034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-es-teh.md",
+      "title": "Warna-Warni Es Teh dan Klub Rahasia Kombinasi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.817438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-etalase-toko.md",
+      "title": "Etalase Toko Pelangi dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.817438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-fairytaledongeng.md",
+      "title": "Pangeran Biru, Putri Kuning, dan Rahasia Pelangi yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.818448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-fans-club.md",
+      "title": "Klub Penggemar dengan Warna yang Tak Sengaja",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.818863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Warna-Warna yang Bersekutu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.818863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-film-berbiaya-murah.md",
+      "title": "Film Murah dan Misteri Warna Tak Terkalahkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.819839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-film-kartun.md",
+      "title": "Warna, Kartun, dan Misteri Dua Dimensi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.820417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-firaun-mesir.md",
+      "title": "Firaun dan Misteri Palet Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.820987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-fosil.md",
+      "title": "Kode Warna Rahasia dalam Fosil Dinosaurus",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.820987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa dan Kursi dalam Dunia Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.820987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-galaksi-bintang.md",
+      "title": "Perburuan Warna yang Hilang di Galaksi Tanpa Nama",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.822452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-game-komputer.md",
+      "title": "Peperangan Piksel dan Krisis Warna: Sebuah Drama",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.823174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-gang-kecil.md",
+      "title": "Misteri Gang Pelangi dan Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.823174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-garam-himalaya.md",
+      "title": "Seminar Rahasia Warna dan Garam Himalaya di Aula Desa Pinggir Tebing",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.823174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gas-mulia.md",
+      "title": "Pesta Pernikahan dan Penemuan Gas Mulia Terbaik Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.824497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gaun-malam.md",
+      "title": "Gaun Malam dan Konspirasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.824497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-gaya-hidup-alternatif.md",
+      "title": "Klub Warna-Warni dan Seni Hidup Alternatif",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.825500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gaya-potongan-rambut.md",
+      "title": "Salon Pelangi dan Kasus Rambut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.825500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-gedung-bertingkat.md",
+      "title": "Rahasia Perusahaan Cat dan Gedung Bertingkat yang Mengguncang Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.826637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gelembung-sabun.md",
+      "title": "Festival Sabun Warna-Warni yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.826637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-geografi.md",
+      "title": "Kota Pelangi yang Lupa Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.827559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gerakan-lambat.md",
+      "title": "Pelangi yang Merayap di Tengah Perlombaan Keong",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.827559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-gerhana-bulan.md",
+      "title": "Konspirasi Palet Warna dan Gerhana Bulan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.828465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gerimis.md",
+      "title": "Hujan Warna di Desa Tujuh Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.828949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gitar.md",
+      "title": "Konser Spontan di Balik Layar Cat Tembok",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.828949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.829951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gosip-selebriti.md",
+      "title": "Seminar Rahasia Warna dan Skandal Lipstik Marmer",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.829951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-gunung-berapi.md",
+      "title": "Perang Cat Di Atas Gunung Berapi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.831385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-halilintar.md",
+      "title": "Pelangi yang Melawan Hukum Fisika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.831385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-halte-bus.md",
+      "title": "Misteri Halte Bus dan Kombinasi Warna yang Menggila",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.832386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-hantu.md",
+      "title": "Klub Spektrum dan Misteri Hantu Polikromatik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.832386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-harapan.md",
+      "title": "Warna-Warna yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.832386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-harmonika.md",
+      "title": "Konser Warna-Warni dan Harmonika Misterius di Balik Panggung",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.833797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-harta-karun.md",
+      "title": "Misteri Peta Pelangi dan Harta Karun yang Dipertanyakan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.833797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-helm.md",
+      "title": "Kejadian Luar Biasa di Balai Kota Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.833797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-hewan-purba.md",
+      "title": "Dinosaurus Ungu dengan Polkadot Hijau dan Masalah Kompetisi Fashion",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.835285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-hujan-es.md",
+      "title": "Hujan Es Pelangi dan Rahasia Warna yang Tertukar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.835285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-hukum-fisika.md",
+      "title": "Warna-Warna yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.836332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Warna dan Alfabet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.836332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-hutan-lebat.md",
+      "title": "Misteri Warna-Warni di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.837340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-hutan-yang-lebat.md",
+      "title": "Perburuan Warna-Warni di Hutan Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.837684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ikan-asin.md",
+      "title": "Warna-Warni Ikan Asin dan Misteri Palet yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.837684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-ikan-hias.md",
+      "title": "Kecoak Fluoresen dan Kompetisi Ikan Paling Warna-warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.838685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-ikan-hiu.md",
+      "title": "Warna-Warni Hiu dan Kompetisi Cat Laut",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.838685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ikan-mas.md",
+      "title": "Warna-Warni Ikan Mas dan Misteri Kursi Hijau Neon",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.838685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-isi-dompet.md",
+      "title": "Warna Dompet dan Keuangan Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.839942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-isi-kulkas.md",
+      "title": "Kodifikasi Warna dan Tragedi Salad Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.839942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-isyarat-tangan.md",
+      "title": "Kompetisi Warna dan Tangan: Sebuah Drama Absurd di Balik Pasar Seni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.841031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-iuran-warga.md",
+      "title": "Warna-Warni Kolektif Desa Manikmoyo",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.841548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-jalan-buntu.md",
+      "title": "Misteri Pintu Warna-Warni di Lorong Tanpa Akhir",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.842222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-jasa-pencucian.md",
+      "title": "Warna-Warni di Balik Dunia Laundry",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.842874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Pelangi di Trotoar Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.842874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-joged-dangdut.md",
+      "title": "Strategi Warna dalam Kompetisi Joged Dangdut Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.842874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-junk-food.md",
+      "title": "Kompetisi Junk Food Pelangi di Kota Sembarang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.843946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kabut-tebal.md",
+      "title": "Klub Kabut Termahal di Dunia dan Misteri Pelangi dalam Embun",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.844715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kacamata-baca.md",
+      "title": "Warna, Kacamata, dan Kebingungan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.845214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kacamata.md",
+      "title": "Misteri Optik dan Seni Membaca Warna yang Tak Terbaca",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.845722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kaligrafi.md",
+      "title": "Petualangan Kompetisi Warna dan Kaligrafi di Desa Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.846221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kamus.md",
+      "title": "Kamus Warna dan Kasus Kuning Neon",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.846221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kantin-sekolah.md",
+      "title": "Rahasia Kombinasi Warna di Kantin Sekolah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.847222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Rahasia Kombinasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.847222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kapal-karam.md",
+      "title": "Misteri Cat Warna-Warni di Kapal Karam",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.847222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kode Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.848563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kapal-selam.md",
+      "title": "Kapal Selam dan Teori Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.848563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-karakter-NPC.md",
+      "title": "Kompetisi Cat Paling Serius di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.848563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kaset-pita.md",
+      "title": "Misteri Kaset Pita Warna-Warni yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.849984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-keadaan-distopia.md",
+      "title": "Kota Warna yang Melarang Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.849984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-keadaan-utopia.md",
+      "title": "Paduan Warna Utopia yang Mengguncang Logika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.850985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kebahagiaan.md",
+      "title": "Hari Ketika Warna-Warna Mengatur Kebahagiaan Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.851398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kebijakan-pajak-baru.md",
+      "title": "Warna dan Pajak: Kisah Reformasi yang Tidak Terlihat Datang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.851398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kebingungan.md",
+      "title": "Petualangan di Toko Cat Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.852400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kebosanan.md",
+      "title": "Klub Warna-Warni yang Membosankan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.852400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kebun-sayur.md",
+      "title": "Misteri Kubis Biru dan Kejayaan Petani Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.853478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kecambah.md",
+      "title": "Warna Warni Kecambah dan Konspirasi Salad Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.854189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kedinginan.md",
+      "title": "Pesta Kedinginan dan Warna yang Berantakan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.854189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kegalauan.md",
+      "title": "Klub Komposisi Warna dan Kegalauan yang Tidak Sengaja Terlalu Serius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.855347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Warna yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.856263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kehabisan-persediaan.md",
+      "title": "Kompetisi Cat dan Kehabisan Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.856948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kehausan.md",
+      "title": "Kompetisi Kombinasi Warna dan Kehausan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.856948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kehidupan-santai.md",
+      "title": "Klub Warna-Warni dan Rahasia Sandwich Biru",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.856948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kekenyangan.md",
+      "title": "Festival Warna dan Perut Kenyang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.858356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kelaparan.md",
+      "title": "Euforia Warna dan Restoran yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.858356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kelelawar.md",
+      "title": "Klub Kelelawar dan Misteri Warna-Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.859386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kelomanghermit-crab.md",
+      "title": "Kelomang dan Revolusi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.859386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Warna yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.860399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kepanasan.md",
+      "title": "Kompetisi Warna Panas Tahunan dan Kegilaan di Balik Layar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.860399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kepiting.md",
+      "title": "Kapten Kepiting dan Teori Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.861420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Warna-Warni Kerang dan Misteri Toko Cat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.861420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-keripik.md",
+      "title": "Kompetisi Keripik Pelangi dan Misteri Warna yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.862444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kerupuk.md",
+      "title": "Kompetisi Kerupuk Pelangi dan Konspirasi Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.862444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kesepian.md",
+      "title": "Teori Warna dan Tragedi Toko Cat Sudut Jalan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.863475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kisah-petualangan.md",
+      "title": "Petualangan Warna-Warni di Festival Cat Paling Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.863475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kliping-berita.md",
+      "title": "Kombinasi Warna dan Kliping Berita",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.864501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-koboi.md",
+      "title": "Pertarungan Spektrum di Lembah Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.864501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-koleksi-perangko.md",
+      "title": "Klub Filateli dan Misteri Warna Tak Terpecahkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.865525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-komputer-kuantum.md",
+      "title": "Laboratorium Warna Kuantum dan Kejadian yang Sama Sekali Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.866608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kopi-instan.md",
+      "title": "Kopi Instan dan Rahasia Warna-Warna yang Memabukkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.867640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kosmetik.md",
+      "title": "Rahasia di Balik Lipstik Ungu Neon",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.869077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kota-bawah-tanah.md",
+      "title": "Warna-Warni Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.870080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kriteria-barang-mewah.md",
+      "title": "Seminar Rahasia Tentang Warna dan Barang Mewah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.870080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kuda-terbang.md",
+      "title": "Kuda Terbang dan Konspirasi Pewarnaan Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.870080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kuliner-ekstrim.md",
+      "title": "Festival Sup Pelangi dan Masalah dengan Warna Indigo",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.871426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kunang-kunang.md",
+      "title": "Kompetisi Festival Cahaya Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.871426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-kura-kura.md",
+      "title": "Kura-Kura dan Seniman Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.872371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman dan Perang Warna di Balai Desa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.872371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lagu-pengantar-tidur.md",
+      "title": "Konferensi Warna-Warni untuk Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.873294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lampu-hemat-energi.md",
+      "title": "Konferensi Lampu Hemat Energi dan Krisis Warna yang Tidak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.873294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lapangan-kosong.md",
+      "title": "Klub Sepak Bola dengan Seragam yang Tidak Bisa Diputuskan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.874226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lauk-pauk.md",
+      "title": "Kompetisi Kuliner Warna-warni Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.874226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-laut-dalam.md",
+      "title": "Misteri Pelangi Misterius di Dasar Laut",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.874226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lelucon.md",
+      "title": "Warna-warna yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.875430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lemari-besi.md",
+      "title": "Lemari Besi dan Masalah Warna-Warni yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.876151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-libur-panjang.md",
+      "title": "Libur Panjang dan Revolusi Skema Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.876151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-lorong-bawah-tanah.md",
+      "title": "Lorong Pelangi dan Kode Rahasia Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.877154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lukisan-abstrak.md",
+      "title": "Warna-Warna yang Membingungkan dan Lukisan yang Membalas Dendam",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.877510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lukisan-gua.md",
+      "title": "Kehebohan Pesta Warna di Gua Zokburi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.877510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Revolusi Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.878512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-lupa.md",
+      "title": "Pelangi yang Kehilangan Ingatan Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.878512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-makan.md",
+      "title": "Warna-Warna yang Bisa Dimakan dan Perang Kuliner di Restoran",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.878512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-makanan-fermentasi.md",
+      "title": "Warna, Fermentasi, dan Misteri di Balik Restoran Rahasia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.879848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mandi.md",
+      "title": "Mandi Spektrum Warna: Revolusi Kebersihan yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.879848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-manusia-masa-depan.md",
+      "title": "Revolusi Konyol Dunia Warna Masa Depan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.880963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-manusia-purba.md",
+      "title": "Paduan Warna dan Evolusi Peradaban",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.880963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-marketing.md",
+      "title": "Strategi Warna dan Marketing dalam Kampanye yang Terlalu Cerdas untuk Dipahami",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.882020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-martabak.md",
+      "title": "Warna-Warni Martabak dan Misteri Kompetisi Terlarang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.882020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-mata-uang-kuno.md",
+      "title": "Misteri Kombinasi Warna dan Koin Kuno di Toko Pewarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.882020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-matahari-terbenam.md",
+      "title": "Kompetisi Warna Terburuk di Matahari Terbenam",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.883414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-matahari-terbit.md",
+      "title": "Matahari Terbit dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.883414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-matematika.md",
+      "title": "Warna-Warni Persamaan dan Misteri Cerdas di Balik Dapur Kantin Sekolah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.883414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-memasak.md",
+      "title": "Warna-Warni Kuliner: Tantangan di Balik Piring Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.884749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-membaca-terbalik.md",
+      "title": "Klub Bacaan Sore dan Misteri Warna Terbalik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.884749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-membaca.md",
+      "title": "Klub Warna dan Klub Membaca di Balik Layar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.884749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mengantuk.md",
+      "title": "Klub Pencocok Warna untuk Orang yang Selalu Mengantuk",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.886172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mengetik.md",
+      "title": "Petualangan Keyboard Pelangi dan Manusia Berbaju Magenta",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.886172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-menguap-ngantuk.md",
+      "title": "Warna Tidur dan Konspirasi Ngantuk Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.886172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mental-baja.md",
+      "title": "Kompetisi Warna Baja: Ketika Kuning Lemon Menantang Biru Baja",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.887539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mikroskop.md",
+      "title": "Misteri Warna-Warni Mikroskopik di Lab Terkonyol",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.887539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mimpi-buruk.md",
+      "title": "Klub Warna Buruk: Petualangan di Balik Cat Dinding",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.887539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mimpi.md",
+      "title": "Komite Warna Mimpi dan Revolusi Pola Tidur",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.889041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-miniatur-hewan-plastik.md",
+      "title": "Misteri Lomba Seni Rupa dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.889041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-minuman-non-alkohol.md",
+      "title": "Rahasia Warna dan Minuman yang Mengubah Peradaban Kopi Instan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.889041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-minuman-soda.md",
+      "title": "Kompetisi Internasional Kombinasi Warna dan Minuman Soda",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.890383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-minyak-angin.md",
+      "title": "Rahasia Dibalik Minyak Angin dan Spektrum Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.890383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-monitor-CRT-hitam-putih.md",
+      "title": "Monitor Hitam Putih dan Kode Warna yang Menyebabkan Kekacauan Global",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.890383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-msg-monosodium-glutamat.md",
+      "title": "Misteri Restoran Tiga Warna dan Rahasia MSG",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.891773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-mumi-mesir.md",
+      "title": "Petualangan Galeri Warna Mumi di Alexandria",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.891773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-musik-instrumental.md",
+      "title": "Orkestra Warna-Warni di Balik Parade Kepanikan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.891773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-musim-gugur.md",
+      "title": "Rahasia Daun Warna-Warni dan Klub Palette Musim Gugur",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.893154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-nada-musik.md",
+      "title": "Simfoni Warna yang Menculik Logika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.893154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-nafsu-makan.md",
+      "title": "Akademi Warna Rasa dan Kekacauan di Meja Makan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.893154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-nasi.md",
+      "title": "Warna-Warni Nasi dan Kompetisi Terselubung di Desa Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.894581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-naskah-kuno.md",
+      "title": "Misteri Tinta Ungu dan Rahasia Resep Kue yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.894581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-nelayan.md",
+      "title": "Perjalanan Nelayan dan Teori Warna yang Terlalu Rumit",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.894581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-nostalgia.md",
+      "title": "Warna-Warna Paling Absurd di Jalan Kenangan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.895904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-novel-klasik.md",
+      "title": "Klub Novel Klasik dan Teori Warna yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.895904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-obat-batuk-sirup.md",
+      "title": "Kompetisi Seni Modern dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.897003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-obat-nyamuk.md",
+      "title": "Teori Warna dan Misteri Obat Nyamuk",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.897003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-olahraga-tinju.md",
+      "title": "Pertandingan Tinju Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.897003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-otak-yang-cerdas.md",
+      "title": "Klub Warna dan Otak yang Tidak Sengaja Cerdas",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.898442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Siput Berwarna Neon di Hutan Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.898442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-papan-reklame.md",
+      "title": "Warna, Papan Reklame, dan Misteri Kehidupan di Jalan Tol",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.899400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-paracetamol.md",
+      "title": "Warna-Warni Paracetamol dan Konspirasi Klinik Pinggir Jalan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.899400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Kompetisi Kombinasi Warna Terhebat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.900402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pedang-plastik.md",
+      "title": "Duel Plastik dan Spektrum",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.900782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pejalan-kaki.md",
+      "title": "Pejalan Kaki, Warna-Warni, dan Misteri Trotoar yang Menggelikan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.901288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pelangi-sore.md",
+      "title": "Kompetisi Warna-Warni Senja",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.901288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pembaca-berita.md",
+      "title": "Warna-Warni Kekacauan di Studio Berita",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.902445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-penemuan-bersejarah.md",
+      "title": "Misteri Kode Warna dan Sendok Perunggu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.902445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pengetahuan-trivia.md",
+      "title": "Perjalanan Menuju Kompetisi Trivia Warna Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.902445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-penggemukan-ternak.md",
+      "title": "Saputangan Ungu dan Lembaga Penggemukan Sapi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.903851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-penghuni-apartemen.md",
+      "title": "Apartemen Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.904363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-penghuni-gua.md",
+      "title": "Rahasia Kombinasi Warna di Balik Penemuan Cat Gua",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.904363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-penjual-kaki-lima.md",
+      "title": "Warna-Warni Gaib dan Misteri Kaki Lima",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.905339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-penyakit-karangan.md",
+      "title": "Klinik Warna-Warni dan Epidemi Flu Pastel",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.905339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-penyu.md",
+      "title": "Penyu yang Memahami Seni Kombinasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.906422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perang-makanan.md",
+      "title": "Ketika Kompetisi Warna Bertemu Perang Makanan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.906422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Diktator Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.907423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perbaikan-jalan.md",
+      "title": "Kombinasi Warna dan Perbaikan Jalan: Revolusi di Tengah Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.907423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perbaikan-rumah.md",
+      "title": "Renovasi Warna dan Misteri Dinding Biru Tua",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.907423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Pelangi yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.908424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-perikanan.md",
+      "title": "Ketika Ikan dan Palet Warna Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.908424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-perisa-makanan-buatan.md",
+      "title": "Akademi Kombinasi Rasa dan Warna Makanan Buatan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.909690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perjalaman-antariksa.md",
+      "title": "Warna-Warni Kosmik dan Insiden Baju Antariksa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.909690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perjalanan-darat.md",
+      "title": "Perjalanan Warna-Warni Menuju Kompetisi Selimut Terindah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.909690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-perjalanan-laut.md",
+      "title": "Pelayaran Gila Kapal Pelangi dan Misteri Warna-Warna Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.911071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-perjalanan-udara.md",
+      "title": "Maskapai Warna-Warni dan Kode Rahasia di Angkasa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.911071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-permainan-kartu.md",
+      "title": "Klub Kartu dan Dilema Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.912217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-permainan-sulap.md",
+      "title": "Misteri Sulap dan Warna yang Menggila",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.912217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-permainan-ular-tangga.md",
+      "title": "Warna-Warni Ular Tangga: Revolusi Permainan yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.912217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-permen-coklat.md",
+      "title": "Misteri Coklat Pelangi dan Konspirasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.913583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-permen-rasa-baru.md",
+      "title": "Rahasia Rasa Pelangi yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.914019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-persaingan-antar-kementrian.md",
+      "title": "Perang Paling Serius di Dunia: Kementerian Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.914515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Warna Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.915032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tanaman Pengubah Warna dan Revolusi Salad Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.915540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pesawat-antik.md",
+      "title": "Eksperimen Warna di Landasan Misterius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.915540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pesta-tidak-jelas.md",
+      "title": "Festival Warna-Warna yang Salah Kaprah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.916514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-peta-dunia.md",
+      "title": "Peta Dunia dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.916514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-petir-menyambar.md",
+      "title": "Warna-Warni Petir dan Kompetisi Cat Dinding",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.917586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-piano.md",
+      "title": "Kompetisi Piano Warna-Warni dan Dilema Celana Ungu",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.917586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pikiran.md",
+      "title": "Dilema Warna yang Cerah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.918821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pintu-gerbang.md",
+      "title": "Kejadian di Pintu Gerbang Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.918821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-piring-terbang.md",
+      "title": "Piring Terbang Warna-Warni dan Rahasia Pelangi yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.919810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pisau.md",
+      "title": "Kompetisi Pisau dan Warna Terbesar di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.920320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pistol-air.md",
+      "title": "Kompetisi Pistol Air Palet Warna Nasional",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.920812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pizza.md",
+      "title": "Pizza Pelangi dan Konspirasi Keju",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.920812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-plester-luka.md",
+      "title": "Warna-Warni Plester Luka dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.921814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pohon-tertinggi.md",
+      "title": "Kode Rahasia di Balik Hutan Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.921814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-politik-nasional.md",
+      "title": "Kabinet Warna-Warni dan Misteri Kartu Hijau",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.921814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-pomade.md",
+      "title": "Warna Warni Pomade dan Keajaiban Dunia Rambut",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.923147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-poster-pengumuman.md",
+      "title": "Warna Poster dan Misteri Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.923630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-printer-makanan-3D.md",
+      "title": "Petualangan Warna Makanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.924125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-procrastination.md",
+      "title": "Eksperimen Warna dan Penyakit Prokrastinasi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.924125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-protein-shake.md",
+      "title": "Klub Eksklusif Protein Shake dan Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.925128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-pupuk-kandang.md",
+      "title": "Petualangan Pelangi Pupuk Kandang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.925545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-putri-duyung.md",
+      "title": "Drama Lautan dan Kehidupan 16 Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.925545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-rakit.md",
+      "title": "Rahasia Kombinasi Warna di Atas Rakit",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.926546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas yang Berwarna-warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.926546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rambut-palsu.md",
+      "title": "Warna Rambut Palsu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.927554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ramuan-minuman.md",
+      "title": "Warna Minuman dan Teori Konspirasi Barista Terbaik Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.927554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-ransum-makanan.md",
+      "title": "Petualangan Menu Warna-warni di Kantin Paling Inovatif",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.928484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rasa-malas.md",
+      "title": "Klub Warna-Warni dan Sekte Kelesuan Abadi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.928484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rasa-penasaran.md",
+      "title": "Misteri Warna-Warna yang Mengusik Logika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.929405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-rasi-bintang.md",
+      "title": "Warna yang Salah dan Zodiak yang Tidak Mau Bekerja Sama",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.929405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rawa-yang-seram.md",
+      "title": "Rawa Pelangi dan Misteri Pewarna Makanan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.930407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rejeki-nomplok.md",
+      "title": "Warna-Warni Rejeki yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.930407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-reklamasi-pantai.md",
+      "title": "Pasir Biru dan Revolusi Oranye: Sebuah Kisah Reklamasi Berwarna-warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.930407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-rempah-rempah.md",
+      "title": "Kompetisi Rempah dan Warna: Sebuah Kisah Kontes Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.931844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-rental-kendaraan-aneh.md",
+      "title": "Ketika Warna dan Kendaraan Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.931844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-resep-nenek.md",
+      "title": "Warna-Warni Masakan dan Rahasia Nenek Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.932798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-restoran.md",
+      "title": "Restoran Warna-Warni dan Balada Piring Berwarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.933292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-ribuan-akun-gmail.md",
+      "title": "Kampanye Warna-Warni dan Ribuan Akun Gmail yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.933292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-robot.md",
+      "title": "Pertempuran Warna-Warni di Pabrik Robot",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.934229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-rumah-kosong.md",
+      "title": "Rumah Kosong dan Warna yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.934720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-rusa.md",
+      "title": "Rusa Pelukis dan Palet Warna yang Liar",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.934720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sambal-pedas.md",
+      "title": "Kompetisi Sambal dan Warna di Desa Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.935722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Samurai Pelangi di Festival Pewarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.935722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sarung-tangan.md",
+      "title": "Kompetisi Sarung Tangan Paling Berwarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.935722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-science-fiction.md",
+      "title": "Perang Palet di Planet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.937081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sejarah.md",
+      "title": "Klub Rahasia Pemburu Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.937081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Warna untuk Calon Supervillain yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.937933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-selfie.md",
+      "title": "Warna Selfie dan Kompetisi Teraneh Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.937933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-semak-belukar.md",
+      "title": "Warna-Warna Semak dan Misteri Kompetisi Tersembunyi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.938907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-semboyan-perusahaan.md",
+      "title": "Warna Warni Filosofi dan Semboyan yang Terlalu Serius untuk Dipahami",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.938907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-senapan-mainan.md",
+      "title": "Kompetisi Mematikan di Taman Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.939909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-seniman-jalanan.md",
+      "title": "Kompetisi Warna di Jalanan: Sebuah Tragedi Kecil dalam Tiga Babak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.939909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Teori Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.939909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sepatu-roda.md",
+      "title": "Pertarungan Epik di Arena Sepatu Roda Penuh Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.941262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sepeda-onthel.md",
+      "title": "Sepeda Onthel Pelangi dan Dilema Warna yang Tak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.941262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-serangan-hama.md",
+      "title": "Perang Warna di Ladang Brokoli",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.941262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-serangga.md",
+      "title": "Festival Warna dan Serangga Sang Jenius",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.942559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-siaran-radio.md",
+      "title": "Stasiun Radio dan Paradoks Warna yang Mustahil",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.942559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sinar-laser.md",
+      "title": "Warna Laser dan Kompetisi Seni Teraneh di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.943609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-singkongubi.md",
+      "title": "Keajaiban Singkong Pelangi dan Kompetisi Seni Terbesar di Desa",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.943609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sinyal-asap.md",
+      "title": "Panduan Praktis Mendeteksi Bahaya dengan Sinyal Asap Berwarna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.944612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sirkus.md",
+      "title": "Festival Warna dan Keanehan Sirkus",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.944612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sistem-operasi-DOS.md",
+      "title": "Festival Warna di Terminal DOS",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.945639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sketsa-wajah.md",
+      "title": "Kejadian Absurd di Studio Sketsa Warna-Warni",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.946036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-skripsi-mahasiswa.md",
+      "title": "Skripsi Pelangi dan Kode Rahasia di Balik Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.946036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-soto-jenis-baru.md",
+      "title": "Warna-Warni Soto dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.947043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sound-effects.md",
+      "title": "Orkestra Warna dan Suara di Dunia yang Nyaris Logis",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.947043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-spidol-warna.md",
+      "title": "Misteri Spidol Warna-Warni dan Kompetisi Seni Paling Absurd",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.948045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Kerudung Warna-Warni di Museum Cat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.948045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-suara-atau-jejak-hewan.md",
+      "title": "Warna-Warna yang Mengaum di Hutan Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.948045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-suara-bising.md",
+      "title": "Festival Warna dan Bising di Taman Kota",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.949327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-suara-jangkrik.md",
+      "title": "Kombinasi Warna dan Suara Jangkrik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.949327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sumber-energi.md",
+      "title": "Perkumpulan Rahasia Penjaga Warna dan Daya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.949327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sumpit.md",
+      "title": "Misteri Pesta Sumpit Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.950712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-sungai.md",
+      "title": "Misteri Sungai Pelangi yang Melawan Logika",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.951215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-sunyi-senyap.md",
+      "title": "Warna-Warni Keheningan di Konferensi Desainer Karpet",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.951727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-supermarket.md",
+      "title": "Perang Harga di Lorong Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.951727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-supernova-bintang.md",
+      "title": "Dekorator Supernova dan Kegagalan Palet Kosmik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.952665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol yang Dicampur dengan Penderitaan Palet Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.952665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-surplus-panen.md",
+      "title": "Festival Warna dan Panen yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.953667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-suvenir-wisata.md",
+      "title": "Warna-Warni dan Filosofi Magnet Kulkas",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.953667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-taman-bunga-liar.md",
+      "title": "Taman Rahasia dan Misteri Warna-Warna Revolusioner",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.953667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tambak-ikan.md",
+      "title": "Misteri Tambak Pelangi dan Kompetisi Ikan Terindah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.955030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tanaman-karnivora.md",
+      "title": "Sekolah Seni Botani dan Warna yang Memakan Segalanya",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.955030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tanaman-langka.md",
+      "title": "Klub Botani dan Misteri Warna Mustahil",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.955030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman Pelangi dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.956425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tanda-baca-tambahan.md",
+      "title": "Konferensi Pers Warna-Warni dan Tanda Baca yang Memusingkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.956425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tanda-tangan.md",
+      "title": "Tanda Tangan Warna-Warni dan Misteri di Balik Kontrak Aneh",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.957428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tarian-hujan.md",
+      "title": "Festival Warna Hujan dan Misteri Kaus Kaki Basah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.957428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tas-belanja.md",
+      "title": "Tas Belanja dan Konspirasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.958440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tata-bahasa.md",
+      "title": "Warna-Warni Tata Bahasa dan Konferensi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.958440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-teka-teki.md",
+      "title": "Klub Warna-Warni dan Misteri Kode Pelangi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.958440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-telegram.md",
+      "title": "Klub Telegram untuk Penggemar Kombinasi Warna",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.959840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-telepati.md",
+      "title": "Dilema Telepati Tukang Cat",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.960311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-telur-mata-sapi.md",
+      "title": "Festival Keajaiban Telur Mata Sapi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.960311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tenaga-nuklir.md",
+      "title": "Ledakan Warna di Balik Revolusi Nuklir",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.961245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-teropong.md",
+      "title": "Misteri Warna-Warni di Balik Teropong",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.961758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tersandung.md",
+      "title": "Kombinasi Warna dan Perjalanan yang Tersandung",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.962252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tidur.md",
+      "title": "Klub Tidur Polikromatik",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.962748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-toko-buku-loak.md",
+      "title": "Misteri Warna-Warni dan Toko Buku Loak",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.962748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tokoh-figuran.md",
+      "title": "Persekongkolan Festival Warna dan Rahasia Tukang Bubur",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.963843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kombinasi Warna dan Tombol Setuju: Aplikasi yang Terlalu Pintar untuk Kebaikan Kita",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.963843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-traktiran.md",
+      "title": "Kompetisi Traktiran Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.963843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-traktor.md",
+      "title": "Traktor Pelangi dan Dilema Warna yang Memusingkan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.965234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-trenggiling.md",
+      "title": "Teori Trenggiling dan Palet Warna Kehidupan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.965655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-tulisan-sandi.md",
+      "title": "Klub Rahasia dengan Kode Warna dan Teka-teki Huruf",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.965655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-turis-dari-planet-lain.md",
+      "title": "Panduan Warna untuk Turis Antarplanet yang Salah Kaprah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.966657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-udara-pegunungan.md",
+      "title": "Seminar Rahasia Teori Warna Udara Pegunungan",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.967032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-ukiran-tangan.md",
+      "title": "Misteri Warna Mint dan Ukiran yang Tidak Terduga",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.967032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-vampir.md",
+      "title": "Klub Warna-Warni Penghisap Darah",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.968035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-vitamin-C.md",
+      "title": "Seminar Rahasia di Balik Kombinasi Warna dan Vitamin C",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.968035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-waktu.md",
+      "title": "Warna-Warni Waktu dan Misteri Jam Kuning",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.968035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-warung-pojok.md",
+      "title": "Warung Pojok dan Fenomena Kombinasi Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.969471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Klub Pencinta Warna dan Seekor Werewolf",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.969471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-wisata-alam.md",
+      "title": "Liburan Sepeda Pelangi dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.970340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-wisata-kota.md",
+      "title": "Panduan Warna Paling Membingungkan di Kota Penuh Kontradiksi",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.970340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kombinasi-warna-zebra.md",
+      "title": "Kecelakaan Zebra dan Revolusi Warna di Desa Monokroma",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.971264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kombinasi-warna-zombie.md",
+      "title": "Pewarnaan Zombie Revolusioner",
+      "path": "chatgpt/benda/Kombinasi Warna/kombinasi-warna-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.971767+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1720,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1720,
+  "lastUpdated": "2025-05-09T03:22:18.409096+00:00"
+}

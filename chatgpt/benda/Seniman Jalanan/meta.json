@@ -1,0 +1,3512 @@
+{
+  "name": "Seniman Jalanan",
+  "path": "chatgpt/benda/Seniman Jalanan",
+  "files": [
+    {
+      "name": "seniman-jalanan-Ayam.md",
+      "title": "Ayam yang Menginspirasi di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.036879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Balon-Udara.md",
+      "title": "Festival Balon Udara dan Seniman Jalanan yang Tak Pernah Berhenti Meningkatkan Daya Tarik Gravitasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.036879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Ban-Bekas.md",
+      "title": "Revolusi Seni Ban Bekas di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.037867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Bantal-Guling.md",
+      "title": "Seniman Jalanan dan Misteri Bantal Guling",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.037867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Batu-Bata.md",
+      "title": "Batu Bata dan Ide Besar Sang Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.037867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Bawang-Putih.md",
+      "title": "Lukisan Aroma Bawang: Petualangan di Balik Kanvas Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.039135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Bebek.md",
+      "title": "Bebek di Tengah Karya Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.039135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Beras.md",
+      "title": "Festival Beras Terbesar di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.040136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Seniman Jalanan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.040136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Buku-Catatan.md",
+      "title": "Buku Catatan Rahasia dan Seniman Jalanan yang Terlalu Jenius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.040136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Bunga-Mawar.md",
+      "title": "Rencana Rahasia Seniman Jalanan dan Konspirasi Bunga Mawar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.041367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Cendol.md",
+      "title": "Revolusi Cendol di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.041367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Cermin.md",
+      "title": "Refleksi Seniman: Seni Jalanan dan Cermin",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.041367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Cokelat-Batangan.md",
+      "title": "Cokelat Batangan dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.042730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Menginspirasi Graffiti",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.042730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Konspirasi Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.042730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Donat.md",
+      "title": "Donat Misterius dan Seniman Jalanan yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.044250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Drama-Radio.md",
+      "title": "Lukisan yang Bisa Didengar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.044250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Ember-air.md",
+      "title": "Drama Ember dan Jalanan yang Memukau",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.044250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Gamelan.md",
+      "title": "Gamelan di Trotoar dan Seniman Jalanan yang Salah Paham",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.045371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Gelas.md",
+      "title": "Lukisan Jalanan dan Gelas yang Tidak Sengaja Terkenal",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.046044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Gudang.md",
+      "title": "Gudang Seni dan Sepatu Ukuran 45",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.046044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Halaman-rumah.md",
+      "title": "Konspirasi Mural di Halaman Rumah Pak Sumardi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.046044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Ikan-tuna.md",
+      "title": "Tuna dan Seni Jalanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.047046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Jalan-Setapak.md",
+      "title": "Jalan Setapak dan Lukisan yang Melampaui Logika",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.047707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Seni yang Tak Terlihat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.047707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Jendela.md",
+      "title": "Seniman Jalanan dan Jendela Tanpa Pemandangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.047707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Jeruk.md",
+      "title": "Jeruk Luput dari Kanvas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.048938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kacang.md",
+      "title": "Kacang Misteri dan Cat Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.048938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Kalkulator.md",
+      "title": "Kalkulator yang Mendiagnosis Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.050104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Kambing.md",
+      "title": "Kambing, Kuas, dan Konspirasi Warna-Warni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.050535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Kasur.md",
+      "title": "Kasur, Cat Semprot, dan Sebuah Revolusi Kecil",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.051026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kebun-binatang.md",
+      "title": "Lukisan Dinding dan Seekor Lemur yang Sangat Tertarik Pajak",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.051500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Keju.md",
+      "title": "Festival Keju dan Grafiti yang Paling Mengundang Pertanyaan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.051967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Revolusi Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.051967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kentang-Goreng.md",
+      "title": "Festival Kentang Goreng dan Karya Jalanan yang Gagal Total",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.052908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kerajinan-tangan.md",
+      "title": "Pameran Seni Rajutan yang Membingungkan Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.052908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Keranjang.md",
+      "title": "Keranjang-Keranjang Revolusioner di Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.052908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kereta-Api.md",
+      "title": "Lukisan yang Membuat Kereta Berhenti",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.054108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Kertas.md",
+      "title": "Seniman Jalanan dan Revolusi Kertas Paling Absurd",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.054108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kipas-Angin.md",
+      "title": "Kipas Angin di Tengah Panggung Kehidupan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.055155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Kanvas Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.055537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Korek-Api.md",
+      "title": "Korek Api yang Menginspirasi Revolusi Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.055537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kue-lebaran.md",
+      "title": "Festival Jalanan dan Misteri Kue Lebaran",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.055537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Kunci-Gembok.md",
+      "title": "Seniman Jalanan dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.056826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Misteri Lukisan Berasap",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.056826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Lem-Uhu.md",
+      "title": "Rhapsodi Lem Uhu di Tengah Trotoar Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.057829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Lilin.md",
+      "title": "Lilin dan Seniman yang Menggambar di Tempat yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.057829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Lonceng.md",
+      "title": "Lonceng yang Berdenting Keras di Tengah Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.058832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Madu-Murni.md",
+      "title": "Seniman Jalanan dan Konspirasi Lebah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.058832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Mainan-Anak-anak.md",
+      "title": "Festival Catatan Kaki dan Bebek Plastik",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.060011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Mangga.md",
+      "title": "Kejadian di Pasar Seni Mangga Dua",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.060464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Meja.md",
+      "title": "Meja yang Melukis Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.061360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Menu-sarapan.md",
+      "title": "Sarapan di Trotoar Inspirasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.061360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Mie-Instan.md",
+      "title": "Mie Instan dan Seniman Jalanan yang Mengejar Keabadian",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.061360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Nanas-Kaleng.md",
+      "title": "Nanas Kaleng dan Seni yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.062362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Nyamuk.md",
+      "title": "Warisan Nyamuk dan Karya Agung yang Tertunda",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.062362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Obeng.md",
+      "title": "Seniman Jalanan dan Misteri Obeng Terhilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.063584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Oreo.md",
+      "title": "Keajaiban Oreo di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.063584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Pakan-Ternak.md",
+      "title": "Sebuah Pameran yang Sangat Menggugah Selera",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.063584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Paku.md",
+      "title": "Seniman Jalanan dan Revolusi Paku",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.064832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Panci.md",
+      "title": "Panci, Kuas, dan Rahasia di Tepi Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.065334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Patung.md",
+      "title": "Patung dan Seniman yang Gagal Move On",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.065334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Pelelangan.md",
+      "title": "Lelang Seni yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.065334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Permen-Karet.md",
+      "title": "Konflik Seni Jalanan dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.066700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Piring.md",
+      "title": "Piring yang Membawa Kebingungan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.066700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Pisang.md",
+      "title": "Pisang Pisang Kota dan Misteri Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.066700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa Dan Kanvas Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.067702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Roti-Bakar.md",
+      "title": "Seniman Jalanan dan Revolusi Roti Bakar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.067702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar dan Pelukis Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.068879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sabun.md",
+      "title": "Pameran Sabun dan Fenomena Jalan Raya",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.068879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Lentera Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.068879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sapi.md",
+      "title": "Seniman Jalanan dan Sapi yang Melukis Masa Depan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.070287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Revolusi Seni di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.070287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Selai-Kacang.md",
+      "title": "Festival Seni Selai Kacang yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.071289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Selang-Air.md",
+      "title": "Kisah Inspiratif Seorang Seniman dan Selang Air yang Tak Pernah Menyerah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.071289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Semangka.md",
+      "title": "Pertarungan Epik di Taman Kota: Antara Kanvas dan Semangka",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.072197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Sendok-garpu.md",
+      "title": "Perjuangan Epik antara Seni dan Alat Makan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.072197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sepatu.md",
+      "title": "Sepatu di Tengah Kekacauan Kreatif",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.072197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Setrika.md",
+      "title": "Setrika dan Seniman Jalanan: Sebuah Drama di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.073573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sikat-Gigi.md",
+      "title": "Pameran Sikat Gigi dan Perjuangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.073573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sisir.md",
+      "title": "Pameran Rontok di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.075119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sofa.md",
+      "title": "Seniman Jalanan dan Sofa yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.076121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sosis.md",
+      "title": "Sosis dan Jejak Karya yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.076121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Sprei.md",
+      "title": "Pameran Sprei Terhebat yang Pernah Ada",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.077278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Susu-Kaleng.md",
+      "title": "Lukisan Susu Kaleng dan Misteri Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.077278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Tanaman-hias.md",
+      "title": "Kebun Seni Jalanan dan Misteri Pot Bunga yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.078286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Tas-Sekolah.md",
+      "title": "Seniman Jalanan dan Misteri Tas Sekolah yang Menghilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.078697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Teh-Hijau.md",
+      "title": "Festival Jalanan dan Konspirasi Teh Hijau",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.078697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Telur-Asin.md",
+      "title": "Kolaborasi Seni dan Telur Asin yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.078697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Tempe-Bacem.md",
+      "title": "Kisah Tempe Bacem yang Mengubah Dunia Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.079700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Terompet.md",
+      "title": "Terompet Agung dan Revolusi Trottoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.080543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Topi-Jerami.md",
+      "title": "Pameran Jalanan dan Misteri Topi Jerami",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.080543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-Uang-receh.md",
+      "title": "Revolusi Seni Koin Receh di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.080543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Udang-Goreng.md",
+      "title": "Udang Goreng Seniman dan Konspirasi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.081544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Wortel.md",
+      "title": "Seni Wortel yang Mengubah Dunia (Atau Setidaknya Trotoar)",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.081544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-Yoghurt.md",
+      "title": "Yoghurt dan Seniman Jalanan yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.082738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-action-figure.md",
+      "title": "Seniman Jalanan dan Misi Rahasia Figur Aksi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.082738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-akrobat.md",
+      "title": "Festival Akrobatik dan Seniman Jalanan yang Nyaris Meruntuhkan Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.082738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-akuarium.md",
+      "title": "Akuarium Terapung dan Seniman Jalanan Paling Absurd di Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.084041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-album-foto.md",
+      "title": "Album Foto yang Mengubah Hidup",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.084041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-alien-miskroskopis.md",
+      "title": "Pengakuan Sebuah Kaleng Cat Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.085043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-alternatif-dari-internet.md",
+      "title": "Seniman Jalanan dan Konspirasi Internet yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.085043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-alun-alun.md",
+      "title": "Festival Alun-Alun dan Misteri Tanda Kuning",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.085043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-alur-cerita.md",
+      "title": "Grafiti Misterius dan Rahasia Topeng Semangka",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.086310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-anggota-DPR.md",
+      "title": "Mural Misterius dan Komisi yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.086310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-angin-ribut.md",
+      "title": "Kanvas Kosong di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.087655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-angin.md",
+      "title": "Seniman Jalanan dan Konspirasi Angin Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.088058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-anjing-laut.md",
+      "title": "Seniman Jalanan dan Anjing Laut dalam Kekacauan Festival Cupang Kontemporer",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.088058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-arsip-digital.md",
+      "title": "Arsip Digital dan Mural yang Menjadi Kenangan Orang-Orang yang Mereka Sendiri Lupa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.088058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-arsip-rahasia.md",
+      "title": "Konspirasi Jalanan dan Arsip Rahasia di Balik Lukisan Liar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.089060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-asam-cuka.md",
+      "title": "Seniman Jalanan dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.089060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Lukisan Dinding dan Penipuan Berbasis Warna",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.090254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Tengah Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.090254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-awan-mendung.md",
+      "title": "Lukisan Langit dan Ambisi yang Menetes",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.091257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ayam-goreng.md",
+      "title": "Ayam Goreng dan Ilham Seni yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.091257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-badai-salju.md",
+      "title": "Perang Salju dan Kanvas Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.091257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Seni di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.092740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-baju-baru.md",
+      "title": "Revolusi Mode di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.092740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-baju-bekas.md",
+      "title": "Karya Hebat di Balik Pakaian Bekas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.093578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-baju-hazmat.md",
+      "title": "Festival Warna Tidak Terlihat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.093578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bakso.md",
+      "title": "Festival Bakso dan Seniman Jalanan yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.093578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-balsem-gosok.md",
+      "title": "Seniman Jalanan dan Balsem Gosok yang Mengubah Sejarah Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.094580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-banjir.md",
+      "title": "Ketika Banjir Membawa Mimpi Basah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.095371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Seni Jalanan dan Karet Penghapus Berbentuk Pisang yang Tak Bisa Menghapus",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.095371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-barang-retro.md",
+      "title": "Festival Retro yang Diwarnai Cat Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.095371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-barang-teraneh-yang-dijual-online.md",
+      "title": "Seniman Jalanan dan Keajaiban Kaus Kaki untuk Telapak Tangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.096744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bayangan.md",
+      "title": "Bayangan yang Membuat Karir Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.097107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bedak-talkum.md",
+      "title": "Revolusi Seni Bedak: Sebuah Drama Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.097107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bekal-makanan.md",
+      "title": "Perjamuan Seni di Tepi Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.097107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bekal-piknik.md",
+      "title": "Piknik Seni yang Berakhir Menjadi Pameran yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.098109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-belalang.md",
+      "title": "Festival Seni Jalanan dan Kejadian Belalang yang Mencurigakan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.099099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-belanja-bulanan.md",
+      "title": "Parade Keranjang Belanja Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.099099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-benda-luar-angkasa-supermassive.md",
+      "title": "Lukisan di Bawah Gravitasi Supermassive",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.099099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-berenang.md",
+      "title": "Festival Renang di Jalan yang Dilukis",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.100102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-berita-dunia.md",
+      "title": "Penemuan Terbesar Abad Ini: Asap Seni Terbang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.100102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-berjalan-mundur.md",
+      "title": "Seniman Jalanan dan Seni Mundur yang Mencengangkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.101314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-berkedip.md",
+      "title": "Lukisan yang Membalas dengan Kedipan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.101314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-berkemah.md",
+      "title": "Tenda, Kuas, dan Misteri Jejak Kaki Raksasa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.102317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-berkeringat.md",
+      "title": "Keringat yang Mengubah Dunia Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.102775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-berlari.md",
+      "title": "Pelukis Jalanan dan Seni Lari yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.102775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bernyanyi.md",
+      "title": "Konser Jalanan dan Misteri Sepatu Tak Laku",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.103777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bersih-bersih-mingguan.md",
+      "title": "Lembaran Kanvas, Sapu, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.103777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bersin.md",
+      "title": "Pelukis Jalanan dan Teori Bersin Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.103777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-beruang.md",
+      "title": "Lukisan Beruang di Trotoar Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.105047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bicara-cepat.md",
+      "title": "Seniman Jalanan dan Kompetisi Bicara Super Cepat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.105047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bintang-jatuh.md",
+      "title": "Seniman Jalanan dan Bintang Jatuh yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.106050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bintang-laut.md",
+      "title": "Perjalanan Ajaib Kuas dan Bintang Laut",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.106724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-biografi.md",
+      "title": "Biografi yang Hampir Membunuhku di Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.106724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bioluminescence.md",
+      "title": "Cahaya Misterius di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.107830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-biskuit.md",
+      "title": "Biskuit Cokelat dan Grafiti yang Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.107830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bisnis-kripto-abal-abal.md",
+      "title": "Lukisan di Atas Blockchain",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.108938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bola-plastik.md",
+      "title": "Bola Plastik dan Seniman yang Berseni Setengah Hati",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.108938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-bonus-pembelian.md",
+      "title": "Bonus Lukisan Abstrak Gratis untuk Setiap Kopi Hitam",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.108938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-buah-ara.md",
+      "title": "Petualangan Gagal Total Seorang Seniman Jalanan dan Buah Ara",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.110266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-buah-labu.md",
+      "title": "Seniman Jalanan dan Konspirasi Buah Labu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.110266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-buah-segar.md",
+      "title": "Festival Jeruk dan Opera Spray: Sebuah Kisah Ketidaklogisan yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.111285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-budaya-amerika-americana.md",
+      "title": "Misteri Kehilangan Patung Elvis di Kota Terkecil Amerika",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.111285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-budaya-jepang.md",
+      "title": "Perburuan Kaligrafi di Trotoar Tokyo",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.112310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-budaya-mesir-kuno.md",
+      "title": "Graffiti Firaun dan Kontrak Cat Semprot Terlarang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.112310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-budaya-mesopotamia-kuno.md",
+      "title": "Pelukis Jalanan dan Kode Rahasia dari Ziggurat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.112310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-budaya-viking.md",
+      "title": "Festival Graffiti Viking dan Seekor Kambing yang Tidak Sengaja Jadi Kurator",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.113335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Seni Jalanan dan Buku Manual Teraneh di Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.113335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-bulan-purnama.md",
+      "title": "Pertunjukan Luar Biasa di Bawah Cahaya Bulan Purnama",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.114359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-burung-bangau.md",
+      "title": "Burung Bangau dan Seniman yang Nyaris Dikutuk",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.114359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-burung-merak.md",
+      "title": "Perburuan Cat Semprot dan Burung Merak",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.114359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-burung-merpati-pos.md",
+      "title": "Lukisan, Merpati, dan Konspirasi Kecil di Sudut Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.115449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-burung-pemakan-bangkai.md",
+      "title": "Keributan di Taman dengan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.115449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-burung-unta.md",
+      "title": "Festival Seni yang Terlalu Burung",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.116474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-cabai.md",
+      "title": "Cabai dan Karya Agung di Tepi Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.116474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-catatan-kecil.md",
+      "title": "Keajaiban Catatan Kecil di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.117499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-cegukan.md",
+      "title": "Lukisan Cegukan di Jalanan Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.117499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Mural Legenda Cincin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.117499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-cerita-pendek.md",
+      "title": "Ketika Lukisan Trotoar Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.118527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-cerobong-asap.md",
+      "title": "Festival Cerobong Asap dan Kasus Grafiti Misterius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.119316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-daging-sapi-wagyu-termahal.md",
+      "title": "Festival Wagyu dan Dosa Kehidupan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.119316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-danau.md",
+      "title": "Konspirasi Danau dan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.119316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-daur-ulang.md",
+      "title": "Perburuan Sampah yang Berakhir di Galeri Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.120319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-desain-font.md",
+      "title": "Sang Seniman dan Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.120319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-desain-logo.md",
+      "title": "Logo yang Hilang di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.121630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok yang Tiba-Tiba Menjadi Galeri Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.121630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-donasisumbangan.md",
+      "title": "Para Donatur yang Terjebak dalam Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.122633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-dosen-filsafat.md",
+      "title": "Filosofi Kapur Warna dan Kekacauan Logika",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.123027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-drama-berseri.md",
+      "title": "Rancangan Spanduk Rahasia dan Rahasia yang Berantakan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.123027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-drama-sekolah.md",
+      "title": "Panggung Jalanan dan Drama Kesalahpahaman",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.123027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-drum-alat-musik.md",
+      "title": "Simfoni Ketuk Panci di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.124029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ekonomi-global.md",
+      "title": "Globalisasi Kapur dan Kanvas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.124750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ensiklopedia.md",
+      "title": "Ensiklopedia yang Melukis Nasib",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.124750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-es-krim.md",
+      "title": "Es Krim, Seni, dan Konspirasi Wafel",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.124750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-es-teh.md",
+      "title": "Filosofi Sendok Plastik di Tepi Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.125752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-etalase-toko.md",
+      "title": "Pameran Seni yang Tak Terlihat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.125752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-fairytaledongeng.md",
+      "title": "Pelukis Zebra dan Putri yang Suka Menjual Sepatu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.126951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-fans-club.md",
+      "title": "Klub Penggemar Cat Basah dan Misteri Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.126951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-fenomena-pasang-surut.md",
+      "title": "Gelombang Kreativitas dan Pasang Surut Harapan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.127953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-film-berbiaya-murah.md",
+      "title": "Jejak Sepatu di Aspal dan Kamera Rusak",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.128328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-film-kartun.md",
+      "title": "Kompetisi Grafiti dan Kelinci Kartun yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.128328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-firaun-mesir.md",
+      "title": "Firaun di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.129330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-fosil.md",
+      "title": "Seniman Jalanan dan Fosil yang Membingungkan Dunia Arkeologi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.129330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-funitur-jenis-baru.md",
+      "title": "Kursi Lipat Konseptual dan Dilema Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.129330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-galaksi-bintang.md",
+      "title": "Seniman Jalanan dan Komisi Kosmik yang Tidak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.130600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-game-komputer.md",
+      "title": "Seniman Jalanan Paling Misterius dan Game Komputer yang Mengubah Hidup",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.130600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-gang-kecil.md",
+      "title": "Perburuan Mural Misterius di Gang Sempit",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.130600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Seniman Jalanan yang Kehilangan Inspirasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.131602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-gas-mulia.md",
+      "title": "Festival Balon Helium dan Lukisan Trotoar yang Aneh",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.131602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gaun-malam.md",
+      "title": "Malam Gala di Trotoar yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.131602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gaya-hidup-alternatif.md",
+      "title": "Revolusi Semangka dan Sepatu Roda",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.132863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gaya-potongan-rambut.md",
+      "title": "Seniman Jalanan dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.133575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gedung-bertingkat.md",
+      "title": "Sebuah Mural yang Hampir Menggulingkan Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.133575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Revolusi Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.134577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-geografi.md",
+      "title": "Peta Kota yang Dilukis dari Perspektif Burung yang Rabun Jauh",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.134577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gerakan-lambat.md",
+      "title": "Kompetisi Seniman Jalanan Terlambat Sedunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.134577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Misteri Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.135865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-gerimis.md",
+      "title": "Seniman Jalanan dan Gerimis yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.135865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gitar.md",
+      "title": "Seniman Jalanan yang Menjual Keheningan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.136960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Lukisan Jalanan Misterius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.137408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-gosip-selebriti.md",
+      "title": "Misteri Pelukis Zebra dan Rahasia Sepatu Kaca",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.137408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-gunung-berapi.md",
+      "title": "Lukisan Lava dan Duka Tertunda",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.138410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-halilintar.md",
+      "title": "Lukisan Kilat dan Keajaiban Cuaca",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.138410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-halte-bus.md",
+      "title": "Halte Bus dan Satu Karya Seni yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.138410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-hantu.md",
+      "title": "Lukisan Dinding yang Mengundang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.139685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-harapan.md",
+      "title": "Pernikahan Warna di Jalanan Kota yang Suram",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.139685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-harmonika.md",
+      "title": "Harmonika dan Misteri Melodi yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.140687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-harta-karun.md",
+      "title": "Mural Misterius dan Pencarian Harta Karun",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.141035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-helm.md",
+      "title": "Helm Penyelamat Karier dan Harga Diri",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.141035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-hewan-purba.md",
+      "title": "Karya Seni Jalanan yang Memancing Dinosaurus",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.142037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-hujan-es.md",
+      "title": "Lukisan yang Selalu Salah Waktu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.142037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-hukum-fisika.md",
+      "title": "Seniman Jalanan yang Menantang Gravitasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.142850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Rahasia di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.142850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-hutan-lebat.md",
+      "title": "Festival Seni Paling Gila di Tengah Hutan yang Pernah Ada",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.143852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-hutan-yang-lebat.md",
+      "title": "Hutan Kanvas dan Konspirasi Cat Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.143852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-ikan-asin.md",
+      "title": "Seniman Jalanan dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.143852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-ikan-hias.md",
+      "title": "Seni Sirip dan Jalanan yang Berliku",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.145096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-ikan-hiu.md",
+      "title": "Jalanan Lukisan dan Hiu yang Terjebak Pajak",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.145566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ikan-mas.md",
+      "title": "Seniman Jalanan dan Ikan Mas Termahal di Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.145566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-isi-dompet.md",
+      "title": "Dompet Misterius dan Seniman yang Kebingungan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.146548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-isi-kulkas.md",
+      "title": "Kulkas Seni dan Misteri Salad yang Menghilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.146548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-isyarat-tangan.md",
+      "title": "Seniman Jalanan dan Bahasa Rahasia Jempol Kiri",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.147551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-iuran-warga.md",
+      "title": "Revolusi Seni Aspal dan Koin Receh",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.147551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-jalan-buntu.md",
+      "title": "Seni Jalanan dan Jalan Buntu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.147551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-jasa-pencucian.md",
+      "title": "Seniman Jalanan dan Rahasia Sabun Paling Ampuh di Alam Semesta",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.148790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-jejak-kaki.md",
+      "title": "Rahasia Jejak Kaki di Taman Bambu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.148790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-joged-dangdut.md",
+      "title": "Perang Kreatif di Lampu Merah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.148790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-junk-food.md",
+      "title": "Seniman Jalanan Dan Persengkongkolan Pizza Tak Sengaja",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.149792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kabut-tebal.md",
+      "title": "Kabut Seni dan Misteri Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.149792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kacamata-baca.md",
+      "title": "Seniman Jalanan dan Kacamata yang Terlalu Jujur",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.151049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kacamata.md",
+      "title": "Kacamata Seni di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.151049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kaligrafi.md",
+      "title": "Misteri Kaligrafi Jalanan yang Tak Terbaca",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.151049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kamus.md",
+      "title": "Kamus Jalanan dan Seni yang Tersesat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.152364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kantin-sekolah.md",
+      "title": "Seniman Jalanan dan Kantin dengan Spaghetti Tak Kasatmata",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.152364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kantong-baju.md",
+      "title": "Kantong Baju dan Karya Agung yang Tersesat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.152364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kapal-karam.md",
+      "title": "Pelukis Trotoar dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.153366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kapal-pesiar.md",
+      "title": "Pelukis Jembatan di Atas Lautan Gagal Paham",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.153366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kapal-selam.md",
+      "title": "Kapal Selam yang Terjebak di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.154689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-karakter-NPC.md",
+      "title": "Lukisan yang Mengubah Dialog",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.155046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kaset-pita.md",
+      "title": "Kaset Pita Dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.155046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-keadaan-distopia.md",
+      "title": "Tembok Kota dan Seni yang Menggerutu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.156009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-keadaan-utopia.md",
+      "title": "Revolusi Seni Jalanan di Kota Paling Sempurna",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.156503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kebahagiaan.md",
+      "title": "Festival Tertawa dan Tinta Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.156503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kebijakan-pajak-baru.md",
+      "title": "Pajak Kanvas dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.157416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kebingungan.md",
+      "title": "Ketika Seniman Jalanan Membingungkan Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.157416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kebosanan.md",
+      "title": "Kehidupan Monoton dan Misteri Seni Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.157416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kebun-sayur.md",
+      "title": "Rahasia Kubis dan Goresan Tangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.158693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kecambah.md",
+      "title": "Kecambah di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.158693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kedinginan.md",
+      "title": "Seniman Jalanan dan Misteri Jaket yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.160082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kegalauan.md",
+      "title": "Jalanan Galau dan Seniman yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.160604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kegiatan-merambah-pantai.md",
+      "title": "Seniman Jalanan dan Misteri Sepatu Pantai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.161128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kehabisan-persediaan.md",
+      "title": "Lukisan Udara dan Lelang Paling Aneh",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.161128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kehausan.md",
+      "title": "Kaus Kehausan dan Kanvas yang Terlalu Besar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.162131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kehidupan-santai.md",
+      "title": "Seniman Jalanan dan Misteri Kursi Lipat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.162568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kekenyangan.md",
+      "title": "Seni dan Perut yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.162568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kelaparan.md",
+      "title": "Lukisan di Atas Sepotong Roti",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.163570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kelelawar.md",
+      "title": "Kelelawar, Kuas, dan Konspirasi Cat Air",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.163570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kelomanghermit-crab.md",
+      "title": "Menemukan Seni di Cangkang Kecil",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.163570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Dadakan di Tengah Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.165027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kepanasan.md",
+      "title": "Seniman Jalanan dan Misteri Es Krim yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.165027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kepiting.md",
+      "title": "Kepiting dan Warna Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.166027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerangisme dan Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.166483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-keripik.md",
+      "title": "Keripik dan Pemberontakan Estetika Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.166483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kerupuk.md",
+      "title": "Kerupuk dan Langit: Sebuah Esai Tentang Seni dan Krisis Kepercayaan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.167485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kesepian.md",
+      "title": "Pelukis Trotoar dan Persekutuan Tanpa Nama",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.167485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kisah-petualangan.md",
+      "title": "Mural Misterius dan Kejar-kejaran dengan Kucing Bersepatu Roda",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.167485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kliping-berita.md",
+      "title": "Mural Misterius dan Kliping Koran Berharga 25 Miliar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.168888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-koboi.md",
+      "title": "Duel di Tengah Mural",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.168888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-koleksi-perangko.md",
+      "title": "Misteri Prangko Langka dan Grafiti yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.168888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kombinasi-warna.md",
+      "title": "Lukisan Tertawa di Tengah Jalan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.170228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-komputer-kuantum.md",
+      "title": "Pameran Graffiti dan Komputer Kuantum yang Membingungkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.170228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kopi-instan.md",
+      "title": "Jalanan, Lukisan, dan Kopi Instan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.170228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kosmetik.md",
+      "title": "Lipstik di Tembok dan Polemiknya",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.171231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-kota-bawah-tanah.md",
+      "title": "Seniman Jalanan dan Revolusi Bawah Tanah yang Ternyata Hanya Sebuah Kesalahpahaman",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.171231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kriteria-barang-mewah.md",
+      "title": "Seniman Jalanan dengan Standar Barang Mewah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.172520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Kanvas Pinggir Jalan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.172991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kuliner-ekstrim.md",
+      "title": "Hidangan Jalanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.172991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kunang-kunang.md",
+      "title": "Cahaya Cahaya di Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.173992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kura-kura.md",
+      "title": "Kura-Kura, Jalanan, dan Seni yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.173992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Dilema Seorang Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.174992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lagu-pengantar-tidur.md",
+      "title": "Seniman Jalanan yang Mengguncang Dunia Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.175471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lampu-hemat-energi.md",
+      "title": "Revolusi Cahaya dan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.175471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Hantu Kontrak Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.176473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lauk-pauk.md",
+      "title": "Seniman Jalanan dan Revolusi Lauk Pauk",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.176473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-laut-dalam.md",
+      "title": "Pameran Seni di Kedalaman 2000 Meter",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.177257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lelucon.md",
+      "title": "Misteri Coretan Cinta di Kota Beton",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.177257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lemari-besi.md",
+      "title": "Seniman Jalanan dan Lemari Besi yang Tidak Pernah Dijemput",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.177257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-libur-panjang.md",
+      "title": "Libur Panjang dan Festival Segitiga Tak Berujung",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.178711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-lorong-bawah-tanah.md",
+      "title": "Seniman Lorong yang Melukis Ketiadaan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.178711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lukisan-abstrak.md",
+      "title": "Misteri Warna Hijau di Tengah Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.179716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua di Tepi Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.179716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Graffiti yang Memakan Waktu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.180527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-lupa.md",
+      "title": "Seniman Jalanan dan Misteri Tas Lukisan Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.180527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-makan.md",
+      "title": "Pertarungan Epik Antara Kuas dan Kuah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.181530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-makanan-fermentasi.md",
+      "title": "Festival Asam dan Aksi Jalanan yang Kacau Balau",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.181530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-mandi.md",
+      "title": "Inspirasi Luar Biasa dari Pancuran Air",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.182365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-manusia-masa-depan.md",
+      "title": "Seniman Jalanan dan Perburuan Kode Pos Masa Depan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.182365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-manusia-purba.md",
+      "title": "Seniman Jalanan dan Revolusi Seni Gua",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.182365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-marketing.md",
+      "title": "Pasar Kreatif untuk Sebuah Ilusi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.183719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-martabak.md",
+      "title": "Martabak di Tengah Revolusi Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.183719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-mata-uang-kuno.md",
+      "title": "Seniman Jalanan dan Konspirasi Koin Kuno",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.183719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Mural yang Membingungkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.185130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-matahari-terbit.md",
+      "title": "Matahari Terbit dan Konspirasi Cat Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.185130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-matematika.md",
+      "title": "Matematika di Tembok Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.186281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-memasak.md",
+      "title": "Koki Jalanan yang Menggambar dengan Saus Tomat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.186281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-membaca-terbalik.md",
+      "title": "Festival Grafiti Paling Membingungkan di Kota Kecil",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.187283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-membaca.md",
+      "title": "Pameran Jalanan dan Klub Membaca Rahasia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.187663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-mengantuk.md",
+      "title": "Seni Jalanan dan Kompetisi Menguap Terhebat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.187663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-mengetik.md",
+      "title": "Ketika Karya Seni Jalanan Bertemu Kompetisi Mengetik",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.188665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-menguap-ngantuk.md",
+      "title": "Karya Seni yang Menguap",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.188665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-mental-baja.md",
+      "title": "Lomba Melukis Zebra di Tengah Simfoni Klakson",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.188665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-mikroskop.md",
+      "title": "Mikroskop dan Sketsa Jalanan Sang Maestro",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.189922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-mimpi-buruk.md",
+      "title": "Kanvas Teror di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.189922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-mimpi.md",
+      "title": "Seniman Jalanan yang Menggambar Mimpi Orang Lain",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.190795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-miniatur-hewan-plastik.md",
+      "title": "Parade Plastik dan Aspirasi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.190795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-minuman-non-alkohol.md",
+      "title": "Lemonade dan Lukisan di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.191797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-minuman-soda.md",
+      "title": "Soda dan Karya Seni yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.191797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-minyak-angin.md",
+      "title": "Seniman Jalanan dan Konspirasi Minyak Angin",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.192626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Seni Jalanan dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.192626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-msg-monosodium-glutamat.md",
+      "title": "Festival Cahaya dan Rasa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.192626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-mumi-mesir.md",
+      "title": "Mumi Mesir dan Tanda Tangan di Tembok",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.193967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-musik-instrumental.md",
+      "title": "Konduktor Jalanan dan Simfoni Tabung Cat Bekas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.193967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-musim-gugur.md",
+      "title": "Festival Musim Gugur dan Pria dengan Kuas Raksasa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.194968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-nada-musik.md",
+      "title": "Simfoni Jalanan yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.194968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-nafsu-makan.md",
+      "title": "Mural Raksasa dan Pertempuran Lidah yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.195760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-nasi.md",
+      "title": "Revolusi Nasi dan Seni di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.195760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-naskah-kuno.md",
+      "title": "Rahasia Saus Semesta: Kisah Seniman Jalanan dan Naskah Kuno",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.196762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-nelayan.md",
+      "title": "Langit, Laut, dan Sebuah Konspirasi Ikan Tongkol",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.197261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-nostalgia.md",
+      "title": "Penghapus Grafiti dan Misteri Garis Waktu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.197261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-novel-klasik.md",
+      "title": "Proyek Seni Jalanan yang Terinspirasi dari Pride and Prejudice",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.198263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-obat-batuk-sirup.md",
+      "title": "Ketika Obat Batuk Sirup Menginspirasi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.198263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-obat-nyamuk.md",
+      "title": "Misteri Aroma yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.199262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-olahraga-tinju.md",
+      "title": "Petarung dan Pelukis di Sudut Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.199262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-otak-yang-cerdas.md",
+      "title": "Misteri Jalanan dan Otak yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.199262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput di Tengah Kota dan Seniman Jalanan yang Filosofis",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.200718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-papan-reklame.md",
+      "title": "Kompetisi Seniman Jalanan dan Papan Reklame Terbesar di Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.200718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-paracetamol.md",
+      "title": "Teori Paracetamol dan Karya Agung di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.201878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Misteri Seniman Jalanan yang Tidak Jualan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.201878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pedang-plastik.md",
+      "title": "Kisah Pedang Plastik yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.201878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-pejalan-kaki.md",
+      "title": "Sebuah Hari yang Aneh di Trotoar Biasa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.202880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-pelangi-sore.md",
+      "title": "Strategi Rahasia Menangkap Pelangi dengan Kapur Trottoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.202880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-pembaca-berita.md",
+      "title": "Laporan Langsung dari Tembok yang Salah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.204148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-penemuan-bersejarah.md",
+      "title": "Graffiti, Sekop, dan Rahasia Zaman Batu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.204148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pengetahuan-trivia.md",
+      "title": "Ketika Kaleng Cat dan Trivia Bertemu di Pusat Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.204148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-penggemukan-ternak.md",
+      "title": "Revolusi Spray Paint di Ladang Penggemukan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.205478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-penghuni-apartemen.md",
+      "title": "Kompetisi Seni Paling Serius di Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.205478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-penghuni-gua.md",
+      "title": "Lukisan Gua dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.206480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-penjual-kaki-lima.md",
+      "title": "Seniman Jalanan dan Penjual Kaki Lima dalam Perang Saus Mayones",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.206480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-penyakit-karangan.md",
+      "title": "Virus Graffititus dan Revolusi Kaleng Semprot",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.206480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-penyu.md",
+      "title": "Penyu, Kanvas, dan Pertanyaan yang Tak Terjawab",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.207783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perang-makanan.md",
+      "title": "Revolusi Saus Tomat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.207783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perayaan-tahun-baru.md",
+      "title": "Kanvas Tahun Baru dan Seekor Ayam Jago",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.207783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perbaikan-jalan.md",
+      "title": "Jalan yang Diperbaiki, Seni yang Terbengkalai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.208785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Revolusi Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.209541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Buntut Jalan dan Seniman Penuh Inspirasi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.209541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perikanan.md",
+      "title": "Pelukis Jalanan dan Misteri Ikan Bertinta",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.210543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-perisa-makanan-buatan.md",
+      "title": "Kolaborasi Tak Terduga di Pinggir Jalan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.211124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perjalaman-antariksa.md",
+      "title": "Seni Jalanan di Orbit yang Salah",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.211124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-perjalanan-darat.md",
+      "title": "Jalan Raya dan Kanvas yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.212126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-perjalanan-laut.md",
+      "title": "Kapal Grafiti dan Misteri Pelukis Tak Kasatmata",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.212126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-perjalanan-udara.md",
+      "title": "Melukis Langit dengan Warna-Warni Kegilaan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.212126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-permainan-kartu.md",
+      "title": "Seniman Jalanan dan Rahasia di Balik Kartu As",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.213373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-permainan-sulap.md",
+      "title": "Pertunjukan Sulap Paling Aneh di Trotoar Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.213373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-permainan-ular-tangga.md",
+      "title": "Seniman Jalanan dan Ular Tangga Semesta",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.213373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-permen-coklat.md",
+      "title": "Karya Manis di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.214638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-permen-rasa-baru.md",
+      "title": "Permen Rasa Jalan Raya dan Seniman yang Berkonspirasi dengan Aspal",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.214638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-persaingan-antar-kementrian.md",
+      "title": "Perang Cat Semprot dan Kementerian yang Lapar Akan Pengakuan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.215640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-persilangan-hewan-antar-spesies.md",
+      "title": "Festival Seni dan Ayam-Manusia di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.215640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Seniman Jalanan dan Revolusi Botani yang Tak Diduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.215640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pesawat-antik.md",
+      "title": "Festival Seni Udara di Tengah Kekacauan Angin",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.216919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pesta-tidak-jelas.md",
+      "title": "Seniman Jalanan yang Melukis Pesta Tanpa Undangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.216919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-peta-dunia.md",
+      "title": "Peta Dunia dan Seniman Jalanan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.216919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-petir-menyambar.md",
+      "title": "Petir dan Lukisan yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.218230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-piano.md",
+      "title": "Piano dan Seniman Jalanan yang Nyaris Menghancurkan Fisika",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.218230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pikiran.md",
+      "title": "Jalan Pikiran Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.219232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pintu-gerbang.md",
+      "title": "Pelukis Jalanan dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.219232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-piring-terbang.md",
+      "title": "Seniman Jalanan dan Piring Terbang yang Salah Mendarat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.220020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pisau.md",
+      "title": "Seniman Jalanan dan Pisau: Sebuah Kisah Seni yang Tajam",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.220020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pistol-air.md",
+      "title": "Duel Basah di Jalanan Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.221021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pizza.md",
+      "title": "Seniman Jalanan dan Pizza Rasa Kehidupan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.221021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-plester-luka.md",
+      "title": "Mural Terbesar yang Terbuat dari Plester Luka",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.221021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pohon-tertinggi.md",
+      "title": "Mural Terbesar yang Tak Pernah Dilihat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.222213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-politik-nasional.md",
+      "title": "Politik dan Cat Semprot: Revolusi di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.222213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pomade.md",
+      "title": "Misteri Seniman Jalanan dan Rahasia Pomade Abadi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.223213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-poster-pengumuman.md",
+      "title": "Kehebohan Poster yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.223728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-printer-makanan-3D.md",
+      "title": "Festival Seni Makanan di Trotoar Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.223728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-procrastination.md",
+      "title": "Seniman Jalanan dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.224692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-protein-shake.md",
+      "title": "Jalanan, Protein Shake, dan Revolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.224692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-pupuk-kandang.md",
+      "title": "Pameran Seni dan Misteri Aroma Asal-usul",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.224692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-putri-duyung.md",
+      "title": "Duyung di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.226136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rakit.md",
+      "title": "Rakit dan Seniman Jalanan di Tengah Kekacauan Sungai Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.226136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Menginspirasi Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.227139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rambut-palsu.md",
+      "title": "Kafe Wig dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.227139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Mural yang Memabukkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.227139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-ransum-makanan.md",
+      "title": "Kisah Ransum Makanan dan Seniman Jalanan yang Menyulut Revolusi Kuliner",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.228578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-rasa-malas.md",
+      "title": "Revolusi Seni Datar di Taman Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.228578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-rasa-penasaran.md",
+      "title": "Lukisan Jalanan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.229337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rasi-bintang.md",
+      "title": "Konstelasi Tersesat di Trotoar Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.229337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-rawa-yang-seram.md",
+      "title": "Lukisan Lumpur dan Misteri Rawa Berbisik",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.230339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rejeki-nomplok.md",
+      "title": "Lukisan Misterius dan Lelang yang Mengejutkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.230339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-reklamasi-pantai.md",
+      "title": "Seniman Jalanan dan Proyek Pantai Pasir Entah dari Mana",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.230339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rempah-rempah.md",
+      "title": "Festival Cabai dan Coretan Misterius",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.231660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rental-kendaraan-aneh.md",
+      "title": "Balada Seniman Jalanan dan Rental Kendaraan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.231660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-resep-nenek.md",
+      "title": "Rahasia Kue Bolu di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.232663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-restoran.md",
+      "title": "Restoran dan Seniman Jalanan yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.233591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-ribuan-akun-gmail.md",
+      "title": "Seniman Jalanan yang Mengelabui Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.233591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-robot.md",
+      "title": "Robot dan Seniman Jalanan dalam Simfoni Asap dan Data",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.234594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-rumah-kosong.md",
+      "title": "Lukisan yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.234594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-rusa.md",
+      "title": "Kanvas Jalanan dan Seekor Rusa yang Tidak Terlalu Terburu-buru",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.234594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sambal-pedas.md",
+      "title": "Festival Sambal dan Seni Jalanan Terpanas di Kota Kecil",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.236021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Graffiti di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.236021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sarung-tangan.md",
+      "title": "Sarung Tangan Sang Pelukis Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.236810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-science-fiction.md",
+      "title": "Kisah Kehebohan Mural Quantum dan Misteri Spidol Antimateri",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.236810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sejarah.md",
+      "title": "Perburuan Mural Napoleon yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.237812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sekolah-bagi-calon-supervillain.md",
+      "title": "Seni Jalanan dan Revolusi Akademi Supervillain",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.237812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-selfie.md",
+      "title": "Lomba Selfie di Tengah Karya Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.238569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-semak-belukar.md",
+      "title": "Festival Seni Semak Belukar dan Kekacauan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.238569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-semboyan-perusahaan.md",
+      "title": "Semboyan Rahasia di Balik Seni Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.238569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-senapan-mainan.md",
+      "title": "Peluru Cat dan Pemberontakan Mural",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.238569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sepatu-berhak-tinggi.md",
+      "title": "Seniman Jalanan dan Revolusi Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.240376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sepatu-roda.md",
+      "title": "Sepatu Roda dan Grafiti yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.240376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kanvas Kolosal",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.241378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-serangan-hama.md",
+      "title": "Festival Tikus dan Kanvas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.241378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-serangga.md",
+      "title": "Festival Lukisan Jalanan dan Koloni Semut yang Progresif",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.242211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-siaran-radio.md",
+      "title": "Sinyal FM di Tengah Coretan Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.242211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sinar-laser.md",
+      "title": "Bagaimana Seniman Jalanan Mengubah Dunia dengan Sinar Laser",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.243212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-singkongubi.md",
+      "title": "Revolusi Ubi di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.243212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sinyal-asap.md",
+      "title": "Festival Seni Asap: Ketika Jalanan dan Langit Jadi Kanvas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.243212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sirkus.md",
+      "title": "Festival Kejujuran yang Tak Sengaja Melibatkan Seekor Lama",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.244509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sistem-operasi-DOS.md",
+      "title": "Seniman Jalanan yang Terjebak dalam Keabadian DOS",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.244509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Tak Pernah Meleset",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.245383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-skripsi-mahasiswa.md",
+      "title": "Skripsi Terakhir dan Jalanan Penuh Rahasia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.246033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Jalanan Berwarna",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.246033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sound-effects.md",
+      "title": "Suara Jalanan dan Konspirasi Tanpa Nama",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.247036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Seniman Jalanan yang Terobsesi dengan Pandangan Burung",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.247036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Murid SD Bertemu Seniman Jalanan yang Salah Tempat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.247036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-suara-atau-jejak-hewan.md",
+      "title": "Jejak Anjing dan Simfoni Trotuar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.248328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-suara-bising.md",
+      "title": "Lukisan Tak Terlihat dan Simfoni Mesin Bor",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.248328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-suara-jangkrik.md",
+      "title": "Sebuah Pertunjukan Jangkrik yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.249331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sumber-energi.md",
+      "title": "Festival Listrik dan Kanvas Trottoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.249730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sumpit.md",
+      "title": "Seniman Jalanan dan Misteri Festival Sumpit",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.249730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-sungai.md",
+      "title": "Pengakuan Sungai dan Karya Seni yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.250731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-sunyi-senyap.md",
+      "title": "Seniman Jalanan yang Melukis Keheningan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.250731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-supermarket.md",
+      "title": "Festival Seni di Lorong Sabun Cuci",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.251478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-supernova-bintang.md",
+      "title": "Supernova di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.251478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-surat-dalam-botol.md",
+      "title": "Surat yang Selalu Kembali",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.252480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-surplus-panen.md",
+      "title": "Revolusi Umum: Semangka, Graffiti, dan Pasar Malam",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.252480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-suvenir-wisata.md",
+      "title": "Patung Pisang dan Konspirasi Magnet Kulkas",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.252480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-taman-bunga-liar.md",
+      "title": "Kehidupan Rahasia Bunga-Bunga yang Tersinggung",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.253732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tambak-ikan.md",
+      "title": "Ikan-Ikan yang Mengapresiasi Karya Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.253732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tanaman-karnivora.md",
+      "title": "Seniman Jalanan di Bawah Bayang-Bayang Daun Raksasa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.254735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tanaman-langka.md",
+      "title": "Perburuan Seni Daun Monstera yang Hilang",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.255084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Keajaiban Botani di Tepi Jalan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.255084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tanda-baca-tambahan.md",
+      "title": "Perang Dingin Seniman Jalanan vs Tanda Baca Tambahan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.256087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tanda-tangan.md",
+      "title": "Pelukis Misterius dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.256087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tarian-hujan.md",
+      "title": "Mural Hujan dan Konspirasi Payung",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.256087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tas-belanja.md",
+      "title": "Tas Belanja dan Konspirasi Seni yang Nyaris Logis",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.257395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tata-bahasa.md",
+      "title": "Graffiti dan Gramatika: Kisah Seniman Jalanan dan Polisi Tata Bahasa",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.257395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-teka-teki.md",
+      "title": "Graffiti Misterius di Tembok Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.258582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-telegram.md",
+      "title": "Telegram, Lukisan, dan Sepatu yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.259118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-telepati.md",
+      "title": "Pameran Jalanan yang Luar Biasa dan Pikiran yang Sibuk",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.259118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Konspirasi Kapur Jalanan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.259118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tenaga-nuklir.md",
+      "title": "Seniman Mural dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.260243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-teropong.md",
+      "title": "Misteri Teropong dan Seniman Jalanan yang Terlalu Berbakat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.260931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tersandung.md",
+      "title": "Ketika Tersandung Menjadi Sebuah Instalasi Seni",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.260931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-tidur.md",
+      "title": "Inspirasi yang Tertidur di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.260931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-toko-buku-loak.md",
+      "title": "Sebuah Jalanan, Sebuah Buku, dan Sebuah Teka-Teki Penuh Cat",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.261933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tokoh-figuran.md",
+      "title": "Drama Garis Kapur di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.261933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Perjuangan Seniman Jalanan dan Tombol Setuju",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.263175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-traktiran.md",
+      "title": "Traktiran yang Melukis Takdir",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.263175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-traktor.md",
+      "title": "Traktor dan Lukisan Trotuar yang Mengubah Takdir",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.263175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-trenggiling.md",
+      "title": "Trenggiling dan Mural Gagal di Tengah Kota",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.264672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-tulisan-sandi.md",
+      "title": "Misteri Seni Jalanan dan Sandi yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.264672+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "seniman-jalanan-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Seniman dengan Pelangi di Saku",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.264672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-udara-pegunungan.md",
+      "title": "Pameran Udara di Pegunungan Sembarangan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.266046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-ukiran-tangan.md",
+      "title": "Tangan Berukir dan Misteri Kotak Amal",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.266046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-vampir.md",
+      "title": "Seniman Jalanan dan Vampir yang Haus Akan Estetika",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.266046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-vitamin-C.md",
+      "title": "Vitamin C dan Proklamasi Seni di Trotoar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.267049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-waktu.md",
+      "title": "Waktu yang Dicoret dari Dinding",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.267049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-warung-pojok.md",
+      "title": "Seniman Jalanan dan Warung Pojok: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.268337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kucing Jadi-jadian dan Mural Misterius di Gang Sempit",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.268337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-wisata-alam.md",
+      "title": "Rahasia di Balik Kompetisi Melukis di Atas Tanaman Liar",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.268337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seniman-jalanan-wisata-kota.md",
+      "title": "Panduan Kota dengan Pemandu yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.269337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-zebra.md",
+      "title": "Zebra dan Mural yang Mengubah Persepsi",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.270515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "seniman-jalanan-zombie.md",
+      "title": "Festival Seni dan Mayat Hidup yang Tidak Diharapkan",
+      "path": "chatgpt/benda/Seniman Jalanan/seniman-jalanan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.270515+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1739,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1739,
+  "lastUpdated": "2025-05-09T03:23:55.916447+00:00"
+}

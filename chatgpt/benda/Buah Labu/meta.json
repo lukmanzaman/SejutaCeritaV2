@@ -1,0 +1,3512 @@
+{
+  "name": "Buah Labu",
+  "path": "chatgpt/benda/Buah Labu",
+  "files": [
+    {
+      "name": "buah-labu-Ayam.md",
+      "title": "Konspirasi Ayam dan Labu di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.599488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Balon-Udara.md",
+      "title": "Klub Labu Terbang dan Kompetisi Balon Udara",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.600541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Ban-Bekas.md",
+      "title": "Kompetisi Kebun dan Ban Paling Tidak Masuk Akal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.601544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Bantal-Guling.md",
+      "title": "Konspirasi Labu dan Bantal Guling di Toko Serba Ada",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.603586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Batu-Bata.md",
+      "title": "Strategi Menghadapi Invasi Batu Bata dengan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.604648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Bawang-Putih.md",
+      "title": "Konspirasi Kuliner di Pasar Tengah Malam",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.604648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Bebek.md",
+      "title": "Misteri Kompetisi Memahat Labu dan Bebek yang Tidak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.605678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Beras.md",
+      "title": "Klub Labu Nasional dan Misteri Beras yang Hilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.606455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Botol-Kaca.md",
+      "title": "Misteri Festival Labu dan Botol Kaca",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.606455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Buku-Catatan.md",
+      "title": "Misteri Besar Buku Catatan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.606455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Bunga-Mawar.md",
+      "title": "Pertemuan Tak Terduga di Festival Panen",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.607590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Cendol.md",
+      "title": "Kompetisi Kuliner yang Mengubah Takdir Desa Labucendol",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.607590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Cermin.md",
+      "title": "Misteri Labu Berkilau di Toko Cermin",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.608837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Cokelat-Batangan.md",
+      "title": "Kompetisi Kuliner Paling Gila di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.609401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Daftar-belanja.md",
+      "title": "Misteri Labu di Daftar Belanja Siska",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.609401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Dasi-Kupu-kupu.md",
+      "title": "Misteri Labu dan Dasi Kupu-kupu di Festival Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.609401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Donat.md",
+      "title": "Konspirasi Labu Donat di Balik Festival Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.610758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Drama-Radio.md",
+      "title": "Misteri Besar Festival Labu dan Drama Radio",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.611263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Ember-air.md",
+      "title": "Kompetisi Labu dan Ember Air Paling Bergengsi di Desa Karangketek",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.611263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Gamelan.md",
+      "title": "Festival Labu dan Simfoni Gamelan yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.611263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Gelas.md",
+      "title": "Pertemuan Tak Terduga di Kompetisi Labu Gelas Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.612628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Gudang.md",
+      "title": "Operasi Rahasia Buah Labu di Gudang Misterius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.612628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Halaman-rumah.md",
+      "title": "Misteri Labu Halaman dan Kekacauan Kompetisi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.612628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Ikan-tuna.md",
+      "title": "Kompetisi Masak yang Hampir Membunuh Juri",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.613922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.613922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Jam-Dinding.md",
+      "title": "Perdebatan Filosofis di Antara Labu dan Jam Dinding",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.613922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Jendela.md",
+      "title": "Misteri Labu di Jendela yang Selalu Terbuka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.615069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Jeruk.md",
+      "title": "Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.615069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kacang.md",
+      "title": "Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.615956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kalkulator.md",
+      "title": "Strategi Matematika Labu dan Kalkulator",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.616449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kambing.md",
+      "title": "Misteri Labu Super dan Kambing yang Sangat Tahu Segalanya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.616449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kasur.md",
+      "title": "Persekutuan Rahasia Antara Labu dan Kasur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.617450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kebun-binatang.md",
+      "title": "Misteri Labu Raksasa dan Harimau Vegetarian",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.617450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Keju.md",
+      "title": "Konspirasi Labu dan Keju: Sebuah Kisah yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.618464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kendi-Tanah-Liat.md",
+      "title": "Strategi Labu dan Kendi yang Membingungkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.618464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kentang-Goreng.md",
+      "title": "Misteri di Balik Kompetisi Kuliner Labu dan Kentang Goreng",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.618464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kerajinan-tangan.md",
+      "title": "Revolusi Labu di Bengkel Kerajinan Tangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.619671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Keranjang.md",
+      "title": "Misteri Keranjang Labu di Pasar Tengah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.619671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kereta-Api.md",
+      "title": "Misteri Besar Festival Labu dan Kereta Api Tengah Malam",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.619671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kertas.md",
+      "title": "Klub Labu dan Kertas yang Hampir Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.620937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kipas-Angin.md",
+      "title": "Rapat Darurat di Balai Desa: Labu, Kipas Angin, dan Konspirasi Warga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.620937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Kopi-Bubuk.md",
+      "title": "Strategi Kopi dan Labu di Hari Pasar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.621938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Korek-Api.md",
+      "title": "Misteri Labu yang Terbakar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.621938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kue-lebaran.md",
+      "title": "Misteri Labu dan Kue Lebaran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.621938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Kunci-Gembok.md",
+      "title": "Misteri Kompetisi Labu Terkunci",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.623353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Lampu-Minyak.md",
+      "title": "Labu, Lampu Minyak, dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.624362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Lem-Uhu.md",
+      "title": "Misteri Labu dan Lem yang Menyatukan Takdir",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.624362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Lilin.md",
+      "title": "Festival Labu Lilin dan Kekacauan yang Tak Direncanakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.625497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Lonceng.md",
+      "title": "Misteri Festival Labu dan Lonceng",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.625497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Madu-Murni.md",
+      "title": "Operasi Rahasia Festival Labu Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.626499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia di Balik Ladang Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.626499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Mangga.md",
+      "title": "Catatan Lomba Masak dan Misteri Buah yang Hilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.626499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Meja.md",
+      "title": "Misteri Labu di Meja Konferensi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.627818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Menu-sarapan.md",
+      "title": "Sarapan Pagi yang Berujung Kompetisi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.627818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Mie-Instan.md",
+      "title": "Resep Rahasia Bahagia yang Ternyata Melibatkan Labu dan Mie Instan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.627818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Nanas-Kaleng.md",
+      "title": "Misteri Mahakarya Salad Labu Tropis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.629187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Nyamuk.md",
+      "title": "Strategi Labu untuk Melawan Nyamuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.629976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Obeng.md",
+      "title": "Operasi Labu yang Hampir Menjadi Revolusi Dunia Perbautan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.629976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Oreo.md",
+      "title": "Klub Labu dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.629976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Pakan-Ternak.md",
+      "title": "Kompetisi Labu Terbesar dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.630979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Paku.md",
+      "title": "Labu dan Paku: Sebuah Revolusi Konstruksi yang Tak Diharapkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.630979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Panci.md",
+      "title": "Kompetisi Labu Panci Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.631982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Patung.md",
+      "title": "Misteri Labu dan Patung yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.632633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Pelelangan.md",
+      "title": "Lelang Labu Paling Berharga di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.633123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Permen-Karet.md",
+      "title": "Strategi Rahasia untuk Menaklukkan Labu dan Permen Karet",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.633599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Piring.md",
+      "title": "Kompetisi Piring dan Labu yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.634078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Pisang.md",
+      "title": "Strategi Pisang dan Labu di Tengah Kekacauan Ekonomi Desa Lempung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.634574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Pohon-kelapa.md",
+      "title": "Konspirasi Labu dan Kelapa di Desa Tropiklandia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.634574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Roti-Bakar.md",
+      "title": "Rahasia Hebat di Balik Klub Roti Bakar Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.634574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Roti-Tawar.md",
+      "title": "Rahasia Labu dan Roti Tawar dalam Kompetisi Kuliner Tingkat Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.636230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sabun.md",
+      "title": "Kompetisi Labu Sabun Tahunan yang Penuh Intrik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.636230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Kultus Labu di Pasar Tumpah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.637231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sapi.md",
+      "title": "Petualangan Petani, Sapi, dan Labu Berbicara dalam Bahasa Lelucon",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.637902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Sapu-Lidi.md",
+      "title": "Kompetisi Laba-Laba Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.637902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Selai-Kacang.md",
+      "title": "Kompetisi Kuliner Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.638903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Selang-Air.md",
+      "title": "Kompetisi Labu dan Selang Air yang Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.638903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Semangka.md",
+      "title": "Kompetisi Buah-Buahan Paling Tidak Praktis Sedunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.638903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sendok-garpu.md",
+      "title": "Kompetisi Kuliner Labu Terkutuk dan Sendok Garpu yang Menghilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.640247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Sepatu.md",
+      "title": "Misteri Sepatu di Festival Labu Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.640247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Setrika.md",
+      "title": "Sekolah Setrika dan Buah Labu: Sebuah Petualangan Absurd",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.641334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sikat-Gigi.md",
+      "title": "Rahasia di Balik Klub Eksklusif Labu dan Kebersihan Gigi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.641334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Sisir.md",
+      "title": "Misteri Sisir yang Hilang di Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.642551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sofa.md",
+      "title": "Sofa Labu dan Misi yang Aneh",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.643303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sosis.md",
+      "title": "Festival Sosis dan Labu: Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.643839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Sprei.md",
+      "title": "Misteri Labu Berpola Sprei",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.644305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Susu-Kaleng.md",
+      "title": "Kompetisi Masak Antar RT dengan Plot Twist Buah Labu dan Susu Kaleng",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.644305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Tanaman-hias.md",
+      "title": "Kompetisi Taman Fantasi: Labu, Tanaman Hias, dan Konspirasi Rahasia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.645336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Tas-Sekolah.md",
+      "title": "Labu Misterius dan Tas Sekolah Berdaya Super",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.645336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Teh-Hijau.md",
+      "title": "Misteri Kompetisi Teh Hijau dan Sup Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.646207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Telur-Asin.md",
+      "title": "Kompetisi Kuliner Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.646733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Labu vs Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.647211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Terompet.md",
+      "title": "Kompetisi Labu dan Terompet Festival Desa Tumpilajo",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.647677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Topi-Jerami.md",
+      "title": "Misteri Labu dan Topi Jerami di Pasar Tengah Kota",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.648166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-Uang-receh.md",
+      "title": "Klub Buah Labu dan Misi Uang Receh",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.648166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng yang Hilang di Festival Buah Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.649168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Wortel.md",
+      "title": "Konspirasi Labu dan Wortel dalam Kompetisi Memasak Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.649168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-Yoghurt.md",
+      "title": "Misteri Besar di Festival Yoghurt dan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.649168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-action-figure.md",
+      "title": "Persidangan Agung Labu dan Action Figure di Gudang Tua",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.650716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-akrobat.md",
+      "title": "Sirkus Labu: Kompetisi Akrobat Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.651296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-akuarium.md",
+      "title": "Rahasia Kompetisi Akuaskultura Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.651841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-album-foto.md",
+      "title": "Misteri Foto Labu yang Tidak Ada di Album",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.652386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-alien-miskroskopis.md",
+      "title": "Misteri Besar di Ladang Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.652939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-alternatif-dari-internet.md",
+      "title": "Revolusi Labu dan Internet Alternatif: Sebuah Strategi yang Terlalu Logis untuk Gagal",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.653425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-alun-alun.md",
+      "title": "Misteri Labu Raksasa dan Alun-Alun yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.653425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-alur-cerita.md",
+      "title": "Petualangan Labu yang Tak Pernah Diinginkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.654427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-anggota-DPR.md",
+      "title": "Rapat Darurat Labu Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.654427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-angin-ribut.md",
+      "title": "Kebun Labu dan Angin Ribut yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.654427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-angin.md",
+      "title": "Misteri Kompetisi Angin dan Labu di Desa Lurung Kencur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.656076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-anjing-laut.md",
+      "title": "Misteri Labu Musim Semi dan Anjing Laut Penonton Cerdas",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.656879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-arsip-digital.md",
+      "title": "Arsip Digital yang Terancam Oleh Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.657509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-arsip-rahasia.md",
+      "title": "Misteri Labu dan Arsip Rahasia yang Tidak Sengaja Terbongkar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.658065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-asam-cuka.md",
+      "title": "Konspirasi Besar di Balik Labu dan Asam Cuka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.658638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Labu yang Mengejutkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.658638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-audisi-superhero.md",
+      "title": "Kompetisi Labu dan Para Superhero",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.658638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-awan-mendung.md",
+      "title": "Misteri Festival Labu dan Awan Mendung yang Abadi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.660249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ayam-goreng.md",
+      "title": "Resep Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.660249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-badai-salju.md",
+      "title": "Kompetisi Labu Terbesar di Tengah Badai Salju",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.661199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bajak-laut.md",
+      "title": "Perompak Labu dan Misteri Sup Kesunyian",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.661744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-baju-baru.md",
+      "title": "Rahasia Besar di Balik Labu dan Baju Baru",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.662232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-baju-bekas.md",
+      "title": "Kompetisi Fashion Labu Terhebat Sepanjang Masa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.662775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-baju-hazmat.md",
+      "title": "Persekongkolan Labu dan Operasi Hazmat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.662775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bakso.md",
+      "title": "Rahasia di Balik Festival Bakso dan Labu Terbesar Sedunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.662775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-balsem-gosok.md",
+      "title": "Klub Labu dan Balsem Gosok: Sebuah Petualangan di Balik Aroma",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.664256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-banjir.md",
+      "title": "Labu di Tengah Banjir: Drama, Ambisi, dan Sedikit Kekacauan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.664743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Labu Hantu dan Pembuka Kaleng Elektrik yang Tidak Bisa Membuka Kaleng",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.665732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-barang-retro.md",
+      "title": "Misteri Labu Super dan Televisi Antik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.665732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Labu dan Mesin Pembuat Suara Kucing dari Internet",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.666740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bayangan.md",
+      "title": "Misteri Labu yang Tak Mau Meninggalkan Bayangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.666740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Labu Raksasa di Desa Sendu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.667764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bekal-makanan.md",
+      "title": "Petualangan Bekal Labu di Kantin Penuh Intrik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.667764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bekal-piknik.md",
+      "title": "Piknik Labu di Tengah Konspirasi Desa Tersembunyi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.668790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-belalang.md",
+      "title": "Kompetisi Labu Terbang dan Belalang Berpikir",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.668790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-belanja-bulanan.md",
+      "title": "Labu, Kupon Diskon, dan Sebuah Kesepakatan yang Mencurigakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.669822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-benda-luar-angkasa-supermassive.md",
+      "title": "Labu Supermassive dan Misteri Gravitasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.670218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berenang.md",
+      "title": "Kompetisi Labu Renang Tahunan Desa Sumberkocak",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.670218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berita-dunia.md",
+      "title": "Konspirasi Internasional Labu dan Berita Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.671220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berjalan-mundur.md",
+      "title": "Labu-Labu yang Berkeliaran Mundur di Desa Lurus",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.672101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berkedip.md",
+      "title": "Misteri Labu Berkedip di Desa Tersembunyi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.672101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berkemah.md",
+      "title": "Perkemahan Misterius dan Sekte Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.673224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-berkeringat.md",
+      "title": "Kompetisi Berkeringat Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.673597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-berlari.md",
+      "title": "Festival Labu dan Kecepatan Non-Kritis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.673597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bernyanyi.md",
+      "title": "Festival Labu Bernyanyi di Desa Tersesat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.673597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bersih-bersih-mingguan.md",
+      "title": "Misteri Labu dan Ritual Pel Menyisir",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.674982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bersin.md",
+      "title": "Labu Musiman dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.674982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-beruang.md",
+      "title": "Kompetisi Memahat Labu yang Membawa Petaka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.675883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bicara-cepat.md",
+      "title": "Kompetisi Labu Cepat Bicara",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.675883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-bintang-jatuh.md",
+      "title": "Malam Labu dan Misteri Bintang Jatuh",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.675883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bintang-laut.md",
+      "title": "Konferensi Buah Labu dan Bintang Laut: Sebuah Kegagalan Diplomatik yang Menggelikan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.677227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-biografi.md",
+      "title": "Labu dan Kisah Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.677227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bioluminescence.md",
+      "title": "Petani Labu dan Klub Rahasia Cahaya Malam",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.677227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-biskuit.md",
+      "title": "Misteri Besar di Festival Labu Internasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.678536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bisnis-kripto-abal-abal.md",
+      "title": "Labu, Token Digital, dan Skema yang Terlalu Manis untuk Dilewatkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.678536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-bola-plastik.md",
+      "title": "Festival Tabrak Bola Plastik dan Labu Raksasa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.679538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-bonus-pembelian.md",
+      "title": "Misteri Besar Promo Labu dan Bonus yang Sulit Dipahami",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.679927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-buah-ara.md",
+      "title": "Persekutuan Rahasia Labu dan Ara",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.679927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-buah-segar.md",
+      "title": "Kompetisi Mukjizat Buah di Kota Labu Besar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.679927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-budaya-amerika-americana.md",
+      "title": "Festival Labu dan Kompetisi Terselubung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.680929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-budaya-jepang.md",
+      "title": "Kompetisi Labu Kuno dan Samurai Modern",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.680929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-budaya-mesir-kuno.md",
+      "title": "Misteri Labu Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.682128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Labu Besar di Ladang Ziggurat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.682128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-budaya-viking.md",
+      "title": "Perang Labu dan Viking yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.683230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Memasak Sup Labu Dalam Situasi Bencana",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.683230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-bulan-purnama.md",
+      "title": "Kejadian Aneh di Desa Labu Bulat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.684233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-burung-bangau.md",
+      "title": "Misteri Labu dan Para Bangau di Festival Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.684233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-burung-merak.md",
+      "title": "Kompetisi Labu dan Merak yang Penuh Intrik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.685029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Misteri Surat Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.685029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-burung-pemakan-bangkai.md",
+      "title": "Misteri Labu dan Burung Pemakan Bangkai di Festival Panen",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.685029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-burung-unta.md",
+      "title": "Misteri Labu Raksasa dan Burung Unta yang Pemalu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.686132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-cabai.md",
+      "title": "Persekutuan Rahasia Labu dan Cabai",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.686132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-catatan-kecil.md",
+      "title": "Misteri Labu dan Catatan Kecil yang Tidak Sengaja",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.687372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-cegukan.md",
+      "title": "Misteri Labu yang Tak Bisa Berhenti Cegukan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.687372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konspirasi Labu di Lembah Fangorn",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.688629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-cerita-pendek.md",
+      "title": "Kompetisi Cerita Pendek dan Misteri Labu Terbesar di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.688629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-cerobong-asap.md",
+      "title": "Misteri Labu Asap di Festival Musim Gugur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.688629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Termahal di Dunia yang Hanya Menyajikan Labu dan Wagyu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.689972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-danau.md",
+      "title": "Misteri Labu dan Danau yang Terlalu Tenang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.689972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-daur-ulang.md",
+      "title": "Rahasia Labu Daur Ulang di Desa Kampung Tengah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.689972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-desain-font.md",
+      "title": "Desain Font Rahasia di Balik Kerajaan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.691245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-desain-logo.md",
+      "title": "Kompetisi Desain Logo Labu Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.691245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-dinding-tembok.md",
+      "title": "Labu, Tembok, dan Rahasia yang Pecah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.691245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-donasisumbangan.md",
+      "title": "Festival Labu Amal yang Melelahkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.692247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-dosen-filsafat.md",
+      "title": "Misteri Labu yang Mengguncang Seminar Filsafat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.692986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-drama-berseri.md",
+      "title": "Misteri Labu Raksasa dan Kompetisi Sabun Opera",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.692986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-drama-sekolah.md",
+      "title": "Kompetisi Drama Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.692986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-drum-alat-musik.md",
+      "title": "Festival Labu dan Drum Paling Absurd di Desa Melodi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.693988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ekonomi-global.md",
+      "title": "Fenomena Labu Global dan Krisis Ekonomi Internasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.693988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-ensiklopedia.md",
+      "title": "Labu yang Membenci Referensi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.695387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-es-krim.md",
+      "title": "Misi Rahasia di Balik Festival Labu dan Es Krim",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.695387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-es-teh.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal Tahun Ini",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.696516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-etalase-toko.md",
+      "title": "Sebuah Labu di Tengah Etalase",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.696516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-fairytaledongeng.md",
+      "title": "Labu-Labu yang Mengetahui Rahasia Tukang Kebun",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.696516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-fans-club.md",
+      "title": "Konferensi Nasional Fans Club Labu dan Krisis Internasional Rasa Manis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.697518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-fenomena-pasang-surut.md",
+      "title": "Misteri Labu Pasang Surut",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.698223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-film-berbiaya-murah.md",
+      "title": "Buah Labu dan Produksi Film Termurah di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.698223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-film-kartun.md",
+      "title": "Misteri Labu Kartun yang Tidak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.698223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-firaun-mesir.md",
+      "title": "Misteri Labu dan Firaun yang Terobsesi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.699390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-fosil.md",
+      "title": "Misteri Fosil Labu di Desa Karang Kuning",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.700036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-funitur-jenis-baru.md",
+      "title": "Labu Berbicara Lewat Desain",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.700036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-galaksi-bintang.md",
+      "title": "Labu Kosmik dan Fenomena Kocak di Ladang Bintang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.701037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-game-komputer.md",
+      "title": "Petualangan Seorang Programmer dan Kultus Labu Online",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.701037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gang-kecil.md",
+      "title": "Konspirasi Labu di Gang Semangka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.701037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-garam-himalaya.md",
+      "title": "Labu, Garam Himalaya, dan Kompetisi Masak Terselubung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.702354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gas-mulia.md",
+      "title": "Konspirasi Labu Neon di Desa Karbit",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.702354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gaun-malam.md",
+      "title": "Perjamuan Misterius di Balai Kota",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.702354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gaya-hidup-alternatif.md",
+      "title": "Rahasia Klub Eksklusif Pemakan Labu Organik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.703930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Labu dan Misteri Salon Rahasia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.703930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gedung-bertingkat.md",
+      "title": "Misteri Labu di Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.704932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gelembung-sabun.md",
+      "title": "Kompetisi Labu Sabun Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.704932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-geografi.md",
+      "title": "Misteri Peta Labu dan Kartografer yang Terobsesi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.705698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gerakan-lambat.md",
+      "title": "Kompetisi Labu Tercepat di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.705698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gerhana-bulan.md",
+      "title": "Misteri Besar Festival Labu Gerhana",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.706701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gerimis.md",
+      "title": "Misteri Kompetisi Labu di Tengah Gerimis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.706701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gitar.md",
+      "title": "Konser Labu di Festival Panen",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.707908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf Labu Internasional Pertama",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.707908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-gosip-selebriti.md",
+      "title": "Labu dan Rahasia di Balik Karpet Merah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.707908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-gunung-berapi.md",
+      "title": "Misteri Gunung Labu dan Malapetaka yang Menghanguskan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.708910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-halilintar.md",
+      "title": "Labu Langit dan Halilintar yang Malu-Malu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.709679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-halte-bus.md",
+      "title": "Misteri Buah Labu di Halte Bus",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.709679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-hantu.md",
+      "title": "Festival Labu dan Misteri Hantu yang Terselubung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.709679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-harapan.md",
+      "title": "Labu Keajaiban Dan Janji Masa Depan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.710681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-harmonika.md",
+      "title": "Misteri Harmonika Hilang di Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.710681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-harta-karun.md",
+      "title": "Misteri Harta Karun di Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.711890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-helm.md",
+      "title": "Helm Keselamatan untuk Panen Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.711890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-hewan-purba.md",
+      "title": "Dilema Buah Labu dan Raptor Vegetariano",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.711890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-hujan-es.md",
+      "title": "Persekongkolan Buah Labu dan Hujan Es: Sebuah Misteri di Desa Pinggir Hutan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.713115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-hukum-fisika.md",
+      "title": "Revolusi Labu dan Hukum Gravitasi yang Tidak Gravitasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.713115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kehebohan Labu dan Alfabet Baru",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.713115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-hutan-lebat.md",
+      "title": "Perburuan Labu Tertawa di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.714117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-hutan-yang-lebat.md",
+      "title": "Misteri Festival Labu di Tengah Hutan Pohon yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.714843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ikan-asin.md",
+      "title": "Misteri Kompetisi Kuliner Paling Absurd di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.714843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ikan-hias.md",
+      "title": "Kompetisi Memahat Labu dan Ikan Hias yang Tidak Sengaja Revolusioner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.714843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-ikan-hiu.md",
+      "title": "Kompetisi Memahat Labu di Tengah Laut",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.715845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ikan-mas.md",
+      "title": "Misteri Kompetisi Memahat Labu dan Ikan Mas yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.715845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-isi-dompet.md",
+      "title": "Misteri Labu di Tengah Pasar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.717129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-isi-kulkas.md",
+      "title": "Misteri Labu dan Kulkas yang Selalu Kosong",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.717129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-isyarat-tangan.md",
+      "title": "Konferensi Tangan dan Labu: Sebuah Kekacauan Logis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.717129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-iuran-warga.md",
+      "title": "Festival Labu Harapan Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.718131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-jalan-buntu.md",
+      "title": "Misteri Labu dan Jalan Buntu di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.718131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-jasa-pencucian.md",
+      "title": "Labu Bersih Tanpa Cela",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.719433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Labu di Tengah Kota",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.720006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-joged-dangdut.md",
+      "title": "Labu, Dangdut, dan Konspirasi Klub Tani Rahasia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.720006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-junk-food.md",
+      "title": "Kompetisi Kuliner Antar Kampung: Ketika Labu dan Junk Food Bertemu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.720006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kabut-tebal.md",
+      "title": "Misteri Labu dalam Kabut",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.721132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Labu Pemenang Lomba",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.721132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kacamata.md",
+      "title": "Revolusi Kacamata Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.722334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kaligrafi.md",
+      "title": "Misteri Kompetisi Seni Labu Kaligrafi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.722845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kamus.md",
+      "title": "Kamus Besar Bahasa Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.723345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kantin-sekolah.md",
+      "title": "Misteri Labu Raksasa dan Kekacauan Kantin Sekolah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.723836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kantong-baju.md",
+      "title": "Revolusi Labu dan Kantong Baju",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.724334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kapal-karam.md",
+      "title": "Tragedi Kapal Karam dan Misteri Buah Labu Terapung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.724821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Klub Labu Eksklusif",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.725306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kapal-selam.md",
+      "title": "Kapal Selam Labu dan Insinyur Terlalu Kreatif",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.725306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-karakter-NPC.md",
+      "title": "Konspirasi Labu dan Revolusi NPC",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.726397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kaset-pita.md",
+      "title": "Misteri Labu dan Kaset Pita yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.727003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-keadaan-distopia.md",
+      "title": "Revolusi Labu di Negeri Tanpa Bayangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.727587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-keadaan-utopia.md",
+      "title": "Republik Labu dan Fenomena Salad Utopia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.728086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kebahagiaan.md",
+      "title": "Festival Labu Penuh Kebahagiaan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.728629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kebijakan-pajak-baru.md",
+      "title": "Labu, Pajak, dan Revolusi Ekonomi yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.729129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kebingungan.md",
+      "title": "Misteri Labu Lomba Memasak dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.729129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kebosanan.md",
+      "title": "Kompetisi Labu Terlama Sepanjang Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.729129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kebun-sayur.md",
+      "title": "Kebun Sayur dan Konspirasi Labu Terbesar di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.730675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kecambah.md",
+      "title": "Revolusi Labu dan Kecambah di Kota Kecil",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.731185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kedinginan.md",
+      "title": "Kompetisi Sup Labu Terdingin di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.731687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kegalauan.md",
+      "title": "Petualangan Labu dan Keputusan Hidup yang Sulit",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.732179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kegiatan-merambah-pantai.md",
+      "title": "Misteri Labu dan Pesisir yang Menggelitik Imajinasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.732745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kehabisan-persediaan.md",
+      "title": "Festival Labu dan Kekacauan Logistik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.733238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kehausan.md",
+      "title": "Festival Labu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.733238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kehidupan-santai.md",
+      "title": "Misteri Labu Raksasa dan Klub Hidup Santai Desa Telaga Tenang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.734241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kekenyangan.md",
+      "title": "Festival Labu dan Misteri Perut yang Tak Kenal Batas",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.734241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kelaparan.md",
+      "title": "Operasi Labu di Desa Kalap",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.735678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kelelawar.md",
+      "title": "Klub Labu dan Kelelawar yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.736304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kelomanghermit-crab.md",
+      "title": "Misteri Labu dan Klub Rahasia Kelomang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.736805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Labu Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.737360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kepanasan.md",
+      "title": "Misteri Kompetisi Labu Terpanas di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.737861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kepiting.md",
+      "title": "Pertemuan Rahasia Kepiting dan Labu di Pantai Selatan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.738434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Kuliner Labu dan Kerang yang Berakhir dengan Perdebatan Filosofis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.738434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-keripik.md",
+      "title": "Rahasia di Balik Revolusi Labu-Keripik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.738434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kerupuk.md",
+      "title": "Misteri Labu yang Terlalu Renyah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.739954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kesepian.md",
+      "title": "Labu-Labu yang Saling Mengerti",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.740443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kisah-petualangan.md",
+      "title": "Misteri Lumbung Labu dan Sepatu yang Hilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.740443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kliping-berita.md",
+      "title": "Labu dan Kliping Berita yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.741498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-koboi.md",
+      "title": "Koboi dan Misteri Labu Raksasa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.741498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-koleksi-perangko.md",
+      "title": "Misteri Labu Kolektor dan Perangko Tersohor",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.742563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kombinasi-warna.md",
+      "title": "Misteri Besar di Balik Labu Monokrom",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.742563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-komputer-kuantum.md",
+      "title": "Petualangan Besar Labu dan Komputer Kuantum",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.743686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kopi-instan.md",
+      "title": "Misteri Kompetisi Labu dan Kopi Instan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.744160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kosmetik.md",
+      "title": "Rahasia Labu dan Tren Kosmetik Terbaru",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.744659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kota-bawah-tanah.md",
+      "title": "Misteri Labu dan Kota di Dalam Tanah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.745271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-kriteria-barang-mewah.md",
+      "title": "Labu Premium dan Kejayaan Industri Barang Mewah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.745850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kuda-terbang.md",
+      "title": "Misteri Festival Labu dan Kejadian Kuda Terbang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.746425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kuliner-ekstrim.md",
+      "title": "Revolusi Kuliner Ekstrem: Misteri Buah Labu dan Koktail Berbahaya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.746425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kunang-kunang.md",
+      "title": "Kompetisi Labu Terang Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.746425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kura-kura.md",
+      "title": "Kura-Kura, Labu, dan Seminar Motivasi Terselubung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.747885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Labu dalam Konferensi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.747885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-lagu-pengantar-tidur.md",
+      "title": "Festival Tidur dan Labu yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.748904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lampu-hemat-energi.md",
+      "title": "Misteri Buah Labu Hemat Energi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.748904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-lapangan-kosong.md",
+      "title": "Kompetisi Labu Misterius di Lapangan Kosong",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.749995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lauk-pauk.md",
+      "title": "Kompetisi Hidangan Labu yang Membawa Kisah Tragis ke Meja Makan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.749995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-laut-dalam.md",
+      "title": "Misteri Festival Laut dan Labu Raksasa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.751019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lelucon.md",
+      "title": "Misteri Klub Labu dan Humor yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.751728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Labu Berdaya Tarik Tinggi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.751728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-libur-panjang.md",
+      "title": "Misteri Libur Panjang di Desa Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.751728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Konspirasi Buah Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.753226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-lukisan-abstrak.md",
+      "title": "Muslihat Labu dan Galeri Lukisan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.753226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lukisan-gua.md",
+      "title": "Festival Labu dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.754226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-lumba-lumba.md",
+      "title": "Kompetisi Labu dan Lumba-Lumba: Sebuah Kisah yang Penuh Likuiditas dan Vitamin A",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.754226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-lupa.md",
+      "title": "Misteri Buah Labu dan Sindrom Lupa Kolektif",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.755193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-makan.md",
+      "title": "Festival Labu dan Misteri Kuah Tak Terlihat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.755764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-makanan-fermentasi.md",
+      "title": "Perang Dingin di Antara Labu dan Fermentasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.755764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-mandi.md",
+      "title": "Persekongkolan Labu dan Ritual Mandi Pagi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.755764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-manusia-masa-depan.md",
+      "title": "Labu dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.757286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-manusia-purba.md",
+      "title": "Misteri Labu Raksasa di Lembah Purba",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.757838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-marketing.md",
+      "title": "Labu dan Strategi Marketing Tak Terkalahkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.758360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-martabak.md",
+      "title": "Konspirasi Kuliner di Balik Martabak Labu yang Misterius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.758914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-mata-uang-kuno.md",
+      "title": "Misteri Labu Pembawa Keberuntungan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.758914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-matahari-terbenam.md",
+      "title": "Rencana Rahasia Labu Matahari",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.759885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-matahari-terbit.md",
+      "title": "Konspirasi Labu dan Matahari Terbit",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.759885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-matematika.md",
+      "title": "Persamaan Labu di Balik Ladang Misterius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.759885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-memasak.md",
+      "title": "Kompetisi Kuliner Labu Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.761429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-membaca-terbalik.md",
+      "title": "Labu, Membaca Terbalik, dan Kasus Misterius di Perpustakaan Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.762573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-membaca.md",
+      "title": "Klub Pembaca Labu dan Misteri Buku yang Hilang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.762573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-mengantuk.md",
+      "title": "Klub Labu Tengah Malam",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.763742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-mengetik.md",
+      "title": "Rahasia Labu di Balik Layar Komputer",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.764323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-menguap-ngantuk.md",
+      "title": "Kompetisi Labu Ngantuk Tahunan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.764323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-mental-baja.md",
+      "title": "Kompetisi Labu Baja dan Perlawanan Psikologis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.764323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-mikroskop.md",
+      "title": "Kompetisi Labu Mikroskopis Paling Absurd",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.765739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-mimpi-buruk.md",
+      "title": "Labu Misterius dan Mimpi Buruk yang Terlalu Detail",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.765739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-mimpi.md",
+      "title": "Petualangan Labu dalam Dunia Kursus Mimpi Buruk Kuliner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.766863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-miniatur-hewan-plastik.md",
+      "title": "Misteri Kontes Labu dan Hewan Plastik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.767687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-minuman-non-alkohol.md",
+      "title": "Festival Labu dan Perang Soda Jeruk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.767687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-minuman-soda.md",
+      "title": "Kompetisi Kuliner: Labu Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.768681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-minyak-angin.md",
+      "title": "Sebuah Kompetisi Labu yang Membingungkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.769230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-monitor-CRT-hitam-putih.md",
+      "title": "Labu, Monitor CRT, dan Misteri Teknologi Usang",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.769798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-msg-monosodium-glutamat.md",
+      "title": "Labu Misterius dan MSG: Sebuah Keajaiban Kuliner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.769798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-mumi-mesir.md",
+      "title": "Kompetisi Labu Firaun yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.770867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-musik-instrumental.md",
+      "title": "Orkestra Labu yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.771280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-musim-gugur.md",
+      "title": "Misteri Kompetisi Labu Musim Gugur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.771845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-nada-musik.md",
+      "title": "Orkestra Labu Sonata di Kota Bising",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.772388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-nafsu-makan.md",
+      "title": "Labu, Nafsu Makan, dan Strategi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.772893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-nasi.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Desa Sumber Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.773390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-naskah-kuno.md",
+      "title": "Misteri Labu dan Naskah Kuno di Perpustakaan Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.773390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-nelayan.md",
+      "title": "Misteri Besar Labu di Teluk Labuan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.774394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-nostalgia.md",
+      "title": "Labu-Labu Kenangan dan Misteri di Balik Warung Pak Samin",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.775800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-novel-klasik.md",
+      "title": "Misteri Labu yang Menghantui Klub Sastra",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.776357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-obat-batuk-sirup.md",
+      "title": "Misteri Labu Raksasa dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.776859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-obat-nyamuk.md",
+      "title": "Klub Eksklusif Labu dan Perang Melawan Nyamuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.777450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-olahraga-tinju.md",
+      "title": "Klub Tinju Labu Terakhir di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.778009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-otak-yang-cerdas.md",
+      "title": "Labu Terakhir di Kota yang Memiliki IQ Lebih Tinggi dari Penduduknya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.778009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Labu dan Pacuan Siput Tercepat di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.778009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-papan-reklame.md",
+      "title": "Misteri Besar Labu dan Papan Reklame",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.779503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-paracetamol.md",
+      "title": "Labu, Paracetamol, dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.779503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pasar-tradisional.md",
+      "title": "Labu-Labu dan Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.780504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pedang-plastik.md",
+      "title": "Festival Labu dan Rahasia Pedang Plastik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.780986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pejalan-kaki.md",
+      "title": "Labu, Sandal Jepit, dan Pejalan Kaki yang Penuh Tekad",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.780986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pelangi-sore.md",
+      "title": "Misteri Buah Labu dan Pelangi yang Terlalu Tepat Waktunya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.781990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-pembaca-berita.md",
+      "title": "Kabar Labu dalam Dunia yang Terkupas",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.783151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-penemuan-bersejarah.md",
+      "title": "Rahasia Besar di Balik Labu dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.783151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pengetahuan-trivia.md",
+      "title": "Misteri Lomba Labu dan Rahasia Trivia yang Mengguncang Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.784165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-penggemukan-ternak.md",
+      "title": "Revolusi Pertanian Labu dan Sapi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.785396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-penghuni-apartemen.md",
+      "title": "Misteri Labu Raksasa di Apartemen Tropis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.786009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-penghuni-gua.md",
+      "title": "Misteri Labu Megalitik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.786514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-penjual-kaki-lima.md",
+      "title": "Rahasia Labu yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.787077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-penyakit-karangan.md",
+      "title": "Klinik Labu dan Sindrom Kebanyakan Vitamin A",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.787077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-penyu.md",
+      "title": "Kematian Labu dan Penyu di Balik Kompetisi Memasak",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.787990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-perang-makanan.md",
+      "title": "Perang Kuliner di Desa Labu Besar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.787990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Keajaiban Labu Sang Raja",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.789198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perbaikan-jalan.md",
+      "title": "Kolapsnya Jalan Raya dan Konspirasi Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.789681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perbaikan-rumah.md",
+      "title": "Rahasia Tukang Kayu dan Labu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.790180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labu, Jalan Buntu, dan Misteri Persimpangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.790180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perikanan.md",
+      "title": "Kegilaan Kompetisi Memancing dan Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.791081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perisa-makanan-buatan.md",
+      "title": "Misteri Labu Tanpa Rasa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.791622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perjalaman-antariksa.md",
+      "title": "Metode Revolusioner Labu untuk Menaklukkan Gravitasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.792179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perjalanan-darat.md",
+      "title": "Misteri Labu yang Membawa Petualangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.792179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perjalanan-laut.md",
+      "title": "Persekongkolan Labu dan Pelaut yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.793290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-perjalanan-udara.md",
+      "title": "Labu Terbang dan Kecemasan di Ketinggian",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.793290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Labu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.794234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-permainan-sulap.md",
+      "title": "Misteri Labu dan Rahasia Pesulap Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.794783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-permainan-ular-tangga.md",
+      "title": "Labu Strategis dan Kegagalan Tangga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.795323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-permen-coklat.md",
+      "title": "Kompetisi Kuliner Para Jenius yang Hampir Gagal",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.795882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-permen-rasa-baru.md",
+      "title": "Labu Misterius dan Permen Rasa Seribu Emosi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.795882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-persaingan-antar-kementrian.md",
+      "title": "Misteri Buah Labu dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.795882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Labu dan Ayam Jerapah di Desa Pinggiran",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.797293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Labu dan Kol: Sebuah Eksperimen yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.798296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-pesawat-antik.md",
+      "title": "Labu Terbang dan Misteri di Hanggar Tua",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.799403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-pesta-tidak-jelas.md",
+      "title": "Labu, Pesta, dan Malam yang Tak Pernah Lupa (Sayangnya)",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.800123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-peta-dunia.md",
+      "title": "Labu di Tengah Peta Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.800123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-petir-menyambar.md",
+      "title": "Keajaiban Labu yang Menyambar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.800123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-piano.md",
+      "title": "Konser Labu Sonata",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.801636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-pikiran.md",
+      "title": "Labu-Labu Pikiran dan Sekelompok Pemikir yang Tersesat di Pasar Tradisional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.801636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pintu-gerbang.md",
+      "title": "Misteri Labu dan Pintu Gerbang Terkutuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.802659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-piring-terbang.md",
+      "title": "Konspirasi Labu dan Piring Terbang di Desa Kalibengkok",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.802659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pisau.md",
+      "title": "Kompetisi Pisau dan Labu Begitu Seriusnya hingga Jadi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.803723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pistol-air.md",
+      "title": "Kompetisi Labu dan Kejuaraan Dunia Pistol Air: Sebuah Saga yang Tak Diinginkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.804228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pizza.md",
+      "title": "Konspirasi Kuliner: Labu dan Pizza yang Memecah Kota",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.804780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-plester-luka.md",
+      "title": "Persaingan Labu dan Plester di Kompetisi Medis Terspektakuler",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.805272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pohon-tertinggi.md",
+      "title": "Kompetisi Labu dan Pohon Tertinggi yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.805272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-politik-nasional.md",
+      "title": "Revolusi Labu di Balik Layar Politik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.806275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-pomade.md",
+      "title": "Skandal Labu dan Pomade di Desa Cempluk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.806275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-poster-pengumuman.md",
+      "title": "Misteri Labu Hilang dan Poster Pengumuman yang Mengacaukan Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.806275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner Labu dan Printer 3D",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.807700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-procrastination.md",
+      "title": "Klub Labu dan Seni Tunda-Tunda",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.808194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-protein-shake.md",
+      "title": "Klub Eksklusif Pencinta Labu dan Protein Shake",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.808774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-pupuk-kandang.md",
+      "title": "Kompetisi Labu Terbesar dan Misteri Pupuk Kandang Ajaib",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.809372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-putri-duyung.md",
+      "title": "Labu yang Mengubah Kehidupan Putri Duyung",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.809952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rakit.md",
+      "title": "Petualangan Hidro-Labu yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.810505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.810505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rambut-palsu.md",
+      "title": "Festival Labu Wigadora",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.810505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-ramuan-minuman.md",
+      "title": "Misteri Akademi Labu dan Ramuan Misterius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.811703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-ransum-makanan.md",
+      "title": "Klub Labu dan Ransum Terakhir",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.811703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rasa-malas.md",
+      "title": "Malas Memanen Labu dan Revolusi Papan Tulis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.813146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rasa-penasaran.md",
+      "title": "Misteri Kemanusiaan dan Labu dengan Rasa Penasaran",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.813667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rasi-bintang.md",
+      "title": "Labu, Rasi Bintang, dan Klub Astronomi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.814164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-rawa-yang-seram.md",
+      "title": "Misteri Rawa Labu dan Kompetisi Sup Paling Kacau Sepanjang Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.814678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rejeki-nomplok.md",
+      "title": "Misteri Labu dan Keajaiban Lumbung Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.814678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-reklamasi-pantai.md",
+      "title": "Labu, Pantai, dan Mimpi Reklamasi yang Menakutkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.815706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rempah-rempah.md",
+      "title": "Klub Labu dan Rempah yang Hampir Membawa Revolusi Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.815706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rental-kendaraan-aneh.md",
+      "title": "Kompetisi Labu dan Rental Kendaraan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.815706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Konspirasi Labu Terbesar di Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.817078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-restoran.md",
+      "title": "Restoran Labu dan Misteri Resep yang Mahakeramat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.817588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia \"LabuMail\"",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.818141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-robot.md",
+      "title": "Pesta Labu dan Revolusi Robotik di Desa Terkucil",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.818705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-rumah-kosong.md",
+      "title": "Misteri Festival Labu dan Rumah Kosong di Tengah Kota",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.818705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-rusa.md",
+      "title": "Pertemuan Aneh di Festival Labu dan Rusa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.819708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sambal-pedas.md",
+      "title": "Strategi Labu Pedas dan Misteri Sambal Legendaris",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.819708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Hari-Hari Aneh di Desa Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.819708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-sarung-tangan.md",
+      "title": "Persaingan Sengit Antar Klub Pecinta Labu dan Klub Kolektor Sarung Tangan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.820980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-science-fiction.md",
+      "title": "Labu-Labu dan Sekutu Protokol Antarplanet",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.820980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-sejarah.md",
+      "title": "Misteri Labu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.822104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supremasi Labu: Sekolah Supervillain Masa Depan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.822639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-selfie.md",
+      "title": "Misteri Kompetisi Selfie dengan Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.822639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-semak-belukar.md",
+      "title": "Labu yang Hampir Memimpin Revolusi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.823645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-semboyan-perusahaan.md",
+      "title": "Labu, Semboyan, dan Revolusi Pemasaran yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.824209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-senapan-mainan.md",
+      "title": "Misteri Labu di Desa Kecil dan Senapan Mainan yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.824209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-seniman-jalanan.md",
+      "title": "Labu-Labu dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.824209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi dan Kebun Labu yang Melampaui Ekspektasi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.825622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Labu Terbesar di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.825622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Labu, dan Keajaiban Logika yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.826703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-serangan-hama.md",
+      "title": "Kehebohan Labu dan Invasi Serangga Spesialis",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.826703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-serangga.md",
+      "title": "Konspirasi Labu dan Serangga di Balik Festival Panen",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.827876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-siaran-radio.md",
+      "title": "Labu Itu Tidak Bisa Menjawab",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.828219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sinar-laser.md",
+      "title": "Pertempuran Buah Labu dalam Festival Laser",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.829334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-singkongubi.md",
+      "title": "Kompetisi Memahat Labu dan Singkong Bertaraf Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.829334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-sinyal-asap.md",
+      "title": "Konferensi Labu Internasional dan Kode Rahasia Sinyal Asap",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.830345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sirkus.md",
+      "title": "Kompetisi Labu Melayang dan Sirkus Luar Biasa Pak Guntur",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.830345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sistem-operasi-DOS.md",
+      "title": "Sebuah Labu, DOS, dan Konspirasi Konyol di Desa Lumbung Data",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.831350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-sketsa-wajah.md",
+      "title": "Misteri Labu dan Wajah yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.831350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-skripsi-mahasiswa.md",
+      "title": "Labu-Labu dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.832356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-soto-jenis-baru.md",
+      "title": "Soto Labu dan Misteri Kuliner Revolusioner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.832356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sound-effects.md",
+      "title": "Misteri Kompetisi Labu dan Simfoni Kacau di Balai Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.833359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-spidol-warna.md",
+      "title": "Kompetisi Seni Labu Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.833359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kebun Labu dan Murid-Murid yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.834362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-suara-atau-jejak-hewan.md",
+      "title": "Misteri Labu dan Jejak Kaki Ayam di Ladang Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.834362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-suara-bising.md",
+      "title": "Labu, Telinga, dan Misteri Kompetisi Tersenyap",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.835365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-suara-jangkrik.md",
+      "title": "Kompetisi Labu dan Orkes Jangkrik di Desa Kacau",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.835365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sumber-energi.md",
+      "title": "Revolusi Labu dan Energi Ketidakmungkinan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.836384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sumpit.md",
+      "title": "Misteri Kompetisi Kuliner Labu dan Sumpit",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.836384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sungai.md",
+      "title": "Misteri Jembatan Labu di Sungai Terkutuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.837387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-sunyi-senyap.md",
+      "title": "Misteri Labu dan Kesunyian yang Mencurigakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.837387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-supermarket.md",
+      "title": "Ketika Labu Menjadi Mata Uang Supermarket",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.838390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-supernova-bintang.md",
+      "title": "Supernova Labu dan Misteri Kosmik yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.838390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol dan Persekongkolan Labu Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.839393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-surplus-panen.md",
+      "title": "Panen Labu Terbesar yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.840157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-suvenir-wisata.md",
+      "title": "Labu Raksasa dan Misteri Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.840750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-taman-bunga-liar.md",
+      "title": "Misteri Labu di Taman Bunga Liar",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.840750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tambak-ikan.md",
+      "title": "Strategi Labu dan Teguran Ikan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.840750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tanaman-karnivora.md",
+      "title": "Pertarungan Epik di Kebun Percobaan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.842237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tanaman-langka.md",
+      "title": "Persekutuan Rahasia Pecinta Labu dan Konspirasi Tanaman Langka",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.842237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Labu Juara dan Revolusi Tanaman Super",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.842237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tanda-baca-tambahan.md",
+      "title": "Labu yang Penuh Tanda Tanya",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.843735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan dan Kompetisi Labu Terbesar Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.843735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tarian-hujan.md",
+      "title": "Festival Labu dan Misteri Penari Hujan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.844842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tas-belanja.md",
+      "title": "Kompetisi Buah Labu dan Tas Belanja Paling Revolusioner",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.845728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Labu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.846370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-teka-teki.md",
+      "title": "Misteri Labu dan Klub Teka-Teki Paling Absurd di Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.846370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-telegram.md",
+      "title": "Misteri Telegram Labu yang Membingungkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.846370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-telepati.md",
+      "title": "Misteri Festival Labu dan Pikiran Tersesat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.847739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-telur-mata-sapi.md",
+      "title": "Kompetisi Masak Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.847739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tenaga-nuklir.md",
+      "title": "Labu Atom dan Revolusi Pertanian yang Hampir Menggila",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.849622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-teropong.md",
+      "title": "Misteri Labu dan Teropong di Festival Desa",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.850132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tersandung.md",
+      "title": "Petualangan Labu dan Sepatu yang Menolak Kerja Sama",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.850629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tidur.md",
+      "title": "Misteri Buah Labu dan Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.851180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-toko-buku-loak.md",
+      "title": "Misteri Labu Raksasa dan Toko Buku Loak di Jalan Buntu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.851684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tokoh-figuran.md",
+      "title": "Misteri Besar Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.852188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Labu dan Tombol Setuju dalam Sebuah Kegagalan Teknologis Epik",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.852188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-traktiran.md",
+      "title": "Traktiran Misterius Buah Labu di Hari Sabtu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.853281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-traktor.md",
+      "title": "Misteri Buah Labu dan Traktor Pemimpi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.853825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-trenggiling.md",
+      "title": "Labu dan Trenggiling dalam Kompetisi Memasak Paling Aneh di Desa Tengkuk",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.854379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-tulisan-sandi.md",
+      "title": "Konspirasi Festival Labu dan Misteri Tulisan Sandi",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.855056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-turis-dari-planet-lain.md",
+      "title": "Misteri Labu Besar dan Turis dari Planet Xylop",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.855601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-udara-pegunungan.md",
+      "title": "Kejadian Aneh di Festival Labu Pegunungan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.856159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan Labu yang Berakhir dengan Skandal",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.856159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-vampir.md",
+      "title": "Labu, Vampir, dan Festival yang Kacau",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.857284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-vitamin-C.md",
+      "title": "Klub Buah Labu dan Vitamin C yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.857782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-waktu.md",
+      "title": "Misteri Jam Kuno di Festival Labu",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.857782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-warung-pojok.md",
+      "title": "Misteri Labu di Warung Pojok",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.858783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Klub Labu Malam Jumat",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.858783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-wisata-alam.md",
+      "title": "Misteri Kebun Labu dan Tur Alam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.858783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-labu-wisata-kota.md",
+      "title": "Wisata Kota Rahasia dan Festival Labu Yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.860209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-zebra.md",
+      "title": "Festival Labu dan Zebra yang Nyaris Membingungkan",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.860209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-labu-zombie.md",
+      "title": "Festival Labu dan Insiden Zombie yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Labu/buah-labu-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.861396+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1672,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1672,
+  "lastUpdated": "2025-05-09T03:20:55.817365+00:00"
+}

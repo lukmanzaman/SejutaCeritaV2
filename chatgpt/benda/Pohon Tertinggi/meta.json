@@ -1,0 +1,3512 @@
+{
+  "name": "Pohon Tertinggi",
+  "path": "chatgpt/benda/Pohon Tertinggi",
+  "files": [
+    {
+      "name": "pohon-tertinggi-Ayam.md",
+      "title": "Balada Ayam dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.821473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Balon-Udara.md",
+      "title": "Pertemuan Ajaib di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.822475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Ban-Bekas.md",
+      "title": "Misteri Agung Pohon Tertinggi dan Ban Bekas",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.823632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Bantal-Guling.md",
+      "title": "Kompetisi Tidur di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.823632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Batu-Bata.md",
+      "title": "Kisah Batu Bata yang Ingin Memanjat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.824500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Bawang-Putih.md",
+      "title": "Misteri Kompetisi Pohon dan Bawang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.824500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Bebek.md",
+      "title": "Misteri Pohon Tertinggi dan Bebek yang Berkuak di Tempat Salah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.824500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Beras.md",
+      "title": "Konferensi Pohon Tertinggi dan Kontroversi Padi Purba",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.825502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Botol-Kaca.md",
+      "title": "Operasi Botol Kaca dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.825502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Buku-Catatan.md",
+      "title": "Rahasia Tersembunyi di Balik Pohon Tertinggi dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.826813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Bunga-Mawar.md",
+      "title": "Misteri Kompetisi Botani dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.826813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Cendol.md",
+      "title": "Menara dengan Pohon dan Cendol",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.826813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Cermin.md",
+      "title": "Misteri Pohon Tertinggi dan Cermin Keabadian",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.828145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.828145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Daftar-belanja.md",
+      "title": "Daftar Belanja dan Pohon Tertinggi yang Membawa Malapetaka Kecil",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.829065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.829065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Donat.md",
+      "title": "Donat dan Pohon Tertinggi yang Hampir Membunuh Ekonom Desa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.829962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Drama-Radio.md",
+      "title": "Pohon Tertinggi dan Drama Radio Nasional yang Gagal Total",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.830467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Ember-air.md",
+      "title": "Misteri Ember Air dan Pohon Tertinggi di Desa Gundul",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.830467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Gamelan.md",
+      "title": "Simfoni Gamelan di Pucuk Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.830467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Gelas.md",
+      "title": "Kompetisi Minum Cepat di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.831470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Gudang.md",
+      "title": "Misteri Gudang dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.831470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Halaman-rumah.md",
+      "title": "Misteri Pohon Tertinggi di Halaman Rumah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.832638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Ikan-tuna.md",
+      "title": "Tuna dan Pohon yang Menyusun Rencana",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.833130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.833130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Jam-Dinding.md",
+      "title": "Jam Dinding yang Dicari hingga ke Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.833130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Jendela.md",
+      "title": "Jendela Kecil di Bayangan Pohon Terbesar",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.834132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Jeruk.md",
+      "title": "Misteri Jeruk yang Hilang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.834962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kacang.md",
+      "title": "Misteri Kacang Agung dan Pohon yang Menyerah pada Gravitasi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.834962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kalkulator.md",
+      "title": "Misteri Pohon Raksasa dan Kalkulator yang Terlalu Pandai",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.834962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kambing.md",
+      "title": "Kompetisi Panjat Pohon dan Kambing yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.835965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kasur.md",
+      "title": "Petualangan Tidur di Atas Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.835965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kebun-binatang.md",
+      "title": "Intrik di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.837244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Keju.md",
+      "title": "Misi Paling Keju di Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.837756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kendi-Tanah-Liat.md",
+      "title": "Misteri di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.837756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kentang-Goreng.md",
+      "title": "Kentang Goreng Terbang di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.838933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan Terbesar di Dunia yang Tak Sengaja Membuat Pohon Tertinggi Gelisah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.839450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Keranjang.md",
+      "title": "Kompetisi Panjat Pohon dengan Keranjang yang Salah Kaprah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.839450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kereta-Api.md",
+      "title": "Misteri Inspeksi Rel di Hutan Berakar Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.839450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kertas.md",
+      "title": "Konspirasi Tinggi di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.840452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Kipas-Angin.md",
+      "title": "Kompetisi Angin dan Akarnya",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.840452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kopi-Bubuk.md",
+      "title": "Misteri Besar di Kebun Kopi Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.840452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Korek-Api.md",
+      "title": "Misteri Korek Api di Puncak Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.841797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kue-lebaran.md",
+      "title": "Kue Lebaran Raksasa dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.841797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.843111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Lampu-Minyak.md",
+      "title": "Misteri Pohon Tertinggi dan Lampu Minyak di Desa Sungsang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.843532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Lem-Uhu.md",
+      "title": "Misteri Pohon Tertinggi dan Lem Uhu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.844533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Lilin.md",
+      "title": "Petualangan Lilin dan Pohon yang Tidak Mau Tumbuh Lagi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.845536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Lonceng.md",
+      "title": "Misteri Lonceng dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.845536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Madu-Murni.md",
+      "title": "Misteri Pohon Tertinggi dan Madu yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.846819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Mainan-Anak-anak.md",
+      "title": "Misteri Pohon Tertinggi dan Operasi Mainan Rahasia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.847367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Mangga.md",
+      "title": "Misteri Pohon Tertinggi dan Mangga yang Terlupakan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.847367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Meja.md",
+      "title": "Konferensi Meja di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.848358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Menu-sarapan.md",
+      "title": "Sarapan di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.848358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Mie-Instan.md",
+      "title": "Kompetisi Memasak di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.849331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Nanas-Kaleng.md",
+      "title": "Kompetisi Pohon Tertinggi dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.849331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Nyamuk.md",
+      "title": "Pertemuan Epik Pohon Tertinggi dan Nyamuk Paling Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.849331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Obeng.md",
+      "title": "Misteri Obeng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.850543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Oreo.md",
+      "title": "Misteri Botani dan Kebijakan Biskuit Oreo",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.851253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Pakan-Ternak.md",
+      "title": "Konferensi Pakan Ternak di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.851253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Paku.md",
+      "title": "Misteri Pohon Tertinggi dan Paku yang Tidak Pernah Kendur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.852161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Panci.md",
+      "title": "Petualangan di Balik Pohon Tertinggi dan Panci Tertinggal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.852686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Patung.md",
+      "title": "Misteri Pohon Tertinggi dan Patung yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.853186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Pelelangan.md",
+      "title": "Lelang Pohon Tertinggi dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.853186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Permen-Karet.md",
+      "title": "Misteri Pohon Tertinggi yang Menolak Permen Karet",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.853186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Piring.md",
+      "title": "Misteri Piring di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.854188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Pisang.md",
+      "title": "Misteri Pisang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.854188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Pohon-kelapa.md",
+      "title": "Kompetisi Botani Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.855550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Roti-Bakar.md",
+      "title": "Roti Bakar dan Pohon Tertinggi: Sebuah Kisah Suram (Namun Menggelikan)",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.856096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Roti-Tawar.md",
+      "title": "Misteri Pohon Tertinggi dan Roti Tawar yang Terlupakan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.856096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sabun.md",
+      "title": "Sabun, Pohon, dan Konspirasi yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.857077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Sandal-Jepit.md",
+      "title": "Keajaiban Sandal Jepit dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.857634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sapi.md",
+      "title": "Pohon Tertinggi dan Sapi yang Tersesat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.857634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sapu-Lidi.md",
+      "title": "Pohon Tertinggi dan Filosofi Sapu Lidi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.857634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Selai-Kacang.md",
+      "title": "Misteri Besar Pohon Tertinggi dan Sekotak Selai Kacang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.859119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Selang-Air.md",
+      "title": "Misteri Tinggi Pohon dan Selang yang Terlalu Panjang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.859119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Semangka.md",
+      "title": "Kompetisi Botani Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.860220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sendok-garpu.md",
+      "title": "Perjamuan Besar di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.861385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sepatu.md",
+      "title": "Misteri Sepatu yang Hilang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.861385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Setrika.md",
+      "title": "Kompetisi Pohon Tertinggi dan Setrika Paling Licin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.861385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Sikat-Gigi.md",
+      "title": "Misteri Pohon Tertinggi dan Sikat Gigi Legendaris",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.862674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sisir.md",
+      "title": "Operasi Sisir di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.862674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Sofa.md",
+      "title": "Persekutuan Rahasia Sofa dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.862674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Sosis.md",
+      "title": "Kompetisi Sosis dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.864144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Sprei.md",
+      "title": "Sprei Raksasa dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.864144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.865146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Tanaman-hias.md",
+      "title": "Kompetisi Tanaman Hias dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.865146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Tas-Sekolah.md",
+      "title": "Keajaiban Pohon Tertinggi dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.865146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Teh-Hijau.md",
+      "title": "Misteri Pohon Tertinggi dan Teh Hijau yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.866530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Telur-Asin.md",
+      "title": "Pohon Tertinggi dan Telur Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.866530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Tempe-Bacem.md",
+      "title": "Misteri Pohon Tertinggi dan Siasat Tempe Bacem",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.866530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Terompet.md",
+      "title": "Misteri Terompet dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.868010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.868010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Kegagalan Botani",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.869060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-Udang-Goreng.md",
+      "title": "Udang Goreng di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.869060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Wortel.md",
+      "title": "Kompetisi Cerdas Antar Hutan dan Kebun Sayur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.869060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-Yoghurt.md",
+      "title": "Misteri Yoghurt dan Pohon Tertinggi di Desa Kendali Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.870554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-action-figure.md",
+      "title": "Misi Rahasia di Bayang-Bayang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.870554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-akrobat.md",
+      "title": "Akrobat yang Melawan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.871680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-akuarium.md",
+      "title": "Konspirasi Akuarium di Bawah Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.871680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-album-foto.md",
+      "title": "Album Foto Misterius di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.872763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-alien-miskroskopis.md",
+      "title": "Sebuah Kesalahpahaman Botani Antarplanet",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.872763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-alternatif-dari-internet.md",
+      "title": "Kegilaan Digital di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.873787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-alun-alun.md",
+      "title": "Misteri Pohon Tertinggi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.873787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-alur-cerita.md",
+      "title": "Petualangan Botani Paling Panjang di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.874840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-anggota-DPR.md",
+      "title": "Misteri Pohon Tertinggi dan Rapat Panas di Gedung Parlemen",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.874840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-angin-ribut.md",
+      "title": "Balada Petir dan Pohon yang Tak Mau Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.875978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-angin.md",
+      "title": "Pohon Tertinggi dan Angin Diplomatis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.875978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-anjing-laut.md",
+      "title": "Kompetisi Panjat Pohon Tertinggi dan Seekor Anjing Laut yang Kebingungan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.875978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-arsip-digital.md",
+      "title": "Konspirasi Pohon Tertinggi dan Arsip Digital",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.877465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.877465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-asam-cuka.md",
+      "title": "Pohon Tertinggi dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.878468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Untuk Pohon dengan Ego Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.878468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-audisi-superhero.md",
+      "title": "Rahasia Superhero dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.878468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-awan-mendung.md",
+      "title": "Misteri Menara Daun dan Konspirasi Langit Gelap",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.879868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-ayam-goreng.md",
+      "title": "Kompetisi Ayam Goreng di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.879868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-badai-salju.md",
+      "title": "Strategi Bertahan Hidup di Tengah Pohon Raksasa dan Badai Salju",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.879868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bajak-laut.md",
+      "title": "Bajak Laut dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.881320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-baju-baru.md",
+      "title": "Kompetisi Pohon Tertinggi dan Baju Baru Raja Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.881320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-baju-bekas.md",
+      "title": "Investigasi Pakaian di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.882323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-baju-hazmat.md",
+      "title": "Misteri Pohon Cendawan dan Baju Hazmat di Desa Waringin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.882323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bakso.md",
+      "title": "Misteri Bakso dan Pohon Tertinggi di Kota Kecil",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.882323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-balsem-gosok.md",
+      "title": "Konspirasi Pohon Tertinggi dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.883704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-banjir.md",
+      "title": "Banjir dan Pohon yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.883704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Pohon Tertinggi dan Penemuannya yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.884783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-barang-retro.md",
+      "title": "Misteri Pohon Tertinggi dan Radio Klasik",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.884783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Pohon Tertinggi dan Topi Pancake Berbulu",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.885833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bayangan.md",
+      "title": "Misteri Pohon Tertinggi dan Bayangan yang Menolak Pindah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.885833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bedak-talkum.md",
+      "title": "Misteri Pohon Tertinggi dan Bedak Talkum yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.886851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bekal-makanan.md",
+      "title": "Bekal Makanan untuk Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.886851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bekal-piknik.md",
+      "title": "Petualangan Bekal Piknik di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.887965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-belalang.md",
+      "title": "Kompetisi Lompatan Belalang Internasional di Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.887965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-belanja-bulanan.md",
+      "title": "Pohon Tertinggi dan Kupon Diskon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.889026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-benda-luar-angkasa-supermassive.md",
+      "title": "Rahasia Besar di Antara Cabang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.889026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-berenang.md",
+      "title": "Kompetisi Nasional Pohon dan Kolam Renang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.890235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berita-dunia.md",
+      "title": "Pohon Tertinggi dan Konferensi Pers Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.890235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berjalan-mundur.md",
+      "title": "Pohon Besar dan Langkah Mundur Menuju Ketenaran",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.891375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berkedip.md",
+      "title": "Pohon Tertinggi yang Berkedip dan Misteri Gantungan Kunci Hilang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.891375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berkemah.md",
+      "title": "Pohon Tertinggi yang Memutuskan untuk Berkemah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.892420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berkeringat.md",
+      "title": "Pohon Tertinggi yang Menghadapi Krisis Keringat Global",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.892420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-berlari.md",
+      "title": "Kompetisi Lari Marathon Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.893572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bernyanyi.md",
+      "title": "Konser Agung di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.894111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bersih-bersih-mingguan.md",
+      "title": "Ritual Bersih-Bersih Pohon Tertinggi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.894695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bersin.md",
+      "title": "Pohon Tertinggi yang Bersin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.895210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-beruang.md",
+      "title": "Beruang yang Takut Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.895758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bicara-cepat.md",
+      "title": "Kompetisi Monolog di Puncak Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.896332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bintang-jatuh.md",
+      "title": "Kompetisi Pohon Tertinggi dan Misteri Bintang Jatuh",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.896332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-bintang-laut.md",
+      "title": "Ekspedisi Tersesat di Antara Daun dan Laut",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.897458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-biografi.md",
+      "title": "Si Pemanjat Takdir dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.897957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bioluminescence.md",
+      "title": "Pohon Tertinggi dan Cahaya Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.898469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-biskuit.md",
+      "title": "Kompetisi Biskuit di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.899025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bisnis-kripto-abal-abal.md",
+      "title": "Pengembaraan Investasi di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.899589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bola-plastik.md",
+      "title": "Misteri Kejuaraan Bola Plastik di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.900122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Tumbuh Setinggi Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.900122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-buah-ara.md",
+      "title": "Buah Ara dan Kompetisi Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.900122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-buah-labu.md",
+      "title": "Misteri Kompetisi Labu dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.901461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-buah-segar.md",
+      "title": "Misteri Kompetisi Buah Segar di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.902110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-budaya-amerika-americana.md",
+      "title": "Misteri Kekaisaran Pohon Tertinggi dan Festival Kue Panggang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.902678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-budaya-jepang.md",
+      "title": "Duel Teh Hijau di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.902678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-budaya-mesir-kuno.md",
+      "title": "Misteri Fosil Pohon Tertinggi dan Piramida yang Kebetulan Punya Lift",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.903605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pohon Tertinggi dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.904122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-budaya-viking.md",
+      "title": "Festival Pohon Tertinggi dan Sumpah Viking yang Terlupakan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.904122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengukur Pohon Tertinggi yang Tidak Mau Diukur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.904122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-bulan-purnama.md",
+      "title": "Pohon Tertinggi dan Pertemuan Rahasia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.905526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-burung-bangau.md",
+      "title": "Kompetisi Bangau dan Pohon yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.905526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-burung-merak.md",
+      "title": "Skandal Merak dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.906810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-burung-merpati-pos.md",
+      "title": "Strategi Burung Merpati dan Pohon yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.906810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Pohon Tertinggi dan Burung Terlambat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.907749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-burung-unta.md",
+      "title": "Strategi Burung Unta dan Pohon yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.907749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-cabai.md",
+      "title": "Misteri Cabai Super dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.907749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.909239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-cegukan.md",
+      "title": "Dilema Seorang Pemanjat Pohon dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.909239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Rahasia Pohon Pinus Tertinggi Dan Peta Rahasia Aragorn",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.909239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-cerita-pendek.md",
+      "title": "Misteri Ketinggian yang Menantang Logika",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.910675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-cerobong-asap.md",
+      "title": "Kompetisi Ketinggian yang Tidak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.910675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-daging-sapi-wagyu-termahal.md",
+      "title": "Kisah Pohon Tertinggi dan Wagyu yang (Nyaris) Tak Tertandingi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.911712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-danau.md",
+      "title": "Misteri Botani di Tengah Danau",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.911712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-daur-ulang.md",
+      "title": "Misteri Pohon Tertinggi yang Terlupakan oleh Daur Ulang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.912642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-desain-font.md",
+      "title": "Misteri Desain Font di Bawah Bayang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.912642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-desain-logo.md",
+      "title": "Pertemuan Rahasia di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.912642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-dinding-tembok.md",
+      "title": "Dilema Pohon Tertinggi dan Rahasia Tembok yang Tak Tertembus",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.913644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-donasisumbangan.md",
+      "title": "Pohon Tertinggi dan Kompetisi Donasi Teraneh Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.913644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-dosen-filsafat.md",
+      "title": "Seminar Filosofi di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.914959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-drama-berseri.md",
+      "title": "Misteri Pohon Tertinggi dan Drama Berseri Stasiun Televisi Lokal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.914959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-drama-sekolah.md",
+      "title": "Kompetisi Pohon Tertinggi dan Drama Kehidupan SMA",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.915922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-drum-alat-musik.md",
+      "title": "Kompetisi Drum di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.916431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-ekonomi-global.md",
+      "title": "Pohon Sekuoya dan Investasi yang Nyaris Membuat Dunia Bangkrut",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.916989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia yang Hilang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.916989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-es-krim.md",
+      "title": "Misteri Es Krim dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.917947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-es-teh.md",
+      "title": "Misteri Pohon Tertinggi dan Es Teh Super Dingin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.917947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-etalase-toko.md",
+      "title": "Pohon Tertinggi dan Strategi Dagang Toko Kecil",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.918965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-fairytaledongeng.md",
+      "title": "Petualangan Pohon Tertinggi di Dunia yang Kehilangan Cabangnya",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.918965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-fans-club.md",
+      "title": "Klub Penggemar Pohon Tertinggi dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.920004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-fenomena-pasang-surut.md",
+      "title": "Pohon yang Mengatur Jadwal Laut",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.920004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-film-berbiaya-murah.md",
+      "title": "Sutradara, Pohon, dan Anggaran yang Menangis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.921096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-film-kartun.md",
+      "title": "Petualangan Menjadi Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.921696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-firaun-mesir.md",
+      "title": "Misteri Pohon Tertinggi dan Firaun yang Kehilangan Sepatu Emas",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.922254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-fosil.md",
+      "title": "Misteri Fosil di Pangkal Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.922254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-funitur-jenis-baru.md",
+      "title": "Rahasia di Balik Kursi Pohon Everest",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.923256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-galaksi-bintang.md",
+      "title": "Klub Astronomi dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.923256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-game-komputer.md",
+      "title": "Kejuaraan Game Komputer di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.923256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gang-kecil.md",
+      "title": "Misteri Pohon Tertinggi di Gang Terkecil",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.924612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-garam-himalaya.md",
+      "title": "Kompetisi Masak di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.924612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gas-mulia.md",
+      "title": "Kompetisi Nasional Memanjat Pohon Tertinggi dengan Helium",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.925610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gaun-malam.md",
+      "title": "Gaun Malam dan Insiden di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.925986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gaya-hidup-alternatif.md",
+      "title": "Komunitas Pohon Tertinggi dan Seni Hidup Minimalis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.925986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gaya-potongan-rambut.md",
+      "title": "Kompetisi Potongan Rambut di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.926986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Takut pada Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.926986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.927988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-geografi.md",
+      "title": "Misteri Lembah Pohon yang Meninggi Sendiri",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.927988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gerakan-lambat.md",
+      "title": "Lomba Lari Tercepat di Dunia yang Dilaksanakan dengan Super Lambat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.927988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gerhana-bulan.md",
+      "title": "Misteri Pohon Tertinggi yang Selalu Memburu Gerhana",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.929355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gerimis.md",
+      "title": "Misteri Pohon yang Malu di Tengah Gerimis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.929729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gitar.md",
+      "title": "Konser Akustik di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.929729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Teknik Golf di Atas Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.930731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-gosip-selebriti.md",
+      "title": "Skandal di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.931153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-gunung-berapi.md",
+      "title": "Konspirasi Seismik dan Pertumbuhan Pohon yang Tak Terkendali",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.931153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-halilintar.md",
+      "title": "Pohon Tertinggi dan Teori Halilintar yang Tak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.932131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-halte-bus.md",
+      "title": "Halte Bus yang Tidak Pernah Dilewati Bus",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.932131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-hantu.md",
+      "title": "Misteri Pohon Tertinggi dan Hantu yang Tak Pandai Bersembunyi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.932131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-harapan.md",
+      "title": "Pohon Tertinggi dan Pelajaran tentang Harapan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.933490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-harmonika.md",
+      "title": "Konser di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.933490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-harta-karun.md",
+      "title": "Misteri Harta Karun di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.934492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-helm.md",
+      "title": "Helm dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.934901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-hewan-purba.md",
+      "title": "Misteri Fosil yang Tersangkut di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.934901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-hujan-es.md",
+      "title": "Pohon Tertinggi dan Kecelakaan Meteorologis yang Tidak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.935904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-hukum-fisika.md",
+      "title": "Ketika Pohon Tertinggi Menantang Gravitasi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.935904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Baru dan Pohon yang Terlalu Tinggi untuk Dibiarkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.936904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-hutan-lebat.md",
+      "title": "Misteri Pohon Tertinggi dan Penemuan Kacau di Hutan Lebat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.936904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-hutan-yang-lebat.md",
+      "title": "Operasi Penebangan yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.936904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ikan-asin.md",
+      "title": "Misteri Pohon Tertinggi dan Operasi Ikan Asin Rahasia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.938378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-ikan-hias.md",
+      "title": "Operasi Rahasia Koi dan Pohon yang Hampir Menyentuh Satelit",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.938378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ikan-hiu.md",
+      "title": "Misteri Pohon Tertinggi dan Hiu yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.938378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-ikan-mas.md",
+      "title": "Misteri Pohon Tertinggi dan Ikan Mas yang Gelisah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.939812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-isi-dompet.md",
+      "title": "Pohon Tertinggi dan Dompet yang Hilang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.939812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-isi-kulkas.md",
+      "title": "Misteri Kerajaan Pohon Tertinggi dan Kulkas Berisi Tiga Wortel",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.939812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-isyarat-tangan.md",
+      "title": "Kompetisi Internasional Isyarat Tangan di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.940812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-iuran-warga.md",
+      "title": "Pohon Tertinggi dan Pajak Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.940812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-jalan-buntu.md",
+      "title": "Misteri Pohon Tertinggi yang Menghalangi Jalan Buntu",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.942095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-jasa-pencucian.md",
+      "title": "Pencucian Daun dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.942654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-jejak-kaki.md",
+      "title": "Misteri Pohon Tertinggi dan Jejak Kaki yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.942654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-joged-dangdut.md",
+      "title": "Kompetisi Dangdut di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.942654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-junk-food.md",
+      "title": "Misteri Pohon Tertinggi dan Festival Junk Food",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.943815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kabut-tebal.md",
+      "title": "Misteri Kabut dan Pohon yang Tak Mau Diukur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.943815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kacamata-baca.md",
+      "title": "Kompetisi Kacamata Baca dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.944818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kacamata.md",
+      "title": "Misteri Kacamata dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.945367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kaligrafi.md",
+      "title": "Pohon Tertinggi dan Kompetisi Kaligrafi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.945367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kamus.md",
+      "title": "Kamus Besar Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.946295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kantin-sekolah.md",
+      "title": "Pohon Tertinggi dan Misteri Sup Kentang Kantin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.946295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.947298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Sang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.947298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Parkir di Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.947298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kapal-selam.md",
+      "title": "Kompetisi Kapal Selam di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.948719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-karakter-NPC.md",
+      "title": "Pohon yang Lebih Tinggi dari Ambisi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.949176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Puncak Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.949176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-keadaan-distopia.md",
+      "title": "Perburuan Lestari di Negeri Pohon Tunggal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.950180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-keadaan-utopia.md",
+      "title": "Utopia yang Nyasar di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.950180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kebahagiaan.md",
+      "title": "Misteri Kebahagiaan di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.950180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak dan Pohon yang Tumbuh Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.951183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kebingungan.md",
+      "title": "Konspirasi Rapat Tertinggi di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.951183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kebosanan.md",
+      "title": "Pohon Tertinggi dan Kebosanan yang Menular",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.952523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kebun-sayur.md",
+      "title": "Pohon Tertinggi dan Misteri Kebun Sayur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.952523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kecambah.md",
+      "title": "Konspirasi Pohon Tertinggi dan Kecambah Misterius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.952523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kedinginan.md",
+      "title": "Strategi Bertahan Hidup di Bawah Pohon Tertinggi Saat Kedinginan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.954025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kegalauan.md",
+      "title": "Ketika Pohon Tertinggi Menjadi Konsultan Kegalauan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.954025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kegiatan-merambah-pantai.md",
+      "title": "Ketika Pohon Tertinggi Mengalami Krisis Identitas",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.955075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kehabisan-persediaan.md",
+      "title": "Dilema Logistik di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.955075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kehausan.md",
+      "title": "Dilema di Antara Akar dan Daun",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.955075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kehidupan-santai.md",
+      "title": "Kehidupan Santai di Bawah Pohon Absurditas",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.956549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kekenyangan.md",
+      "title": "Pohon Tertinggi dan Meja Makan Sangat Panjang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.956549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kelaparan.md",
+      "title": "Kompetisi Memanjat Pohon Tertinggi Demi Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.956549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kelelawar.md",
+      "title": "Rapat Rahasia di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.957915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kelomanghermit-crab.md",
+      "title": "Perjuangan Kelomang Menaklukkan Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.957915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kendang-alat-musik.md",
+      "title": "Misteri Kendang dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.958919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kepanasan.md",
+      "title": "Misteri Pohon Tertinggi yang Panas Mendadak",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.958919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kepiting.md",
+      "title": "Misteri Kepiting dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.958919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.960415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-keripik.md",
+      "title": "Misteri Keripik yang Menyelamatkan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.960415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kerupuk.md",
+      "title": "Kompetisi Kerupuk di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.961541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kesepian.md",
+      "title": "Kesepian Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.961541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kisah-petualangan.md",
+      "title": "Perjalanan Mencari Pohon yang Tak Pernah Berhenti Tumbuh",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.961541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kliping-berita.md",
+      "title": "Skandal Pohon Tertinggi dan Kliping Berita yang Mengguncang Desa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.963029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-koboi.md",
+      "title": "Koboi yang Takut Ketinggian dan Pohon Terbesar di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.963029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-koleksi-perangko.md",
+      "title": "Misteri Pohon Tertinggi dan Perangko Langka",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.964226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kombinasi-warna.md",
+      "title": "Kompetisi Warna dan Pohon Terbesar di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.964795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-komputer-kuantum.md",
+      "title": "Misteri Pohon Sequoia dan Komputasi Kuantum yang Tidak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.964795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kopi-instan.md",
+      "title": "Kopi Instan dan Filosofi Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.965739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kosmetik.md",
+      "title": "Kosmetik Revolusioner dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.965739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah dan Pohon yang Menghancurkan Langit",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.965739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kriteria-barang-mewah.md",
+      "title": "Pohon Termahal di Dunia dan Perburuan Gelar Barang Mewah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.967033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kuda-terbang.md",
+      "title": "Misteri Pohon Tertinggi dan Kuda Terbang di Desa Tanpa Tanda",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.967033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Pohon Terlarang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.968213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kunang-kunang.md",
+      "title": "Misteri Pohon Tertinggi dan Rapat Darurat Kunang-Kunang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.968721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-kura-kura.md",
+      "title": "Konspirasi Pohon Tertinggi dan Kura-Kura Lamban",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.968721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-kursi-yg-nyaman.md",
+      "title": "Perjalanan Kursi Impian ke Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.969801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lagu-pengantar-tidur.md",
+      "title": "Pohon Tertinggi yang Mengidap Insomnia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.969801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lampu-hemat-energi.md",
+      "title": "Strategi Brilian Menyelamatkan Lampu Hemat Energi di Tengah Hutan yang Tidak Hemat Energi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.969801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-lapangan-kosong.md",
+      "title": "Kompetisi Internasional Memindahkan Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.971035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-lauk-pauk.md",
+      "title": "Restoran di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.971035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-laut-dalam.md",
+      "title": "Petualangan Pohon Tertinggi yang Terobsesi dengan Laut Dalam",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.972224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lelucon.md",
+      "title": "Kompetisi Lelucon Antar Pohon dalam Bayangan Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.972224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-lemari-besi.md",
+      "title": "Misteri Pohon Tertinggi dan Lemari Besi yang Luar Biasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.973857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-libur-panjang.md",
+      "title": "Libur Panjang Dan Dosa Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.973857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Pohon yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.973857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-lukisan-abstrak.md",
+      "title": "Misteri Pohon Tertinggi dan Lukisan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.975458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-lukisan-gua.md",
+      "title": "Misteri Pohon Tertinggi dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.976052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba yang Tersesat di Tengah Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.976052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-lupa.md",
+      "title": "Pohon yang Lupa Tingginya Sendiri",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.976052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-makan.md",
+      "title": "Restoran di Atas Pohon yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.977386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-makanan-fermentasi.md",
+      "title": "Misteri Pohon Raksasa dan Keju Tua yang Berbahaya",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.977923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-mandi.md",
+      "title": "Misteri Mandi di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.977923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-manusia-masa-depan.md",
+      "title": "Konferensi Rahasia di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.978925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-manusia-purba.md",
+      "title": "Misteri Fosil di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.978925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-marketing.md",
+      "title": "Strategi Marketing di Bawah Bayang-Bayang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.978925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-martabak.md",
+      "title": "Martabak di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.980287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-mata-uang-kuno.md",
+      "title": "Misteri Gedung Bank dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.980287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-matahari-terbenam.md",
+      "title": "Fenomena Pohon Tertinggi dan Kompetisi Matahari Terbenam",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.981120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-matahari-terbit.md",
+      "title": "Kompetisi Matahari Terbit dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.981120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-matematika.md",
+      "title": "Misteri Pohon Tertinggi dan Teorema Pythagoras yang Hilang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.981120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-memasak.md",
+      "title": "Restoran Tertinggi di Dunia dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.982527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-membaca-terbalik.md",
+      "title": "Rahasia Klub Pembaca Terbalik di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.982527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-membaca.md",
+      "title": "Misteri Buku yang Hilang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.982527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-mengantuk.md",
+      "title": "Misteri Pohon Ngantuk di Tengah Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.983864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-mengetik.md",
+      "title": "Sekretaris di Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.983864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-menguap-ngantuk.md",
+      "title": "Misteri Pohon Tertinggi yang Menguap",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.985174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-mental-baja.md",
+      "title": "Perdebatan Pohon Tertinggi dan Kompetisi Mental Baja",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.985174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-mikroskop.md",
+      "title": "Mikroskop dan Pohon yang Suka Jadi Pusat Perhatian",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.986217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-mimpi-buruk.md",
+      "title": "Petualangan Pohon Tertinggi dan Mimpi Buruk yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.986217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-mimpi.md",
+      "title": "Pohon Tertinggi dan Mimpi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.987515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Miniatur Plastik di Bayangan Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.987515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-minuman-non-alkohol.md",
+      "title": "Misteri Kompetisi Sirup Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.987515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-minuman-soda.md",
+      "title": "Misteri Pohon Tertinggi dan Kejuaraan Soda Nasional",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.988987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-minyak-angin.md",
+      "title": "Konspirasi Pohon Tinggi dan Minyak Angin",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.988987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-monitor-CRT-hitam-putih.md",
+      "title": "Pohon Tertinggi dan Monitor CRT yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.990113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-msg-monosodium-glutamat.md",
+      "title": "Penemuan Epik di Hutan Bumbu Rahasia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.990653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-mumi-mesir.md",
+      "title": "Misteri Pohon Tinggi yang Menyimpan Rahasia Firaun",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.990653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-musik-instrumental.md",
+      "title": "Konser Agung di Atas Ranting",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.991655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-musim-gugur.md",
+      "title": "Kejadian Aneh di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.992024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-nada-musik.md",
+      "title": "Konser Terbesar di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.992024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-nafsu-makan.md",
+      "title": "Misteri Kuliner Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.992024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-nasi.md",
+      "title": "Perburuan Nasi di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.993026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-naskah-kuno.md",
+      "title": "Rahasia Pohon Tertinggi dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.993026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-nelayan.md",
+      "title": "Misteri Pohon Tertinggi dan Nelayan yang Terjebak",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.994381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-nostalgia.md",
+      "title": "Nostalgia di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.994381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-novel-klasik.md",
+      "title": "Petualangan Paling Membosankan di Dunia yang Ternyata Tidak",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.995338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Pohon yang Menolak Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.995944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-obat-nyamuk.md",
+      "title": "Strategi Besar Melawan Nyamuk di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.996426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-olahraga-tinju.md",
+      "title": "Duel Tinju di Puncak Pohon Termegah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.997140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-otak-yang-cerdas.md",
+      "title": "Misteri Kebijakan Internasional Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.997140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Landak dan Kura-kura di Bawah Bayang-Bayang Pohon Super",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.997140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-papan-reklame.md",
+      "title": "Kompetisi Pohon dan Papan Reklame",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.998385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-paracetamol.md",
+      "title": "Suatu Hari di Klinik Hutan Tropis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.998385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Pohon Tertinggi yang Mengejar Diskon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.999508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pedang-plastik.md",
+      "title": "Kompetisi Konyol di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.000065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pejalan-kaki.md",
+      "title": "Strategi Besar Menangani Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.000065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pelangi-sore.md",
+      "title": "Ketika Pohon Tertinggi Memprotes Pelangi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.001092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pembaca-berita.md",
+      "title": "Petualangan Pembaca Berita dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.001092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-penemuan-bersejarah.md",
+      "title": "Misteri Pohon Terbesar dan Fosil Sendok Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.001092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pengetahuan-trivia.md",
+      "title": "Misteri Pohon Tertinggi dan Trivianya yang Mengguncang Lomba Cerdas Cermat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.002786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-penggemukan-ternak.md",
+      "title": "Operasi Rahasia Pohon Tertinggi dan Sapi-Sapi Super",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.002786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-penghuni-apartemen.md",
+      "title": "Pohon Tertinggi di Tengah Dapur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.003788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-penghuni-gua.md",
+      "title": "Konspirasi Pohon dan Survei Penghuni Gua",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.004194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-penjual-kaki-lima.md",
+      "title": "Misteri Pohon Tertinggi dan Penjual Kaki Lima",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.004194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-penyakit-karangan.md",
+      "title": "Penyakit yang Tinggi Seperti Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.005179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-penyu.md",
+      "title": "Misteri Pohon Tertinggi dan Penyu Filosofis",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.005179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-perang-makanan.md",
+      "title": "Kompetisi Memanjat Pohon dan Revolusi Kue Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.005179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.006393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-perbaikan-jalan.md",
+      "title": "Jalan Baru dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.006393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Pohon Tertinggi yang Mengancam",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.007588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Buntu dan Pohon Absurditas",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.008097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-perikanan.md",
+      "title": "Perikanan di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.008097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-perisa-makanan-buatan.md",
+      "title": "Misteri Pohon Tertinggi dan Insiden Perisa Makanan Buatan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.009033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-perjalaman-antariksa.md",
+      "title": "Misteri Pohon Setinggi Orbit",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.009033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-perjalanan-darat.md",
+      "title": "Misteri Jalan Raya ke Pohon yang Tidak Pernah Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.009970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-perjalanan-laut.md",
+      "title": "Petualangan Botani Kapal MS Ketapang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.009970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-perjalanan-udara.md",
+      "title": "Petualangan Udara dan Pohon yang Punya Ambisi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.011154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-permainan-kartu.md",
+      "title": "Kompetisi Poker di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.011154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-permainan-sulap.md",
+      "title": "Misteri Sulap dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.011154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-permainan-ular-tangga.md",
+      "title": "Perjalanan Absurd Menuju Puncak di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.012625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-permen-coklat.md",
+      "title": "Misteri Pohon Tertinggi dan Kerajaan Permen Coklat",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.013143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-permen-rasa-baru.md",
+      "title": "Rasa Baru di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.013143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-persaingan-antar-kementrian.md",
+      "title": "Ambisi Konyol Kementerian dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.014146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Pohon Tertinggi dan Ayam Berwajah Harimau",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.014146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Persekutuan Rahasia Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.014146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pesawat-antik.md",
+      "title": "Konspirasi Kacau di Balik Pohon Tertinggi dan Pesawat Antik",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.015477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.016042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-peta-dunia.md",
+      "title": "Misteri Pohon Tertinggi dan Kontroversi Peta Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.016042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-petir-menyambar.md",
+      "title": "Misteri Pohon Tertinggi dan Klub Pecinta Petir",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.016042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-piano.md",
+      "title": "Kompetisi Piano di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.017481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pikiran.md",
+      "title": "Misteri Akbar Pohon Tertinggi dan Pikiran yang Keras Kepala",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.017481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pintu-gerbang.md",
+      "title": "Perdebatan Pohon dan Pintu Gerbang di Desa Ketinggian",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.018423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-piring-terbang.md",
+      "title": "Konspirasi Botani di Balik Pohon Tertinggi dan Piring Terbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.018423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pisau.md",
+      "title": "Pisau yang Tidak Bisa Dipakai Memotong Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.018423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-pistol-air.md",
+      "title": "Kompetisi Memanjat Pohon dan Misteri Pistol Air",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.019823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pizza.md",
+      "title": "Misteri Pohon Tertinggi dan Pizza Tergelap",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.019823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-plester-luka.md",
+      "title": "Misteri Pohon Tertinggi dan Plester Luka Ajaib",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.020826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-politik-nasional.md",
+      "title": "Konspirasi Akbar di Balik Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.020826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pomade.md",
+      "title": "Kompetisi Pohon Tertinggi Berpomade",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.022028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-poster-pengumuman.md",
+      "title": "Di Bawah Bayang Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.022422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-printer-makanan-3D.md",
+      "title": "Jamuan Akbar di Tengah Rimba",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.022934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-procrastination.md",
+      "title": "Pohon Tertinggi dan Seminar Penundaan Tingkat Lanjut",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.022934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-protein-shake.md",
+      "title": "Konferensi Protein Shake di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.024085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-pupuk-kandang.md",
+      "title": "Misteri Pohon Tertinggi dan Pupuk Kandang Termahal di Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.024085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-putri-duyung.md",
+      "title": "Misteri Pohon Tertinggi dan Putri Duyung yang Mengganggu Ekosistem",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.025030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-rakit.md",
+      "title": "Misteri Kompetisi Rakit Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.025030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas di Bawah Bayangan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.025030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.026464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ramuan-minuman.md",
+      "title": "Pohon Tertinggi dan Minuman yang Tak Pernah Tumpah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.027015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ransum-makanan.md",
+      "title": "Petualangan Mencari Ransum di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.027542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rasa-malas.md",
+      "title": "Petualangan Agung Si Pohon Tertinggi dan Pemalas Abadi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.027542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-rasa-penasaran.md",
+      "title": "Misteri Daun yang Tidak Mau Gugur",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.028545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-rasi-bintang.md",
+      "title": "Konferensi Ilmiah di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.028913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rawa-yang-seram.md",
+      "title": "Konspirasi Pohon Tertinggi di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.028913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-rejeki-nomplok.md",
+      "title": "Misteri Pohon Tertinggi dan Nasib Rejeki Nomplok",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.029915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-reklamasi-pantai.md",
+      "title": "Operasi Tertinggi di Tengah Pasir",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.029915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rempah-rempah.md",
+      "title": "Misteri Aroma dari Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.029915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rental-kendaraan-aneh.md",
+      "title": "Petualangan Tak Terduga di Rental Kendaraan di Dekat Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.031245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Perburuan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.031245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-restoran.md",
+      "title": "Restoran yang Terletak di Puncak Kekonyolan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.032349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ribuan-akun-gmail.md",
+      "title": "Misteri Akun Gmail dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.032349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-robot.md",
+      "title": "Kompetisi Robot Pemanjat Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.033352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rumah-kosong.md",
+      "title": "Misteri Pohon Tertinggi dan Rumah Kosong yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.034008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-rusa.md",
+      "title": "Misteri Pohon Tertinggi dan Rusa yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.034008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sambal-pedas.md",
+      "title": "Kompetisi Kuliner di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.034008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel di Kaki Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.035249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sarung-tangan.md",
+      "title": "Misteri Pohon Tertinggi dan Sarung Tangan Warisan Keluarga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.035249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-science-fiction.md",
+      "title": "Konferensi Sains di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.036532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sejarah.md",
+      "title": "Konspirasi Pohon Tertinggi dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.036532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Konspirasi Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.037706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-selfie.md",
+      "title": "Malapetaka di Antara Daun-daun",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.037706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-semak-belukar.md",
+      "title": "Konferensi Perdamaian Antarflora yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.038969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-semboyan-perusahaan.md",
+      "title": "Strategi Perusahaan dan Pohon Tertinggi: Kisah Lelucon Sebuah Slogan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.038969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-senapan-mainan.md",
+      "title": "Insiden Pohon Tertinggi dan Senapan Mainan yang Salah Sasaran",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.039970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-seniman-jalanan.md",
+      "title": "Seni di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.039970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Komite Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.040971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.041575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel yang Tak Kunjung Sampai ke Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.041575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-serangan-hama.md",
+      "title": "Persekutuan Pohon Tertinggi dan Hama Revolusioner",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.042530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-serangga.md",
+      "title": "Konferensi Darurat di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.042530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-siaran-radio.md",
+      "title": "Ketika Pohon Tertinggi Menjadi Penyiar Radio",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.043465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sinar-laser.md",
+      "title": "Kompetisi Pohon Laser dan Rencana Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.043465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-singkongubi.md",
+      "title": "Kompetisi Tinggi di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.044467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sinyal-asap.md",
+      "title": "Strategi Asap di Hutan dengan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.044467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sirkus.md",
+      "title": "Sirkus di Atas Puncak Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.044467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sistem-operasi-DOS.md",
+      "title": "Petualangan Komputer Kuno dan Pohon yang Menolak Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.045849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sketsa-wajah.md",
+      "title": "Misteri Pohon Tertinggi dan Sketsa Wajah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.045849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-skripsi-mahasiswa.md",
+      "title": "Pohon Tertinggi dan Masalah Skripsi yang Tak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.047171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-soto-jenis-baru.md",
+      "title": "Konspirasi Soto Pohon Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.047780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sound-effects.md",
+      "title": "Misteri Pohon Tertinggi dan Kompetisi Efek Suara",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.047780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-spidol-warna.md",
+      "title": "Seni Tinggi dan Pohon-Pohon yang Tidak Rela",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.048747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pohon Tertinggi dan Rencana Studi Tur yang Berantakan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.048747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-suara-atau-jejak-hewan.md",
+      "title": "Misteri Simfoni Hutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.048747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-suara-bising.md",
+      "title": "Kompetisi Pohon Tertinggi Paling Berisik Sedunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.050426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-suara-jangkrik.md",
+      "title": "Malam di Bawah Pohon yang Salah Mengerti",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.050426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sumber-energi.md",
+      "title": "Energi Hijau dan Pohon yang Tidak Mau Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.051428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sumpit.md",
+      "title": "Misteri Sumpit dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.051904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-sungai.md",
+      "title": "Pohon Tertinggi yang Takut Ketinggian",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.051904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-sunyi-senyap.md",
+      "title": "Misteri Pohon Tertinggi dan Kebisingan yang Tidak Ada",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.052872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-supermarket.md",
+      "title": "Pohon Tertinggi di Dunia dan Supermarket yang Penuh Kejutan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.052872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-supernova-bintang.md",
+      "title": "Pohon Tertinggi yang Terganggu oleh Supernova",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.054097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-surat-dalam-botol.md",
+      "title": "Pohon Tertinggi dan Pesan dalam Botol yang Menimbulkan Kekacauan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.054097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-surplus-panen.md",
+      "title": "Panen Berlimpah dan Pohon yang Jengah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.054097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-suvenir-wisata.md",
+      "title": "Pohon yang Membuat Semua Orang Kesal",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.055506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-taman-bunga-liar.md",
+      "title": "Konspirasi Botani dan Pohon yang Tak Mau Tumbang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.056046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tambak-ikan.md",
+      "title": "Misteri Pohon Tertinggi dan Tambak Ikan yang Mencurigakan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.056046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tanaman-karnivora.md",
+      "title": "Ekspedisi Akbar: Pohon Tertinggi dan Lahan Tanaman Karnivora",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.056976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka dan Pohon Tertinggi yang Malu-Malu",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.056976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Botani di Tengah Kompetisi Pohon Tertinggi Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.057991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tanda-baca-tambahan.md",
+      "title": "Masalah Tanda Baca dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.057991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tanda-tangan.md",
+      "title": "Misteri Surat Perjanjian di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.057991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tarian-hujan.md",
+      "title": "Pohon Tertinggi dan Kompetisi Tarian Hujan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.059437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Ambisi Tanpa Akhir",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.059437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tata-bahasa.md",
+      "title": "Pohon Tertinggi dan Huru-Hara Tata Bahasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.059437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-teka-teki.md",
+      "title": "Misteri Pohon Tertinggi dan Teka-Teki yang Tidak Terduga",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.060792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-telegram.md",
+      "title": "Telegram di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.060792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-telepati.md",
+      "title": "Misteri Telepati di Ladang Pohon Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.060792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-telur-mata-sapi.md",
+      "title": "Misteri Pohon Tertinggi dan Telur Mata Sapi Megah",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.062175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tenaga-nuklir.md",
+      "title": "Misteri Pohon yang Tumbuh dari Reaktor Nuklir",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.062175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-teropong.md",
+      "title": "Misteri Teropong dan Pohon yang Memendam Rahasia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.063184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tersandung.md",
+      "title": "Pohon Tertinggi yang Terancam Gelar",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.064228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-tidur.md",
+      "title": "Kompetisi Tidur di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.065448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-toko-buku-loak.md",
+      "title": "Misteri Pohon Tertinggi dan Buku yang Tak Terjual",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.066483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tokoh-figuran.md",
+      "title": "Pohon Tertinggi dan Kompetisi Figuran Terbaik",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.066483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pohon Setinggi Ambisi dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.067491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-traktiran.md",
+      "title": "Hari Pohon dan Traktiran Misterius",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.067491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-traktor.md",
+      "title": "Traktor yang Tak Pernah Paham Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.068495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-trenggiling.md",
+      "title": "Strategi Trenggiling di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.068495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-tulisan-sandi.md",
+      "title": "Misteri Pohon Tertinggi dan Kode yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.069498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-turis-dari-planet-lain.md",
+      "title": "Turis Alien dan Pohon Tertinggi yang Menyusahkan",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.069498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-udara-pegunungan.md",
+      "title": "Petualangan Sepele di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.070996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-ukiran-tangan.md",
+      "title": "Misteri Ukiran di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.071595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-vampir.md",
+      "title": "Vampir yang Memanjat Pohon",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.071595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-vitamin-C.md",
+      "title": "Perang Vitamin di Bawah Naungan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.072598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-waktu.md",
+      "title": "Pohon Tertinggi dan Misteri Jam Tangan yang Tidak Pernah Berdetak",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.072598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Pohon Tertinggi Desa Kalangkabut",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.072598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Pohon Tertinggi di Desa Bulan Kelabu",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.073955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-wisata-alam.md",
+      "title": "Sekoci di Atas Ranting",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.073955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-wisata-kota.md",
+      "title": "Sebuah Tur Kota dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.074958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pohon-tertinggi-zebra.md",
+      "title": "Safari di Antara Akar Raksasa",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.075417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon-tertinggi-zombie.md",
+      "title": "Misteri Pohon Tertinggi dan Pasukan Zombie Malang",
+      "path": "chatgpt/benda/Pohon Tertinggi/pohon-tertinggi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.075417+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1742,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1742,
+  "lastUpdated": "2025-05-09T03:23:29.184612+00:00"
+}

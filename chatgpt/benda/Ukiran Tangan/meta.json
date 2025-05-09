@@ -1,0 +1,3512 @@
+{
+  "name": "Ukiran Tangan",
+  "path": "chatgpt/benda/Ukiran Tangan",
+  "files": [
+    {
+      "name": "ukiran-tangan-Ayam.md",
+      "title": "Ukiran Ayam dan Dilema Seni Kuliner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.511152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Balon-Udara.md",
+      "title": "Ukiran Tangan di Balon Udara yang Tidak Pernah Menemukan Angin yang Tepat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.511152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.513386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Bantal-Guling.md",
+      "title": "Persekutuan Rahasia Tukang Ukir dan Bantal Guling",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.514009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Batu-Bata.md",
+      "title": "Misteri Batu Bata Ukiran dan Sang Tangan Ajaib",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.514009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Bawang-Putih.md",
+      "title": "Seni Ukiran Tangan dan Bawang Putih: Kisah Kompetisi Paling Absurd di Desa Gading Putih",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.514009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Bebek.md",
+      "title": "Misteri Bebek dan Ukiran Tangan yang Tidak Sengaja Membentuk Revolusi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.515364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Beras.md",
+      "title": "Ukiran Tangan dan Konspirasi Beras",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.515364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Ukiran Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.516411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Buku-Catatan.md",
+      "title": "Misteri Ukiran Tangan dan Buku Catatan Berbahaya",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.516411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Bunga-Mawar.md",
+      "title": "Misteri Ukiran Mawar di Festival Seni Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.516411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Cendol.md",
+      "title": "Kompetisi Ukiran Kayu dan Cendol: Sebuah Tragedi yang Menggelikan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.517733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Cermin.md",
+      "title": "Misteri Cermin dan Ukiran Tangan di Bengkel Pak Rendi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.517733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Cokelat-Batangan.md",
+      "title": "Tangan, Pisau, dan Dilema Manis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.517733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Daftar-belanja.md",
+      "title": "Misteri Ukiran Tangan dan Daftar Belanja yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.518735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Dasi-Kupu-kupu.md",
+      "title": "Kompetisi Ukiran Tangan dan Dasi Kupu-Kupu yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.518735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Donat.md",
+      "title": "Rahasia Donat Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.519922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Drama-Radio.md",
+      "title": "Goresan Misteri di Frekuensi FM",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.519922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Ember-air.md",
+      "title": "Misteri Ukiran Ember Air dan Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.521206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Gamelan.md",
+      "title": "Festival Ukiran Gamelan: Drama Kesalahpahaman yang Menggelitik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.521995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Gelas.md",
+      "title": "Ukiran Gelas Misterius dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.521995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Gudang.md",
+      "title": "Misteri Gudang dan Ukiran Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.521995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Halaman-rumah.md",
+      "title": "Misteri Ukiran di Halaman Rumah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.522998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Ikan-tuna.md",
+      "title": "Kompetisi Ukiran Tangan Tuna Terbesar di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.523716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Jalan-Setapak.md",
+      "title": "Ukiran Tangan Misterius di Jalan Setapak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.523716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Ukiran Tangan: Misteri Toko Antik Pak Garuda",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.523716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Jendela.md",
+      "title": "Misteri Ukiran di Jendela Kamar 4B",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.523716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Jeruk.md",
+      "title": "Kompetisi Ukiran Jeruk Teraneh di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.525461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kacang.md",
+      "title": "Pameran Ukir Kacang Tangan Terbaik Sejagat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.525461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kalkulator.md",
+      "title": "Misteri Ukiran Tangan di Kalkulator Sang Seniman",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.526481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Kambing.md",
+      "title": "Ukiran Tangan dan Kambing dalam Misi Seni yang Mustahil",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.526481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kasur.md",
+      "title": "Kasur Ukiran Tangan dan Misteri Tukang Kayu Malas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.527242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Kebun-binatang.md",
+      "title": "Misteri Ukiran Gajah dan Rahasia Kebun Zoologis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.528292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Keju.md",
+      "title": "Keju, Ukiran Tangan, dan Rencana Menguasai Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.528292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Ukiran Tangan yang Menipu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.529464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Kentang-Goreng.md",
+      "title": "Kompetisi Ukiran Tangan dan Kentang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.529464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Kerajinan-tangan.md",
+      "title": "Ukiran Misterius dari Klub Kerajinan Tangan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.529464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Keranjang.md",
+      "title": "Misteri Ukiran Tangan dan Keranjang Paling Tidak Relevan di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.530828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kereta-Api.md",
+      "title": "Ukiran Misterius di Rel Kereta Api",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.530828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kertas.md",
+      "title": "Kompetisi Ukiran Tangan dan Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.531783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.531783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kopi-Bubuk.md",
+      "title": "Pengukir Kopi Bubuk dan Misteri Aroma Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.531783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Korek-Api.md",
+      "title": "Misteri Korek Api dan Ukiran Tangan di Toko Perabot Antik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.532786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kue-lebaran.md",
+      "title": "Rahasia Ukiran Tangan dan Kue Lebaran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.533499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Ukiran Tangan di Desa Lugu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.533499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Lampu-Minyak.md",
+      "title": "Ukiran Tangan dan Lampu Minyak Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.533499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Lem-Uhu.md",
+      "title": "Pengrajin Ukiran dan Sekte Lem Uhu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.534832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Lilin.md",
+      "title": "Rahasia Lilin dan Ukiran Tangan di Balik Konspirasi Desa Kelam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.534832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Lonceng.md",
+      "title": "Misteri Ukiran Tangan dan Lonceng yang Tak Pernah Berbunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.534832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Madu-Murni.md",
+      "title": "Misteri Ukiran Tangan dan Madu yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.536227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Mainan-Anak-anak.md",
+      "title": "Bengkel Ukiran Misterius dan Kerajaan Mainan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.536227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Mangga.md",
+      "title": "Seni Mangga dan Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.537530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Meja.md",
+      "title": "Ukiran Tangan dan Meja dalam Konspirasi Seni Palsu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.537530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Menu-sarapan.md",
+      "title": "Misteri Ukiran Sempurna di Roti Panggang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.537530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Mie-Instan.md",
+      "title": "Teka-teki Mie Instan di Bengkel Ukir Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.538532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Seni Ukir Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.538532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Nyamuk.md",
+      "title": "Misteri Ukiran Tangan dan Nyamuk yang Tertindas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.539743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Obeng.md",
+      "title": "Ukiran Tangan Misterius dan Obeng yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.539743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Oreo.md",
+      "title": "Ukiran Tangan Rahasia dan Konspirasi Oreo Terlupakan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.540639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Pakan-Ternak.md",
+      "title": "Seni Ukir Misterius di Ladang Pakan Ternak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.541292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Paku.md",
+      "title": "Paku, Ukiran Tangan, dan Warisan yang (Tidak) Mengguncang Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.541292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Panci.md",
+      "title": "Lomba Ukir dan Panci Paling Berpengaruh di Desa Cemplung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.542295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Patung.md",
+      "title": "Sang Maestro Ukiran dan Kompetisi Patung yang Absurd",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.542690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Pelelangan.md",
+      "title": "Pelelangan Ukiran Tangan Misterius dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.542690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Permen-Karet.md",
+      "title": "Kejayaan Tukang Ukir dan Permen Karet Terakhir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.543746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Piring.md",
+      "title": "Kejutan Piring Ukiran Tangan di Kompetisi Kuliner Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.543746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Pisang.md",
+      "title": "Pisang Ukir dan Seni Revolusioner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.543746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Pohon-kelapa.md",
+      "title": "Misteri Ukiran Tangan dan Pohon Kelapa yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.545133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Roti-Bakar.md",
+      "title": "Kompetisi Nasional Ukiran Roti Bakar",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.545133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Roti-Tawar.md",
+      "title": "Revolusi Estetika Roti Tawar di Dunia Seni",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.546135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Sabun.md",
+      "title": "Kejahatan Sabun dan Ukiran yang Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.546135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Sandal-Jepit.md",
+      "title": "Misteri Ukiran Tangan di Sandal Jepit Pengubah Nasib",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.546903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sapi.md",
+      "title": "Misteri Ukiran Sapi di Desa Kecil",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.546903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Sapu-Lidi.md",
+      "title": "Misteri Kompetisi Ukiran Tangan dan Sapu Lidi Termegah Sedunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.546903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Selai-Kacang.md",
+      "title": "Ukiran Tangan dan Kontroversi Selai Kacang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.547905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Selang-Air.md",
+      "title": "Misteri Ukiran Tangan dan Selang Air di Festival Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.547905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Semangka.md",
+      "title": "Kompetisi Ukiran Semangka Internasional dan Misteri Tangan Yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.549123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu dan Ukiran Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.549123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sepatu.md",
+      "title": "Misteri Sepatu dan Ukiran Tangan di Balik Toko Sepatu Pak Tarman",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.549123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Setrika.md",
+      "title": "Pengukir Besi dan Misteri Setrika Bermotif",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.550590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sikat-Gigi.md",
+      "title": "Misteri di Bengkel Ukiran dan Sikat Gigi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.550590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sisir.md",
+      "title": "Misteri Sisir Berukir Tangan di Toko Barang Antik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.550590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sofa.md",
+      "title": "Kompetisi Ukiran Sofa Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.551590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Sosis.md",
+      "title": "Ukiran Tangan Sosis dan Misteri Seni Kuliner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.551590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Sprei.md",
+      "title": "Misteri Ukiran Di Atas Sprei",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.552843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Ukiran Tangan Paling Berpengaruh di Kecamatan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.553343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Tanaman-hias.md",
+      "title": "Teka-Teki Pot Hias dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.553343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Ukiran Tangan yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.554345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Teh-Hijau.md",
+      "title": "Perjalanan Absurd Seorang Pengukir dan Teh Hijau Legendaris",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.554345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Telur-Asin.md",
+      "title": "Kompetisi Ukiran Tangan dan Kejadian Telur Asin",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.555449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Tempe-Bacem.md",
+      "title": "Tempe Bacem yang Membuat Sejarah Seni Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.555449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Terompet.md",
+      "title": "Misteri Ukiran Tangan dan Terompet Para Juara",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.556343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-Topi-Jerami.md",
+      "title": "Misteri Kompetisi Ukir Tercepat di Ladang Jagung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.556343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Uang-receh.md",
+      "title": "Tukang Ukir Tangan dan Uang Receh Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.556343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Udang-Goreng.md",
+      "title": "Misteri Ukiran Tangan dan Udang Goreng Terbaik di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.557345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Wortel.md",
+      "title": "Kompetisi Ukiran Wortel yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.558123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-Yoghurt.md",
+      "title": "Misteri Kompetisi Ukiran Yoghurt di Desa Goyangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.558123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-action-figure.md",
+      "title": "Rahasia Pahat Miniatur dan Perebutan Kekuasaan di Dunia Action Figure",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.558123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-akrobat.md",
+      "title": "Festival Ukiran Akrobatik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.559453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-akuarium.md",
+      "title": "Akuarium dan Ukiran Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.559851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-album-foto.md",
+      "title": "Misteri Ukiran Tangan di Album Warisan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.560384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-alien-miskroskopis.md",
+      "title": "Misteri Ukiran Tangan dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.560384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-alternatif-dari-internet.md",
+      "title": "Peradaban Ukiran dan Koneksi Tanpa Kabel",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.560384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-alun-alun.md",
+      "title": "Misteri Ukiran Tangan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.561709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-alur-cerita.md",
+      "title": "Misteri Ukiran Tangan di Balik Pameran Seni",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.561709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-anggota-DPR.md",
+      "title": "Ketika Ukiran Tangan Memutuskan Nasib Parlemen",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.562711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-angin-ribut.md",
+      "title": "Ukiran Tangan dan Angin Ribut di Desa Penuh Kebetulan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.562711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-angin.md",
+      "title": "Seniman Ukiran Tangan dan Angin yang Tak Mau Berkompromi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.562711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-anjing-laut.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Anjing Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.563937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-arsip-digital.md",
+      "title": "Misteri Ukiran Tangan di Kantor Arsip Digital",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.563937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-arsip-rahasia.md",
+      "title": "Ukiran Tangan dan Arsip Rahasia yang Hampir Tidak Sengaja",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.564939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-asam-cuka.md",
+      "title": "Seni Kuliner yang Terlalu Jauh",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.565578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Jari dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.565578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-audisi-superhero.md",
+      "title": "Kompetisi Mengukir dan Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.565578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-awan-mendung.md",
+      "title": "Ukiran Tangan dan Misteri Awan Mendung Desa Buntal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.566580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Ukiran Tangan Tersembunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.566580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-badai-salju.md",
+      "title": "Misteri Jari Beku dan Kompetisi Ukiran Salju",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.567932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bajak-laut.md",
+      "title": "Misteri Ukiran Tangan Bajak Laut yang Tidak Sengaja Tapi Penuh Kesengajaan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.567932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-baju-baru.md",
+      "title": "Ukiran Tangan dan Kejadian Paling Aneh di Sebuah Toko Jahit",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.567932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-baju-bekas.md",
+      "title": "Misteri Ukiran di Baju Bekas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.569300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-baju-hazmat.md",
+      "title": "Kompetisi Ukiran dan Baju Hazmat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.569300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bakso.md",
+      "title": "Seniman Ukiran Bakso dan Dilema Estetika",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.569300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-balsem-gosok.md",
+      "title": "Rahasia Terpendam di Balik Balsem Gosok dan Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.570302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-banjir.md",
+      "title": "Festival Ukiran Tangan di Tengah Banjir Tak Berujung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.571102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ukiran Tangan Misterius dan Sendok Lipat yang Tidak Dapat Melipat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.571102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-barang-retro.md",
+      "title": "Rahasia Pemahat Retro dan Kursi Berlubang Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.572104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-barang-teraneh-yang-dijual-online.md",
+      "title": "Ukiran Misterius dan Perburuan Pisang Kulit Besi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.572104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bayangan.md",
+      "title": "Misteri Bayangan yang Tak Mau Bergerak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.572104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bedak-talkum.md",
+      "title": "Misteri Ukiran dan Bedak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.573377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bekal-makanan.md",
+      "title": "Seni Ukir dan Bekal Ayah yang Gagal Memahami Tren",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.573377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bekal-piknik.md",
+      "title": "Piknik Keluarga dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.573377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-belalang.md",
+      "title": "Ukiran Tangan dan Misteri Belalang di Laci Dapur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.574722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-belanja-bulanan.md",
+      "title": "Seni Ukir dan Kupon Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.574722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-benda-luar-angkasa-supermassive.md",
+      "title": "Seni Ukir Tangan dan Lubang Hitam Terbesar di Alam Semesta",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.575723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-berenang.md",
+      "title": "Kompetisi Ukiran Kayu Bawah Air dan Misteri Kacamata Renang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.575723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-berita-dunia.md",
+      "title": "Ukiran Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.575723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-berjalan-mundur.md",
+      "title": "Seni yang Berjalan Mundur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.576958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-berkedip.md",
+      "title": "Kompetisi Ukiran Tangan Misterius di Desa Berkedip",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.576958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-berkemah.md",
+      "title": "Misteri Pisau Ukir dan Tenda yang Tersesat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.576958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-berkeringat.md",
+      "title": "Rahasia Ukiran Tangan yang Berkeringat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.578539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-berlari.md",
+      "title": "Lari dari Ukiran: Sebuah Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.578539+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "ukiran-tangan-bernyanyi.md",
+      "title": "Kompetisi Ukiran Tangan dan Paduan Suara di Desa Tangan Berjari Empat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.578539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bersih-bersih-mingguan.md",
+      "title": "Seni Ukir dan Debu Mingguan: Sebuah Drama Rumah Tangga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.579540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bersin.md",
+      "title": "Ukiran, Bersin, dan Konspirasi Serbuk Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.580361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-beruang.md",
+      "title": "Seni Ukiran yang Menyelamatkan Kehidupan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.580361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bicara-cepat.md",
+      "title": "Ukiran Rahasia di Pasar Tengah Malam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.581364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bintang-jatuh.md",
+      "title": "Ukiran yang Meramal Jatuhnya Bintang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.581364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bintang-laut.md",
+      "title": "Ukiran Tangan dan Klub Rahasia Bintang Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.581364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-biografi.md",
+      "title": "Ukiran Tangan Misterius dan Biografi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.582668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bioluminescence.md",
+      "title": "Cahaya yang Terpahat di Tengah Malam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.582668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-biskuit.md",
+      "title": "Seni Ukir dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.582668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bisnis-kripto-abal-abal.md",
+      "title": "Rahasia Ukiran Tangan yang Memimpin Pasar Kripto",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.584102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Seni Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.584102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bonus-pembelian.md",
+      "title": "Keajaiban Diskon dan Ukir Kayu Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.585104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-buah-ara.md",
+      "title": "Keajaiban Ukiran Tangan dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.585104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-buah-labu.md",
+      "title": "Kompetisi Ukiran Labu dan Misteri Buku Panduan Tertua",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.585104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-buah-segar.md",
+      "title": "Lomba Ukiran Buah Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.586455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-budaya-amerika-americana.md",
+      "title": "Misteri Ukiran Tangan di Festival Pecan Terbesar Amerika",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.586455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-budaya-jepang.md",
+      "title": "Kejutan Tersembunyi di Balik Ukiran Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.586455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-budaya-mesir-kuno.md",
+      "title": "Misteri Ukiran Tangan Mesir di Ruang Tamu Pak Harun",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.587870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-budaya-mesopotamia-kuno.md",
+      "title": "Ukiran Tangan Terhebat yang Pernah Gagal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.587870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-budaya-viking.md",
+      "title": "Perisai dengan Ukiran Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.587870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Operasional untuk Mesin Ukir Manual yang Benar-Benar Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.588872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-bulan-purnama.md",
+      "title": "Ukiran Tangan Misterius di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.589669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-burung-bangau.md",
+      "title": "Misteri Ukiran Tangan dan Bangau yang Tidak Pernah Salah Belok",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.589669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-burung-merak.md",
+      "title": "Misteri Ukiran Tangan dan Burung Merak di Halaman Belakang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.590580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-burung-merpati-pos.md",
+      "title": "Ukiran Tangan dan Burung Merpati Pos dalam Kontes Kegilaan Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.590580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Ukiran Tangan dan Seekor Burung Pemakan Bangkai yang Melawan Sistem",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.591729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-burung-unta.md",
+      "title": "Misteri Ukiran Tangan dan Burung Unta yang Mencurigakan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.592247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-cabai.md",
+      "title": "Seni Ukir dan Kontes Cabai Terpedas yang Mencurigakan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.592247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-catatan-kecil.md",
+      "title": "Misteri Ukiran Tangan di Balik Toko Alat Tulis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.592247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-cegukan.md",
+      "title": "Misteri Ukiran dan Cegukan yang Tidak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.593587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Pemahat dan Misteri Cincin di Kaki Gunung Batur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.593587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-cerita-pendek.md",
+      "title": "Ukiran Tangan yang Menyimpan Rahasia Konyol",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.593587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-cerobong-asap.md",
+      "title": "Ukiran Tangan Misterius di Cerobong Asap",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.594589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Daging Wagyu Termahal dan Seni Ukiran yang Fatal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.594589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-danau.md",
+      "title": "Ukiran Tangan Misterius di Danau yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.595812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-daur-ulang.md",
+      "title": "Pasar Ukiran Tangan di Tengah Krisis Sampah Plastik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.595812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-desain-font.md",
+      "title": "Pertemuan Ukiran dan Font dalam Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.595812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-desain-logo.md",
+      "title": "Tangan, Logo, dan Birokrasi yang Tak Berujung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.597103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-dinding-tembok.md",
+      "title": "Misteri Ukiran Tangan di Tembok Kantor Pajak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.597103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-donasisumbangan.md",
+      "title": "Lelang Ukiran Tangan Terburuk Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.598105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-dosen-filsafat.md",
+      "title": "Tangan yang Terukir Makna",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.598105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-drama-berseri.md",
+      "title": "Misteri Ukiran Tangan dan Serial Drama yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.598105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-drama-sekolah.md",
+      "title": "Ukiran Tangan dan Drama yang Berlebihan di Sekolah Seniman",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.599343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-drum-alat-musik.md",
+      "title": "Kompetisi Ukiran Drum Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.599343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ekonomi-global.md",
+      "title": "Seniman Ukiran Tangan yang Nyaris Mengguncang Ekonomi Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.600346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ensiklopedia.md",
+      "title": "Ensiklopedia dan Misteri Ukiran Tangan di Kafe Semerbak Kopi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.600988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-es-krim.md",
+      "title": "Misteri Tangan Berukir dan Gelato Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.600988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-es-teh.md",
+      "title": "Misteri Ukiran Es Teh di Desa Pahit Manis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.601990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-etalase-toko.md",
+      "title": "Toko Ukiran Tangan dan Misteri Etalase Berkilau",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.601990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-fairytaledongeng.md",
+      "title": "Peri Pengukir dan Misteri Kayu yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.602832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-fans-club.md",
+      "title": "Klub Penyuka Ukiran Tangan dan Misteri Keju Parmesan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.603312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-fenomena-pasang-surut.md",
+      "title": "Ukiran Misterius dan Pasang Surut yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.603312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-film-berbiaya-murah.md",
+      "title": "Bisnis Ukiran dan Film yang Hampir Tidak Difilmkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.604315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-film-kartun.md",
+      "title": "Ukiran Tangan Rahasia dan Film Kartun yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.604315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-firaun-mesir.md",
+      "title": "Misteri Ukiran Tangan Firaun dengan Nama Salah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.604315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-fosil.md",
+      "title": "Misteri Fosil dan Ukiran yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.605803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-funitur-jenis-baru.md",
+      "title": "Meja Ukir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.605803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-galaksi-bintang.md",
+      "title": "Galaksi di Balik Serbuk Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.606716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-game-komputer.md",
+      "title": "Kompetisi Ukiran Pixel yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.607272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gang-kecil.md",
+      "title": "Misteri Ukiran Tangan di Gang Semut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.607272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-garam-himalaya.md",
+      "title": "Rahasia Kompetisi Ukir Garam Himalaya di Desa Paling Berdebu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.608274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gas-mulia.md",
+      "title": "Ukiran Tangan dan Balon Helium yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.608767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gaun-malam.md",
+      "title": "Kompetisi Ukiran Tangan dan Gaun Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.608767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gaya-hidup-alternatif.md",
+      "title": "Persekutuan Pengukir dan Revolusi Gaya Hidup Berbasis Daun Pisang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.609769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gaya-potongan-rambut.md",
+      "title": "Salon dan Seni Ukir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.609769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gedung-bertingkat.md",
+      "title": "Misteri Ukiran di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.609769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gelembung-sabun.md",
+      "title": "Kompetisi Ukiran Sabun Dan Seni Gelembung Internasional",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.611022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-geografi.md",
+      "title": "Geografi Ukiran Tangan dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.611022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gerakan-lambat.md",
+      "title": "Ukiran Tangan dan Rahasia Gerakan Lambat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.611022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Misteri Ukiran Tangan yang Tak Sengaja Mendunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.612378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gerimis.md",
+      "title": "Misteri Gerimis dan Ukiran Tangan Sang Pelanggan Aneh",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.612378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gitar.md",
+      "title": "Seni Ukir, Gitar, dan Misteri Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.613380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Ukiran Klub Golf di Turnamen Para Sultan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.613380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gosip-selebriti.md",
+      "title": "Ukiran Tangan di Balik Gosip Selebriti",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.613380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-gunung-berapi.md",
+      "title": "Ukiran Tangan Terakhir Gunung Api",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.614642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-halilintar.md",
+      "title": "Ukiran Keajaiban di Tengah Badai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.614642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-halte-bus.md",
+      "title": "Halte Bus dan Seni Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.614642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-hantu.md",
+      "title": "Misteri Hantu Tukang Ukir yang Sempurna",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.616367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-harapan.md",
+      "title": "Ukiran Harapan di Desa Tangan Terampil",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.616367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-harmonika.md",
+      "title": "Misteri Ukiran dan Nada Sumbang di Tepi Danau",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.617369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-harta-karun.md",
+      "title": "Ukiran Misterius dan Harta Karun yang Melibatkan Sapi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.617369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-helm.md",
+      "title": "Helm Antik dan Ukiran Misterius di Tangan Tukang Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.618252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-hewan-purba.md",
+      "title": "Misteri Fosil yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.618252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-hujan-es.md",
+      "title": "Misteri Ukiran Tangan dan Hujan Es yang Berulah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.618252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-hukum-fisika.md",
+      "title": "Seni Ukiran dan Misteri Gravitasi yang Membandel",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.619254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Keajaiban Pisau Ukir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.619254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-hutan-lebat.md",
+      "title": "Misteri Ukiran Tangan di Hutan Gergasi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.620465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-hutan-yang-lebat.md",
+      "title": "Misteri Ukiran Tangan di Hutan Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.620465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ikan-asin.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Ikan Asin",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.620465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ikan-hias.md",
+      "title": "Pameran Ukiran Tangan Misterius dan Seekor Ikan Bernama Ferdinand",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.621810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ikan-hiu.md",
+      "title": "Ukiran Tangan di Atas Rahang Hiu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.621810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-ikan-mas.md",
+      "title": "Misteri Kompetisi Ukiran Tangan dan Ikan Mas Tersesat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.622812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-isi-dompet.md",
+      "title": "Seni Ukiran dan Dompet yang Menghilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.622812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Ukiran yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.622812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-isyarat-tangan.md",
+      "title": "Misteri Tangan Kayu dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.624068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-iuran-warga.md",
+      "title": "Karya Seni yang Membuat Warga Tertawa dan Menangis Bersama",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.624068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-jalan-buntu.md",
+      "title": "Jalan Buntu dan Seni Ukiran Tangan Terlarang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.625075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-jasa-pencucian.md",
+      "title": "Ukirannya Dicuci Bersih",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.625566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Bengkel Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.625566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-joged-dangdut.md",
+      "title": "Kompetisi Ukiran dan Joged Dangdut di Desa Lempung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.625566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-junk-food.md",
+      "title": "Seni Ukir Prasasti di Atas Burger: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.626567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kabut-tebal.md",
+      "title": "Misteri Kabut dan Ukiran Tangan di Desa Blamblam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.627321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Ukiran yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.627321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kacamata.md",
+      "title": "Misteri Kacamata dan Ukiran Tangan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.627321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kaligrafi.md",
+      "title": "Seni Ukir dan Kaligrafi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.628619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kamus.md",
+      "title": "Sang Ukiran Kamus Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.628619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kantin-sekolah.md",
+      "title": "Kompetisi Ukiran Sendok Legendaris di Kantin Sekolah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.629796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kantong-baju.md",
+      "title": "Rahasia Kantong Baju dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.629796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kapal-karam.md",
+      "title": "Ukiran Tangan dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.630799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.631246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kapal-selam.md",
+      "title": "Rahasia Seni Ukiran di Kedalaman Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.631246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-karakter-NPC.md",
+      "title": "Ukiran Tangan yang Menyimpan Rahasia NPC",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.632249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Ukiran Tangan di Toko Barang Bekas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.632249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-keadaan-distopia.md",
+      "title": "Perang Ukiran di Tengah Distopia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.632249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-keadaan-utopia.md",
+      "title": "Ukiran Tangan Utopia dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.633537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kebahagiaan.md",
+      "title": "Tukang Ukir dan Kebahagiaan yang Terselip di Antara Serutan Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.633537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kebijakan-pajak-baru.md",
+      "title": "Pajak Ukiran yang Mengguncang Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.634539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kebingungan.md",
+      "title": "Misteri Ukiran Tangan di Bengkel Pak Darmin",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.634967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kebosanan.md",
+      "title": "Seni Ukir dan Klub Anti Kebosanan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.634967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kebun-sayur.md",
+      "title": "Ukiran Tangan Rahasia di Kebun Sayur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.635969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kecambah.md",
+      "title": "Misteri Ukiran Tangan dan Kecambah Ambisius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.635969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kedinginan.md",
+      "title": "Pengukir yang Takut Beku",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.636808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kegalauan.md",
+      "title": "Ukiran Tangan dan Kegalauan di Toko Antik Pak Jono",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.636808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kegiatan-merambah-pantai.md",
+      "title": "Misteri Kompleks Ukiran di Pantai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.637810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kehabisan-persediaan.md",
+      "title": "Pahat, Panik, dan Lima Keping Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.637810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kehausan.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Kehausan yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.637810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kehidupan-santai.md",
+      "title": "Klub Ukir Santai dan Misteri Kursi Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.639097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kekenyangan.md",
+      "title": "Tangan Ukir dan Perut yang Tak Kuat Menolak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.639097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kelaparan.md",
+      "title": "Ukiran Tangan dan Resep Rahasia Sup Kentang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.640100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kelelawar.md",
+      "title": "Misteri Ukiran Tangan dan Kelelawar yang Tidak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.640543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kelomanghermit-crab.md",
+      "title": "Seni Ukir dan Konspirasi Kelomang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.641034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kendang-alat-musik.md",
+      "title": "Misteri Kendang Berukir yang Hampir Mengubah Sejarah Musik Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.641034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kepanasan.md",
+      "title": "Ukiran Panas dan Persaingan yang Membara",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.642036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kepiting.md",
+      "title": "Misteri Ukiran Tangan Terlarang dan Kepiting Pelarian",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.642036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Ukiran Kerang Teraneh di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.643092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-keripik.md",
+      "title": "Kompetisi Ukiran Keripik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.643092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kerupuk.md",
+      "title": "Rahasia Kerupuk Bertanda Ukiran di Balik Lomba Masak Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.644095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kesepian.md",
+      "title": "Ukiran Tangan di Perpustakaan Kesepian",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.644095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kisah-petualangan.md",
+      "title": "Misteri Ukiran Tangan di Desa Tersembunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.644095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kliping-berita.md",
+      "title": "Klub Rahasia Tukang Ukir dan Pencari Fakta",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.645443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-koboi.md",
+      "title": "Ukiran Tangan Misterius dan Koboi yang Bingung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.645443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-koleksi-perangko.md",
+      "title": "Perangko Ukir yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.646446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kombinasi-warna.md",
+      "title": "Seni Ukir dan Warna yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.647647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-komputer-kuantum.md",
+      "title": "Peradaban yang Tersangkut di Ukiran dan Komputer Kuantum",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.648726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kopi-instan.md",
+      "title": "Kafe Ukiran Rahasia dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.648726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kosmetik.md",
+      "title": "Ukiran Tangan di Atas Bedak Padat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.649678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kota-bawah-tanah.md",
+      "title": "Misteri Ukiran Tangan di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.649678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kriteria-barang-mewah.md",
+      "title": "Klub Ukir Eksklusif dan Sandal Berlian Tak Terlihat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.650710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kuda-terbang.md",
+      "title": "Ukiran Tangan yang Membawa Masalah ke Langit",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.650710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kuliner-ekstrim.md",
+      "title": "Seni Ukir Pisang dan Bistik Meledak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.651734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kunang-kunang.md",
+      "title": "Seni Cahaya di Balik Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.651734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Ukiran Tangan Mbah Sukamto",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.652761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.652761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lagu-pengantar-tidur.md",
+      "title": "Ukiran Tangan dan Sonata Tidur Sang Maestro",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.653820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-lampu-hemat-energi.md",
+      "title": "Misteri Cahaya di Toko Ukiran Pak Barjo",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.653820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lapangan-kosong.md",
+      "title": "Seni Ukir dan Lapangan Kosong yang Menyayat Logika",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.654821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-lauk-pauk.md",
+      "title": "Misteri Ukiran Ikan Goreng di Desa Lempung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.654821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-laut-dalam.md",
+      "title": "Misteri Ukiran Tangan di Dasar Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.655699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lelucon.md",
+      "title": "Klub Ukiran Tangan dan Misteri Paku yang Menghilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.655699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lemari-besi.md",
+      "title": "Misteri Ukiran Tangan di Lemari Besi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.656766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-libur-panjang.md",
+      "title": "Misteri Ukiran Tangan di Desa Cuti Panjang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.656766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Ukiran dan Kue-kejutan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.657626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri di Balik Ukiran",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.657626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-lukisan-gua.md",
+      "title": "Misteri di Balik Kompetisi Ukiran Tangan Prasejarah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.658628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-lumba-lumba.md",
+      "title": "Misteri Ukiran Tangan di Hotel Pinggir Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.658628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-lupa.md",
+      "title": "Ukiran Misterius di Balik Kedai Kopi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.659431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-makan.md",
+      "title": "Ukiran Kayu dan Sup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.659431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-makanan-fermentasi.md",
+      "title": "Ukiran Tangan dan Roti Fermentasi yang Luar Biasa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.659431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mandi.md",
+      "title": "Kompetisi Ukiran Sabun di Kamar Mandi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.660632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-manusia-masa-depan.md",
+      "title": "Pahatan Abadi dan Program Kesalahan Masa Depan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.660632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-manusia-purba.md",
+      "title": "Rahasia Ukiran Tangan di Gua Purba",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.662069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-marketing.md",
+      "title": "Seni Ukir dan Strategi Pasar yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.662069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-martabak.md",
+      "title": "Pahat Martabak dan Misteri Seni Kuliner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.663146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mata-uang-kuno.md",
+      "title": "Misteri Koin dan Ukiran Tangan di Toko Antik Pak Habib",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.663949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-matahari-terbenam.md",
+      "title": "Ukiran Tangan Misterius dan Klub Pengamat Senja",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.663949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-matahari-terbit.md",
+      "title": "Misteri Ukiran Tangan dan Matahari Terbit yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.664983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-matematika.md",
+      "title": "Ukiran Tangan Fibonacci dan Misteri Meja Makan Tidak Simetris",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.664983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-memasak.md",
+      "title": "Pemahat Kue dan Misteri Ukiran Kuliner",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.666007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-membaca-terbalik.md",
+      "title": "Ukiran Tangan Misterius dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.666007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-membaca.md",
+      "title": "Perpustakaan yang Mengukir Rahasia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.666007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-mengantuk.md",
+      "title": "Misteri Ukiran Tangan dan Kantuk yang Tak Tertahankan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.667034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-mengetik.md",
+      "title": "Seni Ukir Tangan dan Mesin Ketik yang Terlalu Jujur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.667725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-menguap-ngantuk.md",
+      "title": "Pengukir yang Menguap Tanpa Henti",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.667725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mental-baja.md",
+      "title": "Kompetisi Ukiran Tangan Terkeras Sedunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.668726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mikroskop.md",
+      "title": "Misteri Ukiran Terlarang dalam Mikroskop",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.668726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mimpi-buruk.md",
+      "title": "Ukiran yang Mengukir Balik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.669489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-mimpi.md",
+      "title": "Misteri Ukiran dan Mimpi Keramat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.669489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-miniatur-hewan-plastik.md",
+      "title": "Klub Rahasia Ukiran dan Miniatur Plastik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.670491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-minuman-non-alkohol.md",
+      "title": "Kompetisi Ukir Gelas Smoothie Terhebat di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.670491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-minuman-soda.md",
+      "title": "Kompetisi Ukiran dan Soda: Drama Berbuih di Desa Cincang Hati",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.670491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-minyak-angin.md",
+      "title": "Rahasia Ukiran Tangan di Pasar Minyak Angin",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.671783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Ukiran Tangan di Balik Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.671783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-msg-monosodium-glutamat.md",
+      "title": "Misteri Ukiran Tangan dan Rahasia Rasa Umami",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.672785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-mumi-mesir.md",
+      "title": "Misteri Ukiran Tangan dan Mumi Pencari Sempurna",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.673195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-musik-instrumental.md",
+      "title": "Pengukir Kayu yang Menciptakan Orkestra Sunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.673195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-musim-gugur.md",
+      "title": "Seni Ukiran dan Daun Gugur yang Tidak Disengaja",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.674197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-nada-musik.md",
+      "title": "Maestro Ukiran dan Sonata yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.674197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-nafsu-makan.md",
+      "title": "Perjamuan Pahat dan Pisau: Sebuah Perjalanan Mengukir Rasa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.674197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-nasi.md",
+      "title": "Seni Ukiran Nasi dan Konspirasi Kompetisi Kecil-Kecilan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.675426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-naskah-kuno.md",
+      "title": "Misteri Ukiran Tangan Serta Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.675426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-nelayan.md",
+      "title": "Misteri Ukiran Tangan di Desa Nelayan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.676429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-nostalgia.md",
+      "title": "Misteri Ukiran Kayu dan Klub Nostalgia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.676429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-novel-klasik.md",
+      "title": "Misteri Ukiran yang Menulis Dirinya Sendiri",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.677904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-obat-batuk-sirup.md",
+      "title": "Sang Ukiran Sirup dan Konspirasi Batuk Nasional",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.677904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-obat-nyamuk.md",
+      "title": "Kompetisi Seni dan Teror Nyamuk",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.678915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-olahraga-tinju.md",
+      "title": "Petinju dengan Seni Ukir di Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.678915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-otak-yang-cerdas.md",
+      "title": "Pengukir Tangan dan Komplotan Otak Brilian",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.679924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pertandingan Ukiran Tangan dan Balapan Cacing Raksasa: Sebuah Kronik Keanehan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.679924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-papan-reklame.md",
+      "title": "Papan Reklame dan Ukiran yang Menyelamatkan Kota dari Kiamat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.680932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-paracetamol.md",
+      "title": "Seni Ukiran dan Obat Sakit Kepala",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.681828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-pasar-tradisional.md",
+      "title": "Ukiran Tangan Terlarang di Pasar Tradisional",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.681828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pedang-plastik.md",
+      "title": "Akademi Ukiran Tangan dan Duel Pedang Plastik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.682863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pejalan-kaki.md",
+      "title": "Patung, Pejalan Kaki, dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.682863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-pelangi-sore.md",
+      "title": "Kompetisi Ukiran Tangan dan Kejadian Misterius di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.683846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pembaca-berita.md",
+      "title": "Pembawa Berita dengan Tangan yang Penuh Misteri",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.683846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-penemuan-bersejarah.md",
+      "title": "Misteri Ukiran yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.684848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pengetahuan-trivia.md",
+      "title": "Kompetisi Ukiran Trivia Tangan Kosong di Balik Bencana Kecil",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.684848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-penggemukan-ternak.md",
+      "title": "Sebuah Seni yang Membesarkan Sapi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.684848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-penghuni-apartemen.md",
+      "title": "Misteri Ukiran Tangan dan Klub Rahasia Lantai Tiga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.686143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-penghuni-gua.md",
+      "title": "Seni Ukir yang Mengubah Sejarah Penghuni Gua",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.686143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-penjual-kaki-lima.md",
+      "title": "Ukiran Misteri di Gang Sempit",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.687145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-penyakit-karangan.md",
+      "title": "Seni Ukiran dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.687552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-penyu.md",
+      "title": "Misteri Penyu dan Ukiran Tangan di Desa Tersembunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.687552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-perang-makanan.md",
+      "title": "Seni Kuliner dan Ukiran yang Terlalu Jauh",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.688554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perayaan-tahun-baru.md",
+      "title": "Misteri Tahun Baru dan Kompetisi Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.688554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perbaikan-jalan.md",
+      "title": "Tukang Ukir dan Aspal Ajaib yang Tak Pernah Mau Kering",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.688554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perbaikan-rumah.md",
+      "title": "Renovasi Kacau Karya Master Ukir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.689794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Pengukir dan Jalan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.689794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perikanan.md",
+      "title": "Ukiran Ikan dan Rahasia Terselubung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.689794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-perisa-makanan-buatan.md",
+      "title": "Rahasia Rasa dan Ukiran Tangan di Desa Perisa Fantasia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.690797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perjalaman-antariksa.md",
+      "title": "Perjalanan Ukiran Tangan di Kapal Luar Angkasa Berbiaya Hemat",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.690797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-perjalanan-darat.md",
+      "title": "Seni Ukiran yang Terlalu Serius di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.692097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-perjalanan-laut.md",
+      "title": "Misteri Ukiran Tangan dan Perahu yang Kecewa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.692097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-perjalanan-udara.md",
+      "title": "Ukiran yang Membuat Pesawat Terbang Melayang Nyaris Terbalik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.693057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-permainan-kartu.md",
+      "title": "Klub Ukir dan Kartu Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.693057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-permainan-sulap.md",
+      "title": "Ukiran Misterius dan Kartu yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.693057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-permainan-ular-tangga.md",
+      "title": "Seni Ukir dan Tangga Misterius di Atas Papan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.694060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-permen-coklat.md",
+      "title": "Patung Coklat dan Misteri di Balik Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.694060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-permen-rasa-baru.md",
+      "title": "Revolusi Permen dan Ukiran Tangan di Desa Coklat Manis",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.695297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Ukiran Tangan Antar Kementerian dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.695297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Ukir Revolusioner dan Penciptaan Ayam-Gajah yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.695297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ketika Tukang Ukir Bertemu dengan Tanaman yang Kecanduan Musik Jazz",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.696713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pesawat-antik.md",
+      "title": "Misteri Ukiran di Sayap Pesawat Antik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.696713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pesta-tidak-jelas.md",
+      "title": "Ukiran Tangan dan Pesta dengan Tamu Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.697715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-peta-dunia.md",
+      "title": "Misteri Ukiran dan Peta Dunia di Desa Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.697715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-petir-menyambar.md",
+      "title": "Ukiran Tangan Terakhir dan Petir yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.697715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-piano.md",
+      "title": "Konser Piano dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.699011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pikiran.md",
+      "title": "Seni Ukir Pikiran yang Membingungkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.699011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Ukiran Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.699011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-piring-terbang.md",
+      "title": "Pengukir dan Piring Terbang yang Suka Menyabotase Pesta Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.700330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pisau.md",
+      "title": "Pisau Ukir dan Misteri di Balik Sudut Ruang Tamu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.700330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pistol-air.md",
+      "title": "Misteri Festival Seni dan Genangan Air Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.700330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pizza.md",
+      "title": "Seni Ukir Pizza dan Misteri Keju yang Hilang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.701333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-plester-luka.md",
+      "title": "Ukiran Tangan dan Plester Luka di Balik Kasus yang Menggelikan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.702114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pohon-tertinggi.md",
+      "title": "Misteri Ukiran Tangan di Pohon Tertinggi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.702114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-politik-nasional.md",
+      "title": "Politik Nasional dan Ukiran Tangan Pemimpin dalam Sebuah Revolusi Meja Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.703116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-pomade.md",
+      "title": "Misteri Tukang Ukir dan Pomade Ajaib",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.703116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-poster-pengumuman.md",
+      "title": "Klub Ukiran Tangan dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.703116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-printer-makanan-3D.md",
+      "title": "Kompetisi Ukiran Tangan dalam Dunia Printer Makanan 3D",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.704369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-procrastination.md",
+      "title": "Ukiran Kuno dan Penundaan yang Luar Biasa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.704369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-protein-shake.md",
+      "title": "Misteri Pahat Tangan dan Protein Shake yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.705372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-pupuk-kandang.md",
+      "title": "Pupuk Kandang dan Ukiran Tangan dalam Kompetisi Seni Lokal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.705868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-putri-duyung.md",
+      "title": "Kompetisi Ukiran Tangan Terhebat di Dunia Bawah Laut",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.705868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rakit.md",
+      "title": "Rakit Ukiran dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.706871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Ukiran Tangan Pak Jono",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.706871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rambut-palsu.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Rambut Palsu yang Menghebohkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.706871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-ramuan-minuman.md",
+      "title": "Rahasia Ukiran Tangan dan Ramuan Pahit di Balik Kafe Terselubung",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.708270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-ransum-makanan.md",
+      "title": "Misteri Ukiran dan Ransum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.708270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rasa-malas.md",
+      "title": "Pengrajin Ukiran Tangan Malas yang Menyebabkan Kekacauan Desa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.709270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rasa-penasaran.md",
+      "title": "Misteri Ukiran Tangan di Desa Pelintir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.709841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rasi-bintang.md",
+      "title": "Ukiran Tangan di Bawah Langit Berbintang",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.709841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rawa-yang-seram.md",
+      "title": "Misteri Ukiran Tangan di Rawa Lendir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.710844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rejeki-nomplok.md",
+      "title": "Ukiran Tangan dan Misteri Peninggalan Mbah Sugeng",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.710844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-reklamasi-pantai.md",
+      "title": "Pahat Pasir dan Pantai yang Dihidupkan Kembali",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.711679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rempah-rempah.md",
+      "title": "Ukiran Rempah dan Misteri di Balik Lada Hitam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.711679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-rental-kendaraan-aneh.md",
+      "title": "Kisah Uang Muka yang Hilang dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.712682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-resep-nenek.md",
+      "title": "Resep Rahasia dan Ukiran yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.712682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-restoran.md",
+      "title": "Restoran Ukir Tangan dan Menu yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.712682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Tukang Ukir dan Seribu Gmail",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.713952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-robot.md",
+      "title": "Bengkel Seni dan Robot Pengukir Tangan yang Berlebihan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.713952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rumah-kosong.md",
+      "title": "Misteri Ukiran Tangan di Rumah Kosong",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.714956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-rusa.md",
+      "title": "Keajaiban Rusa dan Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.715736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sambal-pedas.md",
+      "title": "Kejadian Aneh di Festival Ukiran Sambal Pedas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.715736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ukiran Tangan dan Rahasia Ninja Terburuk di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.716739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.716739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-science-fiction.md",
+      "title": "Ukiran Tangan dan Rahasia Teknologis yang Mengejutkan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.716739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sejarah.md",
+      "title": "Rahasia Ukiran Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.718065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Seni Jahat dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.718065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-selfie.md",
+      "title": "Seni Ukir dan Selfie: Petualangan di Workshop Pak Tohir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.719068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Ukiran Tangan di Desa Pojok Timur",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.719465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-semboyan-perusahaan.md",
+      "title": "Semboyan yang Terukir di Kayu Salah Baca",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.719465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-senapan-mainan.md",
+      "title": "Pertarungan Epik di Bengkel Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.720468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-seniman-jalanan.md",
+      "title": "Tangan Ukir yang Menemukan Jalan di Trotoar",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.720468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Ukiran Sepatu dan Misteri Hak Tinggi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.720468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sepatu-roda.md",
+      "title": "Kejuaraan Ukiran Tangan dan Sepatu Roda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.721776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel Bertangan Ukir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.721776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-serangan-hama.md",
+      "title": "Kejadian Mengukir di Tengah Invasi Serangga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.721776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-serangga.md",
+      "title": "Galeri Ukiran dan Serangga yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.723184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-siaran-radio.md",
+      "title": "Ukiran Tangan Misterius di Studio Radio",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.723184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sinar-laser.md",
+      "title": "Kompetisi Ukiran Laser Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.724416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-singkongubi.md",
+      "title": "Keajaiban Ukiran Tangan di Dunia Singkong",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.724416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sinyal-asap.md",
+      "title": "Ukiran Tangan Rahasia dan Keruwetan Sinyal Asap",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.725420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sirkus.md",
+      "title": "Ukiran Tangan dan Sirkus yang Terjebak dalam Kekacauan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.726763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sistem-operasi-DOS.md",
+      "title": "Pemahat DOS dan Misteri Keyboard Kuno",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.726763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sketsa-wajah.md",
+      "title": "Misteri Kompetisi Seni Terhebat di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.727768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-skripsi-mahasiswa.md",
+      "title": "Seni Ukir Skripsional yang Mengubah Dunia Akademik",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.727768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-soto-jenis-baru.md",
+      "title": "Sajian Rahasia di Balik Meja Tukang Ukir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.728982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sound-effects.md",
+      "title": "Misteri Ukiran Tangan dan Orkestra Suara yang Menggelegar",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.728982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-spidol-warna.md",
+      "title": "Kompetisi Ukiran Tangan Spidol Warna dan Kejanggalan Kertas Nomor 14",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.729996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-studi-tur-murid-murid-SD.md",
+      "title": "Tangan Misterius dan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.729996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Ayam di Galeri Seni",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.731019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-suara-bising.md",
+      "title": "Ukiran Tangan dan Simfoni Mesin Pemotong Rumput",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.731019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-suara-jangkrik.md",
+      "title": "Suara Jangkrik dan Ukiran Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.731019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sumber-energi.md",
+      "title": "Pahat Energi Terakhir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.732046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sumpit.md",
+      "title": "Misteri Ukiran Sumpit di Desa Tanpa Sup",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.732731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-sungai.md",
+      "title": "Misteri Ukiran di Dasar Sungai",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.732731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-sunyi-senyap.md",
+      "title": "Ukiran Tangan di Desa yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.733733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-supermarket.md",
+      "title": "Seni Ukir Pisang di Lorong 12",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.733733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-supernova-bintang.md",
+      "title": "Seni Ukir dan Ledakan Galaksi di Lembah Tangan Kiri",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.734649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-surat-dalam-botol.md",
+      "title": "Ukiran Tangan Misterius dan Botol Berisi Keanehan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.734649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-surplus-panen.md",
+      "title": "Panen Labu dan Seni Ukir untuk Menghindari Krisis Ekonomi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.734649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-suvenir-wisata.md",
+      "title": "Misteri Ukiran Tangan di Toko Suvenir Gunung Rindu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.736052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-taman-bunga-liar.md",
+      "title": "Misteri Ukiran Tangan di Antara Bunga-Bunga Liar",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.736052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tambak-ikan.md",
+      "title": "Misteri Ukiran Gurame Raksasa",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.737340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tanaman-karnivora.md",
+      "title": "Tangan, Tanaman, dan Sebuah Kompetisi yang Hampir Membunuh",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.737340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tanaman-langka.md",
+      "title": "Misteri Potongan Kayu dan Bunga yang Terlalu Eksklusif",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.738348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Sang Pemahat dan Kol Bersuara",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.739352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tanda-baca-tambahan.md",
+      "title": "Kompetisi Ukiran Tangan dan Kutukan Tanda Baca",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.739352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tanda-tangan.md",
+      "title": "Misteri Ukiran dan Tanda Tangan di Tengah Festival Kayu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.740352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tarian-hujan.md",
+      "title": "Seniman Ukiran dan Ritual Menangkal Hujan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.740352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tas-belanja.md",
+      "title": "Rahasia Ukiran Tangan di Dunia Tas Belanja",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.741712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tata-bahasa.md",
+      "title": "Misteri Ukiran Tangan Dan Tata Bahasa Yang Menghancurkan Klub",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.741712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-teka-teki.md",
+      "title": "Rahasia Ukiran Tangan dan Teka-Teki di Ruang Penuh Kejahatan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.742714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-telegram.md",
+      "title": "Misteri Ukiran Tangan dan Telegram yang Tak Terbalas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.742714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-telepati.md",
+      "title": "Ukiran Rahasia di Tangan Telepati",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.743730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-telur-mata-sapi.md",
+      "title": "Misteri Kompetisi Ukiran Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.743730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tenaga-nuklir.md",
+      "title": "Revolusi Nuklir di Bengkel Ukir Tangan Pak Darman",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.744733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-teropong.md",
+      "title": "Misteri Ukiran Tangan dan Teropong Super Jelas",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.744733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tersandung.md",
+      "title": "Ukiran Tangan dan Kaki yang Tidak Pernah Menyerah",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.744733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tidur.md",
+      "title": "Misteri Ukiran di Toko Kasur Tidur Nyaman",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.746152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-toko-buku-loak.md",
+      "title": "Misteri Ukiran Tangan di Toko Buku Loak",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.746756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-tokoh-figuran.md",
+      "title": "Ukiran Tangan dan Tokoh Figuran yang Kehilangan Fokus",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.746756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.747759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-traktiran.md",
+      "title": "Traktiran Ukiran Tangan: Sebuah Tekanan Sosial yang Tak Terduga",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.747759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-traktor.md",
+      "title": "Traktor dan Seni Ukir: Kisah Absurd Desa Tangan Tajam",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.748569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-trenggiling.md",
+      "title": "Trenggiling, Ukiran Tangan, dan Konspirasi Lokal",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.748569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-tulisan-sandi.md",
+      "title": "Misteri Ukiran Tangan di Pegadaian Tua",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.749572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-turis-dari-planet-lain.md",
+      "title": "Ukiran Tangan dan Turis dari Planet Lain di Pasar Kaget Sabtu Pagi",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.749572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-udara-pegunungan.md",
+      "title": "Kompetisi Ukiran Tangan di Puncak Pegunungan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.750717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-vampir.md",
+      "title": "Ukiran Tangan Misterius di Kota Vampir",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.750717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-vitamin-C.md",
+      "title": "Misteri Ukir Jeruk dan Vitamin C",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.751719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-waktu.md",
+      "title": "Ukiran Tangan yang Merangkai Waktu",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.751719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-warung-pojok.md",
+      "title": "Ukiran Misterius di Warung Pojok",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.752585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Mitos Ukiran Kayu dan Manusia Kucing yang Terlalu Serius",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.752585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-wisata-alam.md",
+      "title": "Ukiran Tangan Misterius di Hutan Wisata",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.753588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ukiran-tangan-wisata-kota.md",
+      "title": "Tur Misterius dan Ukiran Tangan Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.753588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-zebra.md",
+      "title": "Zebra yang Terjebak dalam Ukiran Tangan",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.754588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ukiran-tangan-zombie.md",
+      "title": "Workshop Ukiran Tangan dan Kesalahpahaman Zombie",
+      "path": "chatgpt/benda/Ukiran Tangan/ukiran-tangan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.754588+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1765,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1765,
+  "lastUpdated": "2025-05-09T03:24:36.948856+00:00"
+}

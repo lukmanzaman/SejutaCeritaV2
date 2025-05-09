@@ -1,0 +1,3512 @@
+{
+  "name": "Studi Tur Murid-murid SD",
+  "path": "chatgpt/benda/Studi Tur Murid-murid SD",
+  "files": [
+    {
+      "name": "studi-tur-murid-murid-SD-Ayam.md",
+      "title": "Studi Tur dan Misteri Ayam Tak Bernyanyi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.635966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Balon-Udara.md",
+      "title": "Kelas Lima dan Misteri Balon Udara",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.637026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Studi Tur SD yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.637561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Bantal-Guling.md",
+      "title": "Studi Tur dan Misteri Bantal Guling Raksasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.637561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Batu-Bata.md",
+      "title": "Ekskursi yang Berakhir di Tumpukan Batu Bata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.638451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Bawang-Putih.md",
+      "title": "Perjalanan Edukasi Paling Aroma-aktif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.638451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Bebek.md",
+      "title": "Studi Tur dan Bebek yang Terlalu Pintar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.639674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Beras.md",
+      "title": "Misteri Besar di Pabrik Penggilingan Beras",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.639674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Ekskursi Paling Membingungkan Sepanjang Sejarah SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.640679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan di Kebun Binatang Mini",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.640679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Bunga-Mawar.md",
+      "title": "Studi Tur dan Misteri Mawar Pemalu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.641683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Cendol.md",
+      "title": "Misteri Cendol Hilang di Museum Mangkok Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.642976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Cermin.md",
+      "title": "Misteri Refleksi di Museum Cermin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.643997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Cokelat-Batangan.md",
+      "title": "Petualangan Batangan Cokelat dan Murid-Murid SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.643997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Menggantikan Guru Pendamping",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.645027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.646276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Donat.md",
+      "title": "Petualangan Studi Tur dan Donat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.646276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Drama-Radio.md",
+      "title": "Tur Misteri ke Stasiun Radio Tua",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.647200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Ember-air.md",
+      "title": "Ember Air dan Misteri Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.647200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Gamelan.md",
+      "title": "Skandal Kentongan di Desa Gamelan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.648117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Gelas.md",
+      "title": "Gelas-Gelas Misterius dan Studi Tur Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.648117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Gudang.md",
+      "title": "Petualangan Gudang Misterius di Balik Pabrik Permen",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.649023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Halaman-rumah.md",
+      "title": "Studi Tur Terhebat yang Pernah Dilaksanakan di Sebuah Halaman Rumah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.649023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Ikan-tuna.md",
+      "title": "Misteri Tuna Konferensi di Luar Dugaan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.649023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Studi Tur Siswa SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.650280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Jam-Dinding.md",
+      "title": "Jam Dinding Misteri dan Studi Tur yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.650280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Jendela.md",
+      "title": "Perjalanan Studi Tur dan Jendela yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.651400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Jeruk.md",
+      "title": "Misteri Jeruk Super di Kebun Pak Togar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.651913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kacang.md",
+      "title": "Wisata Edukasi yang Berujung pada Revolusi Kacang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.652484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kalkulator.md",
+      "title": "Perjalanan Studi Tur yang Membingungkan dan Kalkulator yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.652484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kambing.md",
+      "title": "Petualangan Studi Tur dan Misteri Kambing Bertopi Jerami",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.653486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kasur.md",
+      "title": "Studi Tur dan Misteri Kasur Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.653486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kebun-binatang.md",
+      "title": "Safari Misteri dan Misteri Safari",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.653486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Keju.md",
+      "title": "Keju Dalam Kehidupan Sehari-Hari",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.654719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kendi-Tanah-Liat.md",
+      "title": "Perjalanan Edukatif Kendi Tanah Liat dan Misteri Pecahan yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.655588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng dan Perjalanan Ilmiah yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.655588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kerajinan-tangan.md",
+      "title": "Perjalanan Misterius ke Pabrik Kertas Sisa yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.656530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Keranjang.md",
+      "title": "Studi Tur dan Misteri Keranjang Ajaib",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.657020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kereta-Api.md",
+      "title": "Drama Logistik dan Studi Tur Kereta Api",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.657020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kertas.md",
+      "title": "Studi Tur dan Misteri Kertas Kontroversial",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.658022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kipas-Angin.md",
+      "title": "Misteri Angin yang Tak Berhenti Berhembus",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.658022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Studi Tur ke Pabrik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.659376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Korek-Api.md",
+      "title": "Korek Api dan Misteri Pabrik Lilin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.659376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Pabrik Gula Tebu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.659376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Hilang di Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.660669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Lampu-Minyak.md",
+      "title": "Studi Tur SD dan Kekacauan Lampu Minyak",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.660669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu dan Studi Tur SD yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.661671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Lilin.md",
+      "title": "Studi Tur dan Misteri Lilin Abadi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.661671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.661671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Madu-Murni.md",
+      "title": "Petualangan Luar Biasa di Pabrik Madu Murni",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.662919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Mainan-Anak-anak.md",
+      "title": "Pabrik Mainan yang Hampir Membuat Guru SD Menyerah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.662919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Mangga.md",
+      "title": "Studi Tur Terheboh: Misteri Mangga Emas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.662919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Meja.md",
+      "title": "Perjalanan Studi Tur dan Meja yang Merusak Kedamaian",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.663921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Menu-sarapan.md",
+      "title": "Sarapan Misterius di Museum Paling Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.663921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Mie-Instan.md",
+      "title": "Petualangan Mie Instan dan Studi Tur Penuh Kejutan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.665089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Nanas-Kaleng.md",
+      "title": "Studi Tur ke Pabrik Pengalengan Nanas yang Penuh Kejutan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.665583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Nyamuk.md",
+      "title": "Studi Tur Paling Ganjil Sepanjang Sejarah SD Harapan Ceria",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.665583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Obeng.md",
+      "title": "Studi Tur SD dan Misteri Obeng Yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.666585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Oreo.md",
+      "title": "Misteri Oreo Super Raksasa dan Studi Tur Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.666585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Pakan-Ternak.md",
+      "title": "Misteri Pakan Ternak dan Studi Tur yang Menyesatkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.667711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Paku.md",
+      "title": "Misteri Paku dan Studi Tur Generasi Cerdas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.667711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Panci.md",
+      "title": "Studi Tur ke Pabrik Panci yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.668729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Patung.md",
+      "title": "Studi Tur Paling Membingungkan Sepanjang Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.669212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Pelelangan.md",
+      "title": "Lelang Buku Sejarah dan Anak-anak Penuh Teka-teki",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.669708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Permen-Karet.md",
+      "title": "Misi Rahasia Permen Karet dan Studi Tur ke Pabrik Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.669708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Piring.md",
+      "title": "Misteri Piring Tak Pernah Bersih di Pusat Sejarah Peralatan Makan Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.670710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Pisang.md",
+      "title": "Petualangan Pisang dan Studi Tur ke Kebun Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.671035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Pohon-kelapa.md",
+      "title": "Misteri Studi Tur dan Pohon Kelapa yang Licik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.671549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Roti-Bakar.md",
+      "title": "Studi Tur dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.671549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Roti-Tawar.md",
+      "title": "Studi Tur Paling Mengenyangkan di Sejarah Pendidikan Dasar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.671549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sabun.md",
+      "title": "Tur Sabun dan Keajaiban yang Tak Pernah Dicuci",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.672733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Hilang di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.672733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sapi.md",
+      "title": "Perjalanan Studi Tur dan Misteri Sapi yang Menghilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.674052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi di Museum Kehidupan Sehari-hari",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.674556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Selai-Kacang.md",
+      "title": "Studi Tur ke Pabrik Selai Kacang dan Insiden Tidak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.675053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Selang-Air.md",
+      "title": "Misteri Selang Air dan Studi Tur ke Pabrik Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.675553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Semangka.md",
+      "title": "Rahasia Semangka Raksasa dan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.676039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sendok-garpu.md",
+      "title": "Petualangan Luar Biasa ke Pabrik Sendok Garpu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.676531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sepatu.md",
+      "title": "Misteri Sepatu yang Hilang saat Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.676531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Setrika.md",
+      "title": "Misteri Besar Setrika Museum Peralatan Rumah Tangga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.677533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sikat-Gigi.md",
+      "title": "Misteri Kebun Sikat Gigi di Tengah Kota",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.677533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sisir.md",
+      "title": "Studi Tur ke Museum Sisir Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.677533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sofa.md",
+      "title": "Studi Tur dan Sofa Misterius di Museum Kebudayaan Duduk",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.678880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sosis.md",
+      "title": "Misteri Sosis Terbang di Tengah Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.679277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Sprei.md",
+      "title": "Misteri Sprei Kerajaan di Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.679277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Studi Tur ke Pabrik Ajaib",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.679277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Tanaman-hias.md",
+      "title": "Tur Tanaman dan Misteri Besar Daun Kecil",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.680635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah di Kebun Binatang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.680635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Teh-Hijau.md",
+      "title": "Misteri Pabrik Teh Hijau dan Anak-anak yang Terlalu Jujur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.681637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Telur-Asin.md",
+      "title": "Petualangan Murid SD dan Misteri Telur Asin Seharga Mobil Bekas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.681637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Tempe-Bacem.md",
+      "title": "Petualangan Tempe Bacem di Tengah Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.681637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Terompet.md",
+      "title": "Konser Terompet di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.683260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Studi Tur yang Terlalu Serius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.684265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Uang-receh.md",
+      "title": "Perjalanan Ajaib Menuju Museum Uang Receh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.684265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Udang-Goreng.md",
+      "title": "Petualangan Studi Tur dan Misteri Udang Goreng",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.685468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Wortel.md",
+      "title": "Misteri Wortel Raksasa dan Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.685468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-Yoghurt.md",
+      "title": "Misteri Yoghurt yang Mengganggu Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.686485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-action-figure.md",
+      "title": "Wisata Edukasi dan Krisis Identitas Superhero Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.686485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-akrobat.md",
+      "title": "Studi Tur Terlucu ke Sekolah Akrobat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.687498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-akuarium.md",
+      "title": "Petualangan di Akuarium dan Misteri Ikan Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.687498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-album-foto.md",
+      "title": "Kekacauan Album Foto dan Studi Tur SD yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.688523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-alien-miskroskopis.md",
+      "title": "Ketika Studi Tur SD Adalah Awal Diplomasi Antar Spesies",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.688523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-alternatif-dari-internet.md",
+      "title": "Studi Tur ke Desa Tanpa Sinyal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.689548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-alun-alun.md",
+      "title": "Parade Misteri di Alun-Alun Kota",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.689548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-alur-cerita.md",
+      "title": "Misteri di Balik Pabrik Pensil",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.690573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-anggota-DPR.md",
+      "title": "Ketika Murid SD dan DPR Beradu Strategi di Kantin Negara",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.690573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-angin-ribut.md",
+      "title": "Ketika Angin Ribut Menyabotase Rencana Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.691597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-angin.md",
+      "title": "Angin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.692628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-anjing-laut.md",
+      "title": "Sekolah Dasar dan Anjing Laut yang Tak Sengaja Jadi Guru",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.692628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Sandwich Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.693652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia di Balik Ekskursi SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.694273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-asam-cuka.md",
+      "title": "Field Trip dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.694273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-asuransi-yang-tidak-umum.md",
+      "title": "Petualangan Asuransi Kecelakaan Penuh Keanehan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.694273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-audisi-superhero.md",
+      "title": "Kekacauan di Balik Superhero dan Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.695770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-awan-mendung.md",
+      "title": "Studi Tur dan Misteri Awan Mendung yang Terlalu Personal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.696371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ayam-goreng.md",
+      "title": "Rahasia Ayam Goreng Misterius di Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.696870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-badai-salju.md",
+      "title": "Studi Tur Paling Apokaliptik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.696870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bajak-laut.md",
+      "title": "Petualangan Tidak Sengaja di Pulau Bajak Laut",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.697872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-baju-baru.md",
+      "title": "Misteri Seragam Baru di Museum Celana Dalam Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.697872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-baju-bekas.md",
+      "title": "Misteri Kaos Bergambarkan Kucing Laser di Pasar Barang Bekas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.697872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-baju-hazmat.md",
+      "title": "Studi Tur ke Pabrik Kacang Atomik dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.699303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bakso.md",
+      "title": "Studi Tur dan Misteri Bakso yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.700304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-balsem-gosok.md",
+      "title": "Misteri Aromatik di Pabrik Balsem Gosok",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.700304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-banjir.md",
+      "title": "Petualangan Basah di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.702381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Petualangan Misteri di Gudang Barang Tak Berguna",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.702381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-barang-retro.md",
+      "title": "Petualangan Retro di Museum Elektronik yang Nyaris Tidak Berfungsi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.703384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-barang-teraneh-yang-dijual-online.md",
+      "title": "Tur Edukasi dan Misteri Kotak Pemotong Buah Digital",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.703384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bayangan.md",
+      "title": "Bayangan Misterius di Wisata Edukasi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.704387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bedak-talkum.md",
+      "title": "Petualangan Studi Tur dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.704387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bekal-makanan.md",
+      "title": "Piknik dan Sandwich Misterius di Taman Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.705388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bekal-piknik.md",
+      "title": "Piknik dan Misteri Bekal yang Tertukar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.705988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-belalang.md",
+      "title": "Studi Tur dan Keajaiban Belalang di Desa Lelerang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.705988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-belanja-bulanan.md",
+      "title": "Studi Tur ke Supermarket dan Misteri Belanja Bulanan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.706991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-benda-luar-angkasa-supermassive.md",
+      "title": "Studi Tur ke Lubang Hitam dengan Kartu Pos sebagai Panduan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.706991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berenang.md",
+      "title": "Misteri Kolam Renang yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.706991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berita-dunia.md",
+      "title": "Misteri Besar di Balik Keripik Kentang dan Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.708306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berjalan-mundur.md",
+      "title": "Studi Tur Berjalan Mundur dan Misteri Sepatu Anti-Gravitasi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.708306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berkedip.md",
+      "title": "Misteri Besar di Museum Kedipan Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.708306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berkemah.md",
+      "title": "Kamp Tenda dan Misteri Cacing Tak Kasatmata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.709661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berkeringat.md",
+      "title": "Misteri Keringat dan Kebisingan di Museum Kipas Angin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.709661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-berlari.md",
+      "title": "Lari di Tengah Studi Tur yang Salah Sasaran",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.710663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bernyanyi.md",
+      "title": "Perjalanan Studi Tur yang Berakhir di Nada Tinggi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.710663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bersih-bersih-mingguan.md",
+      "title": "Kunjungan Edukatif ke Museum Sapu Legendaris",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.711478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bersin.md",
+      "title": "Studi Tur dan Misteri Bersin Massal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.711478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-beruang.md",
+      "title": "Beruang yang Nyaris Jadi Guru Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.712481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bicara-cepat.md",
+      "title": "Panduan Studi Tur ke Museum Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.712481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bintang-jatuh.md",
+      "title": "Kehebohan Studi Tur dan Bintang Jatuh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.712481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bintang-laut.md",
+      "title": "Studi Tur dan Misteri Bintang Laut yang Terlalu Pintar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.713746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-biografi.md",
+      "title": "Misteri Biografi yang Terlalu Hidup",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.713746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bioluminescence.md",
+      "title": "Misteri Cahaya Hijau di Akuarium Kota",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.715232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-biskuit.md",
+      "title": "Petualangan Biskuit di Pabrik Misteri",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.715232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bisnis-kripto-abal-abal.md",
+      "title": "Studi Tur Keuangan dan Misteri Token Cokelat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.716235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Kunjungan ke Museum",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.716677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bonus-pembelian.md",
+      "title": "Ketika Murid SD Berburu Bonus di Toko Kejutan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.716677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-buah-ara.md",
+      "title": "Ketika Buah Ara Mengubah Sejarah Kelas 4B",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.717680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-buah-labu.md",
+      "title": "Misteri Labu dan Studi Tur yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.717680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-buah-segar.md",
+      "title": "Perjalanan Studi Tur Yang Berakhir Dengan Pisang yang Sangat Menuntut",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.717680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-budaya-amerika-americana.md",
+      "title": "Misteri Mesin Popcorn dan Keajaiban Americana",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.718990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-budaya-jepang.md",
+      "title": "Petualangan Sushi dan Samurai Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.718990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-budaya-mesir-kuno.md",
+      "title": "Misteri Sandwich Firaun di Tengah Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.718990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-budaya-mesopotamia-kuno.md",
+      "title": "Field Trip ke Zaman yang Salah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.720367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-budaya-viking.md",
+      "title": "Petualangan Studi Tur SD dan Misteri Helm Viking",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.720367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Tragis Menuju Pabrik Buku Manual",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.721369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-bulan-purnama.md",
+      "title": "Studi Tur Paling Gagal (Tapi Berkesan) di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.721369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-burung-bangau.md",
+      "title": "Misteri Bangau yang Tidak Pernah Menginjak Tanah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.721369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-burung-merak.md",
+      "title": "Misteri Merak yang Menghilang di Taman Burung",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.722709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-burung-merpati-pos.md",
+      "title": "Studi Tur Paling Burung dalam Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.722709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-burung-pemakan-bangkai.md",
+      "title": "Studi Tur yang Mengubah Hidup ke Pusat Konservasi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.722709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-burung-unta.md",
+      "title": "Ketika Burung Unta Menjadi Guru Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.724078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-cabai.md",
+      "title": "Studi Tur Paling Pedas Sepanjang Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.724078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Studi Tur Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.725069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-cegukan.md",
+      "title": "Studi Tur Paling Berisik Sepanjang Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.725069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Studi Tur ke \"Shire Nusantara\"",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.726071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-cerita-pendek.md",
+      "title": "Petualangan Studi Tur Menuju Pabrik Sendok Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.726512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-cerobong-asap.md",
+      "title": "Perjalanan Tak Terduga ke Puncak Cerobong Asap",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.726512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-daging-sapi-wagyu-termahal.md",
+      "title": "Petualangan Murid SD dan Misteri Wagyu Tak Tersentuh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.727514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-danau.md",
+      "title": "Studi Tur dan Misteri Danau yang Selalu Lebih Dalam",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.727514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-daur-ulang.md",
+      "title": "Studi Tur ke Pusat Daur Ulang dan Misteri Tas Plastik yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.728520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-desain-font.md",
+      "title": "Petualangan Font dan Murid SD yang Hampir Terbawa Arus Helvetica",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.729041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-desain-logo.md",
+      "title": "Misteri Logo Sekolah dan Studi Tur Paling Absurd",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.729041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-dinding-tembok.md",
+      "title": "Dinding Tembok yang Tampaknya Tak Ada Gunanya",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.729041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-donasisumbangan.md",
+      "title": "Studi Tur dan Donasi Sosis Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.730523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-dosen-filsafat.md",
+      "title": "Ekskursi Filosofis Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.730523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-drama-berseri.md",
+      "title": "Misi Rahasia di Museum Batu Purbakala",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.730523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-drama-sekolah.md",
+      "title": "Drama Sekolah dan Misteri Museum Mangga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.731526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-drum-alat-musik.md",
+      "title": "Studi Tur yang Mengguncang Dunia Drum",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.731526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ekonomi-global.md",
+      "title": "Misi Besar Ke Pabrik Cokelat dan Ekonomi Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.732716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ensiklopedia.md",
+      "title": "Perjalanan Studi Tur yang Tidak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.732716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-es-krim.md",
+      "title": "Perjalanan Ajaib ke Pabrik Es Krim yang Terlalu Menarik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.732716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-es-teh.md",
+      "title": "Misteri Es Teh dan Anak-anak Bersepatu Kuning",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.734040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-etalase-toko.md",
+      "title": "Petualangan Etalase dan Misteri Pelangi Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.734040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-fairytaledongeng.md",
+      "title": "Dongeng di Museum yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.735042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-fans-club.md",
+      "title": "Tur Misterius di Museum yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.735042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-fenomena-pasang-surut.md",
+      "title": "Gurita Misterius dan Pasang Surut Terselubung",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.735042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-film-berbiaya-murah.md",
+      "title": "Petualangan Murid SD dan Film Berbiaya Satu Bungkus Kerupuk",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.736351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-film-kartun.md",
+      "title": "Studi Tur yang Berakhir dengan Wajah Tom and Jerry",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.736351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-firaun-mesir.md",
+      "title": "Rahasia Prasasti dan Sandwich Keju",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.737354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-fosil.md",
+      "title": "Field Trip Fosil dan Misteri Sepatu Gurun",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.737743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-funitur-jenis-baru.md",
+      "title": "Studi Tur ke Pabrik Kursi dengan Keajaiban Tersembunyi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.737743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-galaksi-bintang.md",
+      "title": "Perjalanan Studi Tur Paling Membingungkan di Alam Semesta",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.738745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-game-komputer.md",
+      "title": "Kompetisi Sandwich Digital di Museum Teknologi Lokal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.738745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gang-kecil.md",
+      "title": "Misteri Pemandu Studi Tur dan Gang Tanpa Akhir",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.739584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Kegagalan Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.740100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gas-mulia.md",
+      "title": "Sekolah Dasar dan Misteri Gas Mulia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.740100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gaun-malam.md",
+      "title": "Studi Tur yang Berakhir di Karpet Merah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.740100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gaya-hidup-alternatif.md",
+      "title": "Rahasia Pabrik Tahu Organik dan Studi Tur Terheboh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.741358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gaya-potongan-rambut.md",
+      "title": "Misteri Salon Rambut di Tengah Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.742013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gedung-bertingkat.md",
+      "title": "Perjalanan Studi Tur yang Penuh Dengan Logika Aneh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.742013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gelembung-sabun.md",
+      "title": "Perjalanan Studi Wisata ke Pabrik Gelembung Sabun Terbesar di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.743340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-geografi.md",
+      "title": "Misteri Peta Dunia yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.743340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gerakan-lambat.md",
+      "title": "Misteri Gerakan Lambat di Museum Kehidupan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.744343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gerhana-bulan.md",
+      "title": "Studi Tur Penuh Kekacauan dan Bulan yang Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.744343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gerimis.md",
+      "title": "Wisata Sejarah dan Gerimis yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.745473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gitar.md",
+      "title": "Studi Tur dan Konser Gitar yang Tidak Biasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.745473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-golf-atau-olahraga-mahal-lain.md",
+      "title": "Wisata Edukasi dan Skandal Putaran Klub Golf",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.745473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gosip-selebriti.md",
+      "title": "Studi Tur, Selebriti, dan Misteri Keripik Kentang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.746861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-gunung-berapi.md",
+      "title": "Misteri Lava dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.746861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-halilintar.md",
+      "title": "Petualangan Petir di Tengah Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.747863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-halte-bus.md",
+      "title": "Halte Bus dan Misteri Pemandu Studi Tur Terlucu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.748319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hantu.md",
+      "title": "Rahasia di Balik Museum Patung yang Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.748319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-harapan.md",
+      "title": "Petualangan Studi Tur dan Harapan di Pabrik Pensil Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.749321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-harmonika.md",
+      "title": "Kunjungan Studi Tur ke Pabrik Harmonika dan Insiden \"Nada Hampa\"",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.749321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-harta-karun.md",
+      "title": "Misteri Harta Karun di Museum yang Penuh Kejutan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.749321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-helm.md",
+      "title": "Helm, Misteri, dan Studi Tur yang Hampir Berakhir di Planet Mars (Tapi Tidak)",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.750627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hewan-purba.md",
+      "title": "Petualangan Fosil yang Tak Tertangkap Basah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.750627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hujan-es.md",
+      "title": "Petualangan Hujan Es dan Misteri Topi Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.751630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hukum-fisika.md",
+      "title": "Studi Tur SD dan Misteri Gravitasi yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.752075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-huruf-huruf-baru-di-alfabet.md",
+      "title": "Studi Tur ke Pabrik Huruf dan Keajaiban Alfabet Baru",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.752612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hutan-lebat.md",
+      "title": "Studi Tur yang Terlalu Serius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.752612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-hutan-yang-lebat.md",
+      "title": "Perjalanan Studi Alam yang Tidak Biasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.753614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ikan-asin.md",
+      "title": "Petualangan Ikan Asin dan Keajaiban Studi Tur Sekolah Dasar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.753614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ikan-hias.md",
+      "title": "Kekacauan Akuarium dan Misteri Pakan Rahasia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.753614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ikan-hiu.md",
+      "title": "Hiu, Perjalanan Studi Tur, dan Misteri Kantong Plastik",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.755028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ikan-mas.md",
+      "title": "Misteri Kolam Ikan Mas dan Kunjungan Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.755028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-isi-dompet.md",
+      "title": "Misteri Dompet Hilang dan Kios Es Krim",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.756007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-isi-kulkas.md",
+      "title": "Misteri Kulkas Sekolah dan Studi Tur yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.756007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-isyarat-tangan.md",
+      "title": "Tur Lapangan ke Museum Isyarat Tangan Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.757010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-iuran-warga.md",
+      "title": "Revolusi Studi Tur dan Iuran Warga di Desa Sukakarya",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.757010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-jalan-buntu.md",
+      "title": "Labirin Ekskavasi dan Anak-anak Penuh Pertanyaan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.757920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-jasa-pencucian.md",
+      "title": "Misteri Bus Studi Tur dan Celana Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.757920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Besar di Taman Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.757920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-joged-dangdut.md",
+      "title": "Studi Tur ke Pabrik Timbangan dan Joged Dangdut yang Berakhir di Luar Rencana",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.759031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-junk-food.md",
+      "title": "Studi Tur Paling Membingungkan di Sejarah Pendidikan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.759031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kabut-tebal.md",
+      "title": "Studi Tur dan Misteri Kabut yang Terlalu Pintar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.760207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kacamata-baca.md",
+      "title": "Perjalanan Studi Tur dan Misteri Kacamata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.760207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kacamata.md",
+      "title": "Misteri Kacamata Misterius di Kebun Binatang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.761210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kaligrafi.md",
+      "title": "Rahasia Tinta di Balik Tembok Sekolah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.761210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kamus.md",
+      "title": "Kamus dan Misteri Rahasia Lapangan Sekolah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.761210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kantin-sekolah.md",
+      "title": "Studi Tur yang Menyelamatkan Kehidupan Kantin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.762552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Studi Tur yang Meledak",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.762552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Rombongan SD Paling Disiplin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.762552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Murid Kelas Lima",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.763988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kapal-selam.md",
+      "title": "Kapal Selam dan Misteri Kacang Hijau yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.763988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-karakter-NPC.md",
+      "title": "Perjalanan Studi Tur Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.763988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kaset-pita.md",
+      "title": "Petualangan Studi Tur dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.766520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-keadaan-distopia.md",
+      "title": "Petualangan Studi Tur yang Nyeleneh di Kota Tanpa Kebisingan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.766520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-keadaan-utopia.md",
+      "title": "Petualangan Murid SD ke Negeri Tanpa PR",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.767571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kebahagiaan.md",
+      "title": "Keajaiban Kebahagiaan di Museum Batu Bata Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.767571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kebijakan-pajak-baru.md",
+      "title": "Perjalanan Ajaib ke Kantor Pajak: Studi Tur yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.768574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kebingungan.md",
+      "title": "Ekskursi ke Museum yang Penuh Teka-Teki",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.768574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kebosanan.md",
+      "title": "Petualangan Tak Terduga di Museum Perangko Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.769574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kebun-sayur.md",
+      "title": "Ekskursi yang Mencerdaskan, Meskipun Tidak Sengaja",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.769574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kecambah.md",
+      "title": "Misteri Kecambah dan Studi Tur SD ke Pabrik Tahu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.769574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kedinginan.md",
+      "title": "Ekskursi Kedinginan dan Misteri Jaket Raksasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.770972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kegalauan.md",
+      "title": "Studi Tur ke Ladang Kentang dan Misteri Kegalauan Kolektif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.770972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Kepiting Filosofis dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.771832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kehabisan-persediaan.md",
+      "title": "Studi Tur dan Misteri Tangki Air Kosong",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.771832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kehausan.md",
+      "title": "Misteri Air Minum yang Menghilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.772834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kehidupan-santai.md",
+      "title": "Piknik Misterius dan Manajer Kantin Tersembunyi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.772834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kekenyangan.md",
+      "title": "Petualangan Gastronomi di Museum Makanan Terbesar Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.772834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kelaparan.md",
+      "title": "Studi Tur Paling Lapar dalam Sejarah Pendidikan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.774135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kelelawar.md",
+      "title": "Kunjungan Studi Tur, Kelelawar, dan Rahasia Gelap di Gua Cangkang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.774135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.774135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Terlalu Pintar untuk Dipukul",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.775413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kepanasan.md",
+      "title": "Misteri Kipas Angin yang Tidak Pernah Nyala",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.775413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kepiting.md",
+      "title": "Studi Tur, Kepiting, dan Misteri yang Menggelikan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.776415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang Terbesar di Pantai Utara",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.776415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-keripik.md",
+      "title": "Misteri Keripik yang Hilang di Museum Kuliner Nusantara",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.776415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kerupuk.md",
+      "title": "Misteri Kerupuk Tak Terpecahkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.777679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kesepian.md",
+      "title": "Anak SD dan Misteri Kesepian di Kebun Stroberi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.777679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kisah-petualangan.md",
+      "title": "Petualangan Tak Terduga ke Museum Jam Tangan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.778792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kliping-berita.md",
+      "title": "Rekaman Misteri di Balik Tumpukan Kliping",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.779388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-koboi.md",
+      "title": "Koboi di Museum dan Misteri Topi Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.779388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-koleksi-perangko.md",
+      "title": "Kunjungan Studi Tur ke Museum Perangko Terbesar di Dunia yang Ternyata Tidak Memiliki Perangko",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.780391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kombinasi-warna.md",
+      "title": "Warna yang Hilang di Museum Palet Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.780391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-komputer-kuantum.md",
+      "title": "Ketika Murid SD dan Komputer Kuantum Berkolaborasi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.781333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kopi-instan.md",
+      "title": "Rahasia Kopi Instan dan Studi Tur ke Pabrik Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.781333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kosmetik.md",
+      "title": "Studi Tur SD dan Misteri Krim Muka Ajaib",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.781333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kota-bawah-tanah.md",
+      "title": "Petualangan Murid SD dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.782796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kriteria-barang-mewah.md",
+      "title": "Studi Tur dan Filosofi Barang Mewah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.782796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kuda-terbang.md",
+      "title": "Studi Tur Paling Tidak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.782796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kuliner-ekstrim.md",
+      "title": "Petualangan Lidah Kecil di Festival Rasa Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.783799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kunang-kunang.md",
+      "title": "Petualangan Misterius di Lembah Kunang-Kunang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.784542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kura-kura.md",
+      "title": "Studi Tur yang Tak Terlupakan ke Dunia Kura-Kura",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.784542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Terenak di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.785544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lagu-pengantar-tidur.md",
+      "title": "Murid SD dan Rahasia Lagu Pengantar Tidur di Museum Nasional Mendengkur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.785544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lampu-hemat-energi.md",
+      "title": "Hari Ketika Murid SD Belajar dari Lampu Hemat Energi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.785544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Anak-Anak yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.786868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lauk-pauk.md",
+      "title": "Misi Rahasia Nasi Padang di Museum Kuliner Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.786868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-laut-dalam.md",
+      "title": "Petualangan Tak Terduga di Laut Dalam",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.786868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lelucon.md",
+      "title": "Petualangan Studi Tur ke Pabrik Karet Gelang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.788163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lemari-besi.md",
+      "title": "Ketika Studi Tur SD Berubah Menjadi Operasi Lemari Besi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.788163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-libur-panjang.md",
+      "title": "Studi Tur Yang Berakhir Dengan Panduan Wisata Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.789165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lorong-bawah-tanah.md",
+      "title": "Petualangan di Lorong Bawah Tanah dan Misteri Stiker Kehormatan Sekolah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.789165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lukisan-abstrak.md",
+      "title": "Ketika Seni Abstrak Bertemu Anak-Anak SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.789165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lukisan-gua.md",
+      "title": "Misteri di Gua Sepatu Tiga Puluh Tujuh",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.790457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lumba-lumba.md",
+      "title": "Lumba-Lumba, Sandwich, dan Misteri Kolam Tak Berdasar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.790457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-lupa.md",
+      "title": "Studi Tur yang Lupa Segalanya",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.790457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-makan.md",
+      "title": "Studi Tur SD dan Misteri Makan Siang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.791460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-makanan-fermentasi.md",
+      "title": "Petualangan Bau Misterius di Pabrik Kimchi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.791460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mandi.md",
+      "title": "Studi Tur ke Pabrik Sabun: Sebuah Kisah Basah yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.792763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-manusia-masa-depan.md",
+      "title": "Perjalanan Lapangan ke Masa Depan yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.792763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-manusia-purba.md",
+      "title": "Kunjungan Lapangan ke Zaman Purba yang Sangat Tidak Direncanakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.792763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-marketing.md",
+      "title": "Ekspedisi Murid SD ke Pabrik Es Krim yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.794111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-martabak.md",
+      "title": "Misteri Martabak dan Anak-Anak SD yang Terlalu Pintar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.794111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Anak-Anak SD yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.794111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-matahari-terbenam.md",
+      "title": "Misteri Matahari Terbenam dan Kode Rahasia di Bukit Ceria",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.795114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-matahari-terbit.md",
+      "title": "Studi Tur Murid SD yang Melacak Matahari",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.795114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-matematika.md",
+      "title": "Misteri Matematika di Pabrik Keripik Kentang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.796438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-memasak.md",
+      "title": "Studi Tur ke Akademi Masak Tak Kasatmata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.796438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-membaca-terbalik.md",
+      "title": "Misteri Membaca Terbalik di Museum Sejarah Paling Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.797266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-membaca.md",
+      "title": "Petualangan Membaca di Perpustakaan Paling Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.797266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mengantuk.md",
+      "title": "Studi Tur dan Misteri Kelas Paling Mengantuk",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.798268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mengetik.md",
+      "title": "Pengalaman Studi Tur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.798268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-menguap-ngantuk.md",
+      "title": "Wisata Edukasi Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.799078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mental-baja.md",
+      "title": "Studi Tur Penuh Logam Mulia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.799078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mikroskop.md",
+      "title": "Studi Tur yang Mengungkap Dunia Kecil yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.799078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mimpi-buruk.md",
+      "title": "Studi Tur ke Museum Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.800441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mimpi.md",
+      "title": "Tur Impian dan Kebangkitan Sandwich Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.800441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-miniatur-hewan-plastik.md",
+      "title": "Rahasia Miniatur Hewan Plastik di Museum Paling Membosankan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.801444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-minuman-non-alkohol.md",
+      "title": "Misteri Pabrik Soda yang Tak Pernah Meletup",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.802008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-minuman-soda.md",
+      "title": "Misteri Soda yang Menggeletup di Pabrik Minuman",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.802008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-minyak-angin.md",
+      "title": "Petualangan Aroma Misterius di Kebun Botani",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.803010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT dan Tur Sekolah yang Terlalu Nyata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.803010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-msg-monosodium-glutamat.md",
+      "title": "Misteri Gurih yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.803010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-mumi-mesir.md",
+      "title": "Studi Tur dan Mumi yang Lebih Pintar dari Guru",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.804330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-musik-instrumental.md",
+      "title": "Orkestra Misterius dan Studi Tur Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.804330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-musim-gugur.md",
+      "title": "Misteri Daun Gugur dan Murid-Murid SD yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.804330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-nada-musik.md",
+      "title": "Simfoni Kacau di Balai Suara Kota",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.805683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-nafsu-makan.md",
+      "title": "Studi Tur dan Misteri Kantin yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.805683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-nasi.md",
+      "title": "Misteri Nasi yang Hilang di Museum Karbohidrat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.805683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-naskah-kuno.md",
+      "title": "Petualangan Naskah Kuno dan Rompi Antipeluru untuk Emosi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.806999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-nelayan.md",
+      "title": "Misteri Rahasia di Laut Dangkal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.806999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-nostalgia.md",
+      "title": "Antara Roti Tawar dan Sejarah Kuno",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.808001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-novel-klasik.md",
+      "title": "Perjalanan Studi Tur yang Berakhir di Halaman Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.808001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-obat-batuk-sirup.md",
+      "title": "Rombongan SD dan Misteri Sirup Batuk",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.809001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-obat-nyamuk.md",
+      "title": "Misteri Obat Nyamuk di Balik Taman Serangga Edukatif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.809001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-olahraga-tinju.md",
+      "title": "Petualangan Studi Tur dan Rahasia Tinju",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.810084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-otak-yang-cerdas.md",
+      "title": "Studi Tur dan Misteri Otak Super Jenius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.810084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Studi Tur Paling Menghibur dan Sedikit Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.811015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-papan-reklame.md",
+      "title": "Ekskursi Penuh Drama dan Papan Reklame Ajaib",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.811015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-paracetamol.md",
+      "title": "Misteri Kotak Paracetamol di Pabrik Pengolahan Sirup Rasa Stroberi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.812017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pasar-tradisional.md",
+      "title": "Petualangan Kelas 4B dan Misteri Timun Sumo",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.812017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pedang-plastik.md",
+      "title": "Kejadian Aneh di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.812828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pejalan-kaki.md",
+      "title": "Studi Tur Murid SD dan Misteri Pejalan Kaki yang Terus Berjalan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.812828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pelangi-sore.md",
+      "title": "Hujan Rintik dan Rahasia Pelangi yang Tertunda",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.812828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pembaca-berita.md",
+      "title": "Kekacauan Studi Tur di Studio Berita",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.814222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penemuan-bersejarah.md",
+      "title": "Misteri Sendok Raksasa di Lembah Kecil",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.814744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pengetahuan-trivia.md",
+      "title": "Petualangan Trivial di Pabrik Pensil Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.814744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penggemukan-ternak.md",
+      "title": "Petualangan Murid SD dan Misteri Sapi Super Gemuk",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.815717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penghuni-apartemen.md",
+      "title": "Hari Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.815717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penghuni-gua.md",
+      "title": "Studi Tur ke Gua dan Misteri Sandwich Keju",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.816788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penjual-kaki-lima.md",
+      "title": "Misteri Bakso Keliling dan Studi Tur yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.816788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penyakit-karangan.md",
+      "title": "Misteri Studi Tur dan Epidemi Penyakit Karangan di Pabrik Kertas Bekas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.816788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-penyu.md",
+      "title": "Hari Dimana Penyu Menjadi Guru",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.818226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perang-makanan.md",
+      "title": "Kekacauan Studi Tur dan Kebangkitan Revolusi Kafetaria",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.818226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perayaan-tahun-baru.md",
+      "title": "Ketika Studi Tur SD Bertemu Perayaan Tahun Baru",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.818226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perbaikan-jalan.md",
+      "title": "Tur Misterius ke Pusat Perbaikan Jalan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.819655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perbaikan-rumah.md",
+      "title": "Kelas Hari Ini Mengecat Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.819655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Piknik dan Misteri Jalan Tak Berujung",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.819655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perikanan.md",
+      "title": "Petualangan Kolam Ikan dan Misteri Sepatu Basah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.820961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perisa-makanan-buatan.md",
+      "title": "Misteri Ajaib di Pabrik Perisa Buatan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.820961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perjalaman-antariksa.md",
+      "title": "Perjalanan Ke Planet Kacang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.821964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perjalanan-darat.md",
+      "title": "Petualangan Misteri di Bus Sekolah Anti-Gravitasi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.822452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perjalanan-laut.md",
+      "title": "Kapal Penjelajah Mitos dan Misteri Ikan Malas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.822452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-perjalanan-udara.md",
+      "title": "Penerbangan Edukatif Terpanjang yang Pernah Ada",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.823453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-permainan-kartu.md",
+      "title": "Kartu dan Kekacauan di Museum Patung Lilin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.823453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-permainan-sulap.md",
+      "title": "Studi Tur Kelas Lima dan Misteri Sulap Pak Gufron",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.824454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-permainan-ular-tangga.md",
+      "title": "Petualangan di Museum Ular Tangga Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.824454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-permen-coklat.md",
+      "title": "Misteri Permen Coklat dan Studi Tur ke Pabrik Tersamar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.825520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-permen-rasa-baru.md",
+      "title": "Misteri Permen dengan Rasa yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.825520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-persaingan-antar-kementrian.md",
+      "title": "Perjalanan Studi yang Mengubah Ekosistem Politik Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.826353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Kebun Binatang Eksperimen",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.826353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Botani dan Misteri Bawang yang Menangis",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.827354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pesawat-antik.md",
+      "title": "Murid SD dan Pesawat Antik yang Ternyata Bisa Dimakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.827354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pesta-tidak-jelas.md",
+      "title": "Studi Tur ke Museum Garpu dan Pesta Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.827354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-peta-dunia.md",
+      "title": "Studi Tur ke Dunia yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.828759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-petir-menyambar.md",
+      "title": "Petir, Anak SD, dan Misteri di Bukit Konyol",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.828759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-piano.md",
+      "title": "Petualangan Musik di Balik Piano Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.828759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pikiran.md",
+      "title": "Piknik Pikiran dan Misteri Keajaiban Otak",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.830072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pintu-gerbang.md",
+      "title": "Pintu Gerbang yang Membingungkan Secara Akademis",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.830072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-piring-terbang.md",
+      "title": "Studi Tur Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.831075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pisau.md",
+      "title": "Pisau, Anak SD, dan Studi Tur yang (Hampir) Terlalu Tajam",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.831624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pistol-air.md",
+      "title": "Kekacauan Terselubung di Museum Air Tawar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.831624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pizza.md",
+      "title": "Petualangan Studi Tur dan Misteri Pizza yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.831624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-plester-luka.md",
+      "title": "Misteri di Balik Museum Plester Luka",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.832762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pohon-tertinggi.md",
+      "title": "Misteri Tur Sekolah dan Pohon Tertinggi yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.833519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-politik-nasional.md",
+      "title": "Ketika Murid SD Menyelamatkan Negara",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.833519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pomade.md",
+      "title": "Studi Tur yang Mengkilap",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.834520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-poster-pengumuman.md",
+      "title": "Misteri Poster dan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.834520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-printer-makanan-3D.md",
+      "title": "Studi Tur dan Printer Makanan 3D yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.835305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-procrastination.md",
+      "title": "Petualangan Penuh Penundaan di Museum Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.835305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-protein-shake.md",
+      "title": "Kunjungan Lapangan ke Pabrik Protein Shake dan Misteri Botol yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.835305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pupuk-kandang.md",
+      "title": "Petualangan Agung di Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.836795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-putri-duyung.md",
+      "title": "Petualangan Tak Terduga di Tepi Pantai",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.836795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rakit.md",
+      "title": "Petualangan Epik SD Harapan Nusantara di Sungai yang Salah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.837796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rambu-lalu-lintas-baru.md",
+      "title": "Ekskursi Ajaib ke Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.837796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rambut-palsu.md",
+      "title": "Misteri Pemandu Botak dan Pabrik Rambut Palsu",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.837796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Studi Tur yang Salah Arah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.839156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ransum-makanan.md",
+      "title": "Piknik Paling Revolusioner",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.839156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rasa-malas.md",
+      "title": "Studi Tur Paling Tidak Produktif di Sejarah Pendidikan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.840672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rasa-penasaran.md",
+      "title": "Misteri Besar di Taman Fosil",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.840672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rasi-bintang.md",
+      "title": "Studi Tur ke Planetarium dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.841799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rawa-yang-seram.md",
+      "title": "Guru, Rawa, dan Misteri Sarapan Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.841799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rejeki-nomplok.md",
+      "title": "Studi Tur dan Misteri Warisan Kakek Penjual Bakwan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.842802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-reklamasi-pantai.md",
+      "title": "Studi Tur SD dan Misteri Bukit Pasir Ajaib",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.842802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rempah-rempah.md",
+      "title": "Ketika Murid-Murid SD Belajar Bahwa Kayu Manis Adalah Cabang Pohon yang Sangat Ambisius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.843904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rental-kendaraan-aneh.md",
+      "title": "Studi Tur Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.843904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-resep-nenek.md",
+      "title": "Misteri Kue Tak Kasatmata di Museum Bumbu Rahasia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.844904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-restoran.md",
+      "title": "Restoran Misterius dan Sekolah Dasar yang Lapar",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.844904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ribuan-akun-gmail.md",
+      "title": "Misteri Ribuan Gmail dan Studi Tur yang Tak Terlupakan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.845943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-robot.md",
+      "title": "Petualangan Edukatif dan Robot yang Penuh Perhitungan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.845943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kurikulum yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.846989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-rusa.md",
+      "title": "Rusa yang Hampir Mengajukan Komplain Resmi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.846989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sambal-pedas.md",
+      "title": "Sambal Pedas dan Studi Tur Paling Panas",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.847991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjalanan Studi Tur dan Misteri Ninja yang Tidak Sengaja",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.847991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Studi Tur ke Museum Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.848854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-science-fiction.md",
+      "title": "Petualangan Studi Tur ke Laboratorium Rahasia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.848854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sejarah.md",
+      "title": "Misteri di Museum Kuno yang Terlalu Bersih",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.848854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sekolah-bagi-calon-supervillain.md",
+      "title": "Studi Tur Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.849947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-selfie.md",
+      "title": "Studi Tur dan Misteri Selfie yang Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.849947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Rombongan SD Negeri 47",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.851185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-semboyan-perusahaan.md",
+      "title": "Studi Tur dan Semboyan: Petualangan ke Pabrik Tisu Basah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.851185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-senapan-mainan.md",
+      "title": "Perjalanan Studi Tur Paling Tidak Biasa dalam Sejarah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.852188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-seniman-jalanan.md",
+      "title": "Catatan Lapangan Panduan Seni Jalanan untuk Anak-Anak",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.852546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Misteri Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.852546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sepatu-roda.md",
+      "title": "Petualangan Sepatu Roda dan Misteri Museum yang Tidak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.853548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Studi Tur yang Menguji Logika",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.853548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-serangan-hama.md",
+      "title": "Misteri Koloni Semut dan Studi Tur Paling Berkesan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.853548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-serangga.md",
+      "title": "Serangga Cerdas di Balik Lapangan Sekolah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.854855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-siaran-radio.md",
+      "title": "Siaran Langsung dari Bus Studi Tur",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.854855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sinar-laser.md",
+      "title": "Studi Tur Paling Mengilap",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.855858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-singkongubi.md",
+      "title": "Misteri Keripik Singkong Tak Pernah Garing",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.856282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sinyal-asap.md",
+      "title": "Petualangan Asap dan Anak SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.856282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sirkus.md",
+      "title": "Studi Tur ke Sirkus dengan Kekeliruan yang Menyegarkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.857284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sistem-operasi-DOS.md",
+      "title": "Studi Tur Paling Aneh di Dunia Teknologi Kuno",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.857284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sketsa-wajah.md",
+      "title": "Insiden Kolosal di Museum dan Misteri Topeng Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.858060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-skripsi-mahasiswa.md",
+      "title": "Ketika Studi Tur SD Bertemu Skripsi Mahasiswa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.858060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-soto-jenis-baru.md",
+      "title": "Soto Bening dan Misteri Bumbu Nomor 13",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.859062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sound-effects.md",
+      "title": "Misteri Sound Effect di Museum Alam Semesta",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.859062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Huru-Hara di Museum Paling Membosankan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.859062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-suara-atau-jejak-hewan.md",
+      "title": "Studi Tur Paling Membingungkan di Kebun Binatang Sunyi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.860366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-suara-bising.md",
+      "title": "Tamasya ke Pabrik Keheningan yang Tidak Tenang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.860366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-suara-jangkrik.md",
+      "title": "Ekspedisi Jangkrik dan Misteri Keheningan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.861370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sumber-energi.md",
+      "title": "Misteri Pembangkit Energi dari Keringat SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.861776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sumpit.md",
+      "title": "Studi Tur dan Sumpit yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.861776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sungai.md",
+      "title": "Wisata Pendidikan dan Misteri Sungai yang Tidak Mengalir",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.862778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-sunyi-senyap.md",
+      "title": "Ekskursi Hening ke Museum Keheningan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.862778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-supermarket.md",
+      "title": "Petualangan Murid SD di Lorong Supermarket yang Membingungkan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.862778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-supernova-bintang.md",
+      "title": "Supernova Di Tengah Petualangan Makan Siang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.864125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-surat-dalam-botol.md",
+      "title": "Petualangan Tak Terduga di Pantai Kelapa Pasrah",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.864125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-surplus-panen.md",
+      "title": "Ketika Murid SD Bertemu dengan Gudang Kentang Raksasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.864125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-suvenir-wisata.md",
+      "title": "Teka-Teki Magnet Misterius di Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.865430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-taman-bunga-liar.md",
+      "title": "Perkara Studi Tur, Taman Bunga Liar, dan Kacamata Besar Pak Bowo",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.865430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tambak-ikan.md",
+      "title": "Petualangan Murid SD dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.866432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tanaman-karnivora.md",
+      "title": "Petualangan Lapar di Taman Botani",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.866432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tanaman-langka.md",
+      "title": "Misteri Botani dan Kebisingan Anak-anak",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.867348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kentang Berasa Stroberi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.867348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tanda-baca-tambahan.md",
+      "title": "Studi Tur ke Museum Tanda Baca Interaktif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.868350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tanda-tangan.md",
+      "title": "Tanda Tangan Rahasia di Balik Studi Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.868350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tarian-hujan.md",
+      "title": "Misteri Gerimis di Kebun Botani",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.868350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tas-belanja.md",
+      "title": "Studi Tur dan Fenomena Tas Belanja Yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.869717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tata-bahasa.md",
+      "title": "Perjalanan Misteri di Museum Tata Bahasa",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.869717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-teka-teki.md",
+      "title": "Misteri Kereta Miniatur di Museum Paling Membosankan Sedunia",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.869717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-telegram.md",
+      "title": "Kunjungan Lapangan ke Museum Telegram dan Misteri Ayam Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.871081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-telepati.md",
+      "title": "Piknik Pikiran dan Misteri Sandwich Hilang",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.871081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-telur-mata-sapi.md",
+      "title": "Studi Tur dan Misteri Telur Mata Sapi",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.872083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tenaga-nuklir.md",
+      "title": "Petualangan Tak Terduga di Pembangkit Listrik Tenaga Nuklir",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.872083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-teropong.md",
+      "title": "Misteri Teropong dan Studi Tur ke Bukit Langit",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.872083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tersandung.md",
+      "title": "Studi Tur dan Misteri Tangga Tak Kasatmata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.873404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tidur.md",
+      "title": "Misteri studi tur dan fenomena tidur massal",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.873404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-toko-buku-loak.md",
+      "title": "Misteri Buku yang Hilang dan Kelas Tur SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.873404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tokoh-figuran.md",
+      "title": "Panduan Galeri Seni dan Pesta Plesteran",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.874406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.874406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-traktiran.md",
+      "title": "Petualangan Studi Tur dan Misteri Traktiran Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.875623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-traktor.md",
+      "title": "Traktor dan Rahasia Perkebunan Misterius",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.875623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-trenggiling.md",
+      "title": "Petualangan Tak Terduga di Kebun Binatang Trenggiling",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.876625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-tulisan-sandi.md",
+      "title": "Misteri Sandal yang Hilang di Museum Nasional",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.876625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-turis-dari-planet-lain.md",
+      "title": "Perjalanan Studi Tur yang Hampir Menghancurkan Ekonomi Antarplanet",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.876625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-udara-pegunungan.md",
+      "title": "Petualangan Aroma Pegunungan dan Misteri Kertas Izin",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.877959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-ukiran-tangan.md",
+      "title": "Ukiran Tangan Misterius dan Studi Tur SD yang Tak Terduga",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.877959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-vampir.md",
+      "title": "Vampir di Kebun Teh Bukit Asap",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.877959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-vitamin-C.md",
+      "title": "Studi Tur ke Pabrik Jeruk: Ketika Vitamin C Menjadi Sorotan Utama",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.879270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-waktu.md",
+      "title": "Alarm Jam 9 dan Misteri Wisata Pendidikan SD",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.879270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Rahasia Keripik Tak Terlihat",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.880272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Kunjungan ke Kebun Binatang Malam Hari",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.880272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-wisata-alam.md",
+      "title": "Kejadian Tak Terduga di Taman Nasional Lembah Ceria",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.881092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-wisata-kota.md",
+      "title": "Petualangan Para Murid SD dan Misteri Panduan Wisata",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.881092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-zebra.md",
+      "title": "Misteri Zebra yang Kehilangan Garis",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.882094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-zombie.md",
+      "title": "Tur Edukasi yang Terlalu Edukatif",
+      "path": "chatgpt/benda/Studi Tur Murid-murid SD/studi-tur-murid-murid-SD-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.882094+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1850,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1850,
+  "lastUpdated": "2025-05-09T03:24:10.432408+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Rasa Penasaran",
+  "path": "chatgpt/benda/Rasa Penasaran",
+  "files": [
+    {
+      "name": "rasa-penasaran-Ayam.md",
+      "title": "Misteri Besar di Balik Ayam yang Selalu Berlari Ke Arah Utara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.976084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Balon-Udara.md",
+      "title": "Misteri Udara: Kasus Balon Curiga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.977084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Klub Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.978084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.978084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Batu-Bata.md",
+      "title": "Misteri Batu Bata yang Tidak Menentu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.979084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Bawang-Putih.md",
+      "title": "Misteri Aroma Tak Terpecahkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.979084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Bebek.md",
+      "title": "Misteri Bebek yang Tidak Pernah Memandang Ke Belakang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.979084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Beras.md",
+      "title": "Misteri Beras Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.980084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Klub Pecinta Keajaiban",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.981085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Kebiasaan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.981085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Bunga-Mawar.md",
+      "title": "Misteri Mawar yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.982085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Cendol.md",
+      "title": "Rasa Penasaran dan Misteri Cendol yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.982085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Cermin.md",
+      "title": "Misteri Cermin yang Tidak Pernah Mengembalikan Wajah yang Sama",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.982085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.983086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.983086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Yang Memecah Belah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.984086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Donat.md",
+      "title": "Misteri Donat Lubang Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.985085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Drama-Radio.md",
+      "title": "Misteri Drama Radio yang Mengudara Tengah Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.985085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Ember-air.md",
+      "title": "Misteri Ember Air di Tengah Taman Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.986086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Gamelan.md",
+      "title": "Misteri Gamelan Hilang di Desa Tersembunyi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.986086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Gelas.md",
+      "title": "Misteri Gelas yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.987087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Gudang.md",
+      "title": "Misteri Gudang dengan Pintu yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.987087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Halaman-rumah.md",
+      "title": "Misteri Tanah Tak Tersentuh di Halaman Belakang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.988087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Ikan-tuna.md",
+      "title": "Misteri Tuna di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.988087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tidak Pernah Berujung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.989087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding yang Berdetak Mundur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.989087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Jendela.md",
+      "title": "Misteri di Balik Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.990087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Jeruk.md",
+      "title": "Misteri Jeruk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.990087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kacang.md",
+      "title": "Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.991087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kalkulator.md",
+      "title": "Misteri Kalkulator yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.991087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kambing.md",
+      "title": "Misteri Kambing yang Tidak Menoleh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.991087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kasur.md",
+      "title": "Misteri Kasur yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.992339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kebun-binatang.md",
+      "title": "Misteri Besar di Kandang Tapir",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.992339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Keju.md",
+      "title": "Misteri Keju yang Menghilang di Malam Penuh Puzzling",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.993339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Membingungkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.993339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng yang Tidak Kunjung Dingin",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.994339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kerajinan-tangan.md",
+      "title": "Kejahatan Misterius di Klub Perajut dan Sebuah Teori Konspirasi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.994339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Keranjang.md",
+      "title": "Misteri Keranjang yang Mengguncang Desa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.995338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kereta-Api.md",
+      "title": "Misteri Tiket Sepanjang Masa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.995338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kertas.md",
+      "title": "Misteri Surat yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.996340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin yang Membuat Orang Bertanya-tanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.996340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Klub Penasaran Gading Melati",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.997338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Korek-Api.md",
+      "title": "Misteri Korek Api yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.997338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kue-lebaran.md",
+      "title": "Misteri Toko Kue Lebaran yang Selalu Kehabisan Kue",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.998339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Kunci-Gembok.md",
+      "title": "Misteri Gembok yang Tidak Terkunci Tapi Terkunci",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.998339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak di Tengah Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.999339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu dan Penasaran yang Membingungkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:40.999339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Lilin.md",
+      "title": "Misteri Lilin yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.000339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Lonceng.md",
+      "title": "Lonceng Misterius di Desa Tanpa Gereja",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.000339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Madu-Murni.md",
+      "title": "Misteri di Balik Kehidupan Lebah dan Seorang Mantan Ilmuwan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.001340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Mainan-Anak-anak.md",
+      "title": "Misteri di Balik Pabrik Mainan yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.001340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Mangga.md",
+      "title": "Misteri Mangga yang Menggoda Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.002340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Meja.md",
+      "title": "Misteri Meja yang Tak Pernah Bergerak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.002340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Menu-sarapan.md",
+      "title": "Misteri di Balik Omelet Tanpa Telur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.003443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Kecurigaan yang Merebus",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.003443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Festival Nanas Kaleng Nasional",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.004442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Nyamuk.md",
+      "title": "Nyamuk Nyamuk dan Misteri Bau Sitrus",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.004442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Obeng.md",
+      "title": "Misteri Obeng yang Tidak Bisa Dicari Akhirnya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.005441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Oreo.md",
+      "title": "Misteri Oreo dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.005441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Pakan-Ternak.md",
+      "title": "Misteri Granola untuk Sapi di Desa Ujung Ladang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.006441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Paku.md",
+      "title": "Misteri Paku Emas Dan Klub yang Terlalu Serius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.006441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Panci.md",
+      "title": "Misteri Panci yang Tidak Pernah Bisa Meletup",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.007442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Patung.md",
+      "title": "Misteri Patung yang Tak Pernah Ditinggalkan Sendirian",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.007442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Pelelangan.md",
+      "title": "Lelang Misteri dan Kejutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.008442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Permen-Karet.md",
+      "title": "Misteri Besar di Balik Permen Karet Tak Kunyah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.008442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Piring.md",
+      "title": "Misteri Piring Tak Berujung di Festival Kuliner",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.009444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Pisang.md",
+      "title": "Misteri Pisang yang Tidak Pernah Dikupas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.009444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Tidak Mau Jatuh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.010442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar dan Klub Peneliti Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.010442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Roti-Tawar.md",
+      "title": "Roti Tawar dan Misteri di Warung Pak Bimo",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.011443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Sabun.md",
+      "title": "Misteri Sabun yang Menghilang di Kamar Mandi Komunal",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.011443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.012443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Sapi.md",
+      "title": "Misteri Sapi yang Selalu Menghadap Utara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.012443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sapu-Lidi.md",
+      "title": "Misteri Klub Sapu Lidi dan Rahasia yang Tersembunyi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.013444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang Hilang di Desa Paling Membosankan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.013444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Selang-Air.md",
+      "title": "Misteri Air yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.014444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Semangka.md",
+      "title": "Misteri Besar Semangka di Wisma Pandan Wangi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.014444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.015444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sepatu.md",
+      "title": "Misteri Sepatu Berpasangan yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.015444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Setrika.md",
+      "title": "Misteri Setrika yang Menguap di Tengah Pemilu Ketua RT",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.016444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Klub Rahasia Tentang Kebiasaan Buruk",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.016444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sisir.md",
+      "title": "Misteri Sisir yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.017444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sofa.md",
+      "title": "Sofa dan Misteri yang Tak Terjawab",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.017444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Sosis.md",
+      "title": "Misteri Aroma Sosis di Tengah Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.018445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Sprei.md",
+      "title": "Misteri Sprei Tak Terpecahkan di Wisma Pak Cipto",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.018445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.019446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.019446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Kode Rahasia di Lorong 3B",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.020445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Teh-Hijau.md",
+      "title": "Misteri Daun Hijau yang Nekat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.020445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Rahasia di Balik Rasa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.021446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.021446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Terompet.md",
+      "title": "Misteri Terompet dan Ketiadaan Suara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.022445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.022445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Uang-receh.md",
+      "title": "Misteri Heboh di Balik Mesin Penukar Uang Receh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.023446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Balik Tirai Merah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.023446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-Wortel.md",
+      "title": "Misteri Klub Wortel di Balik Tirai Hijau",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.024446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-Yoghurt.md",
+      "title": "Kafe Misterius dan Rahasia Yoghurt yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.024446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-action-figure.md",
+      "title": "Misteri di Balik Kehancuran Koleksi Action Figure",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.024446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-akrobat.md",
+      "title": "Misteri Klub Akrobatik dan Kaus Kaki yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.025555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-akuarium.md",
+      "title": "Misteri Akuarium yang Tak Terbaca",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.026559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-album-foto.md",
+      "title": "Album Foto yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.026559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-alien-miskroskopis.md",
+      "title": "Mikroba dari Planet Sebelah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.026559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-alternatif-dari-internet.md",
+      "title": "Misteri Besar Algoritma Kucing Ajaib",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.027560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-alun-alun.md",
+      "title": "Misteri Alun-Alun dan Kursi yang Tak Pernah Diduduki",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.028560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-alur-cerita.md",
+      "title": "Misteri Kucing yang Tidak Pernah Melihat Kucing Lain",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.028560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-anggota-DPR.md",
+      "title": "Rapat DPR Tentang Kenapa Kipas Angin Selalu Berputar ke Arah yang Sama",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.028560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-angin-ribut.md",
+      "title": "Misteri Angin Ribut di Kampung Melayang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.029559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-angin.md",
+      "title": "Misteri Angin yang Membalikkan Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.029559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-anjing-laut.md",
+      "title": "Misteri Anjing Laut dan Kursi Biru di Tepi Pantai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.030560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-arsip-digital.md",
+      "title": "Misteri Kode Rahasia di Balik Arsip Digital",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.030560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia Klub Pecinta Anggur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.031559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-asam-cuka.md",
+      "title": "Misteri Asam Cuka dan Rasa Penasaran yang Tak Terbendung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.031559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polis Asuransi Melawan Hiu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.032560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-audisi-superhero.md",
+      "title": "Perebutan Jubah Pahlawan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.032560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-awan-mendung.md",
+      "title": "Misteri Mendung di Atas Toko Roti Pak Surya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.033560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-ayam-goreng.md",
+      "title": "Konspirasi Ayam Goreng dan Klub Rahasia Pengendus Aroma",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.033560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-badai-salju.md",
+      "title": "Misteri Serius di Tengah Salju yang Tidak Serius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.034561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bajak-laut.md",
+      "title": "Misteri Peta Harta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.034561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-baju-baru.md",
+      "title": "Misteri Baju Baru yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.035561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-baju-bekas.md",
+      "title": "Misteri Toko Baju Bekas dan Rasa Penasaran yang Tak Kunjung Padam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.035561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-baju-hazmat.md",
+      "title": "Misteri Bau yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.036561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bakso.md",
+      "title": "Misteri Bakso Terkutuk di Desa Tanjung Lembu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.036561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Klub Kebugaran Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.037561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-banjir.md",
+      "title": "Misteri Banjir dan Klub Penyelam di Atas Gunung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.037561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Sendok Elektrik Anti-Getar dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.038562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-barang-retro.md",
+      "title": "Klub Rahasia dan Kaset VHS Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.038562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-barang-teraneh-yang-dijual-online.md",
+      "title": "Kursi Merah Misterius dan Rahasia Pengiriman Berantai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.039561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bayangan.md",
+      "title": "Misteri Meja yang Selalu Bergeser",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.039561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Peneliti yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.040562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bekal-makanan.md",
+      "title": "Misteri Bekal yang Hilang di Perjalanan Pulang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.040562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bekal-piknik.md",
+      "title": "Piknik Misterius di Bukit Seribu Sandwich",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.041562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-belalang.md",
+      "title": "Misteri Belalang dan Rasa Penasaran di Balik Jendela",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.041562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-belanja-bulanan.md",
+      "title": "Misteri Kulkas yang Selalu Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.042563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Kacang Raksasa di Orbit Jupiter",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.043563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berenang.md",
+      "title": "Rahasia Kolam Renang Paling Mencurigakan di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.043563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berita-dunia.md",
+      "title": "Konferensi Pers Aneh di Tengah Kegilaan Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.043563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berjalan-mundur.md",
+      "title": "Misteri Orang-Orang Yang Berjalan Mundur di Desa Maju Jaya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.044960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berkedip.md",
+      "title": "Misteri Kedipan di Ruang Rapat Departemen Keanehan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.044960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berkemah.md",
+      "title": "Tenda Misteri dan Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.045964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berkeringat.md",
+      "title": "Misteri Keringat yang Lebih Pintar dari Otak Kita",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.045964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-berlari.md",
+      "title": "Misteri Lari Pagi dan Sepatu yang Selalu Tertinggal",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.046964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bernyanyi.md",
+      "title": "Seminar Nasional Penemuan Nada Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.046964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bersih-bersih-mingguan.md",
+      "title": "Misteri Sarung Tangan yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.046964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bersin.md",
+      "title": "Misteri Bersin yang Mengguncang Desa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.047965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-beruang.md",
+      "title": "Misteri Penghilang Madu dan Beruang yang Berpendidikan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.047965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bicara-cepat.md",
+      "title": "Sepeda dan Misteri Toko Roti Malam Hari",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.048964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bintang-jatuh.md",
+      "title": "Malam Jatuh dan Misteri Tukang Pos",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.048964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bintang-laut.md",
+      "title": "Misteri Bintang Laut yang Membuat Kepala Gatal",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.049964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-biografi.md",
+      "title": "Misteri Biografi Penulis Catatan Belanja Terkenal",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.049964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bioluminescence.md",
+      "title": "Lampu Hijau Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.050965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-biskuit.md",
+      "title": "Misteri Biskuit yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.050965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto dan Misteri Cangkir Kopi yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.052323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bola-plastik.md",
+      "title": "Misteri Bola Plastik yang Menggelinding Tanpa Alasan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.052323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-bonus-pembelian.md",
+      "title": "Strategi Insentif dan Misteri Sepatu Ajaib",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.052323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-buah-ara.md",
+      "title": "Misteri Buah Ara di Balik Toko Gorden",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.053748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-buah-labu.md",
+      "title": "Misteri Labu dan Klub Penasaran Desa Kerdil",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.053748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-buah-segar.md",
+      "title": "Misteri Terbesar di Pasar Buah Pak Bahtiar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.055142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-budaya-amerika-americana.md",
+      "title": "Misteri di Balik Restoran Pancake 24 Jam yang Selalu Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.055142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-budaya-jepang.md",
+      "title": "Misteri Kucing Samurai yang Mencari Celana",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.055142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-budaya-mesir-kuno.md",
+      "title": "Misteri Sphinx yang Kehilangan Kumisnya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.056570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet yang Selalu Basah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.056570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-budaya-viking.md",
+      "title": "Rahasia Kapak yang Tak Pernah Tumpul",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.056570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Terlarang yang Tak Terduga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.057995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-bulan-purnama.md",
+      "title": "Misteri Bulan Purnama dan Rasa Penasaran Sang Tukang Jamu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.057995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-burung-bangau.md",
+      "title": "Misteri Bangau dan Klub Penasaran Terbaik Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.059072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-burung-merak.md",
+      "title": "Misteri Burung Merak dan Kunci yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.059072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-burung-merpati-pos.md",
+      "title": "Misteri Surat yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.059072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Misteri di Balik Plastik Hijau",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.060469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-burung-unta.md",
+      "title": "Burung Unta dan Misteri di Balik Peternakan Terpencil",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.060469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-cabai.md",
+      "title": "Misteri Cabai Kemerahan dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.061849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Kantor Pengelolaan Sepatu Bekas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.061849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-cegukan.md",
+      "title": "Misteri Cegukan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.062865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cincin yang Tak Terduga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.063875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-cerita-pendek.md",
+      "title": "Misteri Senter Tak Berkedip",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.063875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.064882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu Tak Kasatmata",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.064882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-danau.md",
+      "title": "Misteri Danau yang Terlalu Jujur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.065885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-daur-ulang.md",
+      "title": "Sampah Plastik dan Misteri Celengan Angsa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.065885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-desain-font.md",
+      "title": "Misteri Segitiga Helvetica",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.065885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-desain-logo.md",
+      "title": "Logo Misterius dan Klub Rahasia Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.066892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-dinding-tembok.md",
+      "title": "Misteri Tembok yang Membuat Orang Berhenti",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.066892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-donasisumbangan.md",
+      "title": "Klub Donasi Misterius dan Rahasia Taco Ilahi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.068119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-dosen-filsafat.md",
+      "title": "Misteri Gelas Kopi yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.068119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-drama-berseri.md",
+      "title": "Klub Misteri Tapal Kuda",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.068119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-drama-sekolah.md",
+      "title": "Misteri Ruang 13 yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.069216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-drum-alat-musik.md",
+      "title": "Misteri Drum yang Tak Pernah Berdentum",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.069216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-ekonomi-global.md",
+      "title": "Miliaran Dolar dan Misteri Celana Panjang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.070618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-ensiklopedia.md",
+      "title": "Misteri di Balik Ensiklopedia Bergambar Tanpa Gambar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.070618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-es-krim.md",
+      "title": "Misteri Toko Es Krim dengan Satu Rasa Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.070618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-es-teh.md",
+      "title": "Misteri Es Teh yang Tidak Pernah Cair",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.072036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-etalase-toko.md",
+      "title": "Rahasia di Balik Etalase Toko Paling Membingungkan di Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.072036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-fairytaledongeng.md",
+      "title": "Misteri Kambing Bertopeng di Desa Lembah Angin",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.072036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-fans-club.md",
+      "title": "Klub Penggemar Misterius dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.073463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Ritual Teh Tengah Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.073463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-film-berbiaya-murah.md",
+      "title": "Misteri Bioskop Murah yang Hampir Tidak Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.074867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-film-kartun.md",
+      "title": "Pengungkapan Misteri Kartun yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.074867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-firaun-mesir.md",
+      "title": "Misteri Kuburan Firaun dan Kalender yang Selalu Salah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.074867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-fosil.md",
+      "title": "Fosil yang Tidak Boleh Dinamai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.076265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-funitur-jenis-baru.md",
+      "title": "Kursi yang Mencatat Kehidupan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.076265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-galaksi-bintang.md",
+      "title": "Misteri Laboratorium Astrofisika dan Kucing dengan Nama Terpanjang di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.076265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-game-komputer.md",
+      "title": "Sang Pemain yang Tidak Pernah Menyentuh Keyboard",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.077713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gang-kecil.md",
+      "title": "Misteri Kucing-Kucingan di Gang Tersesat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.077713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Klub Penasaran Nasional",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.077713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gas-mulia.md",
+      "title": "Misteri Hebat Balon Helium yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.079144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Rasa Penasaran di Balik Kopi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.079144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gaya-hidup-alternatif.md",
+      "title": "Peradaban Sendal Jepit Rahasia di Tengah Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.080523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gaya-potongan-rambut.md",
+      "title": "Misteri Tukang Cukur dengan Teknik Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.080523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gedung-bertingkat.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai ke Lantai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.080523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun dan Ambisi Seorang Tukang Cuci",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.081950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-geografi.md",
+      "title": "Misteri Peta Kuno dan Desa yang Tertukar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.081950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gerakan-lambat.md",
+      "title": "Misteri Gerakan Lambat di Lorong Kantor",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.081950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Misteri di Atas Bukit",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.083400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gerimis.md",
+      "title": "Misteri Hujan yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.083400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gitar.md",
+      "title": "Misteri Nada yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.083400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Klub Golf dan Pencurian Bola Emas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.084873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-gosip-selebriti.md",
+      "title": "Konspirasi Kunyit Latte dan Skandal Bintang Film",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.084873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-gunung-berapi.md",
+      "title": "Misteri Lava yang Tak Pernah Mendidih",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.084873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-halilintar.md",
+      "title": "Petir Penasaran dan Rahasia Gigi Depan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.086327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-halte-bus.md",
+      "title": "Misteri Halte Bus yang Tidak Pernah Didatangi Bus",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.086327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-hantu.md",
+      "title": "Misteri Hantu dan Klub Pecinta Teka-Teki",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.087818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-harapan.md",
+      "title": "Kejadian yang Membingungkan di Balik Warung Soto",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.087818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-harmonika.md",
+      "title": "Misteri Harmoni Hilang di Taman Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.087818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-harta-karun.md",
+      "title": "Misteri Peta Celana Pendeta",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.089021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-helm.md",
+      "title": "Helm Misterius di Loker Gym",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.089021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-hewan-purba.md",
+      "title": "Klub Rahasia Paleontolog Pemula dan Misteri Telur Gigantis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.090020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-hujan-es.md",
+      "title": "Kejadian Tak Wajar di Desa Es Batu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.090020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-hukum-fisika.md",
+      "title": "Misteri Terceburnya Lari Cepat ke Dalam Kolam Renang Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.091021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf yang Tidak Pernah Dilihat Sebelumnya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.091021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-hutan-lebat.md",
+      "title": "Panduan Bertahan Hidup Dalam Hutan Yang Tidak Pernah Anda Masuki Sebelumnya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.092021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-hutan-yang-lebat.md",
+      "title": "Misteri Botani dan Teh Hangus",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.092021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ikan-asin.md",
+      "title": "Misteri Rasa Penasaran dan Ikan Asin yang Mengguncang Kampung Nelayan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.093022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ikan-hias.md",
+      "title": "Misteri Kolam Ikan dan Pesan Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.093022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ikan-hiu.md",
+      "title": "Misteri Kolam Renang dan Ikan Hiu yang Memunculkan Banyak Pertanyaan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.094021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ikan-mas.md",
+      "title": "Misteri Besar di Akuarium Umum",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.094021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-isi-dompet.md",
+      "title": "Misteri Uang Hilang di Kios Mang Ujang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.095022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-isi-kulkas.md",
+      "title": "Misteri Mayones yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.096021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-isyarat-tangan.md",
+      "title": "Misteri Gestur yang Penuh Kejutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.096021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-iuran-warga.md",
+      "title": "Rapat Warga dan Misteri Patung Berkomitmen",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.097022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-jalan-buntu.md",
+      "title": "Klub Misteri yang Tidak Pernah Bisa Memecahkan Misteri",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.097022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-jasa-pencucian.md",
+      "title": "Misteri Mesin Cuci Lantai Tiga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.098023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lapangan Golf yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.099023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-joged-dangdut.md",
+      "title": "Detektif Dangdut dan Misteri Langkah Goyang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.099023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-junk-food.md",
+      "title": "Rapat Rahasia di Balik Kemasan Keripik",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.100023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kabut-tebal.md",
+      "title": "Misteri Kabut dan Klub Teh Waktu Fajar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.100023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kacamata-baca.md",
+      "title": "Misteri Kacamata Ajaib yang Tidak Ajaib Sama Sekali",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.101022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kacamata.md",
+      "title": "Misteri Kacamata Nomor Lima Belas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.101022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kaligrafi.md",
+      "title": "Misteri Huruf Kecil 'r' yang Melenyapkan Seminar Kaligrafi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.102023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kamus.md",
+      "title": "Kamus, Kopi Hitam, dan Konspirasi Kosakata",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.102023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kantin-sekolah.md",
+      "title": "Misteri Sup Tak Berujung di Kantin Sekolah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.103023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Kursi di Pojok",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.103023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Teh Earl Grey yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.104024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kapal-pesiar.md",
+      "title": "Misteri Kursi Dek yang Selalu Basah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.105024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kapal-selam.md",
+      "title": "Misteri Kapal Selam di Taman Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.105024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-karakter-NPC.md",
+      "title": "Kucing Misterius dan Klub Pecinta Keju",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.106026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Klub Rahasia Penyewa Kost",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.106026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-keadaan-distopia.md",
+      "title": "Kota Tanpa Suara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.107024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-keadaan-utopia.md",
+      "title": "Taman Kota yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.107024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kebahagiaan.md",
+      "title": "Kucing yang Mendadak Menjadi Konsultan Psikologi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.108025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kebijakan-pajak-baru.md",
+      "title": "Pajak Aroma: Revolusi Fiskal yang Membingungkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.108025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kebingungan.md",
+      "title": "Misteri Jam Tangan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.109025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kebosanan.md",
+      "title": "Klub Kebosanan dan Misteri Tisu yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.109025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kebun-sayur.md",
+      "title": "Misteri di Balik Kentang Super Legendaris",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.109025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kecambah.md",
+      "title": "Misteri Kecambah yang Memicu Kekacauan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.110288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kedinginan.md",
+      "title": "Misteri Jaket yang Hilang di Desa Glacialis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.110288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kegalauan.md",
+      "title": "Misteri Celana Kusut di Jemuran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.111289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pasir yang Selalu Kembali",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.111289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kehabisan-persediaan.md",
+      "title": "Misteri di Balik Sarden Kering dan Peta yang Tidak Jelas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.112288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kehausan.md",
+      "title": "Klub Eksklusif Air Mineral Termahal di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.113289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kehidupan-santai.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.113289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kekenyangan.md",
+      "title": "Misteri Restoran Rahasia di Tengah Hutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.113289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kelaparan.md",
+      "title": "Misteri Kue Lapis yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.114289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kelelawar.md",
+      "title": "Misteri Gua Kelelawar dan Klub Penyuka Teh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.114289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Kursus Eksistensial yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.115385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Berkata Diam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.115385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kepanasan.md",
+      "title": "Misteri AC yang Menghilang di Kota Panas",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.116502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kepiting.md",
+      "title": "Misteri Kepiting Bertopi Fedora",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.116502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.117514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-keripik.md",
+      "title": "Keripik Misterius di Balik Pintu Nomor Tiga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.117514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kerupuk.md",
+      "title": "Misteri Kerupuk yang Menghilang di Udara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.118525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kesepian.md",
+      "title": "Pria yang Mencari Toko yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.118525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kisah-petualangan.md",
+      "title": "Misteri Di Balik Komunitas Pelari Pagi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.119537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Misteri yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.119537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-koboi.md",
+      "title": "Misteri Topi Koboi yang Selalu Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.120627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Surat Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.120627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kombinasi-warna.md",
+      "title": "Misteri Jas Biru Neon dan Perpaduan Warna yang Membingungkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.121637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-komputer-kuantum.md",
+      "title": "Ketika Kopi Tumpah di Keyboard Komputer Kuantum",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.121637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kopi-instan.md",
+      "title": "Misteri Bubuk Cokelat di Kantin Pak Bismo",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.122646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kosmetik.md",
+      "title": "Misteri Lipstik yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.122646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah dan Klub Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.123653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kriteria-barang-mewah.md",
+      "title": "Klub Jam Tangan yang Tidak Berdetak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.123653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kuda-terbang.md",
+      "title": "Ketika Rasa Penasaran dan Kuda Terbang Bertabrakan di Taman Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.124652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kuliner-ekstrim.md",
+      "title": "Klub Sushi Misterius di Balik Pasar Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.124652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang dan Teori Serangga Itu Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.125652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Paket Rahasia di Pinggir Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.125652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Nyaman yang Membuat Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.126653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lagu-pengantar-tidur.md",
+      "title": "Misteri Lagu Pengantar Tidur yang Membuat Semua Orang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.126653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi dan Klub Konspirasi di Balik Tirai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.127654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.127654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-lauk-pauk.md",
+      "title": "Misteri Tersembunyi di Balik Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.128653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-laut-dalam.md",
+      "title": "Misteri Gurita Pemalu dan Klub Selam Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.128653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-lelucon.md",
+      "title": "Misteri Hilangnya Kunci Sukses Pak Harto",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.129654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-lemari-besi.md",
+      "title": "Petualangan Membuka Lemari Besi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.129654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-libur-panjang.md",
+      "title": "Misteri Libur Panjang dan Komunitas Klub Pecinta Koran Kuno",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.130654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lorong-bawah-tanah.md",
+      "title": "Rahasia Lorong Bawah Tanah dan Sepiring Nasi Goreng Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.131654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.131654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Klub Filosofi Pinggir Tebing",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.132655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.132655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-lupa.md",
+      "title": "Misteri Kursi Kantor yang Terus Berputar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.133655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-makan.md",
+      "title": "Akademi Makan Tak Kasatmata",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.133655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-makanan-fermentasi.md",
+      "title": "Misteri di Balik Kimchi yang Mencurigakan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.134656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-mandi.md",
+      "title": "Misteri Sabun yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.134656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-manusia-masa-depan.md",
+      "title": "Misteri Pintu 47 dan Para Ahli Teknologi Masa Depan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.135655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-manusia-purba.md",
+      "title": "Misteri Patung Gading yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.135655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-marketing.md",
+      "title": "Formula Rahasia di Balik Klub Penasaran: Strategi Marketing dengan Sentuhan Misteri",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.136656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-martabak.md",
+      "title": "Misteri Martabak yang Tak Pernah Dipesan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.136656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mata-uang-kuno.md",
+      "title": "Misteri Logam Antik dan Jamur Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.137655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-matahari-terbenam.md",
+      "title": "Misteri Matahari Terbenam yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.137655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-matahari-terbit.md",
+      "title": "Misteri Epik di Balik Sarapan Pagi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.138656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-matematika.md",
+      "title": "Misteri Angka yang Hilang di Toko Kelontong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.138656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-memasak.md",
+      "title": "Misteri Masakan Tak Terlihat dan Kompetisi Terbesar Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.139656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-membaca-terbalik.md",
+      "title": "Misteri Buku Terbalik dan Pembaca Penasaran di Perpustakaan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.139656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-membaca.md",
+      "title": "Klub Baca Bukunya Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.140657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mengantuk.md",
+      "title": "Misteri Besar di Antara Kantuk dan Rasa Ingin Tahu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.140657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-mengetik.md",
+      "title": "Misteri di Balik Kursus Mengetik Cepat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.141656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-menguap-ngantuk.md",
+      "title": "Klub Rahasia Peneliti Kantuk",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.141656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mental-baja.md",
+      "title": "Misteri Mesin Kopi yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.142657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-mikroskop.md",
+      "title": "Misteri Mikroskopik di Balik Noda Kopi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.142657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mimpi-buruk.md",
+      "title": "Misteri di Balik Toko Sepatu yang Tak Pernah Ada Pembelinya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.143657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mimpi.md",
+      "title": "Klub Rahasia Pemimpi dan Teka-Teki Pintu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.143657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-miniatur-hewan-plastik.md",
+      "title": "Misteri Miniatur dan Kebiasaan Aneh Tetangga Baru",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.144658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-minuman-non-alkohol.md",
+      "title": "Keajaiban di Kafe Misteri",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.144658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-minuman-soda.md",
+      "title": "Rahasia di Balik Soda Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.145657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-minyak-angin.md",
+      "title": "Misteri Aroma Yang Menghebohkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.145657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT Hitam Putih di Ruang Gudang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.146658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-msg-monosodium-glutamat.md",
+      "title": "Misteri Monosodium Glutamat dan Kunci Rahasia Rasa Umami",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.146658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-mumi-mesir.md",
+      "title": "Misteri Mumi dan Mesin Fotokopi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.147657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-musik-instrumental.md",
+      "title": "Orkestra yang Menghilang di Tengah Hutan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.147657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-musim-gugur.md",
+      "title": "Kejadian Misterius di Festival Labu Musim Gugur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.148659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-nada-musik.md",
+      "title": "Simfoni Misterius di Desa Senyap",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.148659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-nafsu-makan.md",
+      "title": "Misteri Kuliner di Kafe yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.149658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-nasi.md",
+      "title": "Misteri Besar di Balik Nasi yang Tidak Pernah Matang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.149658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-naskah-kuno.md",
+      "title": "Misteri Surat Kuno dan Klub Pecinta Sandwich",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.149658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-nelayan.md",
+      "title": "Rasa Penasaran dan Pancingan Misterius di Teluk Angin Ribut",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.151108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-nostalgia.md",
+      "title": "Kenangan Manis yang Ternyata Asam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.151108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-novel-klasik.md",
+      "title": "Misteri Kaus Kaki dan Novel Klasik di Perpustakaan Desa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.152109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-obat-batuk-sirup.md",
+      "title": "Misteri Sirup Batuk yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.152109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-obat-nyamuk.md",
+      "title": "Misteri Obat Nyamuk dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.153109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-olahraga-tinju.md",
+      "title": "Misteri Sarung Tinju yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.154110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-otak-yang-cerdas.md",
+      "title": "Misteri Paling Membingungkan di Toko Sosis Kakek Bertopi Hijau",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.154110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Bekicot dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.155109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-papan-reklame.md",
+      "title": "Misteri Papan Reklame yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.155109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-paracetamol.md",
+      "title": "Misteri Pil Ajaib dan Klub Pecinta Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.156111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pasar-tradisional.md",
+      "title": "Misteri Segelas Teh Manis di Pasar Tradisional",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.156111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-pedang-plastik.md",
+      "title": "Misteri Pedang Plastik dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.157110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pejalan-kaki.md",
+      "title": "Misteri Sepatu Kiri yang Abadi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.157110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Kursi yang Tidak Pernah Digunakan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.158111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pembaca-berita.md",
+      "title": "Skandal Misterius di Balik Klub Pecinta Jam Tangan Sabun",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.158111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-penemuan-bersejarah.md",
+      "title": "Misteri Periuk Terakota dan Penyebab Kenapa Semua Orang Menghindari Jam 3:14 Sore",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.159110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pengetahuan-trivia.md",
+      "title": "Misteri Sendok Teh yang Hilang di Kantin Kantor",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.159110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-penggemukan-ternak.md",
+      "title": "Misteri di Balik Lumbung Ternak yang Super Gemuk",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.160111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-penghuni-apartemen.md",
+      "title": "Kejanggalan di Lantai Tiga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.160111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-penghuni-gua.md",
+      "title": "Misteri Kode Batu di Gua Tersembunyi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.161111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-penjual-kaki-lima.md",
+      "title": "Misteri Sate Kosong Pak Abdul",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.162430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-penyakit-karangan.md",
+      "title": "Misteri di Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.162430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-penyu.md",
+      "title": "Misteri Penyu di Tengah Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.163442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perang-makanan.md",
+      "title": "Dapur Rahasia di Bawah Sekolah dan Perang Bakso Termegah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.164447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perayaan-tahun-baru.md",
+      "title": "Misteri Kembang Api yang Tak Pernah Meledak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.164447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perbaikan-jalan.md",
+      "title": "Misteri Jalan Berlubang dan Tukang Aspal yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.165463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perbaikan-rumah.md",
+      "title": "Renovasi Bikin Resah dan Gelisah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.165463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Restoran dengan Tiga Pintu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.166468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-perikanan.md",
+      "title": "Misteri Ikan Mas Terbesar di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.166468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perisa-makanan-buatan.md",
+      "title": "Rahasia Bumbu Tak Tercium dan Klub Pencicip Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.167480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-perjalaman-antariksa.md",
+      "title": "Misteri Kursi Kosong di Stasiun Luar Angkasa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.167480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-perjalanan-darat.md",
+      "title": "Misteri Aneh di Jalan Raya Nomor 42",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.168503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-perjalanan-laut.md",
+      "title": "Misteri Laut dan Kapal yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.169533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-perjalanan-udara.md",
+      "title": "Misteri di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.169533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-permainan-kartu.md",
+      "title": "Klub Kartu Misterius di Balik Pintu Tertutup",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.170569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-permainan-sulap.md",
+      "title": "Pesulap dan Misteri Jamur yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.170569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-permainan-ular-tangga.md",
+      "title": "Misteri Ular-Tangga yang Berujung pada Kompetisi Makan Kue",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.171593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-permen-coklat.md",
+      "title": "Misteri Permen Coklat yang Menghilang di Tengah Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.171593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-permen-rasa-baru.md",
+      "title": "Misteri Rasa Permen Langka di Toko Waralaba",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.172657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Rahasia Antar Kementerian yang Kebetulan Melibatkan Sepatu Berkilau",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.172657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Klub Rahasia Biologi Eksperimental",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.173729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kebun Botani dan Kacang yang Hampir Memecahkan Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.173729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-pesawat-antik.md",
+      "title": "Klub Detektif Pesawat Antik yang Hampir Selalu Salah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.174786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pesta-tidak-jelas.md",
+      "title": "Pesta Rahasia yang Tidak Begitu Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.174786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-peta-dunia.md",
+      "title": "Peta Dunia dan Misteri Luar Biasa di Warung Kopi Bu Tati",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.175791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-petir-menyambar.md",
+      "title": "Penasaran yang Tersambar Petir",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.175791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-piano.md",
+      "title": "Misteri Nada Tersembunyi di Balik Piano Tua",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.177123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pikiran.md",
+      "title": "Misteri Kursi Kantor yang Tidak Pernah Bergerak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.177123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-pintu-gerbang.md",
+      "title": "Misteri Gerbang yang Menolak Dibuka",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.178270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Klub Pecinta Kentang Goreng",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.178270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-pisau.md",
+      "title": "Misteri Pisau yang Selalu Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.179465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pistol-air.md",
+      "title": "Misteri Di Balik Pistol Air Warna Hijau Neon",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.179465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pizza.md",
+      "title": "Misteri Pizza dengan Topping Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.179465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-plester-luka.md",
+      "title": "Misteri di Balik Plester Luka dan Rasa Penasaran yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.180564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pohon-tertinggi.md",
+      "title": "Konspirasi Daun Ke-47",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.180564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-politik-nasional.md",
+      "title": "Kebenaran di Balik Pemilu Berdasarkan Mesin Kopi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.181657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pomade.md",
+      "title": "Misteri Pomade yang Membuat Rambut Berdiri Secara Harfiah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.181657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman yang Selalu Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.182788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-printer-makanan-3D.md",
+      "title": "Misteri Sup Ayam Tanpa Ayam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.183838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-procrastination.md",
+      "title": "Misteri Kacang Mete yang Tak Kunjung Terpecahkan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.183838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-protein-shake.md",
+      "title": "Misteri Protein Shake yang Mengguncang Gym",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.184931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-pupuk-kandang.md",
+      "title": "Misteri Menggelikan di Tengah Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.184931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-putri-duyung.md",
+      "title": "Investigasi di Tepi Karang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.186008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rakit.md",
+      "title": "Misteri Rakit yang Tak Kunjung Tenggelam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.186008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Rambu Baru di Jalan Cacing Utara",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.187130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Lantai Tiga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.187130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ramuan-minuman.md",
+      "title": "Rahasia di Balik Warung Es Krim yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.188178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-ransum-makanan.md",
+      "title": "Misteri Ransum dan Pelatihan Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.188178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rasa-malas.md",
+      "title": "Misteri Sepatu yang Hilang di Kamar Kos",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.188178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-rasi-bintang.md",
+      "title": "Misteri Ramalan Rasi Bintang di Kios Indomie Pinggir Jalan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.189265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Klub Pencinta Kue",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.189265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-rejeki-nomplok.md",
+      "title": "Misteri Kotak Uang dan Kursi yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.190351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-reklamasi-pantai.md",
+      "title": "Pasir yang Tertukar dan Misteri Peta Karang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.190351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-rempah-rempah.md",
+      "title": "Misteri Kunyit yang Menghilang Begitu Saja",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.191487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rental-kendaraan-aneh.md",
+      "title": "Misteri di Balik Rental Kendaraan yang Hanya Melayani Kiri",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.191487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Misteri yang Menggugah Selera",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.192573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-restoran.md",
+      "title": "Restoran Rasa Tak Terlihat dan Misteri Menu Tak Tertulis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.192573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-ribuan-akun-gmail.md",
+      "title": "Misteri Akun Gmail yang Tak Terhitung Jumlahnya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.192573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-robot.md",
+      "title": "Misteri di Balik Robot dengan Hobi Tak Terduga",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.193950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Pesona Jamur Palsu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.195070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-rusa.md",
+      "title": "Rusa yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.195070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas yang Menggugah Rasa Penasaran",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.195070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Misteri Sumpit yang Hilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.196190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sarung-tangan.md",
+      "title": "Misteri Penyusup Sarung Tangan di Klub Teh Minggu Malam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.197273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-science-fiction.md",
+      "title": "Penemuan Misterius di Desa Listrik",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.197273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sejarah.md",
+      "title": "Misteri Cangkir Kopi Hilang di Perpustakaan Sejarah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.198354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Kompetisi Seni Melarikan Diri",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.198354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-selfie.md",
+      "title": "Misteri Selfie yang Menghilang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.199423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Rasa Penasaran Tak Terbendung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.199423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-semboyan-perusahaan.md",
+      "title": "Perusahaan Rahasia dan Kuis Besar Tentang Semboyan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.199423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-senapan-mainan.md",
+      "title": "Misteri Senapan Mainan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.200562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-seniman-jalanan.md",
+      "title": "Misteri Coretan Terkutuk di Gang Buntu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.200562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi dan Klub Pemburu Keingintahuan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.201668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda dan Rasa Penasaran di Kota Sempit",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.201668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Koper Berwarna Mustard",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.202754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-serangan-hama.md",
+      "title": "Misteri Kecoak yang Mencuri Waktu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.202754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-serangga.md",
+      "title": "Misteri Semut yang Hampir Membawa Revolusi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.203865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-siaran-radio.md",
+      "title": "Misteri Frekuensi 111.7 FM",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.203865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-sinar-laser.md",
+      "title": "Klub Riset Laser Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.205034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-singkongubi.md",
+      "title": "Misteri Lelang Singkong Termahal di Dunia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.205034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sinyal-asap.md",
+      "title": "Misteri Asap di Bukit Sarapan",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.206157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sirkus.md",
+      "title": "Misteri Hilangnya Gajah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.206157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-sistem-operasi-DOS.md",
+      "title": "Misteri DOS Yang Tersembunyi di Kantor Peninggalan 90-an",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.207244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-sketsa-wajah.md",
+      "title": "Misteri Paling Serius di Dunia yang Melibatkan Sketsa Wajah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.207244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-skripsi-mahasiswa.md",
+      "title": "Skripsi Misterius dan Dunia yang Terlalu Nyata",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.208340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-soto-jenis-baru.md",
+      "title": "Misteri Soto Asam Rasa Keabadian",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.208340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sound-effects.md",
+      "title": "Misteri Suara Aneh di Taman Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.209339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-spidol-warna.md",
+      "title": "Misteri Spidol Berwarna Hijau Mentimun",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.209339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia di Balik Pabrik Es Krim yang Tidak Pernah Membeku",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.210340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir di Tengah Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.210340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-suara-bising.md",
+      "title": "Misteri Bisikan di Tengah Konser Panci",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.211339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-suara-jangkrik.md",
+      "title": "Misteri Jangkrik yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.211339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sumber-energi.md",
+      "title": "Misteri Kursi Kantor yang Menyerap Energi",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.212340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sumpit.md",
+      "title": "Misteri Sumpit dan Rasa Penasaran Tak Terbendung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.212340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-sungai.md",
+      "title": "Misteri Sungai yang Selalu Berpindah Tempat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.213339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-sunyi-senyap.md",
+      "title": "Misteri Di Ruang Penyimpanan Sepatu",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.213339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-supermarket.md",
+      "title": "Misteri Rak Kosong dan Rasa Penasaran yang Menggila",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.214341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-supernova-bintang.md",
+      "title": "Misteri Supernova dan Kopi yang Hampir Tumpah",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.214341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-surat-dalam-botol.md",
+      "title": "Misteri Botol di Tepi Jalan Raya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.215340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-surplus-panen.md",
+      "title": "Misteri Padi yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.216340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-suvenir-wisata.md",
+      "title": "Misteri di Toko Suvenir Gunung Karang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.216340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga dan Klub Detektif Paling Tidak Berguna Se-Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.217341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tambak-ikan.md",
+      "title": "Misteri Kolam Ikan yang Tidak Konsisten",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.217341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tanaman-karnivora.md",
+      "title": "Misteri di Balik Kompetisi Bunga Pemakan Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.218342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka yang Suka Memutarbalikkan Fakta",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.218342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Cacing yang Terobsesi dengan Selada GMO",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.219343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca yang Mengintai di Balik Tirai",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.220341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Kertas Tak Terlihat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.220341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tarian-hujan.md",
+      "title": "Misteri Gerakan Hujan di Desa Cempluk",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.221342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tas-belanja.md",
+      "title": "Misteri di Antara Tas-Tas Belanja",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.221342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Misteri Huruf H",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.222342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-teka-teki.md",
+      "title": "Misteri Jam Tangan yang Selalu Berdetik Mundur",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.222342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-telegram.md",
+      "title": "Telegram Misterius dan Kucing Oranye",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.222342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-telepati.md",
+      "title": "Misteri Lele Pikiran dan Kucing yang Tak Bertelepati",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.223646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-telur-mata-sapi.md",
+      "title": "Petualangan Telur Mata Sapi yang Melegenda",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.223646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tenaga-nuklir.md",
+      "title": "Misteri Reaktor Nuklir dan Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.224651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-teropong.md",
+      "title": "Misteri Teropong dan Pria di Atas Pohon",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.225651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-tersandung.md",
+      "title": "Sekolah Detektif Misterius dan Kasus Roti yang Tersandung",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.225651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tidur.md",
+      "title": "Misteri Tidur yang Hilang di Desa Nyenyak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.226651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.226651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tokoh-figuran.md",
+      "title": "Misteri Sandal Basah di Toko Kelontong",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.227651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.227651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-traktiran.md",
+      "title": "Misteri Besar Traktiran dan Teka-Teki Sosis Rahasia",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.228652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-traktor.md",
+      "title": "Misteri Traktor yang Tiba-Tiba Hilang di Ladang",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.228652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-trenggiling.md",
+      "title": "Trenggiling dan Misteri Lubang Tanpa Dasar",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.229652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-tulisan-sandi.md",
+      "title": "Klub Pemecah Kode dan Misteri Kalender Maya",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.229652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-turis-dari-planet-lain.md",
+      "title": "Misteri Kotak Panduan Wisata Antariksa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.230653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-udara-pegunungan.md",
+      "title": "Misteri Bau Stroberi di Puncak Gunung Lupa Nama",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.230653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-ukiran-tangan.md",
+      "title": "Konspirasi Ukiran Tangan di Desa Lupa-Letak",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.231652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-vampir.md",
+      "title": "Klub Pencinta Senja dan Gigitan Misterius",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.231652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-vitamin-C.md",
+      "title": "Misteri Jeruk yang Hilang di Toko Serba Ada",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.232653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-waktu.md",
+      "title": "Jam Kopi dan Misteri Tik-Tok yang Aneh",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.232653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-warung-pojok.md",
+      "title": "Misteri Pembeli Nasi Goreng dengan Tujuh Sendok",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.233652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rasa-penasaran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Luar Biasa di Balik Klub Catur Malam Selasa",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.233652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-wisata-alam.md",
+      "title": "Misteri Semut Berkarir di Lembah Jatuh Cinta",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.234653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-wisata-kota.md",
+      "title": "Tur Misterius Paket Hemat",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.234653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-zebra.md",
+      "title": "Zebra di Pasar Tengah Kota",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.235653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rasa-penasaran-zombie.md",
+      "title": "Misteri Zombie yang Sebenarnya Bukan Zombie",
+      "path": "chatgpt/benda/Rasa Penasaran/rasa-penasaran-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.235653+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1801,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1801,
+  "lastUpdated": "2025-05-09T03:23:36.877361+00:00"
+}

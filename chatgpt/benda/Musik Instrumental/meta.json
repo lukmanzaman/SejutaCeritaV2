@@ -1,0 +1,3512 @@
+{
+  "name": "Musik Instrumental",
+  "path": "chatgpt/benda/Musik Instrumental",
+  "files": [
+    {
+      "name": "musik-instrumental-Ayam.md",
+      "title": "Konser Simfoni Ayam dan Kegagalan yang Hebat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.851760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Balon-Udara.md",
+      "title": "Orkestra Udara Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.853132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Ban-Bekas.md",
+      "title": "Orkestra Ban Bekas dan Konduktor dengan Telinga Aneh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.853132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Bantal-Guling.md",
+      "title": "Konser Orkestra Dalam Keheningan Tengah Malam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.854395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Batu-Bata.md",
+      "title": "Orkestra Batu Bata: Sebuah Simfoni yang Menghancurkan Ekspektasi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.854395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Bawang-Putih.md",
+      "title": "Konser Simfoni Aroma: Sebuah Eksperimen Bawang Putih",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.855237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Bebek.md",
+      "title": "Konser Bebek dan Sonata yang Tidak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.855237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Beras.md",
+      "title": "Konser Simfoni Beras yang Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.856105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Botol-Kaca.md",
+      "title": "Konser Musik Botol Kaca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.856105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Buku-Catatan.md",
+      "title": "Orkestra Rahasia dan Misteri Buku Catatan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.857107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Bunga-Mawar.md",
+      "title": "Konser Mawar yang Menghancurkan Tenang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.857107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Cendol.md",
+      "title": "Simfoni Cendol dan Konduktor yang Terjebak di Warung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.858154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Cermin.md",
+      "title": "Konser Refleksi yang Aneh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.858154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Cokelat-Batangan.md",
+      "title": "Orkestra Cokelat dan Simfoni yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.858154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Daftar-belanja.md",
+      "title": "Konser Simfoni di Supermarket",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.859156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Dasi-Kupu-kupu.md",
+      "title": "Sonata Kupu-Kupu dan Konser Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.859156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Donat.md",
+      "title": "Orkestra Pagi dengan Aroma Donat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.860348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Drama-Radio.md",
+      "title": "Orkestra Radio Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.860348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Ember-air.md",
+      "title": "Orkestra Ember Air dan Simfoni Hujan Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.861348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Gamelan.md",
+      "title": "Orkestra di Tengah Ladang Padi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.861715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Gelas.md",
+      "title": "Orkestra Gelas dan Sebuah Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.861715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Gudang.md",
+      "title": "Konser Orkestra di Gudang Tua",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.862716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Halaman-rumah.md",
+      "title": "Simfoni Halaman yang Terlupakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.862716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Ikan-tuna.md",
+      "title": "Orkestra Tuna dan Misteri Nada Celup",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.862716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Jalan-Setapak.md",
+      "title": "Simfoni Jalan Setapak dan Orkestra Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.864009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Jam-Dinding.md",
+      "title": "Simfoni Jam Dinding dan Tanda Tanya Waktu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.864393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Jendela.md",
+      "title": "Konser Jendela yang Tak Sengaja Terjadi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.864393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Jeruk.md",
+      "title": "Konser Jeruk Terbesar di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.864393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kacang.md",
+      "title": "Konduktor Kacang dan Orkestra Gila",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.865729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kalkulator.md",
+      "title": "Konser Ajaib yang Tidak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.865729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kambing.md",
+      "title": "Konser Kambing Sonata di Bukit Senandung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.866694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kasur.md",
+      "title": "Orkestra Kasur dan Simfoni Tidur",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.866694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kebun-binatang.md",
+      "title": "Orkestra Kambing dan Misteri Penyu yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.866694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Keju.md",
+      "title": "Orkestra Keju dan Simfoni Berlubang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.868085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat Konser Malam di Desa Mungil",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.868085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kentang-Goreng.md",
+      "title": "Orkestra Kentang Goreng dan Simfoni Aroma",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.869358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kerajinan-tangan.md",
+      "title": "Simfoni Kain Flanel di Balik Ruang Prakarya",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.870032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Keranjang.md",
+      "title": "Orkestra Keranjang dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.870032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kereta-Api.md",
+      "title": "Orkestra Kereta Api yang Tidak Sengaja Simfoni",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.871034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kertas.md",
+      "title": "Konser Sonata Kertas yang Gagal Total",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.871370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kipas-Angin.md",
+      "title": "Simfoni Angin di Tengah Kekacauan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.871370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Kopi-Bubuk.md",
+      "title": "Konser Ajaib di Kedai Kopi Bubuk",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.871370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Korek-Api.md",
+      "title": "Orkestra Korek Api dan Simfoni Kegagalan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.872372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kue-lebaran.md",
+      "title": "Orkestra Kue Lebaran dan Dilema Notasi Gula Halus",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.872372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Kunci-Gembok.md",
+      "title": "Simfoni Gembok di Balik Tirai Piano",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.873707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Lampu-Minyak.md",
+      "title": "Konser Lampu Minyak dan Simfoni Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.873707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Lem-Uhu.md",
+      "title": "Konser Tak Terduga di Tengah Bencana Perekat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.874726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Lilin.md",
+      "title": "Konser Lilin di Gudang Kopi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.874726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Lonceng.md",
+      "title": "Orkestra Terakhir di Desa Lonceng Mendayu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.875743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Madu-Murni.md",
+      "title": "Orkestra Madu di Balik Layar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.875743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Mainan-Anak-anak.md",
+      "title": "Simfoni Misterius di Taman Bermain",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.876775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Mangga.md",
+      "title": "Orkestra Mangga dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.876775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Meja.md",
+      "title": "Konser Meja dan Simfoni yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.877792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Menu-sarapan.md",
+      "title": "Orkestra Omelet dan Simfoni Sereal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.878831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Mie-Instan.md",
+      "title": "Simfoni Mie di Tengah Malam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.878831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Nanas-Kaleng.md",
+      "title": "Konser Simfoni dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.879855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Nyamuk.md",
+      "title": "Konser Simfoni Nyamuk dan Kekacauan di Aula Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.879855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Obeng.md",
+      "title": "Konser Simfoni dan Obeng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.880871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Oreo.md",
+      "title": "Orkestrasi Oreo dan Simfoni Krim Vanilla",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.881896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Pakan-Ternak.md",
+      "title": "Orkestra Sapi dan Misteri Sonata Dedak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.881896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Paku.md",
+      "title": "Orkestra Paku dan Simfoni yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.881896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Panci.md",
+      "title": "Orkestra Bayangan dan Panci Legendaris",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.882949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Patung.md",
+      "title": "Orkestra Batu Marmer yang Sangat Tidak Biasa",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.882949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Pelelangan.md",
+      "title": "Harmoni Kekacauan di Rumah Lelang Sonata",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.883975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Permen-Karet.md",
+      "title": "Orkestra Permen Karet dan Misteri Nada Tersembunyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.883975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Piring.md",
+      "title": "Simfoni untuk Piring dan Katering",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.885004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Pisang.md",
+      "title": "Konser Pisang dan Symphony yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.885004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Pohon-kelapa.md",
+      "title": "Simfoni Kelapa di Pantai Sunyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.886029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Roti-Bakar.md",
+      "title": "Orkestra Roti Bakar dan Simfoni yang Terlalu Serius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.886029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Roti-Tawar.md",
+      "title": "Konser Musik dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.886029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sabun.md",
+      "title": "Orkestra Sabun: Konduktor dan Busa yang Tak Terbendung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.887119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sandal-Jepit.md",
+      "title": "Orkestra Sandal Jepit dan Simfoni Lantai Marmer",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.887119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Sapi.md",
+      "title": "Konser Simfoni di Padang Rumput",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.888520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Sapu-Lidi.md",
+      "title": "Konser Sapu Lidi dan Orkestra Rahasia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.889101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Selai-Kacang.md",
+      "title": "Orkestra Selai Kacang dan Kekacauan yang Harmonis",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.889101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Selang-Air.md",
+      "title": "Konser Irigasi di Balik Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.890041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Semangka.md",
+      "title": "Konser Semangka Sonata",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.890041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sendok-garpu.md",
+      "title": "Orkestra Sendok Garpu dan Konduktor yang Terjebak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.891057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sepatu.md",
+      "title": "Sebuah Orkestra dan Sepatu yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.891057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Setrika.md",
+      "title": "Konser Orkestra dan Setrika Panas",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.891057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Sikat-Gigi.md",
+      "title": "Orkestra Gigi dan Simfoni Pagi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.892122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sisir.md",
+      "title": "Konser Sisir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.892122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sofa.md",
+      "title": "Konser Sofa dalam Simfoni Kesialan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.893147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Sosis.md",
+      "title": "Orkestra Sosis dan Konduktor yang Lapar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.893147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Sprei.md",
+      "title": "Konser Simfoni Sprei dan Tragedi Orkestra Kota Balderdash",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.893147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Susu-Kaleng.md",
+      "title": "Orkestra Susu Kaleng dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.894171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Tanaman-hias.md",
+      "title": "Konser Botani dan Simfoni Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.894171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Tas-Sekolah.md",
+      "title": "Simfoni Tas Sekolah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.895200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Teh-Hijau.md",
+      "title": "Konser Kecelakaan di Kedai Teh Hijau",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.895200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Telur-Asin.md",
+      "title": "Orkestra Telur Asin dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.896243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Tempe-Bacem.md",
+      "title": "Simfoni Tempe Bacem di Balik Layar Orkestra",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.896243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Terompet.md",
+      "title": "Konser Terompet di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.897267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Topi-Jerami.md",
+      "title": "Orkestra Rahasia dan Misteri Topi Jerami",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.897267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Uang-receh.md",
+      "title": "Orkestra Simfoni Recehan dan Misteri Piringan Retak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.898305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Udang-Goreng.md",
+      "title": "Konser Udang Goreng yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.898305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-Wortel.md",
+      "title": "Konser Wortel dan Orkestra Akar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.899334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-Yoghurt.md",
+      "title": "Simfoni Yoghurt dan Konduktor Tak Terkalahkan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.899334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-action-figure.md",
+      "title": "Orkestra Miniatur dan Konspirasi Plastik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.900361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-akrobat.md",
+      "title": "Festival Sonata Berguling",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.900361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-akuarium.md",
+      "title": "Simfoni Ikan Tropis",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.900361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-album-foto.md",
+      "title": "Konser Kenangan di Album yang Salah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.901385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-alien-miskroskopis.md",
+      "title": "Orkestra Miniatur dari Planet Terlupakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.901385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-alternatif-dari-internet.md",
+      "title": "Konser Rahasia di Toko Peralatan Rumah Tangga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.902410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-alun-alun.md",
+      "title": "Konser Suling di Alun-Alun yang Membingungkan Satu Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.902410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-alur-cerita.md",
+      "title": "Konser Klarinet dan Rahasia di Balik Panggung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.903440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-anggota-DPR.md",
+      "title": "Sonata untuk Sidang Paripurna",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.903440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-angin-ribut.md",
+      "title": "Konser yang Bermasalah oleh Angin Ribut",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.904464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-angin.md",
+      "title": "Orkestra Angin dan Keajaiban Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.904464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-anjing-laut.md",
+      "title": "Konser Simfoni dan Kejadian Tak Terduga di Pusat Penangkaran",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.904464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-arsip-digital.md",
+      "title": "Arsip Sonata dan Konduktor yang Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.905488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-arsip-rahasia.md",
+      "title": "Konduktor Simfoni dan Misteri Arsip Rahasia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.905488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-asam-cuka.md",
+      "title": "Asam Cuka Sonata dan Orkestra yang Terlupakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.906513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi untuk Tangan Pianis dan Satu Simfoni Terakhir",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.906513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-audisi-superhero.md",
+      "title": "Orkestra Superhero dan Rahasia Audisi Terakhir",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.906513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-awan-mendung.md",
+      "title": "Simfoni Mendung dan Konduktor Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.907748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ayam-goreng.md",
+      "title": "Orkestra Ayam dan Simfoni Gorengan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.907748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-badai-salju.md",
+      "title": "Konser Flute di Tengah Badai Salju",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.909005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bajak-laut.md",
+      "title": "Konser Bajak Laut dan Simfoni yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.909005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-baju-baru.md",
+      "title": "Orkestra Jas Berbisik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.910007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-baju-bekas.md",
+      "title": "Orkestra di Gudang Baju Bekas",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.910007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-baju-hazmat.md",
+      "title": "Orkestra Hazmat dan Misteri Bau Asam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.910007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bakso.md",
+      "title": "Simfoni Bakso di Balik Dapur Rahasia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.911007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-balsem-gosok.md",
+      "title": "Simfoni Minyak Gosok dan Sonata Aroma Menthol",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.911723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-banjir.md",
+      "title": "Simfoni Air yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.911723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Orkestra Karet Pengikat dan Kaos Bertuliskan \"Saya Adalah Kucing\"",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.911723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-barang-retro.md",
+      "title": "Orkestra Mesin Ketik dan Misteri Radio Antik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.912725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-barang-teraneh-yang-dijual-online.md",
+      "title": "Konser Klarinet dan Kursi Pijat Berbentuk Alpukat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.913465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bayangan.md",
+      "title": "Konser Bayangan di Balik Kegelapan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.913465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bedak-talkum.md",
+      "title": "Konser yang Mengubah Dunia (Secara Harfiah, Tapi Bukan dalam Cara yang Anda Kira)",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.914467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bekal-makanan.md",
+      "title": "Konser Simfoni Bekal Makanan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.914467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bekal-piknik.md",
+      "title": "Konser Piknik dan Simfoni Sandwich",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.914467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-belalang.md",
+      "title": "Simfoni Belalang di Balik Bukit",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.915727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-belanja-bulanan.md",
+      "title": "Sonata Belanja di Pasar Bawah Tanah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.915727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-benda-luar-angkasa-supermassive.md",
+      "title": "Simfoni Kosmik dan Konspirasi Galaksi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.915727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-berenang.md",
+      "title": "Sonata Kolam Renang dan Simfoni Karet Bebek",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.916991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-berita-dunia.md",
+      "title": "Orkestra Simfoni Kiamat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.916991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-berjalan-mundur.md",
+      "title": "Simfoni Terbalik di Kafe Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.917992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-berkedip.md",
+      "title": "Orkestra Kedipan dan Misteri Conductor Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.917992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-berkemah.md",
+      "title": "Konser Orkestra di Tengah Hutan dan Misteri Tenda Menghilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.917992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-berkeringat.md",
+      "title": "Konser Piano dan Kemeja Basah Sang Maestro",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.919238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-berlari.md",
+      "title": "Simfoni Langkah 120 BPM",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.919238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bernyanyi.md",
+      "title": "Festival Simfoni Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.919238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bersih-bersih-mingguan.md",
+      "title": "Simfoni Debu dan Mop yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.920587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bersin.md",
+      "title": "Orkestra Simfoni Bersin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.920587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-beruang.md",
+      "title": "Konser Simfoni Beruang di Taman Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.920587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bicara-cepat.md",
+      "title": "Simfoni Kacau di Balik Layar Restoran",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.921590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bintang-jatuh.md",
+      "title": "Symphony di Bawah Langit Jatuh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.921590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bintang-laut.md",
+      "title": "Orkestra Bawah Laut dan Konduktor yang Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.922834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-biografi.md",
+      "title": "Sonata untuk Sebuah Kekeliruan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.922970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bioluminescence.md",
+      "title": "Orkestra Cahaya di Desa Pantulan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.923990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-biskuit.md",
+      "title": "Konser Orkestra dan Krisis Biskuit Nasional",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.923990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bisnis-kripto-abal-abal.md",
+      "title": "Konser Sunyi dan Uang Digital yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.923990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bola-plastik.md",
+      "title": "Festival Musik Plastik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.925014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-bonus-pembelian.md",
+      "title": "Simfoni dalam Keranjang Belanja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.925014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-buah-ara.md",
+      "title": "Konser Simfoni Buah Ara",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.926046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-buah-labu.md",
+      "title": "Orkestra Labu dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.926046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-buah-segar.md",
+      "title": "Orkestra Jeruk dan Pisang dalam Simfoni Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.927088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-budaya-amerika-americana.md",
+      "title": "Konser Banjo Misterius dan Lomba Pie yang Nyaris Fatal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.927088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-budaya-jepang.md",
+      "title": "Simfoni Tuna Sashimi yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.927088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-budaya-mesir-kuno.md",
+      "title": "Orkestra Firaun dan Kekacauan Notasi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.928112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-budaya-mesopotamia-kuno.md",
+      "title": "Konser Gagap di Ziggurat Babilonia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.928112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-budaya-viking.md",
+      "title": "Konser Viking yang Membingungkan di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.929128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Konser Simfoni dan Buku Manual yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.929128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-bulan-purnama.md",
+      "title": "Konser Orkestra di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.930158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-burung-bangau.md",
+      "title": "Simfoni Burung Bangau di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.930158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-burung-merak.md",
+      "title": "Orkestra Burung Merak di Istana Tua",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.931185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-burung-merpati-pos.md",
+      "title": "Orkestra Merpati dan Simfoni yang Tertunda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.931185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-burung-pemakan-bangkai.md",
+      "title": "Orkestra Simfoni dan Burung-Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.932201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-burung-unta.md",
+      "title": "Konser Burung Unta di Taman Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.932201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-cabai.md",
+      "title": "Simfoni Cabai Pedas",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.933222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-catatan-kecil.md",
+      "title": "Simfoni Kertas dan Kesesatan Nada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.933222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-cegukan.md",
+      "title": "Orkestra Cegukan Simfoni Malapetaka",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.933222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konser Kegilaan di Lembah Gondor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.934253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-cerita-pendek.md",
+      "title": "Konduktor yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.934253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-cerobong-asap.md",
+      "title": "Konser di Tengah Asap",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.935277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-daging-sapi-wagyu-termahal.md",
+      "title": "Simfoni Wagyu dan Orkestra yang Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.935277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-danau.md",
+      "title": "Konser Simfoni di Danau Tak Berujung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.936302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-daur-ulang.md",
+      "title": "Konser Plastik dan Sonata Sampah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.936302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-desain-font.md",
+      "title": "Konser Font dan Notasi Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.936302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-desain-logo.md",
+      "title": "Seminar Musik dan Logo yang Mengubah Pandangan Hidup",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.937326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-dinding-tembok.md",
+      "title": "Konser Rahasia di Balik Dinding",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.937326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-donasisumbangan.md",
+      "title": "Orkestra Sunyi Sang Penggalang Dana",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.938357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-dosen-filsafat.md",
+      "title": "Simfoni Pikiran dan Kursi yang Terbalik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.939447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-drama-berseri.md",
+      "title": "Orkestra Bencana di Balik Layar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.940458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-drama-sekolah.md",
+      "title": "Orkestra Rahasia di Balik Tirai Drama",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.940458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-drum-alat-musik.md",
+      "title": "Konser Simfoni dan Misteri Dentuman Aneh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.941494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ekonomi-global.md",
+      "title": "Simfoni Keuangan Global yang Tak Terkendali",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.942513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ensiklopedia.md",
+      "title": "Konser Paling Lengkap di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.943535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-es-krim.md",
+      "title": "Konser Sonata Rasa Vanila",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.943535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-es-teh.md",
+      "title": "Orkestra Es Teh dan Konduktor Terlalu Serius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.944566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-etalase-toko.md",
+      "title": "Sonata untuk Etalase",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.944566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-fairytaledongeng.md",
+      "title": "Sonata di Hutan Terlarang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.945593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-fans-club.md",
+      "title": "Klub Penggemar Musik Diam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.945593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-fenomena-pasang-surut.md",
+      "title": "Sonata Pasang Surut dan Orkestra Lembah Asin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.945593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-film-berbiaya-murah.md",
+      "title": "Simfoni Tertawa di Studio Terkutuk",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.946625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-film-kartun.md",
+      "title": "Orkestra yang Hilang dan Kartunis yang Bingung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.946625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-firaun-mesir.md",
+      "title": "Orkestra Rahasia di Balik Piramida",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.947649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-fosil.md",
+      "title": "Konser Fosil dan Orkestra Tiupan Tulang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.947649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-funitur-jenis-baru.md",
+      "title": "Sofa Sonata di Ruang Tamu Revolusioner",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.948673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-galaksi-bintang.md",
+      "title": "Simfoni Kosmik dan Kacang di Saku Celana",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.948673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-game-komputer.md",
+      "title": "Kompetisi Game dengan Orkestra yang Tidak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.949824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-gang-kecil.md",
+      "title": "Simfoni di Gang Sempit",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.949824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-garam-himalaya.md",
+      "title": "Orkestra Garam Himalaya dan Misteri Suara Asin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.950825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gas-mulia.md",
+      "title": "Orkestra Gas Mulia dan Lembaga Pemusik Bertekanan Tinggi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.950825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gaun-malam.md",
+      "title": "Orkestra Gaun Malam dan Konduktor yang Terlalu Serius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.951632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gaya-hidup-alternatif.md",
+      "title": "Orkestra Pagi dan Dilema Vegan Jazz",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.951632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gaya-potongan-rambut.md",
+      "title": "Simfoni Potongan Rambut dan Konser yang Terlupakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.952634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gedung-bertingkat.md",
+      "title": "Konser Terhebat di Ketinggian yang Salah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.952634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gelembung-sabun.md",
+      "title": "Orkestra Buih dan Keajaiban Sabun",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.952634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-geografi.md",
+      "title": "Simfoni Peta Kontur",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.952634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gerakan-lambat.md",
+      "title": "Orkestra Jalan Raya dan Misteri Penyeberangan Lambat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.954426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-gerhana-bulan.md",
+      "title": "Konser Bulan dan Simfoni yang Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.954426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gerimis.md",
+      "title": "Orkestra Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.955380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-gitar.md",
+      "title": "Orkestra Gitar dan Misteri Tali yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.955380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf dan Simfoni Orkestra Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.956303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-gosip-selebriti.md",
+      "title": "Orkestra Gosip yang Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.956303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-gunung-berapi.md",
+      "title": "Orkestra Lava dan Konduktor yang Kesal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.957306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-halilintar.md",
+      "title": "Simfoni Halilintar di Aula Serbaguna Kelurahan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.957306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-halte-bus.md",
+      "title": "Orkes Halte Bus dan Simfoni Hujan Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.957306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-hantu.md",
+      "title": "Konser Hantu dan Simfoni yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.958658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-harapan.md",
+      "title": "Konser Simfoni Penuh Harapan dan Kecemasan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.958658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-harmonika.md",
+      "title": "Simfoni Akhir Pekan di Balik Gudang Tua",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.959559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-harta-karun.md",
+      "title": "Konser Simfoni untuk Memburu Harta Karun",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.959559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-helm.md",
+      "title": "Konser Helm Tercanggih Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.960561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-hewan-purba.md",
+      "title": "Konduktor Orkestra Paling Tua di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.960561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-hujan-es.md",
+      "title": "Konser Epik di Tengah Hujan Es",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.961330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-hukum-fisika.md",
+      "title": "Konser Fisika yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.961330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-huruf-huruf-baru-di-alfabet.md",
+      "title": "Simfoni untuk Huruf yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.961330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-hutan-lebat.md",
+      "title": "Simfoni di Tengah Belantara yang Berisik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.962662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-hutan-yang-lebat.md",
+      "title": "Simfoni Hutan dan Musisi yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.962662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-ikan-asin.md",
+      "title": "Kompetisi Simfoni Ikan Asin Tahunan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.963831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ikan-hias.md",
+      "title": "Simfoni Kolam Renang dan Konduktor yang Tidak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.964324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ikan-hiu.md",
+      "title": "Orkestra Hiu dan Simfoni di Laut Dangkal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.964821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-ikan-mas.md",
+      "title": "Konser Fantasi Ikan Mas dan Biola Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.965317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-isi-dompet.md",
+      "title": "Dompet, Musik, dan Konser yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.965815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-isi-kulkas.md",
+      "title": "Konser Sonata untuk Brokoli Beku",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.965815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-isyarat-tangan.md",
+      "title": "Orkestra Diam di Balik Panggung Rahasia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.966725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-iuran-warga.md",
+      "title": "Konser Akbar dan Iuran Misterius Warga Desa Cempluk",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.966725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-jalan-buntu.md",
+      "title": "Simfoni Jalan Buntu dan Orkestra yang Selalu Salah Nada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.966725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-jasa-pencucian.md",
+      "title": "Konser Kotor di Laundry Symphony",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.968160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-jejak-kaki.md",
+      "title": "Teka-Teki Konduktor dan Jejak Kaki Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.968160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-joged-dangdut.md",
+      "title": "Orkestra Dangdut dan Rahasia Joged Universal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.969162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-junk-food.md",
+      "title": "Simfoni Kentang Goreng di Kota Pelangi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.969627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kabut-tebal.md",
+      "title": "Simfoni Kabut dan Seekor Kambing yang Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.970116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kacamata-baca.md",
+      "title": "Konser Terselubung di Perpustakaan Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.970604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kacamata.md",
+      "title": "Konser Orkestra Teraneh di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.970604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kaligrafi.md",
+      "title": "Orkestra Kaligrafi dan Simfoni Tinta",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.971606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kamus.md",
+      "title": "Kamus Sonata dan Simfoni Kata-Kata",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.971606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kantin-sekolah.md",
+      "title": "Simfoni Makanan Tidak Terlihat di Kantin Sekolah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.971606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kantong-baju.md",
+      "title": "Simfoni Kantong Baju",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.973047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kapal-karam.md",
+      "title": "Simfoni Tenggelam yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.973543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kapal-pesiar.md",
+      "title": "Konser Biola di Tengah Badai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.974038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kapal-selam.md",
+      "title": "Simfoni di Kedalaman Laut",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.974528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-karakter-NPC.md",
+      "title": "Orkestra NPC dan Konduktor yang Bingung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.975030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita di Tengah Festival Orkestra",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.975030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-keadaan-distopia.md",
+      "title": "Orkestra Distopia dan Konduktor yang Terlalu Serius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.975952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-keadaan-utopia.md",
+      "title": "Konser Terakhir di Kota Harmonia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.975952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kebahagiaan.md",
+      "title": "Orkestra Kebahagiaan yang Tersesat di Tengah Pasar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.975952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kebijakan-pajak-baru.md",
+      "title": "Orkestra Pajak dan Sonata Anggaran",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.977050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kebingungan.md",
+      "title": "Simfoni di Tengah Kekacauan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.977050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kebosanan.md",
+      "title": "Konser Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.978244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kebun-sayur.md",
+      "title": "Konser Agung di Tengah Kebun Bayam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.978739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kecambah.md",
+      "title": "Orkestra Kecambah dan Simfoni Akar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.979229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kedinginan.md",
+      "title": "Orkestra Beku di Tengah Salju",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.979725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kegalauan.md",
+      "title": "Konser Klarinet yang Menyembuhkan Hati",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.979725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kegiatan-merambah-pantai.md",
+      "title": "Ketika Gitar Klasik dan Peta Salah Cetak Bertemu di Pantai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.980635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kehabisan-persediaan.md",
+      "title": "Konser Simfoni di Tengah Kelaparan Logistik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.980635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kehausan.md",
+      "title": "Konser Simfoni di Tengah Kekeringan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.980635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kehidupan-santai.md",
+      "title": "Simfoni Kehidupan dan Pencarian Kursi Taman yang Sempurna",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.982102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kekenyangan.md",
+      "title": "Konser Orkestra yang Mengenyangkan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.982102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kelaparan.md",
+      "title": "Orkestra Perut Lapar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.982102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kelelawar.md",
+      "title": "Konser Kelelawar Simfoni Malam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.983574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kelomanghermit-crab.md",
+      "title": "Simfoni Kelomang dan Keajaiban Pasir Pantai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.983574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kendang-alat-musik.md",
+      "title": "Konser Kendang di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.983574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kepanasan.md",
+      "title": "Orkestra Panas di Tengah Gurun",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.985006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kepiting.md",
+      "title": "Orkestra Malam Kepiting di Pantai Tersembunyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.985494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Orkestra Kerang dan Misteri Lautan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.986079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-keripik.md",
+      "title": "Orkestra Keripik dan Misteri Simfoni Renyah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.986079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kerupuk.md",
+      "title": "Simfoni Kerupuk dan Konduktor yang Terobsesi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.986079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kesepian.md",
+      "title": "Konser Sunyi di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.987578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kisah-petualangan.md",
+      "title": "Simfoni Petualangan yang Terlalu Rumit untuk Dipahami",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.987578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kliping-berita.md",
+      "title": "Orkestra Berita Tengah Malam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.988522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-koboi.md",
+      "title": "Orkestra Koboi dan Satu Kekacauan Sonata",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.988522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-koleksi-perangko.md",
+      "title": "Orkestra Perangko yang Hampir Membuat Dunia Berhenti",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.989524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kombinasi-warna.md",
+      "title": "Konser Orkestra Warna-Warni Tanpa Penonton",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.990029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-komputer-kuantum.md",
+      "title": "Sonata untuk Qubit dan Pianis Malang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.990029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kopi-instan.md",
+      "title": "Simfoni Terseduh di Tengah Kantin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.990029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kosmetik.md",
+      "title": "Simfoni Lipstik dan Maskara",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.991030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kota-bawah-tanah.md",
+      "title": "Orkestra Rahasia di Bawah Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.991030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kriteria-barang-mewah.md",
+      "title": "Konser Diam-diam dan Sofa dengan Kriteria Aristokratik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.992356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-kuda-terbang.md",
+      "title": "Konser di Langit yang Tak Direncanakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.992356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kuliner-ekstrim.md",
+      "title": "Orkestra Saus Krim dan Wasabi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.993289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kunang-kunang.md",
+      "title": "Orkestra Kunang-Kunang dan Konduktor yang Bingung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.993781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kura-kura.md",
+      "title": "Orkestra Kura-Kura dan Simfoni yang Tertunda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.994268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-kursi-yg-nyaman.md",
+      "title": "Orkestra Kursi Empuk dan Simfoni yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.994767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-lagu-pengantar-tidur.md",
+      "title": "Konser Tengah Malam di Antara Dengkur",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.994767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lampu-hemat-energi.md",
+      "title": "Konser Senyap yang Terang Benderang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.995770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-lapangan-kosong.md",
+      "title": "Konser Simfoni di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.995770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-lauk-pauk.md",
+      "title": "Orkestra Sup dan Sonata Sate",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.995770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-laut-dalam.md",
+      "title": "Konser Sonata Kedalaman Laut",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.997128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lelucon.md",
+      "title": "Orkestra yang Terjebak dalam Konferensi Komedi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.997128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-lemari-besi.md",
+      "title": "Konser Sonata untuk Lemari Besi dan Orkestra",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.997986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-libur-panjang.md",
+      "title": "Orkestra Terakhir di Pantai Cedera",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.998481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lorong-bawah-tanah.md",
+      "title": "Simfoni Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.998970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lukisan-abstrak.md",
+      "title": "Kompetisi Simfoni untuk Kanvas Kosong",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.999461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lukisan-gua.md",
+      "title": "Misteri Konser Simfoni dan Gua Prasejarah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.999461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-lumba-lumba.md",
+      "title": "Konser Lumba-Lumba dan Simfoni Laut",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.999461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-lupa.md",
+      "title": "Simfoni Lupa di Balik Panggung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.000463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-makan.md",
+      "title": "Orkestra Sup Rebus: Sebuah Kompetisi yang Tidak Biasa",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.001517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-makanan-fermentasi.md",
+      "title": "Sonata Acar yang Meledak di Ruang Latihan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.001517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mandi.md",
+      "title": "Simfoni Sabun dan Ketiak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.002537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-manusia-masa-depan.md",
+      "title": "Orkestra Paling Kacau di Sejarah Masa Depan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.002537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-manusia-purba.md",
+      "title": "Orkestra Purba dan Rahasia Batu Berongga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.003561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-marketing.md",
+      "title": "Strategi Bisnis Orkestra yang Tidak Pernah Dimainkan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.003561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-martabak.md",
+      "title": "Orkestra Martabak dan Misteri Nada Sumbang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.004587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-mata-uang-kuno.md",
+      "title": "Konser Sonata Koin Kuno",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.004587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-matahari-terbenam.md",
+      "title": "Orkestra Matahari yang Tertunda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.004587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-matahari-terbit.md",
+      "title": "Konser Fajar di Atas Bukit Tanpa Nama",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.005604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-matematika.md",
+      "title": "Simfoni Matematika di Kota Antara Nada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.005604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-memasak.md",
+      "title": "Orkestra Simfoni dan Omelet yang Gagal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.006831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-membaca-terbalik.md",
+      "title": "Konser Terbalik di Aula Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.007507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-membaca.md",
+      "title": "Simfoni Keheningan yang Membaca",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.007507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mengantuk.md",
+      "title": "Orkestra Dengkuran dan Simfoni yang Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.008428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mengetik.md",
+      "title": "Simfoni Tipografi dan Misteri Keyboard Efek",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.008428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-menguap-ngantuk.md",
+      "title": "Konser Rahasia Klub Ngantuk",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.008428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-mental-baja.md",
+      "title": "Konser Musik Tersembunyi di Dalam Kepala",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.009782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mikroskop.md",
+      "title": "Orkestra Mikroskopik dan Konduktor dengan Kacamata Pembesar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.010273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mimpi-buruk.md",
+      "title": "Konser Mimpi Buruk dan Simfoni yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.010273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-mimpi.md",
+      "title": "Orkestra Mimpi dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.010273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Orkestra Miniatur yang Hebat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.011582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-minuman-non-alkohol.md",
+      "title": "Orkestra Minuman dan Simfoni Lemon Hangat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.012144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-minuman-soda.md",
+      "title": "Konser Simfoni dan Kasus Soda Berdesis",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.012144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-minyak-angin.md",
+      "title": "Konser Minyak Angin dan Sonata Angin Timur",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.012144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-monitor-CRT-hitam-putih.md",
+      "title": "Orkestra CRT dan Simfoni yang Menghilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.013146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-msg-monosodium-glutamat.md",
+      "title": "Konser Simfoni Rasa Umami",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.013146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-mumi-mesir.md",
+      "title": "Orkestra Firaun dan Simfoni Kekacauan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.014469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-musim-gugur.md",
+      "title": "Konser Musim Gugur yang Selalu Gagal Sempurna",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.014867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-nada-musik.md",
+      "title": "Orkestra di Balik Konspirasi Nadameter",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.014867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-nafsu-makan.md",
+      "title": "Konduktor Orkestra dan Misteri Sup yang Tak Berujung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.015869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-nasi.md",
+      "title": "Orkestra Nasi dan Simfoni Meja Makan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.016278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-naskah-kuno.md",
+      "title": "Sonata Terakhir di Perpustakaan Bawah Tanah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.016278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-nelayan.md",
+      "title": "Orkestra Laut dan Simfoni Jala",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.017329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-nostalgia.md",
+      "title": "Simfoni Nostalgia dan Kursi Musik yang Terlupakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.017329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-novel-klasik.md",
+      "title": "Konser Simfoni Misterius di Perpustakaan Tua",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.017329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-obat-batuk-sirup.md",
+      "title": "Orkestra Batuk Sirup dan Simfoni Kehidupan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.018692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-obat-nyamuk.md",
+      "title": "Konser Obat Nyamuk di Tengah Hutan Dingin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.019199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-olahraga-tinju.md",
+      "title": "Orkestra Pukulan di Ring Tinju",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.019199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-otak-yang-cerdas.md",
+      "title": "Simfoni Otak dan Konduktor yang Bingung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.020284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Balapan Siput dan Konser Biola Luar Biasa",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.020284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-papan-reklame.md",
+      "title": "Konser Simfoni di Tengah Persimpangan Jalan Raya",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.021258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-paracetamol.md",
+      "title": "Konser Simfoni dan Dosis Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.021258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-pasar-tradisional.md",
+      "title": "Konser Simfoni di Tengah Pasar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.021258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pedang-plastik.md",
+      "title": "Konser Orkestra dan Duel Epik Plastik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.022695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-pejalan-kaki.md",
+      "title": "Orkestra Trotoar dan Simfoni Sepatu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.022695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pelangi-sore.md",
+      "title": "Orkestra Pelangi: Konser Paling Absurd di Atas Bukit",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.023559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-pembaca-berita.md",
+      "title": "Festival Harpa dan Pembawa Berita",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.023559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-penemuan-bersejarah.md",
+      "title": "Simfoni yang Hilang di Ruang Arsip",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.023559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pengetahuan-trivia.md",
+      "title": "Orkestra Trivia dan Misteri Konduktor Tak Terlihat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.024561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-penggemukan-ternak.md",
+      "title": "Komposer dan Sapi Jazz",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.025319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-penghuni-apartemen.md",
+      "title": "Orkestra Kacau di Lantai Tiga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.025319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-penghuni-gua.md",
+      "title": "Konser Mendadak di Gua Batu Merdu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.025319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-penjual-kaki-lima.md",
+      "title": "Simfoni Kacang Goreng dan Klarinet Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.026699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-penyakit-karangan.md",
+      "title": "Simfoni Tulang Belakang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.026699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-penyu.md",
+      "title": "Orkestra Penyu dan Misteri Nada yang Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.026699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-perang-makanan.md",
+      "title": "Simfoni Perang Makanan di Aula Konser",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.028152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perayaan-tahun-baru.md",
+      "title": "Orkestra Tahun Baru di Tengah Kesunyian",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.028152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-perbaikan-jalan.md",
+      "title": "Simfoni Aspal dan Konduktor Serba Salah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.028980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perbaikan-rumah.md",
+      "title": "Simfoni Renofonika",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.028980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Terakhir di Tengah Labirin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.029982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-perikanan.md",
+      "title": "Orkestra Ikan di Pasar Tradisional",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.029982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perisa-makanan-buatan.md",
+      "title": "Konser Simfoni Rasa: Ketika Lidah Menjadi Penonton",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.029982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perjalaman-antariksa.md",
+      "title": "Orkestra Kosmik dan Trombosit yang Menggigil",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.031257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perjalanan-darat.md",
+      "title": "Orkestra di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.031257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-perjalanan-laut.md",
+      "title": "Orkestra Terapung dan Simfoni Ombak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.032260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-perjalanan-udara.md",
+      "title": "Orkestra Awan di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.032260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-permainan-kartu.md",
+      "title": "Konser Kartu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.033437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-permainan-sulap.md",
+      "title": "Konser Misteri dan Kartu Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.033437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-permainan-ular-tangga.md",
+      "title": "Kompetisi Ular-Tangga Orkestra: Simfoni dari Tangga dan Ular",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.034440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-permen-coklat.md",
+      "title": "Simfoni Coklat dan Misi Orkestra yang Gagal Manis",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.034851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-permen-rasa-baru.md",
+      "title": "Konser Rasa Manis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.034851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-persaingan-antar-kementrian.md",
+      "title": "Simfoni untuk Piring Pajak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.035853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-persilangan-hewan-antar-spesies.md",
+      "title": "Konser Kambing-Kuda dan Misteri Genetik",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.035853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Orkestra Daun dan Penemuan Kacang Biola",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.035853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pesawat-antik.md",
+      "title": "Orkestra Udara dan Misteri Mesin Tua",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.037157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-pesta-tidak-jelas.md",
+      "title": "Simfoni untuk Kacang Polong dan Sepatu Bot",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.037157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-peta-dunia.md",
+      "title": "Simfoni Kekacauan di Balik Peta Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.037157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-petir-menyambar.md",
+      "title": "Konser Simfoni dan Teori Petir yang Keliru",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.038472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-piano.md",
+      "title": "Konser Piano dan Konspirasi Nada F Minor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.038472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pikiran.md",
+      "title": "Orkestra Pikiran yang Salah Tangkap",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.039474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pintu-gerbang.md",
+      "title": "Konser Gerbang Harmoni: Sebuah Simfoni yang Mencurigakan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.039474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-piring-terbang.md",
+      "title": "Piring Terbang Sonata No. 9 dalam A Minor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.039474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-pisau.md",
+      "title": "Orkestra Pisau dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.040771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pistol-air.md",
+      "title": "Simfoni Air di Tengah Kompetisi Absurd",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.040771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pizza.md",
+      "title": "Simfoni Keju di Tengah Kegilaan Kuliner",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.040771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-plester-luka.md",
+      "title": "Orkestra Plester Luka dan Dirigen yang Lupa",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.042223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pohon-tertinggi.md",
+      "title": "Konser Tak Terjangkau di Atas Langit Rimba",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.042223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-politik-nasional.md",
+      "title": "Simfoni Kabinet: Sonata Politik dalam Nada Mayor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.043225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pomade.md",
+      "title": "Simfoni Pomade: Konduktor dan Rahasia Rambut Mengkilap",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.043566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-poster-pengumuman.md",
+      "title": "Orkestra yang Tersesat di Dunia Poster",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.044326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-printer-makanan-3D.md",
+      "title": "Orkestra Keju dan Printer Spaghetti 3D",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.044326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-procrastination.md",
+      "title": "Simfoni Penunda Pencapaian",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.045329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-protein-shake.md",
+      "title": "Simfoni Protein Shake dan Orkestra Kacau di Ruang Fitness",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.045329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-pupuk-kandang.md",
+      "title": "Orkestra Pupuk Kandang dan Konduktor Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.045329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-putri-duyung.md",
+      "title": "Konser Laut yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.046959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-rakit.md",
+      "title": "Konduktor Orkestra Terapung",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.046959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rambu-lalu-lintas-baru.md",
+      "title": "Simfoni Lampu Merah di Kota Sembarang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.046959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rambut-palsu.md",
+      "title": "Konser Simfoni Rambut Palsu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.047966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-ramuan-minuman.md",
+      "title": "Simfoni Jeruk Nipis dan Sonata Sirup Maple",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.047966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ransum-makanan.md",
+      "title": "Orkestra Ransum dan Simfoni Kelaparan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.048980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rasa-malas.md",
+      "title": "Orkestra Malas dengan Konduktor yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.048980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rasa-penasaran.md",
+      "title": "Konser Piano yang Memecahkan Misteri Jam Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.049992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rasi-bintang.md",
+      "title": "Orkestra Rasi Bintang dan Konduktor yang Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.049992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rawa-yang-seram.md",
+      "title": "Konser Rawa Sonata Malam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.050997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-rejeki-nomplok.md",
+      "title": "Jazz dan Koin Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.050997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-reklamasi-pantai.md",
+      "title": "Simfoni Pasir: Reklamasi Pantai ala Orkestra",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.052021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rempah-rempah.md",
+      "title": "Orkestra Rempah-Rempah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.052021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rental-kendaraan-aneh.md",
+      "title": "Konser Jazz di Tepi Bengkel Rental Kendaraan Amfibi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.052021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-resep-nenek.md",
+      "title": "Orkestra Resep Nenek yang Menyentuh Lidah dan Telinga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.053051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-restoran.md",
+      "title": "Orkestra di Meja Makan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.053051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-ribuan-akun-gmail.md",
+      "title": "Simfoni Gmail dan Orkestra yang Tak Terlihat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.054075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-robot.md",
+      "title": "Orkestra Kegagalan Teknologi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.054075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rumah-kosong.md",
+      "title": "Orkestra di Rumah Sunyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.055100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-rusa.md",
+      "title": "Konser Rusa di Tengah Kekacauan Simfoni",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.055100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sambal-pedas.md",
+      "title": "Orkestra Sambal dan Konduktor yang Kehilangan Selera",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.056273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Konser Senyap dan Samurai yang Salah Paham",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.056273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sarung-tangan.md",
+      "title": "Konser Sonata Sarung Tangan dan Musisi Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.057275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-science-fiction.md",
+      "title": "Orkestra Kosmik yang Membawa Keruwetan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.057842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sejarah.md",
+      "title": "Orkestra Rahasia Napoleon dan Kecapi yang Tertinggal",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.057842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sekolah-bagi-calon-supervillain.md",
+      "title": "Orkestra Kejahatan Tingkat Lanjut",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.058837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-selfie.md",
+      "title": "Kompetisi Selfie Musik Terinstrumental",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.058837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-semak-belukar.md",
+      "title": "Orkestra Semak Belukar dan Konduktor yang Tersesat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.060009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-semboyan-perusahaan.md",
+      "title": "Simfoni Perusahaan dan Semboyan yang Bernyanyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.060009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-senapan-mainan.md",
+      "title": "Konser Agung dan Kejutan Plastik Berbunyi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.061110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-seniman-jalanan.md",
+      "title": "Orkestra Jalanan dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.061110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sepatu-berhak-tinggi.md",
+      "title": "Orkestra Sepatu Tertinggi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.062142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sepatu-roda.md",
+      "title": "Simfoni Roda Berderit",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.062142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sepeda-onthel.md",
+      "title": "Konser Keliling dan Misteri Rantai Sepeda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.062142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-serangan-hama.md",
+      "title": "Orkestra Tikus dan Kegilaan Konduktor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.063169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-serangga.md",
+      "title": "Orkestra Rayap di Balik Dinding",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.063169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-siaran-radio.md",
+      "title": "Melodi Radio yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.064192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sinar-laser.md",
+      "title": "Simfoni Laser dalam Konser yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.064192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-singkongubi.md",
+      "title": "Orkestra Ubi Simfoni dan Misteri Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.065218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sinyal-asap.md",
+      "title": "Konduktor Asap dan Simfoni Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.065218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sirkus.md",
+      "title": "Orkestra Sirkus dan Rahasia Konduktor Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.066252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sistem-operasi-DOS.md",
+      "title": "Orkestra DOS dan Simfoni Layar Hitam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.066252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sketsa-wajah.md",
+      "title": "Orkestra Sketsa Wajah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.067277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-skripsi-mahasiswa.md",
+      "title": "Simfoni Skripsi yang Hampir Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.067800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-soto-jenis-baru.md",
+      "title": "Konser Soto Simfoni dan Revolusi Kuah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.067800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sound-effects.md",
+      "title": "Orkestra Kacaunya Kehidupan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.068802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-spidol-warna.md",
+      "title": "Orkestra Catat dan Spidol Misterius",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.068802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-studi-tur-murid-murid-SD.md",
+      "title": "Orkestra Misterius dan Studi Tur Paling Aneh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.070075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-suara-atau-jejak-hewan.md",
+      "title": "Orkestra Rahasia di Hutan Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.070075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-suara-bising.md",
+      "title": "Orkestra Bunyi-bunyian yang Membingungkan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.070891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-suara-jangkrik.md",
+      "title": "Simfoni Malam Hening dan Jangkrik yang Terancam",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.070891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sumber-energi.md",
+      "title": "Konduktor Tenaga Angin dan Orkestra Terbang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.071894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sumpit.md",
+      "title": "Orkestra Sumpit dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.071894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-sungai.md",
+      "title": "Orkestra Sungai dan Simfoni yang Terjebak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.072720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-sunyi-senyap.md",
+      "title": "Orkestra Diam di Kota yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.072720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-supermarket.md",
+      "title": "Orkestra di Lorong Susu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.072720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-supernova-bintang.md",
+      "title": "Orkestra Supernova di Tengah Kekacauan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.074079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-surat-dalam-botol.md",
+      "title": "Simfoni Kertas di Pulau Tanpa Nama",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.074079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-surplus-panen.md",
+      "title": "Sonata Padi dan Orkestra Labu: Sebuah Kisah Panen Melimpah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.075082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-suvenir-wisata.md",
+      "title": "Orkestra Souvenir dan Konduktor yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.075082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-taman-bunga-liar.md",
+      "title": "Konser Flute dan Konspirasi Bunga Liar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.075897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tambak-ikan.md",
+      "title": "Orkestra di Tengah Tambak",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.075897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tanaman-karnivora.md",
+      "title": "Simfoni Tanaman Pemangsa",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.076899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tanaman-langka.md",
+      "title": "Konser Cello untuk Keladi Menangis",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.076899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Simfoni Brokoli dan Sonata Seledri",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.076899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tanda-baca-tambahan.md",
+      "title": "Simfoni Tanda Baca yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.078227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tanda-tangan.md",
+      "title": "Konser Tanda Tangan Maestro Flavianus",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.078227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tarian-hujan.md",
+      "title": "Simfoni Hujan dan Festival Payung yang Selalu Tertunda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.079374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tas-belanja.md",
+      "title": "Simfoni Tas Belanja di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.079374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tata-bahasa.md",
+      "title": "Simfoni Tata Bahasa di Balik Kasus Serenade Kunci Minor",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.080376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-teka-teki.md",
+      "title": "Orkestra Teka-Teki dan Konduktor yang Tidak Tahu Cara Melambai",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.080376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-telegram.md",
+      "title": "Konser Telegram dan Rahasia Simfoni yang Salah Alamat",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.081156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-telepati.md",
+      "title": "Konser Pikiran yang Tidak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.081156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-telur-mata-sapi.md",
+      "title": "Orkestra Sarapan dan Misteri Telur Mata Sapi",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.082231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tenaga-nuklir.md",
+      "title": "Orkestra Nuklir dan Konduktor yang Tak Sengaja",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.082231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-teropong.md",
+      "title": "Konser di Atas Bukit dengan Teropong yang Salah Arah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.083318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tersandung.md",
+      "title": "Simfoni Kesandung di Tengah Kota",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.083318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tidur.md",
+      "title": "Simfoni Insomnia: Misteri Malam Tanpa Tidur",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.084321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-toko-buku-loak.md",
+      "title": "Simfoni Buku-Buku Murah",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.084707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tokoh-figuran.md",
+      "title": "Orkestra Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.084707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Simfoni Tombol Setuju",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.085708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-traktiran.md",
+      "title": "Konser Makan Siang yang Hampir Membunuh",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.086057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-traktor.md",
+      "title": "Sonata Traktor Dalam Ladang Simfoni",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.086057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-trenggiling.md",
+      "title": "Konser Trenggiling dan Simfoni yang Lupa Nada",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.087058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-tulisan-sandi.md",
+      "title": "Konser Orkestra dan Misteri Kode Gitar",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.087058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-turis-dari-planet-lain.md",
+      "title": "Konser Klarinet dan Turis Planet Zorrtag",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.087058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-udara-pegunungan.md",
+      "title": "Simfoni Pegunungan dan Rahasia Domba",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.088431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Nada di Desa Harmoni",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.088431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-vampir.md",
+      "title": "Simfoni Malam yang Nyaris Menggigit",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.089433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-vitamin-C.md",
+      "title": "Simfoni Citrus di Balik Konspirasi Vitamin",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.089812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-waktu.md",
+      "title": "Simfoni Waktu dan Batalyon Metronom",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.089812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-warung-pojok.md",
+      "title": "Simfoni Nasi Goreng dan Konduktor Pojok Jalan",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.090814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Orkestra Malam Purnama",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.090814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-wisata-alam.md",
+      "title": "Simfoni Alam di Bukit Konyol",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.090814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-wisata-kota.md",
+      "title": "Rahasia Wisata Kota dan Konser Simfoni Kupu-Kupu",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.092169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musik-instrumental-zebra.md",
+      "title": "Orkestra Zebra di Tengah Padang Savana",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.092169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "musik-instrumental-zombie.md",
+      "title": "Orkestra Mayat yang Tertunda",
+      "path": "chatgpt/benda/Musik Instrumental/musik-instrumental-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:18.092169+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1717,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1717,
+  "lastUpdated": "2025-05-09T03:22:52.461695+00:00"
+}

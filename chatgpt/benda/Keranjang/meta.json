@@ -1,0 +1,3512 @@
+{
+  "name": "Keranjang",
+  "path": "chatgpt/benda/Keranjang",
+  "files": [
+    {
+      "name": "Keranjang-Ayam.md",
+      "title": "Misteri Keranjang Ayam di Pasar Kamis",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.742502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Balon-Udara.md",
+      "title": "Misi Penyelamatan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.742502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Ban-Bekas.md",
+      "title": "Kompetisi Keranjang-Ban Bekas Tahunan di Desa Tepi Roda",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.743528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Bantal-Guling.md",
+      "title": "Kompetisi Keranjang dan Bantal Guling yang Aneh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.744553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Batu-Bata.md",
+      "title": "Strategi Keranjang dan Batu Bata",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.744553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Bawang-Putih.md",
+      "title": "Keranjang Anti-Krisis dan Bawang Putih yang Terlalu Jujur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.744553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Bebek.md",
+      "title": "Keranjang Bebek dan Misteri Sambal Kecap yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.745581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Beras.md",
+      "title": "Misteri Keranjang Beras yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.745581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Botol-Kaca.md",
+      "title": "Strategi Keranjang dan Botol Kaca",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.746638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Buku-Catatan.md",
+      "title": "Strategi Keranjang untuk Mencatat Keberadaan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.746638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Bunga-Mawar.md",
+      "title": "Keranjang Mawar dan Misteri Ulang Tahun yang Menggelegar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.746638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Cendol.md",
+      "title": "Konspirasi Keranjang Cendol",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.747664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Cermin.md",
+      "title": "Keranjang Kosong dan Cermin Tak Berdosa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.747664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Cokelat-Batangan.md",
+      "title": "Keranjang Misterius dan Perburuan Cokelat Batangan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.747664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Daftar-belanja.md",
+      "title": "Keranjang Belanja yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.748691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Keranjang dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.748691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Donat.md",
+      "title": "Keranjang Misterius dan Donat yang Terlalu Serius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.749720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Drama-Radio.md",
+      "title": "Drama Radio Misteri Keranjang Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.749720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Ember-air.md",
+      "title": "Keranjang, Ember, dan Kompetisi Penyiraman Terabsurd Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.750748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Gamelan.md",
+      "title": "Misteri Keranjang Gamelan dan Kompetisi Tak Terkalahkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.751783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Gelas.md",
+      "title": "Misteri Kompetisi Keranjang dan Gelas di Desa Tepi Sungai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.751783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Gudang.md",
+      "title": "Konspirasi Gudang dan Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.752806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Halaman-rumah.md",
+      "title": "Misteri Keranjang di Halaman yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.752806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Ikan-tuna.md",
+      "title": "Keranjang, Ikan Tuna, dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.753831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Jalan-Setapak.md",
+      "title": "Keranjang Misterius di Balik Jalan Setapak",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.753831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Jam-Dinding.md",
+      "title": "Intrik Keranjang di Balik Jam Dinding",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.754661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Jendela.md",
+      "title": "Misteri Keranjang yang Selalu Melompat ke Jendela",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.755223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Jeruk.md",
+      "title": "Operasi Rahasia Keranjang Jeruk",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.755768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kacang.md",
+      "title": "Keranjang Indeks Kacang dan Misteri Konferensi Gila",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.756328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kalkulator.md",
+      "title": "Keranjang Belanja yang Menyimpan Rahasia Statistik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.756328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kambing.md",
+      "title": "Kambing, Keranjang, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.757412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kasur.md",
+      "title": "Misteri Keranjang dan Kasur yang Nyaris Membahayakan Peradaban",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.757412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kebun-binatang.md",
+      "title": "Keranjang Yang Menyebabkan Kekacauan di Kebun Binatang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.758436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Keju.md",
+      "title": "Konspirasi Keranjang Keju",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.758436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kendi-Tanah-Liat.md",
+      "title": "Misteri Keranjang dan Kendi Tanah Liat di Tengah Pasar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.759624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kentang-Goreng.md",
+      "title": "Pertemuan Rahasia di Keranjang Kentang Goreng",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.759624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kerajinan-tangan.md",
+      "title": "Keranjang Kerajinan dan Rahasia Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.760626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kereta-Api.md",
+      "title": "Keranjang dan Kereta Api yang Hampir Menjadi Revolusi Logistik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.761183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kertas.md",
+      "title": "Misteri Keranjang Kantor dan Kertas yang Selalu Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.761183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Kipas-Angin.md",
+      "title": "Strategi Kegagalan Seorang Jenius di Toko Peralatan Rumah Tangga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.761183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kopi-Bubuk.md",
+      "title": "Keranjang Kopi Bubuk dan Misteri Sabtu Pagi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.762718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Korek-Api.md",
+      "title": "Keranjang Misterius dan Korek Api yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.762718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kue-lebaran.md",
+      "title": "Misteri Keranjang Kue dan Teori Konspirasi Lebaran",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.763666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Tidak Cocok dengan Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.763666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Lampu-Minyak.md",
+      "title": "Kompetisi Keranjang dan Lampu Minyak di Desa Lintang Senja",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.764563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Lem-Uhu.md",
+      "title": "Perburuan Keranjang Terakhir di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.765123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Lilin.md",
+      "title": "Keranjang Lilin dan Konspirasi Penerangan Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.765123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Lonceng.md",
+      "title": "Kompetisi Keranjang Lonceng dan Keabsurdan yang Menular",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.765123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Madu-Murni.md",
+      "title": "Misteri Keranjang Madu yang Mengguncang Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.767009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Mainan-Anak-anak.md",
+      "title": "Keranjang Misterius dan Konsultan Mainan Tiga Puluh Ribu Rupiah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.767009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Mangga.md",
+      "title": "Keranjang Filosofis dan Misteri Mangga yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.768035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Meja.md",
+      "title": "Keranjang Yang Terlalu Filosofis dan Meja Yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.768035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Menu-sarapan.md",
+      "title": "Misteri Keranjang Sarapan Renyah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.769054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Mie-Instan.md",
+      "title": "Keranjang-Rasa-Kari dan Misteri Kios 24-Jam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.769054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Nanas-Kaleng.md",
+      "title": "Misteri Keranjang dan Nanas Kaleng di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.770058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Nyamuk.md",
+      "title": "Keranjang Nyamuk dan Konspirasi Puskesmas",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.770058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Obeng.md",
+      "title": "Keranjang Kosong dan Obeng Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.770058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Oreo.md",
+      "title": "Kompetisi Keranjang Oreo di Desa Loji Tengah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.771092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Pakan-Ternak.md",
+      "title": "Keranjang Misterius dan Filosofi Makan Kambing",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.771679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Paku.md",
+      "title": "Keranjang dan Paku dalam Konspirasi Lelang Pasar Sabtu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.771679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Panci.md",
+      "title": "Keranjang dan Panci dalam Sebuah Kompetisi Kuliner yang Aneh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.771679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Patung.md",
+      "title": "Lelang Keranjang dan Misteri Patung Yang Tak Pernah Terjual",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.772682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Pelelangan.md",
+      "title": "Keranjang Misteri di Pelelangan Terlarang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.773406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Permen-Karet.md",
+      "title": "Keranjang Karet dan Misteri Si Tukang Gigi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.773406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Piring.md",
+      "title": "Keranjang Misterius dan Piring yang Tak Pernah Balik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.774407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Pisang.md",
+      "title": "Pisang, Keranjang, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.774407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Pohon-kelapa.md",
+      "title": "Keranjang Kelapa dan Misteri Pantai Ajaib",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.774407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Roti-Bakar.md",
+      "title": "Operasi Rahasia Keranjang dan Roti Bakar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.775792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Roti-Tawar.md",
+      "title": "Misteri Keranjang yang Selalu Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.775792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sabun.md",
+      "title": "Kompetisi Sabun dan Keranjang: Sebuah Keajaiban di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.776793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sandal-Jepit.md",
+      "title": "Sebuah Misi Rahasia di Balik Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.777245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sapi.md",
+      "title": "Petualangan Keranjang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.778060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sapu-Lidi.md",
+      "title": "Keranjang Terlarang di Balik Lidi yang Berbisik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.778060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Selai-Kacang.md",
+      "title": "Kompetisi Nasional Keranjang dan Selai Kacang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.779078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Selang-Air.md",
+      "title": "Keranjang, Selang Air, dan Konspirasi Festival Salad",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.779078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Semangka.md",
+      "title": "Keranjang Semangka yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.779078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sendok-garpu.md",
+      "title": "Misi Rahasia di Restoran Bertema Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.780103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sepatu.md",
+      "title": "Sepatu yang Tak Pernah Kabur dari Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.780103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Setrika.md",
+      "title": "Konspirasi Keranjang Laundry dan Setrika Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.781157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sikat-Gigi.md",
+      "title": "Keranjang dan Sikat Gigi yang Menyelamatkan Kejujuran",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.781157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sisir.md",
+      "title": "Konspirasi Keranjang dan Sisir di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.782182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sofa.md",
+      "title": "Keranjang dan Sofa Memecahkan Misteri Kacang yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.782182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Sosis.md",
+      "title": "Sekolah Detektif Keranjang dan Misteri Sosis",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.783198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sprei.md",
+      "title": "Konspirasi Keranjang dan Sprei di Lantai Tiga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.783198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Susu-Kaleng.md",
+      "title": "Strategi Keranjang dan Susu Kaleng dalam Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.783198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Tanaman-hias.md",
+      "title": "Persekongkolan Keranjang dan Tanaman Hias",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.784225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Tas-Sekolah.md",
+      "title": "Kompetisi Keranjang dan Tas Sekolah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.784225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Teh-Hijau.md",
+      "title": "Teh Hijau di Keranjang yang Tak Pernah Mau Bersantai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.785261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Telur-Asin.md",
+      "title": "Strategi Besar Telur Asin dan Keranjang di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.785261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Tempe-Bacem.md",
+      "title": "Misteri Keranjang yang Tak Pernah Pulang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.786278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Terompet.md",
+      "title": "Konser Keranjang dan Terompet yang Tak Terlupakan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.786278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Topi-Jerami.md",
+      "title": "Misteri Kompetisi Keranjang Jerami yang Penuh Drama",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.787092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Uang-receh.md",
+      "title": "Misteri Keranjang Berisi Uang Receh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.787092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng di Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.787092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Wortel.md",
+      "title": "Investigasi Wortel yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.788095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-Yoghurt.md",
+      "title": "Persekutuan Keranjang dan Yoghurt yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.788095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-action-figure.md",
+      "title": "Keranjang Misterius dan Misi Rahasia Action Figure",
+      "path": "chatgpt/benda/Keranjang/Keranjang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.789283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-akrobat.md",
+      "title": "Keranjang Misterius dan Akrobat Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.789283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-akuarium.md",
+      "title": "Keranjang Ikan dan Akuarium yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.789283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-album-foto.md",
+      "title": "Album Foto Rahasia dalam Keranjang Penuh Misteri",
+      "path": "chatgpt/benda/Keranjang/Keranjang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.790286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-alien-miskroskopis.md",
+      "title": "Keranjang Supermarket dan Krisis Diplomatik Alien Mikroskopis",
+      "path": "chatgpt/benda/Keranjang/Keranjang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.790286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-alternatif-dari-internet.md",
+      "title": "Keranjang Keajaiban dan Koneksi Tanpa Kabel",
+      "path": "chatgpt/benda/Keranjang/Keranjang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.791551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-alun-alun.md",
+      "title": "Keranjang Misterius di Alun-Alun Kota",
+      "path": "chatgpt/benda/Keranjang/Keranjang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.791551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-alur-cerita.md",
+      "title": "Keranjang Misterius dan Keruwetan Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.791551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-anggota-DPR.md",
+      "title": "Konspirasi Keranjang di Gedung DPR",
+      "path": "chatgpt/benda/Keranjang/Keranjang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.792824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-angin-ribut.md",
+      "title": "Keranjang yang Melawan Angin Ribut",
+      "path": "chatgpt/benda/Keranjang/Keranjang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.792824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-angin.md",
+      "title": "Keranjang Besar dan Angin yang Sangat Bersungguh-Sungguh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.792824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-anjing-laut.md",
+      "title": "Keranjang Anjing Laut dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.794074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-arsip-digital.md",
+      "title": "Keranjang Kode dan Arsip yang Menggoyang Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.794732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Dalam Keranjang Paling Tidak Mencurigakan di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.794732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-asam-cuka.md",
+      "title": "Revolusi Keranjang dan Asam Cuka di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.795753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.795753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-audisi-superhero.md",
+      "title": "Audisi Superhero dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.796811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-awan-mendung.md",
+      "title": "Sebuah Keranjang, Awan Mendung, dan Mitos Lokal yang Nyata",
+      "path": "chatgpt/benda/Keranjang/Keranjang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.796811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.796811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-badai-salju.md",
+      "title": "Keranjang dan Badai Salju di Tengah Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Keranjang/Keranjang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.797833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bajak-laut.md",
+      "title": "Bajak Laut dan Keranjang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.797833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-baju-baru.md",
+      "title": "Keranjang Mimpi dan Baju Baru yang Terlalu Pas",
+      "path": "chatgpt/benda/Keranjang/Keranjang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.798858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-baju-bekas.md",
+      "title": "Operasi Rahasia Keranjang dan Baju Bekas",
+      "path": "chatgpt/benda/Keranjang/Keranjang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.798858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-baju-hazmat.md",
+      "title": "Misi Rahasia di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.798858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bakso.md",
+      "title": "Keranjang Bakso dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.799889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-balsem-gosok.md",
+      "title": "Keranjang dan Balsem Gosok dalam Kompetisi Paling Aneh di Desa Bungah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.799889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-banjir.md",
+      "title": "Kompetisi Keranjang Tahan Banjir yang Mengubah Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.800914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keranjang Belanja Online dan Seni Membeli Barang Paling Tak Berguna",
+      "path": "chatgpt/benda/Keranjang/Keranjang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.800914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-barang-retro.md",
+      "title": "Keranjang Waktu dan Dongkrak Vinyl di Pasar Loak",
+      "path": "chatgpt/benda/Keranjang/Keranjang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.801938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-barang-teraneh-yang-dijual-online.md",
+      "title": "Keranjang Misterius dan Seminar \"Barang yang Tak Pernah Anda Butuhkan\"",
+      "path": "chatgpt/benda/Keranjang/Keranjang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.801938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bayangan.md",
+      "title": "Misteri Keranjang yang Tak Pernah Pindah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.802963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bedak-talkum.md",
+      "title": "Bedak Talkum dan Keranjang Misterius: Sebuah Insiden Menakjubkan di Pasar Lokal",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.802963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bekal-makanan.md",
+      "title": "Misteri Keranjang yang Selalu Berat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.804012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bekal-piknik.md",
+      "title": "Piknik di Tengah Perang Dingin Antara Dua Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.804012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-belalang.md",
+      "title": "Keranjang Belalang dan Kejahatan di Balik Daun Teh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.804914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-belanja-bulanan.md",
+      "title": "Persekutuan Rahasia Keranjang Belanja",
+      "path": "chatgpt/benda/Keranjang/Keranjang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.805398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-benda-luar-angkasa-supermassive.md",
+      "title": "Keranjang Kosmik dan Masalah Berat Bintang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.805398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-berenang.md",
+      "title": "Kompetisi Keranjang Berenang di Danau Tersembunyi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.805398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-berita-dunia.md",
+      "title": "Keranjang Bambu dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.807625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-berjalan-mundur.md",
+      "title": "Keranjang Keramat dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.808418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-berkedip.md",
+      "title": "Misteri Keranjang Berkedip di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.808984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-berkemah.md",
+      "title": "Misteri Keranjang Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.809553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-berkeringat.md",
+      "title": "Misteri Keranjang Berkeringat di Pusat Kebugaran",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.810047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-berlari.md",
+      "title": "Keranjang dan Kejaran yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.810604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bernyanyi.md",
+      "title": "Konser Keranjang dan Pertunjukan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.810604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bersih-bersih-mingguan.md",
+      "title": "Keranjang Misterius dan Kejutan Mingguan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.811628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bersin.md",
+      "title": "Keranjang Hijau dan Konspirasi Bersin",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.812082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-beruang.md",
+      "title": "Keranjang Piknik dan Perjanjian Beruang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.812082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bicara-cepat.md",
+      "title": "Keranjang dan Kecepatan Bicara dalam Kompetisi Pasar Malam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.813062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bintang-jatuh.md",
+      "title": "Malam Ketika Keranjang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.813062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bintang-laut.md",
+      "title": "Sebuah Keranjang, Seekor Bintang Laut, dan Pertemuan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.814100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-biografi.md",
+      "title": "Biografi yang Tertukar di Keranjang Laundri",
+      "path": "chatgpt/benda/Keranjang/Keranjang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.814100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bioluminescence.md",
+      "title": "Petualangan Pendar Cahaya di Pasar Malam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.814100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-biskuit.md",
+      "title": "Misteri Keranjang di Balik Biskuit",
+      "path": "chatgpt/benda/Keranjang/Keranjang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.815532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bisnis-kripto-abal-abal.md",
+      "title": "Keranjang, Kripto, dan Keajaiban di Pasar Malam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.815532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bola-plastik.md",
+      "title": "Turnamen Bola Plastik Teraneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.816568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-bonus-pembelian.md",
+      "title": "Bonus Pembelian Dan Keranjang yang Mencurigakan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.817069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-buah-ara.md",
+      "title": "Konspirasi Keranjang dan Buah Ara",
+      "path": "chatgpt/benda/Keranjang/Keranjang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.817069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-buah-labu.md",
+      "title": "Misteri Keranjang Labu dan Kompetisi Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.817069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-buah-segar.md",
+      "title": "Keranjang Yang Terlalu Bijaksana untuk Buah Segar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.818366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-budaya-amerika-americana.md",
+      "title": "Keranjang Besi dan Kompetisi Paling Absurd di Amerika",
+      "path": "chatgpt/benda/Keranjang/Keranjang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.818366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-budaya-jepang.md",
+      "title": "Pertempuran Keranjang di Festival Gulat Sumo",
+      "path": "chatgpt/benda/Keranjang/Keranjang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.819388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-budaya-mesir-kuno.md",
+      "title": "Rahasia Keranjang Firaun",
+      "path": "chatgpt/benda/Keranjang/Keranjang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.819388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-budaya-mesopotamia-kuno.md",
+      "title": "Keranjang Persembahan yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.819388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-budaya-viking.md",
+      "title": "Keranjang Misterius dan Ambisi Viking",
+      "path": "chatgpt/benda/Keranjang/Keranjang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.820572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.820572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-bulan-purnama.md",
+      "title": "Keranjang yang Menyimpan Cahaya Bulan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.821764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-burung-bangau.md",
+      "title": "Keranjang Misterius dan Burung Bangau yang Terlalu Pintar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.822823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-burung-merak.md",
+      "title": "Komite Keranjang dan Burung Merak yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.823367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-burung-merpati-pos.md",
+      "title": "Operasi Keranjang dan Burung Merpati Pos yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.823367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-burung-pemakan-bangkai.md",
+      "title": "Strategi Keranjang yang Gagal Total",
+      "path": "chatgpt/benda/Keranjang/Keranjang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.824396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-burung-unta.md",
+      "title": "Misteri Keranjang Beroda dan Burung Unta dengan Aspirasi Tinggi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.824396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-cabai.md",
+      "title": "Misteri Keranjang Cabai dan Kode Rahasia di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.825421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-catatan-kecil.md",
+      "title": "Misteri Keranjang yang Tidak Sengaja Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.825421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-cegukan.md",
+      "title": "Misteri Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.826474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Keranjang Misterius di Balik Perjalanan Menuju Mordor",
+      "path": "chatgpt/benda/Keranjang/Keranjang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.826474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-cerita-pendek.md",
+      "title": "Keranjang Misterius di Tengah Pasar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.827500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-cerobong-asap.md",
+      "title": "Misteri Keranjang dan Cerobong Asap",
+      "path": "chatgpt/benda/Keranjang/Keranjang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.827909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-daging-sapi-wagyu-termahal.md",
+      "title": "Keranjang Misterius dan Misi Wagyu Premium",
+      "path": "chatgpt/benda/Keranjang/Keranjang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.828418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-danau.md",
+      "title": "Konspirasi Keranjang Danau",
+      "path": "chatgpt/benda/Keranjang/Keranjang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.828418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-daur-ulang.md",
+      "title": "Sebuah Kehidupan dalam Keranjang Daur Ulang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.829438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-desain-font.md",
+      "title": "Tipografi Keranjang dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.829438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-desain-logo.md",
+      "title": "Keranjang Desain dan Dilema Logo Sang Penata Barang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.830459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-dinding-tembok.md",
+      "title": "Keranjang yang Selalu Dikembalikan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.830459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-donasisumbangan.md",
+      "title": "Keranjang Donasi dan Misteri Sumbangan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Keranjang/Keranjang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.831492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-dosen-filsafat.md",
+      "title": "Seminar Keranjang dan Logika Eksistensi Praktis",
+      "path": "chatgpt/benda/Keranjang/Keranjang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.832073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-drama-berseri.md",
+      "title": "Keranjang Misterius dan Drama di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.832073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-drama-sekolah.md",
+      "title": "Revolusi Keranjang di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.832973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-drum-alat-musik.md",
+      "title": "Simfoni Keranjang dan Kekacauan di Balai Kota",
+      "path": "chatgpt/benda/Keranjang/Keranjang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.832973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ekonomi-global.md",
+      "title": "Keranjang yang Mengubah Arus Ekonomi Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.832973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ensiklopedia.md",
+      "title": "Keranjang Ajaib dan Ensiklopedia Tak Lengkap",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.834645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-es-krim.md",
+      "title": "Misteri Keranjang Es Krim dan Kompetisi Absurditas Desa Kembang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.834645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-es-teh.md",
+      "title": "Ketika Keranjang dan Es Teh Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.835715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-etalase-toko.md",
+      "title": "Keranjang Misterius di Etalase Toko",
+      "path": "chatgpt/benda/Keranjang/Keranjang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.835715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-fairytaledongeng.md",
+      "title": "Rahasia Keranjang Yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.835715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-fans-club.md",
+      "title": "Fans Club Keranjang Nasional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.836716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-fenomena-pasang-surut.md",
+      "title": "Keranjang Pasang Surut dan Kisah Abdul yang Hampir Menjadi Ilmuwan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.836716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-film-berbiaya-murah.md",
+      "title": "Film Bujet Rendah dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.838032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-film-kartun.md",
+      "title": "Keranjang Misterius dan Film Kartun yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.838032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-firaun-mesir.md",
+      "title": "Keranjang Misterius di Istana Pasir",
+      "path": "chatgpt/benda/Keranjang/Keranjang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.839190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-fosil.md",
+      "title": "Misteri Keranjang Fosil dan Kursi Plastik di Museum Lokal",
+      "path": "chatgpt/benda/Keranjang/Keranjang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.839700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-funitur-jenis-baru.md",
+      "title": "Revolusi Keranjang Multifungsi: Saat Funitur Baru Mengubah Hidup",
+      "path": "chatgpt/benda/Keranjang/Keranjang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.840262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-galaksi-bintang.md",
+      "title": "Keranjang Misteri dan Astronomi Jalanan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.840768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-game-komputer.md",
+      "title": "Keranjang Level 99",
+      "path": "chatgpt/benda/Keranjang/Keranjang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.840768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gang-kecil.md",
+      "title": "Misteri Keranjang di Tengah Gang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.841757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-garam-himalaya.md",
+      "title": "Misteri Keranjang dan Garam Himalaya yang Luar Biasa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.841757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gas-mulia.md",
+      "title": "Misteri Keranjang Neon Helium",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.843053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gaun-malam.md",
+      "title": "Keranjang dan Gaun Malam di Balik Layar Kehidupan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.843544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gaya-hidup-alternatif.md",
+      "title": "Keranjang dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.844116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gaya-potongan-rambut.md",
+      "title": "Keranjang Rahasia dan Rambut Bergaya Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.844624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gedung-bertingkat.md",
+      "title": "Bangunan Tinggi dan Keajaiban Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.844624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-gelembung-sabun.md",
+      "title": "Keranjang Sabun dan Kesalahpahaman Kompetisi Tingkat Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.845534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-geografi.md",
+      "title": "Misteri Keranjang Geografis yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.845534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-gerakan-lambat.md",
+      "title": "Keranjang Perlahan yang Menjadi Legenda",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.845534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-gerhana-bulan.md",
+      "title": "Keranjang Penangkap Gerhana",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.846969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-gerimis.md",
+      "title": "Keranjang yang Mengubah Hidup Hujan-Hujanan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.846969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-gitar.md",
+      "title": "Konser Keranjang yang Nyaris Meruntuhkan Hukum Fisika",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.847978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.848606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gosip-selebriti.md",
+      "title": "Keranjang Skandal dan Selebrasi Rahasia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.849113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gunung-berapi.md",
+      "title": "Misteri Keranjang dan Gunung Berapi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.849113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-halilintar.md",
+      "title": "Petualangan Keranjang Halilintar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.850115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-halte-bus.md",
+      "title": "Misteri Keranjang di Halte Bus",
+      "path": "chatgpt/benda/Keranjang/Keranjang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.850542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-hantu.md",
+      "title": "Petualangan Keranjang dan Hantu di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.850542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-harapan.md",
+      "title": "Keranjang Harapan Yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.851544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-harmonika.md",
+      "title": "Misteri Keranjang dan Harmonika di Balik Perayaan Tahu Tahunan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.851544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-harta-karun.md",
+      "title": "Misteri Harta Karun di Keranjang Pasar Malam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.851544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-helm.md",
+      "title": "Misteri Helm Dan Keranjang di Tengah Pasar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.852962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-hewan-purba.md",
+      "title": "Misteri Keranjang dan Ayam Raksasa yang Menggemaskan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.852962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-hujan-es.md",
+      "title": "Keranjang Rahasia dan Hujan Es Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.853988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-hukum-fisika.md",
+      "title": "Misteri Keranjang Gravitasi yang Melawan Hukum",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.854668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Hari Ketika Keranjang Menuntut Huruf Baru",
+      "path": "chatgpt/benda/Keranjang/Keranjang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.854668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-hutan-lebat.md",
+      "title": "Keranjang Rahasia dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.855669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-hutan-yang-lebat.md",
+      "title": "Misteri Keranjang yang Terlalu Banyak",
+      "path": "chatgpt/benda/Keranjang/Keranjang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.855669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-ikan-asin.md",
+      "title": "Strategi Besar Ikan Asin dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.855669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ikan-hias.md",
+      "title": "Misteri Keranjang Ikan Hias",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.857082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ikan-hiu.md",
+      "title": "Keranjang Hiu dan Rahasia di Balik Pasar Ikan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.857082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-ikan-mas.md",
+      "title": "Kompetisi Keranjang Ikan Mas Nasional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.858026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-isi-dompet.md",
+      "title": "Misteri Keranjang Belanja dan Dompet yang Terlalu Penuh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.858026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-isi-kulkas.md",
+      "title": "Misteri Keranjang dan Kulkas yang Tidak Konsisten",
+      "path": "chatgpt/benda/Keranjang/Keranjang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.858929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-isyarat-tangan.md",
+      "title": "Kompetisi Keranjang dan Isyarat Tangan di Balik Bukit",
+      "path": "chatgpt/benda/Keranjang/Keranjang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.858929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-iuran-warga.md",
+      "title": "Keranjang Ajaib yang Mengubah Sistem Pajak Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.859904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-jalan-buntu.md",
+      "title": "Keranjang Yang Tidak Pernah Sampai di Jalan Mana Pun",
+      "path": "chatgpt/benda/Keranjang/Keranjang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.859904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-jasa-pencucian.md",
+      "title": "Misteri Keranjang yang Hilang di Jasa Cuci",
+      "path": "chatgpt/benda/Keranjang/Keranjang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.859904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Keranjang yang Menghilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.861282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-joged-dangdut.md",
+      "title": "Keranjang Misteri di Panggung Dangdut",
+      "path": "chatgpt/benda/Keranjang/Keranjang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.861282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-junk-food.md",
+      "title": "Keranjang Misterius dan Diet Junk Food Revolusioner",
+      "path": "chatgpt/benda/Keranjang/Keranjang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.861282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kabut-tebal.md",
+      "title": "Strategi Rahasia di Tengah Kabut",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.862331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kacamata-baca.md",
+      "title": "Keranjang dan Kacamata Baca di Tengah Konferensi Rahasia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.862331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kacamata.md",
+      "title": "Keranjang Misterius dan Kacamata yang Tak Sengaja Jenius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.863430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi dan Keranjang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.863430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kamus.md",
+      "title": "Keranjang dan Kamus dalam Perebutan Definisi yang Ajaib",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.863430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kantin-sekolah.md",
+      "title": "Misteri Keranjang dan Kantin Sekolah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.864455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kantong-baju.md",
+      "title": "Keranjang Laundry dan Revolusi Kantong Baju",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.864455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kapal-karam.md",
+      "title": "Keranjang yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.865479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kapal-pesiar.md",
+      "title": "Kapten Kapal Pesiar dan Misteri Keranjang yang Menghilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.865479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kapal-selam.md",
+      "title": "Keranjang yang Menyelam ke Kedalaman",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.866627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-karakter-NPC.md",
+      "title": "Keranjang Misterius di Tengah Kompetisi NPC",
+      "path": "chatgpt/benda/Keranjang/Keranjang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.867153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kaset-pita.md",
+      "title": "Operasi Keranjang dan Kaset Pita yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.867647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-keadaan-distopia.md",
+      "title": "Keranjang Pemerintah dan Revolusi Salad",
+      "path": "chatgpt/benda/Keranjang/Keranjang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.867647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-keadaan-utopia.md",
+      "title": "Misteri Keranjang dan Keutopian yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.868649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kebahagiaan.md",
+      "title": "Filosofi Keranjang dan Kebahagiaan di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.868649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kebijakan-pajak-baru.md",
+      "title": "Keranjang Pajak dan Revolusi Belanja",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.868649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kebingungan.md",
+      "title": "Keranjang Misteri dan Seni Bertahan Hidup di Supermarket",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.869649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kebosanan.md",
+      "title": "Keranjang Kebosanan Klub",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.869649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kebun-sayur.md",
+      "title": "Konspirasi Keranjang Hijau di Kebun Sayur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.870930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kecambah.md",
+      "title": "Misteri Keranjang Kecambah dan Restoran Dua Setengah Kursi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.870930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kedinginan.md",
+      "title": "Keranjang Belanja dan Pesta Minggu Beku",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.871856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kegalauan.md",
+      "title": "Keranjang Kegalauan dan Misteri Bunga Melati",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.871856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kegiatan-merambah-pantai.md",
+      "title": "Keranjang Misterius dan Pantai yang Tak Kenal Ampun",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.872858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kehabisan-persediaan.md",
+      "title": "Senin Pagi dan Drama Keranjang Terakhir di Toko Kelontong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.872858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kehausan.md",
+      "title": "Kehausan Besar di Desa Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.872858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kehidupan-santai.md",
+      "title": "Filosofi Piknik dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.873858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kekenyangan.md",
+      "title": "Ketika Keranjang Menjadi Simbol Revolusi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.873858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kelaparan.md",
+      "title": "Perjalanan Epik Mencari Keranjang yang Menentukan Hidup",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.874858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kelelawar.md",
+      "title": "Misteri Keranjang dan Kelelawar Malam Jumat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.874858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kelomanghermit-crab.md",
+      "title": "Rahasia Keranjang dan Parade Kelomang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.874858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kendang-alat-musik.md",
+      "title": "Konferensi Musik Tradisional dan Keranjang Terbang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.876093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kepanasan.md",
+      "title": "Keranjang Rahasia dan Kepanasan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.876093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kepiting.md",
+      "title": "Kompetisi Kepiting dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.877112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Keranjang Kerang dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.877550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-keripik.md",
+      "title": "Misteri Keranjang dan Keripik yang Selalu Berkurang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.877550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kerupuk.md",
+      "title": "Kompetisi Kerupuk dan Keranjang Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.877550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kesepian.md",
+      "title": "Keranjang Kosong dan Filosofi Membeli Kentang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.878552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kisah-petualangan.md",
+      "title": "Keranjang Misterius dan Pendakian Terburuk di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.878552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kliping-berita.md",
+      "title": "Misteri Keranjang Berita dan Kliping yang Mengubah Hidup",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.879899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-koboi.md",
+      "title": "Misteri Keranjang Masalah di Kota Debu Merah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.879899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-koleksi-perangko.md",
+      "title": "Misteri Keranjang dan Perangko yang Terlalu Banyak",
+      "path": "chatgpt/benda/Keranjang/Keranjang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.879899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kombinasi-warna.md",
+      "title": "Strategi Warna Keranjang dan Misteri Loji Buah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.880902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-komputer-kuantum.md",
+      "title": "Keranjang Ajaib dan Rahasia Komputer Kuantum",
+      "path": "chatgpt/benda/Keranjang/Keranjang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.880902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kopi-instan.md",
+      "title": "Keranjang Kopi yang Menentukan Nasib",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.882220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kosmetik.md",
+      "title": "Keranjang Kosmetik yang Memicu Perdebatan Filosofis",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.882703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kota-bawah-tanah.md",
+      "title": "Keranjang Misterius di Bawah Tanah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.882703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kriteria-barang-mewah.md",
+      "title": "Keranjang dan Standar Barang Mewah: Sebuah Konspirasi Elegan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.882703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kuda-terbang.md",
+      "title": "Penemuan Revolusioner Keranjang Aerodinamis di Desa Kuda Terbang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.883705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kuliner-ekstrim.md",
+      "title": "Keranjang Rahasia dan Masakan yang Mematikan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.883705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kunang-kunang.md",
+      "title": "Misteri Keranjang yang Menjadi Magnet Kunang-Kunang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.885031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-kura-kura.md",
+      "title": "Petualangan Kura-Kura dan Keranjang yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.885031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Keranjang yang Membawa Bencana",
+      "path": "chatgpt/benda/Keranjang/Keranjang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.885992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lagu-pengantar-tidur.md",
+      "title": "Keranjang Lullaby dan Misteri Festival Tidur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.885992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lampu-hemat-energi.md",
+      "title": "Petualangan Keranjang dan Lampu Hemat Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.885992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lapangan-kosong.md",
+      "title": "Keranjang Penuh Aspirasi di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.886994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-lauk-pauk.md",
+      "title": "Keranjang Misterius dan Konspirasi Lauk Pauk",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.887810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-laut-dalam.md",
+      "title": "Konferensi Keranjang dan Laut Dalam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.887810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lelucon.md",
+      "title": "Keranjang Misterius dan Filosofi Lelucon di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.887810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-lemari-besi.md",
+      "title": "Operasi Lemari Besi dan Keranjang Tak Tertahankan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.889215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-libur-panjang.md",
+      "title": "Libur Panjang dan Keranjang Misterius di Tepi Pantai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.889215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lorong-bawah-tanah.md",
+      "title": "Misteri Keranjang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.889215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lukisan-abstrak.md",
+      "title": "Keranjang Misterius dan Lukisan yang Memprotes",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.890217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-lukisan-gua.md",
+      "title": "Misteri Keranjang dan Seni Gua",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.890991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-lumba-lumba.md",
+      "title": "Operasi Rahasia Keranjang Lumba-Lumba",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.890991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-lupa.md",
+      "title": "Misteri Keranjang yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.891993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-makan.md",
+      "title": "Keranjang Misteri yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Keranjang/Keranjang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.892478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-makanan-fermentasi.md",
+      "title": "Keranjang Rahasia dan Misi Fermentasi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.892977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-mandi.md",
+      "title": "Keranjang Misterius dan Konspirasi Sabun Mandi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.892977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-manusia-masa-depan.md",
+      "title": "Revolusi Keranjang Masa Depan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.892977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-manusia-purba.md",
+      "title": "Keranjang, Batu, dan Revolusi Perdagangan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.894532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-marketing.md",
+      "title": "Strategi Pemasaran Paling Menggelikan di Dunia Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.895038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-martabak.md",
+      "title": "Keranjang Martabak Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.895038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-mata-uang-kuno.md",
+      "title": "Ekspedisi Keranjang untuk Koin Kuno",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.895996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-matahari-terbenam.md",
+      "title": "Strategi Keranjang untuk Menaklukkan Matahari Terbenam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.896556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-matahari-terbit.md",
+      "title": "Keranjang Operasi dan Misteri Matahari Terbit",
+      "path": "chatgpt/benda/Keranjang/Keranjang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.896556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-matematika.md",
+      "title": "Misteri Keranjang Berukuran Prima",
+      "path": "chatgpt/benda/Keranjang/Keranjang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.896556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-memasak.md",
+      "title": "Kisah Keranjang Besar dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.897558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-membaca-terbalik.md",
+      "title": "Keranjang Misteri di Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.897558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-membaca.md",
+      "title": "Klub Keranjang Membaca dan Masalah Serius Mereka",
+      "path": "chatgpt/benda/Keranjang/Keranjang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.898870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-mengantuk.md",
+      "title": "Misteri Keranjang yang Membuat Mengantuk",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.898870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-mengetik.md",
+      "title": "Keranjang Ketik dan Misteri Kursus Mengetik Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.898870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-menguap-ngantuk.md",
+      "title": "Keranjang Tidur dan Fenomena Ngantuk Kolektif",
+      "path": "chatgpt/benda/Keranjang/Keranjang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.900387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-mental-baja.md",
+      "title": "Keranjang Nilai dan Mental Baja Seorang Petani",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.900972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-mikroskop.md",
+      "title": "Eksperimen Revolusi Keranjang Optik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.900972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-mimpi-buruk.md",
+      "title": "Keranjang Mimpi Terakhir",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.901974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-mimpi.md",
+      "title": "Keranjang Mimpi dan Kebiasaan yang Keliru",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.901974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Keranjang dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Keranjang/Keranjang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.901974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-minuman-non-alkohol.md",
+      "title": "Strategi Keranjang di Kompetisi Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Keranjang/Keranjang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.903259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-minuman-soda.md",
+      "title": "Kompetisi Keranjang Soda Terbesar di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.903259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-minyak-angin.md",
+      "title": "Kompetisi Keranjang Terbang dan Aroma Kesuksesan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.904188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-monitor-CRT-hitam-putih.md",
+      "title": "Keranjang dan Monitor CRT Hitam Putih dalam Misi Penyelamatan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.904188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Keranjang dan MSG",
+      "path": "chatgpt/benda/Keranjang/Keranjang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.905190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-mumi-mesir.md",
+      "title": "Misteri Keranjang Tersembunyi di Museum Kecil",
+      "path": "chatgpt/benda/Keranjang/Keranjang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.905531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-musik-instrumental.md",
+      "title": "Konser Keranjang yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.905531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-musim-gugur.md",
+      "title": "Misteri Keranjang di Hutan Musim Gugur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.906533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-nada-musik.md",
+      "title": "Simfoni Keranjang Misterius di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.906533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-nafsu-makan.md",
+      "title": "Revolusi Keranjang dan Nafsu Makan di Desa Rangkak Tengah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.906533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-nasi.md",
+      "title": "Keranjang Nasi dan Misteri Pilihan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Keranjang/Keranjang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.908013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-naskah-kuno.md",
+      "title": "Misteri Keranjang dan Naskah Kuno di Balik Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.908646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-nelayan.md",
+      "title": "Misteri Keranjang yang Selalu Penuh",
+      "path": "chatgpt/benda/Keranjang/Keranjang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.908646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-nostalgia.md",
+      "title": "Kenangan dalam Sebuah Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.909677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-novel-klasik.md",
+      "title": "Misteri Keranjang dan Persidangan Sastra Abad Ke-21",
+      "path": "chatgpt/benda/Keranjang/Keranjang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.909677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-obat-batuk-sirup.md",
+      "title": "Konspirasi Keranjang dan Sirup Batuk",
+      "path": "chatgpt/benda/Keranjang/Keranjang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.910662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-obat-nyamuk.md",
+      "title": "Strategi Pengusiran Nyamuk Dengan Keranjang Tidak Biasa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.910662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-olahraga-tinju.md",
+      "title": "Kejutan di Balik Keranjang Tinju",
+      "path": "chatgpt/benda/Keranjang/Keranjang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.910662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-otak-yang-cerdas.md",
+      "title": "Kompetisi Keranjang Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.912185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Landak dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.912688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-papan-reklame.md",
+      "title": "Strategi Marketing Keranjang dan Petualangan Papan Reklame",
+      "path": "chatgpt/benda/Keranjang/Keranjang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.912688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-paracetamol.md",
+      "title": "Keranjang Paracetamol dan Misteri Ilmiah yang Tak Tertandingi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.912688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pasar-tradisional.md",
+      "title": "Keranjang-Keranjang yang Berkonspirasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.913690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pedang-plastik.md",
+      "title": "Duel Keranjang Terakhir di Supermarket Tua",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.913690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pejalan-kaki.md",
+      "title": "Keranjang Pejalan Kaki dan Misteri Jalan Sempit",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.915001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-pelangi-sore.md",
+      "title": "Indahnya Pelangi dan Rahasia Keranjang di Desa Lembayung",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.915001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pembaca-berita.md",
+      "title": "Pembaca Berita dan Keranjang Misterius di Sudut Studio",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.916001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-penemuan-bersejarah.md",
+      "title": "Misteri Keranjang di Pusat Penemuan Sejarah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.916001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-pengetahuan-trivia.md",
+      "title": "Kompetisi Keranjang Trivia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.917075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-penggemukan-ternak.md",
+      "title": "Keranjang Revolusioner dan Misteri Pertumbuhan Ternak",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.917075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-penghuni-apartemen.md",
+      "title": "Keranjang Misterius dan Warga yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.918076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-penghuni-gua.md",
+      "title": "Keranjang yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.918412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-penjual-kaki-lima.md",
+      "title": "Keranjang Misterius dan Penjual Kaki Lima yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.918916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-penyakit-karangan.md",
+      "title": "Misteri Keranjang yang Menyembunyikan Penyakit Karangan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.919468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-penyu.md",
+      "title": "Keranjang Rahasia Penyu dan Klub Keju Asal",
+      "path": "chatgpt/benda/Keranjang/Keranjang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.919956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perang-makanan.md",
+      "title": "Keranjang Berjalan dan Kekacauan di Festival Makanan Tahunan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.919956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Keranjang Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.920958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perbaikan-jalan.md",
+      "title": "Operasi Keranjang dan Lubang Jalan Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.920958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-perbaikan-rumah.md",
+      "title": "Renovasi Keranjang yang Tidak Biasa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.922217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Keranjang Misteri dan Simfoni Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.922731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perikanan.md",
+      "title": "Kompetisi Keranjang Perikanan Terheboh di Desa Pinggir Danau",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.923234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-perisa-makanan-buatan.md",
+      "title": "Keranjang Misterius dan Revolusi Rasa Buatan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.923743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perjalaman-antariksa.md",
+      "title": "Keranjang Piknik Antarplanet dan Masalah Gravitasional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.924300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-perjalanan-darat.md",
+      "title": "Perjalanan Keranjang yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.924799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-perjalanan-laut.md",
+      "title": "Keranjang dan Kapal yang Terlalu Sempurna untuk Berlayar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.924799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-perjalanan-udara.md",
+      "title": "Keranjang Lintas Udara dan Insiden di Ketinggian",
+      "path": "chatgpt/benda/Keranjang/Keranjang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.925802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-permainan-kartu.md",
+      "title": "Strategi Keranjang dan Kartu di Dunia yang Tidak Siap dengan Logika",
+      "path": "chatgpt/benda/Keranjang/Keranjang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.925802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-permainan-sulap.md",
+      "title": "Keranjang Misterius dan Pesulap yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.926924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga dan Keranjang yang Membawa Mimpi Buruk",
+      "path": "chatgpt/benda/Keranjang/Keranjang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.926924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-permen-coklat.md",
+      "title": "Operasi Keranjang Coklat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.928043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-permen-rasa-baru.md",
+      "title": "Revolusi Keranjang Berinsulasi dan Permen Rasa Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.928598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-persaingan-antar-kementrian.md",
+      "title": "Keranjang Misterius dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Keranjang/Keranjang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.929156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Keranjang dan Keajaiban Genetika di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.929156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Keranjang Genetik di Desa Kembanganyel",
+      "path": "chatgpt/benda/Keranjang/Keranjang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.929156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pesawat-antik.md",
+      "title": "Misteri Keranjang dan Pesawat Antik yang Tak Pernah Terbang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.930602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pesta-tidak-jelas.md",
+      "title": "Keranjang Misterius di Pesta yang Sangat Tidak Jelas",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.930602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-peta-dunia.md",
+      "title": "Keranjang Petualangan dan Peta Dunia yang Terlalu Rinci",
+      "path": "chatgpt/benda/Keranjang/Keranjang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.931694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-petir-menyambar.md",
+      "title": "Keranjang Petir dan Kompetisi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.932277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-piano.md",
+      "title": "Kompetisi Keranjang dan Piano di Desa Tenggelam Itu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.932868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pikiran.md",
+      "title": "Pikiran yang Terjebak dalam Keranjang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.932868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pintu-gerbang.md",
+      "title": "Misteri Keranjang yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.933870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-piring-terbang.md",
+      "title": "Penyelesaian Misteri Keranjang Terbang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.934490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-pisau.md",
+      "title": "Keranjang Pisau dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.934490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-pistol-air.md",
+      "title": "Kejadian Luar Biasa di Toko Keranjang dan Pistol Air",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.934490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pizza.md",
+      "title": "Keranjang Pizza di Tengah Konspirasi Kuliner",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.935899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-plester-luka.md",
+      "title": "Perjalanan Epik Keranjang dan Luka di Tengah Pasar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.935899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pohon-tertinggi.md",
+      "title": "Keranjang di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.936919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-politik-nasional.md",
+      "title": "Keranjang Suara dan Kedaulatan Bangsa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.936919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pomade.md",
+      "title": "Misteri Keranjang yang Mengkilap",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.936919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-poster-pengumuman.md",
+      "title": "Keranjang Misterius dan Poster Pengumuman Terburuk di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.938326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner yang Tertunda di Toko Keranjang Pak Karyo",
+      "path": "chatgpt/benda/Keranjang/Keranjang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.938326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-procrastination.md",
+      "title": "Keranjang Misterius dan Seni Menunda Secara Profesional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.939332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-protein-shake.md",
+      "title": "Misteri Keranjang dan Protein Shake yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.939332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-pupuk-kandang.md",
+      "title": "Keranjang Penuh Strategi dan Pupuk yang Mengguncang Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.940357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-putri-duyung.md",
+      "title": "Keranjang Putri Duyung dan Strategi Pemasaran yang Berantakan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.940357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rakit.md",
+      "title": "Perjalanan Keranjang yang Menakutkan Menuju Pulau Rakit",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.941378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rambu-lalu-lintas-baru.md",
+      "title": "Keranjang Revolusioner dan Rambu Lalu Lintas Cerdas",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.941378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-rambut-palsu.md",
+      "title": "Kejadian Aneh di Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.942404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-ramuan-minuman.md",
+      "title": "Keranjang Minuman dan Rahasia Kompetisi Ramuan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.942839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-ransum-makanan.md",
+      "title": "Keranjang Ransum dan Konspirasi Logistik Desa Kalut",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.943359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rasa-malas.md",
+      "title": "Strategi Brilian Membuat Keranjang Penuh Tanpa Usaha",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.943359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rasa-penasaran.md",
+      "title": "Misteri Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.943359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rasi-bintang.md",
+      "title": "Keranjang Takdir dan Zodiak yang Salah Kaprah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.944835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Keranjang yang Selalu Kembali",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.944835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-rejeki-nomplok.md",
+      "title": "Misteri Keranjang Emas dan Keberuntungan yang Mengintai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.944835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-reklamasi-pantai.md",
+      "title": "Keranjang-Keranjang Dan Konspirasi Reklamasi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.946258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-rempah-rempah.md",
+      "title": "Keranjang Rahasia Klub Rempah-Rempah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.946258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-rental-kendaraan-aneh.md",
+      "title": "Keranjang Misterius di Pusat Rental Kendaraan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.947460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-resep-nenek.md",
+      "title": "Rahasia Keranjang Nenek dan Resep yang Mustahil",
+      "path": "chatgpt/benda/Keranjang/Keranjang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.947940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-restoran.md",
+      "title": "Kompetisi Keranjang Misterius di Restoran Ayam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.947940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-ribuan-akun-gmail.md",
+      "title": "Keranjang Misterius dan Revolusi Gmail",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.949148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-robot.md",
+      "title": "Keranjang Berteknologi dan Robot Tukang Belanja yang Tersesat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.949148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-rumah-kosong.md",
+      "title": "Misteri Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.950066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-rusa.md",
+      "title": "Rencana Rusa dan Keranjang yang Tak Biasa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.950066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sambal-pedas.md",
+      "title": "Misteri Keranjang Sambal Pedas di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.951068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Keranjang Samurai dan Misteri Daun Teh Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.951430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sarung-tangan.md",
+      "title": "Misteri Keranjang yang Menolak Bersatu dengan Sarung Tangan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.951430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-science-fiction.md",
+      "title": "Keajaiban Keranjang Gravitasi di Pasar Antariksa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.951430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sejarah.md",
+      "title": "Misteri Keranjang dan Sejarah yang Tidak Pernah Terungkap",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.952432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Keranjang Kejahatan dan Seni Menguasai Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.952432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-selfie.md",
+      "title": "Keranjang Selfie dan Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Keranjang/Keranjang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.953743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-semak-belukar.md",
+      "title": "Konspirasi Keranjang Semak Belukar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.954194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-semboyan-perusahaan.md",
+      "title": "Keranjang Harus Renyah",
+      "path": "chatgpt/benda/Keranjang/Keranjang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.954804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-senapan-mainan.md",
+      "title": "Keranjang Perlawanan dan Senapan Mainan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.954804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Keranjang yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.955693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sepatu-berhak-tinggi.md",
+      "title": "Keranjang Sepatu dan Rencana Lelang Paling Absurd di Kota Kecil",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.956258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sepatu-roda.md",
+      "title": "Keranjang Bermanuver dan Sepatu Roda yang Terlalu Cepat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.956258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sepeda-onthel.md",
+      "title": "Pelarian Besar Keranjang dan Sepeda Onthel",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.956258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-serangan-hama.md",
+      "title": "Operasi Keranjang dan Strategi Melawan Kacang Ajaib",
+      "path": "chatgpt/benda/Keranjang/Keranjang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.957947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-serangga.md",
+      "title": "Misteri Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Keranjang/Keranjang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.957947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-siaran-radio.md",
+      "title": "Kejutan Keranjang Radio",
+      "path": "chatgpt/benda/Keranjang/Keranjang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.958949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sinar-laser.md",
+      "title": "Keranjang yang Tak Sengaja Memulai Revolusi Neon",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.959498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-singkongubi.md",
+      "title": "Misteri Keranjang dan Persekutuan Ubi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.960007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sinyal-asap.md",
+      "title": "Keranjang Asap dan Petualangan di Bukit Ruwet",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.960584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sirkus.md",
+      "title": "Keranjang Misterius di Tengah Panggung Sirkus",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.960584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sistem-operasi-DOS.md",
+      "title": "Keranjang Misterius dan DOS yang Nyaris Legendaris",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.961939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sketsa-wajah.md",
+      "title": "Misteri Keranjang Tanpa Nama",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.961939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-skripsi-mahasiswa.md",
+      "title": "Keranjang Misterius dan Skripsi yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.962962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-soto-jenis-baru.md",
+      "title": "Misteri Keranjang Soto Varian Baru",
+      "path": "chatgpt/benda/Keranjang/Keranjang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.962962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sound-effects.md",
+      "title": "Kompetisi Keranjang Teraneh di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.962962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-spidol-warna.md",
+      "title": "Operasi Rahasia Keranjang dan Spidol",
+      "path": "chatgpt/benda/Keranjang/Keranjang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.964507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-studi-tur-murid-murid-SD.md",
+      "title": "Keranjang Misterius dan Studi Tur Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.965021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-suara-atau-jejak-hewan.md",
+      "title": "Misteri Keranjang, Kambing, dan Jejak yang Menghilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.965569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-suara-bising.md",
+      "title": "Keranjang Misterius Dan Simfoni Kacau",
+      "path": "chatgpt/benda/Keranjang/Keranjang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.966078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-suara-jangkrik.md",
+      "title": "Misteri Keranjang dan Jangkrik yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.966646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sumber-energi.md",
+      "title": "Keranjang Bermuatan Nuklir dan Perdebatan di Warung Kopi",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.967142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sumpit.md",
+      "title": "Kompetisi Keranjang dan Sumpit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.967142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-sungai.md",
+      "title": "Misteri Keranjang Sungai dan Logika yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.968144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-sunyi-senyap.md",
+      "title": "Keranjang dan Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.968144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-supermarket.md",
+      "title": "Keranjang Tanpa Tujuan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.969333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-supernova-bintang.md",
+      "title": "Keranjang Kosmik dan Supernova yang Salah Waktu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.969333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-surat-dalam-botol.md",
+      "title": "Keranjang, Botol, dan Rahasia Koperasi Nelayan Pinggir Pantai",
+      "path": "chatgpt/benda/Keranjang/Keranjang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.970266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-surplus-panen.md",
+      "title": "Strategi Panen dan Keranjang yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.970825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-suvenir-wisata.md",
+      "title": "Keranjang Misterius dan Perburuan Suvenir",
+      "path": "chatgpt/benda/Keranjang/Keranjang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.971390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-taman-bunga-liar.md",
+      "title": "Misteri Keranjang dan Aroma yang Menggoda",
+      "path": "chatgpt/benda/Keranjang/Keranjang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.971390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tambak-ikan.md",
+      "title": "Keranjang Misterius dan Tambak Ikan yang Berbisik dalam Diam",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.971390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tanaman-karnivora.md",
+      "title": "Keranjang dan Tanaman Karnivora di Tengah Kompetisi Berkebun",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.972831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tanaman-langka.md",
+      "title": "Keranjang yang Terlalu Serius dengan Tanaman yang Terlalu Langka",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.972831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Keranjang dan Tanaman GMO yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.973850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tanda-baca-tambahan.md",
+      "title": "Keranjang Misterius dan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.974383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tanda-tangan.md",
+      "title": "Teka-Teki Keranjang Misterius di Kantor Catatan Sipil",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.974383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tarian-hujan.md",
+      "title": "Keranjang Impian dan Hujan yang Tertunda",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.975196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tas-belanja.md",
+      "title": "Keranjang Belanja dan Tas yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.975919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tata-bahasa.md",
+      "title": "Keranjang Sang Guru Tata Bahasa",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.976420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-teka-teki.md",
+      "title": "Keranjang Misterius di Tengah Pasar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.976420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-telegram.md",
+      "title": "Misteri Keranjang Penuh Telegram",
+      "path": "chatgpt/benda/Keranjang/Keranjang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.977426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-telepati.md",
+      "title": "Keranjang Pikiran dan Kompetisi Telepati",
+      "path": "chatgpt/benda/Keranjang/Keranjang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.977426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-telur-mata-sapi.md",
+      "title": "Keranjang, Telur Mata Sapi, dan Misteri di Toko Kelontong Pak Sobar",
+      "path": "chatgpt/benda/Keranjang/Keranjang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.978615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tenaga-nuklir.md",
+      "title": "Keranjang Nuklir dan Seminar Anti-logika",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.978615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-teropong.md",
+      "title": "Misteri Keranjang dan Teropong di Bukit Cidera",
+      "path": "chatgpt/benda/Keranjang/Keranjang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.978615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tersandung.md",
+      "title": "Keranjang Yang Membuat Sejarah Tersandung",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.980111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-tidur.md",
+      "title": "Keranjang Pengantar Tidur Rahasia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.980665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-toko-buku-loak.md",
+      "title": "Keranjang di Toko Buku Loak dan Misteri Buku yang Hilang",
+      "path": "chatgpt/benda/Keranjang/Keranjang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.981162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tokoh-figuran.md",
+      "title": "Misteri Keranjang dan Misi Figuran yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.981162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Keranjang Belanja dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.982168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-traktiran.md",
+      "title": "Keranjang Misterius dan Traktiran yang Mengubah Hidup",
+      "path": "chatgpt/benda/Keranjang/Keranjang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.982168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-traktor.md",
+      "title": "Keranjang dan Traktor dalam Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Keranjang/Keranjang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.983246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-trenggiling.md",
+      "title": "Tragedi Keranjang Raksasa dan Klub Trenggiling Anti-Lembab",
+      "path": "chatgpt/benda/Keranjang/Keranjang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.983246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-tulisan-sandi.md",
+      "title": "Misteri Keranjang dan Sandi yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.983246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-turis-dari-planet-lain.md",
+      "title": "Keranjang Misterius dan Turis yang Kebingungan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.984630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-udara-pegunungan.md",
+      "title": "Keranjang Misterius dan Udara Pegunungan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.985134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-ukiran-tangan.md",
+      "title": "Keranjang, Ukiran Tangan, dan Rahasia Kompetisi Tahunan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.985663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-vampir.md",
+      "title": "Keranjang Misterius di Toko Antik Vladislav",
+      "path": "chatgpt/benda/Keranjang/Keranjang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.985663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-vitamin-C.md",
+      "title": "Konspirasi Jeruk dan Keranjang Misterius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.985663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-waktu.md",
+      "title": "Misteri Keranjang Hitungan Mundur",
+      "path": "chatgpt/benda/Keranjang/Keranjang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.987077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-warung-pojok.md",
+      "title": "Keranjang Misterius dan Warung Pojok yang Terlalu Serius",
+      "path": "chatgpt/benda/Keranjang/Keranjang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.987077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Keranjang Senja dan Seekor Kambing Jadi-Jadian",
+      "path": "chatgpt/benda/Keranjang/Keranjang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.987077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-wisata-alam.md",
+      "title": "Misteri Keranjang Piknik yang Membingungkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.988499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-wisata-kota.md",
+      "title": "Keranjang Misterius dan Tur Kota yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Keranjang/Keranjang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.989039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-zebra.md",
+      "title": "Zebra Dan Keranjang Piknik Yang Mengejutkan",
+      "path": "chatgpt/benda/Keranjang/Keranjang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.989749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-zombie.md",
+      "title": "Keranjang, Zombie, dan Kesalahpahaman di Pasar Minggu",
+      "path": "chatgpt/benda/Keranjang/Keranjang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.989749+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1739,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1739,
+  "lastUpdated": "2025-05-09T03:22:12.816972+00:00"
+}

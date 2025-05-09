@@ -1,0 +1,3512 @@
+{
+  "name": "Sunyi Senyap",
+  "path": "chatgpt/benda/Sunyi Senyap",
+  "files": [
+    {
+      "name": "sunyi-senyap-Ayam.md",
+      "title": "Ayam dan Kebisuan yang Paling Menyebalkan di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.708399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Balon-Udara.md",
+      "title": "Balon Udara dan Rahasia di Antara Angin",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.709666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Ban-Bekas.md",
+      "title": "Keheningan dan Ban Bekas di Pusat Misteri Desa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.710958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Bantal-Guling.md",
+      "title": "Operasi Senyap dan Kasus Bantal Guling",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.710958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Batu-Bata.md",
+      "title": "Strategi Brilian dan Batu Bata yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.710958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Bawang-Putih.md",
+      "title": "Kompetisi Keheningan dan Bawang Putih yang Merusak Segalanya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.712378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Bebek.md",
+      "title": "Konser Senyap dan Bebek yang Terlalu Serius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.712378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Beras.md",
+      "title": "Beras, Sunyi Senyap, dan Konspirasi Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.713461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Botol-Kaca.md",
+      "title": "Klub Senyap dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.713461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Buku-Catatan.md",
+      "title": "Buku Catatan yang Membawa Ketenangan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.714704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Bunga-Mawar.md",
+      "title": "Hari Ketika Bunga Mawar Menjadi Tersangka Utama",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.714704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Cendol.md",
+      "title": "Kompetisi Cendol Diam-Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.715705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Cermin.md",
+      "title": "Misteri Refleksi di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.715705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Cokelat-Batangan.md",
+      "title": "Misteri Sunyi di Balik Cokelat Batangan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.716798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Daftar-belanja.md",
+      "title": "Keheningan yang Membeli Cermin",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.716798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Dasi-Kupu-kupu.md",
+      "title": "Misteri Sunyi di Balik Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.716798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Donat.md",
+      "title": "Donat Sunyi dan Keheningan yang Mengganggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.718071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Drama-Radio.md",
+      "title": "Suara yang Menghilang di Studio Radio",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.718071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Ember-air.md",
+      "title": "Sepi dan Ember: Investigasi Hening di Desa Gelagah Rindu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.719171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Gamelan.md",
+      "title": "Konser Sunyi di Tengah Desa yang Tak Pernah Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.719171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Gelas.md",
+      "title": "Keheningan Misterius di Balik Gelas Paling Dicari",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.719171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Gudang.md",
+      "title": "Gudang Sunyi dan Misteri Sempurna",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.720566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Halaman-rumah.md",
+      "title": "Misteri Sunyi di Halaman Rumah yang Terlalu Rapi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.720566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Ikan-tuna.md",
+      "title": "Keheningan Tuna di Balik Restoran Rahasia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.720566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Memakan Sepatu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.721961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Jam-Dinding.md",
+      "title": "Jam Dinding dan Keheningan yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.721961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Jendela.md",
+      "title": "Keheningan di Balik Jendela",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.722964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Jeruk.md",
+      "title": "Jeruk di Desa Sunyi Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.722964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kacang.md",
+      "title": "Kacang Sunyi dan Konspirasi di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.722964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kalkulator.md",
+      "title": "Kesunyian yang Dihitung dengan Ketelitian Mematikan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.723964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kambing.md",
+      "title": "Strategi Sunyi untuk Kambing yang Berkonspirasi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.725136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kasur.md",
+      "title": "Kasur yang Sunyi Terlalu Nyaring",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.725136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kebun-binatang.md",
+      "title": "Malam Sunyi di Kebun Binatang Tak Bernama",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.725136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Keju.md",
+      "title": "Kompetisi Keju Terhening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.726422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dalam Keheningan Desa Rajeg",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.726422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kentang-Goreng.md",
+      "title": "Strategi Kentang Goreng di Zona Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.727460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kerajinan-tangan.md",
+      "title": "Lomba Merajut di Desa Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.727460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Keranjang.md",
+      "title": "Keranjang Misterius di Desa Tak Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.728708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kereta-Api.md",
+      "title": "Misteri Sunyi Kereta Api Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.730153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kertas.md",
+      "title": "Keheningan yang Membingungkan di Kantor Arsip",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.731180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin di Ruang Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.732186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Kopi-Bubuk.md",
+      "title": "Misteri Hening di Kedai Kopi Bawah Tanah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.733204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Korek-Api.md",
+      "title": "Korek Api di Tengah Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.734094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kue-lebaran.md",
+      "title": "Keheningan Seperti Kue Nastar",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.735105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Kunci-Gembok.md",
+      "title": "Misteri Hotel Sunyi dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.735105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Lampu-Minyak.md",
+      "title": "Konspirasi Lampu Minyak di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.736423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Lem-Uhu.md",
+      "title": "Keheningan yang Menyatukan Segalanya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.737497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Lilin.md",
+      "title": "Misteri Menggelikan di Balik Klub Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.738515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Lonceng.md",
+      "title": "Misteri Lonceng dan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.738515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Madu-Murni.md",
+      "title": "Madu Murni di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.739519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Mainan-Anak-anak.md",
+      "title": "Klub Rahasia Malam Hari di Toko Mainan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.740522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Mangga.md",
+      "title": "Keheningan, Mangga, dan Keajaiban Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.741530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Meja.md",
+      "title": "Misteri Meja yang Tidak Bergeming",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.742378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Menu-sarapan.md",
+      "title": "Sarapan Hening di Tempat Paling Senyap di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.742378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Mie-Instan.md",
+      "title": "Kedai Sunyi dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.743704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Nanas-Kaleng.md",
+      "title": "Nanas Kaleng di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.743704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Nyamuk.md",
+      "title": "Hening yang Dirusak oleh Seekor Nyamuk Sialan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.748713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Obeng.md",
+      "title": "Obeng yang Menemukan Keberadaannya di Tengah Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.749972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Oreo.md",
+      "title": "Pertemuan Rahasia di Balik Sunyi Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.750985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Pakan-Ternak.md",
+      "title": "Revolusi Diam di Ladang Jagung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.750985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Paku.md",
+      "title": "Paku Sunyi di Lantai Empat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.752490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Panci.md",
+      "title": "Panci yang Menjadi Alasan Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.753492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Patung.md",
+      "title": "Misteri Sepatu Hilang di Museum Patung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.753492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Pelelangan.md",
+      "title": "Pagi yang Sunyi di Balai Lelang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.754553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Permen-Karet.md",
+      "title": "Kompetisi Permen Karet di Desa Paling Sepi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.755078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Piring.md",
+      "title": "Piring Sunyi di Restoran Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.755078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Pisang.md",
+      "title": "Pisang dan Konspirasi Keheningan Desa Remang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.756150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Pohon-kelapa.md",
+      "title": "Keheningan Pohon Kelapa dan Kursus Meditasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.756150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar di Desa Suara Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.757346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Roti-Tawar.md",
+      "title": "Kompetisi Keheningan Roti Tawar",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.757346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Sabun.md",
+      "title": "Keheningan Sabun di Desa Cendana",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.758349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Konspirasi Keheningan di Tepi Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.759388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sapi.md",
+      "title": "Ketika Sapi Menjadi Detektif Dadakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.759388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sapu-Lidi.md",
+      "title": "Akademi Keheningan dan Misteri Sapu Lidi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.760387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Selai-Kacang.md",
+      "title": "Kompetisi Sunyi Senyap dan Selai Kacang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.760387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Selang-Air.md",
+      "title": "Sunyi Senyap di Tengah Kiamat Selang Air",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.760387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Semangka.md",
+      "title": "Keheningan Semangka di Lembah Yang Tak Pernah Bicara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.761872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Kerajaan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.762876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Sepatu.md",
+      "title": "Misteri Sepatu di Desa yang Terlalu Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.762876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Setrika.md",
+      "title": "Ketika Setrika Menjadi Simbol Revolusi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.763915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sikat-Gigi.md",
+      "title": "Sikat Gigi dan Kesunyian di Tengah Kegilaan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.763915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sisir.md",
+      "title": "Misteri Sisir yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.764898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sofa.md",
+      "title": "Sofa yang Menyimpan Rahasia Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.765512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Sosis.md",
+      "title": "Sosis Terakhir di Desa Sepi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.765512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Sprei.md",
+      "title": "Misteri Sprei yang Tidak Pernah Berdesir",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.766674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Susu-Kaleng.md",
+      "title": "Misteri Keheningan di Pabrik Susu Kaleng",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.766674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Tanaman-hias.md",
+      "title": "Kebun Hening dan Misteri Sang Pakar Botani",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.766674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Tas-Sekolah.md",
+      "title": "Konspirasi Sunyi di Lorong Sekolah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.767919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Teh-Hijau.md",
+      "title": "Konferensi Rahasia di Kedai Teh Hijau",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.767919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Telur-Asin.md",
+      "title": "Klub Senyap dan Sang Telur Asin Fantastis",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.767919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Tempe-Bacem.md",
+      "title": "Misteri Keheningan dan Tempe Bacem di Kampung Tersembunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.769372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Terompet.md",
+      "title": "Sunyi Senyap dan Terompet",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.769372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-Topi-Jerami.md",
+      "title": "Kompetisi Topi Jerami dalam Keheningan Luar Biasa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.770407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Uang-receh.md",
+      "title": "Kompetisi Sunyi dan Uang Receh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.770407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Udang-Goreng.md",
+      "title": "Restoran Senyap dan Udang Goreng Misterius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.771409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Wortel.md",
+      "title": "Kompetisi Sunyi di Desa Wortel",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.771409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-Yoghurt.md",
+      "title": "Keheningan Pagi dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.772258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-action-figure.md",
+      "title": "Misteri Sunyi Figur Aksi di Toko Mainan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.772258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-akrobat.md",
+      "title": "Lomba Akrobat Hening di Desa Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.772258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-akuarium.md",
+      "title": "Misteri Kepiting yang Tidak Pernah Bicara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.773375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-album-foto.md",
+      "title": "Misteri Album Foto di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.773375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-alien-miskroskopis.md",
+      "title": "Keheningan Laboratorium dan Revolusi Alien Mikroskopis",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.774630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-alternatif-dari-internet.md",
+      "title": "Keheningan yang Menjadi Sistem Operasi Baru",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.774630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-alun-alun.md",
+      "title": "Alun-Alun yang Sunyi Senyap dan Misteri Sepatu Menghilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.774630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-alur-cerita.md",
+      "title": "Kehebohan di Desa yang Tak Pernah Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.775863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-anggota-DPR.md",
+      "title": "Rapat DPR dan Misteri Hening yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.775863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-angin-ribut.md",
+      "title": "Misteri Udara Menyelinap di Desa Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.777114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-angin.md",
+      "title": "Misteri Angin yang Tidak Pernah Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.777621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-anjing-laut.md",
+      "title": "Konferensi Rahasia di Teluk Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.777621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-arsip-digital.md",
+      "title": "Arsip Keheningan dan Suara yang Menyesatkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.778652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-arsip-rahasia.md",
+      "title": "Arsip Terlarang dan Keheningan yang Mengganggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.779515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-asam-cuka.md",
+      "title": "Kompetisi Sunyi Senyap dan Asam Cuka yang Menggetarkan Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.779515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-asuransi-yang-tidak-umum.md",
+      "title": "Ketukan Sepi dan Polis Asuransi Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.780517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-audisi-superhero.md",
+      "title": "Superhero Sunyi di Ruang Tunggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.780960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-awan-mendung.md",
+      "title": "Kompetisi Diam Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.781530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ayam-goreng.md",
+      "title": "Keheningan yang Renyah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.781530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-badai-salju.md",
+      "title": "Kafe Paling Sunyi di Tengah Badai Salju",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.781530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bajak-laut.md",
+      "title": "Hening dan Bajak Laut yang Kehilangan Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.782656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-baju-baru.md",
+      "title": "Sunyi Senyap di Balik Pakaian Baru",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.783314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-baju-bekas.md",
+      "title": "Keheningan Toko Bekas dan Misteri Pelanggan yang Terlalu Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.783314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-baju-hazmat.md",
+      "title": "Persekutuan Diam Mutlak dan Baju Hazmat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.784316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bakso.md",
+      "title": "Bakso di Tengah Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.784717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-balsem-gosok.md",
+      "title": "Klub Balsem Gosok dan Sunyi Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.784717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-banjir.md",
+      "title": "Banjir Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.785720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pesta Sunyi di Gudang Barang Tak Berguna",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.785720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-barang-retro.md",
+      "title": "Piringan Hitam dan Suara yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.785720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-barang-teraneh-yang-dijual-online.md",
+      "title": "Keheningan yang Dijual dalam Botol Plastik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.786962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bayangan.md",
+      "title": "Kehebohan di Kota Tanpa Bunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.786962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bedak-talkum.md",
+      "title": "Rahasia Bedak Talkum yang Memecahkan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.787931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bekal-makanan.md",
+      "title": "Piknik Sunyi: Bekal di Tengah Hening yang Mencurigakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.787931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bekal-piknik.md",
+      "title": "Piknik dan Sunyi yang Membingungkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.787931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-belalang.md",
+      "title": "Belalang dan Keheningan yang Sangat Mengganggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.788933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-belanja-bulanan.md",
+      "title": "Ketika Sunyi Senyap Menjadi Diskon Terbaik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.789696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-benda-luar-angkasa-supermassive.md",
+      "title": "Bisikan Kosmik di Kedalaman Hampa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.789696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-berenang.md",
+      "title": "Keheningan Kolam Renang dan Rahasia Pendekar Sirip",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.790965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-berita-dunia.md",
+      "title": "Krisis Global di Tengah Kesunyian Desa Merkudoro",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.790965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-berjalan-mundur.md",
+      "title": "Perkumpulan Rahasia Para Pelancong Mundur",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.790965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-berkedip.md",
+      "title": "Konspirasi Kedipan Misterius di Perpustakaan Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.792322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-berkemah.md",
+      "title": "Keheningan di Tengah Hutan dan Misteri Sosis yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.792322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-berkeringat.md",
+      "title": "Kompetisi Hening Paling Berkeringat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.793325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-berlari.md",
+      "title": "Pelari Sunyi dan Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.793325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi di Desa yang Tak Pernah Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.793325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan dan Sunyi yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.794768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bersin.md",
+      "title": "Sebuah Kasus Sunyi di Perpustakaan Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.794768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-beruang.md",
+      "title": "Beruang Itu Tidak Pernah Mendaftar Kursus Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.795945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bicara-cepat.md",
+      "title": "Kompetisi Debat Dalam Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.795945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bintang-jatuh.md",
+      "title": "Konspirasi Keheningan dan Klub Penggemar Bintang Jatuh",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.796966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bintang-laut.md",
+      "title": "Bintang Laut yang Membenci Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.796966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-biografi.md",
+      "title": "Kehidupan Luar Biasa Seorang Tukang Ketik yang Menghindari Keramaian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.798088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bioluminescence.md",
+      "title": "Cahaya yang Tidak Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.798088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-biskuit.md",
+      "title": "Biskuit yang Menguji Kesabaran Kolektif",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.799090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bisnis-kripto-abal-abal.md",
+      "title": "Keheningan, Koin, dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.799090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-bola-plastik.md",
+      "title": "Misteri Turnamen Bola Plastik Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.799918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bonus-pembelian.md",
+      "title": "Keheningan Absolut dan Bonus yang Mengejutkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.799918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-buah-ara.md",
+      "title": "Konspirasi Buah Ara di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.799918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-buah-labu.md",
+      "title": "Labu Sunyi di Festival Keanehan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.800969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-buah-segar.md",
+      "title": "Konspirasi Buah di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.801668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-budaya-amerika-americana.md",
+      "title": "Misteri Tanda \"Tutup\" Paling Sunyi di Amerika",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.801668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-budaya-jepang.md",
+      "title": "Festival Keheningan dan Samurai Terakhir yang Tak Pernah Bicara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.802670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-budaya-mesir-kuno.md",
+      "title": "Misteri Kuil yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.802670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-budaya-mesopotamia-kuno.md",
+      "title": "Menjelajahi Keheningan di Tengah Kekacauan Mesopotamia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.803713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-budaya-viking.md",
+      "title": "Saga Kebisuan di Desa Fjordkrak",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.803713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Keheningan: Panduan Hidup dalam Dunia Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.804996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-bulan-purnama.md",
+      "title": "Malam Bulan Purnama di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.804996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-burung-bangau.md",
+      "title": "Konspirasi Bangau di Tengah Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.805998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-burung-merak.md",
+      "title": "Konspirasi Sunyi di Halaman Burung Merak",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.805998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-burung-merpati-pos.md",
+      "title": "Konspirasi Sunyi dan Merpati Pos di Tepi Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.806997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Keheningan yang Salah Sasaran",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.806997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-burung-unta.md",
+      "title": "Sebuah Konferensi Sunyi dan Burung Unta yang Gelisah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.808210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-cabai.md",
+      "title": "Cabai yang Membisu di Desa Sunyirawa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.808210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-catatan-kecil.md",
+      "title": "Catatan Rahasia di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.809211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-cegukan.md",
+      "title": "Klub Sunyi dan Konspirasi Cegukan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.809211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Rahasia di Lembah Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.810420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-cerita-pendek.md",
+      "title": "Keheningan yang Meledak di Desa Tersepi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.811822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-cerobong-asap.md",
+      "title": "Rapat Rahasia di Cerobong Asap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.811822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-daging-sapi-wagyu-termahal.md",
+      "title": "Kutukan Wagyu dan Restoran Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.812845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-danau.md",
+      "title": "Danau Sunyi dan Kode Rahasia di Kursi Kemping",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.812845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-daur-ulang.md",
+      "title": "Keheningan yang Didaur Ulang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.813847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-desain-font.md",
+      "title": "Ketika Font Helvetica Menjadi Tersangka Utama",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.813847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-desain-logo.md",
+      "title": "Logo Hening untuk Kompetisi Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.813847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-dinding-tembok.md",
+      "title": "Misteri Sunyi di Balik Tembok",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.815190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-donasisumbangan.md",
+      "title": "Festival Hening Internasional dan Kotak Donasi yang Menggoda",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.815190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-dosen-filsafat.md",
+      "title": "Kelas Hening Sang Profesor Filsafat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.815190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-drama-berseri.md",
+      "title": "Keheningan yang Membuat Pusing",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.816664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-drama-sekolah.md",
+      "title": "Klub Senyap Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.816664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-drum-alat-musik.md",
+      "title": "Konser Sunyi: Revolusi Drum yang Tak Berbunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.816664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ekonomi-global.md",
+      "title": "Ketika Keheningan Menjadi Komoditas",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.818138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-ensiklopedia.md",
+      "title": "Ensiklopedia Sunyi yang Terlalu Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.818138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-es-krim.md",
+      "title": "Misteri Sunyi di Toko Es Krim Tengah Malam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.819160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-es-teh.md",
+      "title": "Sunyi Senyap dan Segelas Es Teh yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.819160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-etalase-toko.md",
+      "title": "Toko Hening di Tengah Keramaian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.820167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-fairytaledongeng.md",
+      "title": "Hutan yang Tak Pernah Mengaku Bersalah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.820167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-fans-club.md",
+      "title": "Klub Penggemar Keheningan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.821105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Kedai Kopi Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.821105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-film-berbiaya-murah.md",
+      "title": "Sunyi Senyap di Desa Tanpa Dialog",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.822053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-film-kartun.md",
+      "title": "Festival Senyap dan Misteri Satu Dimensi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.822053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-firaun-mesir.md",
+      "title": "Keheningan yang Melibatkan Firaun dan Seekor Unta yang Tidak Pernah Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.823056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-fosil.md",
+      "title": "Misteri Fosil yang Berbisik di Tengah Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.823056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-funitur-jenis-baru.md",
+      "title": "Klub Sofa Sunyi dan Revolusi Furnitur",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.823056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-galaksi-bintang.md",
+      "title": "Ketika Galaksi Bintang Harus Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.824378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-game-komputer.md",
+      "title": "Keheningan yang Terjebak dalam Level Paling Sulit",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.824378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-gang-kecil.md",
+      "title": "Gang Kecil dan Misteri Sepatu yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.825379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-garam-himalaya.md",
+      "title": "Strategi Sunyi untuk Menambang Garam Himalaya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.826526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gas-mulia.md",
+      "title": "Orkestra Senyap dan Gas Mulia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.826526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-gaun-malam.md",
+      "title": "Misteri Gaun Malam di Tengah Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.828022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gaya-hidup-alternatif.md",
+      "title": "Komunitas Diam-Diam yang Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.828022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gaya-potongan-rambut.md",
+      "title": "Pertemuan Sunyi di Salon Penuh Sensasi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.829027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gedung-bertingkat.md",
+      "title": "Keheningan Yang Menggelegar di Lantai 47",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.829663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-gelembung-sabun.md",
+      "title": "Misi Rahasia di Desa Gelembung Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.829663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-geografi.md",
+      "title": "Peta Kesunyian dan Misteri Pegunungan yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.830696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gerakan-lambat.md",
+      "title": "Lomba Jalan Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.831142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Sunyi yang Tidak Sepenuhnya Tepat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.831142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gerimis.md",
+      "title": "Malam Gerimis dan Misteri Payung Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.832143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-gitar.md",
+      "title": "Konser Sunyi yang Menggegerkan Desa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.832143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.832143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-gosip-selebriti.md",
+      "title": "Skandal Selebriti Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.833522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-gunung-berapi.md",
+      "title": "Keheningan yang Meletus di Puncak Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.833522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-halilintar.md",
+      "title": "Seorang Tukang Listrik dan Mesin Penghasil Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.834524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-halte-bus.md",
+      "title": "Halte Bus dan Misteri Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.834897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-hantu.md",
+      "title": "Hantu yang Sangat Sopan di Desa Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.834897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-harapan.md",
+      "title": "Sepatu Bot di Tengah Kebun Teh",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.835899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-harmonika.md",
+      "title": "Keheningan di Desa Harmonika",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.835899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-harta-karun.md",
+      "title": "Harta Karun di Desa yang Terlalu Tenang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.835899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-helm.md",
+      "title": "Helm Sunyi di Tengah Kota yang Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.837131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-hewan-purba.md",
+      "title": "Misteri Sunyi di Lembah Megalodon",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.837131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-hujan-es.md",
+      "title": "Konferensi Misterius di Tengah Hujan Es",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.838133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-hukum-fisika.md",
+      "title": "Keheningan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.838507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet yang Sunyi dan Surat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.838507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-hutan-lebat.md",
+      "title": "Kebisingan yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.839508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-hutan-yang-lebat.md",
+      "title": "Misteri Hutan Sunyi dan Tim Peneliti yang Tidak Terlalu Kompeten",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.839508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ikan-asin.md",
+      "title": "Kisah Bisikan di Balik Gudang Ikan Asin",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.840668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-ikan-hias.md",
+      "title": "Ketika Sunyi dan Ikan Hias Menjadi Masalah Serius di Sebuah Kompleks Perumahan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.840668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ikan-hiu.md",
+      "title": "Seminar Sunyi di Laut Dalam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.841667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ikan-mas.md",
+      "title": "Misteri Keheningan Kolam di Tengah Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.841667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-isi-dompet.md",
+      "title": "Keheningan yang Membayar Harga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.842745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Keheningan yang Mengintimidasi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.842745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-isyarat-tangan.md",
+      "title": "Klub Diam dan Persekutuan Jari-Jari Misterius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.843753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-iuran-warga.md",
+      "title": "Rapat Luar Biasa di Desa Sepi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.844301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-jalan-buntu.md",
+      "title": "Jalan Sunyi dan Misteri yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.844823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-jasa-pencucian.md",
+      "title": "Pencucian Hening Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.844823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-jejak-kaki.md",
+      "title": "Misteri Sepatu Basah di Desa Paling Tenang di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.845826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-joged-dangdut.md",
+      "title": "Malam Sunyi dan Joget Dangdut yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.845826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-junk-food.md",
+      "title": "Misteri Restoran Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.845826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kabut-tebal.md",
+      "title": "Rahasia Kabut yang Menyeduh Teh",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.847173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kacamata-baca.md",
+      "title": "Kompetisi Sunyi dan Kacamata yang Tak Pernah Pas",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.847173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kacamata.md",
+      "title": "Misteri Kacamata Hening di Kantor Pusat Peredam Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.847173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.848175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kamus.md",
+      "title": "Sunyi Senyap di Perpustakaan dan Kamus yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.848975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kantin-sekolah.md",
+      "title": "Sunyi Senyap di Kantin yang Penuh Orang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.848975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kantong-baju.md",
+      "title": "Hari yang Sunyi di Kantong yang Salah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.849977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kapal-karam.md",
+      "title": "Misteri Diam di Atas Lautan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.849977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kapal-pesiar.md",
+      "title": "Kapal Pesiar Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.849977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kapal-selam.md",
+      "title": "Kapal Selam dan Konser Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.851309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-karakter-NPC.md",
+      "title": "Dunia Sunyi di Balik Papan Tanda",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.851309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Hanya Bisa Didengar di Keheningan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.852312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-keadaan-distopia.md",
+      "title": "Desa Hening dan Kiamat yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.852737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-keadaan-utopia.md",
+      "title": "Kota Sunyi yang Nyaris Sempurna",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.852737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kebahagiaan.md",
+      "title": "Kebahagiaan di Desa yang Tak Pernah Bicara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.853739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kebijakan-pajak-baru.md",
+      "title": "Pajak Sunyi di Desa Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.853739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kebingungan.md",
+      "title": "Klub Peminat Keheningan dan Kebingungan Terpadu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.853739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kebosanan.md",
+      "title": "Keheningan Paling Ramai di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.854993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kebun-sayur.md",
+      "title": "Misteri Sunyi di Kebun Pak Badrun",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.854993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kecambah.md",
+      "title": "Sunyi Senyap dan Kecambah yang Mencurigakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.854993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kedinginan.md",
+      "title": "Kompetisi Keheningan dan Jaket Terpanas di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.856736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kegalauan.md",
+      "title": "Ketika Keheningan Menjadi Senjata Paling Mematikan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.856736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kegiatan-merambah-pantai.md",
+      "title": "Misteri Sepatu di Pantai Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.857709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kehabisan-persediaan.md",
+      "title": "Rapat Sunyi dan Keajaiban Tisu Gulung yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.857709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kehausan.md",
+      "title": "Sebuah Hari yang Haus dalam Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.858867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kehidupan-santai.md",
+      "title": "Perusahaan Penjual Sunyi dan Keajaiban Sore yang Aneh",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.858867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kekenyangan.md",
+      "title": "Keheningan yang Terlalu Kenyang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.859870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kelaparan.md",
+      "title": "Restoran Terpencil Pelanggan Tunggal",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.859870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kelelawar.md",
+      "title": "Malam Sunyi di Perpustakaan Penelitian Kelelawar",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.859870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kelomanghermit-crab.md",
+      "title": "Sunyi Senyap dan Misteri Kelomang Bersepatu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.861174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kendang-alat-musik.md",
+      "title": "Orkestra Hening Kendang yang Membingungkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.861706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kepanasan.md",
+      "title": "Kesunyian yang Meleleh di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.861706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kepiting.md",
+      "title": "Sunyi Senyap dan Kepiting yang Merasa Diabaikan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.862709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Sebuah Festival Sunyi dan Kerang yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.862709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-keripik.md",
+      "title": "Keripik Sunyi di Tengah Kegaduhan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.863477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kerupuk.md",
+      "title": "Kerupuk Penyelamat di Desa Tanpa Bunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.863477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kesepian.md",
+      "title": "Klub Sunyi Paling Ramai di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.863477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kisah-petualangan.md",
+      "title": "Misi Keheningan di Tengah Kebisingan Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.864479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kliping-berita.md",
+      "title": "Kliping Berita yang Hilang Suaranya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.864479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-koboi.md",
+      "title": "Koboi Sunyi dan Misteri Pelana Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.865794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-koleksi-perangko.md",
+      "title": "Perangko, Sunyi Senyap, dan Kejahatan yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.865794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kombinasi-warna.md",
+      "title": "Pertemuan Rahasia Klub Pelukis yang Tak Mau Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.866677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-komputer-kuantum.md",
+      "title": "Simfoni Senyap Di Laboratorium Kuantum",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.866677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kopi-instan.md",
+      "title": "Keputusan Pahit di Tengah Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.867679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kosmetik.md",
+      "title": "Symposium Kecantikan di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.867679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kota-bawah-tanah.md",
+      "title": "Kota Diam yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.868522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kriteria-barang-mewah.md",
+      "title": "Lelang Diam: Ketika Keheningan Menjadi Barang Mewah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.868522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kuda-terbang.md",
+      "title": "Perjamuan Rahasia di Padang Ilalang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.868522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kuliner-ekstrim.md",
+      "title": "Restoran Tersembunyi di Perpustakaan Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.869798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-kunang-kunang.md",
+      "title": "Kunjungan Malam dan Filosofi Kunang-Kunang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.869798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kura-kura.md",
+      "title": "Konspirasi Besar di Balik Keheningan Kura-Kura",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.870825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Ketegangan di Tengah Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.870825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lagu-pengantar-tidur.md",
+      "title": "Konser Senyap dan Lullaby Sempurna",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.871828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lampu-hemat-energi.md",
+      "title": "Rapat Rahasia di Desa Tenang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.872583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lapangan-kosong.md",
+      "title": "Misteri Sunyi Senyap di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.872583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lauk-pauk.md",
+      "title": "Makan Siang di Desa yang Terlalu Tenang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.873649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-laut-dalam.md",
+      "title": "Keheningan yang Berdebat di Dasar Laut",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.873649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lelucon.md",
+      "title": "Klub Sunyi dan Komedi yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.874661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-lemari-besi.md",
+      "title": "Misteri Sunyi Senyap dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.874661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-libur-panjang.md",
+      "title": "Libur Panjang di Desa yang Terlalu Tenang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.874661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lorong-bawah-tanah.md",
+      "title": "Lorong Sunyi dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.875674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-lukisan-abstrak.md",
+      "title": "Galeri Keheningan: Sebuah Komedi Serius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.876508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-lukisan-gua.md",
+      "title": "Misteri Gua dan Keheningan yang Memekakkan Telinga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.876508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba dan Keheningan Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.877510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-lupa.md",
+      "title": "Konspirasi Lupa di Desa Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.877510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-makan.md",
+      "title": "Restoran Sunyi dan Sup Misterius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.878400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-makanan-fermentasi.md",
+      "title": "Festival Keheningan dan Kimchi Terkutuk",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.878400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-mandi.md",
+      "title": "Di Balik Sunyi Senyap Kamar Mandi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.878400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-manusia-masa-depan.md",
+      "title": "Teknologi Senyap dan Drama Panggilan Layanan Pelanggan di Masa Depan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.879677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-manusia-purba.md",
+      "title": "Keheningan yang Memecahkan Batu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.880163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-marketing.md",
+      "title": "Seminar Marketing Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.880163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-martabak.md",
+      "title": "Kompetisi Sunyi Martabak Nasional",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.881165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno di Desa Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.881165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-matahari-terbenam.md",
+      "title": "Keheningan yang Berisik di Pinggir Senja",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.882028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-matahari-terbit.md",
+      "title": "Kisah Dengan Kesunyian yang Membingungkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.882028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-matematika.md",
+      "title": "Kompetisi Matematika di Desa Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.883030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-memasak.md",
+      "title": "Memasak Sunyi di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.883030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-membaca-terbalik.md",
+      "title": "Keheningan Misterius dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.883030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-membaca.md",
+      "title": "Perpustakaan Terhening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.884467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mengantuk.md",
+      "title": "Klub Pencinta Tidur yang Tak Sengaja Menemukan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.884467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mengetik.md",
+      "title": "Ketika Sunyi di Kantor Membuat Dunia Terhenti",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.885434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-menguap-ngantuk.md",
+      "title": "Klub Menguap di Desa Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.885434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mental-baja.md",
+      "title": "Selimut Kedap Suara di Tengah Kompetisi Diam Nasional",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.886436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mikroskop.md",
+      "title": "Klub Pengamat Sunyi Nasional dan Mikroskop Terbesar di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.886436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mimpi-buruk.md",
+      "title": "Sebuah Kompetisi Sunyi untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.886436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mimpi.md",
+      "title": "Ketika Diam Itu Adalah Konspirasi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.887869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Miniatur dan Keheningan Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.887869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-minuman-non-alkohol.md",
+      "title": "Kompetisi Diam-Diam dan Teh Hijau Terakhir",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.888872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-minuman-soda.md",
+      "title": "Keheningan Berbuih di Balik Kompetisi Soda",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.889518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.889518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Jaringan Sunyi dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.890520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-msg-monosodium-glutamat.md",
+      "title": "Misteri Restoran Sunyi Rasa MSG",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.891001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-mumi-mesir.md",
+      "title": "Keheningan yang Menggemparkan di Ruang Mumi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.891525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-musik-instrumental.md",
+      "title": "Konser Sunyi yang Mengejutkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.891525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-musim-gugur.md",
+      "title": "Musim Gugur dan Keheningan yang Salah Tempat",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.891525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-nada-musik.md",
+      "title": "Konser Orkestra yang Berakhir dengan Diam Spektakuler",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.892875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-nafsu-makan.md",
+      "title": "Restoran Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.892875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-nasi.md",
+      "title": "Konspirasi Hening di Warung Tenda Pinggir Jalan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.892875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-naskah-kuno.md",
+      "title": "Misteri Hening di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.894360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-nelayan.md",
+      "title": "Nelayan dan Sunyi yang Menunggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.894821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-nostalgia.md",
+      "title": "Kafe Sunyi di Ujung Jalan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.895325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-novel-klasik.md",
+      "title": "Keheningan dan Klub Pembaca Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.895325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-obat-batuk-sirup.md",
+      "title": "Keheningan yang Dilarang Batuk",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.896327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-obat-nyamuk.md",
+      "title": "Simposium Obat Nyamuk dan Rahasia Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.896876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-olahraga-tinju.md",
+      "title": "Keheningan dalam Ring Tinju",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.896876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-otak-yang-cerdas.md",
+      "title": "Diam-Diam Berstrategi di Pusat Pelatihan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.896876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Siput dan Keheningan yang Membeku",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.898362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-papan-reklame.md",
+      "title": "Misteri Keheningan dan Papan Reklame yang Tidak Bisa Dibaca",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.898362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-paracetamol.md",
+      "title": "Konspirasi Paracetamol dan Lembah Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.898362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pasar-tradisional.md",
+      "title": "Ketika Sunyi Senyap Menjajah Pasar Tradisional",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.899365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pedang-plastik.md",
+      "title": "Duel dalam Keheningan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.900156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Konspirasi Sunyi Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.900156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pelangi-sore.md",
+      "title": "Senja di Tepi Ladang dan Misteri Pelangi yang Mencurigakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.900156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pembaca-berita.md",
+      "title": "Sunyi Senyap di Studio Berita",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.901368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-penemuan-bersejarah.md",
+      "title": "Misteri Kesunyian di Balik Penemuan Luar Biasa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.901368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pengetahuan-trivia.md",
+      "title": "Keheningan, Keanehan, dan Kompetisi Trivia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.903193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-penggemukan-ternak.md",
+      "title": "Ladang Hening dan Misteri Kambing-Gemuk",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.903193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-penghuni-apartemen.md",
+      "title": "Misteri Senyap di Apartemen 3B",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.904195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-penghuni-gua.md",
+      "title": "Sunyi Senyap dan Konspirasi Para Penghuni Gua",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.904873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-penjual-kaki-lima.md",
+      "title": "Keheningan Aneh di Warung Gorengan Pak Gobang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.904873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-penyakit-karangan.md",
+      "title": "Klinik Penyakit Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.905923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-penyu.md",
+      "title": "Penyu yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.905923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-perang-makanan.md",
+      "title": "Keheningan yang Terganggu oleh Perang Sup Krim Jagung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.906947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Desa Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.906947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-perbaikan-jalan.md",
+      "title": "Jalan Sunyi dan Misteri yang Berlubang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.906947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-perbaikan-rumah.md",
+      "title": "Malam yang Sunyi di Balik Palu dan Paku",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.907980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Sunyi dan Keheningan Tak Berujung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.908724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-perikanan.md",
+      "title": "Nelayan yang Memburu Suara Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.908724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-perisa-makanan-buatan.md",
+      "title": "Restoran Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.909888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-perjalaman-antariksa.md",
+      "title": "Pesawat Antariksa dan Keheningan yang Mematikan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.909888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-perjalanan-darat.md",
+      "title": "Jalan Sunyi Menuju Keheningan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.909888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-perjalanan-laut.md",
+      "title": "Keheningan yang Tersesat di Laut",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.911284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-perjalanan-udara.md",
+      "title": "Pria yang Memilih Diam di Langit",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.911284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-permainan-kartu.md",
+      "title": "Turnamen Diam Abadi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.912287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-permainan-sulap.md",
+      "title": "Trik Diam dan Misteri yang Menguap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.912708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-permainan-ular-tangga.md",
+      "title": "Ular Tangga Terakhir di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.912708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-permen-coklat.md",
+      "title": "Keheningan dan Permen Coklat: Sebuah Panduan Bertahan Hidup Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.913710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-permen-rasa-baru.md",
+      "title": "Kompetisi Permen di Desa Terhening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.913710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-persaingan-antar-kementrian.md",
+      "title": "Diam-diam di Balik Persaingan Kementerian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.913710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Rahasia Profesor Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.915077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Hening yang Terlalu Berlebihan dan Tumbuhan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.915077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pesawat-antik.md",
+      "title": "Pesawat Antik yang Tak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.915077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pesta-tidak-jelas.md",
+      "title": "Pesta Diam-Diam di Desa Tersunyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.916574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-peta-dunia.md",
+      "title": "Peta Dunia dan Misteri Sunyi: Panduan Menemukan Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.916574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-petir-menyambar.md",
+      "title": "Kafe Petir dan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.917577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-piano.md",
+      "title": "Konser yang Hilang dalam Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.917577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pikiran.md",
+      "title": "Filosofi Diam di Ruang Tunggu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.917577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Sunyi yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.919041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-piring-terbang.md",
+      "title": "Sunyi Senyap di Tengah Perburuan Piring Terbang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.919041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pisau.md",
+      "title": "Pisau Sunyi di Desa Paling Tenang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.920114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pistol-air.md",
+      "title": "Operasi Senyap Pistol Basah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.920598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pizza.md",
+      "title": "Pada Sebuah Kompetisi Pizza yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.920598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-plester-luka.md",
+      "title": "Misteri Plester Luka di Tengah Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.920598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pohon-tertinggi.md",
+      "title": "Misteri Sunyi di Balik Pohon Tertinggi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.921921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-politik-nasional.md",
+      "title": "Senyapnya Perdebatan Tak Terdengar di Istana",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.922647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-pomade.md",
+      "title": "Keheningan yang Licin dan Wangi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.922647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.922647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-printer-makanan-3D.md",
+      "title": "Ketika Printer Makanan 3D Menjadi Raja di Kota Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.922647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-procrastination.md",
+      "title": "Keheningan Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.924119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-protein-shake.md",
+      "title": "Seminar Keheningan dan Protein Shake: Panduan Hidup Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.924119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-pupuk-kandang.md",
+      "title": "Misteri Sunyi di Lahan Pupuk Kandang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.925396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-putri-duyung.md",
+      "title": "Ketika Sunyi Senyap Bertemu Putri Duyung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.925832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rakit.md",
+      "title": "Keheningan yang Mengapung di Atas Kesunyian",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.925832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru Kota Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.926833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rambut-palsu.md",
+      "title": "Misteri Sunyi di Toko Rambut Palsu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.926833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ramuan-minuman.md",
+      "title": "Rahasia Minuman yang Memanfaatkan Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.927719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-ransum-makanan.md",
+      "title": "Keheningan di Balik Ransum Misterius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.927719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-rasa-malas.md",
+      "title": "Kompetisi Keheningan di Desa Lamban Sari",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.928721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rasa-penasaran.md",
+      "title": "Misteri Kebisingan yang Tidak Ada",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.928721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rasi-bintang.md",
+      "title": "Konspirasi Kosmis di Malam Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.928721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rawa-yang-seram.md",
+      "title": "Misteri Rawa Sunyi dan Sepatu Bot yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.930009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rejeki-nomplok.md",
+      "title": "Keheningan yang Membawa Kekayaan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.930009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Konspirasi Keheningan Absolut",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.931011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rempah-rempah.md",
+      "title": "Rasa yang Senyap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.931011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-rental-kendaraan-aneh.md",
+      "title": "Keheningan Misterius di Balik Rental Kendaraan Paling Sepi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.931011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-resep-nenek.md",
+      "title": "Rahasia Sup Hening: Resep Nenek dalam Ketenangan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.932426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-restoran.md",
+      "title": "Restoran Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.932982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-ribuan-akun-gmail.md",
+      "title": "Konspirasi Senyap di Lembah Gmail",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.932982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-robot.md",
+      "title": "Robot yang Belajar Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.934012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rumah-kosong.md",
+      "title": "Rumah Sepi dan Misteri yang Nyaris Membosankan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.935033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-rusa.md",
+      "title": "Rusa di Tengah Sunyi yang Terlalu Berisik",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.935698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sambal-pedas.md",
+      "title": "Aroma Pedas di Desa Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.935698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Sunyi di Balik Samurai Pencari Sepatu",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.936707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan di Desa Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.936707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-science-fiction.md",
+      "title": "Kehilangan Suara di Antara Bintang-Bintang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.937539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sejarah.md",
+      "title": "Misteri Keheningan di Perpustakaan Tertua",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.937539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Sunyi untuk Penjahat Masa Depan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.938541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-selfie.md",
+      "title": "Keheningan yang Jadi Viral",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.938541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-semak-belukar.md",
+      "title": "Misteri Besar di Balik Semak Belukar yang Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.938541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-semboyan-perusahaan.md",
+      "title": "Kampanye Sunyi Yang Menggelegar",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.939830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-senapan-mainan.md",
+      "title": "Senapan Mainan dan Konspirasi Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.939830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-seniman-jalanan.md",
+      "title": "Pertunjukan Diam-Diam yang Membingungkan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.940832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sepatu-berhak-tinggi.md",
+      "title": "Keheningan yang Berdetak di Malam Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.941316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda di Ruang Pustaka",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.941316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sepeda-onthel.md",
+      "title": "Misteri Sunyi Senyap dan Sepeda Onthel yang Hilang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.942318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-serangan-hama.md",
+      "title": "Keheningan yang Terlalu Mahal",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.942783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-serangga.md",
+      "title": "Misteri Serangga Dalam Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.942783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-siaran-radio.md",
+      "title": "Siaran Radio di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.943785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sinar-laser.md",
+      "title": "Laser dan Keheningan di Desa Panglipur",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.943785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-singkongubi.md",
+      "title": "Sunyi Senyap dan Singkong",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.943785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sinyal-asap.md",
+      "title": "Sekolah Detektif Sunyi Asap",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.945090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sirkus.md",
+      "title": "Ketika Sirkus Datang ke Desa yang Tak Pernah Bersuara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.945090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sistem-operasi-DOS.md",
+      "title": "Pemrograman Senyap dan Konspirasi Keyboard",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.946103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sketsa-wajah.md",
+      "title": "Misteri Diamnya Klub Sketsa Wajah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.946103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Sunyi yang Tak Terduga",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.946103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-soto-jenis-baru.md",
+      "title": "Sebuah Sunyi Soto di Desa Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.947596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sound-effects.md",
+      "title": "Misi Rahasia di Perpustakaan yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.948598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-spidol-warna.md",
+      "title": "Konferensi Keheningan dan Kekacauan Spidol",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.948598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-studi-tur-murid-murid-SD.md",
+      "title": "Tur Hening di Museum Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.950211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Aneh di Lapangan Golf",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.950211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-suara-bising.md",
+      "title": "Konser Senyap dan Simfoni Panci",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.951216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-suara-jangkrik.md",
+      "title": "Pertemuan Rahasia di Balik Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.951936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sumber-energi.md",
+      "title": "Ketika Sunyi Menjadi Sumber Energi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.951936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-sumpit.md",
+      "title": "Perjamuan Diam di Restoran Sumpit Agung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.952938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-sungai.md",
+      "title": "Misteri Senyap di Tepi Sungai yang Terlalu Pendiam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.952938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-supermarket.md",
+      "title": "Kenyamanan Senyap dan Misteri Rak Kosong",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.952938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-supernova-bintang.md",
+      "title": "Sunyi Senyap Sebelum Ledakan Paling Berisik di Alam Semesta",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.954356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-surat-dalam-botol.md",
+      "title": "Misteri Kesunyian dan Botol yang Melayang",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.954900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-surplus-panen.md",
+      "title": "Keheningan Panen dan Misteri Kentang Tak Berujung",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.954900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-suvenir-wisata.md",
+      "title": "Suvenir yang Terlalu Hening",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.955903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-taman-bunga-liar.md",
+      "title": "Misteri Kebisuan Taman Bunga Liar",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.955903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tambak-ikan.md",
+      "title": "Rahasia Tambak Sunyi dan Ikan yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.956685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tanaman-karnivora.md",
+      "title": "Petualangan Senyap di Taman Karnivora",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.956685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tanaman-langka.md",
+      "title": "Rahasia Botani di Kebun Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.957687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Misterius dan Keheningan yang Menggugah",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.957687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tanda-baca-tambahan.md",
+      "title": "Diskusi Filosofis di Kelas Sastrawan Paling Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.957687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tanda-tangan.md",
+      "title": "Keheningan yang Tertandatangani",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.959002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tarian-hujan.md",
+      "title": "Keheningan yang Menari di Tengah Hujan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.959002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tas-belanja.md",
+      "title": "Tas Belanja dan Sunyi yang Tak Tertahankan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.959975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tata-bahasa.md",
+      "title": "Klub Keheningan dan Komite Tata Bahasa",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.959975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-teka-teki.md",
+      "title": "Misteri Sunyi di Perpustakaan Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.960978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-telegram.md",
+      "title": "Telegram di Desa Sunyi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.960978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-telepati.md",
+      "title": "Festival Kebisuan dan Pikiran Bising",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.962110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-telur-mata-sapi.md",
+      "title": "Misteri Sunyi Senyap dan Telur Mata Sapi yang Menggoda",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.962110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tenaga-nuklir.md",
+      "title": "Konspirasi Nuklir di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.963262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-teropong.md",
+      "title": "Misteri Teropong dan Keheningan Sejati",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.964265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tersandung.md",
+      "title": "Kebijakan Sepatu Licin di Pusat Kebijakan Kota",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.965378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tidur.md",
+      "title": "Kompetisi Mendengkur Nasional dan Konspirasi Keheningan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.965378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-toko-buku-loak.md",
+      "title": "Toko Buku Loak yang Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.968726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-tokoh-figuran.md",
+      "title": "Ketika Kesunyian Jadi Konspirasi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.970981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Keheningan yang Melelahkan dan Tombol Setuju yang Mencurigakan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.971981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-traktiran.md",
+      "title": "Traktiran di Restoran Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.976147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-traktor.md",
+      "title": "Traktor yang Hampir Membuat Dunia Sunyi Selamanya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.977154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-trenggiling.md",
+      "title": "Trenggiling dan Keheningan yang Terlalu Serius",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.977154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-tulisan-sandi.md",
+      "title": "Misteri Keheningan dan Teka-Teki di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.978296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-turis-dari-planet-lain.md",
+      "title": "Sunyi Senyap di Warung Kopi Planet Bumi",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.979717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-udara-pegunungan.md",
+      "title": "Misteri Pegunungan dan Keheningan yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.979717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Konspirasi Keheningan Total",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.980721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-vampir.md",
+      "title": "Malam yang Penuh Kesunyian di Klub Vampir",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.981829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-vitamin-C.md",
+      "title": "Misi Diam-Diam Jeruk Nipis",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.981829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-waktu.md",
+      "title": "Misteri Jam yang Diam",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.983024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-warung-pojok.md",
+      "title": "Perundingan Diam di Warung Pojok",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.984030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam yang Sunyi di Desa Penuh Kucing",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.984030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-wisata-alam.md",
+      "title": "Klub Sunyi di Tengah Kecanggungan Lingkungan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.985034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-wisata-kota.md",
+      "title": "Wisatawan dan Misteri Kota Paling Hening di Dunia",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.986144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sunyi-senyap-zebra.md",
+      "title": "Zebra dan Keheningan yang Menggelikan",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.987147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sunyi-senyap-zombie.md",
+      "title": "Ketika Sepi Itu Memakan Otaknya",
+      "path": "chatgpt/benda/Sunyi Senyap/sunyi-senyap-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.988151+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1782,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1782,
+  "lastUpdated": "2025-05-09T03:24:14.624758+00:00"
+}

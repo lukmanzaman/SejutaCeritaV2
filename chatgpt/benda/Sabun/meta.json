@@ -1,0 +1,3512 @@
+{
+  "name": "Sabun",
+  "path": "chatgpt/benda/Sabun",
+  "files": [
+    {
+      "name": "Sabun-Ayam.md",
+      "title": "Kompetisi Sabun Ayam Nasional yang Melegenda",
+      "path": "chatgpt/benda/Sabun/Sabun-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.114590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Balon-Udara.md",
+      "title": "Kompetisi Balon Udara Sabun Internasional",
+      "path": "chatgpt/benda/Sabun/Sabun-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.115620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Ban-Bekas.md",
+      "title": "Detektif Sabun dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Sabun/Sabun-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.116633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Bantal-Guling.md",
+      "title": "Persekutuan Sabun dan Bantal Guling di Balik Persaingan Spa Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.116633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Batu-Bata.md",
+      "title": "Sabun dan Batu Bata di Balik Layar Kehidupan",
+      "path": "chatgpt/benda/Sabun/Sabun-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.117860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Bawang-Putih.md",
+      "title": "Sabun dan Bawang Putih dalam Misteri Kuliner Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.117860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Bebek.md",
+      "title": "Kompetisi Sabun Bebek Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.117860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Beras.md",
+      "title": "Sabun Beras dan Konspirasi Wangi",
+      "path": "chatgpt/benda/Sabun/Sabun-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.119170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Botol-Kaca.md",
+      "title": "Sabun, Botol Kaca, dan Seminar Kebersihan yang Menyesatkan",
+      "path": "chatgpt/benda/Sabun/Sabun-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.119170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Buku-Catatan.md",
+      "title": "Misteri di Balik Sabun Bermagnet",
+      "path": "chatgpt/benda/Sabun/Sabun-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.120172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Bunga-Mawar.md",
+      "title": "Sabun Mawar dan Misteri Kompetisi Wangi-Wangian",
+      "path": "chatgpt/benda/Sabun/Sabun-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.120172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Cendol.md",
+      "title": "Sabun Cendol dan Konspirasi Terselubung",
+      "path": "chatgpt/benda/Sabun/Sabun-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.120172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Cermin.md",
+      "title": "Misteri Sabun Quantum dan Cermin Tidak Konsisten",
+      "path": "chatgpt/benda/Sabun/Sabun-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.121493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Cokelat-Batangan.md",
+      "title": "Sabun dan Cokelat di Tengah Konspirasi Spa Chocolat",
+      "path": "chatgpt/benda/Sabun/Sabun-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.121942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Daftar-belanja.md",
+      "title": "Kegilaan di Lorong Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.121942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Dasi-Kupu-kupu.md",
+      "title": "Klub Sabun dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Sabun/Sabun-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.122842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Donat.md",
+      "title": "Konspirasi Sabun dan Donat di Toko Laundry",
+      "path": "chatgpt/benda/Sabun/Sabun-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.122842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Drama-Radio.md",
+      "title": "Sabun Terakhir di Dunia dan Drama Radio yang Menyelamatkan Umat Manusia",
+      "path": "chatgpt/benda/Sabun/Sabun-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.124295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Ember-air.md",
+      "title": "Kompetisi Sabun dan Ember Air: Petualangan yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.124295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Gamelan.md",
+      "title": "Kompetisi Sabun Nasional dan Orkestra Gamelan Paling Absurd",
+      "path": "chatgpt/benda/Sabun/Sabun-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.125345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Gelas.md",
+      "title": "Kompetisi Sabun vs Gelas di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Sabun/Sabun-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.125345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Gudang.md",
+      "title": "Gudang Sabun dan Misteri Sabun Tanpa Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.125345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Halaman-rumah.md",
+      "title": "Sabun Terlarang di Halaman Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.126376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Ikan-tuna.md",
+      "title": "Konspirasi Sabun Tuna di Kompleks Perumahan Lavender",
+      "path": "chatgpt/benda/Sabun/Sabun-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.127551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Jalan-Setapak.md",
+      "title": "Misteri Sabun di Jalan Setapak",
+      "path": "chatgpt/benda/Sabun/Sabun-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.128569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Jam-Dinding.md",
+      "title": "Konspirasi Waktu yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.128569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Jendela.md",
+      "title": "Detektif Sabun dan Jendela yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.129591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Jeruk.md",
+      "title": "Konspirasi Sabun Jeruk di Balik Lomba Kebersihan Antar-Kelurahan",
+      "path": "chatgpt/benda/Sabun/Sabun-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.129591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Kacang.md",
+      "title": "Sabun dan Kacang Menyelamatkan Dunia yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.130616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kalkulator.md",
+      "title": "Perhitungan Sabun yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.131298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Kambing.md",
+      "title": "Sabun Kambing dan Konferensi Nasional Peternak Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.131298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kasur.md",
+      "title": "Sabun di Atas Kasur",
+      "path": "chatgpt/benda/Sabun/Sabun-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.132704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kebun-binatang.md",
+      "title": "Sabun Safari dan Rahasia Kebun Binatang",
+      "path": "chatgpt/benda/Sabun/Sabun-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.132704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Keju.md",
+      "title": "Konspirasi Keseimbangan Sabun dan Keju",
+      "path": "chatgpt/benda/Sabun/Sabun-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.132704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kendi-Tanah-Liat.md",
+      "title": "Misteri Sabun dan Kongres Kendi Tanah Liat",
+      "path": "chatgpt/benda/Sabun/Sabun-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.133713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kentang-Goreng.md",
+      "title": "Persekongkolan Sabun dan Kentang Goreng di Balik Tempat Cuci Piring",
+      "path": "chatgpt/benda/Sabun/Sabun-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.133713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kerajinan-tangan.md",
+      "title": "Sabun Sabtu di Balai Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.134722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Keranjang.md",
+      "title": "Misteri Sabun dan Keranjang yang Menggemparkan",
+      "path": "chatgpt/benda/Sabun/Sabun-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.135328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kereta-Api.md",
+      "title": "Kereta Pembersih Sabun Ekspres: Petualangan di Rel Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.135328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kertas.md",
+      "title": "Kompetisi Sabun dan Kertas di Desa Pelipur Lelah",
+      "path": "chatgpt/benda/Sabun/Sabun-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.136272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kipas-Angin.md",
+      "title": "Sabun, Kipas Angin, dan Misteri di Lomba Kebersihan Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.136272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kopi-Bubuk.md",
+      "title": "Konspirasi Sabun dan Kopi Bubuk di Desa Cemplang",
+      "path": "chatgpt/benda/Sabun/Sabun-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.136272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Korek-Api.md",
+      "title": "Rahasia di Balik Sabun Eksklusif dan Korek Api Lupa Diri",
+      "path": "chatgpt/benda/Sabun/Sabun-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.137633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Kue-lebaran.md",
+      "title": "Sabun Pembersih Rasa Kue",
+      "path": "chatgpt/benda/Sabun/Sabun-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.137633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Kunci-Gembok.md",
+      "title": "Sabun, Kunci Gembok, dan Misteri Paling Licin di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.138725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Lampu-Minyak.md",
+      "title": "Misteri Sabun yang Tak Pernah Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.139111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Lem-Uhu.md",
+      "title": "Kompetisi Sabun dan Lem: Duel Inovasi Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.139690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Lilin.md",
+      "title": "Persaingan Keras di Dunia Sabun dan Lilin",
+      "path": "chatgpt/benda/Sabun/Sabun-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.139690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Lonceng.md",
+      "title": "Operasi Sabun Berbunyi",
+      "path": "chatgpt/benda/Sabun/Sabun-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.140691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Madu-Murni.md",
+      "title": "Kompetisi Sabun dan Madu di Desa Lebahkembang",
+      "path": "chatgpt/benda/Sabun/Sabun-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.140691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Mainan-Anak-anak.md",
+      "title": "Kompetisi Sabun dan Mainan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.140691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Mangga.md",
+      "title": "Sabun Mangga dan Konspirasi di Warung Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.142102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Meja.md",
+      "title": "Ketika Sabun Menjadi Kunci Keberadaan",
+      "path": "chatgpt/benda/Sabun/Sabun-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.142102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Menu-sarapan.md",
+      "title": "Konspirasi Sarapan dan Sabun Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.143102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Mie-Instan.md",
+      "title": "Sabun Spesial Untuk Mie Instan",
+      "path": "chatgpt/benda/Sabun/Sabun-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.143102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Nanas-Kaleng.md",
+      "title": "Warisan Sabun yang Berbuah Nanas",
+      "path": "chatgpt/benda/Sabun/Sabun-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.144141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Nyamuk.md",
+      "title": "Sabun Anti-Nyamuk dan Konspirasi yang Menggelitik",
+      "path": "chatgpt/benda/Sabun/Sabun-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.144141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Obeng.md",
+      "title": "Misteri Sabun yang Hilang di Bengkel Obeng Bersaudara",
+      "path": "chatgpt/benda/Sabun/Sabun-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.145620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Oreo.md",
+      "title": "Aroma Sabun dan Misteri Oreo",
+      "path": "chatgpt/benda/Sabun/Sabun-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.145620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Pakan-Ternak.md",
+      "title": "Kompetisi Sabun dan Pakan Ternak",
+      "path": "chatgpt/benda/Sabun/Sabun-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.146633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Paku.md",
+      "title": "Klub Sabun dan Paku: Kisah Persaingan yang Licin dan Tajam",
+      "path": "chatgpt/benda/Sabun/Sabun-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.146633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Panci.md",
+      "title": "Sabun Panci dan Misteri yang Nyaris Terpecahkan",
+      "path": "chatgpt/benda/Sabun/Sabun-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.147652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Patung.md",
+      "title": "Kompetisi Sabun dan Patung yang Mengguncang Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.147652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Pelelangan.md",
+      "title": "Sabun yang Terlalu Berharga untuk Digunakan",
+      "path": "chatgpt/benda/Sabun/Sabun-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.147652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Permen-Karet.md",
+      "title": "Misteri Sabun Anti Licin dan Permen Karet Pengikat Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.149071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Piring.md",
+      "title": "Kompetisi Sabun vs Piring",
+      "path": "chatgpt/benda/Sabun/Sabun-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.149071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Pisang.md",
+      "title": "Konspirasi Sabun dan Pisang di Balik Lantai Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.150011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Pohon-kelapa.md",
+      "title": "Sabun Kelapa dan Misteri Keseimbangan Ekonomi Tropis",
+      "path": "chatgpt/benda/Sabun/Sabun-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.150011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Roti-Bakar.md",
+      "title": "Sabun Roti Bakar dan Konferensi Kesehatan Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.150011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Roti-Tawar.md",
+      "title": "Konspirasi Sabun dan Roti Tawar",
+      "path": "chatgpt/benda/Sabun/Sabun-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.151368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sandal-Jepit.md",
+      "title": "Konspirasi Sabun dan Sandal Jepit: Sebuah Misteri di Warung Kecil",
+      "path": "chatgpt/benda/Sabun/Sabun-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.151368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Sapi.md",
+      "title": "Sabun Rahasia dan Sapi yang Tersandung",
+      "path": "chatgpt/benda/Sabun/Sabun-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.152519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sapu-Lidi.md",
+      "title": "Klub Sabun dan Sapu Lidi: Konspirasi Kebersihan yang Tidak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.152519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Selai-Kacang.md",
+      "title": "Kompetisi Sabun dan Selai Kacang: Keajaiban yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Sabun/Sabun-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.153422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Selang-Air.md",
+      "title": "Perang Sabun dan Selang Air di Festival Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.153422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Semangka.md",
+      "title": "Kompetisi Sabun vs Semangka yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.154839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sendok-garpu.md",
+      "title": "Konspirasi Sabun Hotel dan Sendok Garpu yang Menghilang",
+      "path": "chatgpt/benda/Sabun/Sabun-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.154839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Sepatu.md",
+      "title": "Sabun dan Sepatu di Tengah Konferensi Nasional Sabun Canggih",
+      "path": "chatgpt/benda/Sabun/Sabun-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.155859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Setrika.md",
+      "title": "Konspirasi Sabun dan Setrika",
+      "path": "chatgpt/benda/Sabun/Sabun-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.155859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sikat-Gigi.md",
+      "title": "Sabun dan Sikat Gigi dalam Konspirasi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.156884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sisir.md",
+      "title": "Sisir Sabun dan Komplotan Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.156884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Sofa.md",
+      "title": "Klub Sabun dan Sofa",
+      "path": "chatgpt/benda/Sabun/Sabun-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.156884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sosis.md",
+      "title": "Misteri Licin di Pasar Sosis",
+      "path": "chatgpt/benda/Sabun/Sabun-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.157915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Sprei.md",
+      "title": "Perang Sabun dan Sprei: Sebuah Komedi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.157915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Susu-Kaleng.md",
+      "title": "Klub Sabun dan Susu Kaleng",
+      "path": "chatgpt/benda/Sabun/Sabun-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.159111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Tanaman-hias.md",
+      "title": "Sabun, Tanaman Hias, dan Kongres Internasional Sabun Terpadu",
+      "path": "chatgpt/benda/Sabun/Sabun-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.159111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Tas-Sekolah.md",
+      "title": "Persekongkolan Sabun dan Tas Sekolah",
+      "path": "chatgpt/benda/Sabun/Sabun-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.160124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Teh-Hijau.md",
+      "title": "Sabun Teh Hijau dan Misteri Keajaiban Kulit Lembut",
+      "path": "chatgpt/benda/Sabun/Sabun-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.160124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Telur-Asin.md",
+      "title": "Kompetisi Sabun dan Telur Asin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sabun/Sabun-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.161145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Tempe-Bacem.md",
+      "title": "Sabun dan Tempe Bacem Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.161964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-Terompet.md",
+      "title": "Rahasia Sabun dan Terompet di Balik Kompetisi Lomba Mandi Termegah",
+      "path": "chatgpt/benda/Sabun/Sabun-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.161964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Topi-Jerami.md",
+      "title": "Misteri Sabun dan Topi Jerami di Kampung Pantai Sabda",
+      "path": "chatgpt/benda/Sabun/Sabun-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.162916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Uang-receh.md",
+      "title": "Konspirasi Sabun dan Kekaisaran Uang Receh",
+      "path": "chatgpt/benda/Sabun/Sabun-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.162916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Udang-Goreng.md",
+      "title": "Kompetisi Sabun dan Udang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.163867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Wortel.md",
+      "title": "Misteri di Balik Kompetisi Sabun dan Wortel Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.163867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-Yoghurt.md",
+      "title": "Dilema Sabun dan Yoghurt di Konferensi Kebersihan Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.163867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-action-figure.md",
+      "title": "Operasi Sabun dan Mainan Pahlawan",
+      "path": "chatgpt/benda/Sabun/Sabun-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.165148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-akrobat.md",
+      "title": "Sabun dan Akrobat di Tengah Kompetisi Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Sabun/Sabun-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.165740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-akuarium.md",
+      "title": "Kaca, Busa, dan Misteri di Toko Akuarium",
+      "path": "chatgpt/benda/Sabun/Sabun-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.165740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-album-foto.md",
+      "title": "Misteri Sabun dan Album Foto dalam Persaudaraan Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.166956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-alien-miskroskopis.md",
+      "title": "Sabun Eksentrik dan Koloni Alien yang Mencuci Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.166956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-alternatif-dari-internet.md",
+      "title": "Perang Sabun Digital: Revolusi Alternatif yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Sabun/Sabun-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.166956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-alun-alun.md",
+      "title": "Revolusi Sabun di Alun-Alun Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.167958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-alur-cerita.md",
+      "title": "Sabun yang Mengubah Takdir",
+      "path": "chatgpt/benda/Sabun/Sabun-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.167958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-anggota-DPR.md",
+      "title": "Konspirasi Sabun di Gedung Dewan",
+      "path": "chatgpt/benda/Sabun/Sabun-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.168961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-angin-ribut.md",
+      "title": "Sabun Revolusioner dan Badai yang Mengubah Sejarah Kecil Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.168961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-angin.md",
+      "title": "Konferensi Para Ahli Sabun dan Angin",
+      "path": "chatgpt/benda/Sabun/Sabun-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.170102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-anjing-laut.md",
+      "title": "Sabun dan Anjing Laut di Tengah Konspirasi Keharuman",
+      "path": "chatgpt/benda/Sabun/Sabun-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.170102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-arsip-digital.md",
+      "title": "Sabun dan Arsip Digital dalam Kekacauan Modern",
+      "path": "chatgpt/benda/Sabun/Sabun-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.171000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Buih Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.171000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-asam-cuka.md",
+      "title": "Sabun dan Asam Cuka di Tengah Kompetisi Kuliner Internasional",
+      "path": "chatgpt/benda/Sabun/Sabun-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.171889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-asuransi-yang-tidak-umum.md",
+      "title": "Sabun Berjangka dan Polis Perlindungan Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.171889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-audisi-superhero.md",
+      "title": "Pahlawan Sabun dalam Audisi yang Menggelikan",
+      "path": "chatgpt/benda/Sabun/Sabun-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.171889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-awan-mendung.md",
+      "title": "Sabun dan Awan Mendung: Sebuah Kisah tentang Kesalahan yang Membasahi",
+      "path": "chatgpt/benda/Sabun/Sabun-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.173286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-ayam-goreng.md",
+      "title": "Sabun Ayam Goreng dan Konspirasi Kuliner di Balik Layar",
+      "path": "chatgpt/benda/Sabun/Sabun-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.174435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-badai-salju.md",
+      "title": "Operasi Sabun di Tengah Badai Salju",
+      "path": "chatgpt/benda/Sabun/Sabun-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.175695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-bajak-laut.md",
+      "title": "Sabun Kembar dan Bajak Laut yang Kehilangan Arah",
+      "path": "chatgpt/benda/Sabun/Sabun-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.176684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-baju-baru.md",
+      "title": "Sabun Ajaib dan Dilema Pakaian yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Sabun/Sabun-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.177687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-baju-bekas.md",
+      "title": "Hari Sabun Nasional dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Sabun/Sabun-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.177687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-baju-hazmat.md",
+      "title": "Sabun Antibakteri dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Sabun/Sabun-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.178727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bakso.md",
+      "title": "Kompetisi Sabun-Bakso Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.190551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-balsem-gosok.md",
+      "title": "Aroma Rahasia di Balik Sabun dan Balsem Gosok",
+      "path": "chatgpt/benda/Sabun/Sabun-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.190551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-banjir.md",
+      "title": "Sabun yang Menyebabkan Banjir",
+      "path": "chatgpt/benda/Sabun/Sabun-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.191553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Sabun Sirkuit dan Kursi Piknik Portabel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.192556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-barang-retro.md",
+      "title": "Sabun Vintage dan Rahasia di Balik Mesin Cuci Jaman Dulu",
+      "path": "chatgpt/benda/Sabun/Sabun-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.193563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-barang-teraneh-yang-dijual-online.md",
+      "title": "Sabun Premium dan Misteri Pipa Pancuran Berbentuk Kuda Lumba-Lumba",
+      "path": "chatgpt/benda/Sabun/Sabun-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.193563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-bayangan.md",
+      "title": "Bayangan Sabun yang Menghilang di Tengah Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.194746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bedak-talkum.md",
+      "title": "Persekongkolan Sabun dan Bedak Talkum di Balik Layar Spa",
+      "path": "chatgpt/benda/Sabun/Sabun-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.194746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bekal-makanan.md",
+      "title": "Sabun Bekal dan Rahasia Kantin Paling Cemerlang",
+      "path": "chatgpt/benda/Sabun/Sabun-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.195747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bekal-piknik.md",
+      "title": "Piknik Sabun dan Skandal Sandwich",
+      "path": "chatgpt/benda/Sabun/Sabun-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.197021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-belalang.md",
+      "title": "Petualangan Sabun dan Belalang di Tengah Desa Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.198025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-belanja-bulanan.md",
+      "title": "Strategi Sabun dan Belanja Bulanan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sabun/Sabun-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.198851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-benda-luar-angkasa-supermassive.md",
+      "title": "Sabun Kosmis dan Lubang Hitam Paling Bersih di Galaksi",
+      "path": "chatgpt/benda/Sabun/Sabun-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.198851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-berenang.md",
+      "title": "Sabun dan Kolam Renang yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Sabun/Sabun-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.200473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-berita-dunia.md",
+      "title": "Sabun Internasional dan Konferensi Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.200473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-berjalan-mundur.md",
+      "title": "Revolusi Nasional Sabun dan Jalan Mundur",
+      "path": "chatgpt/benda/Sabun/Sabun-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.201475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-berkedip.md",
+      "title": "Misteri Sabun yang Tidak Pernah Berkedip",
+      "path": "chatgpt/benda/Sabun/Sabun-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.202586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-berkemah.md",
+      "title": "Sabun Rahasia di Tengah Perkemahan",
+      "path": "chatgpt/benda/Sabun/Sabun-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.203078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-berkeringat.md",
+      "title": "Konspirasi Sabun dan Keringat di Desa Parfum Melati",
+      "path": "chatgpt/benda/Sabun/Sabun-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.204080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-berlari.md",
+      "title": "Lomba Lari Sabun Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.204080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bernyanyi.md",
+      "title": "Kompetisi Sabun Bernyanyi di Desa Buih Ceria",
+      "path": "chatgpt/benda/Sabun/Sabun-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.205226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bersih-bersih-mingguan.md",
+      "title": "Sabtu Pagi dan Konspirasi Sabun Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.205226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-bersin.md",
+      "title": "Klub Sabun dan Kasus Bersin Berantai",
+      "path": "chatgpt/benda/Sabun/Sabun-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.206590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-beruang.md",
+      "title": "Beruang Berbusa dan Konspirasi Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.206590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bicara-cepat.md",
+      "title": "Sabun Sabtu dan Konspirasi Berbicara Cepat di Toko Kecil Pinggir Jalan",
+      "path": "chatgpt/benda/Sabun/Sabun-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.207622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-bintang-jatuh.md",
+      "title": "Sabun dan Bintang Jatuh di Tengah Kekacauan Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.208641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bintang-laut.md",
+      "title": "Sabun Sabun Siapa yang Punya?",
+      "path": "chatgpt/benda/Sabun/Sabun-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.209194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-biografi.md",
+      "title": "Kisah Sabun yang Mengubah Sejarah Hidup",
+      "path": "chatgpt/benda/Sabun/Sabun-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.209194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bioluminescence.md",
+      "title": "Sabun Bioluminesen dan Konspirasi Malam di Desa Sabunhijau",
+      "path": "chatgpt/benda/Sabun/Sabun-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.210195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-biskuit.md",
+      "title": "Rahasia Sabun dan Biskuit di Balik Kompetisi Cuci Piring Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.210195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bisnis-kripto-abal-abal.md",
+      "title": "Sabun kripto dan gelembung yang tak pernah pecah",
+      "path": "chatgpt/benda/Sabun/Sabun-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.211218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bola-plastik.md",
+      "title": "Misteri Sabun yang Tidak Pernah Habis dan Klub Bola Plastik Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.212253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bonus-pembelian.md",
+      "title": "Sabun Plastik dan Keajaiban Bonus Pembelian",
+      "path": "chatgpt/benda/Sabun/Sabun-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.212253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-buah-ara.md",
+      "title": "Konspirasi Sabun Ara di Desa Keramas",
+      "path": "chatgpt/benda/Sabun/Sabun-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.213353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-buah-labu.md",
+      "title": "Sabun dan Labu dalam Misi Menghindari Kehancuran Festival",
+      "path": "chatgpt/benda/Sabun/Sabun-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.213353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-buah-segar.md",
+      "title": "Pemilu Sabun dan Buah Segar: Sebuah Kisah di Desa Harum Ceria",
+      "path": "chatgpt/benda/Sabun/Sabun-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.214516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-budaya-amerika-americana.md",
+      "title": "Sabun Patriotik dan Misteri Iklan Sabun Tahun 1950-an",
+      "path": "chatgpt/benda/Sabun/Sabun-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.214516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-budaya-jepang.md",
+      "title": "Sabun Samurai dan Seni Mandi Terbaik di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.215520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-budaya-mesir-kuno.md",
+      "title": "Sabun Rahasia Firaun dan Kompetisi Kebersihan Abadi",
+      "path": "chatgpt/benda/Sabun/Sabun-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.216558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-budaya-mesopotamia-kuno.md",
+      "title": "Sabun Terakota dan Rahasia Kebersihan Raja Hammurabi",
+      "path": "chatgpt/benda/Sabun/Sabun-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.217182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-budaya-viking.md",
+      "title": "Sabun dan Saga Viking yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.217855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Sabun dengan Empat Puluh Dua Langkah Pemakaian",
+      "path": "chatgpt/benda/Sabun/Sabun-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.217855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-bulan-purnama.md",
+      "title": "Misteri Sabun dan Bulan Purnama di Desa Penuh Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.218857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-burung-bangau.md",
+      "title": "Sabun Bangau dan Teori Konspirasi yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.219885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-burung-merak.md",
+      "title": "Sabun Bermerek Merak dan Misteri di Balik Bulu-bulunya",
+      "path": "chatgpt/benda/Sabun/Sabun-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.219885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-burung-merpati-pos.md",
+      "title": "Operasi Merpati Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.220916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-burung-pemakan-bangkai.md",
+      "title": "Strategi Sabun Anti-Bau untuk Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sabun/Sabun-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.221603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-burung-unta.md",
+      "title": "Sabun Sabana dan Burung Unta yang Terjebak di Kelas Yoga",
+      "path": "chatgpt/benda/Sabun/Sabun-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.221603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-cabai.md",
+      "title": "Hari Ketika Sabun dan Cabai Mengubah Hidup Pak Guntur",
+      "path": "chatgpt/benda/Sabun/Sabun-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.222889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-catatan-kecil.md",
+      "title": "Misteri Sabun yang Membuat Orang Menulis",
+      "path": "chatgpt/benda/Sabun/Sabun-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.223729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-cegukan.md",
+      "title": "Sabun yang Selalu Tertinggal",
+      "path": "chatgpt/benda/Sabun/Sabun-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.223729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pertempuran Sabun di Bukit Tengkorak",
+      "path": "chatgpt/benda/Sabun/Sabun-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.224745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-cerita-pendek.md",
+      "title": "Rahasia Besar di Balik Sabun Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.225751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-cerobong-asap.md",
+      "title": "Revolusi Sabun di Pabrik Cerobong Asap",
+      "path": "chatgpt/benda/Sabun/Sabun-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.225751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-daging-sapi-wagyu-termahal.md",
+      "title": "Aroma Wagyu dan Kesalahan Sabun Mewah",
+      "path": "chatgpt/benda/Sabun/Sabun-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.227187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-danau.md",
+      "title": "Konspirasi Sabun di Danau Glimmer",
+      "path": "chatgpt/benda/Sabun/Sabun-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.227933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-daur-ulang.md",
+      "title": "Sabun Revolusioner dan Konspirasi di Tempat Pembuangan Sampah",
+      "path": "chatgpt/benda/Sabun/Sabun-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.228627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-desain-font.md",
+      "title": "Sabun dan Tipografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.228627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-desain-logo.md",
+      "title": "Sabun di Balik Branding",
+      "path": "chatgpt/benda/Sabun/Sabun-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.229754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-dinding-tembok.md",
+      "title": "Sabun dan Tembok yang Memisahkan Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.230863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-donasisumbangan.md",
+      "title": "Misi Amal Sabun Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.231567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-dosen-filsafat.md",
+      "title": "Filosofi Busa: Perdebatan Sabun dan Dosen Filsafat",
+      "path": "chatgpt/benda/Sabun/Sabun-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.232273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-drama-berseri.md",
+      "title": "Sabun dan Rahasia Keluarga di Balik Drama Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.232878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-drama-sekolah.md",
+      "title": "Sabun Pengurai Konflik dan Kesengsaraan",
+      "path": "chatgpt/benda/Sabun/Sabun-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.232878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-drum-alat-musik.md",
+      "title": "Kompetisi Sabun dan Drum di Festival Antah Berantah",
+      "path": "chatgpt/benda/Sabun/Sabun-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.233909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ekonomi-global.md",
+      "title": "Sabun Sabtu Internasional dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Sabun/Sabun-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.234926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ensiklopedia.md",
+      "title": "Sabun yang Tahu Segalanya",
+      "path": "chatgpt/benda/Sabun/Sabun-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.235937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-es-krim.md",
+      "title": "Kompetisi Sabun dan Es Krim Terbesar di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.237004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-es-teh.md",
+      "title": "Sabun dan Es Teh di Balik Misteri Kebersihan yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.237885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-etalase-toko.md",
+      "title": "Sabun Revolusioner dan Misteri di Etalase Toko",
+      "path": "chatgpt/benda/Sabun/Sabun-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.237885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-fairytaledongeng.md",
+      "title": "Sabun Pemutus Kutukan dan Kerajaan yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.239424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-fans-club.md",
+      "title": "Sabun dan Kultus Kebersihan yang Tak Terkendali",
+      "path": "chatgpt/benda/Sabun/Sabun-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.239424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-fenomena-pasang-surut.md",
+      "title": "Sabun dan Misteri Pasang Surut: Drama di Desa Kecil Pesisir Laut",
+      "path": "chatgpt/benda/Sabun/Sabun-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.240873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-film-berbiaya-murah.md",
+      "title": "Kegilaan Sabun dan Film Murah yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sabun/Sabun-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.241603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-film-kartun.md",
+      "title": "Sabun Protagonis dan Dunia Kartun yang Tak Sengaja",
+      "path": "chatgpt/benda/Sabun/Sabun-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.241603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-firaun-mesir.md",
+      "title": "Sabun Rahasia dan Firaun yang Terjebak Dalam Konspirasi Kebersihan",
+      "path": "chatgpt/benda/Sabun/Sabun-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.242934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-fosil.md",
+      "title": "Misteri Sabun Purba dan Fosil yang Membingungkan",
+      "path": "chatgpt/benda/Sabun/Sabun-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.242934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-funitur-jenis-baru.md",
+      "title": "Revolusi Sabun dan Kursi: Kisah Nyata di Balik Bisnis yang Absurd",
+      "path": "chatgpt/benda/Sabun/Sabun-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.244396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-galaksi-bintang.md",
+      "title": "Kejadian Aneh di Pabrik Sabun Bintang",
+      "path": "chatgpt/benda/Sabun/Sabun-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.245733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-game-komputer.md",
+      "title": "Sabun Multiplayer dan Kompetisi Kebersihan Virtual",
+      "path": "chatgpt/benda/Sabun/Sabun-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.246734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gang-kecil.md",
+      "title": "Misteri Sabun Hilang di Gang Sempit",
+      "path": "chatgpt/benda/Sabun/Sabun-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.246734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-garam-himalaya.md",
+      "title": "Sabun Garam Himalaya dan Konspirasi Spa Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.247739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gas-mulia.md",
+      "title": "Konspirasi Sabun Neonium",
+      "path": "chatgpt/benda/Sabun/Sabun-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.248973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gaun-malam.md",
+      "title": "Konspirasi Sabun dalam Lomba Gaun Malam",
+      "path": "chatgpt/benda/Sabun/Sabun-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.249975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gaya-hidup-alternatif.md",
+      "title": "Revolusi Hidup Bersih dan Tanpa Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.251219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gaya-potongan-rambut.md",
+      "title": "Revolusi Sabun dan Potongan Rambut di Salon Terkutuk",
+      "path": "chatgpt/benda/Sabun/Sabun-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.252448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gedung-bertingkat.md",
+      "title": "Perang Sabun di Gedung Bertingkat",
+      "path": "chatgpt/benda/Sabun/Sabun-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.252448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gelembung-sabun.md",
+      "title": "Keajaiban Tersembunyi di Balik Gelembung Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.253465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-geografi.md",
+      "title": "Peta Sabun dan Misteri Gunung Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.254548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gerakan-lambat.md",
+      "title": "Sabun, Gerakan Lambat, dan Konspirasi Mandi Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.255210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gerhana-bulan.md",
+      "title": "Sabun dan Gerhana Bulan: Sebuah Kisah Misteri di Laundry Malam Hari",
+      "path": "chatgpt/benda/Sabun/Sabun-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.255976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gerimis.md",
+      "title": "Klub Sabun dan Gerimis yang Terlalu Serius",
+      "path": "chatgpt/benda/Sabun/Sabun-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.255976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-gitar.md",
+      "title": "Kompetisi Gitar Sabun Internasional",
+      "path": "chatgpt/benda/Sabun/Sabun-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.256979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Sabun Terkutuk",
+      "path": "chatgpt/benda/Sabun/Sabun-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.258151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gosip-selebriti.md",
+      "title": "Sabun Gosip Terbaik Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.259309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-gunung-berapi.md",
+      "title": "Sabun Vulkanik dan Petualangan yang Membuih",
+      "path": "chatgpt/benda/Sabun/Sabun-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.259987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-halilintar.md",
+      "title": "Keajaiban Sabun Petir dan Klub Penggemar Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.259987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-halte-bus.md",
+      "title": "Sabun Terakhir di Halte Bus No. 34",
+      "path": "chatgpt/benda/Sabun/Sabun-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.261059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-hantu.md",
+      "title": "Sabun Beraroma Misteri",
+      "path": "chatgpt/benda/Sabun/Sabun-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.261059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-harapan.md",
+      "title": "Sabun dan Harapan di Tengah Kompetisi Kebersihan Terbesar",
+      "path": "chatgpt/benda/Sabun/Sabun-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.261059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-harmonika.md",
+      "title": "Sabun Dan Harmonika Dalam Kompetisi Paling Absurd di Kampung Sabutopia",
+      "path": "chatgpt/benda/Sabun/Sabun-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.262521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-harta-karun.md",
+      "title": "Sabun Misterius dan Peta Harta yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.263439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-helm.md",
+      "title": "Helm Sabun dan Revolusi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.263439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-hewan-purba.md",
+      "title": "Sabun Sisa Triceratops",
+      "path": "chatgpt/benda/Sabun/Sabun-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.264640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-hujan-es.md",
+      "title": "Sabun Sabun di Langit",
+      "path": "chatgpt/benda/Sabun/Sabun-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.264640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-hukum-fisika.md",
+      "title": "Sabun Super Kompresor dan Hukum Kekacauan",
+      "path": "chatgpt/benda/Sabun/Sabun-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.265642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sabun Revolusioner dan Alfabet Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.266646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-hutan-lebat.md",
+      "title": "Sabun Ajaib dan Misi Botani yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Sabun/Sabun-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.266646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-hutan-yang-lebat.md",
+      "title": "Petualangan Sabun di Hutan Sabana Rimbun",
+      "path": "chatgpt/benda/Sabun/Sabun-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.268016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-ikan-asin.md",
+      "title": "Misi Rahasia Klub Sabun dan Ikan Asin",
+      "path": "chatgpt/benda/Sabun/Sabun-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.268016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ikan-hias.md",
+      "title": "Sabun dan Konspirasi Ikan Hias di Akuarium Mewah Pak Akbar",
+      "path": "chatgpt/benda/Sabun/Sabun-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.269018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ikan-hiu.md",
+      "title": "Sabun Sabtu dan Ikan Hiu yang Terkesima",
+      "path": "chatgpt/benda/Sabun/Sabun-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.270058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ikan-mas.md",
+      "title": "Sabun, Ikan Mas, dan Misteri di Balik Akuarium",
+      "path": "chatgpt/benda/Sabun/Sabun-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.270058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-isi-dompet.md",
+      "title": "Misteri Sabun yang Hilang dan Dompet yang Penuh Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.271359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-isi-kulkas.md",
+      "title": "Sabun dan Salad Misterius di Pertemuan Darurat RT",
+      "path": "chatgpt/benda/Sabun/Sabun-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.271359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-isyarat-tangan.md",
+      "title": "Sabun Tangan Gentleman dan Konspirasi Cuci Tangan Internasional",
+      "path": "chatgpt/benda/Sabun/Sabun-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.272360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-iuran-warga.md",
+      "title": "Sabun Kebangsaan dan Iuran Warga",
+      "path": "chatgpt/benda/Sabun/Sabun-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.273083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-jalan-buntu.md",
+      "title": "Sabun dari Jalan Buntu",
+      "path": "chatgpt/benda/Sabun/Sabun-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.273083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-jasa-pencucian.md",
+      "title": "Pembersih Profesional dan Misteri Sabun Ajaib",
+      "path": "chatgpt/benda/Sabun/Sabun-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.274085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-jejak-kaki.md",
+      "title": "Jejak Sabun dan Kasus Detergen Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.275104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-joged-dangdut.md",
+      "title": "Sabun Dangdut dan Konvensi Kebersihan Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.275104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-junk-food.md",
+      "title": "Revolusi Sabun Goreng yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Sabun/Sabun-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.276292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kabut-tebal.md",
+      "title": "Detektif Sabun dan Misteri Kabut Wangi",
+      "path": "chatgpt/benda/Sabun/Sabun-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.276292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kacamata-baca.md",
+      "title": "Sabun yang Selalu Menghilang di Jam Sibuk",
+      "path": "chatgpt/benda/Sabun/Sabun-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.277545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kacamata.md",
+      "title": "Konspirasi Sabun dan Kacamata di Toko Serba Ada",
+      "path": "chatgpt/benda/Sabun/Sabun-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.277545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kaligrafi.md",
+      "title": "Rahasia Sabun Kaligrafi di Balik Kompetisi Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.278546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kamus.md",
+      "title": "Sabun dan Kamus dalam Perseteruan Epik",
+      "path": "chatgpt/benda/Sabun/Sabun-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.279723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kantin-sekolah.md",
+      "title": "Kantin Sabun dan Revolusi Kebersihan",
+      "path": "chatgpt/benda/Sabun/Sabun-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.279723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kantong-baju.md",
+      "title": "Misteri Sabun yang Selalu Menghilang",
+      "path": "chatgpt/benda/Sabun/Sabun-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.280725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kapal-karam.md",
+      "title": "Sabun dan Rahasia di Balik Kapal Karam",
+      "path": "chatgpt/benda/Sabun/Sabun-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.281739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kapal-pesiar.md",
+      "title": "Sabun yang Mengarungi Lautan",
+      "path": "chatgpt/benda/Sabun/Sabun-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.281739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kapal-selam.md",
+      "title": "Misteri Sabun yang Tenggelam",
+      "path": "chatgpt/benda/Sabun/Sabun-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.282830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-karakter-NPC.md",
+      "title": "Sabun dan Para NPC di Dunia Yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.283862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kaset-pita.md",
+      "title": "Sabun dan Revolusi Kaset Pita di Desa Cemplang",
+      "path": "chatgpt/benda/Sabun/Sabun-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.283862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-keadaan-distopia.md",
+      "title": "Republik Sabun dan Wewangian yang Terlalu Serius",
+      "path": "chatgpt/benda/Sabun/Sabun-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.284885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-keadaan-utopia.md",
+      "title": "Sabun Harapan dalam Negeri Utopia",
+      "path": "chatgpt/benda/Sabun/Sabun-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.284885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Buih Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.285897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kebijakan-pajak-baru.md",
+      "title": "Sabun Pajak dan Revolusi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.286845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kebingungan.md",
+      "title": "Sabun Sabun Siapa yang Punya",
+      "path": "chatgpt/benda/Sabun/Sabun-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.286845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kebosanan.md",
+      "title": "Kebosanan dan Konspirasi Sabun di Kota Paling Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.287865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kebun-sayur.md",
+      "title": "Sabun Organik dan Misteri Brokoli yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.288897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kecambah.md",
+      "title": "Sabun yang Membuat Kecambah Tumbuh",
+      "path": "chatgpt/benda/Sabun/Sabun-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.289679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kedinginan.md",
+      "title": "Sabun, Kedinginan, dan Keajaiban Laundry Malam",
+      "path": "chatgpt/benda/Sabun/Sabun-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.289679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kegalauan.md",
+      "title": "Sabun dan Kegalauan: Sebuah Kisah Lembut dan Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.290868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kegiatan-merambah-pantai.md",
+      "title": "Sabun di Pantai: Revolusi Eksplorasi Pesisir yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.290868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kehabisan-persediaan.md",
+      "title": "Krisis Sabun di Desa Beraroma Lavender",
+      "path": "chatgpt/benda/Sabun/Sabun-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.291870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kehausan.md",
+      "title": "Dua Puluh Lima Botol Sabun dan Masalah Kehausan Kolektif",
+      "path": "chatgpt/benda/Sabun/Sabun-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.291870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kehidupan-santai.md",
+      "title": "Sabun, Spa, dan Konspirasi Rahasia Klub Relaksasi",
+      "path": "chatgpt/benda/Sabun/Sabun-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.292873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kekenyangan.md",
+      "title": "Kebahagiaan Tersembunyi di Balik Busa Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.293878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kelaparan.md",
+      "title": "Sabun Kebahagiaan dan Krisis Perut Kosong",
+      "path": "chatgpt/benda/Sabun/Sabun-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.294403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kelelawar.md",
+      "title": "Sabun, Kelelawar, dan Konspirasi di Pabrik Kuno",
+      "path": "chatgpt/benda/Sabun/Sabun-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.295029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kelomanghermit-crab.md",
+      "title": "Konspirasi Kelomang dan Sabun Pembersih Tropis",
+      "path": "chatgpt/benda/Sabun/Sabun-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.295029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kendang-alat-musik.md",
+      "title": "Sabun dan Kendang Mengubah Dunia Kompetisi Musik",
+      "path": "chatgpt/benda/Sabun/Sabun-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.296031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kepanasan.md",
+      "title": "Kompetisi Sabun Panas Nasional yang Penuh Drama",
+      "path": "chatgpt/benda/Sabun/Sabun-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.297165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kepiting.md",
+      "title": "Kepiting dan Sabun dalam Drama Keluarga Hotel Laut",
+      "path": "chatgpt/benda/Sabun/Sabun-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.298485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Sabun Kerang dan Misteri Mandi yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Sabun/Sabun-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.299305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-keripik.md",
+      "title": "Mencari Sabun yang Tidak Berminyak",
+      "path": "chatgpt/benda/Sabun/Sabun-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.300174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kerupuk.md",
+      "title": "Klub Sabun dan Kerupuk: Sebuah Misteri Renyah dan Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.300682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kesepian.md",
+      "title": "Klub Sabun dan Rahasia Kesepian",
+      "path": "chatgpt/benda/Sabun/Sabun-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.301262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kisah-petualangan.md",
+      "title": "Petualangan Sabun Anti-Meluncur",
+      "path": "chatgpt/benda/Sabun/Sabun-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.301262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kliping-berita.md",
+      "title": "Sabun dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Sabun/Sabun-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.301262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-koboi.md",
+      "title": "Duel Sabun di Lembah Buih",
+      "path": "chatgpt/benda/Sabun/Sabun-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.302489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-koleksi-perangko.md",
+      "title": "Perangko Sabun dan Misteri Keharuman yang Menggoda",
+      "path": "chatgpt/benda/Sabun/Sabun-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.302489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kombinasi-warna.md",
+      "title": "Sabun Warna-Warni dan Konspirasi Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.303738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-komputer-kuantum.md",
+      "title": "Sabun Kuantum: Revolusi Pembersih yang Tidak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.304303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kopi-instan.md",
+      "title": "Sabun Kopi dan Rahasia di Balik Pancuran",
+      "path": "chatgpt/benda/Sabun/Sabun-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.304788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kosmetik.md",
+      "title": "Kompetisi Sabun Tercepat di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.304788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kota-bawah-tanah.md",
+      "title": "Operasi Bersih di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Sabun/Sabun-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.305753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kriteria-barang-mewah.md",
+      "title": "Sabun Mewah dan Revolusi Keanggunan yang Absurd",
+      "path": "chatgpt/benda/Sabun/Sabun-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.305753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kuda-terbang.md",
+      "title": "Sabun dan Kuda Terbang dalam Konspirasi Pembersihan Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.306740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kuliner-ekstrim.md",
+      "title": "Festival Sabun dan Makanan Ekstrim di Desa Pelangi",
+      "path": "chatgpt/benda/Sabun/Sabun-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.306740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-kunang-kunang.md",
+      "title": "Sabun Kunang-Kunang dan Misteri di Malam Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.306740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kura-kura.md",
+      "title": "Misteri Sabun Anti Licin dan Kura-Kura Pelari Cepat",
+      "path": "chatgpt/benda/Sabun/Sabun-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.308189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-kursi-yg-nyaman.md",
+      "title": "Sabun, Kursi Nyaman, dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.308677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lagu-pengantar-tidur.md",
+      "title": "Sabun dan Lullaby: Operasi Rahasia di Tengah Buih",
+      "path": "chatgpt/benda/Sabun/Sabun-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.309174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lampu-hemat-energi.md",
+      "title": "Konspirasi Sabun dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Sabun/Sabun-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.309174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lapangan-kosong.md",
+      "title": "Turnamen Sabun Nasional di Lapangan Kosong",
+      "path": "chatgpt/benda/Sabun/Sabun-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.310224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-lauk-pauk.md",
+      "title": "Restoran Sabun dan Lauk Pauk: Revolusi Kebersihan Kuliner",
+      "path": "chatgpt/benda/Sabun/Sabun-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.310224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-laut-dalam.md",
+      "title": "Operasi Rahasia Sabun di Laut Dalam",
+      "path": "chatgpt/benda/Sabun/Sabun-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.311195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lelucon.md",
+      "title": "Keajaiban Sabun Mewah dan Misteri Lelucon yang Tidak Lucu",
+      "path": "chatgpt/benda/Sabun/Sabun-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.311195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-lemari-besi.md",
+      "title": "Operasi Sabun di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Sabun/Sabun-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.311195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-libur-panjang.md",
+      "title": "Ketika Sabun Menentukan Libur Panjang",
+      "path": "chatgpt/benda/Sabun/Sabun-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.312675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lorong-bawah-tanah.md",
+      "title": "Konspirasi Sabun dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sabun/Sabun-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.312675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lukisan-abstrak.md",
+      "title": "Galeri Sabun dan Warna yang Menghilang",
+      "path": "chatgpt/benda/Sabun/Sabun-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.313786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lukisan-gua.md",
+      "title": "Sabun dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Sabun/Sabun-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.313786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lumba-lumba.md",
+      "title": "Formula Kebersihan Laut dan Lumba-Lumba",
+      "path": "chatgpt/benda/Sabun/Sabun-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.314652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-lupa.md",
+      "title": "Sabun Ajaib Pembersih Ingatan",
+      "path": "chatgpt/benda/Sabun/Sabun-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.315141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-makan.md",
+      "title": "Restoran Dengan Menu Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.315141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-makanan-fermentasi.md",
+      "title": "Keajaiban Sabun Fermentasi di Desa Cempluk",
+      "path": "chatgpt/benda/Sabun/Sabun-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.316142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mandi.md",
+      "title": "Konspirasi Sabun Dalam Ritual Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.316142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-manusia-masa-depan.md",
+      "title": "Revolusi Sabun: Masa Depan yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.316142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-manusia-purba.md",
+      "title": "Sabun dan Paradoks Evolusi",
+      "path": "chatgpt/benda/Sabun/Sabun-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.317143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-marketing.md",
+      "title": "Revolusi Sabun yang Membingungkan",
+      "path": "chatgpt/benda/Sabun/Sabun-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.317143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-martabak.md",
+      "title": "Sabun, Martabak, dan Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.318143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mata-uang-kuno.md",
+      "title": "Sabun Antik dan Perburuan Koin yang Tidak Biasa",
+      "path": "chatgpt/benda/Sabun/Sabun-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.318722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-matahari-terbenam.md",
+      "title": "Sabun Terakhir di Senja Terakhir",
+      "path": "chatgpt/benda/Sabun/Sabun-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.319255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-matahari-terbit.md",
+      "title": "Sabun dan Matahari Terbit di Tengah Konspirasi Pagi Hari",
+      "path": "chatgpt/benda/Sabun/Sabun-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.319255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-matematika.md",
+      "title": "Sabun, Matematika, dan Misteri di Balik Angka Keharuman",
+      "path": "chatgpt/benda/Sabun/Sabun-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.319255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-memasak.md",
+      "title": "Sabun Gourmet: Revolusi Kuliner yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.320712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-membaca-terbalik.md",
+      "title": "Klub Sabun dan Kode Rahasia Terbalik",
+      "path": "chatgpt/benda/Sabun/Sabun-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.320712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-membaca.md",
+      "title": "Pustaka Sabun: Sebuah Revolusi Kebersihan dan Literasi",
+      "path": "chatgpt/benda/Sabun/Sabun-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.320712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mengantuk.md",
+      "title": "Sabun Terlelap di Tepi Bak",
+      "path": "chatgpt/benda/Sabun/Sabun-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.321714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-mengetik.md",
+      "title": "Sabun yang Tergelincir di Antara Barisan Kata",
+      "path": "chatgpt/benda/Sabun/Sabun-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.322469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-menguap-ngantuk.md",
+      "title": "Sabun dan Ngantuk adalah Kombinasi yang Berbahaya",
+      "path": "chatgpt/benda/Sabun/Sabun-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.322981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mental-baja.md",
+      "title": "Persekutuan Sabun dan Mental Baja",
+      "path": "chatgpt/benda/Sabun/Sabun-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.323468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-mikroskop.md",
+      "title": "Sabun Mikroskop dan Misteri Ilmiah di Laboratorium Lantai Tiga",
+      "path": "chatgpt/benda/Sabun/Sabun-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.323957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mimpi-buruk.md",
+      "title": "Sabun Misterius dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Sabun/Sabun-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.324489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mimpi.md",
+      "title": "Sabun yang Mengubah Mimpi",
+      "path": "chatgpt/benda/Sabun/Sabun-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.324489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-miniatur-hewan-plastik.md",
+      "title": "Kasus Sabun dan Koleksi Gajah Plastik Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.324489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-minuman-non-alkohol.md",
+      "title": "Kompetisi Rasa dan Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.325717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-minuman-soda.md",
+      "title": "Konspirasi Sabun Soda di Desa Buih Segar",
+      "path": "chatgpt/benda/Sabun/Sabun-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.325717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-minyak-angin.md",
+      "title": "Persekongkolan Rahasia Sabun dan Minyak Angin di Antara Kita",
+      "path": "chatgpt/benda/Sabun/Sabun-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.327028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-monitor-CRT-hitam-putih.md",
+      "title": "Sabun, Monitor CRT, dan Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Sabun/Sabun-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.327028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-msg-monosodium-glutamat.md",
+      "title": "Sabun Rahasia MSG: Revolusi Kuliner dari Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.327028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-mumi-mesir.md",
+      "title": "Mumi Sabun dan Misteri di Balik Aroma Lavender",
+      "path": "chatgpt/benda/Sabun/Sabun-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.328389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-musik-instrumental.md",
+      "title": "Orkestra Sabun Paling Elegan di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.328389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-musim-gugur.md",
+      "title": "Misteri Sabun Terbang di Taman Daun Gugur",
+      "path": "chatgpt/benda/Sabun/Sabun-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.329391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-nada-musik.md",
+      "title": "Opera Busa: Sebuah Simfoni Kesabunan",
+      "path": "chatgpt/benda/Sabun/Sabun-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.329739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-nafsu-makan.md",
+      "title": "Restoran Sabun Makan Malam",
+      "path": "chatgpt/benda/Sabun/Sabun-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.329739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-nasi.md",
+      "title": "Kompetisi Memasak Sabun dan Nasi",
+      "path": "chatgpt/benda/Sabun/Sabun-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.329739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-naskah-kuno.md",
+      "title": "Misteri Sabun dan Naskah Kuno di Laundromat Terkutuk",
+      "path": "chatgpt/benda/Sabun/Sabun-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.330740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-nelayan.md",
+      "title": "Sabun dan Nelayan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.330740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-nostalgia.md",
+      "title": "Sabun Luntur Kenangan",
+      "path": "chatgpt/benda/Sabun/Sabun-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.332093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-novel-klasik.md",
+      "title": "Misteri Sabun dalam Perpustakaan Klasik",
+      "path": "chatgpt/benda/Sabun/Sabun-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.332608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-obat-batuk-sirup.md",
+      "title": "Misteri Sabun dan Obat Batuk Sirup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sabun/Sabun-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.332608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-obat-nyamuk.md",
+      "title": "Sabun, Obat Nyamuk, dan Konspirasi di Warung Ibu Sumi",
+      "path": "chatgpt/benda/Sabun/Sabun-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.332608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-olahraga-tinju.md",
+      "title": "Sabun Tinju dan Misteri Cincin Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.333610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-otak-yang-cerdas.md",
+      "title": "Sabun Pintar dan Konferensi Mencuci Otak",
+      "path": "chatgpt/benda/Sabun/Sabun-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.333610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Nasional Sabun Sapi dan Balap Bekicot",
+      "path": "chatgpt/benda/Sabun/Sabun-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.334778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-papan-reklame.md",
+      "title": "Komedi Sabun dan Krisis Papan Reklame",
+      "path": "chatgpt/benda/Sabun/Sabun-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.334778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-paracetamol.md",
+      "title": "Komplotan Sabun dan Paracetamol yang Mengguncang Desa",
+      "path": "chatgpt/benda/Sabun/Sabun-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.334778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pasar-tradisional.md",
+      "title": "Revolusi Sabun di Pasar Tradisional",
+      "path": "chatgpt/benda/Sabun/Sabun-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.336096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pedang-plastik.md",
+      "title": "Duel Sabun di Tengah Hujan Plastik",
+      "path": "chatgpt/benda/Sabun/Sabun-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.336096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pejalan-kaki.md",
+      "title": "Konspirasi Sabun di Trotoar Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.337100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pelangi-sore.md",
+      "title": "Pelangi Sore dan Sabun Terlarang",
+      "path": "chatgpt/benda/Sabun/Sabun-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.337538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pembaca-berita.md",
+      "title": "Sabun Berita dan Misteri Siaran Pagi",
+      "path": "chatgpt/benda/Sabun/Sabun-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.337538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-penemuan-bersejarah.md",
+      "title": "Rahasia Sabun dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sabun/Sabun-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.338491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pengetahuan-trivia.md",
+      "title": "Detektif Sabun dan Misteri Trivia",
+      "path": "chatgpt/benda/Sabun/Sabun-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.338491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-penggemukan-ternak.md",
+      "title": "Proyek Revolusioner Sabun untuk Sapi",
+      "path": "chatgpt/benda/Sabun/Sabun-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.338491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-penghuni-apartemen.md",
+      "title": "Misteri Sabun Musafir dan Para Penghuni Apartemen",
+      "path": "chatgpt/benda/Sabun/Sabun-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.339493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-penghuni-gua.md",
+      "title": "Sabun dan Revolusi Peradaban",
+      "path": "chatgpt/benda/Sabun/Sabun-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.339493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-penjual-kaki-lima.md",
+      "title": "Sabun Ajaib Pak Sholeh di Pasar Malam",
+      "path": "chatgpt/benda/Sabun/Sabun-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.340500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-penyakit-karangan.md",
+      "title": "Konspirasi Sabun dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sabun/Sabun-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.340500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-penyu.md",
+      "title": "Sabun Antibusa dan Penyu yang Terlalu Berkomitmen",
+      "path": "chatgpt/benda/Sabun/Sabun-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.341504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-perang-makanan.md",
+      "title": "Perang Sabun dan Sup di Desa Tuwuh",
+      "path": "chatgpt/benda/Sabun/Sabun-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.342269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Sabun Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.342269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-perbaikan-jalan.md",
+      "title": "Jalan Licin dan Revolusi Sabun Nasional",
+      "path": "chatgpt/benda/Sabun/Sabun-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.342269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perbaikan-rumah.md",
+      "title": "Renovasi dan Sabun Misterius yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Sabun/Sabun-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.343508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Sabun di Jalan Persimpangan Seribu Arti",
+      "path": "chatgpt/benda/Sabun/Sabun-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.344624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-perikanan.md",
+      "title": "Sabun Misterius dan Konspirasi Laut Dalam",
+      "path": "chatgpt/benda/Sabun/Sabun-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.344624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perisa-makanan-buatan.md",
+      "title": "Festival Sabun Rasa Jeruk yang Hampir Merusak Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.345629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perjalaman-antariksa.md",
+      "title": "Konspirasi Sabun Galaksi",
+      "path": "chatgpt/benda/Sabun/Sabun-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.345629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perjalanan-darat.md",
+      "title": "Sabun Sabun di Sepanjang Jalan",
+      "path": "chatgpt/benda/Sabun/Sabun-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.346822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-perjalanan-laut.md",
+      "title": "Sabun yang Mengubah Sejarah Pelayaran",
+      "path": "chatgpt/benda/Sabun/Sabun-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.346822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-perjalanan-udara.md",
+      "title": "Sabun Penerbangan dan Misteri Aroma yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.347712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-permainan-kartu.md",
+      "title": "Pertarungan Sabun di Atas Meja Hijau",
+      "path": "chatgpt/benda/Sabun/Sabun-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.348196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-permainan-sulap.md",
+      "title": "Rahasia Sabun dan Pesulap yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.348196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-permainan-ular-tangga.md",
+      "title": "Sabun, Ular-Tangga, dan Kompetisi Paling Absurd di Desa Sabung",
+      "path": "chatgpt/benda/Sabun/Sabun-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.349197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-permen-coklat.md",
+      "title": "Sabun Coklat Misterius dan Fenomena Laundry Paling Manis",
+      "path": "chatgpt/benda/Sabun/Sabun-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.349197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-permen-rasa-baru.md",
+      "title": "Revolusi Sabun dan Permen di Kota Blubbery",
+      "path": "chatgpt/benda/Sabun/Sabun-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.349197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-persaingan-antar-kementrian.md",
+      "title": "Perang Sabun Antar Kementerian",
+      "path": "chatgpt/benda/Sabun/Sabun-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.350598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-persilangan-hewan-antar-spesies.md",
+      "title": "Sabun Revolusioner dan Kebun Binatang Eksperimen",
+      "path": "chatgpt/benda/Sabun/Sabun-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.350598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Keajaiban Sabun Sabana dan Pohon Kaktus Melon Anggrek",
+      "path": "chatgpt/benda/Sabun/Sabun-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.351327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pesawat-antik.md",
+      "title": "Sabun dan Pesawat Antik: Sebuah Perkara yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.351814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pesta-tidak-jelas.md",
+      "title": "Sabun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sabun/Sabun-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.351814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-peta-dunia.md",
+      "title": "Sabun Internasional dan Misteri Geografis",
+      "path": "chatgpt/benda/Sabun/Sabun-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.352692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-petir-menyambar.md",
+      "title": "Sabun Khusus Anti Petir dan Kejadian yang Hampir Membuat Kota Hancur",
+      "path": "chatgpt/benda/Sabun/Sabun-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.352692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-piano.md",
+      "title": "Konser Sabun dan Piano yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.353582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pikiran.md",
+      "title": "Filosofi Sabun dan Pikiran di Sebuah Desa yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.353582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pintu-gerbang.md",
+      "title": "Misteri Sabun Dan Pintu Gerbang Klub Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.354603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-piring-terbang.md",
+      "title": "Sabun dan Piring Terbang: Sebuah Kisah yang Benar-Benar Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.354603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pisau.md",
+      "title": "Sabun Filosofis dan Pisau Misterius di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Sabun/Sabun-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.355606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pistol-air.md",
+      "title": "Kompetisi Sabun dan Pistol Air Terhebat di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.355994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pizza.md",
+      "title": "Sabun Pizza dan Konspirasi Pencuci Piring",
+      "path": "chatgpt/benda/Sabun/Sabun-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.356483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-plester-luka.md",
+      "title": "Sabun yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Sabun/Sabun-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.356981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pohon-tertinggi.md",
+      "title": "Persekongkolan Sabun dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Sabun/Sabun-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.356981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-politik-nasional.md",
+      "title": "Konspirasi Sabun dan Kekuasaan",
+      "path": "chatgpt/benda/Sabun/Sabun-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.356981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-pomade.md",
+      "title": "Klub Sabun dan Pomade Rahasia di Balik Salon Sehat Sejahtera",
+      "path": "chatgpt/benda/Sabun/Sabun-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.357983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-poster-pengumuman.md",
+      "title": "Pengumuman Sabun yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sabun/Sabun-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.357983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-printer-makanan-3D.md",
+      "title": "Restoran Sabun: Revolusi Kuliner yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Sabun/Sabun-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.359172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-procrastination.md",
+      "title": "Sabun Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.360490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-protein-shake.md",
+      "title": "Kompetisi Sabun dan Protein Shake: Sebuah Saga Tidak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.361957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-pupuk-kandang.md",
+      "title": "Formula Rahasia Kesuksesan Sabun dan Pupuk Kandang",
+      "path": "chatgpt/benda/Sabun/Sabun-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.363260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-putri-duyung.md",
+      "title": "Sabun dan Putri Duyung di Pertemuan Rahasia Pembersih Laut",
+      "path": "chatgpt/benda/Sabun/Sabun-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.364410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rakit.md",
+      "title": "Operasi Rahasia Sabun dan Rakit di Tengah Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.365634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Sabun yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.366646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Sabun yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.367646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-ramuan-minuman.md",
+      "title": "Misteri Sabun yang Terbuat dari Ramuan Minuman",
+      "path": "chatgpt/benda/Sabun/Sabun-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.368744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ransum-makanan.md",
+      "title": "Komedi Sabun dan Ransum yang Tidak Disangka-Sangka",
+      "path": "chatgpt/benda/Sabun/Sabun-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.369788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rasa-malas.md",
+      "title": "Sabun Ajaib Pemalas dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Sabun/Sabun-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.370854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rasa-penasaran.md",
+      "title": "Sabun Rahasia di Balik Misteri Cuci Tangan",
+      "path": "chatgpt/benda/Sabun/Sabun-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.371873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rasi-bintang.md",
+      "title": "Ramalan Sabun dan Konspirasi Zodiak",
+      "path": "chatgpt/benda/Sabun/Sabun-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.372951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rawa-yang-seram.md",
+      "title": "Kisah Sabun di Tengah Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Sabun/Sabun-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.374058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-rejeki-nomplok.md",
+      "title": "Sabun Keberuntungan dan Warisan Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.375099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-reklamasi-pantai.md",
+      "title": "Sabun Reklamasi dan Misteri Pantai Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.376256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rempah-rempah.md",
+      "title": "Sabun Gourmet dan Kerajaan Rempah-Rempah Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.377318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-rental-kendaraan-aneh.md",
+      "title": "Sabun dan Sewa Kendaraan Misteri",
+      "path": "chatgpt/benda/Sabun/Sabun-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.377318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-resep-nenek.md",
+      "title": "Sabun Super Rahasia yang Hampir Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Sabun/Sabun-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.378324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-restoran.md",
+      "title": "Restoran Sabun Sabun Cinta",
+      "path": "chatgpt/benda/Sabun/Sabun-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.379339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-ribuan-akun-gmail.md",
+      "title": "Konspirasi Sabun dan Akun Gmail",
+      "path": "chatgpt/benda/Sabun/Sabun-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.380342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-robot.md",
+      "title": "Sabun Robotik dan Revolusi Kebersihan di Apartemen 42B",
+      "path": "chatgpt/benda/Sabun/Sabun-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.382389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-rumah-kosong.md",
+      "title": "Sabun, Rumah Kosong, dan Rahasia yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.383424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-rusa.md",
+      "title": "Sabun Terlarang dan Rusa Pembawa Pesan",
+      "path": "chatgpt/benda/Sabun/Sabun-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.384515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sambal-pedas.md",
+      "title": "Sabun Sambal dan Konspirasi di Pabrik Cuci Piring",
+      "path": "chatgpt/benda/Sabun/Sabun-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.384515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Sabun Samurai dan Kejahatan di Desa Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.385529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sarung-tangan.md",
+      "title": "Misteri Sabun Menghilang di Balik Sarung Tangan",
+      "path": "chatgpt/benda/Sabun/Sabun-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.385529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-science-fiction.md",
+      "title": "Sabun Cerdas dan Konspirasi Kosmis",
+      "path": "chatgpt/benda/Sabun/Sabun-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.386791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sejarah.md",
+      "title": "Sabun yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sabun/Sabun-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.387523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Keajaiban Sabun Antipeluru",
+      "path": "chatgpt/benda/Sabun/Sabun-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.387523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-selfie.md",
+      "title": "Kontroversi Sabun dan Selfie: Sebuah Kisah yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.388424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-semak-belukar.md",
+      "title": "Rahasia Di Balik Sabun dan Semak Belukar",
+      "path": "chatgpt/benda/Sabun/Sabun-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.388424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-semboyan-perusahaan.md",
+      "title": "Strategi Sabun dan Rencana Bisnis Revolusioner",
+      "path": "chatgpt/benda/Sabun/Sabun-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.388424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-senapan-mainan.md",
+      "title": "Senapan Mainan dan Sabun Sang Pahlawan",
+      "path": "chatgpt/benda/Sabun/Sabun-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.389426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-seniman-jalanan.md",
+      "title": "Sabun dan Konspirasi di Taman Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.389426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-sepatu-berhak-tinggi.md",
+      "title": "Keajaiban di Balik Kompetisi Sabun dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Sabun/Sabun-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.390721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sepatu-roda.md",
+      "title": "Kompetisi Sabun Tercepat di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.390721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sepeda-onthel.md",
+      "title": "Lomba Sabun dan Sepeda Onthel: Sebuah Kejahatan di Jalan Menurun",
+      "path": "chatgpt/benda/Sabun/Sabun-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.391721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-serangan-hama.md",
+      "title": "Invasi Kecoak dan Revolusi Sabun",
+      "path": "chatgpt/benda/Sabun/Sabun-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.391721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-serangga.md",
+      "title": "Konspirasi Sabun dan Serangga",
+      "path": "chatgpt/benda/Sabun/Sabun-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.392462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-siaran-radio.md",
+      "title": "Sabun, Siaran Radio, dan Persekongkolan di Balik Busa",
+      "path": "chatgpt/benda/Sabun/Sabun-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.392956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sinar-laser.md",
+      "title": "Sabun Laser dan Misteri Klub Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.393547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-singkongubi.md",
+      "title": "Revolusi Sabun dan Singkong di Desa Lurah Kering",
+      "path": "chatgpt/benda/Sabun/Sabun-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.393547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-sinyal-asap.md",
+      "title": "Operasi Sabun dan Sinyal Asap",
+      "path": "chatgpt/benda/Sabun/Sabun-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.394724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sirkus.md",
+      "title": "Tragedi Licin di Arena Sirkus",
+      "path": "chatgpt/benda/Sabun/Sabun-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.394724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-sistem-operasi-DOS.md",
+      "title": "Misteri Sabun DOS yang Menggemparkan",
+      "path": "chatgpt/benda/Sabun/Sabun-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.394724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sketsa-wajah.md",
+      "title": "Sabun Misterius dan Sketsa Wajah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sabun/Sabun-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.396206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-skripsi-mahasiswa.md",
+      "title": "Sabun dan Skripsi Mahasiswa: Sebuah Drama Kecerdasan yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.396206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Sabun di Desa Sabun-Soto",
+      "path": "chatgpt/benda/Sabun/Sabun-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.397207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sound-effects.md",
+      "title": "Sabun Sonata dan Konspirasi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.397207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-spidol-warna.md",
+      "title": "Kompetisi Sabun dan Spidol Warna di Balai Desa Trisno Lestari",
+      "path": "chatgpt/benda/Sabun/Sabun-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.398002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-studi-tur-murid-murid-SD.md",
+      "title": "Sabun Misterius dan Petualangan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.398002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-suara-atau-jejak-hewan.md",
+      "title": "Jejak Kucing Sabun Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.399004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-suara-bising.md",
+      "title": "Misteri di Balik Sabun Berbunyi",
+      "path": "chatgpt/benda/Sabun/Sabun-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.399004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-suara-jangkrik.md",
+      "title": "Sabun Duka dan Jangkrik Kontemplasi",
+      "path": "chatgpt/benda/Sabun/Sabun-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.399004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sumber-energi.md",
+      "title": "Revolusi Energi Sabun Berbasis Busakan",
+      "path": "chatgpt/benda/Sabun/Sabun-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.400367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-sumpit.md",
+      "title": "Sabun Sumpit dan Kompetisi Kuliner Terheboh",
+      "path": "chatgpt/benda/Sabun/Sabun-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.400367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sungai.md",
+      "title": "Sabun Hilang di Sungai Kecil",
+      "path": "chatgpt/benda/Sabun/Sabun-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.401184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-sunyi-senyap.md",
+      "title": "Sabun dan Sunyi Senyap",
+      "path": "chatgpt/benda/Sabun/Sabun-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.401184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-supermarket.md",
+      "title": "Penemuan Sabun Misterius di Lorong 7",
+      "path": "chatgpt/benda/Sabun/Sabun-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.401184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-supernova-bintang.md",
+      "title": "Sabun Kosmis dan Misteri Ketiadaan Buih",
+      "path": "chatgpt/benda/Sabun/Sabun-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.402476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-surat-dalam-botol.md",
+      "title": "Surat Sabun yang Mengubah Takdir Mandi Seseorang",
+      "path": "chatgpt/benda/Sabun/Sabun-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.402476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-surplus-panen.md",
+      "title": "Sabun Surplus Dan Panen Tidak Terduga",
+      "path": "chatgpt/benda/Sabun/Sabun-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.403478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-suvenir-wisata.md",
+      "title": "Sabun Wisatawan dan Misteri Aroma yang Melarikan Diri",
+      "path": "chatgpt/benda/Sabun/Sabun-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.403478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-taman-bunga-liar.md",
+      "title": "Misteri Sabun dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Sabun/Sabun-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.404479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tambak-ikan.md",
+      "title": "Sabun Tambak dan Strategi Bisnis yang Licin",
+      "path": "chatgpt/benda/Sabun/Sabun-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.404479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tanaman-karnivora.md",
+      "title": "Perang Sabun di Kebun Flora Eksotis",
+      "path": "chatgpt/benda/Sabun/Sabun-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.405769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tanaman-langka.md",
+      "title": "Misteri Sabun Aromatik dan Tanaman Langka",
+      "path": "chatgpt/benda/Sabun/Sabun-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.405769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Sabun Cuci Tangan dan Revolusi Tomat Transparan",
+      "path": "chatgpt/benda/Sabun/Sabun-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.405769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tanda-baca-tambahan.md",
+      "title": "Sabun dan Tanda Baca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sabun/Sabun-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.407110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tanda-tangan.md",
+      "title": "Teka-Teki Sabun dan Tanda Tangan",
+      "path": "chatgpt/benda/Sabun/Sabun-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.407110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tarian-hujan.md",
+      "title": "Sabun Sabun Hujan di Desa Kering",
+      "path": "chatgpt/benda/Sabun/Sabun-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.408111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tas-belanja.md",
+      "title": "Sabun Pencuci Dosa dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Sabun/Sabun-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.408111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tata-bahasa.md",
+      "title": "Klub Sabun dan Kesalahan Tata Bahasa",
+      "path": "chatgpt/benda/Sabun/Sabun-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.408111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-teka-teki.md",
+      "title": "Misteri Sabun dan Pesan Rahasia di Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.409713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-telegram.md",
+      "title": "Telegram Sabun dan Revolusi Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.409713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-telepati.md",
+      "title": "Sabun Telepati dan Konspirasi Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.410611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-telur-mata-sapi.md",
+      "title": "Perburuan Sabun Telur di Tengah Kekacauan",
+      "path": "chatgpt/benda/Sabun/Sabun-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.410611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tenaga-nuklir.md",
+      "title": "Sabun Nuklir dan Revolusi Kebersihan Global",
+      "path": "chatgpt/benda/Sabun/Sabun-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.410611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-teropong.md",
+      "title": "Sabun Matahari dan Teropong Rahasia",
+      "path": "chatgpt/benda/Sabun/Sabun-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.411922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tersandung.md",
+      "title": "Kejadian Luar Biasa di Konferensi Sabun Internasional",
+      "path": "chatgpt/benda/Sabun/Sabun-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.411922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tidur.md",
+      "title": "Konspirasi Sabun dan Tidur di Balik Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.411922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-toko-buku-loak.md",
+      "title": "Persekutuan Sabun dan Toko Buku Loak yang Mengubah Takdir",
+      "path": "chatgpt/benda/Sabun/Sabun-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.412924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tokoh-figuran.md",
+      "title": "Sabun dan Konspirasi Tokoh Figuran di Balik Kamar Mandi Umum",
+      "path": "chatgpt/benda/Sabun/Sabun-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.412924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sabun Persetujuan dan Aplikasi yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Sabun/Sabun-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.414097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-traktiran.md",
+      "title": "Traktiran Sabun Rahasia di Warung Pak Rendi",
+      "path": "chatgpt/benda/Sabun/Sabun-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.414097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-traktor.md",
+      "title": "Traktor, Sabun, dan Revolusi Kebersihan di Ladang",
+      "path": "chatgpt/benda/Sabun/Sabun-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.414909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-trenggiling.md",
+      "title": "Operasi Rahasia Sabun dan Trenggiling",
+      "path": "chatgpt/benda/Sabun/Sabun-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.414909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-tulisan-sandi.md",
+      "title": "Operasi Sabun Sandi",
+      "path": "chatgpt/benda/Sabun/Sabun-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.414909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-turis-dari-planet-lain.md",
+      "title": "Sabun Mandiri dan Turis Intergalaksi",
+      "path": "chatgpt/benda/Sabun/Sabun-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.416226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-udara-pegunungan.md",
+      "title": "Sabun Pegunungan dan Strategi Udara Segar",
+      "path": "chatgpt/benda/Sabun/Sabun-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.416226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-ukiran-tangan.md",
+      "title": "Sabun Ukir dan Kisah Kompetisi Sabun Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Sabun/Sabun-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.417228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-vampir.md",
+      "title": "Sabun Anti-Vampir dan Masalah yang Menyertainya",
+      "path": "chatgpt/benda/Sabun/Sabun-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.417228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-vitamin-C.md",
+      "title": "Sabun Vitamin C dan Konspirasi di Balik Kamar Mandi",
+      "path": "chatgpt/benda/Sabun/Sabun-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.417228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-waktu.md",
+      "title": "Detergen Waktu dan Misteri Busanya",
+      "path": "chatgpt/benda/Sabun/Sabun-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.418542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-warung-pojok.md",
+      "title": "Persekutuan Sabun di Warung Pojok",
+      "path": "chatgpt/benda/Sabun/Sabun-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.419167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sabun Anti Serigala",
+      "path": "chatgpt/benda/Sabun/Sabun-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.419167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-wisata-alam.md",
+      "title": "Sabun Petualang dan Hutan Berbusa",
+      "path": "chatgpt/benda/Sabun/Sabun-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.419167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-wisata-kota.md",
+      "title": "Misteri Sabun Wisatawan yang Hilang",
+      "path": "chatgpt/benda/Sabun/Sabun-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.420509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-zebra.md",
+      "title": "Operasi Zebra Bersih-Bersih",
+      "path": "chatgpt/benda/Sabun/Sabun-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.420509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sabun-zombie.md",
+      "title": "Sabun Zombifikatif dan Masalah Sanitasi Kota",
+      "path": "chatgpt/benda/Sabun/Sabun-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:45.421511+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1681,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1681,
+  "lastUpdated": "2025-05-09T03:23:44.906637+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Rejeki Nomplok",
+  "path": "chatgpt/benda/Rejeki Nomplok",
+  "files": [
+    {
+      "name": "rejeki-nomplok-Ayam.md",
+      "title": "Ayam dan Rejeki Nomplok di Warung Pak Kosim",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.782083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Uang Kertas Terbang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.782083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Ban-Bekas.md",
+      "title": "Keajaiban Ban Bekas dan Rahasia Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.783161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Bantal-Guling.md",
+      "title": "Bantal Guling dan Ujian Hoki Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.783161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Batu-Bata.md",
+      "title": "Batu Bata dan Rejeki Nomplok: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.783161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Bawang-Putih.md",
+      "title": "Uang Jatuh dari Langit dan Aroma Bawang Putih",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.784454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Bebek.md",
+      "title": "Bebek, Lotre, dan Keanehan di Tepi Danau",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.784454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Beras.md",
+      "title": "Lumbung Beras yang Tak Sengaja Jadi Kaya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.785454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Botol-Kaca.md",
+      "title": "Keberuntungan Besar dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.785454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Buku-Catatan.md",
+      "title": "Ketika Buku Catatan Membawa Kekayaan Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.786455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Bunga-Mawar.md",
+      "title": "Kebun Mawar dan Uang yang Tidak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.786455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Cendol.md",
+      "title": "Keberuntungan Cendol yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.787454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Cermin.md",
+      "title": "Cermin di Loteng dan Keajaiban yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.787454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Cokelat-Batangan.md",
+      "title": "Keajaiban Cokelat dan Lomba Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.787454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Daftar-belanja.md",
+      "title": "Keajaiban Kupon Diskon dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.788454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Emas di Warung Kopi Pak Bakrie",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.788454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Donat.md",
+      "title": "Donat, Rejeki Nomplok, dan Misteri Lubang Tak Berujung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.789455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Drama-Radio.md",
+      "title": "Kegilaan di Balik Halaman Naskah Drama Radio",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.790455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Ember-air.md",
+      "title": "Rahasia Ember Air di Tengah Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.790455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Gamelan.md",
+      "title": "Misteri Koin Emas di Tengah Nada Gamelan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.791455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Gelas.md",
+      "title": "Keajaiban Gelas di Tengah Kota",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.791455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Gudang.md",
+      "title": "Gudang dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.792455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Halaman-rumah.md",
+      "title": "Halaman Rumah yang Mendadak Kaya Raya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.792455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Ikan-tuna.md",
+      "title": "Tuna, Lelang, dan Keajaiban yang Salah Alamat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.793455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Harta Tanpa Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.793455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Jam-Dinding.md",
+      "title": "Keajaiban di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.794455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Jendela.md",
+      "title": "Keberuntungan Jendela dan Kursus Memandang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.794455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Jeruk.md",
+      "title": "Jeruk-Jeruk dan Rejeki Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.795456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kacang.md",
+      "title": "Kacang yang Mengubah Hidup Pak Surya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.795456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kalkulator.md",
+      "title": "Kalkulator dan Keberuntungan yang Aneh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.795456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kambing.md",
+      "title": "Kambing, Warisan, dan Sepatu Kulit Buaya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.796456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kasur.md",
+      "title": "Keajaiban Kasur dan Nomploknya Uang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.796456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kebun-binatang.md",
+      "title": "Kejadian Aneh di Kebun Binatang Fortuna",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.797457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Keju.md",
+      "title": "Keju Misterius dan Ujian Tak Terduga di Desa Tahu-Tahu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.797457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kendi-Tanah-Liat.md",
+      "title": "Ketika Rejeki Nomplok Bertemu Kendi Tanah Liat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.798456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kentang-Goreng.md",
+      "title": "Tiba-Tiba Kaya dan Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.799457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kerajinan-tangan.md",
+      "title": "Rejeki Nomplok di Balik Rajutan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.799457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Keranjang.md",
+      "title": "Keranjang Misteri dan Kejutan Beruntun di Pasar Pinggir Kota",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.800458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kereta-Api.md",
+      "title": "Kereta Api Takdir dan Keberuntungan yang Lewat Sekali Seumur Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.800458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kertas.md",
+      "title": "Lembar Keberuntungan Yang Tak Diduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.801458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kipas-Angin.md",
+      "title": "Keajaiban Angin di Balik Undian Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.801458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Kopi-Bubuk.md",
+      "title": "Keajaiban Rejeki Nomplok di Tengah Aroma Kopi Bubuk",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.802457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Korek-Api.md",
+      "title": "Korek Api yang Membawa Kekayaan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.802457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kue-lebaran.md",
+      "title": "Misteri Rejeki Nomplok dan Kue Lebaran yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.803457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Kunci-Gembok.md",
+      "title": "Keberuntungan di Balik Gembok Biru",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.803457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Rencana Pensiun Paling Absurd",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.804457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Lem-Uhu.md",
+      "title": "Warisan Misterius dan Sebuah Lem Uhu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.804457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Lilin.md",
+      "title": "Lilin, Lelang, dan Laba yang Tak Diduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.805459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Lonceng.md",
+      "title": "Misteri Lonceng dan Rejeki Nomplok yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.805459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Madu-Murni.md",
+      "title": "Rejeki Nomplok dan Koper Misterius Berisi Madu Murni",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.806459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Mainan-Anak-anak.md",
+      "title": "Pabrik Mainan dan Keajaiban Lotere yang Tak Direncanakan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.806459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Mangga.md",
+      "title": "Mangga yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.807458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Meja.md",
+      "title": "Keajaiban Kursi Keempat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.807458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Menu-sarapan.md",
+      "title": "Kejadian Aneh di Kedai Omelet Terbaik",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.808459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Mie-Instan.md",
+      "title": "Keajaiban Kuah Mie Instan dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.808459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Nanas-Kaleng.md",
+      "title": "Lelang Nanas Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.809458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Nyamuk.md",
+      "title": "Keberuntungan Gila dan Konferensi Nyamuk",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.809458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Obeng.md",
+      "title": "Keberuntungan dan Obeng yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.810459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Oreo.md",
+      "title": "Keajaiban Krim Putih di Tengah Hujan Tropis",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.810459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Pakan-Ternak.md",
+      "title": "Keajaiban Pakan Ternak dan Duit Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.810459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Paku.md",
+      "title": "Paku dan Rejeki Nomplok di Balik Kursi Kantor",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.811461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Panci.md",
+      "title": "Misteri Panci dan Rejeki Nomplok di Desa Cipanci",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.812517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Patung.md",
+      "title": "Patung yang Tak Sengaja Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.813520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Pelelangan.md",
+      "title": "Lelang Panci Bersejarah dan Keberuntungan yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.813520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Permen-Karet.md",
+      "title": "Rejeki Nomplok dan Permen Karet dalam Kehidupan Pak Edy",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.814521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Piring.md",
+      "title": "Hari Piring-Piring Berbicara Lewat Kejadian",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.814521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Pisang.md",
+      "title": "Pisang Besar dan Konspirasi Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.815521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Mendadak Jadi Viral",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.815521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Roti-Bakar.md",
+      "title": "Keajaiban Roti Bakar yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.816521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Roti-Tawar.md",
+      "title": "Sebungkus Roti Tawar dan Lotre Takdir",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.816521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sabun.md",
+      "title": "Sabun Keberuntungan dan Lotere Sial",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.817522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sandal-Jepit.md",
+      "title": "Ketika Sandal Jepit Jadi Tiket ke Surga Duniawi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.817522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sapi.md",
+      "title": "Keajaiban Lelang Sapi dan Keberuntungan yang Menghampiri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.818521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sapu-Lidi.md",
+      "title": "Pemuda yang Jadi Miliarder Berkat Sapu Lidi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.818521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Selai-Kacang.md",
+      "title": "Keajaiban Selai Kacang di Balik Lotere Nomor 37",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.819521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Selang-Air.md",
+      "title": "Keajaiban Selang Air dan Rejeki Nomplok di Taman Kota",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.819521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Semangka.md",
+      "title": "Ketika Semangka dan Rejeki Nomplok Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.820522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Sendok-garpu.md",
+      "title": "Rejeki Nomplok dan Sendok Garpu di Tengah Konspirasi Restoran",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.820522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Sepatu.md",
+      "title": "Sepatu Ajaib dan Lelang Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.821522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Setrika.md",
+      "title": "Rejeki Nomplok dan Misteri Setrika Warisan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.821522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sikat-Gigi.md",
+      "title": "Warisan Misterius dan Sikat Gigi Listrik Paling Jenius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.822522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Sisir.md",
+      "title": "Misteri Rejeki Nomplok dan Sisir Ajaib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.822522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Sofa.md",
+      "title": "Sofa dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.823524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Sosis.md",
+      "title": "Kisah Sosis Nomplok di Tengah Kota",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.823524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Sprei.md",
+      "title": "Sprei Emas dan Rejeki Nomplok yang Tak Diinginkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.824522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Susu-Kaleng.md",
+      "title": "Nasib Ajaib dan Keajaiban Susu Kaleng",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.824522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Tanaman-hias.md",
+      "title": "Keajaiban Bonsai dan Lotere Buatan Tangan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.825524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Uang Tak Bertuan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.825524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Teh-Hijau.md",
+      "title": "Teh Hijau dan Rejeki Nomplok di Tengah Kehidupan yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.826523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Telur-Asin.md",
+      "title": "Keajaiban di Balik Telur Asin Berhadiah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.826523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-Tempe-Bacem.md",
+      "title": "Keajaiban Tempe Bacem Dan Lelang yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.827523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Terompet.md",
+      "title": "Rejeki Nomplok di Tengah Parade Terompet",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.827523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Topi-Jerami.md",
+      "title": "Keajaiban Topi Jerami dan Undian Galaksi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.828523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Uang-receh.md",
+      "title": "Hujan Receh di Hari Selasa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.828523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Udang-Goreng.md",
+      "title": "Rejeki Nomplok dan Misteri Udang Goreng Termahal di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.829524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Wortel.md",
+      "title": "Misteri Besar di Ladang Wortel",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.829524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-Yoghurt.md",
+      "title": "Keajaiban Yoghurt dan Kemenangan Lotre yang Memusingkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.830524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-action-figure.md",
+      "title": "Keajaiban Plastik dan Uang Tanpa Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.830524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-akrobat.md",
+      "title": "Akrobat Uang yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.831525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-akuarium.md",
+      "title": "Akuarium Emas dan Rejeki yang Tak Sempat Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.831525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-album-foto.md",
+      "title": "Kejutan Album Foto dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.832524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-alien-miskroskopis.md",
+      "title": "Celengan Kosmik dan Kegelisahan Mikroba",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.832524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-alternatif-dari-internet.md",
+      "title": "Keajaiban Uang Misterius di Akun yang Salah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.833678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-alun-alun.md",
+      "title": "Misteri Uang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.833678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-alur-cerita.md",
+      "title": "Roti Bakar yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.834686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-anggota-DPR.md",
+      "title": "Uang Jatuh dan Kursi Empuk",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.834686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-angin-ribut.md",
+      "title": "Keberuntungan yang Tersapu Angin",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.834686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-angin.md",
+      "title": "Angin dan Uang yang Tidak Pernah Tuntas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.835775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-anjing-laut.md",
+      "title": "Rejeki Nomplok dan Klub Penggemar Anjing Laut",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.835775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-arsip-digital.md",
+      "title": "Kejutan Besar dalam Gudang Arsip Digital",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.836953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-arsip-rahasia.md",
+      "title": "Warisan Tak Terduga dan Arsip yang Mengejutkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.836953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-asam-cuka.md",
+      "title": "Ketika Asam Cuka Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.838275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Mimpi Besar Kucing Peliharaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.838275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.839399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-awan-mendung.md",
+      "title": "Rejeki Nomplok dan Awan Mendung yang Tak Kunjung Pergi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.839399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ayam-goreng.md",
+      "title": "Ayam Goreng Sebagai Mata Uang Baru",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.840754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-badai-salju.md",
+      "title": "Salju, Surat Wasiat, dan Kucing yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.840754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bajak-laut.md",
+      "title": "Bajak Laut dengan Keberuntungan yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.840754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-baju-baru.md",
+      "title": "Kemeja Keberuntungan di Tengah Kejutan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.841876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-baju-bekas.md",
+      "title": "Kejadian Aneh di Toko Baju Bekas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.841876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-baju-hazmat.md",
+      "title": "Kebaikan yang Tak Sengaja Beracun",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.841876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bakso.md",
+      "title": "Bakso Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.843173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-balsem-gosok.md",
+      "title": "Sensasi Rejeki Nomplok dan Aroma Balsem Gosok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.843173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-banjir.md",
+      "title": "Ketika Banjir Membawa Mimpi Basah (Literally)",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.844307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Kaus Kaki Tunggal Seharga Satu Miliar",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.844307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-barang-retro.md",
+      "title": "Harta Karun di Tumpukan Kaset Betamax",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.844307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-barang-teraneh-yang-dijual-online.md",
+      "title": "Nasib Baik dan Kursi Pemijat untuk Kucing",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.845662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bayangan.md",
+      "title": "Warisan Mendadak dan Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.845662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bedak-talkum.md",
+      "title": "Koin, Bedak, dan Keajaiban Supermarket",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.846760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bekal-makanan.md",
+      "title": "Keajaiban Daging Rendang Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.846760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bekal-piknik.md",
+      "title": "Piknik yang Mengubah Hidup Riko",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.848095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-belalang.md",
+      "title": "Nasib Baik dan Belalang di Tengah Ladang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.848095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-belanja-bulanan.md",
+      "title": "Keajaiban Kartu Belanja Ganda",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.849335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-benda-luar-angkasa-supermassive.md",
+      "title": "Jackpot Kosmik dan Lubang Hitam yang Tidak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.849335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-berenang.md",
+      "title": "Saat Kolam Renang Menjadi Ladang Investasi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.850689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-berita-dunia.md",
+      "title": "Keajaiban Uang Koin dan Jurnalis yang Lapar Sensasi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.850689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-berjalan-mundur.md",
+      "title": "Keberuntungan Mundur Hari Selasa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.851844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-berkedip.md",
+      "title": "Mata Uang Berkedip dan Nasib Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.851844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-berkemah.md",
+      "title": "Tenda, Miliaran, dan Teka-Teki di Tengah Hutan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.851844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-berkeringat.md",
+      "title": "Jackpot dan Kemeja Berkeringat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.853156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-berlari.md",
+      "title": "Lari dari Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.853156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bernyanyi.md",
+      "title": "Lomba Bernyanyi dan Keajaiban Kupon Lotere",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.854291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bersih-bersih-mingguan.md",
+      "title": "Masalah Rejeki Nomplok dan Debu Abadi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.854291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bersin.md",
+      "title": "Kisah Seorang Penjudi yang Bersin di Tengah Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.855630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-beruang.md",
+      "title": "Kejutan Rejeki dan Beruang di Kantor Pajak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.855630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bicara-cepat.md",
+      "title": "Keberuntungan Tak Sengaja dan Dialog Secepat Kilat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.856755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bintang-jatuh.md",
+      "title": "Ketika Rejeki Jatuh dari Langit (Secara Harfiah)",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.856755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bintang-laut.md",
+      "title": "Keberuntungan Basah dan Bintang Laut Berdasi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.856755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-biografi.md",
+      "title": "Kejadian Tak Terduga di Lomba Menulis Biografi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.858075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bioluminescence.md",
+      "title": "Pendaran Ajaib di Kolam Warisan Nenek",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.858075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-biskuit.md",
+      "title": "Seorang Miliarder dan Sekotak Biskuit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.859182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bisnis-kripto-abal-abal.md",
+      "title": "Keberuntungan Tak Sengaja dan Mata Uang Digital Bernama Koin Kambing",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.859182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bola-plastik.md",
+      "title": "Keajaiban Bola Plastik dan Warisan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.859182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-bonus-pembelian.md",
+      "title": "Rejeki Nomplok dan Bonus Pembelian yang Berakhir dengan Kursus Pijat Ikan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.860544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-buah-ara.md",
+      "title": "Buah Ara dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.860544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-buah-labu.md",
+      "title": "Ketika Labu Menjadi Emas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.861697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-buah-segar.md",
+      "title": "Buah Durian dan Rahasia Lelang Termahal di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.861697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-budaya-amerika-americana.md",
+      "title": "Mesin Kopi dan Selembar Kupon",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.861697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-budaya-jepang.md",
+      "title": "Keajaiban Rejeki di Negeri Matahari Terbit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.863017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-budaya-mesir-kuno.md",
+      "title": "Keberuntungan Firaun yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.863017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tertua di Dunia dan Seekor Keledai dengan Nama Panjang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.864157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-budaya-viking.md",
+      "title": "Segel Emas di Dasar Gudang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.864157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Kaya Mendadak untuk Orang yang Tak Siap",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.865515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Lotre Kucing yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.865515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-burung-bangau.md",
+      "title": "Keajaiban Lotere dan Burung Bangau di Lapangan Golf",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.865515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-burung-merak.md",
+      "title": "Ketika Burung Merak Membawa Lembar Cek",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.866659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-burung-merpati-pos.md",
+      "title": "Keberuntungan yang Terbang dengan Sayap Merpati",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.866659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-burung-pemakan-bangkai.md",
+      "title": "Harta Karun di Perut Burung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.867987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-burung-unta.md",
+      "title": "Ketika Burung Unta Menjadi Simbol Kekayaan Baru",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.867987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-cabai.md",
+      "title": "Rejeki Nomplok dan Cabai yang Mengubah Hidup Pak Leman",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.869116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-catatan-kecil.md",
+      "title": "Catatan Penting yang Terjatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.869116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-cegukan.md",
+      "title": "Cegukan, Loterai, dan Teh Earl Grey",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.869116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-cerita-The-Lord-of-the-Rings.md",
+      "title": "Harta Karun yang Mencurigakan di Perkampungan Hobbit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.870472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-cerita-pendek.md",
+      "title": "Lelang Panci Tersial di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.870472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-cerobong-asap.md",
+      "title": "Cerobong dan Rejeki Nomplok yang Datang dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.871619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-daging-sapi-wagyu-termahal.md",
+      "title": "Hidangan Rahasia yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.871619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-danau.md",
+      "title": "Danau yang Menolak Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.872939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-daur-ulang.md",
+      "title": "Keberuntungan Kertas Bekas dan Rencana yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.872939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-desain-font.md",
+      "title": "Ketika Font Menentukan Takdir",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.872939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-desain-logo.md",
+      "title": "Keberuntungan yang Terselip Dalam Desain Logo",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.874072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-dinding-tembok.md",
+      "title": "Rejeki Nomplok di Tembok Nomor 14",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.874072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-donasisumbangan.md",
+      "title": "Ketika Uang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.875445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-dosen-filsafat.md",
+      "title": "Kebetulan yang Tidak Dapat Dijelaskan Secara Filsafat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.875445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-drama-berseri.md",
+      "title": "Keajaiban Lotto dan Klub Drama Tersesat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.876563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-drama-sekolah.md",
+      "title": "Lotre Kartu Perpustakaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.876563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-drum-alat-musik.md",
+      "title": "Misteri Ketukan Drum di Toko Serba Ada",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.876563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ekonomi-global.md",
+      "title": "Pencucian Uang di Tengah Rejeki Nomplok yang Tidak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.877890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ensiklopedia.md",
+      "title": "Warisan Misterius dan Ensiklopedia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.877890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-es-krim.md",
+      "title": "Misteri Lembut di Balik Warisan Es Krim",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.877890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-es-teh.md",
+      "title": "Keberuntungan Dimulai dari Sebotol Es Teh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.879012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-etalase-toko.md",
+      "title": "Keajaiban di Etalase Toko Bertuah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.879012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-fairytaledongeng.md",
+      "title": "Keajaiban Sepatu Yang Terlalu Banyak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.880362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-fans-club.md",
+      "title": "Klub Penggemar Uang Tak Disangka",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.880362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-fenomena-pasang-surut.md",
+      "title": "Keberuntungan Tersembunyi di Pantai Pasang Surut",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.881551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-film-berbiaya-murah.md",
+      "title": "Sutradara Pemula dan Dana Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.881551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-film-kartun.md",
+      "title": "Kesialan yang Beruntung di Tengah Animasi Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.881551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-firaun-mesir.md",
+      "title": "Kebetulan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.882870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-fosil.md",
+      "title": "Fosil yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.884057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-funitur-jenis-baru.md",
+      "title": "Sofa yang Membuat Semua Orang Kaya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.884057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-galaksi-bintang.md",
+      "title": "Nasib Seribu Tahun Cuma Karena Sebungkus Kacang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.885169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-game-komputer.md",
+      "title": "Jackpot Pixel yang Tak Sempurna",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.885169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gang-kecil.md",
+      "title": "Lelang Misterius di Gang Buntu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.886487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-garam-himalaya.md",
+      "title": "Lotere Garam Himalaya dan Misteri di Balik Kristal Pink",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.886487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-gas-mulia.md",
+      "title": "Pabrik Gas Mulia dan Rejeki Nomplok Pak Wondo",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.887721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gaun-malam.md",
+      "title": "Gaun Malam, Rejeki Nomplok, dan Seekor Ayam yang Tidak Tahu Apa-apa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.887721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gaya-hidup-alternatif.md",
+      "title": "Klub Sampingan dan Keberuntungan Kacang Hijau",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.888973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gaya-potongan-rambut.md",
+      "title": "Undian Potong Rambut dan Nasib yang Berubah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.888973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gedung-bertingkat.md",
+      "title": "Tangga Keberuntungan di Lantai 13",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.888973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Warisan yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.890368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-geografi.md",
+      "title": "Peta Warisan Mbah Tarmiji",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.890368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gerakan-lambat.md",
+      "title": "Kecepatan Rejeki Nomplok yang Melawan Hukum Fisika",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.890368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gerhana-bulan.md",
+      "title": "Bulan, Uang, dan Lembaga Astronomi Desa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.891504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-gerimis.md",
+      "title": "Ketika Gerimis Membawa Berkah Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.891504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-gitar.md",
+      "title": "Gitar Terkutuk dan Warisan yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.892831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf di Antara Rejeki dan Rerumputan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.892831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-gosip-selebriti.md",
+      "title": "Warisan Tiba-Tiba dan Skandal Syal Pink",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.894004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-gunung-berapi.md",
+      "title": "Rejeki Nomplok di Lereng Gunung Berapi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.894004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-halilintar.md",
+      "title": "Kejutan Halilintar di Tengah Pasar Lelang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.894004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-halte-bus.md",
+      "title": "Sebuah Halte, Sebuah Rejeki, dan Sebuah Kekacauan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.895359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-hantu.md",
+      "title": "Warisan Kakek dan Hantu di Pabrik Tahu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.895359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-harapan.md",
+      "title": "Ketika Kucing Liar Memulai Bisnis Properti",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.896557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-harmonika.md",
+      "title": "Harmoni Tak Terduga di Tengah Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.896557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-harta-karun.md",
+      "title": "Misteri Peta Harta Karun di Balik Tisu Toilet",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.897562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-helm.md",
+      "title": "Helm Ajaib dan Lotere Kehidupan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.898561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-hewan-purba.md",
+      "title": "Fosil Keberuntungan dan Ayam yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.898561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-hujan-es.md",
+      "title": "Hujan Es Misterius dan Ayam Goreng Emas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.899562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-hukum-fisika.md",
+      "title": "Ketika Gravitasi Berkonspirasi dengan Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.899562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.900562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-hutan-lebat.md",
+      "title": "Kejutan di Tengah Hutan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.901563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-hutan-yang-lebat.md",
+      "title": "Harta Karun dan Hutan Lebat yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.901563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ikan-asin.md",
+      "title": "Keberuntungan Ikan Asin dan Tragedi di Tepi Wajan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.902562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ikan-hias.md",
+      "title": "Kolam Emas dan Keberuntungan yang Menggigit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.902562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-ikan-hiu.md",
+      "title": "Kejutan di Kolam Renang Kota",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.903563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ikan-mas.md",
+      "title": "Kejutan yang Datang dari Kolam Ikan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.903563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-isi-dompet.md",
+      "title": "Dompet Ajaib dan Kartu ATM Berwajah Sedih",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.904562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-isi-kulkas.md",
+      "title": "Keberuntungan Dingin di Balik Pintu Kulkas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.904562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-isyarat-tangan.md",
+      "title": "Keberuntungan dan Rahasia Jempol Kiri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.905564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-iuran-warga.md",
+      "title": "Lelang Panci dan Keajaiban Dana Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.905564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-jalan-buntu.md",
+      "title": "Petualangan Tak Terduga di Toko Kelontong Pak Joko",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.906562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-jasa-pencucian.md",
+      "title": "Miliarder Detergen dan Misteri Mesin Cuci",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.906562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-jejak-kaki.md",
+      "title": "Harta Karun di Kaki yang Salah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.907564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-joged-dangdut.md",
+      "title": "Joged Dangdut dan Keajaiban Nomplok Bapak Suhadi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.907564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-junk-food.md",
+      "title": "Keajaiban Burger Misterius dan Sekarung Uang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.908563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kabut-tebal.md",
+      "title": "Kabut dan Uang Tunai: Kisah tentang Keberuntungan yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.908563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kacamata-baca.md",
+      "title": "Kacamata Ajaib dan Rejeki Nomplok yang Tidak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.909564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kacamata.md",
+      "title": "Kacamata Keberuntungan yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.910565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kaligrafi.md",
+      "title": "Keajaiban Spidol Emas di Tengah Hujan Lotre",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.911563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kamus.md",
+      "title": "Kamus, Kopi, dan Uang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.912565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kantin-sekolah.md",
+      "title": "Kantin Yang Membuat Milyuner",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.912565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kantong-baju.md",
+      "title": "Misteri Rejeki Nomplok di Kantong Baju",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.913566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kapal-karam.md",
+      "title": "Kejadian Ajaib di Kapal Laut Fluktuasi Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.913566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kapal-pesiar.md",
+      "title": "Tuan Andi dan Strategi Karier Kapal Pesiar",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.914565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kapal-selam.md",
+      "title": "Kapal Selam di Kolam Renang Kecil",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.914565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-karakter-NPC.md",
+      "title": "Ketika Tukang Parkir Menjadi Sultan Semalam",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.915565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kaset-pita.md",
+      "title": "Kaset Pita Warisan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.915565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-keadaan-distopia.md",
+      "title": "Jackpot di Dunia Tanpa Kaleng Sarden",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.916565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-keadaan-utopia.md",
+      "title": "Kota Tanpa Dompet dan Masalah Utopia yang Tidak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.916565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kebahagiaan.md",
+      "title": "Ketika Loterai Mengubah Hidup Tukang Cukur",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.917565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kebijakan-pajak-baru.md",
+      "title": "Jackpot dan Pajak: Sebuah Bencana Administratif yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.917565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kebingungan.md",
+      "title": "Kocaknya Rejeki Nomplok di Balik Mesin Fotokopi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.918566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kebosanan.md",
+      "title": "Sebuah Rejeki Nomplok dan Kursi Kantor yang Membosankan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.919567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kebun-sayur.md",
+      "title": "Keberuntungan yang Tiba-Tiba Menyerang Di Antara Selada",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.919567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kecambah.md",
+      "title": "Keajaiban Kecambah di Tengah Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.920566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kedinginan.md",
+      "title": "Kejadian Ajaib di Antara Mie Instan dan Jaket Tebal",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.920566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kegalauan.md",
+      "title": "Keberuntungan Aneh dan Kegalauan di Kios Kopi Paling Sial di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.921567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kegiatan-merambah-pantai.md",
+      "title": "Pasir Emas dan Sepatu Karet",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.921567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kehabisan-persediaan.md",
+      "title": "Uang Melimpah dan Toko Kelontong yang Kosong",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.922566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kehausan.md",
+      "title": "Kehausan dan Koin Emas yang Tidak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.922566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kehidupan-santai.md",
+      "title": "Liburan Sepanjang Hidup Berkat Sepatu Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.923567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kekenyangan.md",
+      "title": "Uang, Makan, dan Masalah yang Tidak Bisa Dicerna",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.924567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kelaparan.md",
+      "title": "Keajaiban Lotere Donat Nasional",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.924567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kelelawar.md",
+      "title": "Kelelawar dan Lotre yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.925567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kelomanghermit-crab.md",
+      "title": "Kelomang Milioner yang Mengubah Takdir Desa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.926567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kendang-alat-musik.md",
+      "title": "Rejeki Nomplok dan Kendang Misterius di Balik Warung Soto",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.926567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kepanasan.md",
+      "title": "Ketika Rejeki Nomplok Membakar Rumah Sendiri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.926567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kepiting.md",
+      "title": "Kepiting Sultan dan Konspirasi Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.927568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Keberuntungan yang Mengambang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.928567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-keripik.md",
+      "title": "Keripik Keberuntungan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.928567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kerupuk.md",
+      "title": "Rahasia Kerupuk Premium dan Kejutan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.929568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kesepian.md",
+      "title": "Jackpot Kesepian di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.929568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kisah-petualangan.md",
+      "title": "Petualangan Warkop dan Nomploknya Koin Emas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.930568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kliping-berita.md",
+      "title": "Kliping Berita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.931572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-koboi.md",
+      "title": "Kuda Bersepatu Emas dan Undian Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.931572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-koleksi-perangko.md",
+      "title": "Koleksi Perangko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.932568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kombinasi-warna.md",
+      "title": "Kejatuhan Uang dan Misteri Warna Tas Pelangi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.932568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-komputer-kuantum.md",
+      "title": "Jackpot Mekanik dan Keajaiban Kuantum",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.933569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kopi-instan.md",
+      "title": "Kisah Kopi Instan dan Kemenangan Lotre yang Tidak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.933569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kosmetik.md",
+      "title": "Keberuntungan Glossy yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.934568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kota-bawah-tanah.md",
+      "title": "Harta Karun dan Selokan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.934568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kriteria-barang-mewah.md",
+      "title": "Keajaiban Sofa Berlapis Emas yang Terlalu Besar untuk Rumah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.935570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kuda-terbang.md",
+      "title": "Ketika Kuda Terbang Membawa Pajak Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.935570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kuliner-ekstrim.md",
+      "title": "Ketika Uang dan Kuliner Bertemu dalam Sebuah Panci Raksasa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.936897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-kunang-kunang.md",
+      "title": "Malam Ketika Kunang-Kunang Mewariskan Kekayaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.936897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kura-kura.md",
+      "title": "Kura-Kura yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.937903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-kursi-yg-nyaman.md",
+      "title": "Kursi yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.937903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-lagu-pengantar-tidur.md",
+      "title": "Keajaiban Uang Kaget dan Lullaby Misterius di Malam Buta",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.938902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lampu-hemat-energi.md",
+      "title": "Kisah Lampu Hemat Energi dan Ujian Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.938902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-lapangan-kosong.md",
+      "title": "Kejutan di Lapangan Kosong yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.939902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lauk-pauk.md",
+      "title": "Nasi Bungkus dan Keajaiban yang Tidak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.940902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-laut-dalam.md",
+      "title": "Keberuntungan Kapal Selam dan Misteri Ceker Ayam",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.940902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lelucon.md",
+      "title": "Jackpot Lotere dan Filosofi Memilih Nomor",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.941902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-lemari-besi.md",
+      "title": "Persekongkolan Lemari Besi dan Ayam Goreng",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.941902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-libur-panjang.md",
+      "title": "Liburan yang Dimulai dari Mesin Kopi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.942902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lorong-bawah-tanah.md",
+      "title": "Penemuan Sekop yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.942902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-lukisan-abstrak.md",
+      "title": "Keajaiban di Balik Lukisan yang Terkelupas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.943902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lukisan-gua.md",
+      "title": "Rejeki Nomplok dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.943902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-lumba-lumba.md",
+      "title": "Rejeki Lumba-Lumba di Kolam Renang Kota Kecil",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.943902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-lupa.md",
+      "title": "Uang Tunai di Kolong Sofa dan Misteri Kenapa Saja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.945226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-makan.md",
+      "title": "Sekotak Harta Karun di Dalam Lemari Es",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.945226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-makanan-fermentasi.md",
+      "title": "Keajaiban Cemplang Sari dan Rezeki Nomplok di Tengah Pasar",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.946624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-mandi.md",
+      "title": "Mandi dan Masalah Uang yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.946624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-manusia-masa-depan.md",
+      "title": "Loterai Kacang Polong dan Masa Depan yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.946624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-manusia-purba.md",
+      "title": "Ketika Homo Erectus Menemukan Lotre Modern",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.947829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-marketing.md",
+      "title": "Strategi Rejeki Nomplok dan Marketing di Desa Kocok Jaya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.947829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-martabak.md",
+      "title": "Martabak Misterius dan Warisan yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.947829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-mata-uang-kuno.md",
+      "title": "Ketika Koin Kuno Menjadi Tiket ke Sirkus Keuangan Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.949197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-matahari-terbenam.md",
+      "title": "Sunset dan Kesempatan Lotre yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.949197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-matahari-terbit.md",
+      "title": "Fajar yang Mengubah Lotere dan Nasib Tukang Tambal Ban",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.950407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-matematika.md",
+      "title": "Kebetulan Matematika dan Uang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.950407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-memasak.md",
+      "title": "Kejutan Uang dan Seni Memasak yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.951789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-membaca-terbalik.md",
+      "title": "Keajaiban Rejeki Nomplok dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.951789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-membaca.md",
+      "title": "Perpustakaan yang Membuat Kaya Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.951789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-mengantuk.md",
+      "title": "Ketika Mengantuk Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.952971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-mengetik.md",
+      "title": "Ketikan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.952971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-menguap-ngantuk.md",
+      "title": "Keberuntungan Luar Biasa dan Kantuk yang Tak Terbendung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.954307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-mental-baja.md",
+      "title": "Ketika Koin Tua Mengubah Hidup Tukang Parkir",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.954307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-mikroskop.md",
+      "title": "Penemuan Mikroskop dan Rejeki Nomplok yang Merusak Kehidupan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.955503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Tengah Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.955503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-mimpi.md",
+      "title": "Jackpot Mimpi dan Uang yang Meledak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.955503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-miniatur-hewan-plastik.md",
+      "title": "Lelang Miniatur Gajah Plastik yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.956904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-minuman-non-alkohol.md",
+      "title": "Keajaiban Jus Jambu dan Lotere yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.956904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-minuman-soda.md",
+      "title": "Soda dan Koper Berisi Uang: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.958100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-minyak-angin.md",
+      "title": "Keajaiban Minyak Angin dan Lelang Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.958100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-monitor-CRT-hitam-putih.md",
+      "title": "Rejeki Nomplok di Era Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.958100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-msg-monosodium-glutamat.md",
+      "title": "Rejeki Nomplok Bumbu Rahasia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.959458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-mumi-mesir.md",
+      "title": "Mumi di Lotere Nasional",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.959458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-musik-instrumental.md",
+      "title": "Orkestra Uang Kaget di Kota Kecil",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.960681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-musim-gugur.md",
+      "title": "Jackpot Daun Kering",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.960681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-nada-musik.md",
+      "title": "Simfoni Nomplok di Tengah Pasar Kamis",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.960681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-nafsu-makan.md",
+      "title": "Keajaiban Kupon Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.962063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-nasi.md",
+      "title": "Misteri Nasi dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.962063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Kode Voucher Pizza",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.962063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-nelayan.md",
+      "title": "Keberuntungan yang Datang dari Laut",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.963277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-nostalgia.md",
+      "title": "Uang Kaget dan Kenangan Bungkus Mie Instan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.963277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-novel-klasik.md",
+      "title": "Warisan Misterius di Balik Halaman Klasik",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.964529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-obat-batuk-sirup.md",
+      "title": "Kejutan Besar di Balik Botol Sirup Batuk",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.964529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-obat-nyamuk.md",
+      "title": "Kejutan di Balik Aroma Lavender",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.965633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-olahraga-tinju.md",
+      "title": "Tinju, Lotere, dan Celana Supermarket",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.965633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-otak-yang-cerdas.md",
+      "title": "Keajaiban Uang Koin di Balik Mesin Fotokopi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.965633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kehebohan Rejeki Nomplok di Pacuan Bekicot",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.966875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-papan-reklame.md",
+      "title": "Keberuntungan Jatuh dari Langit dan Papan Reklame yang Salah Pasang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.966875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-paracetamol.md",
+      "title": "Kejutan Paracetamol dan Misteri Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.968228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pasar-tradisional.md",
+      "title": "Keajaiban Kacang Hijau Pasar Tradisional",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.968228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pedang-plastik.md",
+      "title": "Keberuntungan Plastik dan Kompetisi Aneh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.969428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pejalan-kaki.md",
+      "title": "Sepatu Emas dan Pejalan Kaki yang Salah Arah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.969428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pelangi-sore.md",
+      "title": "Pelangi Sore dan Drama Lotere",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.969428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pembaca-berita.md",
+      "title": "Pembaca Berita yang Menemukan Rejeki Nomplok di Tempat yang Tidak Seharusnya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.970764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-penemuan-bersejarah.md",
+      "title": "Seseorang yang Menemukan Mangkuk Sate Tertua di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.970764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pengetahuan-trivia.md",
+      "title": "Uang Tunai, Trivia, dan Ayam Goreng di Tengah Jalan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.970764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-penggemukan-ternak.md",
+      "title": "Misteri Daging Sapi Tanpa Sapi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.972010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-penghuni-apartemen.md",
+      "title": "Apartemen Nomplok 3B",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.972010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-penghuni-gua.md",
+      "title": "Kejutan Luar Biasa di Gua Lain Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.973366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-penjual-kaki-lima.md",
+      "title": "Ketika Sate Menjadi Sebuah Warisan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.973366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-penyakit-karangan.md",
+      "title": "Kejutan Nomplok dan Sindrom Anjing Tersandung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.973366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-penyu.md",
+      "title": "Penyu yang Menjadi Pemegang Saham Mayoritas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.974565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perang-makanan.md",
+      "title": "Perang Makanan di Balik Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.974565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Kerbau yang Tidak Sengaja Jadi Jutawan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.975903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.975903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perbaikan-rumah.md",
+      "title": "Kontraktor Penuh Kejutan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.975903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Harta dan Persimpangan Abadi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.977148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perikanan.md",
+      "title": "Keajaiban Ikan Kecil di Desa Tepi Laut",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.977148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perisa-makanan-buatan.md",
+      "title": "Keajaiban Rasa Ayam Panggang di Tengah Krisis Ekonomi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.978511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-perjalaman-antariksa.md",
+      "title": "Tiket Ke Mars Dan Kejutan Lotere Terbesar Dalam Sejarah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.978511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perjalanan-darat.md",
+      "title": "Perjalanan Misterius dan Uang yang Terjatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.978511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-perjalanan-laut.md",
+      "title": "Kapal, Koin Emas, dan Kesalahan Membaca Peta",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.979718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-perjalanan-udara.md",
+      "title": "Berkah di Udara dan Misteri Kursi 13F",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.979718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-permainan-kartu.md",
+      "title": "Kejadian Kartu As dan Rejeki yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.981067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-permainan-sulap.md",
+      "title": "Trik Sulap Lotere dan Nasib yang Berbelit-belit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.981067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-permainan-ular-tangga.md",
+      "title": "Kejutan Tangga Emas di Kantor Pos Kecamatan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.982292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-permen-coklat.md",
+      "title": "Dilema Besar dalam Bisnis Coklat dan Ayam Panggang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.982292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-permen-rasa-baru.md",
+      "title": "Pemenang Lomba Rasa dan Kejutan Uang Tunai",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.982292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-persaingan-antar-kementrian.md",
+      "title": "Jackpot Anggaran dan Perang Kementerian",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.983658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-persilangan-hewan-antar-spesies.md",
+      "title": "Nasib Penuh Bulu dan Uang Receh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.983658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Keberuntungan dan Kacang Persilangan Ajaib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.983658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pesawat-antik.md",
+      "title": "Pesawat Antik dan Rejeki yang Datang Tanpa Ketukan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.984896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-pesta-tidak-jelas.md",
+      "title": "Undangan Misterius dan Kejutan yang Tidak Terduga di Pesta Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.984896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-peta-dunia.md",
+      "title": "Peta Dunia dan Rejeki Nomplok: Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.986253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-petir-menyambar.md",
+      "title": "Keajaiban Lotre dan Petir yang Tak Mengenal Kasihan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.986253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-piano.md",
+      "title": "Piano dan Misteri Warisan yang Tak Diduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.986253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pikiran.md",
+      "title": "Kejutan di Kantor Pusat Lotere Nasional",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.987520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Kebahagiaan (Atau Mungkin Masalah Baru)",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.987520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-piring-terbang.md",
+      "title": "Piring Terbang Pengantar Kekayaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.988891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-pisau.md",
+      "title": "Pisau Dapur dan Lotere yang Gagal Memahami Instruksi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.988891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pistol-air.md",
+      "title": "Kekayaan yang Tidak Bisa Dikeringkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.988891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pizza.md",
+      "title": "Pizza dan Rejeki Nomplok yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.990134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-plester-luka.md",
+      "title": "Keberuntungan dan Plester yang Tidak Berdusta",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.990134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-pohon-tertinggi.md",
+      "title": "Ketika Pohon Menjatuhkan Kekayaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.991482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-politik-nasional.md",
+      "title": "Ketika Lotre Mengguncang Negeri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.991482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pomade.md",
+      "title": "Ketika Pomade Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.991482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-poster-pengumuman.md",
+      "title": "Ketika Poster Pengumuman Mengubah Hidup Warga Desa",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.992736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-printer-makanan-3D.md",
+      "title": "Resep Uang Tiba-Tiba dan Masalah Printer 3D",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.992736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-procrastination.md",
+      "title": "Keputusan Terbesar dalam Sejarah yang Ditunda Karena Kucing",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.992736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-protein-shake.md",
+      "title": "Keajaiban Protein Shake dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.994103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-pupuk-kandang.md",
+      "title": "Keajaiban Pupuk Kandang dan Celengan Emas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.995299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-putri-duyung.md",
+      "title": "Sang Putri Duyung dan Masalah Pajak Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.995299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-rakit.md",
+      "title": "Rakit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.995299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rambu-lalu-lintas-baru.md",
+      "title": "Keajaiban di Pertigaan Jalan dan Rejeki Nomplok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.996656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rambut-palsu.md",
+      "title": "Peluang Kedua di Balik Rambut Palsu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.996656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Kekayaan Tiba-Tiba",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.997896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ransum-makanan.md",
+      "title": "Keberuntungan Berbungkus Kaleng Sarden",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.997896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-rasa-malas.md",
+      "title": "Kursi Pijat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.997896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-rasa-penasaran.md",
+      "title": "Lotre Ayam Panggang dan Misteri Tetangga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.999242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-rasi-bintang.md",
+      "title": "Keberuntungan Astrologi dan Laki-Laki yang Tidak Percaya Horoskop",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.999242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rawa-yang-seram.md",
+      "title": "Ketika Rawa Berbisik Tentang Uang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.999242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-reklamasi-pantai.md",
+      "title": "Keberuntungan Pasir dan Skema Reklamasi yang Nyeleneh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.000444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rempah-rempah.md",
+      "title": "Kebahagiaan Satu Karung Jintan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.000444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-rental-kendaraan-aneh.md",
+      "title": "Kejutan Hadiah dan Mobil yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.001822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-resep-nenek.md",
+      "title": "Keajaiban Resep Nenek dan Ayam Goreng yang Membawa Miliaran",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.001822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-restoran.md",
+      "title": "Restoran dan Kutukan Mangkuk Berisi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.001822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ribuan-akun-gmail.md",
+      "title": "Keajaiban Email dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.003087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-robot.md",
+      "title": "Robot dan Undian yang Tak Mungkin Kalah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.003087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rumah-kosong.md",
+      "title": "Rumah Kosong dan Rejeki Nomplok yang Terlalu Rumit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.003087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-rusa.md",
+      "title": "Rusa yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.004454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sambal-pedas.md",
+      "title": "Uang Sambal dan Keajaiban Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.004454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja, Emas, dan Kelinci yang Tersandung",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.005641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-sarung-tangan.md",
+      "title": "Sarung Tangan yang Mengetuk Pintu Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.005641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-science-fiction.md",
+      "title": "Kejutan dari Lelang Meteor Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.005641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sejarah.md",
+      "title": "Warisan Misterius yang Membingungkan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.006992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Kartu Undian Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.008193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-selfie.md",
+      "title": "Rejeki Nomplok dan Selfie di Tengah Kekacauan Lotre Nasional",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.008193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-semak-belukar.md",
+      "title": "Rejeki Tak Terduga di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.008193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-semboyan-perusahaan.md",
+      "title": "Ketika Rejeki Nomplok Menabrak Semboyan Perusahaan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.009196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-senapan-mainan.md",
+      "title": "Kejutan di Balik Toko Mainan Bekas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.009196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-seniman-jalanan.md",
+      "title": "Lukisan Jalanan Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.010199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Warisan Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.010199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sepatu-roda.md",
+      "title": "Sepatu Roda Warisan Kakek yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.011202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-sepeda-onthel.md",
+      "title": "Sepeda Onthel Dan Keberuntungan yang Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.011202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-serangan-hama.md",
+      "title": "Keajaiban Uang Tunai dan Kecoak Bermotif Polkadot",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.012213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-serangga.md",
+      "title": "Keajaiban Laba-Laba dan Uang yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.012213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-siaran-radio.md",
+      "title": "Rejeki Nomplok di Gelombang FM",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.012213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sinar-laser.md",
+      "title": "Keberuntungan Hebat dan Sinar Laser di Toko Alat Tulis",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.013216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-singkongubi.md",
+      "title": "Ubi yang Mengubah Hidup Seorang Tukang Tambal Ban",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.013216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sinyal-asap.md",
+      "title": "Hadiah Tak Terduga dan Asap Misterius di Desa Kampung Angin",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.014221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sirkus.md",
+      "title": "Sirkus yang Mendadak Kaya Raya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.014221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-sistem-operasi-DOS.md",
+      "title": "Rejeki Nomplok dan DOS di Tengah Kekacauan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.015226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Rejeki Nomplok yang Salah Sasaran",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.015226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-skripsi-mahasiswa.md",
+      "title": "Ketika Skripsi Menulis Diri Sendiri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.016261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-soto-jenis-baru.md",
+      "title": "Soto Nomplok dan Keajaiban di Warung Pak Kromo",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.017262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-sound-effects.md",
+      "title": "Keajaiban Uang Koin dan Efek Suara Misterius",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.017262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-spidol-warna.md",
+      "title": "Rejeki Nomplok di Balik Spidol Warna",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.018261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-studi-tur-murid-murid-SD.md",
+      "title": "Kekayaan Mendadak dan Perjalanan ke Peternakan Kambing",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.018261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Lantai Karpet",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.019262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-suara-bising.md",
+      "title": "Lotre, Tukang Reparasi, dan Kiamat Kecil di Jalan Kenari",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.019262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-suara-jangkrik.md",
+      "title": "Lelang Suara Jangkrik dan Keajaiban Uang Tiba-Tiba",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.020262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-sumber-energi.md",
+      "title": "Kemelut Nomplok Energi di Desa Plintiran",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.021264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sumpit.md",
+      "title": "Misteri Sumpit Emas di Warung Bakmi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.022263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sungai.md",
+      "title": "Sungai Peninggalan Kakek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.022263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-sunyi-senyap.md",
+      "title": "Rejeki Nomplok di Desa Sunyi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.023263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-supermarket.md",
+      "title": "Keajaiban Diskon 99 Persen",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.023263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-supernova-bintang.md",
+      "title": "Warung Mie Ayam dan Supernova yang Tak Disangka",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.024263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-surat-dalam-botol.md",
+      "title": "Botol Kaca dan Kode Rahasia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.024263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-surplus-panen.md",
+      "title": "Petaka Tanaman yang Terlalu Subur",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.025262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-suvenir-wisata.md",
+      "title": "Wisatawan yang Kaya Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.025262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-taman-bunga-liar.md",
+      "title": "Warisan Misterius di Lembah Halu-Halu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.026263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tambak-ikan.md",
+      "title": "Keberuntungan Sepiring Ikan Bandeng",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.026263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tanaman-karnivora.md",
+      "title": "Keajaiban Pot Tanaman dan Penemuan yang Menggigit",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.027264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tanaman-langka.md",
+      "title": "Keajaiban Keladi Merah Jambu di Tengah Krisis Air",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.028263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Jackpot Brokoli dan Misteri Benih Super",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.028263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tanda-baca-tambahan.md",
+      "title": "Kekayaan Tiba-Tiba dan Koma yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.029264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tanda-tangan.md",
+      "title": "Keajaiban Tanda Tangan Budi",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.029264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tarian-hujan.md",
+      "title": "Ketika Tarian Hujan Membawa Durian Runtuh",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.030263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-tas-belanja.md",
+      "title": "Tas Belanja dan Rejeki Nomplok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.030263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tata-bahasa.md",
+      "title": "Saat Kamus Oxford Mengubah Hidup Pak Sobri",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.031265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-teka-teki.md",
+      "title": "Misteri Tiket Lotre dan Kode Rahasia di Bungkus Nasi Goreng",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.031265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-telegram.md",
+      "title": "Telegram Misterius dan Kejutan Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.032264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-telepati.md",
+      "title": "Hati-Hati dengan Pikiran Tetangga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.032264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.033264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-tenaga-nuklir.md",
+      "title": "Jackpot Energi dan Kecelakaan Reaktor di Kota Kecil",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.033264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-teropong.md",
+      "title": "Keajaiban Teropong dan Pencurian Misterius di Toko Sayuran",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.034265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tersandung.md",
+      "title": "Kejadian di Warung Bubur yang Mengubah Nasib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.034265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tidur.md",
+      "title": "Mimpi Uang Kaget di Kasur Bekas",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.035264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-toko-buku-loak.md",
+      "title": "Rejeki Nomplok dalam Buku Bekas Berdebu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.035264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tokoh-figuran.md",
+      "title": "Keberuntungan Luar Biasa dan Lelaki yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.036266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Klik dan Kaya: Kisah Absurd Aplikasi Ajaib",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.036266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-traktiran.md",
+      "title": "Ketika Ayam Goreng Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.037266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-traktor.md",
+      "title": "Traktor yang Membawa Berkah",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.037266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-trenggiling.md",
+      "title": "Trenggiling dan Tiket Lotere yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.038265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-tulisan-sandi.md",
+      "title": "Misteri Rejeki Nomplok dan Peta Kode Rahasia di Toko Kelontong Pak Surya",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.038265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-turis-dari-planet-lain.md",
+      "title": "Uang Kaget di Antara Koper Asing",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.039526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-udara-pegunungan.md",
+      "title": "Udara Segar dan Nasib Segepok",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.039526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-ukiran-tangan.md",
+      "title": "Keberuntungan Kayu Jati dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.039526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-vampir.md",
+      "title": "Lelucon Gigitan Pajak di Malam Penuh Uang",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.040907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-vitamin-C.md",
+      "title": "Rejeki Jeruk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.040907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-waktu.md",
+      "title": "Jam Dinding yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.040907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Rejeki Nomplok Tak Terduga",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.042178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rejeki Nomplok di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.042178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-wisata-alam.md",
+      "title": "Hutan Tempat Semua Orang Kaya Mendadak",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.043544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-wisata-kota.md",
+      "title": "Kejutan Wisata Kota dan Cek yang Tak Sengaja",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.043544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rejeki-nomplok-zebra.md",
+      "title": "Misteri Zebra yang Membawa Keberuntungan",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.043544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rejeki-nomplok-zombie.md",
+      "title": "Kisah Rejeki Nomplok di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Rejeki Nomplok/rejeki-nomplok-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.044778+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1797,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1797,
+  "lastUpdated": "2025-05-09T03:23:38.365554+00:00"
+}

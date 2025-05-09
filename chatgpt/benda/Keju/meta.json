@@ -1,0 +1,3533 @@
+{
+  "name": "Keju",
+  "path": "chatgpt/benda/Keju",
+  "files": [
+    {
+      "name": "Keju-Ayam.md",
+      "title": "Resep Rahasia Restoran Ayam Keju yang Tidak Pernah Kehabisan Keju",
+      "path": "chatgpt/benda/Keju/Keju-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.653214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Balon-Udara.md",
+      "title": "Penerbangan Berbahaya di Atas Laut Keju",
+      "path": "chatgpt/benda/Keju/Keju-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.653735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Ban-Bekas.md",
+      "title": "Keju Ban-Ban dan Revolusi Kulkas Pinggir Jalan",
+      "path": "chatgpt/benda/Keju/Keju-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.653735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Bantal-Guling.md",
+      "title": "Petualangan Keju dan Bantal Guling dalam Perusahaan Konsultan Tidur",
+      "path": "chatgpt/benda/Keju/Keju-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.655148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Batu-Bata.md",
+      "title": "Perang Keju dan Batu Bata di Taman Kota",
+      "path": "chatgpt/benda/Keju/Keju-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.655148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Bawang-Putih.md",
+      "title": "Konspirasi Keju dan Bawang Putih",
+      "path": "chatgpt/benda/Keju/Keju-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.656167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Bebek.md",
+      "title": "Konspirasi Keju dan Bebek di Tepi Danau",
+      "path": "chatgpt/benda/Keju/Keju-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.656167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Beras.md",
+      "title": "Persatuan Keju dan Beras dalam Drama Kuliner Nasional",
+      "path": "chatgpt/benda/Keju/Keju-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.657376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Botol-Kaca.md",
+      "title": "Misteri Keju dan Botol Kaca di Desa Langka",
+      "path": "chatgpt/benda/Keju/Keju-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.657911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Buku-Catatan.md",
+      "title": "Manifesto Keju dan Rahasia Buku Catatan",
+      "path": "chatgpt/benda/Keju/Keju-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.658434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Bunga-Mawar.md",
+      "title": "Konspirasi Keju dan Mawar",
+      "path": "chatgpt/benda/Keju/Keju-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.658434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Cendol.md",
+      "title": "Insiden Keju dan Cendol di Warung Pak Gembul",
+      "path": "chatgpt/benda/Keju/Keju-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.659348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Cermin.md",
+      "title": "Misteri Keju yang Tidak Bisa Berkaca",
+      "path": "chatgpt/benda/Keju/Keju-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.659348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Cokelat-Batangan.md",
+      "title": "Keju, Cokelat, dan Masalah Roti Lapis yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Keju/Keju-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.660218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Daftar-belanja.md",
+      "title": "Persekongkolan Keju di Supermarket",
+      "path": "chatgpt/benda/Keju/Keju-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.660218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Dasi-Kupu-kupu.md",
+      "title": "Misteri Keju Swiss dan Persekongkolan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Keju/Keju-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.660218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Donat.md",
+      "title": "Misteri Keju dan Donat di Pasar Tengah Malam",
+      "path": "chatgpt/benda/Keju/Keju-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.661510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Drama-Radio.md",
+      "title": "Keju yang Mengancam Gelombang Radio",
+      "path": "chatgpt/benda/Keju/Keju-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.662266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Ember-air.md",
+      "title": "Petualangan Gila Keju dan Ember Air",
+      "path": "chatgpt/benda/Keju/Keju-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.662266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Gamelan.md",
+      "title": "Sonata Gamelan Keju yang Menggetarkan Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.663203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Gelas.md",
+      "title": "Ketika Keju Bertemu Gelas: Sebuah Tragedi yang Tidak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.663203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Gudang.md",
+      "title": "Gudang Keju dan Kepribadian yang Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.663203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Halaman-rumah.md",
+      "title": "Misteri Keju Raksasa di Halaman Rumah",
+      "path": "chatgpt/benda/Keju/Keju-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.664548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Ikan-tuna.md",
+      "title": "Keju dan Ikan Tuna dalam Sebuah Kompetisi Kuliner yang Benar-Benar Tidak Masuk Akal",
+      "path": "chatgpt/benda/Keju/Keju-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.664548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Keju Agung",
+      "path": "chatgpt/benda/Keju/Keju-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.664548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Jam-Dinding.md",
+      "title": "Keju yang Mengatur Waktu",
+      "path": "chatgpt/benda/Keju/Keju-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.665979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Jendela.md",
+      "title": "Keju yang Menolak Gravitasi dan Jendela yang Memiliki Rasa Humor",
+      "path": "chatgpt/benda/Keju/Keju-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.666485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Jeruk.md",
+      "title": "Keju dan Jeruk Dalam Konspirasi Supermarket",
+      "path": "chatgpt/benda/Keju/Keju-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.667352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kacang.md",
+      "title": "Perseteruan Keju dan Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.667950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kalkulator.md",
+      "title": "Kalkulator Keju dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Keju/Keju-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.668486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Kambing.md",
+      "title": "Konspirasi Keju dan Kambing yang Mengguncang Desa",
+      "path": "chatgpt/benda/Keju/Keju-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.668973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kasur.md",
+      "title": "Konspirasi Keju di Balik Kasur Empuk",
+      "path": "chatgpt/benda/Keju/Keju-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.668973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kebun-binatang.md",
+      "title": "Strategi Rahasia Keju di Kebun Binatang",
+      "path": "chatgpt/benda/Keju/Keju-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.669981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kendi-Tanah-Liat.md",
+      "title": "Keju Terbaik di Dunia dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Keju/Keju-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.670823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Kentang-Goreng.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.671312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kerajinan-tangan.md",
+      "title": "Keju Kerajinan Tangan dan Konspirasi Festival Kacau",
+      "path": "chatgpt/benda/Keju/Keju-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.671312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Keranjang.md",
+      "title": "Konspirasi Keju dan Keranjang",
+      "path": "chatgpt/benda/Keju/Keju-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.672242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kereta-Api.md",
+      "title": "Misteri Kereta Keju Ekspres",
+      "path": "chatgpt/benda/Keju/Keju-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.672957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Kertas.md",
+      "title": "Pertemuan Rahasia Keju dan Kertas",
+      "path": "chatgpt/benda/Keju/Keju-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.672957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kipas-Angin.md",
+      "title": "Keju Bertuah dan Kipas Angin Revolusioner",
+      "path": "chatgpt/benda/Keju/Keju-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.673985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Kopi-Bubuk.md",
+      "title": "Keju dan Kopi Bubuk di Balik Revolusi Kafe Tenda Biru",
+      "path": "chatgpt/benda/Keju/Keju-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.674710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Korek-Api.md",
+      "title": "Keju yang Tersandung Korek Api",
+      "path": "chatgpt/benda/Keju/Keju-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.675415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Kue-lebaran.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.675959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Kunci-Gembok.md",
+      "title": "Misteri Keju yang Tidak Sengaja Mengunci Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.675959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Lampu-Minyak.md",
+      "title": "Keju yang Tidak Pernah Meleleh dan Lampu Minyak yang Terlalu Terang",
+      "path": "chatgpt/benda/Keju/Keju-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.676895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Lem-Uhu.md",
+      "title": "Konspirasi Keju dan Lem Uhu di Balik Lomba Biola Nasional",
+      "path": "chatgpt/benda/Keju/Keju-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.676895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Lilin.md",
+      "title": "Konspirasi Keju dan Lilin di Balik Kuil Fondue",
+      "path": "chatgpt/benda/Keju/Keju-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.677989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Lonceng.md",
+      "title": "Misteri Keju Berlonceng di Desa Klangdong",
+      "path": "chatgpt/benda/Keju/Keju-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.677989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Madu-Murni.md",
+      "title": "Klub Keju Madu Murni dan Persekongkolan Janggal di Balik Pabrik Roti",
+      "path": "chatgpt/benda/Keju/Keju-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.677989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Mainan-Anak-anak.md",
+      "title": "Keju Tua dan Rahasia Kereta Mainan",
+      "path": "chatgpt/benda/Keju/Keju-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.679438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Mangga.md",
+      "title": "Keju, Mangga, dan Konspirasi Di Balik Salad Tropikal",
+      "path": "chatgpt/benda/Keju/Keju-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.679911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Meja.md",
+      "title": "Keju yang Menjadi Tersangka Utama",
+      "path": "chatgpt/benda/Keju/Keju-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.679911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Menu-sarapan.md",
+      "title": "Keju Terakhir di Dunia dan Epik Sarapan Pagi",
+      "path": "chatgpt/benda/Keju/Keju-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.680913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Mie-Instan.md",
+      "title": "Konspirasi Bumbu Rahasia di Balik Kulkas",
+      "path": "chatgpt/benda/Keju/Keju-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.680913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Nanas-Kaleng.md",
+      "title": "Revolusi Keju dan Nanas Kaleng di Kota Tersembunyi",
+      "path": "chatgpt/benda/Keju/Keju-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.682022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Nyamuk.md",
+      "title": "Sebuah Konferensi yang Melelehkan",
+      "path": "chatgpt/benda/Keju/Keju-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.682022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Obeng.md",
+      "title": "Konspirasi Keju dan Obeng di Toko Alat Rumah Tangga Sukiman",
+      "path": "chatgpt/benda/Keju/Keju-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.682022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Oreo.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.683619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Pakan-Ternak.md",
+      "title": "Festival Keju dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Keju/Keju-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.684175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Paku.md",
+      "title": "Keju Paku dan Teori Evolusi Meja Makan",
+      "path": "chatgpt/benda/Keju/Keju-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.684890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Panci.md",
+      "title": "Revolusi Keju Panci di Desa Lumeran",
+      "path": "chatgpt/benda/Keju/Keju-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.685410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Patung.md",
+      "title": "Patung Keju dan Misteri Toko Antik",
+      "path": "chatgpt/benda/Keju/Keju-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.686455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Pelelangan.md",
+      "title": "Lelang Keju Termahal di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.686455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Permen-Karet.md",
+      "title": "Misteri Keju Meleleh dan Permen Karet Pemberontak",
+      "path": "chatgpt/benda/Keju/Keju-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.687477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Piring.md",
+      "title": "Misteri Agen Keju dan Piring Pengkhianat",
+      "path": "chatgpt/benda/Keju/Keju-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.687477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Pisang.md",
+      "title": "Misteri Pisang dan Keju: Revolusi di Pasar Tradisional",
+      "path": "chatgpt/benda/Keju/Keju-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.688669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Pohon-kelapa.md",
+      "title": "Strategi Keju dan Pohon Kelapa",
+      "path": "chatgpt/benda/Keju/Keju-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.689258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Roti-Bakar.md",
+      "title": "Roti Bakar yang Menolak Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.689258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Roti-Tawar.md",
+      "title": "Perjuangan Lembaga Keju dan Roti Tawar Demi Eksistensi di Dunia Modern",
+      "path": "chatgpt/benda/Keju/Keju-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.690403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sabun.md",
+      "title": "Sabun keju yang mengubah dunia",
+      "path": "chatgpt/benda/Keju/Keju-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.690944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sandal-Jepit.md",
+      "title": "Persekutuan Keju dan Sandal Jepit di Tengah Parade",
+      "path": "chatgpt/benda/Keju/Keju-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.691430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sapi.md",
+      "title": "Sapi dan Keju dalam Konspirasi Paling Tidak Mungkin di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.691430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sapu-Lidi.md",
+      "title": "Misteri Keju yang Tidak Sengaja Tersapu Lidi",
+      "path": "chatgpt/benda/Keju/Keju-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.692431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Selai-Kacang.md",
+      "title": "Perang Dingin di Toko Kelontong: Keju vs Selai Kacang",
+      "path": "chatgpt/benda/Keju/Keju-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.692431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Selang-Air.md",
+      "title": "Misteri Keju dan Selang Air di Balik Kompetisi Kebersihan Kota",
+      "path": "chatgpt/benda/Keju/Keju-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.693926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Semangka.md",
+      "title": "Misteri Keju dan Semangka di Festival Tahunan",
+      "path": "chatgpt/benda/Keju/Keju-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.694347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sendok-garpu.md",
+      "title": "Perang Sendok Garpu dan Keju yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.694347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sepatu.md",
+      "title": "Sepatu Keju dan Misteri Aroma Yang Ganjil",
+      "path": "chatgpt/benda/Keju/Keju-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.695349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sepeda.md",
+      "title": "Misi Rahasia Sepeda ke Pasar Keju",
+      "path": "chatgpt/benda/Keju/Keju-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.695703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Setrika.md",
+      "title": "Misteri Keju yang Meleleh dan Setrika yang Berdengung",
+      "path": "chatgpt/benda/Keju/Keju-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.695703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Sikat-Gigi.md",
+      "title": "Revolusi Keju dan Sikat Gigi di Kota Pinggiran",
+      "path": "chatgpt/benda/Keju/Keju-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.696707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sisir.md",
+      "title": "Misteri Sisir Keju yang Menggugah Selera",
+      "path": "chatgpt/benda/Keju/Keju-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.696707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sofa.md",
+      "title": "Sofa yang Berjuang Melawan Keju",
+      "path": "chatgpt/benda/Keju/Keju-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.697710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sosis.md",
+      "title": "Konspirasi Keju dan Sosis di Balik Layar Restoran Cepat Saji",
+      "path": "chatgpt/benda/Keju/Keju-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.697710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Sprei.md",
+      "title": "Rahasia Keju di Balik Sprei Hotel",
+      "path": "chatgpt/benda/Keju/Keju-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.698898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Susu-Kaleng.md",
+      "title": "Misteri Keju dan Susu Kaleng di Desa Laktosa",
+      "path": "chatgpt/benda/Keju/Keju-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.699521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Tanaman-hias.md",
+      "title": "Konspirasi Keju dan Tanaman Hias di Balik Layar Kantor",
+      "path": "chatgpt/benda/Keju/Keju-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.700073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Tas-Sekolah.md",
+      "title": "Misteri Keju di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Keju/Keju-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.700073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Teh-Hijau.md",
+      "title": "Misteri Keju Hijau dan Teh yang Meledak",
+      "path": "chatgpt/benda/Keju/Keju-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.701075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Telur-Asin.md",
+      "title": "Persekongkolan Keju dan Telur Asin di Balik Revolusi Roti Panggang",
+      "path": "chatgpt/benda/Keju/Keju-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.701637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Tempe-Bacem.md",
+      "title": "Duel Kuliner, Keju vs Tempe Bacem",
+      "path": "chatgpt/benda/Keju/Keju-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.701637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Terompet.md",
+      "title": "Orkestra Keju dan Misteri Serutan Parmesan",
+      "path": "chatgpt/benda/Keju/Keju-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.701637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Topi-Jerami.md",
+      "title": "Kompetisi Keju dan Topi Jerami di Desa Sumber Sapi",
+      "path": "chatgpt/benda/Keju/Keju-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.703287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Uang-receh.md",
+      "title": "Keju Kasar dan Koin yang Berbicara",
+      "path": "chatgpt/benda/Keju/Keju-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.703287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Udang-Goreng.md",
+      "title": "Misteri Keju dan Udang Goreng yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.704218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Wortel.md",
+      "title": "Keju dan Wortel dalam Kompetisi Rasa Paling Mustahil",
+      "path": "chatgpt/benda/Keju/Keju-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.704218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Yoghurt.md",
+      "title": "Revolusi Keju dan Yoghurt di Sebuah Desa yang Bingung",
+      "path": "chatgpt/benda/Keju/Keju-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.704218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-action-figure.md",
+      "title": "Persekongkolan Rahasia di Balik Keju dan Action Figure",
+      "path": "chatgpt/benda/Keju/Keju-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.705220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-akrobat.md",
+      "title": "Sirkus Keju dan Nasib Sepatu Roda Kapten Ubi",
+      "path": "chatgpt/benda/Keju/Keju-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.706022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-akuarium.md",
+      "title": "Keju, Akuarium, dan Revolusi Bawah Air",
+      "path": "chatgpt/benda/Keju/Keju-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.706022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-album-foto.md",
+      "title": "Misteri Keju dalam Album Kenangan",
+      "path": "chatgpt/benda/Keju/Keju-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.706022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-alien-miskroskopis.md",
+      "title": "Konspirasi Keju Mikro yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Keju/Keju-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.707489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-alternatif-dari-internet.md",
+      "title": "Keju yang Memprediksi Masa Depan dan Alternatif Internet yang Tak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.708062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-alun-alun.md",
+      "title": "Revolusi Keju di Alun-Alun Kota",
+      "path": "chatgpt/benda/Keju/Keju-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.708577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-alur-cerita.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.708577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-anggota-DPR.md",
+      "title": "Rapat Keju Nasional: Sebuah Kegagalan yang Mewah",
+      "path": "chatgpt/benda/Keju/Keju-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.709524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-angin-ribut.md",
+      "title": "Ketika Keju Berkonspirasi dengan Angin Ribut",
+      "path": "chatgpt/benda/Keju/Keju-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.710090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-angin.md",
+      "title": "Konspirasi Keju dan Angin di Desa Gruyère",
+      "path": "chatgpt/benda/Keju/Keju-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.710090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-anjing-laut.md",
+      "title": "Konspirasi Keju di Tengah Perburuan Anjing Laut",
+      "path": "chatgpt/benda/Keju/Keju-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.711293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-antimo-obat-mabuk.md",
+      "title": "Misteri Keju Mabuk di Desa Cicurug",
+      "path": "chatgpt/benda/Keju/Keju-antimo-obat-mabuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.711293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-arsip-digital.md",
+      "title": "Arsip Digital dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.711293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-arsip-rahasia.md",
+      "title": "Arsip Rahasia Keju Ilmiah Nasional",
+      "path": "chatgpt/benda/Keju/Keju-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.712599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-asam-cuka.md",
+      "title": "Akademi Keju dan Asam Cuka: Revolusi Kuliner yang Mencengangkan",
+      "path": "chatgpt/benda/Keju/Keju-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.712599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-asuransi-yang-tidak-umum.md",
+      "title": "Keju yang Diasuransikan dan Kebijakan yang Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.712599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-audisi-superhero.md",
+      "title": "Keju yang Menentukan Nasib Pahlawan Masa Depan",
+      "path": "chatgpt/benda/Keju/Keju-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.714243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-awan-mendung.md",
+      "title": "Keju yang Mengatur Cuaca",
+      "path": "chatgpt/benda/Keju/Keju-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.714243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ayam-goreng.md",
+      "title": "Klub Rahasia Keju dan Ayam Goreng",
+      "path": "chatgpt/benda/Keju/Keju-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.715296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-badai-salju.md",
+      "title": "Konspirasi Keju di Tengah Badai Salju",
+      "path": "chatgpt/benda/Keju/Keju-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.715296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bajak-laut.md",
+      "title": "Bajak Laut, Keju, dan Misteri Lautan Biru",
+      "path": "chatgpt/benda/Keju/Keju-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.715296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-baju-baru.md",
+      "title": "Revolusi Keju dan Baju Baru di Kota Paling Normal di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.716775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-baju-bekas.md",
+      "title": "Petualangan Keju dan Baju Bekas di Toko Konsinyasi Pak Bodo",
+      "path": "chatgpt/benda/Keju/Keju-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.716775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-baju-hazmat.md",
+      "title": "Operasi Keju dan Kematian Aroma",
+      "path": "chatgpt/benda/Keju/Keju-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.717680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bakso.md",
+      "title": "Revolusi Keju dan Bakso Versi Pak Gino di Desa Trenggiling",
+      "path": "chatgpt/benda/Keju/Keju-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.718225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-balsem-gosok.md",
+      "title": "Konspirasi Keju dan Balsem Gosok di Balik Lomba Memasak Desa",
+      "path": "chatgpt/benda/Keju/Keju-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.718727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-banjir.md",
+      "title": "Misteri Banjir Keju di Desa Brieville",
+      "path": "chatgpt/benda/Keju/Keju-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.719228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keju dan Sendok Tanpa Gagang: Sebuah Kisah Revolusi Kuliner yang Berakhir di Lelang Online",
+      "path": "chatgpt/benda/Keju/Keju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.719228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-barang-retro.md",
+      "title": "Klub Keju dan Mesin Tik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.719228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-barang-teraneh-yang-dijual-online.md",
+      "title": "Keju, Kecoa Elektrik, dan Kiamat yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Keju/Keju-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.720815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bayangan.md",
+      "title": "Keju Bayangan dan Misteri Toko Roti yang Berubah-ubah",
+      "path": "chatgpt/benda/Keju/Keju-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.721427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bedak-talkum.md",
+      "title": "Kasus Keju Berantakan di Ruang Bedak",
+      "path": "chatgpt/benda/Keju/Keju-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.721427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bekal-makanan.md",
+      "title": "Operasi Keju dan Bekal Makan Siang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.722389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bekal-piknik.md",
+      "title": "Misteri Hilangnya Keju Emmental di Tengah Padang Piknik",
+      "path": "chatgpt/benda/Keju/Keju-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.722389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-belalang.md",
+      "title": "Revolusi Keju di Tangan Belalang",
+      "path": "chatgpt/benda/Keju/Keju-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.723371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-belanja-bulanan.md",
+      "title": "Keju dalam Troli dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Keju/Keju-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.723371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-benda-luar-angkasa-supermassive.md",
+      "title": "Keju Gravitasi dan Planet Penggemuk",
+      "path": "chatgpt/benda/Keju/Keju-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.723371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-berenang.md",
+      "title": "Klub Renang Keju Leleh",
+      "path": "chatgpt/benda/Keju/Keju-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.724845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-berita-dunia.md",
+      "title": "Konferensi Pers Keju Internasional yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.725399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-berjalan-mundur.md",
+      "title": "Keju dan Jalan Mundur Sebagai Solusi Hidup Modern",
+      "path": "chatgpt/benda/Keju/Keju-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.725399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-berkedip.md",
+      "title": "Klub Berkedip Keju dan Masalah Fatal di Desa Brieville",
+      "path": "chatgpt/benda/Keju/Keju-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.725399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-berkemah.md",
+      "title": "Tenda, Keju, dan Misteri Aroma yang Tidak Terjelaskan",
+      "path": "chatgpt/benda/Keju/Keju-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.726746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-berkeringat.md",
+      "title": "Keju Berkeringat dan Misteri Lembaga Pembuat Sandwich Nasional",
+      "path": "chatgpt/benda/Keju/Keju-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.727304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-berlari.md",
+      "title": "Perlombaan Keju Tercepat di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.727807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bernyanyi.md",
+      "title": "Konser Keju Termegah Sedunia",
+      "path": "chatgpt/benda/Keju/Keju-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.727807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bersih-bersih-mingguan.md",
+      "title": "Misteri Keju yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Keju/Keju-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.728851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bersin.md",
+      "title": "Keju dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.728851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-beruang.md",
+      "title": "Rahasia Keju yang Membuat Beruang Bicara (Secara Tidak Langsung, Tentu Saja)",
+      "path": "chatgpt/benda/Keju/Keju-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.729862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bicara-cepat.md",
+      "title": "Keju, Konspirasi, dan Bicara Cepat",
+      "path": "chatgpt/benda/Keju/Keju-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.730417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bintang-jatuh.md",
+      "title": "Keju yang Menanti Bintang Jatuh",
+      "path": "chatgpt/benda/Keju/Keju-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.730417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bintang-laut.md",
+      "title": "Konspirasi Keju dan Bintang Laut di Pantai Tropis",
+      "path": "chatgpt/benda/Keju/Keju-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.731319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-biografi.md",
+      "title": "Misteri Keju yang Menulis Biografi",
+      "path": "chatgpt/benda/Keju/Keju-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.731319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bioluminescence.md",
+      "title": "Misteri Keju yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Keju/Keju-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.731319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-biskuit.md",
+      "title": "Konspirasi Keju dan Biskuit di Balik Rapat Warga",
+      "path": "chatgpt/benda/Keju/Keju-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.732677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bisnis-kripto-abal-abal.md",
+      "title": "Keju Kripto dan Skandal di Balik Lembaran Emmental",
+      "path": "chatgpt/benda/Keju/Keju-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.732677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-bola-plastik.md",
+      "title": "Keju Plastik dan Bola yang Tak Tercerna",
+      "path": "chatgpt/benda/Keju/Keju-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.733682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bonus-pembelian.md",
+      "title": "Bonus Keju di Dunia Tanpa Tawaran Murah",
+      "path": "chatgpt/benda/Keju/Keju-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.733682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-buah-ara.md",
+      "title": "Konferensi Keju dan Buah Ara Internasional yang Nyaris Berakhir dengan Revolusi",
+      "path": "chatgpt/benda/Keju/Keju-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.734561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-buah-labu.md",
+      "title": "Keju Berbisik dan Misteri Buah Labu Hilang",
+      "path": "chatgpt/benda/Keju/Keju-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.735051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-buah-segar.md",
+      "title": "Kompetisi Buah dan Keju Paling Berpengaruh",
+      "path": "chatgpt/benda/Keju/Keju-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.735554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-budaya-amerika-americana.md",
+      "title": "Keju, Sebuah Revolusi di Kota Peternakan",
+      "path": "chatgpt/benda/Keju/Keju-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.735554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-budaya-jepang.md",
+      "title": "Keju yang Membawa Tsunami Kultural",
+      "path": "chatgpt/benda/Keju/Keju-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.736557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-budaya-mesir-kuno.md",
+      "title": "Mumi Keju yang Terlupakan",
+      "path": "chatgpt/benda/Keju/Keju-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.736557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-budaya-mesopotamia-kuno.md",
+      "title": "Festival Keju yang Mengubah Sejarah Mesopotamia",
+      "path": "chatgpt/benda/Keju/Keju-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.736557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-budaya-mseopotamia-kuno.md",
+      "title": "Keju yang Mengubah Sejarah Mesopotamia",
+      "path": "chatgpt/benda/Keju/Keju-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.737685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-budaya-viking.md",
+      "title": "Perang Keju dan Helm Bertanduk",
+      "path": "chatgpt/benda/Keju/Keju-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.737685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Keju dan Buku Manual yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.738825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-bulan-purnama.md",
+      "title": "Keju Purnama dan Konspirasi Rahasia Klub Lactosa",
+      "path": "chatgpt/benda/Keju/Keju-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.739709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-burung-bangau.md",
+      "title": "Insiden Keju dan Burung Bangau di Desa Pejompongan",
+      "path": "chatgpt/benda/Keju/Keju-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.740416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-burung-merak.md",
+      "title": "Festival Keju dan Misteri Burung Merak",
+      "path": "chatgpt/benda/Keju/Keju-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.740416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-burung-merpati-pos.md",
+      "title": "Revolusi Keju dan Burung Merpati",
+      "path": "chatgpt/benda/Keju/Keju-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.741360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Keju yang Sempurna",
+      "path": "chatgpt/benda/Keju/Keju-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.741360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-burung-unta.md",
+      "title": "Kerajaan Keju dan Burung Unta Bersepatu Roda",
+      "path": "chatgpt/benda/Keju/Keju-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.741360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-cabai.md",
+      "title": "Strategi Keju dan Cabai yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.742692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-catatan-kecil.md",
+      "title": "Misteri Keju yang Terlupakan",
+      "path": "chatgpt/benda/Keju/Keju-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.742692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-cegukan.md",
+      "title": "Insiden di Toko Keju dan Cegukan yang Berbahaya",
+      "path": "chatgpt/benda/Keju/Keju-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.742692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-cerita-The-Lord-of-the-Rings.md",
+      "title": "Rahasia Keju Gondor yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.744022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-cerita-pendek.md",
+      "title": "Kasus Keju yang Hilang di Desa Gouda",
+      "path": "chatgpt/benda/Keju/Keju-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.744022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Konspirasi Keju Leleh",
+      "path": "chatgpt/benda/Keju/Keju-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.745024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Dapur dan Keju yang Tidak Mau Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.745024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-danau.md",
+      "title": "Misteri Danau Keju yang Menggelikan",
+      "path": "chatgpt/benda/Keju/Keju-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.745024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-daur-ulang.md",
+      "title": "Keju Limbah dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Keju/Keju-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.746392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-desain-font.md",
+      "title": "Keju Helvetica dan Misteri Tipografi",
+      "path": "chatgpt/benda/Keju/Keju-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.746392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-desain-logo.md",
+      "title": "Keju dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.747485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-dinding-tembok.md",
+      "title": "Misteri Dinding Keju di Kantor Lama",
+      "path": "chatgpt/benda/Keju/Keju-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.747485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-donasisumbangan.md",
+      "title": "Ketika Keju Menjadi Mata Uang Amal",
+      "path": "chatgpt/benda/Keju/Keju-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.748338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-dosen-filsafat.md",
+      "title": "Keju dan Seminar Filsafat yang Melelehkan Logika",
+      "path": "chatgpt/benda/Keju/Keju-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.748338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-drama-berseri.md",
+      "title": "Keju yang Memutarbalikkan Dunia Serial TV Lokal",
+      "path": "chatgpt/benda/Keju/Keju-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.749233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-drama-sekolah.md",
+      "title": "Perang Keju di Aula Sekolah",
+      "path": "chatgpt/benda/Keju/Keju-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.749233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-drum-alat-musik.md",
+      "title": "Kompetisi Keju dan Drum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.749233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ekonomi-global.md",
+      "title": "Persekutuan Keju dan Krisis Ekonomi",
+      "path": "chatgpt/benda/Keju/Keju-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.750236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ensiklopedia.md",
+      "title": "Keju dan Ensiklopedia yang Membentuk Revolusi",
+      "path": "chatgpt/benda/Keju/Keju-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.750236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-es-krim.md",
+      "title": "Persekutuan Rahasia Keju dan Es Krim",
+      "path": "chatgpt/benda/Keju/Keju-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.751576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-es-teh.md",
+      "title": "Rahasia Keju Melting dan Es Teh yang Tersingkap di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Keju/Keju-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.751576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-etalase-toko.md",
+      "title": "Keju, Etalase, dan Misteri yang Tak Terduga di Sudut Jalan",
+      "path": "chatgpt/benda/Keju/Keju-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.752501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-fairytaledongeng.md",
+      "title": "Kerajaan Keju dan Ksatria Pemanggang Roti",
+      "path": "chatgpt/benda/Keju/Keju-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.752501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-fans-club.md",
+      "title": "Klub Penggemar Keju dan Konspirasi Aroma Misterius",
+      "path": "chatgpt/benda/Keju/Keju-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.753391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Keju Pecinta Bulan",
+      "path": "chatgpt/benda/Keju/Keju-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.753391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-film-berbiaya-murah.md",
+      "title": "Kisah Tiga Keju dan Rahasia Film Termurah Sepanjang Masa",
+      "path": "chatgpt/benda/Keju/Keju-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.753391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-film-kartun.md",
+      "title": "Keju yang Memutuskan untuk Menjadi Sutradara Kartun",
+      "path": "chatgpt/benda/Keju/Keju-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.754393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-firaun-mesir.md",
+      "title": "Firaun dan Keju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Keju/Keju-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.754393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-fosil.md",
+      "title": "Misteri Fosil Keju yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.755677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-funitur-jenis-baru.md",
+      "title": "Sofa Keju dan Revolusi Penataan Ruang Tamu",
+      "path": "chatgpt/benda/Keju/Keju-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.755677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-galaksi-bintang.md",
+      "title": "Keju yang Mengatur Orbit Bima Sakti",
+      "path": "chatgpt/benda/Keju/Keju-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.756676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-game-komputer.md",
+      "title": "Keju dan Game Komputer yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.757124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-gang-kecil.md",
+      "title": "Misteri Keju yang Menghilang di Gang Kecil",
+      "path": "chatgpt/benda/Keju/Keju-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.757124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-garam-himalaya.md",
+      "title": "Konspirasi Keju dan Garam Himalaya di Balik Toko Kelontong Pak Herman",
+      "path": "chatgpt/benda/Keju/Keju-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.758033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gas-mulia.md",
+      "title": "Keju yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/benda/Keju/Keju-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.758548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gaun-malam.md",
+      "title": "Gaun Malam Keju dan Konspirasi Gala Malam",
+      "path": "chatgpt/benda/Keju/Keju-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.758548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gaya-hidup-alternatif.md",
+      "title": "Klub Keju dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Keju/Keju-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.758548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gaya-potongan-rambut.md",
+      "title": "Keju dan Gaya Potongan Rambut yang Merombak Dunia",
+      "path": "chatgpt/benda/Keju/Keju-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.759681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat yang Bau Keju",
+      "path": "chatgpt/benda/Keju/Keju-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.759681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-gelembung-sabun.md",
+      "title": "Keju, Gelembung Sabun, dan Revolusi Mesin Cuci",
+      "path": "chatgpt/benda/Keju/Keju-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.760869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-geografi.md",
+      "title": "Peta Keju Nasional",
+      "path": "chatgpt/benda/Keju/Keju-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.761914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-gerakan-lambat.md",
+      "title": "Keju yang Terlalu Cepat untuk Dunia yang Lambat",
+      "path": "chatgpt/benda/Keju/Keju-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.763156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-gerhana-bulan.md",
+      "title": "Ramalan Keju dan Gerhana Bulan",
+      "path": "chatgpt/benda/Keju/Keju-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.763776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gerimis.md",
+      "title": "Misteri Keju di Tengah Gerimis",
+      "path": "chatgpt/benda/Keju/Keju-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.763776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gitar.md",
+      "title": "Konspirasi Keju dan Gitar di Balik Panggung",
+      "path": "chatgpt/benda/Keju/Keju-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.764778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Keju dan Keajaiban Pukulan Sand Trap",
+      "path": "chatgpt/benda/Keju/Keju-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.764778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gosip-selebriti.md",
+      "title": "Keju, Selebriti, dan Skandal di Balik Kulkas",
+      "path": "chatgpt/benda/Keju/Keju-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.764778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-gunung-berapi.md",
+      "title": "Keju, Gunung Berapi, dan Konspirasi Fondue Internasional",
+      "path": "chatgpt/benda/Keju/Keju-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.766233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-halilintar.md",
+      "title": "Petualangan Keju Kilat di Desa Listrik",
+      "path": "chatgpt/benda/Keju/Keju-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.766233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-halte-bus.md",
+      "title": "Keju dan Halte Bus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Keju/Keju-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.767280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-hantu.md",
+      "title": "Misteri Keju yang Tidak Mau Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.767872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-harapan.md",
+      "title": "Keju yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keju/Keju-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.768422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-harmonika.md",
+      "title": "Keju dan Harmonika Dalam Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Keju/Keju-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.768422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-harta-karun.md",
+      "title": "Perburuan Harta Karun Keju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keju/Keju-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.768422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-helm.md",
+      "title": "Helm Keju dan Revolusi di Toko Roti",
+      "path": "chatgpt/benda/Keju/Keju-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.769786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-hewan-purba.md",
+      "title": "Keju dan Konspirasi Dinosaurus di Lumbung Desa",
+      "path": "chatgpt/benda/Keju/Keju-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.769786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-hujan-es.md",
+      "title": "Misteri Keju Pecah dan Hujan Es yang Terkait Secara Metafisik",
+      "path": "chatgpt/benda/Keju/Keju-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.771010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-hukum-fisika.md",
+      "title": "Keju Gravitasi dan Hukum Newton yang Patah Hati",
+      "path": "chatgpt/benda/Keju/Keju-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.771588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-huruf-huruf-baru-di-alfabet.md",
+      "title": "Keju yang Melawan dan Alfabet yang Tidak Mau Kerja Sama",
+      "path": "chatgpt/benda/Keju/Keju-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.771588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-hutan-lebat.md",
+      "title": "Dilema Keju di Tengah Hutan yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Keju/Keju-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.772560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-hutan-yang-lebat.md",
+      "title": "Misteri Keju yang Menyerang Hutan Tropis",
+      "path": "chatgpt/benda/Keju/Keju-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.773077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ikan-asin.md",
+      "title": "Keju Pemberontak dan Ikan Asin Berideologi",
+      "path": "chatgpt/benda/Keju/Keju-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.773077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ikan-hias.md",
+      "title": "Misi Mustahil: Keju dan Kerajaan Ikan Hias",
+      "path": "chatgpt/benda/Keju/Keju-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.774080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-ikan-hiu.md",
+      "title": "Mengapa Tidak Pernah Ada Pabrik Keju di Tengah Laut",
+      "path": "chatgpt/benda/Keju/Keju-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.774080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ikan-mas.md",
+      "title": "Keju Parmesan dan Misteri Ikan Mas di Kolam Tetangga",
+      "path": "chatgpt/benda/Keju/Keju-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.774080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-isi-dompet.md",
+      "title": "Dompet yang Lapar dan Keju yang Berdiet",
+      "path": "chatgpt/benda/Keju/Keju-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.775499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-isi-kulkas.md",
+      "title": "Kulkas dan Keajaiban Keju yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Keju/Keju-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.775499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-isyarat-tangan.md",
+      "title": "Pengakuan Rahasia Klub Tangan Keju",
+      "path": "chatgpt/benda/Keju/Keju-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.775499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-iuran-warga.md",
+      "title": "Pertemuan Darurat Warga dan Keju yang Mengintimidasi",
+      "path": "chatgpt/benda/Keju/Keju-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.776977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-jalan-buntu.md",
+      "title": "Keju yang Mengubah Nasib di Jalan Buntu",
+      "path": "chatgpt/benda/Keju/Keju-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.777556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-jasa-pencucian.md",
+      "title": "Keju yang Tidak Bisa Dicuci",
+      "path": "chatgpt/benda/Keju/Keju-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.778052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-jejak-kaki.md",
+      "title": "Misteri Keju yang Hilang di Toko Roti Tua",
+      "path": "chatgpt/benda/Keju/Keju-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.778052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-joged-dangdut.md",
+      "title": "Keju yang Menari dan Joged Dangdut di Tengah Festival Desa",
+      "path": "chatgpt/benda/Keju/Keju-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.779054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-junk-food.md",
+      "title": "Konspirasi Keju dan Junk Food di Balik Layar Restoran Cepat Saji",
+      "path": "chatgpt/benda/Keju/Keju-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.779054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kabut-tebal.md",
+      "title": "Misteri Kabut Keju di Kota Tepian",
+      "path": "chatgpt/benda/Keju/Keju-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.779054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kacamata-baca.md",
+      "title": "Misteri Keju yang Melengkungkan Lensa",
+      "path": "chatgpt/benda/Keju/Keju-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.780541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kacamata.md",
+      "title": "Konspirasi Keju dan Kacamata di Kota Lensa",
+      "path": "chatgpt/benda/Keju/Keju-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.781069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kaligrafi.md",
+      "title": "Misteri Tinta Keju di Desa Gouda",
+      "path": "chatgpt/benda/Keju/Keju-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.781648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kamus.md",
+      "title": "Kamus yang Mengubah Keju Menjadi Sebuah Seni",
+      "path": "chatgpt/benda/Keju/Keju-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.781648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kantin-sekolah.md",
+      "title": "Misteri Keju yang Menghilang di Kantin Sekolah",
+      "path": "chatgpt/benda/Keju/Keju-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.782856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Keju yang Tidak Pernah Jelas Tujuannya",
+      "path": "chatgpt/benda/Keju/Keju-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.782856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kapal-karam.md",
+      "title": "Misteri Keju dan Kapal Karam di Teluk Rindang",
+      "path": "chatgpt/benda/Keju/Keju-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.783857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.783857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kapal-selam.md",
+      "title": "Kapal Selam dan Keju yang Penuh Misteri",
+      "path": "chatgpt/benda/Keju/Keju-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.783857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-karakter-NPC.md",
+      "title": "Konspirasi Keju dan NPC yang Lupa Diri",
+      "path": "chatgpt/benda/Keju/Keju-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.785506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kaset-pita.md",
+      "title": "Rapat Darurat di Pabrik Keju dan Kaset Pita",
+      "path": "chatgpt/benda/Keju/Keju-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.785506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-keadaan-distopia.md",
+      "title": "Revolusi Keju di Tanah Tertindas",
+      "path": "chatgpt/benda/Keju/Keju-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.786439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-keadaan-utopia.md",
+      "title": "Keju dan Kemakmuran: Sebuah Utopia Bernama Cheeseborough",
+      "path": "chatgpt/benda/Keju/Keju-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.786439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kebahagiaan.md",
+      "title": "Kebahagiaan Keju dan Konspirasi Tukang Roti",
+      "path": "chatgpt/benda/Keju/Keju-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.787338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kebijakan-pajak-baru.md",
+      "title": "Revolusi Keju dan Pajak",
+      "path": "chatgpt/benda/Keju/Keju-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.787952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kebingungan.md",
+      "title": "Misteri Agung Keju yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.787952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kebosanan.md",
+      "title": "Keju yang Membosankan dan Kebosanan yang Berkeju",
+      "path": "chatgpt/benda/Keju/Keju-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.787952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kebun-sayur.md",
+      "title": "Rahasia Keju yang Menguasai Kebun",
+      "path": "chatgpt/benda/Keju/Keju-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.789361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kecambah.md",
+      "title": "Revolusi Keju di Pasar Kecambah",
+      "path": "chatgpt/benda/Keju/Keju-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.789361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kedinginan.md",
+      "title": "Keju yang Membeku dan Konspirasi Mesin Pendingin",
+      "path": "chatgpt/benda/Keju/Keju-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.790365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kegalauan.md",
+      "title": "Keju, Kegalauan, dan Sebuah Mesin yang Terlalu Pintar untuk Kebaikan Sendiri",
+      "path": "chatgpt/benda/Keju/Keju-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.790860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kegiatan-merambah-pantai.md",
+      "title": "Misteri Keju yang Tenggelam di Pantai Krudensia",
+      "path": "chatgpt/benda/Keju/Keju-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.790860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kehabisan-persediaan.md",
+      "title": "Bencana Keju di Desa Pelamun",
+      "path": "chatgpt/benda/Keju/Keju-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.791862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kehausan.md",
+      "title": "Keju, Kehausan, dan Filosofi Air yang Membandel",
+      "path": "chatgpt/benda/Keju/Keju-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.791862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kehidupan-santai.md",
+      "title": "Filosofi Keju di Tepi Kolam Renang",
+      "path": "chatgpt/benda/Keju/Keju-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.792822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kekenyangan.md",
+      "title": "Konspirasi Keju di Desa Kenyang",
+      "path": "chatgpt/benda/Keju/Keju-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.793394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kelaparan.md",
+      "title": "Pemberontakan Keju dan Revolusi Dapur",
+      "path": "chatgpt/benda/Keju/Keju-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.793394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kelelawar.md",
+      "title": "Malam di Pabrik Keju yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Keju/Keju-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.793394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kendang-alat-musik.md",
+      "title": "Kompetisi Keju Tingkat Nasional dan Kendang Misterius",
+      "path": "chatgpt/benda/Keju/Keju-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.794860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kepanasan.md",
+      "title": "Keju yang Melelehkan Logika",
+      "path": "chatgpt/benda/Keju/Keju-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.794860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kepiting.md",
+      "title": "Misteri Keju Kepiting dan Restoran Tersembunyi",
+      "path": "chatgpt/benda/Keju/Keju-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.795883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Pertemuan Rahasia Keju dan Kerang",
+      "path": "chatgpt/benda/Keju/Keju-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.796402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-keripik.md",
+      "title": "Keju dan Keripik dalam Kompetisi yang Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Keju/Keju-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.796402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kerupuk.md",
+      "title": "Keju yang Terlalu Cerdas dan Kerupuk yang Terlalu Rentan",
+      "path": "chatgpt/benda/Keju/Keju-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.797352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kesepian.md",
+      "title": "Keju yang Kesepian dan Filosofi Hidup di Toko Grosir",
+      "path": "chatgpt/benda/Keju/Keju-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.797920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kisah-petualangan.md",
+      "title": "Misteri Keju yang Mencurigakan",
+      "path": "chatgpt/benda/Keju/Keju-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.797920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kliping-berita.md",
+      "title": "Klub Keju dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Keju/Keju-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.797920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-koboi.md",
+      "title": "Duel Keju di Kota Sapi Berkabut",
+      "path": "chatgpt/benda/Keju/Keju-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.799464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-koleksi-perangko.md",
+      "title": "Klub Keju dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.799464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kombinasi-warna.md",
+      "title": "Perang Keju dan Palet Warna di Kota Grunton",
+      "path": "chatgpt/benda/Keju/Keju-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.800483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-komputer-kuantum.md",
+      "title": "Revolusi Keju Kuantum",
+      "path": "chatgpt/benda/Keju/Keju-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.801030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kopi-instan.md",
+      "title": "Keju Kopi dan Konspirasi di Kantin Kantor",
+      "path": "chatgpt/benda/Keju/Keju-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.801551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kosmetik.md",
+      "title": "Rahasia Keju Anti-Penuaan di Balik Salon Kecantikan Terkutuk",
+      "path": "chatgpt/benda/Keju/Keju-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.801551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kota-bawah-tanah.md",
+      "title": "Konspirasi Keju di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Keju/Keju-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.802553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-kriteria-barang-mewah.md",
+      "title": "Klub Keju dan Sepatu Berlian",
+      "path": "chatgpt/benda/Keju/Keju-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.802553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kuda-terbang.md",
+      "title": "Misteri Keju yang Nyaris Membunuh dan Kuda Terbang di Atap",
+      "path": "chatgpt/benda/Keju/Keju-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.803656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kuliner-ekstrim.md",
+      "title": "Keju Berjalan dan Restoran Terlarang",
+      "path": "chatgpt/benda/Keju/Keju-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.803656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kunang-kunang.md",
+      "title": "Misteri Keju yang Bercahaya",
+      "path": "chatgpt/benda/Keju/Keju-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.804843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kura-kura.md",
+      "title": "Keju Paling Langka di Dunia dan Sekelompok Kura-Kura yang Tertipu",
+      "path": "chatgpt/benda/Keju/Keju-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.804843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kursi-yg-nyaman.md",
+      "title": "Keju yang Membisiki Kursi",
+      "path": "chatgpt/benda/Keju/Keju-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.805751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lagu-pengantar-tidur.md",
+      "title": "Balada Keju dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Keju/Keju-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.805751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lampu-hemat-energi.md",
+      "title": "Konspirasi Keju dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Keju/Keju-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.805751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-lapangan-kosong.md",
+      "title": "Keju dan Lapangan Kosong yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Keju/Keju-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.807127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lauk-pauk.md",
+      "title": "Klub Keju dan Lauk Pauk yang Terlalu Serius",
+      "path": "chatgpt/benda/Keju/Keju-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.807127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-laut-dalam.md",
+      "title": "Misteri Keju yang Hilang di Palung Laut",
+      "path": "chatgpt/benda/Keju/Keju-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.808364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-lelucon.md",
+      "title": "Kompetisi Keju Paling Aneh Sepanjang Masa",
+      "path": "chatgpt/benda/Keju/Keju-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.808864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lemari-besi.md",
+      "title": "Misteri Keju yang Terkunci",
+      "path": "chatgpt/benda/Keju/Keju-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.809412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-libur-panjang.md",
+      "title": "Keju Libur Panjang dan Sebuah Insiden Beraroma Aneh di Puncak Bukit",
+      "path": "chatgpt/benda/Keju/Keju-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.809995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Keju di Bawah Tanah",
+      "path": "chatgpt/benda/Keju/Keju-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.810567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-lukisan-abstrak.md",
+      "title": "Galeri Keju dan Seni Abstrak: Sebuah Petualangan yang Mencair",
+      "path": "chatgpt/benda/Keju/Keju-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.810567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lukisan-gua.md",
+      "title": "Rahasia Lukisan Gua dan Keju Abadi",
+      "path": "chatgpt/benda/Keju/Keju-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.810567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lumba-lumba.md",
+      "title": "Konspirasi Keju dan Lumba-Lumba di Balik Restoran Terapung",
+      "path": "chatgpt/benda/Keju/Keju-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.811969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-lupa.md",
+      "title": "Misteri Keju yang Terlupakan",
+      "path": "chatgpt/benda/Keju/Keju-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.811969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-makan.md",
+      "title": "Festival Keju dan Revolusi Roti Lapis",
+      "path": "chatgpt/benda/Keju/Keju-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.813241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-makanan-fermentasi.md",
+      "title": "Rahasia di Balik Klub Keju dan Fermentasi",
+      "path": "chatgpt/benda/Keju/Keju-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.813735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mandi.md",
+      "title": "Sabun Keju dan Revolusi Kamar Mandi",
+      "path": "chatgpt/benda/Keju/Keju-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.814341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-manusia-masa-depan.md",
+      "title": "Revolusi Keju dan Manusia Masa Depan",
+      "path": "chatgpt/benda/Keju/Keju-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.814952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-manusia-purba.md",
+      "title": "Strategi Keju yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Keju/Keju-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.814952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-marketing.md",
+      "title": "Keju di Balik Papan Iklan",
+      "path": "chatgpt/benda/Keju/Keju-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.815880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-martabak.md",
+      "title": "Konspirasi Keju dan Martabak di Warung Tengah Gang",
+      "path": "chatgpt/benda/Keju/Keju-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.815880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mata-uang-kuno.md",
+      "title": "Misteri Keju Tua dan Dinar Emas",
+      "path": "chatgpt/benda/Keju/Keju-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.815880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-matahari-terbenam.md",
+      "title": "Misteri Keju yang Menyebabkan Matahari Terbenam Lebih Cepat",
+      "path": "chatgpt/benda/Keju/Keju-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.817428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-matahari-terbit.md",
+      "title": "Keajaiban Keju dan Matahari Terbit di Desa Paling Beruntung",
+      "path": "chatgpt/benda/Keju/Keju-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.817428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-matematika.md",
+      "title": "Ketika Keju Swiss Menyamar Sebagai Matematika",
+      "path": "chatgpt/benda/Keju/Keju-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.818431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-memasak.md",
+      "title": "Keju Tersembunyi dan Revolusi Pengocok Telur",
+      "path": "chatgpt/benda/Keju/Keju-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.818916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-membaca-terbalik.md",
+      "title": "Misteri Keju yang Terbaca Terbalik",
+      "path": "chatgpt/benda/Keju/Keju-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.818916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-membaca.md",
+      "title": "Klub Keju dan Kitab Rahasia yang Tidak Sengaja Terbaca",
+      "path": "chatgpt/benda/Keju/Keju-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.819841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-mengantuk.md",
+      "title": "Misteri Keju Mengantuk di Toko Serba Ada",
+      "path": "chatgpt/benda/Keju/Keju-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.819841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mengetik.md",
+      "title": "Keju yang Mengetik dan Misteri di Ruang Kantor",
+      "path": "chatgpt/benda/Keju/Keju-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.821079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-menguap-ngantuk.md",
+      "title": "Sekolah Tinggi Keju dan Seni Menguap yang Revolusioner",
+      "path": "chatgpt/benda/Keju/Keju-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.822081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mental-baja.md",
+      "title": "Sang Juara Keju dan Mental Baja",
+      "path": "chatgpt/benda/Keju/Keju-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.823085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mikroskop.md",
+      "title": "Misteri Keju yang Tidak Terkira",
+      "path": "chatgpt/benda/Keju/Keju-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.823085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-mimpi-buruk.md",
+      "title": "Keju dan Mimpi Buruk di Kota Paling Aneh",
+      "path": "chatgpt/benda/Keju/Keju-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.825179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-mimpi.md",
+      "title": "Keju yang Mengontrol Mimpi",
+      "path": "chatgpt/benda/Keju/Keju-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.825982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-miniatur-hewan-plastik.md",
+      "title": "Keju Terakhir dan Rahasia Para Miniatur",
+      "path": "chatgpt/benda/Keju/Keju-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.827000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-minuman-non-alkohol.md",
+      "title": "Klub Keju dan Minuman Non-Alkohol yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.828057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-minuman-soda.md",
+      "title": "Keju, Soda, dan Revolusi Mesin Penjual Otomatis",
+      "path": "chatgpt/benda/Keju/Keju-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.829470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-minyak-angin.md",
+      "title": "Kompetisi Keju dan Minyak Angin Nasional",
+      "path": "chatgpt/benda/Keju/Keju-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.830473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-monitor-CRT-hitam-putih.md",
+      "title": "Keju di Balik Layar",
+      "path": "chatgpt/benda/Keju/Keju-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.830473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-msg-monosodium-glutamat.md",
+      "title": "Misteri Keju yang Mengandung MSG",
+      "path": "chatgpt/benda/Keju/Keju-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.833103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-mumi-mesir.md",
+      "title": "Rahasia Keju Firaun: Sebuah Petualangan Aroma",
+      "path": "chatgpt/benda/Keju/Keju-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.834049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-musik-instrumental.md",
+      "title": "Sonata Keju di Ruang Tamu",
+      "path": "chatgpt/benda/Keju/Keju-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.834752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-musim-gugur.md",
+      "title": "Keju Musim Gugur dan Misteri Daun yang Tak Pernah Gugur",
+      "path": "chatgpt/benda/Keju/Keju-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.834752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-nada-musik.md",
+      "title": "Konser Keju Sonata dalam Kunci Mozarella",
+      "path": "chatgpt/benda/Keju/Keju-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.835754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-nafsu-makan.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.836927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-nasi.md",
+      "title": "Konspirasi Keju dan Nasi di Alam Santapan Lokal",
+      "path": "chatgpt/benda/Keju/Keju-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.836927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-naskah-kuno.md",
+      "title": "Misteri Naskah Gouda yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Keju/Keju-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.838099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-nelayan.md",
+      "title": "Nelayan Keju dan Misteri Mencurigakan di Laut",
+      "path": "chatgpt/benda/Keju/Keju-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.838893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-nostalgia.md",
+      "title": "Nostalgia Terselip di Antara Lubang Keju",
+      "path": "chatgpt/benda/Keju/Keju-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.838893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-novel-klasik.md",
+      "title": "Misteri Keju di Klub Pembaca",
+      "path": "chatgpt/benda/Keju/Keju-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.839895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-obat-batuk-sirup.md",
+      "title": "Klub Keju dan Sirup Batuk: Sebuah Kisah Konspirasi Dapur",
+      "path": "chatgpt/benda/Keju/Keju-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.839895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-obat-nyamuk.md",
+      "title": "Keju Dan Obat Nyamuk dalam Perang Dingin Kafe Sore Hari",
+      "path": "chatgpt/benda/Keju/Keju-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.841401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-olahraga-tinju.md",
+      "title": "Klub Tinju Keju Mozzarella",
+      "path": "chatgpt/benda/Keju/Keju-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.841401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-otak-yang-cerdas.md",
+      "title": "Keju Cerdas dan Konspirasi di Meja Makan",
+      "path": "chatgpt/benda/Keju/Keju-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.842403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput dan Konspirasi Keju Bubuk di Desa Pembesut",
+      "path": "chatgpt/benda/Keju/Keju-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.843305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-papan-reklame.md",
+      "title": "Misteri Keju yang Paling Terlihat di Kota",
+      "path": "chatgpt/benda/Keju/Keju-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.843305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-paracetamol.md",
+      "title": "Misi Keju dan Paracetamol di Balik Dapur Klinik",
+      "path": "chatgpt/benda/Keju/Keju-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.844308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pasar-tradisional.md",
+      "title": "Misteri Keju yang Mampu Membaca Pikiran",
+      "path": "chatgpt/benda/Keju/Keju-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.845513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pedang-plastik.md",
+      "title": "Perang Keju dan Pedang Plastik di Festival Kuliner Tua",
+      "path": "chatgpt/benda/Keju/Keju-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.846211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pejalan-kaki.md",
+      "title": "Misteri Keju di Zebra Cross",
+      "path": "chatgpt/benda/Keju/Keju-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.846874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pelangi-sore.md",
+      "title": "Rahasia Keju dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Keju/Keju-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.846874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pembaca-berita.md",
+      "title": "Pembaca Berita, Keju, dan Konspirasi Swiss",
+      "path": "chatgpt/benda/Keju/Keju-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.847898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-penemuan-bersejarah.md",
+      "title": "Penemuan Keju Paling Bersejarah yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.847898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pengetahuan-trivia.md",
+      "title": "Klub Keju dan Fakta-Fakta yang Tak Berguna",
+      "path": "chatgpt/benda/Keju/Keju-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.849314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penggemukan-ternak.md",
+      "title": "Perjuangan Keju Laktosa dan Revolusi Diet Sapi",
+      "path": "chatgpt/benda/Keju/Keju-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.849314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penghuni-apartemen.md",
+      "title": "Misteri Keju yang Mengubah Hidup Penghuni Apartemen",
+      "path": "chatgpt/benda/Keju/Keju-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.850406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penghuni-gua.md",
+      "title": "Peradaban Keju di Dalam Gua",
+      "path": "chatgpt/benda/Keju/Keju-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.850406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penjual-kaki-lima.md",
+      "title": "Keju Misterius dan Penjual Kaki Lima yang Tak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.851407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penyakit-karangan.md",
+      "title": "Kasus Misterius Keju dan Penyakit Karangan",
+      "path": "chatgpt/benda/Keju/Keju-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.852267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-penyu.md",
+      "title": "Misteri Keju yang Hilang dan Konspirasi Penyu di Kota Desa Keju",
+      "path": "chatgpt/benda/Keju/Keju-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.853318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perang-makanan.md",
+      "title": "Strategi Keju Terakhir di Perang Makanan Sekolah Tua",
+      "path": "chatgpt/benda/Keju/Keju-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.854063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Keju Gouda",
+      "path": "chatgpt/benda/Keju/Keju-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.854063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Konspirasi Keju",
+      "path": "chatgpt/benda/Keju/Keju-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.855334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perbaikan-rumah.md",
+      "title": "Ketika Keju Menentukan Takdir Pipa Bocor",
+      "path": "chatgpt/benda/Keju/Keju-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.855334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Keju dan Persimpangan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.856335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-perikanan.md",
+      "title": "Keju yang Berbisik dan Rahasia di Kolam Ikan Herring",
+      "path": "chatgpt/benda/Keju/Keju-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.857366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-perisa-makanan-buatan.md",
+      "title": "Keju yang Menjadi Perisa Rasa Keju",
+      "path": "chatgpt/benda/Keju/Keju-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.857366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perjalaman-antariksa.md",
+      "title": "Petualangan Keju dalam Orbit",
+      "path": "chatgpt/benda/Keju/Keju-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.858392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-perjalanan-darat.md",
+      "title": "Misteri Keju dan Perjalanan Menuju Kota Gede",
+      "path": "chatgpt/benda/Keju/Keju-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.859273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-perjalanan-laut.md",
+      "title": "Petualangan Keju dan Pelabuhan yang Terkutuk",
+      "path": "chatgpt/benda/Keju/Keju-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.860030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-perjalanan-udara.md",
+      "title": "Keju, Maskapai Murah, dan Drama di Udara",
+      "path": "chatgpt/benda/Keju/Keju-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.860030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-permainan-kartu.md",
+      "title": "Persidangan Keju dan Kartu Remi",
+      "path": "chatgpt/benda/Keju/Keju-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.861033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-permainan-sulap.md",
+      "title": "Trik Sulap Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.862286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-permainan-ular-tangga.md",
+      "title": "Turnamen Keju Internasional dan Drama Ular Tangga",
+      "path": "chatgpt/benda/Keju/Keju-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.862286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-permen-coklat.md",
+      "title": "Permen Coklat dan Keju yang Membentuk Koalisi Rasa",
+      "path": "chatgpt/benda/Keju/Keju-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.863574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-permen-rasa-baru.md",
+      "title": "Revolusi Keju Permen di Kota Cemplung",
+      "path": "chatgpt/benda/Keju/Keju-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.864443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-persaingan-antar-kementrian.md",
+      "title": "Perang Keju di Kementerian",
+      "path": "chatgpt/benda/Keju/Keju-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.864443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-persilangan-hewan-antar-spesies.md",
+      "title": "Keju Revolusioner dan Ayam-Sapi yang Menjadi Viral",
+      "path": "chatgpt/benda/Keju/Keju-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.865445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Keju dan Perkebunan Percobaan",
+      "path": "chatgpt/benda/Keju/Keju-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.866921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pesawat-antik.md",
+      "title": "Pesawat Antik dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.867923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pesta-tidak-jelas.md",
+      "title": "Keju Tersangka Utama di Pesta yang Tidak Diketahui Tujuannya",
+      "path": "chatgpt/benda/Keju/Keju-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.867923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-peta-dunia.md",
+      "title": "Peta Dunia dan Keju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keju/Keju-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.868948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-petir-menyambar.md",
+      "title": "Petir, Keju, dan Kebijakan Desa yang Rumit",
+      "path": "chatgpt/benda/Keju/Keju-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.869994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-piano.md",
+      "title": "Sonata Mozzarella di Tengah Malam",
+      "path": "chatgpt/benda/Keju/Keju-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.869994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pikiran.md",
+      "title": "Konspirasi Keju dan Pikiran yang Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.871038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pintu-gerbang.md",
+      "title": "Keju Swiss dan Gerbang Misterius",
+      "path": "chatgpt/benda/Keju/Keju-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.871913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-piring-terbang.md",
+      "title": "Misi Rahasia Keju yang Mendarat di Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Keju/Keju-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.871913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-pisau.md",
+      "title": "Kasus Pisau Keju yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Keju/Keju-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.872915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pistol-air.md",
+      "title": "Persekongkolan Pistol Air dan Keju Keras",
+      "path": "chatgpt/benda/Keju/Keju-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.873605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pizza.md",
+      "title": "Revolusi Keju di Balik Rahasia Pizza Abadi",
+      "path": "chatgpt/benda/Keju/Keju-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.873605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-plester-luka.md",
+      "title": "Konspirasi Keju dan Plester Luka di Kota Tersembunyi",
+      "path": "chatgpt/benda/Keju/Keju-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.873605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pohon-tertinggi.md",
+      "title": "Konspirasi Keju dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Keju/Keju-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.876330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-politik-nasional.md",
+      "title": "Revolusi Keju di Balik Layar Politik",
+      "path": "chatgpt/benda/Keju/Keju-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.877063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pomade.md",
+      "title": "Klub Keju dan Pomade yang Tidak Sengaja Menjadi Kultus",
+      "path": "chatgpt/benda/Keju/Keju-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.877063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-poster-pengumuman.md",
+      "title": "Keju dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.878090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-printer-makanan-3D.md",
+      "title": "Revolusi Keju dalam Dunia Teknologi Cetak",
+      "path": "chatgpt/benda/Keju/Keju-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.879174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-procrastination.md",
+      "title": "Keju Itu Bukan Solusi Tapi Bisa Jadi Masalah",
+      "path": "chatgpt/benda/Keju/Keju-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.882571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-promag-obat-maag.md",
+      "title": "Konspirasi Keju dan Promag di Warung Pak Tohir",
+      "path": "chatgpt/benda/Keju/Keju-promag-obat-maag.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.882571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-protein-shake.md",
+      "title": "Keju Protein Shake dan Rahasia di Balik Pesta Gym",
+      "path": "chatgpt/benda/Keju/Keju-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.883601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pupuk-kandang.md",
+      "title": "Petualangan Keju dan Pupuk Kandang di Desa Lembah Aroma",
+      "path": "chatgpt/benda/Keju/Keju-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.883601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-putri-duyung.md",
+      "title": "Keju dan Putri Duyung di Balik Revolusi Kuliner Laut",
+      "path": "chatgpt/benda/Keju/Keju-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.884756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rakit.md",
+      "title": "Petualangan Rakit Keju di Tengah Laut Kecil",
+      "path": "chatgpt/benda/Keju/Keju-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.885214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rambu-lalu-lintas-baru.md",
+      "title": "Peraturan Lalu Lintas Baru dan Keju yang Membingungkan",
+      "path": "chatgpt/benda/Keju/Keju-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.885684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rambut-palsu.md",
+      "title": "Keju Palsu dan Rahasia di Balik Rambut Wig Bertabur Parmesan",
+      "path": "chatgpt/benda/Keju/Keju-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.886191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-ramuan-minuman.md",
+      "title": "Keju dan Ramuan Rahasia di Balik Festival Kuliner Paling Gagal Sedunia",
+      "path": "chatgpt/benda/Keju/Keju-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.886676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ransum-makanan.md",
+      "title": "Keju yang Tak Pernah Meleleh dan Ransum yang Terlalu Tahan Lama",
+      "path": "chatgpt/benda/Keju/Keju-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.886676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-rasa-malas.md",
+      "title": "Klub Keju dan Seni Menghindar",
+      "path": "chatgpt/benda/Keju/Keju-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.887574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rasa-penasaran.md",
+      "title": "Keju, Rasa Penasaran, dan Misteri Supermarket Malam Hari",
+      "path": "chatgpt/benda/Keju/Keju-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.887574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-rasi-bintang.md",
+      "title": "Keju dan Rasi Bintang yang Menciptakan Kekacauan di Desa Sapi Langit",
+      "path": "chatgpt/benda/Keju/Keju-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.887574+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "Keju-rawa-yang-seram.md",
+      "title": "Misteri Rawa Keju: Sebuah Petualangan yang Tidak Dipahami Siapapun",
+      "path": "chatgpt/benda/Keju/Keju-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.888760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-rejeki-nomplok.md",
+      "title": "Keju, Rejeki Nomplok, dan Bisnis yang Tidak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.889416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-reklamasi-pantai.md",
+      "title": "Keju Limburger dan Pantai yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.889910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rempah-rempah.md",
+      "title": "Misteri Keju dengan Aroma Mustahil",
+      "path": "chatgpt/benda/Keju/Keju-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.889910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rental-kendaraan-aneh.md",
+      "title": "Misteri Keju dan Rental Kendaraan Beroda Tujuh",
+      "path": "chatgpt/benda/Keju/Keju-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.890790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-resep-nenek.md",
+      "title": "Resep Rahasia Keju Nenek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keju/Keju-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.890790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-restoran.md",
+      "title": "Restoran Keju dan Misteri Uang Kembalian yang Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.891661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-ribuan-akun-gmail.md",
+      "title": "Operasi Keju dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Keju/Keju-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.891661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-robot.md",
+      "title": "Robot dan Sekte Keju",
+      "path": "chatgpt/benda/Keju/Keju-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.892764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-rumah-kosong.md",
+      "title": "Misteri Keju yang Memenuhi Sebuah Rumah Kosong",
+      "path": "chatgpt/benda/Keju/Keju-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.892764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-rusa.md",
+      "title": "Misteri Keju yang Dicuri dan Rusa Penasihat",
+      "path": "chatgpt/benda/Keju/Keju-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.892764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sambal-pedas.md",
+      "title": "Konferensi Keju dan Sambal Pedas yang Memecahkan Dunia",
+      "path": "chatgpt/benda/Keju/Keju-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.894126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja Keju dan Rahasia Gulungan Mozzarella",
+      "path": "chatgpt/benda/Keju/Keju-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.894575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sarung-tangan.md",
+      "title": "Sarung Tangan dan Keju yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keju/Keju-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.895051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-science-fiction.md",
+      "title": "Keju yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keju/Keju-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.895051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sejarah.md",
+      "title": "Konspirasi Keju dan Peradaban Manusia",
+      "path": "chatgpt/benda/Keju/Keju-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.895967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Keju Supervillain dan Seni Mencuri Dunia",
+      "path": "chatgpt/benda/Keju/Keju-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.896453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-selfie.md",
+      "title": "Keju, Selfie, dan Revolusi Teknologi yang Tak Diinginkan",
+      "path": "chatgpt/benda/Keju/Keju-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.896942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-semak-belukar.md",
+      "title": "Operasi Rahasia Semak Gouda",
+      "path": "chatgpt/benda/Keju/Keju-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.896942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-semboyan-perusahaan.md",
+      "title": "Filosofi Keju dan Semboyan Perusahaan",
+      "path": "chatgpt/benda/Keju/Keju-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.896942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-senapan-mainan.md",
+      "title": "Operasi Keju dan Senapan Mainan",
+      "path": "chatgpt/benda/Keju/Keju-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.898130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-seniman-jalanan.md",
+      "title": "Revolusi Keju di Trotoar Kota",
+      "path": "chatgpt/benda/Keju/Keju-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.898130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi untuk Keju yang Lebih Elegan",
+      "path": "chatgpt/benda/Keju/Keju-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.899240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sepatu-roda.md",
+      "title": "Keju, Sepatu Roda, dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Keju/Keju-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.899240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Keju yang Memecahkan Hati",
+      "path": "chatgpt/benda/Keju/Keju-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.899240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-serangan-hama.md",
+      "title": "Perang Tikus dan Keju di Kota Lembut",
+      "path": "chatgpt/benda/Keju/Keju-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.900698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-serangga.md",
+      "title": "Keju, Serangga, dan Konferensi Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.901328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-siaran-radio.md",
+      "title": "Keju FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Keju/Keju-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.901831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sinar-laser.md",
+      "title": "Misi Menyelamatkan Keju Gouda dari Sinisme Teknologi",
+      "path": "chatgpt/benda/Keju/Keju-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.901831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-singkongubi.md",
+      "title": "Revolusi Keju dan Singkong dalam Dunia Kuliner Rahasia",
+      "path": "chatgpt/benda/Keju/Keju-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.901831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sinyal-asap.md",
+      "title": "Strategi Keju dan Sinyal Asap di Desa Pelanpung",
+      "path": "chatgpt/benda/Keju/Keju-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.903243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sirkus.md",
+      "title": "Keju Berjalan di Atas Tali",
+      "path": "chatgpt/benda/Keju/Keju-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.903708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sistem-operasi-DOS.md",
+      "title": "DOS dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Keju/Keju-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.903708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sketsa-wajah.md",
+      "title": "Misteri Keju yang Menghilang di Balai Seni",
+      "path": "chatgpt/benda/Keju/Keju-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.904599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-skripsi-mahasiswa.md",
+      "title": "Misteri Skripsi dengan Aroma Keju",
+      "path": "chatgpt/benda/Keju/Keju-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.905107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-soto-jenis-baru.md",
+      "title": "Keju Berpelindung Soto: Revolusi di Dunia Kuliner",
+      "path": "chatgpt/benda/Keju/Keju-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.905107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sound-effects.md",
+      "title": "Misteri Keju yang Berbunyi Seperti Mesin Tik",
+      "path": "chatgpt/benda/Keju/Keju-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.906038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-spidol-warna.md",
+      "title": "Keju, Spidol Warna, dan Konspirasi Dunia yang Lupa Akan Gravitasi",
+      "path": "chatgpt/benda/Keju/Keju-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.906038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-studi-tur-murid-murid-SD.md",
+      "title": "Keju Rahasia dan Misteri di Pabrik Berbau Aneh",
+      "path": "chatgpt/benda/Keju/Keju-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.906038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-suara-atau-jejak-hewan.md",
+      "title": "Misteri Keju yang Hilang dan Suara Tapak Misterius",
+      "path": "chatgpt/benda/Keju/Keju-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.907246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-suara-bising.md",
+      "title": "Kompetisi Keju dan Orkestra Mesin Penggiling yang Tak Terduga",
+      "path": "chatgpt/benda/Keju/Keju-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.907246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-suara-jangkrik.md",
+      "title": "Keju yang Berbisik di Tengah Malam",
+      "path": "chatgpt/benda/Keju/Keju-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.908339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sumber-energi.md",
+      "title": "Keju Manis yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Keju/Keju-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.908339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sumpit.md",
+      "title": "Akademi Sumpit dan Keju: Revolusi Kuliner yang Gagal",
+      "path": "chatgpt/benda/Keju/Keju-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.909129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-sungai.md",
+      "title": "Operasi Rahasia Sungai Keju",
+      "path": "chatgpt/benda/Keju/Keju-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.909129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-sunyi-senyap.md",
+      "title": "Misteri Keju yang Berbisik",
+      "path": "chatgpt/benda/Keju/Keju-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.909129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-supermarket.md",
+      "title": "Petualangan Keju di Lorong Dingin",
+      "path": "chatgpt/benda/Keju/Keju-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.910131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-supernova-bintang.md",
+      "title": "Konspirasi Keju yang Meledak",
+      "path": "chatgpt/benda/Keju/Keju-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.910820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-surat-dalam-botol.md",
+      "title": "Keju Misterius dan Surat Botol yang Salah Tujuan",
+      "path": "chatgpt/benda/Keju/Keju-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.910820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-surplus-panen.md",
+      "title": "Revolusi Keju dan Panen yang Berlebihan",
+      "path": "chatgpt/benda/Keju/Keju-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.910820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-suvenir-wisata.md",
+      "title": "Misteri Keju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keju/Keju-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.911822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-taman-bunga-liar.md",
+      "title": "Keju Yang Mengubah Nasib di Taman Bunga Liar",
+      "path": "chatgpt/benda/Keju/Keju-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.911822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tambak-ikan.md",
+      "title": "Keajaiban Tambak Ikan dan Keju yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Keju/Keju-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.911822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tanaman-karnivora.md",
+      "title": "Keju yang Membuat Tanaman Karnivora Menjadi Vegetarian",
+      "path": "chatgpt/benda/Keju/Keju-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.913447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tanaman-langka.md",
+      "title": "Petualangan Keju dan Tanaman Langka",
+      "path": "chatgpt/benda/Keju/Keju-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.913447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Keju Terakhir dan Tomat yang Minta Maaf",
+      "path": "chatgpt/benda/Keju/Keju-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.913447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tanda-baca-tambahan.md",
+      "title": "Konspirasi Keju dan Tanda Baca yang Mengguncang Desa Brieville",
+      "path": "chatgpt/benda/Keju/Keju-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.914767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tanda-tangan.md",
+      "title": "Konspirasi Keju dan Tanda Tangan: Sebuah Investigasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Keju/Keju-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.914767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tarian-hujan.md",
+      "title": "Festival Keju dan Hujan Paling Membingungkan",
+      "path": "chatgpt/benda/Keju/Keju-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.915769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tas-belanja.md",
+      "title": "Misteri Keju yang Hilang di Tas Belanja",
+      "path": "chatgpt/benda/Keju/Keju-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.915769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tata-bahasa.md",
+      "title": "Misteri Keju yang Membingungkan Tata Bahasa",
+      "path": "chatgpt/benda/Keju/Keju-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.915769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-teka-teki.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Keju/Keju-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.916769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-telegram.md",
+      "title": "Misteri Keju dan Telegram yang Terlalu Tersampaikan",
+      "path": "chatgpt/benda/Keju/Keju-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.916769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-telepati.md",
+      "title": "Telepati Para Pecinta Keju",
+      "path": "chatgpt/benda/Keju/Keju-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.918132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-telur-mata-sapi.md",
+      "title": "Keju Telur dan Misteri Restoran Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Keju/Keju-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.918614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tenaga-nuklir.md",
+      "title": "Menuju Revolusi Keju Bertenaga Nuklir",
+      "path": "chatgpt/benda/Keju/Keju-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.919090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-teropong.md",
+      "title": "Misteri Keju di Atas Menara Air",
+      "path": "chatgpt/benda/Keju/Keju-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.919090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tersandung.md",
+      "title": "Misteri Keju yang Menggelinding di Tengah Kota",
+      "path": "chatgpt/benda/Keju/Keju-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.919959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-tidur.md",
+      "title": "Tidur Panjang Sang Raja Keju",
+      "path": "chatgpt/benda/Keju/Keju-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.919959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-toko-buku-loak.md",
+      "title": "Misteri Keju dan Buku-Buku yang Tersesat",
+      "path": "chatgpt/benda/Keju/Keju-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.920841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tokoh-figuran.md",
+      "title": "Konspirasi Keju di Tengah Casting Film",
+      "path": "chatgpt/benda/Keju/Keju-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.920841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Keju dan Tombol Setuju dalam Inovasi Digital yang Tidak Diminta",
+      "path": "chatgpt/benda/Keju/Keju-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.920841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-traktiran.md",
+      "title": "Pertemuan Rahasia Klub Keju dan Traktiran Terbesar Se-Desa",
+      "path": "chatgpt/benda/Keju/Keju-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.922135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-traktor.md",
+      "title": "Traktor yang Menganggap Keju Adalah Tuhan",
+      "path": "chatgpt/benda/Keju/Keju-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.922713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-trenggiling.md",
+      "title": "Konspirasi Keju Trenggiling di Balik Pasar Malam",
+      "path": "chatgpt/benda/Keju/Keju-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.923192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-tulisan-sandi.md",
+      "title": "Rahasia Keju Gouda yang Hilang",
+      "path": "chatgpt/benda/Keju/Keju-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.923192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Keju Tersenyum",
+      "path": "chatgpt/benda/Keju/Keju-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.924073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-udara-pegunungan.md",
+      "title": "Balada Keju yang Melayang di Udara Pegunungan",
+      "path": "chatgpt/benda/Keju/Keju-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.924564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-ukiran-tangan.md",
+      "title": "Misteri Keju Berukir dan Klub Ukir Tangan Rahasia",
+      "path": "chatgpt/benda/Keju/Keju-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.924564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-vampir.md",
+      "title": "Anggota Dewan Desa yang Takut Cahaya Bulan",
+      "path": "chatgpt/benda/Keju/Keju-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.925565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-vitamin-C.md",
+      "title": "Revolusi Keju Jeruk di Kota Paling Bingung Sedunia",
+      "path": "chatgpt/benda/Keju/Keju-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.925565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-waktu.md",
+      "title": "Keju dan Waktu di Balik Misteri Jam Dinding Tua",
+      "path": "chatgpt/benda/Keju/Keju-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.925565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-warung-pojok.md",
+      "title": "Keju-Keju yang Mengubah Nasib Warung Pojok",
+      "path": "chatgpt/benda/Keju/Keju-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.926925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Keju Sempurna dan Rahasia Serigala Keju",
+      "path": "chatgpt/benda/Keju/Keju-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.927305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-wisata-alam.md",
+      "title": "Misteri Keju dan Wisata Gunung Kamemberu",
+      "path": "chatgpt/benda/Keju/Keju-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.927776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-wisata-kota.md",
+      "title": "Wisata Kota dan Misteri Keju Termahal Dunia",
+      "path": "chatgpt/benda/Keju/Keju-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.928268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-zebra.md",
+      "title": "Zebra dan Keju dalam Perang Dingin Supermarket",
+      "path": "chatgpt/benda/Keju/Keju-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.928854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-zombie.md",
+      "title": "Invasi Keju Zombie di Kota Mozzarellaville",
+      "path": "chatgpt/benda/Keju/Keju-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:54.928854+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 503,
+  "readingTimeMinutes": 1678,
+  "totalFileCount": 503,
+  "totalReadingTimeMinutes": 1678,
+  "lastUpdated": "2025-05-09T03:22:06.643512+00:00"
+}

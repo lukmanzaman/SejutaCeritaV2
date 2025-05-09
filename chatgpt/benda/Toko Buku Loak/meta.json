@@ -1,0 +1,3512 @@
+{
+  "name": "Toko Buku Loak",
+  "path": "chatgpt/benda/Toko Buku Loak",
+  "files": [
+    {
+      "name": "toko-buku-loak-Ayam.md",
+      "title": "Misteri Ayam yang Terjebak di Antara Buku-Buku Murah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.199858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Balon-Udara.md",
+      "title": "Misteri Buku dan Balon yang Mengudara",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.200863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Ban-Bekas.md",
+      "title": "Perpustakaan Roda Dua",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.200863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.201868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Toko Buku Loak Pak Harjo",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.201868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Bawang-Putih.md",
+      "title": "Misteri Aroma Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.202872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Bebek.md",
+      "title": "Misteri Bebek dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.202872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Beras.md",
+      "title": "Misteri Beras Berlabel Shakespeare",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.203921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.203921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan di Toko Buku Loak Aneh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.203921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Bunga-Mawar.md",
+      "title": "Misteri Bunga Mawar di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.204926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Cendol.md",
+      "title": "Misteri Resep Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.204926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Cermin.md",
+      "title": "Bisnis Cermin dan Buku Diskon yang Mencurigakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.205930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Cokelat-Batangan.md",
+      "title": "Toko Buku Loak yang Menjual Cokelat Batangan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.205930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Daftar-belanja.md",
+      "title": "Toko Buku Loak dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.205930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Dasi-Kupu-kupu.md",
+      "title": "Misteri Besar Dasi Kupu-Kupu di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.206935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Donat.md",
+      "title": "Misteri Donat di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.207978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Drama-Radio.md",
+      "title": "Kejadian Tak Terduga di Toko Buku Loak dan Drama Radio",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.207978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Ember-air.md",
+      "title": "Toko Buku Loak dan Misteri Ember Air",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.208982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Gamelan.md",
+      "title": "Rahasia Nada Hilang di Antara Rak Buku Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.208982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Gelas.md",
+      "title": "Misteri Gelas yang Menolak Pecah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.209986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Gudang.md",
+      "title": "Petualangan Satu Kardus Buku yang Salah Alamat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.209986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Halaman-rumah.md",
+      "title": "Konspirasi Halaman Rumah dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.211185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Ikan-tuna.md",
+      "title": "Misteri Ikan Tuna di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.211185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Menuju Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.212252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Jam-Dinding.md",
+      "title": "Jam Dinding dan Buku-Buku yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.212252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Jendela.md",
+      "title": "Misteri Jendela di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.213257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Jeruk.md",
+      "title": "Misteri Jeruk di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.214260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kacang.md",
+      "title": "Serangan Kacang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.214260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kalkulator.md",
+      "title": "Kalkulator dan Misteri Buku yang Tidak Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.215263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kambing.md",
+      "title": "Toko Buku Loak dan Seekor Kambing yang Tersesat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.216268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kasur.md",
+      "title": "Kasur Toko Buku dan Rahasia Penulis Misterius",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.217271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kebun-binatang.md",
+      "title": "Buku yang Dituduh Membunuh Jerapah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.217271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Keju.md",
+      "title": "Misteri Bau Keju di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.218274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.219278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.219278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Kerajinan-tangan.md",
+      "title": "Misteri Kancing Emas di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.220286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Keranjang.md",
+      "title": "Konspirasi Keranjang dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.221375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kereta-Api.md",
+      "title": "Misteri di Antara Rak dan Rel",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.221375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kertas.md",
+      "title": "Perburuan Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.222382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kipas-Angin.md",
+      "title": "Misteri Angin yang Membolak-balik Halaman",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.223387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Kopi-Bubuk.md",
+      "title": "Petualangan Kopi di Antara Tumpukan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.223387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Korek-Api.md",
+      "title": "Korek Api yang Mengungkap Rahasia Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.224390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Antara Rak-rak Usang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.225395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Kunci-Gembok.md",
+      "title": "Misteri Gembok yang Tidak Boleh Dibuka",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.225395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Lampu-Minyak.md",
+      "title": "Misteri Toko Buku Loak dan Lampu Minyak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.226461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu dan Buku yang Tak Pernah Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.227466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Lilin.md",
+      "title": "Rahasia Suram di Sudut Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.227466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Lonceng.md",
+      "title": "Ketika Lonceng Berdentang di Antara Rak-Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.228470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Madu-Murni.md",
+      "title": "Rahasia Manis Toko Buku Loak dan Sepotong Madu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.229476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Mainan-Anak-anak.md",
+      "title": "Penemuan Mainan Antik Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.229476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Mangga.md",
+      "title": "Toko Buku Loak dan Mangga Misterius",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.230483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Meja.md",
+      "title": "Misteri Meja di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.230483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Menu-sarapan.md",
+      "title": "Sarapan di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.231486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Mie-Instan.md",
+      "title": "Toko Buku Loak dan Rahasia Mie Instan yang Tersembunyi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.231486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Nanas-Kaleng.md",
+      "title": "Misteri Toko Buku Loak dan Nanas Kaleng yang Tak Terduga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.232490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Nyamuk.md",
+      "title": "Nyamuk di Antara Buku-Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.233498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Obeng.md",
+      "title": "Misteri Obeng di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.233498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Oreo.md",
+      "title": "Sebuah Toko Buku Loak dan Kekacauan Oreo",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.234503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Pakan-Ternak.md",
+      "title": "Misteri Buku Langka di Tengah Karung Jagung",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.235507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Paku.md",
+      "title": "Strategi Membeli Buku dan Paku yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.235507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Panci.md",
+      "title": "Misteri Panci Terakhir di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.236512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Patung.md",
+      "title": "Misteri Patung dan Koleksi Buku yang Tak Pernah Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.236512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Pelelangan.md",
+      "title": "Lelang Misteri di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.237520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Permen-Karet.md",
+      "title": "Toko Buku Loak dan Misteri Permen Karet yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.237520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Piring.md",
+      "title": "Misteri Buku Bekas dan Piring yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.238524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Pisang.md",
+      "title": "Misteri Pisang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.238524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Pohon-kelapa.md",
+      "title": "Misteri Buku Loak Dan Pohon Kelapa yang Berdiri Salah Tempat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.239529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Roti-Bakar.md",
+      "title": "Toko Buku Loak dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.240534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.240534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sabun.md",
+      "title": "Misteri Sabun yang Memikat di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.241723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.241723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sapi.md",
+      "title": "Misteri Buku Langka dan Sapi yang Sibuk",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.242729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.242729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang dan Buku-buku Terlupakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.243733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Selang-Air.md",
+      "title": "Misteri Selang Air di Balik Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.243733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Semangka.md",
+      "title": "Misteri Semangka Hijau di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.244738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu dan Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.245850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Sepatu.md",
+      "title": "Misteri Sepatu yang Membaca Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.245850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Setrika.md",
+      "title": "Misteri Toko Buku Loak dan Setrika Bersejarah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.246854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.247854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Sisir.md",
+      "title": "Misteri Sisir yang Menentukan Takdir",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.247854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Sofa.md",
+      "title": "Misteri Sofa Mewah di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.248854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Sosis.md",
+      "title": "Misteri Sosis Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.248854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Sprei.md",
+      "title": "Misteri Sprei di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.249855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.249855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.250854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah di Toko Buku Loak Pak Jamil",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.250854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Teh-Hijau.md",
+      "title": "Misteri Buku Bekas dan Teh Hijau yang Terlalu Hijau",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.252061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Telur-Asin.md",
+      "title": "Telur Asin Konspirasi di Antara Rak-Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.252061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.253065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Terompet.md",
+      "title": "Terompet Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.253065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.254065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Uang-receh.md",
+      "title": "Toko Buku Loak dan Rahasia Uang Receh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.254065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-Udang-Goreng.md",
+      "title": "Petualangan Kuliner di Antara Rak Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.255295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Wortel.md",
+      "title": "Toko Buku Loak dan Misteri Wortel Abadi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.256300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-Yoghurt.md",
+      "title": "Misteri Toko Buku Loak dan Yoghurt yang Mengguncang Logika",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.256300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-action-figure.md",
+      "title": "Rahasia Besar di Balik Toko Buku Loak dan Action Figure",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.257442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-akrobat.md",
+      "title": "Akrobat Buku dan Misteri Penjaga Toko",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.257442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-akuarium.md",
+      "title": "Toko Buku Loak di Dalam Akuarium",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.258443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-album-foto.md",
+      "title": "Petualangan Album Foto Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.258443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-alien-miskroskopis.md",
+      "title": "Misteri Buku yang Tertukar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.259444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-alternatif-dari-internet.md",
+      "title": "Perpustakaan Terakhir dan Algoritma yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.259444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-alun-alun.md",
+      "title": "Misteri Buku yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.260443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-alur-cerita.md",
+      "title": "Misteri Buku dengan Harga yang Tidak Biasa",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.260443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-anggota-DPR.md",
+      "title": "Misteri Buku dan Legislator yang Tersandung",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.261796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-angin-ribut.md",
+      "title": "Badai di Antara Tumpukan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.261796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-angin.md",
+      "title": "Misteri Angin dan Buku-Buku Tua",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.262796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-anjing-laut.md",
+      "title": "Misteri Toko Buku Loak dan Anjing Laut yang Terjebak Pajak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.262796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Toko Buku yang Tak Pernah Laku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.263796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-arsip-rahasia.md",
+      "title": "Misteri Lembaran Berdebu di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.264796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-asam-cuka.md",
+      "title": "Misteri Buku Penghapus Asam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.264796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polisi Asuransi dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.265796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Tengah Buku-Buku Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.265796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-awan-mendung.md",
+      "title": "Toko Buku dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.266994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ayam-goreng.md",
+      "title": "Petualangan Ajaib Ayam Goreng dan Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.266994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-badai-salju.md",
+      "title": "Perang Salju dan Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.267999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bajak-laut.md",
+      "title": "Buku Bajakan di Toko Buku Loak Kapten Janggut Kawat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.267999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-baju-baru.md",
+      "title": "Misteri Toko Buku Loak dan Baju Baru",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.269349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-baju-bekas.md",
+      "title": "Persekongkolan Dasi Kupu-Kupu di Balik Toko Buku dan Baju Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.269349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-baju-hazmat.md",
+      "title": "Misteri Buku Loak dan Baju Hazmat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.269349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bakso.md",
+      "title": "Misteri Resep Rahasia di Antara Rak Toko Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.270731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-balsem-gosok.md",
+      "title": "Misteri Aroma yang Mengubah Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.271732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-banjir.md",
+      "title": "Petualangan Buku Terapung di Tengah Banjir",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.271732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Barang-Barang yang Paling Tidak Berguna di Semesta",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.272732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-barang-retro.md",
+      "title": "Petualangan Rahasia di Toko Buku Loak dan Barang Retro",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.273662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Buku yang Salah Letak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.273662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bayangan.md",
+      "title": "Bayangan Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.274759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.274759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bekal-makanan.md",
+      "title": "Rahasia Sup Berkhayal di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.275891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bekal-piknik.md",
+      "title": "Piknik Filosofis di Tengah Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.275891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-belalang.md",
+      "title": "Toko Buku Loak dan Belalang Bermasalah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.277012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-belanja-bulanan.md",
+      "title": "Ketika Buku Loak dan Belanja Bulanan Bertabrakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.277012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-benda-luar-angkasa-supermassive.md",
+      "title": "Toko Buku Sebelah Lubang Hitam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.278162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berenang.md",
+      "title": "Rahasia Sukses Renang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.278162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-berita-dunia.md",
+      "title": "Misteri Buku Loak dan Kiamat yang Tertunda",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.279210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berjalan-mundur.md",
+      "title": "Toko Buku Loak yang Mengharuskan Pelanggan Berjalan Mundur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.279210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berkedip.md",
+      "title": "Misteri Aneh Si Toko Buku Loak dan Kompetisi Kedipan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.280397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berkemah.md",
+      "title": "Perkemahan Rahasia di Balik Rak Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.280397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berkeringat.md",
+      "title": "Misteri Toko Buku Loak dan Keringat Tak Terduga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.281529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-berlari.md",
+      "title": "Lari dari Rahasia Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.281529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bernyanyi.md",
+      "title": "Serenada di Dalam Tumpukan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.282598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bersih-bersih-mingguan.md",
+      "title": "Misteri Besar di Tengah Tumpukan Buku Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.282598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bersin.md",
+      "title": "Misteri Debu Bersin di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.283603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-beruang.md",
+      "title": "Buku Langka dan Seekor Beruang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.283603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bicara-cepat.md",
+      "title": "Toko Buku Loak dengan Penjaga yang Bicara Secepat Mesin Tik",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.284658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bintang-jatuh.md",
+      "title": "Kejadian Aneh di Toko Buku Loak Saat Bintang Jatuh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.284658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Antara Rak-Rak Tua",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.286002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-biografi.md",
+      "title": "Biografi yang Mengubah Harga Diri Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.286002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bioluminescence.md",
+      "title": "Misteri Buku yang Bersinar di Toko Loak Paling Tidak Menguntungkan di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.287253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-biskuit.md",
+      "title": "Misteri Biskuit dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.287253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bisnis-kripto-abal-abal.md",
+      "title": "Konspirasi Buku Loak dan Kripto Palsu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.288481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.288481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-bonus-pembelian.md",
+      "title": "Bonus Misterius dari Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.289695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-buah-ara.md",
+      "title": "Misteri Buku Langka dan Buah Ara",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.289695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-buah-labu.md",
+      "title": "Misteri Buku Loak Dan Labu Yang Terlalu Jujur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.290792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-buah-segar.md",
+      "title": "Misteri Aroma Jeruk di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.290792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-budaya-amerika-americana.md",
+      "title": "Misteri Buku Tercatat Terbanyak di Nebraska",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.291982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-budaya-jepang.md",
+      "title": "Misteri Buku Panduan Ikebana yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.291982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-budaya-mesir-kuno.md",
+      "title": "Misteri Papirus Bekas dan Aroma Kucing Basah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.293162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Kuno di Toko Buku Loak Pak Hadi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.293162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-budaya-viking.md",
+      "title": "Petualangan Viking di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.294374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Buku Manual yang Mengubah Hidup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.294374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-bulan-purnama.md",
+      "title": "Misteri Buku Hilang di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.295511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-burung-bangau.md",
+      "title": "Misteri Buku Langka dan Burung Bangau yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.295511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-burung-merak.md",
+      "title": "Burung Merak yang Mencintai Literatur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.296515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-burung-merpati-pos.md",
+      "title": "Misteri Buku yang Diterbangkan Merpati",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.296515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-burung-pemakan-bangkai.md",
+      "title": "Toko Buku yang Terjebak di Antara Sayap dan Kata-Kata",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.297588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-burung-unta.md",
+      "title": "Burung Unta dan Toko Buku Loak yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.297588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-cabai.md",
+      "title": "Rahasia Cabai di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.298719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Toko Buku yang Terlalu Jujur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.298719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-cegukan.md",
+      "title": "Misteri Cegukan Abadi di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.300052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-cerita-The-Lord-of-the-Rings.md",
+      "title": "Toko Buku Loak dan Klien Misterius Berwajah Mirip Saruman",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.300052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-cerita-pendek.md",
+      "title": "Misteri Cerita Pendek di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.301222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-cerobong-asap.md",
+      "title": "Misteri Asap di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.302226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Toko Buku Loak dan Daging Wagyu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.302226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-danau.md",
+      "title": "Misteri Buku Hilang di Tepi Danau Marginal",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.303585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-daur-ulang.md",
+      "title": "Misteri Buku yang Tidak Pernah Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.304905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-desain-font.md",
+      "title": "Misteri Font yang Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.305910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-desain-logo.md",
+      "title": "Logo Misterius dan Toko Buku yang Tidak Teratur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.305910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-dinding-tembok.md",
+      "title": "Misteri Dinding Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.307145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-donasisumbangan.md",
+      "title": "Rahasia Buku Bekas dan Sumbangan Misterius",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.309247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-dosen-filsafat.md",
+      "title": "Filosofi Harga Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.310409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-drama-berseri.md",
+      "title": "Buku-Buku yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.310409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-drama-sekolah.md",
+      "title": "Misteri Naskah Shakespeare yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.311519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-drum-alat-musik.md",
+      "title": "Toko Buku Loak dan Misteri Drum yang Berdentum Sendiri",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.311519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ekonomi-global.md",
+      "title": "Revolusi Ekonomi di Bawah Rak Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.311519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ensiklopedia.md",
+      "title": "Kebingungan Ensiklopedik di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.312979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-es-krim.md",
+      "title": "Aroma Buku dan Rasa Tutti Frutti",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.312979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-es-teh.md",
+      "title": "Misteri Es Teh dan Filosofi Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.313986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-etalase-toko.md",
+      "title": "Perpustakaan Rahasia di Etalase Kecil",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.313986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-fairytaledongeng.md",
+      "title": "Toko Buku Loak dan Kisah Dongeng yang Salah Alamat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.314988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-fans-club.md",
+      "title": "Klub Rahasia Pembaca Buku Tanpa Sampul",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.314988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-fenomena-pasang-surut.md",
+      "title": "Toko Buku Loak Pasang Surut",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.314988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-film-berbiaya-murah.md",
+      "title": "Misteri Buku Loak dan Film Murah yang Terlupakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.316430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-film-kartun.md",
+      "title": "Intrik Layar Perak di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.316430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-firaun-mesir.md",
+      "title": "Rahasia Firaun di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.317763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-fosil.md",
+      "title": "Misteri Fosil di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.317763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-funitur-jenis-baru.md",
+      "title": "Perabotan yang Membaca Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.318766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-galaksi-bintang.md",
+      "title": "Persekongkolan Kosmis di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.318766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-game-komputer.md",
+      "title": "Petualangan Konsol Kuno di Toko Buku Loak Misterius",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.319896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-gang-kecil.md",
+      "title": "Petualangan Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.319896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-garam-himalaya.md",
+      "title": "Rahasia Garam Himalaya di Rak Ketiga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.320899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gas-mulia.md",
+      "title": "Rahasia Gas Mulia di Antara Buku-Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.320899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gaun-malam.md",
+      "title": "Gaun Malam yang Tersesat di Antara Halaman Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.322045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gaya-hidup-alternatif.md",
+      "title": "Misteri Buku \"Bagaimana Menjadi Kaya dalam 24 Jam\" di Toko Loak Tirta",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.323081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gaya-potongan-rambut.md",
+      "title": "Misteri Toko Buku dan Potongan Rambut Edwardian",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.323081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-gedung-bertingkat.md",
+      "title": "Misteri Buku Seharga Tiga Ratus Rupiah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.324159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.324159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-geografi.md",
+      "title": "Peta Dunia yang Salah di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.325305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-gerakan-lambat.md",
+      "title": "Toko Buku Loak dan Misteri Gerakan Lambat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.325305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gerhana-bulan.md",
+      "title": "Misteri Katalog Bulan Purnama",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.326732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-gerimis.md",
+      "title": "Hujan Gerimis dan Misteri Buku yang Tak Laku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.327732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gitar.md",
+      "title": "Misteri Gitar di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.328732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Klub Golf dan Buku Bekas yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.328732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gosip-selebriti.md",
+      "title": "Buku, Rahasia, dan Rantai Gosip di Balik Rak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.328732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-gunung-berapi.md",
+      "title": "Ketika Toko Buku Loak Bertemu dengan Gunung Berapi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.330227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-halilintar.md",
+      "title": "Petir di Antara Rak-Rak Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.330227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-halte-bus.md",
+      "title": "Toko Buku Loak Yang Tidak Pernah Membuka dan Halte Bus Yang Tidak Pernah Dilewati Bus",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.331242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-hantu.md",
+      "title": "Misteri Buku yang Mengusik Hantu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.331242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-harapan.md",
+      "title": "Harapan dalam Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.332246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-harmonika.md",
+      "title": "Misteri Harmonika Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.333246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-harta-karun.md",
+      "title": "Misteri Harta Karun di Balik Rak Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.333246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-helm.md",
+      "title": "Helm Antik dan Misteri Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.333246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-hewan-purba.md",
+      "title": "Fosil yang Menjadi Masalah di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.334715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-hujan-es.md",
+      "title": "Keberuntungan Toko Buku Loak pada Hujan Es",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.334715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-hukum-fisika.md",
+      "title": "Hukum Fisika di Tengah Tumpukan Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.335714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-huruf-huruf-baru-di-alfabet.md",
+      "title": "Toko Buku Loak dan Penemuan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.335714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-hutan-lebat.md",
+      "title": "Misteri Buku dan Hutan yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.336715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-hutan-yang-lebat.md",
+      "title": "Misteri Buku yang Menghilang di Toko Loak Hutan Lebat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.336715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ikan-asin.md",
+      "title": "Misteri Bau Asin di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.337714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-ikan-hias.md",
+      "title": "Misteri Ikan Hias di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.337714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ikan-hiu.md",
+      "title": "Mencari Buku, Menemukan Hiu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.338934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-ikan-mas.md",
+      "title": "Misteri Ikan Mas di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.338934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-isi-dompet.md",
+      "title": "Misteri Buku Langka dan Dompet yang Salah Tempat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.339937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-isi-kulkas.md",
+      "title": "Misteri Dingin di Antara Buku-buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.339937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-isyarat-tangan.md",
+      "title": "Toko Buku Loak dan Isyarat Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.340938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-iuran-warga.md",
+      "title": "Toko Buku Loak dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.341938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Toko Buku Paling Tidak Strategis di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.341938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-jasa-pencucian.md",
+      "title": "Misteri Bau Buku dan Cucian Basah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.342939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.342939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-joged-dangdut.md",
+      "title": "Toko Buku Loak dan Joged Dangdut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.343940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-junk-food.md",
+      "title": "Rahasia Keripik Kentang di Balik Rak Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.343940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kabut-tebal.md",
+      "title": "Toko Buku Loak di Tengah Kabut Paling Mengganggu Sejagat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.344939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kacamata-baca.md",
+      "title": "Misteri Kacamata Buram dan Pemilik Toko Buku yang Terlalu Jujur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.344939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kacamata.md",
+      "title": "Misteri Kacamata Penglihatan Masa Lalu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.345940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kaligrafi.md",
+      "title": "Misteri Huruf Berbahaya di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.345940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kamus.md",
+      "title": "Misteri Kamus dengan Kata-Kata Hilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.346940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kantin-sekolah.md",
+      "title": "Makaroni Panggang dan Rahasia Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.346940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kantong-baju.md",
+      "title": "Misteri Kantong yang Menyimpan Semua Jawaban",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.348200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kapal-karam.md",
+      "title": "Misteri Buku-Buku dan Bahtera yang Malang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.348200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kapal-pesiar.md",
+      "title": "Misteri Buku Loak dan Kapal Pesiar yang Menggila",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.349202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kapal-selam.md",
+      "title": "Petualangan Lautan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.349202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-karakter-NPC.md",
+      "title": "Misteri Buku Langka dan Penjaga Toko yang Terlalu Realistis",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.350201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Tidak Direkam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.351302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-keadaan-distopia.md",
+      "title": "Perpustakaan Bekas dan Revolusi Buku Satu Halaman",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.351302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-keadaan-utopia.md",
+      "title": "Toko Buku Loak yang Menjual Masa Depan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.352306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kebahagiaan.md",
+      "title": "Kebahagiaan Tersembunyi di Rak Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.353307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kebijakan-pajak-baru.md",
+      "title": "Toko Buku Loak dan Tarif Pajak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.353307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kebingungan.md",
+      "title": "Teka-Teki di Antara Debu Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.354306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kebosanan.md",
+      "title": "Klub Buku yang Tak Pernah Membaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.354306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kebun-sayur.md",
+      "title": "Rahasia Kubis dan Katalog Buku yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.355309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kecambah.md",
+      "title": "Misteri Toko Buku Loak dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.355309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kedinginan.md",
+      "title": "Kedinginan di Antara Buku Loak yang Membingungkan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.356307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kegalauan.md",
+      "title": "Rahasia Buku yang Tidak Pernah Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.357307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Filosofis di Antara Tumpukan Buku dan Butiran Pasir",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.357307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kehabisan-persediaan.md",
+      "title": "Misteri Buku Hilang dan Pembeli yang Tak Pernah Membaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.358409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kehausan.md",
+      "title": "Kehausan Terbesar di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.358409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kehidupan-santai.md",
+      "title": "Kehidupan Santai di Toko Buku Loak yang Tak Pernah Jelas Jam Operasinya",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.359417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kekenyangan.md",
+      "title": "Toko Buku Loak dan Misteri Perut Terlalu Penuh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.359417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kelaparan.md",
+      "title": "Perburuan Buku Resep di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.360420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kelelawar.md",
+      "title": "Misteri Kelelawar dan Buku Terselip di Toko Loak Pak Budi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.360420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kelomanghermit-crab.md",
+      "title": "Kelomang dan Konspirasi Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.361435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kendang-alat-musik.md",
+      "title": "Kejadian Aneh di Toko Buku Loak dan Kendang Misterius",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.362439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kepanasan.md",
+      "title": "Misteri Toko Buku Loak dan Fenomena Kepanasan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.362439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kepiting.md",
+      "title": "Rahasia Kepiting di Tumpukan Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.363440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.363440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-keripik.md",
+      "title": "Misteri Keripik yang Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.364440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kerupuk.md",
+      "title": "Misteri Kerupuk di Antara Debu Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.364440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kesepian.md",
+      "title": "Misteri Toko Buku Loak dan Lelaki yang Tidak Pernah Membaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.365440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kisah-petualangan.md",
+      "title": "Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.366440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kliping-berita.md",
+      "title": "Misteri Kliping Berita dan Toko Buku Loak Pak Ganjar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.366440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-koboi.md",
+      "title": "Koboi dan Toko Buku Loak yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.367441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-koleksi-perangko.md",
+      "title": "Perangko Misterius dan Toko Buku Loak Paling Aneh di Kota",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.368440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kombinasi-warna.md",
+      "title": "Misteri Warna-Warni di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.368440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-komputer-kuantum.md",
+      "title": "Misteri Toko Buku Loak dan Komputer Kuantum",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.369462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kopi-instan.md",
+      "title": "Misteri Aroma di Antara Buku-buku Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.369462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kosmetik.md",
+      "title": "Rahasia di Antara Bedak dan Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.370461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kota-bawah-tanah.md",
+      "title": "Misteri Toko Buku Loak dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.371462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-kriteria-barang-mewah.md",
+      "title": "Buku Loak dan Drama Kelas Atas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.371462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kuda-terbang.md",
+      "title": "Misteri Hingar-Bingar di Toko Buku Loak dan Kuda Terbang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.372462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kuliner-ekstrim.md",
+      "title": "Resep Rahasia di Antara Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.373462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.373462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kura-kura.md",
+      "title": "Misteri Pelarian Kura-Kura di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.374464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Nyaman di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.374464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lagu-pengantar-tidur.md",
+      "title": "Harmoni Buku dan Tidur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.375479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lampu-hemat-energi.md",
+      "title": "Misteri Toko Buku Loak dan Lampu Hemat Energi yang Mengguncang Kota",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.376478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lapangan-kosong.md",
+      "title": "Misteri Buku yang Menuntun ke Lapangan Kosong",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.376478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-lauk-pauk.md",
+      "title": "Perjalanan Filosofis di Antara Buku Usang dan Rendang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.377479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-laut-dalam.md",
+      "title": "Misteri Buku Basah di Kedalaman Tak Terduga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.377479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lelucon.md",
+      "title": "Misteri di Balik Buku Terlaris yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.378479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-lemari-besi.md",
+      "title": "Misteri Buku yang Terkunci",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.379511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-libur-panjang.md",
+      "title": "Libur Panjang dan Buku yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.379511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-lorong-bawah-tanah.md",
+      "title": "Perpustakaan Rahasia di Bawah Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.380515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lukisan-abstrak.md",
+      "title": "Misteri Buku Bekas dan Kanvas yang Menipu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.380515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.381515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-lumba-lumba.md",
+      "title": "Sebuah Toko Buku, Seekor Lumba-Lumba, dan Misteri yang Terlalu Rumit untuk Sarapan Pagi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.382515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-lupa.md",
+      "title": "Rahasia Toko Buku Loak di Sudut Kota",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.382515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-makan.md",
+      "title": "Resep Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.382515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-makanan-fermentasi.md",
+      "title": "Misteri Toko Buku Loak dan Sup Kimchi yang Mengubah Takdir",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.383516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-mandi.md",
+      "title": "Sebuah Mandirian di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.384515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-manusia-masa-depan.md",
+      "title": "Petualangan Buku Loak dan Pengunjung dari Masa Depan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.384515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-manusia-purba.md",
+      "title": "Teka-Teki Fosil di Rak Diskon",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.385517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-marketing.md",
+      "title": "Strategi Buku Bekas dan Marketing: Kisah Absurd Sebuah Toko Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.386516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-martabak.md",
+      "title": "Rahasia Resep Rahasia di Balik Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.386516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-mata-uang-kuno.md",
+      "title": "Misteri Uang Kuno di Rak Keempat Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.387516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-matahari-terbenam.md",
+      "title": "Misteri Matahari Terbenam di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.387516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-matahari-terbit.md",
+      "title": "Matahari Terbit dan Toko Buku yang Terlalu Pintar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.388624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-matematika.md",
+      "title": "Misteri Kode Fibonacci di Toko Buku Loak Pak Harjo",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.389628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-memasak.md",
+      "title": "Resep Rahasia yang Hilang di Rak Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.389628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-membaca-terbalik.md",
+      "title": "Pemburu Buku dan Misteri Bacaan Terbalik",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.390629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-membaca.md",
+      "title": "Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.390629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-mengantuk.md",
+      "title": "Misteri Buku yang Membuat Ngantuk",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.391629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-mengetik.md",
+      "title": "Kisah Mesin Ketik dan Toko Buku Loak Misterius di Sudut Jalan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.392628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-menguap-ngantuk.md",
+      "title": "Toko Buku Loak dan Misteri Menguapnya Semua Orang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.392628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-mental-baja.md",
+      "title": "Toko Buku Loak dan Mental Baja",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.392628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-mikroskop.md",
+      "title": "Konspirasi Besar di Toko Buku Loak dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.393998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-mimpi-buruk.md",
+      "title": "Toko Buku Loak dan Mimpi Buruk yang Tak Pernah Diskon",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.393998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-mimpi.md",
+      "title": "Toko Buku Loak yang Mengubah Mimpi Kita",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.395002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-miniatur-hewan-plastik.md",
+      "title": "Misteri Besar di Balik Rak Buku dan Gajah Miniatur",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.395002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-minuman-non-alkohol.md",
+      "title": "Misteri Resep Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.396003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-minuman-soda.md",
+      "title": "Toko Buku Loak dan Misteri Soda Berkarbonasi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.396003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-minyak-angin.md",
+      "title": "Aroma Misteri dari Rak Tersembunyi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.397495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Buku Langka dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.397495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-msg-monosodium-glutamat.md",
+      "title": "Misteri Toko Buku Loak dan Rahasia MSG",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.398764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-mumi-mesir.md",
+      "title": "Rahasia Kuno di Rak Diskon",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.398764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-musik-instrumental.md",
+      "title": "Sonata Dus Toko Buku dan Rahasia Kunci Nada",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.398764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-musim-gugur.md",
+      "title": "Petualangan Deduksi Daun Kering dan Buku-Buku Murah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.399911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-nada-musik.md",
+      "title": "Nada Musik dan Toko Buku yang Memahami Jiwa",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.400993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-nafsu-makan.md",
+      "title": "Toko Buku Loak dan Misteri Nafsu Makan yang Tak Terkendali",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.400993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-nasi.md",
+      "title": "Resep Rahasia Toko Buku dan Nasi yang Berbahaya",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.400993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Balik Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.402088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-nelayan.md",
+      "title": "Nelayan dan Kitab Rahasia Harga Diskon",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.403182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-nostalgia.md",
+      "title": "Sepatu, Buku, dan Kenangan yang Salah Alamat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.403182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-novel-klasik.md",
+      "title": "Petualangan Mencari Buku yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.403182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-obat-batuk-sirup.md",
+      "title": "Toko Buku Loak dan Misteri Sirup Batuk Terlarang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.404348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-obat-nyamuk.md",
+      "title": "Keanehan di Antara Buku dan Semprotan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.405348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-olahraga-tinju.md",
+      "title": "Pertarungan Buku Paling Sengit di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.406348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-otak-yang-cerdas.md",
+      "title": "Misteri Tokoh Buku Loak dan Otak yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.406348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejutan di Toko Buku Loak dan Lomba Kecepatan Kura-Kura",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.406348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-papan-reklame.md",
+      "title": "Strategi Rahasia di Balik Toko Buku Loak dan Papan Reklame",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.407694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-paracetamol.md",
+      "title": "Misteri Paracetamol di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.408702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pasar-tradisional.md",
+      "title": "Petualangan di Antara Etalase dan Ikan Segar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.408702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pedang-plastik.md",
+      "title": "Pedang Plastik dan Rahasia Buku Usang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.409771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-pejalan-kaki.md",
+      "title": "Misteri Buku Harga Tawar di Trotoar Sempit",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.409771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pelangi-sore.md",
+      "title": "Pelangi Sore di Antara Rak-Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.410780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-pembaca-berita.md",
+      "title": "Petualangan Selembar Kertas yang Dikejar Deadline",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.410780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penemuan-bersejarah.md",
+      "title": "Misteri Buku Loak dan Sendok Peradaban",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.411786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pengetahuan-trivia.md",
+      "title": "Misteri Buku Langka dan Trivia yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.411786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penggemukan-ternak.md",
+      "title": "Rahasia Bisnis Toko Buku Loak dan Peternakan Sapi Paling Gemuk di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.412786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penghuni-apartemen.md",
+      "title": "Misteri Buku Loak yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.412786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penghuni-gua.md",
+      "title": "Misteri Buku Loak dan Pria dari Gua",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.413786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penjual-kaki-lima.md",
+      "title": "Toko Buku Loak yang Menjual Waktu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.414785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penyakit-karangan.md",
+      "title": "Misteri Penyakit yang Muncul dari Tumpukan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.414785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-penyu.md",
+      "title": "Penyu yang Membenci Buku dan Toko yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.416089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perang-makanan.md",
+      "title": "Perang Stroberi di Toko Buku Tepi Jalan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.416089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perayaan-tahun-baru.md",
+      "title": "Misteri Buku Resep Rahasia di Malam Tahun Baru",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.417093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-perbaikan-jalan.md",
+      "title": "Toko Buku Loak dan Jalan yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.417093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Buku yang Tidak Pernah Terbaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.418092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Buku dan Jalan yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.418092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-perikanan.md",
+      "title": "Misteri Buku Ikan dalam Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.419093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-perisa-makanan-buatan.md",
+      "title": "Aroma Buku dan Rasa Stroberi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.419093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-perjalaman-antariksa.md",
+      "title": "Toko Buku Loak dan Masalah Logistik Antarplanet",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.420094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perjalanan-darat.md",
+      "title": "Petualangan Buku yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.421094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perjalanan-laut.md",
+      "title": "Petualangan Buku dan Lautan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.421094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-perjalanan-udara.md",
+      "title": "Misteri Tiket Pesawat dari Buku Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.422094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-permainan-kartu.md",
+      "title": "Persekutuan Rahasia Toko Buku Loak dan Raja Sekop",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.423094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-permainan-sulap.md",
+      "title": "Buku Bekas dan Trik Sulap yang Mencurigakan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.423094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-permainan-ular-tangga.md",
+      "title": "Strategi Ular Tangga dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.423947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-permen-coklat.md",
+      "title": "Misteri Buku Loak dan Coklat yang Menghilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.423947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-permen-rasa-baru.md",
+      "title": "Rasa Ajaib di Antara Rak Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.425098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-persaingan-antar-kementrian.md",
+      "title": "Strategi Buku Usang dan Konspirasi Kementerian",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.425098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-persilangan-hewan-antar-spesies.md",
+      "title": "Rahasia Buku dan Kelinci Berkaki Ayam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.426103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Tumbuhan yang Membaca di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.426103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Buku yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.427535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-pesta-tidak-jelas.md",
+      "title": "Misteriusnya Toko Buku dan Pesta Tanpa Undangan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.428544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-peta-dunia.md",
+      "title": "Misteri Peta Dunia yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.429632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-petir-menyambar.md",
+      "title": "Toko Buku Loak dan Petir yang Penuh Dendam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.430638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-piano.md",
+      "title": "Kejadian Aneh di Toko Buku Loak dan Piano Tak Terduga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.430638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pikiran.md",
+      "title": "Misteri Buku Loak dan Pikiran yang Berbelok",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.430638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pintu-gerbang.md",
+      "title": "Misteri Toko Buku Loak dan Pintu Gerbang yang Selalu Terkunci",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.432074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-piring-terbang.md",
+      "title": "Rahasia Toko Buku Loak yang Terbang Malam Hari",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.433077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pisau.md",
+      "title": "Misteri Pisau dalam Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.433077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pistol-air.md",
+      "title": "Misteri Toko Buku Loak dan Pistol Air Berlapis Emas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.434081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pizza.md",
+      "title": "Misteri Pizza Parfum dan Buku-Buku Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.434081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-plester-luka.md",
+      "title": "Plester Luka dan Rahasia Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.435208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pohon-tertinggi.md",
+      "title": "Misteri Buku Terlarang di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.436276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-politik-nasional.md",
+      "title": "Strategi Buku Loak dan Politik Nasional",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.436276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pomade.md",
+      "title": "Misteri Buku yang Licin",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.437431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-poster-pengumuman.md",
+      "title": "Keanehan di Toko Buku Loak Jalan Gilang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.437431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-printer-makanan-3D.md",
+      "title": "Resep Rahasia di Balik Rak Buku Usang",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.437431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-procrastination.md",
+      "title": "Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.438892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-protein-shake.md",
+      "title": "Protein Shake Rahasia di Balik Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.439973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-pupuk-kandang.md",
+      "title": "Misteri Aroma Buku dan Pupuk",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.440560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-putri-duyung.md",
+      "title": "Putri Duyung yang Tak Bisa Membaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.440560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-rakit.md",
+      "title": "Ketika Toko Buku Loak dan Rakit Menemukan Tujuan Bersama",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.441562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rambu-lalu-lintas-baru.md",
+      "title": "Toko Buku Loak dan Misteri Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.441562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rambut-palsu.md",
+      "title": "Misteri Perburuan Rambut di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.442616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ramuan-minuman.md",
+      "title": "Buku Bekas dan Eliksir Ajaib",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.442616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ransum-makanan.md",
+      "title": "Misteri Toko Buku Loak dan Ransum yang Tak Terduga",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.443620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-rasa-malas.md",
+      "title": "Rahasia Toko Buku Loak dan Kursi Malas Abadi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.443620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rasa-penasaran.md",
+      "title": "Misteri Buku yang Selalu Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.444781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rasi-bintang.md",
+      "title": "Misteri Buku Aneh dan Rasi Bintang yang Memandu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.444781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-rawa-yang-seram.md",
+      "title": "Misteri Buku yang Selalu Basah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.446022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rejeki-nomplok.md",
+      "title": "Misteri Uang Rp 10.000 yang Mengubah Hidup Pak Rafi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.446022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Buku yang Tak Bisa Dijual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.447023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rempah-rempah.md",
+      "title": "Aroma Buku dan Bubuk Ketumbar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.447023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rental-kendaraan-aneh.md",
+      "title": "Petualangan Tuan Murdock dengan Sepeda Motor Tiga Roda",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.448131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-resep-nenek.md",
+      "title": "Rahasia Kue Kentang di Rak Buku Terkutuk",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.448131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-restoran.md",
+      "title": "Misteri Menu Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.449131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-ribuan-akun-gmail.md",
+      "title": "Keajaiban Gmail di Toko Buku Loak Pak Rono",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.450312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-robot.md",
+      "title": "Panduan Mengelola Robot di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.451331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Buku yang Tidak Dijual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.451331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-rusa.md",
+      "title": "Kejutan di Antara Rak Buku Kusam",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.452334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sambal-pedas.md",
+      "title": "Sambal Rahasia dan Buku yang Tidak Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.452334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tiga Gulungan Naskah dan Sebuah Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.453339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.453339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-science-fiction.md",
+      "title": "Misteri Buku yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.454338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sejarah.md",
+      "title": "Misteri Buku Sejarah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.454338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sekolah-bagi-calon-supervillain.md",
+      "title": "Perpustakaan Kejahatan dan Seni Mengancam Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.455504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-selfie.md",
+      "title": "Misteri Selfie di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.455504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-semak-belukar.md",
+      "title": "Misteri Semak Belukar di Balik Rak Diskon",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.456630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-semboyan-perusahaan.md",
+      "title": "Toko Buku Loak dan Semboyan yang Mencipta Kekacauan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.456630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-senapan-mainan.md",
+      "title": "Toko Buku Loak dan Senapan Mainan: Kisah Tak Terduga di Jalan Sempit",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.457635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-seniman-jalanan.md",
+      "title": "Buku yang Salah Cetak dan Seni yang Salah Tempel",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.457635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Buku-buku yang Tidak Mencurigakan Sama Sekali",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.458850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misteri Buku yang Tidak Pernah Terbaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.458850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sepeda-onthel.md",
+      "title": "Kejadian Aneh di Toko Buku Loak Pak Maiman",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.459988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-serangan-hama.md",
+      "title": "Misteri Kutu Buku dan Kiamat Kebetulan di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.459988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-serangga.md",
+      "title": "Misteri Laron dan Buku yang Tak Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.461185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-siaran-radio.md",
+      "title": "Misteri Buku Langka dan DJ Penuh Drama",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.461185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sinar-laser.md",
+      "title": "Perburuan Buku yang Melelahkan dan Sinar Laser yang Tidak Sabar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.462324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-singkongubi.md",
+      "title": "Toko Buku Loak dan Misteri Ubi Berkilau",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.462324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sinyal-asap.md",
+      "title": "Perpustakaan Asap dan Misteri Buku yang Tak Tercatat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.463426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-sirkus.md",
+      "title": "Rahasia di Balik Buku Bekas dan Trapeze",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.464637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sistem-operasi-DOS.md",
+      "title": "Petualangan Aneh di Toko Buku Loak dan DOS",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.464637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sketsa-wajah.md",
+      "title": "Misteri Wajah di Antara Debu Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.464637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-skripsi-mahasiswa.md",
+      "title": "Skripsi dari Rak Tersembunyi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.467179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-soto-jenis-baru.md",
+      "title": "Misteri Soto dengan Aroma Novel Bekas",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.467179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sound-effects.md",
+      "title": "Toko Buku Loak dengan Efek Suara yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.468207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.468207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Buku Hilang di Balik Rak-Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.469234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.470259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-suara-bising.md",
+      "title": "Misteri di Balik Suara Bising di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.470259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-suara-jangkrik.md",
+      "title": "Misteri Jangkrik di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.471284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sumber-energi.md",
+      "title": "Energi Tak Terduga dari Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.472322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-sumpit.md",
+      "title": "Misteri Sumpit di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.472322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-sungai.md",
+      "title": "Misteri Buku yang Hanya Bisa Dibaca di Dekat Sungai",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.473349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-sunyi-senyap.md",
+      "title": "Misteri Toko Buku Loak yang Selalu Sepi",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.473349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-supermarket.md",
+      "title": "Diskon Buku dan Harga Keju: Kisah Absurd Supermarket dan Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.474374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-supernova-bintang.md",
+      "title": "Toko Buku Loak dan Ledakan Bintang yang Tertunda",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.475398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.475398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-surplus-panen.md",
+      "title": "Surplus Panen, Buku Bekas, dan Kelinci yang Terlalu Sering Berjalan-Jalan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.475398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-suvenir-wisata.md",
+      "title": "Misteri Buku Loak dan Magnet Kulkas yang Terlalu Populer",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.476669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-taman-bunga-liar.md",
+      "title": "Misteri Buku dan Bunga yang Tidak Pernah Mau Tumbuh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.477686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tambak-ikan.md",
+      "title": "Rahasia di Antara Buku dan Ikan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.477686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tanaman-karnivora.md",
+      "title": "Rahasia Diskon Toko Buku dan Tanaman Pemakan Daging",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.478707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tanaman-langka.md",
+      "title": "Rahasia Toko Buku Loak dan Rencana Licik Tanaman Tropis",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.478707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Buku Loak dan Rahasia Seledri Supernova",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.479732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.479732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-tanda-tangan.md",
+      "title": "Buku Langka dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.480762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tarian-hujan.md",
+      "title": "Toko Buku Loak dan Ritual Hujan yang Tak Disengaja",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.480762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Buku yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.481807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-tata-bahasa.md",
+      "title": "Misteri Tata Bahasa di Toko Buku Loak Pak Ghazali",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.481807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-teka-teki.md",
+      "title": "Misteri Buku yang Berbisik Tanpa Bicara",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.482832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-telegram.md",
+      "title": "Rahasia Telegram yang Selalu Salah Alamat",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.482832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-telepati.md",
+      "title": "Telepati di Antara Rak Berdebu",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.483856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-telur-mata-sapi.md",
+      "title": "Misteri Sempurna di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.483856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tenaga-nuklir.md",
+      "title": "Misteri Buku Nuklir dan Toko Loak Sempit",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.484887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-teropong.md",
+      "title": "Misteri Teropong di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.484887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tersandung.md",
+      "title": "Toko Buku Loak dan Persekutuan Tersandung",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.485912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tidur.md",
+      "title": "Aneh Tapi Tidak Mengapa: Toko Buku Loak dan Seni Tidur Profesional",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.485912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tokoh-figuran.md",
+      "title": "Rahasia Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.486937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.486937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-traktiran.md",
+      "title": "Petualangan Traktir dan Buku yang Nyaris Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.487961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-traktor.md",
+      "title": "Traktor di Tengah Tumpukan Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.487961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-trenggiling.md",
+      "title": "Trenggiling dan Buku yang Tak Pernah Terjual",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.488992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-tulisan-sandi.md",
+      "title": "Misteri Buku Loak dan Sandi yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.488992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-turis-dari-planet-lain.md",
+      "title": "Perdebatan Alkitab Galaksi di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.490017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-udara-pegunungan.md",
+      "title": "Misteri Toko Buku Loak di Pegunungan dan Udara yang Terlalu Pintar",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.491042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "toko-buku-loak-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.492105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-vampir.md",
+      "title": "Vampir Diskon di Toko Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.492105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-vitamin-C.md",
+      "title": "Vitamin C dan Konspirasi Buku Loak",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.493135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-waktu.md",
+      "title": "Toko Buku Loak dan Waktu yang Salah Kaprah",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.493135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-warung-pojok.md",
+      "title": "Perburuan Buku Paling Bodoh di Dunia",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.494152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Serigala Jadi-Jadian di Antara Rak Buku",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.495173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-wisata-alam.md",
+      "title": "Keanehan Buku Loak di Tengah Hutan",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.495173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-wisata-kota.md",
+      "title": "Misteri Besar di Balik Panduan Wisata Kota",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.495173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-zebra.md",
+      "title": "Zebra yang Membenci Buku Panduan Hidup",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.496215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "toko-buku-loak-zombie.md",
+      "title": "Misteri Bau Bukunya Membunuh",
+      "path": "chatgpt/benda/Toko Buku Loak/toko-buku-loak-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.497247+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1888,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1888,
+  "lastUpdated": "2025-05-09T03:24:30.946444+00:00"
+}

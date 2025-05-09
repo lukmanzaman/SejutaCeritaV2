@@ -1,0 +1,3512 @@
+{
+  "name": "Kelaparan",
+  "path": "chatgpt/benda/Kelaparan",
+  "files": [
+    {
+      "name": "kelaparan-Ayam.md",
+      "title": "Ayam yang Hanya Bisa Dilihat Saat Sangat Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.181451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Balon-Udara.md",
+      "title": "Balon Udara dan Masalah Mendasar Nasi Goreng Tanpa Nasi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.182645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Sate Plastik: Sebuah Komedi Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.183659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Bantal-Guling.md",
+      "title": "Bantal Guling yang Terlalu Menggoda",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.184153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Batu-Bata.md",
+      "title": "Batu Bata dan Rasa Lapar yang Salah Sasaran",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.184153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Bawang-Putih.md",
+      "title": "Konferensi Dunia untuk Kelaparan dan Bawang Putih",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.184153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Bebek.md",
+      "title": "Bebek-Bebek Revolusi Angsa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.185504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Beras.md",
+      "title": "Krisis Beras dan Sandiwara Nasi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.185504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Ramalan Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.186507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Buku-Catatan.md",
+      "title": "Konspirasi Rahasia di Balik Buku Catatan Restoran Terkutuk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.186507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Bunga-Mawar.md",
+      "title": "Operasi Mawar Merah dan Kue Lapis yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.186507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Cendol.md",
+      "title": "Persekutuan Rahasia Cendol dan Revolusi Perut",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.187814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Cermin.md",
+      "title": "Keajaiban Diet Reflektif di Desa Pantulan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.187814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Cokelat-Batangan.md",
+      "title": "Perburuan Cokelat Batangan di Kota Antri",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.188579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.188579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Dasi-Kupu-kupu.md",
+      "title": "Makan atau Dasi Kupu-Kupu: Sebuah Dilema yang Tak Terkendali",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.189514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Donat.md",
+      "title": "Donat Yang Memecahkan Kelaparan Universal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.190002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Drama-Radio.md",
+      "title": "Rebutan Sandwich di Studio Drama Radio",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.190801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Ember-air.md",
+      "title": "Kompetisi Ember Air dan Dilema Kelaparan yang Memalukan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.190801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Gamelan.md",
+      "title": "Konser Gamelan dan Revolusi Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.191837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Gelas.md",
+      "title": "Gelas-Gelas yang Membuat Lapar di Kompetisi Minum Tercepat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.191837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Gudang.md",
+      "title": "Gudang Terakhir dan Perut yang Tak Pernah Bohong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.192856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Halaman-rumah.md",
+      "title": "Misteri Besar Sandwich Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.192856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Ikan-tuna.md",
+      "title": "Misi Besar Tuna Terakhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.193946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Jalan-Setapak.md",
+      "title": "Lapar di Jalan Setapak yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.193946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Konspirasi Lapar Nasional",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.193946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Jendela.md",
+      "title": "Jendela Kesempatan yang Membawa Petaka",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.194971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Jeruk.md",
+      "title": "Misteri Jeruk yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.194971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kacang.md",
+      "title": "Konspirasi Kacang di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.195995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kalkulator.md",
+      "title": "Kalkulator dan Perut yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.195995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kambing.md",
+      "title": "Strategi Kambing Untuk Mendobrak Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.197020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kasur.md",
+      "title": "Dilema Kasur dan Sebuah Restoran yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.197020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Krisis Sandwich yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.197020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Keju.md",
+      "title": "Misteri Keju yang Menghilang di Desa Laparmu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.198592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Kendi Tanah Liat di Kampung Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.199140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng yang Menggoda",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.199140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kerajinan-tangan.md",
+      "title": "Festival Tangan Lapar di Desa Rumbuk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.199140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Keranjang.md",
+      "title": "Perjalanan Kelaparan Menuju Keranjang yang Terlalu Pintar untuk Ukurannya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.200514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kereta-Api.md",
+      "title": "Penumpang, Kereta, dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.200514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kertas.md",
+      "title": "Klub Diskusi Paling Lapar di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.201939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kipas-Angin.md",
+      "title": "Rencana Revolusi Kipas Angin di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.201939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.202853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Korek-Api.md",
+      "title": "Korek Api dan Kelaparan di Tengah Hutan Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.203338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran yang Tak Kunjung Datang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.203823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Kunci-Gembok.md",
+      "title": "Perkara Kunci Gembok dan Restoran yang Melelahkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.203823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Sumpah Serapah di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.203823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Lem-Uhu.md",
+      "title": "Petualangan Epik Menghadapi Kelaparan di Kantor",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.205194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Lilin.md",
+      "title": "Lilin dan Sup yang Melelahkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.205194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Lonceng.md",
+      "title": "Kompetisi Makan Lonceng Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.206639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Madu-Murni.md",
+      "title": "Perang Madu dan Nasi Goreng",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.207197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Mainan-Anak-anak.md",
+      "title": "Perang Cokelat di Taman Bermain",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.207917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Mangga.md",
+      "title": "Misteri Mangga Terakhir di Desa Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.207917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Meja.md",
+      "title": "Ketika Meja dan Kelaparan Bertemu di Seminar Keberlangsungan Hidup",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.208798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Menu-sarapan.md",
+      "title": "Dilema Sarapan di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.209281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Mie-Instan.md",
+      "title": "Warung Mie Instan dan Konspirasi Rasa Ayam Bawang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.209281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Nanas-Kaleng.md",
+      "title": "Operasi Rahasia Nanas Kaleng",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.209281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Nyamuk.md",
+      "title": "Revolusi Nyamuk dan Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.210284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Obeng.md",
+      "title": "Lapar dan Obeng: Kisah Perbaikan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.210284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Oreo.md",
+      "title": "Persekongkolan Besar di Balik Sebungkus Oreo",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.211570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Pakan-Ternak.md",
+      "title": "Revolusi Sapi dan Proklamasi Rasa Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.211570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Paku.md",
+      "title": "Paku Misterius di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.212592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Panci.md",
+      "title": "Petualangan Koki dan Panci yang Serba Salah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.212592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Patung.md",
+      "title": "Kompetisi Makan Patung dan Misteri Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.213593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Pelelangan.md",
+      "title": "Lelang Makan Malam Teraneh di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.213950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Permen-Karet.md",
+      "title": "Petualangan Gumzilla dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.213950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Piring.md",
+      "title": "Restoran Yang Hanya Menyediakan Piring",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.214952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Pisang.md",
+      "title": "Pisang, Kelaparan, dan Revolusi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.214952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Misteri Kelaparan di Pulau Tersembunyi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.214952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Roti-Bakar.md",
+      "title": "Seminar Roti Bakar dan Krisis Dunia Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.216382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.216843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sabun.md",
+      "title": "Klub Antikelaparan dan Sabun yang Meluncur Tajam",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.217357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Sandal-Jepit.md",
+      "title": "Perburuan Sandal Jepit Terakhir dan Sebungkus Nasi Uduk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.217846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sapi.md",
+      "title": "Revolusi Ayam dan Sapi di Desa Ladang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.218333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Sapu-Lidi.md",
+      "title": "Kelaparan Kolektif dan Revolusi Sapu Lidi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.218333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Selai-Kacang.md",
+      "title": "Selai Kacang dan Konspirasi Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.219215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Selang-Air.md",
+      "title": "Selang Air dan Revolusi Sandwich",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.219215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Semangka.md",
+      "title": "Misteri Semangka dan Kelaparan Tak Terduga di Desa Ganjaran",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.219215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Revolusi Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.220385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sepatu.md",
+      "title": "Sepatu dan Lapar di Kota Pelit",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.220385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Setrika.md",
+      "title": "Masalah Kelaparan yang Diselesaikan dengan Setrika",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.221678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Sikat-Gigi.md",
+      "title": "Sikat Gigi dan Konferensi Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.222149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sisir.md",
+      "title": "Teka-Teki Makan Malam dan Sisir Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.222699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sofa.md",
+      "title": "Misi Rahasia di Balik Sofa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.223178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Sosis.md",
+      "title": "Misi Rahasia Klub Sosis dan Kelaparan Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.223659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Sprei.md",
+      "title": "Kelaparan Sprei dan Konspirasi Restoran",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.223659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Susu-Kaleng.md",
+      "title": "Strategi Bertahan Hidup Paling Tidak Cerdas di Desa Kering",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.224661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Tanaman-hias.md",
+      "title": "Dilema Kelaparan di Taman Eden Mini",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.224661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Revolusi Kecil di Kantin",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.224661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Teh-Hijau.md",
+      "title": "Di Tepi Jurang Teh Hijau",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.225994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Telur-Asin.md",
+      "title": "Kelaparan Nasional dan Revolusi Telur Asin",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.225994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Konspirasi Kelaparan di Warung Pak Gunadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.226995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Terompet.md",
+      "title": "Petualangan Terompet dan Sup Yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.226995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Topi-Jerami.md",
+      "title": "Festival Topi Jerami dan Krisis Ayam Goreng",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.226995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Uang-receh.md",
+      "title": "Strategi Uang Receh dan Satu Bungkus Kerupuk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.228378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Udang-Goreng.md",
+      "title": "Petualangan Udang Goreng dalam Dunia Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.228776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-Wortel.md",
+      "title": "Misteri Kelaparan dan Kultus Wortel",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.228776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-Yoghurt.md",
+      "title": "Klub Kelaparan dan Dilema Yogurt Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.229778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-action-figure.md",
+      "title": "Pertempuran Kelaparan di Balik Etalase Plastik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.229778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-akrobat.md",
+      "title": "Festival Tali Pita dan Keajaiban Tangan Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.229778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-akuarium.md",
+      "title": "Diet Akuarium dan Kelaparan yang Mencurigakan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.231144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-album-foto.md",
+      "title": "Kelaparan di Balik Lensa: Sebuah Album Foto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.231144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-alien-miskroskopis.md",
+      "title": "Ketika Alien Mikroskopis Menawarkan Solusi Kelaparan Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.232146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-alternatif-dari-internet.md",
+      "title": "Konferensi Dunia: Sambal Sebagai Pengganti Internet",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.232567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-alun-alun.md",
+      "title": "Alun-Alun dan Festival Sate Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.232567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-alur-cerita.md",
+      "title": "Makan Malam yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.232567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-anggota-DPR.md",
+      "title": "Rapat Darurat dan Nasib Nasi Bungkus",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.233870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-angin-ribut.md",
+      "title": "Ketika Angin Ribut Menjadi Koki Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.233870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-angin.md",
+      "title": "Gurita Angin dan Lapar yang Bersahabat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.234871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-anjing-laut.md",
+      "title": "Konferensi Anjing Laut dan Krisis Makanan Global",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.234871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-arsip-digital.md",
+      "title": "Surga Arsip dan Kematian Roti Lapis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.234871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-arsip-rahasia.md",
+      "title": "Kelaparan Kolektif dan Arsip Misterius Penghancur Diet",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.236658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-asam-cuka.md",
+      "title": "Tamu Tak Diundang di Festival Asam Cuka",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.237199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Sandwiched: Asuransi Kelaparan dan Sandwich yang Menginspirasi Revolusi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.237199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-audisi-superhero.md",
+      "title": "Kelaparan di Tengah Audisi Superhero",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.238108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-awan-mendung.md",
+      "title": "Makan Siang yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.238599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-ayam-goreng.md",
+      "title": "Klub Pecinta Ayam Goreng yang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.239080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-badai-salju.md",
+      "title": "Kota yang Memilih Diet Saat Badai Salju",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.239080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bajak-laut.md",
+      "title": "Bajak Laut yang Takut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.239080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-baju-baru.md",
+      "title": "Festival Lapar dan Baju Baru",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.240503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-baju-bekas.md",
+      "title": "Kafe Lapar dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.240942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-baju-hazmat.md",
+      "title": "Dilema Hazmat dan Roti Isi yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.241421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bakso.md",
+      "title": "Strategi Rahasia Operasi Bakso Nasional",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.241421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-balsem-gosok.md",
+      "title": "Balsem Gosok dan Revolusi Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.241421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-banjir.md",
+      "title": "Banjir, Kelaparan, dan Kacang Polong yang Berkhianat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.242776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Kelaparan dan Bisnis Saringan Angin Online",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.242776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-barang-retro.md",
+      "title": "Restoran Plasma dengan Menu Retro",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.243778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Revolusioner yang Mengubah Kelaparan Menjadi Seni",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.243778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bayangan.md",
+      "title": "Bayangan yang Tahu Diet Lebih Baik Darimu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.244860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bedak-talkum.md",
+      "title": "Bedak Talkum dan Kelaparan Malam Hari",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.245372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bekal-makanan.md",
+      "title": "Kantin Misterius dan Bekal yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.245878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bekal-piknik.md",
+      "title": "Bekal Piknik dan Seni Bertahan Hidup di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.246368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-belalang.md",
+      "title": "Festival Belalang dan Revolusi Dapur",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.246888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-belanja-bulanan.md",
+      "title": "Festival Belanja dan Sebuah Perut yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.246888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-benda-luar-angkasa-supermassive.md",
+      "title": "Planet Lapar dan Restoran Kosmik Paling Gagal Sedunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.247823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berenang.md",
+      "title": "Kolam Renang dan Sandwich yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.247823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berita-dunia.md",
+      "title": "Surat Kabar dengan Dapur yang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.248864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berjalan-mundur.md",
+      "title": "Strategi Jalan Mundur untuk Menyiasati Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.249342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berkedip.md",
+      "title": "Dilema Restoran dengan Lampu Kedip-Kedip",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.249833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berkemah.md",
+      "title": "Berkemah di Tengah Kelaparan dan Strategi Bertahan Hidup yang Brilian (Atau Tidak)",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.250334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berkeringat.md",
+      "title": "Restoran Terpanas di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.250859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-berlari.md",
+      "title": "Lari Marathon Demi Sebungkus Keripik Kentang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.251355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bernyanyi.md",
+      "title": "Operasi Simfoni Terselip di Kantin",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.251828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bersih-bersih-mingguan.md",
+      "title": "Diet Ketat di Tengah Revolusi Vacuum Cleaner",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.251828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bersin.md",
+      "title": "Restoran Bersin yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.252867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-beruang.md",
+      "title": "Beruang dan Resep Rahasia Sup Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.253261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bicara-cepat.md",
+      "title": "Restoran Tercepat di Dunia yang Membuatmu Tetap Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.253740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bintang-jatuh.md",
+      "title": "Kebetulan Kosmik di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.254251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bintang-laut.md",
+      "title": "Misi Rahasia Bintang Laut dan Kelebihan Stok Makaroni",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.254793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-biografi.md",
+      "title": "Kisah Lapar yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.255275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bioluminescence.md",
+      "title": "Lampu Hijau dan Perut Keroncongan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.255757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-biskuit.md",
+      "title": "Pertempuran Biskuit di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.255757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bisnis-kripto-abal-abal.md",
+      "title": "Lapar Tapi Berkilau: Sebuah Panduan Hidup dari Startup Kripto",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.256871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bola-plastik.md",
+      "title": "Bola Plastik dan Mitos Sup Tak Terbatas",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.256871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-bonus-pembelian.md",
+      "title": "Diskon Maut di Supermarket Pojok Jalan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.256871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-buah-ara.md",
+      "title": "Misteri Buah Ara yang Terlalu Mahal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.258187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-buah-labu.md",
+      "title": "Pertarungan Besar di Festival Labu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.258187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-buah-segar.md",
+      "title": "Perang Pisang di Desa Kelaparangan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.259201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-budaya-amerika-americana.md",
+      "title": "Festival Kentang Terakhir di Lembah Kentang Besar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.259201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-budaya-jepang.md",
+      "title": "Kompetisi Makan Ramen Untuk Menyelamatkan Desa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.259201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-budaya-mesir-kuno.md",
+      "title": "Dilema Perjamuan Firaun yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.260697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-budaya-mesopotamia-kuno.md",
+      "title": "Festival Sup Gandum Misterius di Mesopotamia Kuno",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.260697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-budaya-viking.md",
+      "title": "Pertempuran Epik Mencari Makan Malam di Zaman Viking",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.261825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kelaparan Kolektif dan Buku Manual yang Tak Terbaca",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.261825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-bulan-purnama.md",
+      "title": "Malam Lapar di Bawah Terang Bulan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.262861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-burung-bangau.md",
+      "title": "Bangau, Bubur, dan Perut Kosong yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.262861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-burung-merak.md",
+      "title": "Burung Merak yang Tidak Pernah Kenyang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.263984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-burung-merpati-pos.md",
+      "title": "Balada Merpati Pos dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.263984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Masalah Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.265064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-burung-unta.md",
+      "title": "Misteri Kelaparan di Desa Burung Unta",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.265064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-cabai.md",
+      "title": "Krisis Pedas di Tengah Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.266160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-catatan-kecil.md",
+      "title": "Misi Mematahkan Kutukan Roti Isi Kacang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.266160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-cegukan.md",
+      "title": "Restoran Tertutup dan Rahasia Cegukan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.267364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Nasi Bungkus yang Mengubah Nasib Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.267364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-cerita-pendek.md",
+      "title": "Klub Penyintas Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.268536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-cerobong-asap.md",
+      "title": "Kebingungan di Pabrik Biskuit Asap",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.268536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-daging-sapi-wagyu-termahal.md",
+      "title": "Sekolah Wagyu Tertinggal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.269900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-danau.md",
+      "title": "Danau Misterius dan Pesta Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.269900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-daur-ulang.md",
+      "title": "Resep Rahasia Sup Gading dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.271233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-desain-font.md",
+      "title": "Sebuah Restoran dengan Font yang Menggugah Selera",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.271233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-desain-logo.md",
+      "title": "Kompetisi Logo dan Sepiring Nasi yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.271233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-dinding-tembok.md",
+      "title": "Dinding Tembok dan Kompetisi Makan di Desa Kepalan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.272688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-donasisumbangan.md",
+      "title": "Lelang Piring Kosong: Revolusi Gastronomis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.272688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Keajaiban Sebungkus Keripik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.273779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-drama-berseri.md",
+      "title": "Restoran Terlarang di Tengah Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.273779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-drama-sekolah.md",
+      "title": "Akademi Kejujuran dan Insiden Kafetaria",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.273779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-drum-alat-musik.md",
+      "title": "Kompetisi Drum dan Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.275203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ekonomi-global.md",
+      "title": "Klub Pengontrol Sendok Global",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.275203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ensiklopedia.md",
+      "title": "Ensiklopedia Kelaparan dan Klub Sore Hari",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.276272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-es-krim.md",
+      "title": "Revolusi Es Krim di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.276272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-es-teh.md",
+      "title": "Es Teh Terakhir di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.276272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-etalase-toko.md",
+      "title": "Ketika Etalase Toko Menjadi Ladang Harapan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.277726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-fairytaledongeng.md",
+      "title": "Kue dari Udang dan Ketidakmungkinan Lainnya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.277726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-fans-club.md",
+      "title": "Klub Penggemar dan Tragedi Nasi Goreng Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.278782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-fenomena-pasang-surut.md",
+      "title": "Ekspedisi Pasang Surut dan Mitos Nasi Goreng Tanpa Akhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.278782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-film-berbiaya-murah.md",
+      "title": "Sutradara Lapar dan Film Epik Nasi Bungkus",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.279780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-film-kartun.md",
+      "title": "Festival Kartun dan Sandwich Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.279780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-firaun-mesir.md",
+      "title": "Firaun, Kelaparan, dan Rahasia Roti yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.280781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-fosil.md",
+      "title": "Klub Paleo Diet yang Bangkrut Total",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.280781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi yang Membuat Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.281967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-galaksi-bintang.md",
+      "title": "Restoran Terbaik di Galaksi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.281967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-game-komputer.md",
+      "title": "Turnamen Perut Lapar dan Pemrograman",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.283076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gang-kecil.md",
+      "title": "Festival Kebab di Gang Buntu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.283076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-garam-himalaya.md",
+      "title": "Drama Kompetisi Garam Himalaya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.284345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gas-mulia.md",
+      "title": "Kelaparan di Tengah Gas yang Tak Pernah Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.284345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gaun-malam.md",
+      "title": "Gaun Malam Dan Konspirasi Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.285615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-gaya-hidup-alternatif.md",
+      "title": "Klub Diet Lasagna Satu-Sendok",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.285615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut yang Menentukan Takdir Perut",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.286678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gedung-bertingkat.md",
+      "title": "Perang Lapar di Lantai 17",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.286678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-gelembung-sabun.md",
+      "title": "Perang Besar Antara Perut Kosong dan Sabun Wangi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.287692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-geografi.md",
+      "title": "Peta Lapar dan Misteri Koordinat yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.287692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gerakan-lambat.md",
+      "title": "Perlombaan Lambat di Festival Lapar Nasional",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.288684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gerhana-bulan.md",
+      "title": "Tenda Bakso di Bawah Gerhana",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.288684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gerimis.md",
+      "title": "Revolusi Gorengan di Tengah Gerimis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.289742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gitar.md",
+      "title": "Lapar dan Gitar di Tengah Kompetisi Musik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.289742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Puasa di Lapangan Golf",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.290746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gosip-selebriti.md",
+      "title": "Sandwich, Skandal, dan Sebuah Perut Keroncong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.290746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-gunung-berapi.md",
+      "title": "Festival Sop Lava dan Keajaiban Roti Hangus",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.291848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-halilintar.md",
+      "title": "Restoran Petir dan Kejujuran yang Mematikan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.291848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-halte-bus.md",
+      "title": "Strategi Bertahan Hidup di Halte Bus yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.292906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-hantu.md",
+      "title": "Restoran Tengah Malam dan Hantu Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.292906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-harapan.md",
+      "title": "Tiga Hari Menunggu Nasi Goreng",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.294034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-harmonika.md",
+      "title": "Konser Harmonik untuk Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.294034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-harta-karun.md",
+      "title": "Misteri Peta Harta di Perut yang Keroncongan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.295150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-helm.md",
+      "title": "Helm Revolusi dan Nasi Bungkus yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.295150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-hewan-purba.md",
+      "title": "Dinosaurus, Donat, dan Diet yang Kacau",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.296198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-hujan-es.md",
+      "title": "Rencana Jenius Mengatasi Kelaparan dengan Hujan Es",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.296198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-hukum-fisika.md",
+      "title": "Ketika Kelaparan Menantang Hukum Gravitasi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.297342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Lapar dan Alfabet Baru",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.297342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-hutan-lebat.md",
+      "title": "Petualangan Perut Kosong di Hutan Tak Berujung",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.298349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-hutan-yang-lebat.md",
+      "title": "Ketika Kelaparan Menjadi Kompas",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.298349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ikan-asin.md",
+      "title": "Revolusi Ikan Asin dan Kelaparan Kolektif di Desa Pembolak-Balik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.299372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ikan-hias.md",
+      "title": "Sekolah Memasak Ikan Hias untuk Pemula yang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.299372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-ikan-hiu.md",
+      "title": "Menu Rahasia Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.300425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-ikan-mas.md",
+      "title": "Sebuah Restoran, Seekor Ikan Mas, dan Seorang Pelanggan yang Sangat Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.300425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-isi-dompet.md",
+      "title": "Strategi Sulit Mengelola Kelaparan di Tengah Isi Dompet Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.301512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-isi-kulkas.md",
+      "title": "Kulkas Kosong dan Kebohongan Besar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.301512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-isyarat-tangan.md",
+      "title": "Restoran Tanpa Piring di Kota Paling Lapar Sedunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.302577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-iuran-warga.md",
+      "title": "Kelaparan Kolektif dan Misteri Iuran yang Melelahkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.302577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-jalan-buntu.md",
+      "title": "Restoran Tengah Jalan yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.303581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-jasa-pencucian.md",
+      "title": "Perut Lapar dan Misteri Mesin Cuci",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.303581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-jejak-kaki.md",
+      "title": "Misteri Jejak Roti di Pinggir Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.304681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-joged-dangdut.md",
+      "title": "Joget Dangdut dan Perut Kosong di Desa Penari Sepiring",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.304681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-junk-food.md",
+      "title": "Restoran yang Hidup dari Rasa Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.305733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kabut-tebal.md",
+      "title": "Rapat Darurat di Desa Kabut-Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.305733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kacamata-baca.md",
+      "title": "Kelaparan di Balik Lensa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.306861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kacamata.md",
+      "title": "Ketika Kacamata Menjadi Tiket Makan Siang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.306861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kaligrafi.md",
+      "title": "Seni Lapar dan Tinta yang Menggugah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.308176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kamus.md",
+      "title": "Makan Saja Kata-Kata Itu!",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.308176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kantin-sekolah.md",
+      "title": "Revolusi Menu di Kantin Sekolah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.309313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kantong-baju.md",
+      "title": "Kantong Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.309313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kapal-karam.md",
+      "title": "Kapal Karam dan Roti Panggang yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.310524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kapal-pesiar.md",
+      "title": "Makan Malam Eksklusif di Lautan Tanpa Akhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.310524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kapal-selam.md",
+      "title": "Operasi Tuna Sarden yang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.311605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-karakter-NPC.md",
+      "title": "Restoran dengan Menu Tanpa Akhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.311605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kaset-pita.md",
+      "title": "Revolusi Diet Kaset Pita",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.312788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-keadaan-distopia.md",
+      "title": "Kompetisi Memasak Pisang Plastik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.312788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-keadaan-utopia.md",
+      "title": "Hari Dimana Semua Kenyang Tapi Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.313997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kebahagiaan.md",
+      "title": "Restoran Bahagia yang Tidak Memberi Makan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.313997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kebijakan-pajak-baru.md",
+      "title": "Pajak Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.315071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kebingungan.md",
+      "title": "Restoran Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.315071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kebosanan.md",
+      "title": "Sebuah Piknik yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.316097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kebun-sayur.md",
+      "title": "Kebun Sayur, Kelaparan, dan Revolusi yang Tak Sengaja",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.316097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kecambah.md",
+      "title": "Misteri Perang Dunia Kecambah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.317194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kedinginan.md",
+      "title": "Kantin Terakhir yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.317194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kegalauan.md",
+      "title": "Restoran Tak Kasat Mata dan Pencarian Soto Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.318196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kegiatan-merambah-pantai.md",
+      "title": "Pesta Pantai dan Penemuan Sandwich Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.318196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kehabisan-persediaan.md",
+      "title": "Kelaparan Filosofis di Kota Kecil",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.319262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kehausan.md",
+      "title": "Restoran Terakhir di Tengah-Tengah Padang Pasir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.319262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kehidupan-santai.md",
+      "title": "Filosofi Sandwich yang Terbakar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.320371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kekenyangan.md",
+      "title": "Kompetisi Gastronomi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.320371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kelelawar.md",
+      "title": "Malam Kelaparan di Markas Kelelawar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.321454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kelomanghermit-crab.md",
+      "title": "Kelomang yang Menyelamatkan Restoran",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.321454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Mie Instan Terpanjang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.322537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kepanasan.md",
+      "title": "Festival Tersialit di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.322537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kepiting.md",
+      "title": "Kepiting Sang Juru Selamat di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.323594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang yang Menolak Dimakan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.323594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-keripik.md",
+      "title": "Strategi Mengakali Lapar yang Berujung Kompetisi Keripik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.324701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kerupuk.md",
+      "title": "Perjamuan Kerupuk Terakhir di Desa Ngemil",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.324701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kesepian.md",
+      "title": "Kafe Sepi dan Sandwich yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.325840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kisah-petualangan.md",
+      "title": "Kelaparan dan Pencarian Tahu Goreng Sejati",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.325840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kliping-berita.md",
+      "title": "Klub Pecinta Kliping dan Krisis Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.326947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-koboi.md",
+      "title": "Koboi Kelaparan dan Dilema Sup Kacang Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.326947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-koleksi-perangko.md",
+      "title": "Gastronomi Perangko dan Misteri Perut Keroncong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.328268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kombinasi-warna.md",
+      "title": "Warna Lapar dan Dapur yang Keliru",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.328268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-komputer-kuantum.md",
+      "title": "Revolusi Sarapan Di Era Kuantum",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.329430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kopi-instan.md",
+      "title": "Revolusi Kopi Instan dan Perut Keroncong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.329430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kosmetik.md",
+      "title": "Salon Kelaparan yang Menghebohkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.330433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kota-bawah-tanah.md",
+      "title": "Rahasia Supir Lift dan Revolusi Kentang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.330433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kriteria-barang-mewah.md",
+      "title": "Perjamuan Kelaparan dan Standar Emas Panci Fondue",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.331577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Sepiring Harapan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.331577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Restoran Berbintang Lima Tapi Belum Ada Bintangnya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.332991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kunang-kunang.md",
+      "title": "Malam Kelaparan di Desa Kunang-Kunang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.334267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-kura-kura.md",
+      "title": "Kompetisi Memasak Perlahan dengan Kura-Kura",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.334267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.335270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lagu-pengantar-tidur.md",
+      "title": "Lapar dan Lullaby: Sebuah Kisah Absurd di Balik Tirai Malam",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.335270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi, Kelaparan, dan Sebuah Kafe yang Tidak Pernah Membuka Tirai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.336567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lapangan-kosong.md",
+      "title": "Kegalauan Perut Lapar di Tengah Lapangan Tak Berujung",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.336567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lauk-pauk.md",
+      "title": "Perjuangan Akbar untuk Nasi Padang yang Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.337692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-laut-dalam.md",
+      "title": "Perut Lapar Kapten dan Mitos Ikan Yang Tidak Bisa Dimakan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.338888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lelucon.md",
+      "title": "Klub Makan Tengah Malam",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.340301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lemari-besi.md",
+      "title": "Sebuah Pesta yang Dikunci di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.341053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-libur-panjang.md",
+      "title": "Liburan Panjang dan Makanan Tak Berujung",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.341767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-lorong-bawah-tanah.md",
+      "title": "Klub Kuliner Gelap dan Mitos Sandwich Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.341767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Sup Tomat yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.342679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lukisan-gua.md",
+      "title": "Perut Lapar dan Mitos Kuas Ajaib",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.342679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lumba-lumba.md",
+      "title": "Festival Lumba-Lumba dan Mitos Kentang Raksasa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.342679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-lupa.md",
+      "title": "Restoran Lupa Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.344144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-makan.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.344144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-makanan-fermentasi.md",
+      "title": "Penemuan Revolusioner di Desa Laparjaya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.344144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-mandi.md",
+      "title": "Menyelesaikan Krisis Kelaparan dengan Sabun yang Salah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.345556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-manusia-masa-depan.md",
+      "title": "Menu Hari Ini di Restoran Masa Depan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.345556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-manusia-purba.md",
+      "title": "Diet Ketat di Zaman Batu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.345556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-marketing.md",
+      "title": "Akademi Marketing Untuk Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.346856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-martabak.md",
+      "title": "Konspirasi Besar di Balik Martabak Terkutuk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.346856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-mata-uang-kuno.md",
+      "title": "Dinasti Bakpia dan Koin Keramat Sang Sultan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.347766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-matahari-terbenam.md",
+      "title": "Restoran Matahari Terbenam",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.347766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-matahari-terbit.md",
+      "title": "Sarapan di Tepi Matahari Terbit",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.347766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-matematika.md",
+      "title": "Teorema Kuliner Si Tukang Hitung",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.349180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-memasak.md",
+      "title": "Sebuah Restoran Dengan Menu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.349180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-membaca-terbalik.md",
+      "title": "Perpustakaan yang Menyebabkan Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.350346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-membaca.md",
+      "title": "Perpustakaan yang Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.350346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-mengantuk.md",
+      "title": "Diet Ketat di Tengah Krisis Menguap",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.351270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-mengetik.md",
+      "title": "Ketika Perut Lapar Menulis Novel Otomatis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.351270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-menguap-ngantuk.md",
+      "title": "Restoran 24 Jam dan Misteri Yawning Zest",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.351270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-mental-baja.md",
+      "title": "Strategi Menuju Makanan Terakhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.352696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-mikroskop.md",
+      "title": "Mikroskop dan Sup yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.352696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-mimpi-buruk.md",
+      "title": "Menu Rahasia Restoran Delusi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.353913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-mimpi.md",
+      "title": "Petualangan Roti Panggang dan Tukang Penyedap Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.353913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-miniatur-hewan-plastik.md",
+      "title": "Pertemuan Aneh di Festival Miniatur Plastik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.354914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman Non-Alkohol dan Kembung yang Tak Tertahankan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.355562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-minuman-soda.md",
+      "title": "Konspirasi Soda dan Perut yang Berbisik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.356068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-minyak-angin.md",
+      "title": "Aroma Lapar di Tengah Pengharapan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.356068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-monitor-CRT-hitam-putih.md",
+      "title": "Kelaparan dan Monitor CRT Hitam Putih dalam Drama Makan Siang Kantor",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.357069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-msg-monosodium-glutamat.md",
+      "title": "Akademi MSG dan Misteri Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.357069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-mumi-mesir.md",
+      "title": "Rahasia Diet Mumi Firaun",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.357069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-musik-instrumental.md",
+      "title": "Orkestra Perut Kosong di Hari Sabtu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.358509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-musim-gugur.md",
+      "title": "Hunger dan Daun yang Jatuh",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.358509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-nada-musik.md",
+      "title": "Simfoni Makan Siang Yang Tidak Berjalan Baik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.359784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-nafsu-makan.md",
+      "title": "Restoran dengan Konsep \"Antara Ada dan Lapar\"",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.360344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-nasi.md",
+      "title": "Rahasia di Balik Perburuan Nasi Tersembunyi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.361572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-naskah-kuno.md",
+      "title": "Manuskrip Sup Ayam yang Legendaris",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.361572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-nelayan.md",
+      "title": "Perdebatan Ikan di Desa Tanjung Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.362489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-nostalgia.md",
+      "title": "Warung Nasi Goreng yang Terlupakan Waktu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.362489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-novel-klasik.md",
+      "title": "Perpustakaan Terakhir dan Masalah Roti Kari",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.363646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-obat-batuk-sirup.md",
+      "title": "Konspirasi Sirup dan Kelaparan di Kecamatan Kecap Manis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.364064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-obat-nyamuk.md",
+      "title": "Operasi Lapar dan Obat Nyamuk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.364578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-olahraga-tinju.md",
+      "title": "Tinju Lapar dan Strategi Sup Mematikan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.365182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-otak-yang-cerdas.md",
+      "title": "Kompetisi Catur dan Kue Lapis Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.365766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Bekicot dengan Taruhannya Sebuah Sandwich",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.366285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-papan-reklame.md",
+      "title": "Strategi Papan Reklame dan Kelaparan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.366285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-paracetamol.md",
+      "title": "Epidemi Sakit Kepala dan Restoran Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.366285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pasar-tradisional.md",
+      "title": "Revolusi Tempe di Pasar Kebon Karet",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.367649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Pertempuran di Meja Makan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.367649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-pejalan-kaki.md",
+      "title": "Lapar dan Insiden di Trotoar Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.368948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pelangi-sore.md",
+      "title": "Warna-Warni Lapar di Tepi Senja",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.368948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pembaca-berita.md",
+      "title": "Reporter Lapar dan Sekotak Donat yang Terlupakan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.368948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-penemuan-bersejarah.md",
+      "title": "Misteri Perut Kosong dan Resep Tersembunyi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.370356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pengetahuan-trivia.md",
+      "title": "Perut Lapar dan Fakta yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.370356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-penggemukan-ternak.md",
+      "title": "Strategi Sapi Gemuk dan Kelaparan Terkendali",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.371324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-penghuni-apartemen.md",
+      "title": "Apartemen Laparik: Sebuah Kronik Kelaparan Kolektif",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.371820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-penghuni-gua.md",
+      "title": "Kompetisi Memasak Antar Gua yang Mustahil Dimenangkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.371820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-penjual-kaki-lima.md",
+      "title": "Misteri Nasi Goreng Tak Pernah Habis",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.371820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-penyakit-karangan.md",
+      "title": "Klub Diet Anti-Gravitasi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.372823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-penyu.md",
+      "title": "Penyu yang Menyusun Strategi Panggangan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.372823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-perang-makanan.md",
+      "title": "Revolusi Sendok dan Garpu di Kota Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.374410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Terlalu Lapar untuk Jadi Serius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.374900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-perbaikan-jalan.md",
+      "title": "Jalan Lapar dan Rencana Serba Salah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.375419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Mitos Masakan Tanpa Akhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.375419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Kuliner yang Membingungkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.376361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-perikanan.md",
+      "title": "Strategi Rahasia Ikan Kembung dan Sopir Truk Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.376861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-perisa-makanan-buatan.md",
+      "title": "Restoran Rasa yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.376861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-perjalaman-antariksa.md",
+      "title": "Misi Terakhir untuk Sandwich Ayam Galaksi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.376861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-perjalanan-darat.md",
+      "title": "Perjalanan Epik Demi Sebuah Mangkuk Mi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.378122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-perjalanan-laut.md",
+      "title": "Perahu Misterius dan Sandwich yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.378122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Krisis Makanan Miniatur",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.379327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-permainan-kartu.md",
+      "title": "Strategi Makan dan Bluffing",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.379807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-permainan-sulap.md",
+      "title": "Pertunjukan Sulap dan Perut Lapar di Desa Kecoa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.380319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Perut Lapar di Balik Kompetisi Besar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.380319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-permen-coklat.md",
+      "title": "Operasi Coklat di Tengah Krisis Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.381240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-permen-rasa-baru.md",
+      "title": "Revolusi Permen Rasa Nasi Goreng di Tengah Wabah Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.381240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-persaingan-antar-kementrian.md",
+      "title": "Lomba Roti Terakhir di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.382245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-persilangan-hewan-antar-spesies.md",
+      "title": "Eksperimen Kuliner Paling Aneh di Desa Karut-Marut",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.382245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kehidupan Rahasia Tumbuhan dan Misi Melawan Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.382245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pesawat-antik.md",
+      "title": "Menuju Makan Siang di Udara",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.383709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-pesta-tidak-jelas.md",
+      "title": "Pesta Makan Malam dan Perjuangan Sepotong Kue",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.383709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-peta-dunia.md",
+      "title": "Peta Dunia yang Mengubah Selera Makan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.383709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-petir-menyambar.md",
+      "title": "Restoran Kilat dan Badai Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.385109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-piano.md",
+      "title": "Konser Simfoni Perut Kosong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.385109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pikiran.md",
+      "title": "Pikiran yang Lapar dan Revolusi Sandwich",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.385109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pintu-gerbang.md",
+      "title": "Perjamuan Terlarang di Pintu Gerbang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.385109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-piring-terbang.md",
+      "title": "Piring Terbang dan Misteri Restoran yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.386521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pisau.md",
+      "title": "Pisau yang Menyelesaikan Segalanya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.386521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pistol-air.md",
+      "title": "Perang Pistol Air di Tengah Krisis Sandwich",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.387892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pizza.md",
+      "title": "Misteri Pizza yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.388338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-plester-luka.md",
+      "title": "Kompetisi Memasak yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.388824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pohon-tertinggi.md",
+      "title": "Kompetisi Memanjat Kesabaran: Pohon Tertinggi dan Roti yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.388824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-politik-nasional.md",
+      "title": "Pilihan Politik dan Sup Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.388824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pomade.md",
+      "title": "Pomade dan Kelaparan di Tengah Ambisi Perawatan Diri",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.390120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-poster-pengumuman.md",
+      "title": "Musibah Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.390120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-printer-makanan-3D.md",
+      "title": "Petualangan Perut Lapar dan Printer Makanan Pintar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.391122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-procrastination.md",
+      "title": "Restoran Konsep Baru: Diet Sambil Menunggu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.391122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-protein-shake.md",
+      "title": "Serbuk Misterius dan Kelaparan Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.392147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-pupuk-kandang.md",
+      "title": "Festival Pupuk dan Perjuangan Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.392626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-putri-duyung.md",
+      "title": "Kompetisi Memasak Putri Duyung dan Misteri Ikan Goreng yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.392626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-rakit.md",
+      "title": "Rakit Yang Membawa Masalah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.392626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rambu-lalu-lintas-baru.md",
+      "title": "Paradoks Kelaparan dan Rambu Lalu Lintas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.393945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rambut-palsu.md",
+      "title": "Kompetisi Rambut Palsu dan Sup Kentang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.394517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-ramuan-minuman.md",
+      "title": "Ramuan Ajaib yang Mengubah Lapar Jadi Kompetisi Nasional",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.395087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ransum-makanan.md",
+      "title": "Strategi Kelaparan dan Ransum Misterius",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.395087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-rasa-malas.md",
+      "title": "Perdebatan Filosofis di Warung Makan Cepat Saji",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.396151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-rasa-penasaran.md",
+      "title": "Restoran Jam Tiga Pagi dan Misteri Sup Bening",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.396151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rasi-bintang.md",
+      "title": "Restoran Rasi Bintang dan Piring Kosong yang Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.397408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rawa-yang-seram.md",
+      "title": "Perang Dingin Antara Bakso dan Rawa Berkabut",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.397903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-rejeki-nomplok.md",
+      "title": "Kekayaan Tiba-Tiba dan Perut yang Menyanyikan Opera",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.397903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-reklamasi-pantai.md",
+      "title": "Ketika Kepiting Itu Mengajukan Gugatan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.398829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rempah-rempah.md",
+      "title": "Rahasia Kompetisi Memasak Paling Tragis di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.398829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-rental-kendaraan-aneh.md",
+      "title": "Bisnis Sewa Kendaraan dan Makanan yang Terjebak di Tengah Kekacauan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.399727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek yang Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.400222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-restoran.md",
+      "title": "Restoran Terbaik yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.400222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-ribuan-akun-gmail.md",
+      "title": "Operasi Nasi Kotak dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.401224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-robot.md",
+      "title": "Robot Lapar dan Masalah Krusial Restoran",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.401224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rumah-kosong.md",
+      "title": "Rumah Kosong Dan Perut Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.401224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-rusa.md",
+      "title": "Rusa Remeh dan Perut Kosong di Tengah Kehidupan Modern",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.403272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.404325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Betapa Sulitnya Menjadi Samurai di Era Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.404325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.405343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-science-fiction.md",
+      "title": "Masakan Kosmik dan Kelaparan Kolosal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.406370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sejarah.md",
+      "title": "Revolusi Garpu dan Sendok",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.406370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kelaparan untuk Para Penjahat Super Pemula",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.407393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-selfie.md",
+      "title": "Kelaparan di Tengah Kompetisi Selfie Terkonyol",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.407393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-semak-belukar.md",
+      "title": "Sebuah Rencana Revolusioner di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.408426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-semboyan-perusahaan.md",
+      "title": "Karyawan Lapar dan Semboyan yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.408426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-senapan-mainan.md",
+      "title": "Perburuan Kue Tart Terakhir di Supermarket Sungsang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.409450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-seniman-jalanan.md",
+      "title": "Opera Perut Kosong di Trotoar Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.409450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sepatu-berhak-tinggi.md",
+      "title": "Kelaparan dan Sepatu Berhak Tinggi di Tengah Hutan Kota",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.409450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Nasi Goreng Terakhir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.410474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Nasi Goreng Tak Kasatmata",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.411525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-serangan-hama.md",
+      "title": "Perang Besar Melawan Lobster Tanpa Rasa Bersalah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.411525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-serangga.md",
+      "title": "Puasa dan Pasukan Semut Yang Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.412544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-siaran-radio.md",
+      "title": "Stasiun Radio dan Revolusi Perut Keroncong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.412544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sinar-laser.md",
+      "title": "Restoran Lapar Laser",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.413558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-singkongubi.md",
+      "title": "Misteri Lapar Nasional dan Kasus Ubi yang Menghilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.413558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sinyal-asap.md",
+      "title": "Barbekyu Kelaparan dan Drama Sinyal Asap di Perkemahan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.414572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sirkus.md",
+      "title": "Sirkus Kelaparan dan Misteri Kentang Goreng Tak Terlihat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.414572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sistem-operasi-DOS.md",
+      "title": "Misi Berbahaya di Kafe Cyber DOS",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.414572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sketsa-wajah.md",
+      "title": "Kompetisi Sketsa Wajah di Tengah Krisis Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.415592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-skripsi-mahasiswa.md",
+      "title": "Kekacauan Skripsi dan Perut Kosong Mahasiswa Abadi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.415592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-soto-jenis-baru.md",
+      "title": "Rahasia Soto Rasa Kejujuran di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.416624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sound-effects.md",
+      "title": "Simfoni Perut Lapar di Kafe Sonata",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.416624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-spidol-warna.md",
+      "title": "Kelaparan dan Spidol Warna dalam Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.417648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Snack yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.417648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-suara-atau-jejak-hewan.md",
+      "title": "Rencana Besar untuk Menangkap Sumber Misterius Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.418673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-suara-bising.md",
+      "title": "Restoran Suara Piring Beradu",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.418673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-suara-jangkrik.md",
+      "title": "Jangkrik Jenius dan Rencana Makan Malam yang Rumit",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.418673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sumber-energi.md",
+      "title": "Revolusi Bubur Energi di Desa Lapar Jaya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.419790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sumpit.md",
+      "title": "Sumpit Terakhir di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.419790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-sungai.md",
+      "title": "Puasa Mendayung di Sungai Penuh Misteri",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.420814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-sunyi-senyap.md",
+      "title": "Restoran Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.420814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-supermarket.md",
+      "title": "Supermarket Paling Lapar di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.421818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-supernova-bintang.md",
+      "title": "Pernikahan Kosmis di Tengah Krisis Pangan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.421818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Harapan yang Keliru",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.421818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-surplus-panen.md",
+      "title": "Festival Panen Tapi Semua Lapar",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.422897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-suvenir-wisata.md",
+      "title": "Toko Cenderamata dan Lapar Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.422897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-taman-bunga-liar.md",
+      "title": "Festival Keju dan Sekuntum Mawar yang Salah Kaprah",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.423921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tambak-ikan.md",
+      "title": "Rahasia Insinyur Gila dan Tambak Ikan Pemakan Angka",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.423921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tanaman-karnivora.md",
+      "title": "Revolusi Salad Daging di Desa Pucuk Hijau",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.424938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tanaman-langka.md",
+      "title": "Ladang Lobak yang Membenci Manusia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.424938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Bayam Super dan Kompetisi Makan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.424938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tanda-baca-tambahan.md",
+      "title": "Festival Lapar dan Tanda Baca yang Meledak",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.425960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tanda-tangan.md",
+      "title": "Perburuan Tanda Tangan untuk Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.425960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tarian-hujan.md",
+      "title": "Ketika Tarian Hujan Menjadi Bisnis Keluarga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.426994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Kelaparan yang Tak Terduga",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.426994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tata-bahasa.md",
+      "title": "Puisi Lapar dan Revolusi Tata Bahasa",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.428015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-teka-teki.md",
+      "title": "Teka-Teki Terselip dalam Sepiring Kacang Polong",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.428015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-telegram.md",
+      "title": "Revolusi Telegram dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.429046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-telepati.md",
+      "title": "Restoran Telepati dan Kelaparan Kolektif",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.429046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-telur-mata-sapi.md",
+      "title": "Ketika Kelaparan Menjadi Sebuah Seni Kuliner",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.430070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tenaga-nuklir.md",
+      "title": "Makan Siang di Tengah Krisis Nuklir",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.430070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-teropong.md",
+      "title": "Klub Teropong dan Insiden Nasi Goreng Kosmik",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.431096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tersandung.md",
+      "title": "Ketika Sebuah Sandwich Mengubah Segalanya",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.431096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-tidur.md",
+      "title": "Konspirasi Mimpi di Balik Roti Lapis yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.432123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-toko-buku-loak.md",
+      "title": "Keajaiban Diskon 90 Persen dan Sup Buku",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.432123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tokoh-figuran.md",
+      "title": "Hari Tanpa Nama di Warung Pecel",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.433153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Perut yang Berbunyi",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.433153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-traktiran.md",
+      "title": "Festival Makan Gratis dan Pesta Lapar yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.434179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-traktor.md",
+      "title": "Traktor dan Revolusi Nasi Goreng",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.434179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-trenggiling.md",
+      "title": "Trenggiling dan Sup Primordial",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.434179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-tulisan-sandi.md",
+      "title": "Klub Dekripsi dan Makan Siang yang Tidak Pernah Tiba",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.435247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Warung Nasi Goreng yang Selalu Kehabisan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.435247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-udara-pegunungan.md",
+      "title": "Pendaki yang Lupa Bekal dan Filosofi Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.436272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-ukiran-tangan.md",
+      "title": "Kursus Ukiran Tangan dan Krisis Kelaparan di Desa Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.436272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-vampir.md",
+      "title": "Count Dracula dan Sandwich Sarden yang Hilang",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.437303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-vitamin-C.md",
+      "title": "Klub Jeruk dan Krisis Kelaparan di Desa Citrusville",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.437303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-waktu.md",
+      "title": "Dilema Jamur Aurelius dan Sandwich yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.438327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-warung-pojok.md",
+      "title": "Kelaparan yang Melawan Logika dan Warung Pojok yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.438778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Konflik Were-Hamster dan Mie Instan di Tengah Kelaparan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.438778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-wisata-alam.md",
+      "title": "Tamasya Tak Kenyang di Bukit Pucat",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.439780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-wisata-kota.md",
+      "title": "Turis Lapar dan Pemandu dengan Selera yang Buruk",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.439780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-zebra.md",
+      "title": "Safari Kelaparan yang Tak Direncanakan",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.440806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelaparan-zombie.md",
+      "title": "Restoran Terakhir di Akhir Dunia",
+      "path": "chatgpt/benda/Kelaparan/kelaparan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:55.440806+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1734,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1734,
+  "lastUpdated": "2025-05-09T03:22:07.656921+00:00"
+}

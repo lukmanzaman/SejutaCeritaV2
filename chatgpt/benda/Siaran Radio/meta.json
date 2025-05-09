@@ -1,0 +1,3512 @@
+{
+  "name": "Siaran Radio",
+  "path": "chatgpt/benda/Siaran Radio",
+  "files": [
+    {
+      "name": "siaran-radio-Ayam.md",
+      "title": "Penyiar Radio dan Ayam Berbakat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.622267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Balon-Udara.md",
+      "title": "Siaran Radio dan Balon Udara serta Kegagalan yang Direncanakan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.622267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Ban-Bekas.md",
+      "title": "Radio Ban dan Misteri Suara Tak Terduga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.623404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Bantal-Guling.md",
+      "title": "Siaran Radio Pagi dan Rahasia Bantal Guling",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.623404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Batu-Bata.md",
+      "title": "Siaran Radio dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.624406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Bawang-Putih.md",
+      "title": "Operasi Rahasia DJ Bawang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.624749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Bebek.md",
+      "title": "Bebek yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.625215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Beras.md",
+      "title": "Frekuensi Beras Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.625215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Botol-Kaca.md",
+      "title": "Siaran Radio yang Mengubah Dunia dengan Botol Kaca",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.625215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Buku-Catatan.md",
+      "title": "Siaran Radio dan Buku Catatan Paling Ajaib di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.626271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Bunga-Mawar.md",
+      "title": "Bunga Mawar di Frekuensi 91.7 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.626271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Cendol.md",
+      "title": "Sebuah Siaran Radio dan Misteri Cendol yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.627528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Cermin.md",
+      "title": "Radio dan Cermin yang Tak Bisa Dipercaya",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.627528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Cokelat-Batangan.md",
+      "title": "Perburuan Cokelat Batangan di Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.628686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Tersesat di Gelombang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.628686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.629567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Donat.md",
+      "title": "Donat, Radio, dan Misteri Krisis Gula Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.630469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Drama-Radio.md",
+      "title": "Kekacauan di Frekuensi 88.8",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.630469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Ember-air.md",
+      "title": "Siaran Radio dan Ember Air yang Membuat Geger Kota",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.631531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Gamelan.md",
+      "title": "Gamelan FM dan Revolusi Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.631531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Gelas.md",
+      "title": "Gelas-Gelas Revolusi Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.631531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Gudang.md",
+      "title": "Gudang dan Siaran Radio FM 99.9 Kebenaran Parsial",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.632540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Halaman-rumah.md",
+      "title": "Siaran Radio Tengah Malam dan Misteri Halaman Rumah yang Tak Terduga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.632540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Ikan-tuna.md",
+      "title": "Frekuensi Tuna yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.633695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.633695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Jam-Dinding.md",
+      "title": "Jam Dinding yang Selalu Salah Tapi Tidak Pernah Terlambat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.634584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Jendela.md",
+      "title": "Siaran Radio Misterius di Balik Jendela yang Salah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.635055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Jeruk.md",
+      "title": "Jeruk FM dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.635055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Kacang.md",
+      "title": "Siaran Radio dan Kacang yang Mengubah Takdir",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.636057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Kalkulator.md",
+      "title": "Kalkulator, Gelombang Radio, dan Sebuah Konspirasi Luar Biasa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.636057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kambing.md",
+      "title": "Frekuensi Rahasia di Ladang Kambing",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.636057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Kasur.md",
+      "title": "Bengkel Kasur dan Siaran Radio Paling Absurd di Kota",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.637376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kebun-binatang.md",
+      "title": "Siaran Malam dan Misteri Kandang Jeruk",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.637827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Keju.md",
+      "title": "Skandal Keju di Gelombang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.637827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kendi-Tanah-Liat.md",
+      "title": "Frekuensi Aneh dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.638829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kentang-Goreng.md",
+      "title": "Radio Kentang dan Drama Renyah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.639225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kerajinan-tangan.md",
+      "title": "Kelas Radio dan Revolusi Rajut Simultan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.639225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Keranjang.md",
+      "title": "Siaran Radio dan Fenomena Keranjang Menghilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.640156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kereta-Api.md",
+      "title": "Jalur Radio Menuju Kekacauan Stasiun",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.640156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kertas.md",
+      "title": "Gelombang Radio dan Kertas yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.640156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kipas-Angin.md",
+      "title": "Revolusi Frekuensi dan Angin Tak Terduga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.641427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Frekuensi FM yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.641427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Korek-Api.md",
+      "title": "Korek Api Terakhir dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.643084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Kue-lebaran.md",
+      "title": "Frekuensi Kue Lebaran",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.643084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Kunci-Gembok.md",
+      "title": "Siaran Radio Rahasia dan Misteri Kunci Gembok yang Tidak Sengaja",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.643991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.644461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Lem-Uhu.md",
+      "title": "Kacau Siaran Radio dan Lem Uhu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.644461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Lilin.md",
+      "title": "Misteri Siaran Radio dan Lilin Ajaib",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.645333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Lonceng.md",
+      "title": "Siaran Radio yang Mengubah Lonceng Jadi Tren Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.645333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Madu-Murni.md",
+      "title": "Siaran Radio Terakhir yang Manis dan Lengket",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.645333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Mainan-Anak-anak.md",
+      "title": "Kekacauan Siaran Radio dan Bebek Karet",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.645333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Mangga.md",
+      "title": "Siaran Radio Mangga FM dan Misteri Aroma Tropis",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.647121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Meja.md",
+      "title": "Siaran Radio Paling Meja di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.647121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Menu-sarapan.md",
+      "title": "Biskuit Udara dan Frekuensi Sarapan FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.647121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Mie-Instan.md",
+      "title": "Mie Instan dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.648528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Nanas-Kaleng.md",
+      "title": "DJ Nanas dan Rahasia Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.649018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Nyamuk.md",
+      "title": "Frekuensi Nyamuk FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.649018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Obeng.md",
+      "title": "Obeng, Siaran Radio, dan Konspirasi Penyiar Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.649018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Oreo.md",
+      "title": "Siaran Radio Terakhir dan Sepaket Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.650429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Pakan-Ternak.md",
+      "title": "Radio FM dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.650429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Paku.md",
+      "title": "Radio Paku FM dan Kisah Penguasa Udara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.650429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Panci.md",
+      "title": "Kehebohan Pancaster FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.650429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Patung.md",
+      "title": "Patung Berbicara yang Tidak Pernah Berbicara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.651897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Pelelangan.md",
+      "title": "Lelang Radio yang Mengubah Hidup Orang-Orang dengan Menggelikan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.652581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Permen-Karet.md",
+      "title": "Stasiun Radio dan Permen Karet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.652581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Piring.md",
+      "title": "Piring Piringan dan Frekuensi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.652581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Pisang.md",
+      "title": "Pisang FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.653901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Pohon-kelapa.md",
+      "title": "Frekuensi Pohon Kelapa yang Membingungkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.653901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Roti-Bakar.md",
+      "title": "Konspirasi Roti Bakar dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.655115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Roti-Tawar.md",
+      "title": "Roti Tawar dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.655115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sabun.md",
+      "title": "Sabun FM dan Sinyal yang Membingungkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.656471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Sandal-Jepit.md",
+      "title": "Sandal Jepit FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.656942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sapi.md",
+      "title": "Radio FM dan Sapi Bernama Tuti",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.656942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sapu-Lidi.md",
+      "title": "Ketika Sapu Lidi Meretas Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.657944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Selai-Kacang.md",
+      "title": "Ketika Radio dan Selai Kacang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.658300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Selang-Air.md",
+      "title": "Frekuensi Selang Air FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.658300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Semangka.md",
+      "title": "Stasiun Radio dan Misteri Semangka yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.659193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sendok-garpu.md",
+      "title": "Acara Radio dan Sendok Garpu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.659193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sepatu.md",
+      "title": "Frekuensi Sepatu FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.659193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Setrika.md",
+      "title": "Frekuensi Panas dan Setrika Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.660610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sikat-Gigi.md",
+      "title": "Gelombang FM dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.660610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sisir.md",
+      "title": "Skandal Sisir di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.661515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Sofa.md",
+      "title": "Sofa yang Menjadi Berita Utama",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.662100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sosis.md",
+      "title": "Radio Sosis FM dan Misteri Resep Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.662671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Sprei.md",
+      "title": "Sprei FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.663594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Susu-Kaleng.md",
+      "title": "Kegemparan Di Balik Frekuensi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.663594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Tanaman-hias.md",
+      "title": "Radio Merambat di Daun Monstera",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.663594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Tas-Sekolah.md",
+      "title": "Gelombang Frekuensi FM dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.664974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Teh-Hijau.md",
+      "title": "DJ Teh Hijau dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.664974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Telur-Asin.md",
+      "title": "Keajaiban Radio dan Fenomena Telur Asin",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.665783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Frekuensi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.665783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Terompet.md",
+      "title": "Orkestra Tengah Malam di Gelombang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.667001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Topi-Jerami.md",
+      "title": "Stasiun Radio dan Konspirasi Topi Jerami",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.667001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-Uang-receh.md",
+      "title": "Frekuensi Koin dan Masalah Kecil yang Menggelegar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.667899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Udang-Goreng.md",
+      "title": "Menu Rahasia Udang Goreng FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.667899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Wortel.md",
+      "title": "Siaran Radio, Wortel, dan Konspirasi Gizi Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.667899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-Yoghurt.md",
+      "title": "Stasiun Radio dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.668977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-action-figure.md",
+      "title": "Siaran Radio dan Misteri Aksi Figur",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.668977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-akrobat.md",
+      "title": "Sirkus Udara FM: Ketika Radio Bertemu Akrobat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.670203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-akuarium.md",
+      "title": "Gelombang Radio di Dasar Akuarium",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.670749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-album-foto.md",
+      "title": "Album Foto yang Tertukar di Udara Siaran",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.671234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-alien-miskroskopis.md",
+      "title": "Frekuensi Aneh dan Makhluk Kecil yang Terlalu Pintar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.671234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-alternatif-dari-internet.md",
+      "title": "Revolusi Radio dan Perang Digital di Desa Lembah Antena",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.672236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-alun-alun.md",
+      "title": "Siaran Radio yang Mengubah Semua",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.672236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-alur-cerita.md",
+      "title": "Stasiun Radio Terakhir di Dunia yang Memutar Lagu Lama",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.672236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-anggota-DPR.md",
+      "title": "Operasi Rahasia Siaran Radio di Komisi Kesejahteraan Publik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.673236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-angin-ribut.md",
+      "title": "Angin Ribut di Frekuensi 99.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.673870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-angin.md",
+      "title": "Badai Siaran FM dan Misteri Angin Berbisik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.673870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-anjing-laut.md",
+      "title": "Siaran Radio dan Anjing Laut yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.673870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Suara yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.674872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-arsip-rahasia.md",
+      "title": "Arsip Rahasia Stasiun Radio Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.675588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-asam-cuka.md",
+      "title": "Frekuensi Asam dan Gelombang Humor",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.676072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi FM dan Frekuensi Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.676072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-audisi-superhero.md",
+      "title": "Audisi Superhero di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.677074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-awan-mendung.md",
+      "title": "DJ Radio dan Awan yang Terlalu Mengambil Peran",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.677074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ayam-goreng.md",
+      "title": "Ayam Goreng yang Tersiar di Gelombang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.677074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-badai-salju.md",
+      "title": "DJ Radio dan Badai Salju yang Terlalu Personal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.677074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bajak-laut.md",
+      "title": "Bajak Laut FM dan Frekuensi Tersesat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.679159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-baju-baru.md",
+      "title": "Fashion FM dan Insiden Baju yang Tidak Terlihat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.680043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-baju-bekas.md",
+      "title": "Radio dan Misteri di Balik Baju Bekas",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.680043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-baju-hazmat.md",
+      "title": "Kehebohan Siaran Radio dan Misteri Baju Hazmat di Kota Tepi Sungai",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.681046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bakso.md",
+      "title": "Bakso FM dan Konspirasi Kuah Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.681046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-balsem-gosok.md",
+      "title": "Siaran Radio dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.681046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-banjir.md",
+      "title": "Banjir, Radio, dan Kambing yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.682317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Radio Lokal Menjadi Pusat Perlawanan Barang Tidak Berguna",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.682317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-barang-retro.md",
+      "title": "Konspirasi Piringan Hitam Radio Frekuensi Rendah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.682317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-barang-teraneh-yang-dijual-online.md",
+      "title": "Stasiun Radio dan Panduan Belanja yang Hampir Membawa Bencana",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.683818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bayangan.md",
+      "title": "Bayangan di Balik Gelombang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.683818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bedak-talkum.md",
+      "title": "Penyiar Radio yang Terjebak dalam Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.684830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bekal-makanan.md",
+      "title": "Siaran Radio Sarapan Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.684830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bekal-piknik.md",
+      "title": "Piknik Radio dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.684830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-belalang.md",
+      "title": "Kegilaan Radio dan Konspirasi Belalang di Pojok Desa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.686184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-belanja-bulanan.md",
+      "title": "Drama Belanja Bulanan dan Siaran Radio yang Aneh",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.686184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-benda-luar-angkasa-supermassive.md",
+      "title": "Galaksi FM dan Lubang Hitam Paling Populer Sejagat Raya",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.686184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berenang.md",
+      "title": "Gelombang Radio dan Kolam Renang Kompetitif",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.687299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berita-dunia.md",
+      "title": "Radio Nasional dan Berita Dunia: Sebuah Kekacauan Logis",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.687299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berjalan-mundur.md",
+      "title": "Frekuensi Mundur FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.688316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berkedip.md",
+      "title": "Kelompok Studi Radiokedip dan Teori Konspirasi Mata Terbuka",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.688316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berkemah.md",
+      "title": "Siaran Malam di Hutan Tropis",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.689360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berkeringat.md",
+      "title": "Stasiun Radio dan Misteri Keringat yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.689360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-berlari.md",
+      "title": "Keanehan di Stasiun Radio Lari Pagi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.690381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bernyanyi.md",
+      "title": "Siaran Radio Tengah Malam dan Klub Bernyanyi Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.690381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bersih-bersih-mingguan.md",
+      "title": "Frekuensi Kain Pel",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.691388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bersin.md",
+      "title": "Skandal Bersin di Balik Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.692513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-beruang.md",
+      "title": "Siaran Radio dan Beruang yang Membenci Antena",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.692513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bicara-cepat.md",
+      "title": "Kacau Balau di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.693426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bintang-jatuh.md",
+      "title": "Langit Malam dan Frekuensi Kacau",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.693426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bintang-laut.md",
+      "title": "Kisah Siaran Radio di Tengah Invasi Bintang Laut",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.694428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-biografi.md",
+      "title": "Biografi yang Terputus oleh Frekuensi Sial",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.694428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bioluminescence.md",
+      "title": "Radio Kegelapan dan Ikan Neon",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.695180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-biskuit.md",
+      "title": "Biskuit Radio FM dan Frekuensi Renyah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.695180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bisnis-kripto-abal-abal.md",
+      "title": "Siaran Radio Tengah Malam dan Skandal Kripto \"Pasti Kaya\"",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.696341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-bola-plastik.md",
+      "title": "Bola Plastik dan Siaran Radio Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.696341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bonus-pembelian.md",
+      "title": "Diskon Radio dan Bencana Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.697135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-buah-ara.md",
+      "title": "Radio dan Buah Ara sebagai Senjata Revolusi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.697135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-buah-labu.md",
+      "title": "Labu FM dan Misteri Frekuensi 88.8",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.698088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-buah-segar.md",
+      "title": "Radio dan Buah Segar di Tengah Kekacauan Kota",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.698566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-budaya-amerika-americana.md",
+      "title": "Stasiun Radio AM dan Misteri Jingle Donat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.699055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-budaya-jepang.md",
+      "title": "Radio Samurai dan Kompetisi Soba Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.699055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-budaya-mesir-kuno.md",
+      "title": "Stasiun Radio Piramida FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.699055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-budaya-mesopotamia-kuno.md",
+      "title": "Penyiaran Langsung dari Ziggurat FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.700345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-budaya-viking.md",
+      "title": "Radio Viking FM Menyapa Masa Kini",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.700345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Radio untuk Kehidupan yang Salah Frekuensi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.701512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-bulan-purnama.md",
+      "title": "Siaran Radio di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.702204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-burung-bangau.md",
+      "title": "Burung Bangau dan Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.702204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-burung-merak.md",
+      "title": "Burung Merak dan Radio yang Tak Pernah Mati",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.703153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-burung-merpati-pos.md",
+      "title": "Revolusi Komunikasi dengan Kelebatan Sayap",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.703153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Radio FM 109.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.704087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-burung-unta.md",
+      "title": "Radio Burung Unta dan Misteri Penyiar Tertukar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.704615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-cabai.md",
+      "title": "Cabai dan Frekuensi FM yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.704615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Studio Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.706474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-cegukan.md",
+      "title": "Studio Kacau dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.706958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-cerita-The-Lord-of-the-Rings.md",
+      "title": "Anak Magang dan Radio Pusaka Gandalf FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.707489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-cerita-pendek.md",
+      "title": "Radio dan Cerita Pendek dalam Kekacauan yang Terlalu Rapi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.707976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-cerobong-asap.md",
+      "title": "Cerobong Asap FM dan Fenomena Kabut Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.707976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu FM dan Misteri Steak yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.708893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-danau.md",
+      "title": "Siaran Radio Misterius di Tengah Danau",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.708893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-daur-ulang.md",
+      "title": "Stasiun Radio yang Menyiarkan Limbah Plastik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.708893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-desain-font.md",
+      "title": "Stasiun Radio dan Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.710250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-desain-logo.md",
+      "title": "Rekayasa Logo dan Frekuensi Radio yang Tak Terkendali",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.710806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-dinding-tembok.md",
+      "title": "Siaran Radio Terakhir di Balik Tembok",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.711391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-donasisumbangan.md",
+      "title": "Radio dan Donasi yang Menyelamatkan Dunia (Atau Tidak Sama Sekali)",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.711932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.712551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-drama-berseri.md",
+      "title": "Misteri Udara Semesta FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.713109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-drama-sekolah.md",
+      "title": "Drama Radio di Sekolah Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.713109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-drum-alat-musik.md",
+      "title": "Siaran Radio yang Membahana di Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.714253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-ekonomi-global.md",
+      "title": "Ekonomi Global dan Radio Siaran Sarapan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.714253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-ensiklopedia.md",
+      "title": "Perjalanan Tak Terduga Menuju Kamus Radio Universal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.714253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-es-krim.md",
+      "title": "Es Krim dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.715801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-es-teh.md",
+      "title": "Penyiar Radio dan Revolusi Es Teh",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.715801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-etalase-toko.md",
+      "title": "Siaran Radio dan Jendela Toko yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.716802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-fairytaledongeng.md",
+      "title": "Stasiun Radio yang Menyiarkan Dongeng Nyata",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.717347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-fans-club.md",
+      "title": "Klub Penggemar Radio Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.717891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-fenomena-pasang-surut.md",
+      "title": "Pasang Surut FM dan Misteri Gelombang Laut",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.718400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-film-berbiaya-murah.md",
+      "title": "Kisah Cerdas Stasiun Radio dan Sutradara Film Hemat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.718400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-film-kartun.md",
+      "title": "Kompetisi Radio Kartun Paling Absurd di Kota",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.718400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-firaun-mesir.md",
+      "title": "Radio Firaun FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.719960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-fosil.md",
+      "title": "Radio Purba dan Fosil yang Terlupakan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.719960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-funitur-jenis-baru.md",
+      "title": "Sofa yang Mengguncang Dunia Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.720923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-galaksi-bintang.md",
+      "title": "Frekuensi Kosmik dan Dilema Penyiar Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.721424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-game-komputer.md",
+      "title": "Ketika Radio Lokal Jadi Raja Dunia Game",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.721918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gang-kecil.md",
+      "title": "Penyiar Radio dan Gang yang Terlalu Sempit",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.722422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya dalam Jaringan Radio Lokal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.722964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gas-mulia.md",
+      "title": "Radio Helium FM dan Misteri Suara Konyol",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.722964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-gaun-malam.md",
+      "title": "Gaun Malam dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.722964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-gaya-hidup-alternatif.md",
+      "title": "Frekuensi Alternatif",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.724369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gaya-potongan-rambut.md",
+      "title": "Frekuensi FM dan Fenomena Rambut Spiral",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.724878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gedung-bertingkat.md",
+      "title": "Gedung Radio Yang Selalu Salah Frekuensi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.725456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-gelembung-sabun.md",
+      "title": "Radio Sabun: Revolusi Penyiaran di Kota Buih-Buih",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.725456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-geografi.md",
+      "title": "Kartografer dan Gelombang Frekuensi Fantastis",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.726380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gerakan-lambat.md",
+      "title": "Stasiun Radio Paling Lambat di Galaksi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.726928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Siaran Radio yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.726928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gerimis.md",
+      "title": "Penyiar Radio dan Gerimis yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.728546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gitar.md",
+      "title": "Frekuensi Rahasia dan Gitar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.728546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Siaran Radio Paling Nyeleneh di Seantero Negeri",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.729549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-gosip-selebriti.md",
+      "title": "Stasiun Radio Gosip dan Misteri Kucing Bermuka Dua",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.729909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-gunung-berapi.md",
+      "title": "Radio Lava FM dan Misteri Letusan Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.729909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-halilintar.md",
+      "title": "Geluduk FM dan Konspirasi Pawang Halilintar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.730915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-halte-bus.md",
+      "title": "Halte Bus dan Siaran Radio yang Mengubah Hidup",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.730915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-hantu.md",
+      "title": "Siaran Malam dan Klub Hantu di Bawah Studio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.730915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-harapan.md",
+      "title": "Harapan yang Dipancarkan di Frekuensi Aneh",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.732328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-harmonika.md",
+      "title": "Konspirasi Siaran Radio dan Harmonika di Desa Pulukerto",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.732328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-harta-karun.md",
+      "title": "Harta Karun di Gelombang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.732328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-helm.md",
+      "title": "Helm Pintar dan Siaran Radio yang Tidak Sengaja",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.733890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-hewan-purba.md",
+      "title": "Stasiun Radio Terakhir di Zaman Kapur",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.734390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-hujan-es.md",
+      "title": "Hujan Es dan Siaran Radio Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.734390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-hukum-fisika.md",
+      "title": "Frekuensi Gelombang dan Kucing yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.735392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-huruf-huruf-baru-di-alfabet.md",
+      "title": "Stasiun Radio dan Huruf-Huruf yang Hilang dari Alfabet",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.735814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-hutan-lebat.md",
+      "title": "Siaran Radio yang Terjebak di Hutan Lebat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.736373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-hutan-yang-lebat.md",
+      "title": "Siaran Radio Terakhir dari Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.736373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ikan-asin.md",
+      "title": "Frekuensi FM dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.736373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-ikan-hias.md",
+      "title": "Pertemuan Rahasia antara Radio dan Ikan Cupang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.737795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-ikan-hiu.md",
+      "title": "Gelombang Air dan Frekuensi Hiu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.738356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ikan-mas.md",
+      "title": "Siaran Radio Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.738934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-isi-dompet.md",
+      "title": "Frekuensi Dompet Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.739940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-isi-kulkas.md",
+      "title": "Siaran Radio dan Misteri Keajaiban Kulkas",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.740424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-isyarat-tangan.md",
+      "title": "Penyiar Radio yang Mengisyaratkan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.740424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-iuran-warga.md",
+      "title": "Stasiun Radio dan Insiden Iuran Warga yang Menghebohkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.741427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-jalan-buntu.md",
+      "title": "Penyiaran Radio yang Tersesat di Jalan Buntu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.741427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-jasa-pencucian.md",
+      "title": "Radio Detergen 101 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.741427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-jejak-kaki.md",
+      "title": "Jejak Misterius di Studio Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.742835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-joged-dangdut.md",
+      "title": "Ketika Siaran Radio Mengubah Joged Dangdut Menjadi Ritual Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.743333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-junk-food.md",
+      "title": "Stasiun Radio dengan Cita Rasa Keripik Kentang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.743333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kabut-tebal.md",
+      "title": "Kabut FM: Siaran Radio di Tengah Kehilangan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.744228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kacamata-baca.md",
+      "title": "Siaran Radio dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.744228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kacamata.md",
+      "title": "Gelombang Misterius dan Lensa Pengamat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.745130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kaligrafi.md",
+      "title": "Siaran Radio Misterius dan Kompetisi Kaligrafi Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.745616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kamus.md",
+      "title": "Kamus yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.745616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kantin-sekolah.md",
+      "title": "Kantin FM dan Misteri Nugget Tak Terdefinisi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.746618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kantong-baju.md",
+      "title": "Misteri Frekuensi FM dan Kantong Ajaib Pak Harman",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.746618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kapal-karam.md",
+      "title": "Kapal Karam di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.746618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kapal-pesiar.md",
+      "title": "Siaran Radio di Tengah Lautan Absurd",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.748256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kapal-selam.md",
+      "title": "Siaran Radio Bawah Laut Yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.749287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-karakter-NPC.md",
+      "title": "Frekuensi Misterius di Kota Pixel",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.750313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita FM 88.8",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.750313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-keadaan-distopia.md",
+      "title": "Siaran Radio di Dunia yang Tak Lagi Punya Kopi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.751326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-keadaan-utopia.md",
+      "title": "Frekuensi Utopia FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.752340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kebahagiaan.md",
+      "title": "Keajaiban Gelombang FM 99,9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.752340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kebijakan-pajak-baru.md",
+      "title": "Siaran Radio Pajak FM dan Revolusi Pengurang Duka Tagihan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.753365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kebingungan.md",
+      "title": "Radio Pagi dan Misteri yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.753365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kebosanan.md",
+      "title": "DJ Radio, Kucing, dan Sandwich Tuna",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.754390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kebun-sayur.md",
+      "title": "Siaran Radio dan Kebun Sayur yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.754390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kecambah.md",
+      "title": "Kecambah FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.755414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kedinginan.md",
+      "title": "Stasiun Radio yang Membeku",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.755414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kegalauan.md",
+      "title": "Radio Galau FM dan Dilema Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.756439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kegiatan-merambah-pantai.md",
+      "title": "Radio Pantai dan Misteri Buntelan Kerang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.756439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kehabisan-persediaan.md",
+      "title": "Kekacauan Radio dan Misteri Sarden yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.757457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kehausan.md",
+      "title": "Kegagalan Parah Stasiun Radio FM 104.7 dan Krisis Kehausan Massal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.757457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kehidupan-santai.md",
+      "title": "Radio Kopi dan Misteri yang Tak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.758480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kekenyangan.md",
+      "title": "DJ Radio dan Masalah Perut Malapetaka",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.758480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kelaparan.md",
+      "title": "Gelombang Radio dan Perut yang Melolong",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.758480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kelelawar.md",
+      "title": "Malam yang Penuh Kelelawar dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.759504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kelomanghermit-crab.md",
+      "title": "Stasiun Radio Kelomang FM dan Misteri Rumah Mini",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.759504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kendang-alat-musik.md",
+      "title": "Siaran Radio Penuh Tabuhan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.760529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kepanasan.md",
+      "title": "Kondensor Mikrofon dan Lelucon Tentang Panas",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.760529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kepiting.md",
+      "title": "Gelombang Keajaiban Kepiting FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.761578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Radio Kerang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.761578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-keripik.md",
+      "title": "Siaran Radio Penuh Keripik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.762603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kerupuk.md",
+      "title": "Siaran Kerupuk FM dan Konspirasi Renyah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.762603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kesepian.md",
+      "title": "Frekuensi Kesepian di Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.763627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kisah-petualangan.md",
+      "title": "Siaran Radio Tengah Malam yang Tidak Biasa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.764668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kliping-berita.md",
+      "title": "Berita Pecah di Frekuensi FM 99.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.765793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-koboi.md",
+      "title": "Koboi Mikrofon dan Frekuensi Aneh di Tengah Gurun",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.765793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-koleksi-perangko.md",
+      "title": "Radio FM dan Perangko yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.766806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kombinasi-warna.md",
+      "title": "Warna-Warni Radio FM dan Misteri Siaran Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.766806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-komputer-kuantum.md",
+      "title": "Kacau di Frekuensi Kuantum",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.767827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kopi-instan.md",
+      "title": "Siaran Radio Pagi dan Misteri Kopi Instan Terlarang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.767827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kosmetik.md",
+      "title": "Radio Kecantikan FM dan Fenomena Lipstik Transparan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.768851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-kota-bawah-tanah.md",
+      "title": "Stasiun Radio Terakhir dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.768851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kriteria-barang-mewah.md",
+      "title": "Siaran Radio Membawa Mewah ke Level yang Tak Terduga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.769882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kuda-terbang.md",
+      "title": "Kuda Terbang yang Mengudara di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.769882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kuliner-ekstrim.md",
+      "title": "Resep Rahasia dan Frekuensi Gelombang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.770906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kunang-kunang.md",
+      "title": "Stasiun Radio Kunang-Kunang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.770906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kura-kura.md",
+      "title": "Penyiar Radio dan Kura-Kura yang Terlalu Jujur",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.771915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Tengah Frekuensi Radio yang Tidak Nyaman",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.772976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lagu-pengantar-tidur.md",
+      "title": "Siaran Radio Tengah Malam dan Fenomena Lagu Pengantar Tidur Viral",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.774110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lampu-hemat-energi.md",
+      "title": "Pertempuran Frekuensi Cahaya dan Suara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.774110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lapangan-kosong.md",
+      "title": "Stasiun Radio di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.775124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lauk-pauk.md",
+      "title": "Kacau Balau di Frekuensi Rendah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.775124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-laut-dalam.md",
+      "title": "Frekuensi Misterius di Kedalaman Samudra",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.776159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lelucon.md",
+      "title": "Radio Kacau dan Lelucon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.776159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-lemari-besi.md",
+      "title": "Lemari Besi yang Menyandera Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.777171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-libur-panjang.md",
+      "title": "Liburan Panjang di Tengah Frekuensi yang Salah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.777171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lorong-bawah-tanah.md",
+      "title": "Siaran Radio Bawah Tanah dan Misteri Sorban Emas",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.778200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lukisan-abstrak.md",
+      "title": "Penyiar Radio dan Konspirasi Warna-Warna Tak Terlihat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.778200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lukisan-gua.md",
+      "title": "Stasiun Radio di Zaman Batu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.779211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lumba-lumba.md",
+      "title": "Siaran Akhir Pekan dan Revolusi Lumba-Lumba",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.780292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-lupa.md",
+      "title": "Frekuensi Kabur di Pagi Hari",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.780292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-makan.md",
+      "title": "Siaran Radio dan Sajian Sup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.781317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-makanan-fermentasi.md",
+      "title": "Radio Asam Pedas",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.782347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-mandi.md",
+      "title": "Seprai Basah Dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.782347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-manusia-masa-depan.md",
+      "title": "Radio Frekuensi Masa Depan dan Dilema Sandwich Kosmik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.783372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-manusia-purba.md",
+      "title": "Radio FM Zaman Batu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.783372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-marketing.md",
+      "title": "Stasiun Radio yang Menjual Udara Murni",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.784396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-martabak.md",
+      "title": "Martabak FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.784396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-mata-uang-kuno.md",
+      "title": "Siaran Radio Tersembunyi dan Konspirasi Koin Kuno",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.785421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-matahari-terbenam.md",
+      "title": "Sunset FM dan Misteri Frekuensi 94,7",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.785421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-matahari-terbit.md",
+      "title": "Pagi yang Terlalu Panjang untuk Sebuah Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.786452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-matematika.md",
+      "title": "Penyiar Radio dan Persamaan Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.786452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-memasak.md",
+      "title": "Resep Rahasia di Frekuensi 107.3 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.787477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-membaca-terbalik.md",
+      "title": "Stasiun Radio Terbalik FM dan Klub Pembaca Mundur",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.787477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-membaca.md",
+      "title": "Frekuensi Membaca yang Tidak Sengaja Tertangkap",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.787477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-mengantuk.md",
+      "title": "Dilema Frekuensi 3.14 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.788501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-mengetik.md",
+      "title": "Siaran Radio Tengah Malam dan Keyboard yang Tidak Bersalah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.788501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-menguap-ngantuk.md",
+      "title": "Penyiar Radio yang Menguap di Tengah Misteri Gelombang Tak Terdengar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.789526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-mental-baja.md",
+      "title": "Radio Baja FM dan Misteri Penyiar Bermental Baja",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.789526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-mikroskop.md",
+      "title": "Frekuensi Misterius dan Mikroskop Berduri",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.790556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-mimpi-buruk.md",
+      "title": "Siaran Radio Malam dan Misteri Penyiar yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.791436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-mimpi.md",
+      "title": "Siaran Radio Paling Membingungkan di Kota Itu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.792090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-miniatur-hewan-plastik.md",
+      "title": "Kejadian Aneh di Studio Radio FM 107.5",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.792090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-minuman-non-alkohol.md",
+      "title": "Radio Lemonade FM dan Klub Pembenci Soda",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.792090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-minuman-soda.md",
+      "title": "DJ Radio dan Soda yang Mengubah Hidup",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.793529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-minyak-angin.md",
+      "title": "Aroma Misteri Frekuensi 98,7 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.793529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-monitor-CRT-hitam-putih.md",
+      "title": "Radio Hilang Signal dan Monitor CRT Penuh Drama",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.793529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-msg-monosodium-glutamat.md",
+      "title": "Rahasia MSG dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.795019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-mumi-mesir.md",
+      "title": "Frekuensi Rahasia dan Mumi yang Menyesal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.795601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-musik-instrumental.md",
+      "title": "Simfoni Radio FM 99.9 dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.796203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-musim-gugur.md",
+      "title": "Radio Daun Gugur FM dan Dilema Kacang Panggang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.796203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-nada-musik.md",
+      "title": "Radio dengan Nada yang Mengatur Hidup",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.797279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-nafsu-makan.md",
+      "title": "DJ Lapar dan Sandwich yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.797279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-nasi.md",
+      "title": "Radio dan Nasi: Kronik Penyiaran Sarapan Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.798283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-naskah-kuno.md",
+      "title": "Misteri Siaran Radio dan Naskah Kuno di Studio Tertutup",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.798283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-nelayan.md",
+      "title": "Nelayan dan Frekuensi Gelombang Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.799381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-nostalgia.md",
+      "title": "DJ Nostalgia dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.799381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-novel-klasik.md",
+      "title": "Sebuah Kesalahan Klasik di Udara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.800382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-obat-batuk-sirup.md",
+      "title": "Kejadian Tidak Sengaja di Studio Radio FM 98.7",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.800868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-obat-nyamuk.md",
+      "title": "Ketika Obat Nyamuk Menjadi Bintang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.800868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-olahraga-tinju.md",
+      "title": "Pertandingan Tinju Terdahsyat yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.801776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-otak-yang-cerdas.md",
+      "title": "Frekuensi Otak dan Siaran Terlarang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.801776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Ajaib Siaran Radio dan Ular Tergelincir",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.801776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-papan-reklame.md",
+      "title": "Siaran Radio yang Mengiklankan Papan Reklame yang Mengiklankan Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.803205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-paracetamol.md",
+      "title": "Paracetamol FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.803205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pasar-tradisional.md",
+      "title": "DJ Domba dan Mikrofon yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.803205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pedang-plastik.md",
+      "title": "Duel di Frekuensi Gelombang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.804827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pejalan-kaki.md",
+      "title": "Seminar Radio dan Misteri Pejalan Kaki",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.804827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pelangi-sore.md",
+      "title": "Persekutuan Rahasia Pelangi Sore dan DJ Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.804827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pembaca-berita.md",
+      "title": "Berita Radio yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.806191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-penemuan-bersejarah.md",
+      "title": "Misteri Tombol Hilang di Studio Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.806191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pengetahuan-trivia.md",
+      "title": "Misteri Siaran Radio Tengah Malam dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.807193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-penggemukan-ternak.md",
+      "title": "Radio Domba FM dan Revolusi Penggemukan Ternak",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.807553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-penghuni-apartemen.md",
+      "title": "Gelombang Frekuensi dan Kejanggalan Apartemen 7B",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.807553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-penghuni-gua.md",
+      "title": "Siaran Radio di Gua FM 99.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.808605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-penjual-kaki-lima.md",
+      "title": "Radio Kumandang dan Ayam Goreng Konspirasi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.809099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-penyakit-karangan.md",
+      "title": "Siaran Radio Misterius dan Epidemi Karangan yang Mengguncang Desa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.809099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-penyu.md",
+      "title": "Penyu dan Siaran Radio Itu Membingungkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.810101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perang-makanan.md",
+      "title": "Pertempuran Jalur Udara dan Buah-buahan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.810101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-perayaan-tahun-baru.md",
+      "title": "Siaran Tahun Baru Dan Kacau Balau Tiga Sisi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.810101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Siaran Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.811487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perbaikan-rumah.md",
+      "title": "Renovasi Radio FM 99.9: Frekuensi Tukang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.811991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-percabangan-jalan-yang-membingungkan.md",
+      "title": "Siaran Radio Tersesat di Persimpangan Tanpa Arah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.811991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perikanan.md",
+      "title": "Radio Ikan FM dan Misteri Gelombang Pasang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.811991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-perisa-makanan-buatan.md",
+      "title": "Aroma Radio dan Misteri Sup Tom Yam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.813490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-perjalaman-antariksa.md",
+      "title": "Siaran Radio Antarplanet dan Kaset yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.813490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perjalanan-darat.md",
+      "title": "Perjalanan Panjang ke Stasiun Radio Terpencil",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.813490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perjalanan-laut.md",
+      "title": "Kapal Radio FM Jangkar Gelombang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.814685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-perjalanan-udara.md",
+      "title": "Pilot yang Menyuarakan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.815175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-permainan-kartu.md",
+      "title": "Tiga Puluh Tujuh Detik Siaran Radio Membawa Bencana Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.815175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-permainan-sulap.md",
+      "title": "Rahasia Sulap yang Disiarkan Langsung",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.816080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-permainan-ular-tangga.md",
+      "title": "Kejadian Tak Terduga di Studio Radio dan Papan Ular-Tangga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.816080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-permen-coklat.md",
+      "title": "Kacau Balau di Frekuensi Cokelat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.816080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-permen-rasa-baru.md",
+      "title": "Siaran Radio dan Permen Rasa Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.817494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-persaingan-antar-kementrian.md",
+      "title": "Perang Gelombang: Drama Radio di Tengah Birokrasi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.817494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-persilangan-hewan-antar-spesies.md",
+      "title": "Radio Satwa FM dan Misteri Ayam Berbelalai",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.817494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Operasi Bunga Radioaktif yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.818948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pesawat-antik.md",
+      "title": "Siaran Radio di Puncak Sayap Pesawat Antik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.819529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pesta-tidak-jelas.md",
+      "title": "Malam Pesta Radio dan Misteri Kepiting Renyah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.820038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-peta-dunia.md",
+      "title": "Stasiun Radio yang Mengacak Peta Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.820038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-petir-menyambar.md",
+      "title": "Penyiar Radio yang Disambar Petir dan Tiba-tiba Jadi Ahli Cuaca",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.820038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-piano.md",
+      "title": "Konser Radio yang Hampir Tak Sengaja",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.821397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pikiran.md",
+      "title": "Frekuensi Pikiran yang Tidak Sinkron",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.821397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-pintu-gerbang.md",
+      "title": "Siaran Radio dan Misteri Pintu Gerbang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.822398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-piring-terbang.md",
+      "title": "Siaran Radio dan Fenomena Piring Terbang di Hari Senin yang Membosankan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.822398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pisau.md",
+      "title": "Pisau, Mikrofon, dan Kebingungan di Studio Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.822398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pistol-air.md",
+      "title": "Radio Pistol Air dan Pesan Rahasia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.823646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pizza.md",
+      "title": "Frekuensi Pizza dan Gelombang Panik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.823646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-plester-luka.md",
+      "title": "Stasiun Radio dan Plester Luka yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.823646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pohon-tertinggi.md",
+      "title": "Konspirasi Pohon Tertinggi dan Siaran Radio Terlarang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.824959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-politik-nasional.md",
+      "title": "Frekuensi Rahasia di Balik Pemilu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.824959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pomade.md",
+      "title": "Revolusi Rambut di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.825961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-poster-pengumuman.md",
+      "title": "Poster Radio Misterius dan Warga yang Tersesat di Waktu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.825961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-printer-makanan-3D.md",
+      "title": "Pancake Frekuensi dan Salad Gelombang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.825961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-procrastination.md",
+      "title": "Frekuensi yang Tertunda Selamanya",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.827290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-protein-shake.md",
+      "title": "Radio Protein FM dan Misteri Shake Terlarang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.827290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-pupuk-kandang.md",
+      "title": "Pemancar Radio dan Masalah Aroma Lintas Desa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.827290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-putri-duyung.md",
+      "title": "Frekuensi Gelombang Duyung",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.828724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rakit.md",
+      "title": "Drama Radio dan Rakitan Masalah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.828724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rambu-lalu-lintas-baru.md",
+      "title": "Siaran Radio dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.828724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-rambut-palsu.md",
+      "title": "Rambut Palsu dan Gelombang Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.829995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ramuan-minuman.md",
+      "title": "Ramuan DJ dan Siaran Radio yang Membaurkan Logika",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.829995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ransum-makanan.md",
+      "title": "Penyiar Radio dan Ransum Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.830997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rasa-malas.md",
+      "title": "Malas Tapi Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.830997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-rasa-penasaran.md",
+      "title": "Stasiun Radio yang Tidak Pernah Benar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.831997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-rasi-bintang.md",
+      "title": "Ramalan Zodiak dan Frekuensi FM Bermasalah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.831997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-rawa-yang-seram.md",
+      "title": "Frekuensi Misterius di Tengah Rawa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.833126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rejeki-nomplok.md",
+      "title": "Jackpot Radio FM dan Misteri Uang yang Menyapa",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.833126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-reklamasi-pantai.md",
+      "title": "Radio Pasir dan Tragisnya Lelang Pantai",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.833126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rempah-rempah.md",
+      "title": "Rahasia Frekuensi Muskat FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.834127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rental-kendaraan-aneh.md",
+      "title": "Mobil Radio FM dan Misteri Rental Kendaraan Beroda Lima",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.834877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Frekuensi yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.835372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-restoran.md",
+      "title": "Restoran Radio Gelombang 82.3 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.835372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ribuan-akun-gmail.md",
+      "title": "Gelombang Radio dan Gmail yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.836375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-robot.md",
+      "title": "Radio FM dan Robot Sang Penyiar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.837642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rumah-kosong.md",
+      "title": "Frekuensi Misterius Di Rumah Tanpa Penghuni",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.838027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-rusa.md",
+      "title": "Stasiun Radio dan Rusa yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.838539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sambal-pedas.md",
+      "title": "DJ Sambal dan Drama Frekuensi 97,5",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.838539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Siaran Pagi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.839463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sarung-tangan.md",
+      "title": "Sarung Tangan Radioaktif dan Stasiun Radio Paling Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.839463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-science-fiction.md",
+      "title": "Frekuensi Radio yang Mencuri Pikiran",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.840385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sejarah.md",
+      "title": "Misteri Siaran Radio yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.840385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sekolah-bagi-calon-supervillain.md",
+      "title": "Frekuensi Gelap untuk Para Jenius Jahat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.840385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-selfie.md",
+      "title": "Stasiun Radio dan Selfie dalam Kekacauan Epik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.841645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-semak-belukar.md",
+      "title": "Siaran Radio dan Misteri Semak Belukar",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.841645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-semboyan-perusahaan.md",
+      "title": "Revolusi Slogan dan Siaran Radio yang Membingungkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.842790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-senapan-mainan.md",
+      "title": "Siaran Radio dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.843269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-seniman-jalanan.md",
+      "title": "Revolusi Radio dan Seniman Jalanan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.843793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Frekuensi FM 99.1",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.843793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sepatu-roda.md",
+      "title": "Sepatu Roda di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.844698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Frekuensi Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.844698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-serangan-hama.md",
+      "title": "Perang Tikus dan Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.845638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-serangga.md",
+      "title": "Kepanikan di Frekuensi FM 99.5",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.845638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sinar-laser.md",
+      "title": "Gelombang Radio Dan Laser Pemangkas Rumput",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.845638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-singkongubi.md",
+      "title": "Konspirasi Singkong Radio Nasional",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.846794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sinyal-asap.md",
+      "title": "Siaran Radio Berasap",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.846794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sirkus.md",
+      "title": "Sirkus Radio FM dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.847965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sistem-operasi-DOS.md",
+      "title": "Radio Nostalgia dan DOS yang Cemburu",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.848414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sketsa-wajah.md",
+      "title": "Sketsa Wajah Misterius di Frekuensi 107.5 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.848414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-skripsi-mahasiswa.md",
+      "title": "Mahasiswa Skripsi dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.849416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-soto-jenis-baru.md",
+      "title": "Soto Stasiun Frekuensi Pedas 103.5 FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.850680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sound-effects.md",
+      "title": "Frekuensi Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.850680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-spidol-warna.md",
+      "title": "DJ Radio dan Misteri Spidol Warna yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.850680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-studi-tur-murid-murid-SD.md",
+      "title": "Tur Radio dan Misteri Sandwich Tak Tertandingi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.851680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir di Studio Radio FM 109.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.851680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-suara-bising.md",
+      "title": "Pembawa Acara Radio yang Terjebak dalam Konspirasi Bising Universal",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.852998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-suara-jangkrik.md",
+      "title": "Misteri Frekuensi Jangkrik FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.852998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sumber-energi.md",
+      "title": "Radio Gelombang Besi dan Misteri Energi Tak Terduga",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.853820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sumpit.md",
+      "title": "Misteri Sumpit dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.854312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-sungai.md",
+      "title": "Perdebatan Sengit Antara Sungai dan Radio yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.854822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-sunyi-senyap.md",
+      "title": "Stasiun Radio Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.854822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-supermarket.md",
+      "title": "Siaran Radio yang Mengubah Dunia Belanja",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.855824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-supernova-bintang.md",
+      "title": "Tata Surya FM dan Supernova yang Salah Alamat",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.855824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-surat-dalam-botol.md",
+      "title": "Botol yang Berbicara di Gelombang Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.855824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-surplus-panen.md",
+      "title": "Surplus Panen dan Siaran Radio: Drama di Balik Frekuensi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.857160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-suvenir-wisata.md",
+      "title": "Misteri Topi Koboi Emas yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.857160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-taman-bunga-liar.md",
+      "title": "Bunga-Bunga yang Tersinggung oleh Gelombang FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.858218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tambak-ikan.md",
+      "title": "Frekuensi Air dan Ikan yang Bingung",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.858218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Siaran Radio FM 99.9",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.859319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tanaman-langka.md",
+      "title": "Radio dan Misteri Anggrek Kuning yang Hampir Punah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.859319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Radio FM dan Pohon Tomat Berjanggut",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.860321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tanda-baca-tambahan.md",
+      "title": "Revolusi Tanda Baca dan Radio FM 108.7",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.860321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tanda-tangan.md",
+      "title": "Stasiun Radio, Tanda Tangan, dan Misteri yang Menggelitik",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.860321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tarian-hujan.md",
+      "title": "Frekuensi Rahasia di Tengah Hujan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.861846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tas-belanja.md",
+      "title": "Tas Belanja Misterius di Frekuensi FM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.862904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tata-bahasa.md",
+      "title": "Siaran Radio Kacau yang Menyelamatkan Tata Bahasa Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.862904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-teka-teki.md",
+      "title": "Misteri Gelombang Radio yang Mengudara",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.863905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-telegram.md",
+      "title": "Stasiun Radio dan Telegram Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.864250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-telepati.md",
+      "title": "Frekuensi Pikiran di Jalur AM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.864250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-telur-mata-sapi.md",
+      "title": "Frekuensi Telur Misterius",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.865252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tenaga-nuklir.md",
+      "title": "Penyiar Radio dan Daya Nuklir yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.865252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-teropong.md",
+      "title": "Misteri Siaran Radio dan Teropong Pemecah Kode",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.865252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tersandung.md",
+      "title": "Stasiun Radio dan Misteri di Balik Kabel Canggung",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.866669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-tidur.md",
+      "title": "Frekuensi Misterius dan Kasur yang Berbicara Secara Tidak Langsung",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.866669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-toko-buku-loak.md",
+      "title": "Frekuensi Buku dan Cangkir Kopi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.867570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tokoh-figuran.md",
+      "title": "Siaran Radio Tengah Malam dan Pengisi Suara yang Lupa Naskah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.867570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Tombol Setuju dan Siaran Radio yang Memecahkan Kebosanan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.868572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-traktiran.md",
+      "title": "Frekuensi Misterius dan Traktiran Mematikan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.868935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-traktor.md",
+      "title": "Siaran Traktor FM Mengubah Dunia",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.869424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-trenggiling.md",
+      "title": "Trenggiling, Siaran Radio, dan Konspirasi Frekuensi Rendah",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.869424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-tulisan-sandi.md",
+      "title": "Siaran Radio Rahasia dan Kode yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.869424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-turis-dari-planet-lain.md",
+      "title": "Bincang-Bincang Antarplanet di Frekuensi AM",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.870672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-udara-pegunungan.md",
+      "title": "Siaran Radio dengan Frekuensi Pegunungan yang Mencurigakan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.870672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-ukiran-tangan.md",
+      "title": "Ukiran Misterius di Studio Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.872019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-vampir.md",
+      "title": "Talk Show Tengah Malam dan Vampir yang Lupa Makan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.872019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-vitamin-C.md",
+      "title": "Radio, Jeruk, dan Revolusi Nutrisi",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.873021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-waktu.md",
+      "title": "Radio Waktu dan Keajaiban Jam Tangan Ketinggalan Zaman",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.873021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-warung-pojok.md",
+      "title": "Frekuensi Keripik dan Teori Warung Pojok",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.874051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Gelombang Radio dan Gigitan Malam",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.875108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-wisata-alam.md",
+      "title": "Siaran Radio Piknik di Tengah Kepanikan",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.876518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-wisata-kota.md",
+      "title": "Panduan Wisata Kota yang Tersesat di Frekuensi Radio",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.877091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-radio-zebra.md",
+      "title": "Zebra FM dan Misteri Garis-Garis yang Hilang",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.877645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-radio-zombie.md",
+      "title": "Siaran Radio di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Siaran Radio/siaran-radio-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:53.878162+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1837,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1837,
+  "lastUpdated": "2025-05-09T03:24:00.923267+00:00"
+}

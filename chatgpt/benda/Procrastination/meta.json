@@ -1,0 +1,3512 @@
+{
+  "name": "Procrastination",
+  "path": "chatgpt/benda/Procrastination",
+  "files": [
+    {
+      "name": "procrastination-Ayam.md",
+      "title": "Ayam yang Menunggu Hari Esok",
+      "path": "chatgpt/benda/Procrastination/procrastination-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.114329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Balon-Udara.md",
+      "title": "Klub Penunda dan Balon Udara yang Melayang Tanpa Tujuan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.114329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Ban-Bekas.md",
+      "title": "Toko Ban Bekas dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.115960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Bantal-Guling.md",
+      "title": "Misi Rahasia Bantal Guling dan Penundaannya",
+      "path": "chatgpt/benda/Procrastination/procrastination-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.115960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Batu-Bata.md",
+      "title": "Batu Bata Terakhir dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.116892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Bawang-Putih.md",
+      "title": "Strategi Bawang Putih yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.116892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Bebek.md",
+      "title": "Bebek yang Menunggu Skripsi Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.116892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Beras.md",
+      "title": "Klub Prokrastinasi dan Misteri Nasi Tak Pernah Matang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.118265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Botol-Kaca.md",
+      "title": "Botol Kaca dan Pekerjaan Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.118265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Buku-Catatan.md",
+      "title": "Catatan yang Tak Pernah Dicatat",
+      "path": "chatgpt/benda/Procrastination/procrastination-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.118265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Bunga-Mawar.md",
+      "title": "Misteri Mawar yang Tak Kunjung Dipetik",
+      "path": "chatgpt/benda/Procrastination/procrastination-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.119740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Cendol.md",
+      "title": "Cendol Di Tengah Kekacauan Prokrastinasi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.120299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Cermin.md",
+      "title": "Refleksi yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.121144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Cokelat-Batangan.md",
+      "title": "Petualangan Mencari Cokelat yang Tertunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.121618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.121618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Dasi-Kupu-kupu.md",
+      "title": "Misteri Seorang Penunda dan Dasi Kupu-Kupu yang Hilang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.122541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Donat.md",
+      "title": "Kehidupan Rahasia Klub Procrastinasi dan Donat",
+      "path": "chatgpt/benda/Procrastination/procrastination-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.122541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Drama-Radio.md",
+      "title": "Penundaan Terakhir di Stasiun Suara Kenangan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.122541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Ember-air.md",
+      "title": "Ember Air yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.123743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Gamelan.md",
+      "title": "Konser Gamelan yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.123743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Gelas.md",
+      "title": "Ketika Gelas Menjadi Alibi Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.125062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Gudang.md",
+      "title": "Gudang Penundaan dan Insiden Kardus yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.125616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Halaman-rumah.md",
+      "title": "Misteri Taman yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.126146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Ikan-tuna.md",
+      "title": "Tuna dan Penundaan: Sebuah Panduan Hidup yang Tak Disengaja",
+      "path": "chatgpt/benda/Procrastination/procrastination-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.126634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Jalan-Setapak.md",
+      "title": "Penundaan Di Tengah Jalan Setapak",
+      "path": "chatgpt/benda/Procrastination/procrastination-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.127177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Jam-Dinding.md",
+      "title": "Petualangan Seorang Penunda dan Jam Dinding yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Procrastination/procrastination-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.127737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Jendela.md",
+      "title": "Jendela yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.127737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Jeruk.md",
+      "title": "Jeruk yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.127737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kacang.md",
+      "title": "Kacang Penunda dan Seminar Rahasia Tentang Tidak Melakukan Apa-apa",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.129066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kalkulator.md",
+      "title": "Kalkulator yang Menunggu Keajaiban",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.129066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kambing.md",
+      "title": "Strategi Kambing yang Tidak Terduga",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.130363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kasur.md",
+      "title": "Konspirasi Kasur dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.131403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kebun-binatang.md",
+      "title": "Hari-Hari Menunda di Kebun Binatang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.131403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Keju.md",
+      "title": "Rencana Megah yang Terhambat oleh Sepotong Keju",
+      "path": "chatgpt/benda/Procrastination/procrastination-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.132432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Seni Menunda Menyelesaikan Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.132432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kentang-Goreng.md",
+      "title": "Dilema Kentang Goreng dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.133484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kerajinan-tangan.md",
+      "title": "Klub Penunda dengan Kursi Berkaki Tiga",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.134143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Keranjang.md",
+      "title": "Keranjang Waktu dan Kebiasaan Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.134697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Kereta-Api.md",
+      "title": "Tanda Tanya di Rel Menuju Kota Tanpa Nama",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.135184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kertas.md",
+      "title": "Kertas-Kertas yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.135749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kipas-Angin.md",
+      "title": "Kipas Angin dan Ambisi yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.136300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.136300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Korek-Api.md",
+      "title": "Korek Api Yang Menunggu Waktunya",
+      "path": "chatgpt/benda/Procrastination/procrastination-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.136300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kue-lebaran.md",
+      "title": "Rencana Besar dan Kue Lebaran yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.137669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Kunci-Gembok.md",
+      "title": "Pengembaraan Tak Berujung Demi Membuka Kunci",
+      "path": "chatgpt/benda/Procrastination/procrastination-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.137669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Lampu-Minyak.md",
+      "title": "Sebuah Proyek yang Tidak Pernah Menyala",
+      "path": "chatgpt/benda/Procrastination/procrastination-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.138676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Lem-Uhu.md",
+      "title": "Saat Deadliner Bermain dengan Lem Uhu",
+      "path": "chatgpt/benda/Procrastination/procrastination-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.139624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Lilin.md",
+      "title": "Lilin yang Tak Pernah Menyala",
+      "path": "chatgpt/benda/Procrastination/procrastination-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.139624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Lonceng.md",
+      "title": "Lonceng yang Tak Pernah Berbunyi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.140534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Madu-Murni.md",
+      "title": "Strategi Madu Terakhir",
+      "path": "chatgpt/benda/Procrastination/procrastination-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.140534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Mainan-Anak-anak.md",
+      "title": "Penundaan Legendaris di Toko Mainan Pak Haryo",
+      "path": "chatgpt/benda/Procrastination/procrastination-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.140534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Mangga.md",
+      "title": "Mangga Terakhir yang Tidak Pernah Dikupas",
+      "path": "chatgpt/benda/Procrastination/procrastination-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.141978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Meja.md",
+      "title": "Meja yang Selalu Menunda Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.142519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Menu-sarapan.md",
+      "title": "Kafe Sarapan yang Tidak Pernah Membuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.143004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Mie-Instan.md",
+      "title": "Renungan Terakhir Sebelum Mie Instan Matang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.143004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Nanas-Kaleng.md",
+      "title": "Hari Ketika Nanas Kaleng Menjadi Penyelamat Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.143004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Nyamuk.md",
+      "title": "Nyamuk, Sebuah Motivator yang Tak Diundang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.144380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Obeng.md",
+      "title": "Obeng yang Menunggu Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.144380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Oreo.md",
+      "title": "Strategi Anti Penundaan yang Berakhir dengan Oreo",
+      "path": "chatgpt/benda/Procrastination/procrastination-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.145382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Pakan-Ternak.md",
+      "title": "Peternakan yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.145382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Paku.md",
+      "title": "Paku dan Seni Menunda yang Mengubah Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.145382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Panci.md",
+      "title": "Strategi Menunda-nunda untuk Merebut Kejayaan Panci",
+      "path": "chatgpt/benda/Procrastination/procrastination-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.146999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Patung.md",
+      "title": "Patung Wajah Terakhir yang Hampir Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.146999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Pelelangan.md",
+      "title": "Pelelangan Terpanjang dalam Sejarah Kota",
+      "path": "chatgpt/benda/Procrastination/procrastination-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.148002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Permen-Karet.md",
+      "title": "Balada Menunda dengan Permen Karet di Sepatu",
+      "path": "chatgpt/benda/Procrastination/procrastination-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.149005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Piring.md",
+      "title": "Piring yang Tak Tertaklukkan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.150015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Pisang.md",
+      "title": "Pisang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.150015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Pohon-kelapa.md",
+      "title": "Filosofi Kelapa dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.151015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Roti-Bakar.md",
+      "title": "Rahasia Roti Bakar yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.151379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Roti-Tawar.md",
+      "title": "Ketika Kehidupan Tertunda Oleh Roti Tawar",
+      "path": "chatgpt/benda/Procrastination/procrastination-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.151871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sabun.md",
+      "title": "Sabun dan Penundaan Terbesar Dalam Sejarah Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.152413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sandal-Jepit.md",
+      "title": "Perjalanan Epik Mencari Sandal Jepit yang Tak Pernah Dipakai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.152901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sapi.md",
+      "title": "Sapi yang Menunda di Tengah Ladang",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.153432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sapu-Lidi.md",
+      "title": "Lidi Terakhir dan Drama Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.153997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Selai-Kacang.md",
+      "title": "Klub Selai Kacang dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.153997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Selang-Air.md",
+      "title": "Legenda Selang Air dan Dosa Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.155091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Semangka.md",
+      "title": "Strategi Menghindari Semangka",
+      "path": "chatgpt/benda/Procrastination/procrastination-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.155712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sendok-garpu.md",
+      "title": "Ketika Sendok dan Garpu Menjadi Alibi Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.156252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sepatu.md",
+      "title": "Sepatu dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.156811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Setrika.md",
+      "title": "Petualangan Epik Menunda Setrika",
+      "path": "chatgpt/benda/Procrastination/procrastination-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.157353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sikat-Gigi.md",
+      "title": "Petualangan Sikat Gigi yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.157838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sisir.md",
+      "title": "Strategi Terakhir untuk Menyisir Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.157838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Sofa.md",
+      "title": "Sofa dan Penundaan yang Berliku-Liku",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.158840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Sosis.md",
+      "title": "Sosis Yang Menunggu Takdirnya",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.158840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Sprei.md",
+      "title": "Sprei yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.158840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Susu-Kaleng.md",
+      "title": "Klub Prokrastinator dan Misteri Susu Kaleng",
+      "path": "chatgpt/benda/Procrastination/procrastination-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.160386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Seni Menunda-nunda yang Berkembang Pesat",
+      "path": "chatgpt/benda/Procrastination/procrastination-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.160892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Seni Menunda yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.160892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Teh-Hijau.md",
+      "title": "Petualangan Sehari di Warung Teh Hijau Pak Guntur",
+      "path": "chatgpt/benda/Procrastination/procrastination-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.160892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Telur-Asin.md",
+      "title": "Telur Asin dan Misteri Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.162388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.162388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Terompet.md",
+      "title": "Simfoni Penundaan dan Terompet Misterius",
+      "path": "chatgpt/benda/Procrastination/procrastination-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.162388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.163849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-Uang-receh.md",
+      "title": "Strategi Besar Menghindari Uang Kembalian",
+      "path": "chatgpt/benda/Procrastination/procrastination-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.163849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Udang-Goreng.md",
+      "title": "Udang Goreng dan Seni Menunda yang Maha Agung",
+      "path": "chatgpt/benda/Procrastination/procrastination-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.164852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Wortel.md",
+      "title": "Kekacauan Prokrastinasi dan Sekarung Wortel",
+      "path": "chatgpt/benda/Procrastination/procrastination-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.165411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-Yoghurt.md",
+      "title": "Filosofi Yoghurt dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.165963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-action-figure.md",
+      "title": "Patung Pahlawan yang Tak Pernah Bertugas",
+      "path": "chatgpt/benda/Procrastination/procrastination-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.166458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-akrobat.md",
+      "title": "Sirkus Tunda-Tunda dan Tragedi Piring Berputar",
+      "path": "chatgpt/benda/Procrastination/procrastination-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.166993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-akuarium.md",
+      "title": "Akuarium Tanggung Jawab Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.166993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-album-foto.md",
+      "title": "Album Foto yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.166993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-alien-miskroskopis.md",
+      "title": "Ekosistem Malas dan Penemuan Luar Biasa",
+      "path": "chatgpt/benda/Procrastination/procrastination-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.167996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-alternatif-dari-internet.md",
+      "title": "Klub Prokrastinasi Rahasia dan Mesin Tik Mitos",
+      "path": "chatgpt/benda/Procrastination/procrastination-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.167996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-alun-alun.md",
+      "title": "Misteri Alun-Alun dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.169332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-alur-cerita.md",
+      "title": "Keajaiban Kantor Statistik dan Kalender yang Selalu Kosong",
+      "path": "chatgpt/benda/Procrastination/procrastination-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.169332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-anggota-DPR.md",
+      "title": "Strategi Besar Cegah Rapat DPR Jadi Ajang Diskusi Memilih Warna Karpet",
+      "path": "chatgpt/benda/Procrastination/procrastination-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.170243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-angin-ribut.md",
+      "title": "Strategi Menunda-Nunda Saat Angin Ribut Melanda",
+      "path": "chatgpt/benda/Procrastination/procrastination-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.170243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-angin.md",
+      "title": "Angin yang Tertunda dan Perjalanan Menuju Ketidakpastian",
+      "path": "chatgpt/benda/Procrastination/procrastination-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.171155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-anjing-laut.md",
+      "title": "Masalah Serius dalam Kehidupan Anjing Laut dan Jadwal yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.171649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-arsip-digital.md",
+      "title": "Arsip Digital dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.171649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Hampir Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.172652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-asam-cuka.md",
+      "title": "Strategi Mengelola Proyek Hidup dengan Asam Cuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.172652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-asuransi-yang-tidak-umum.md",
+      "title": "Polis Penundaan dan Risiko Kucing Jatuh dari Langit",
+      "path": "chatgpt/benda/Procrastination/procrastination-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.172652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-audisi-superhero.md",
+      "title": "Kompetisi Superhero Berakhir di Kantor Administrasi",
+      "path": "chatgpt/benda/Procrastination/procrastination-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.173651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-awan-mendung.md",
+      "title": "Langit Mendung dan Penundaan yang Penuh Drama",
+      "path": "chatgpt/benda/Procrastination/procrastination-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.173651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-ayam-goreng.md",
+      "title": "Pernikahan Ayam Goreng dan Kemalasan Kosmik",
+      "path": "chatgpt/benda/Procrastination/procrastination-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.174651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-badai-salju.md",
+      "title": "Celaka Menunda Membuat Langit Berbusa",
+      "path": "chatgpt/benda/Procrastination/procrastination-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.174651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bajak-laut.md",
+      "title": "Bajak Laut yang Menunda-Nunda dan Peta Harta yang Tak Pernah Digali",
+      "path": "chatgpt/benda/Procrastination/procrastination-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.174651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-baju-baru.md",
+      "title": "Filosofi Baju Baru dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.175928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-baju-bekas.md",
+      "title": "Operasi Baju Bekas dan Teori Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.175928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-baju-hazmat.md",
+      "title": "Strategi Menghindari Kiamat dengan Baju Hazmat dan Sebuah Kalender",
+      "path": "chatgpt/benda/Procrastination/procrastination-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.176930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bakso.md",
+      "title": "Bakso Penunda dan Filosofi Mangkuk Tak Berujung",
+      "path": "chatgpt/benda/Procrastination/procrastination-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.176930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-balsem-gosok.md",
+      "title": "Strategi Rahasia Menunda yang Tidak Sengaja Mengguncang Dunia Kesehatan",
+      "path": "chatgpt/benda/Procrastination/procrastination-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.176930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-banjir.md",
+      "title": "Banjir Besar dan Kegagalan Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.177930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Toko Online, Prokrastinasi, dan Penemuan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.177930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-barang-retro.md",
+      "title": "Mesin Ketik, Penundaan, dan Kursi Lipat Berkarat",
+      "path": "chatgpt/benda/Procrastination/procrastination-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.179079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-barang-teraneh-yang-dijual-online.md",
+      "title": "Klub Penunda Waktu dan Celana Anti-Gravitasi",
+      "path": "chatgpt/benda/Procrastination/procrastination-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.179642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bayangan.md",
+      "title": "Petualangan Bayangan di Tengah Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.179642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum di Balik Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.180645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bekal-makanan.md",
+      "title": "Bekal Revolusioner dan Fenomena Penundaan Kolektif",
+      "path": "chatgpt/benda/Procrastination/procrastination-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.180645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bekal-piknik.md",
+      "title": "Piknik yang Tertunda Selamanya (Tapi Tetap Lapar)",
+      "path": "chatgpt/benda/Procrastination/procrastination-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.180645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-belalang.md",
+      "title": "Misteri Taman Belakang dan Kelebatan Belalang",
+      "path": "chatgpt/benda/Procrastination/procrastination-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.182041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-belanja-bulanan.md",
+      "title": "Strategi Belanja Bulanan yang Hampir Menghancurkan Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.182041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-benda-luar-angkasa-supermassive.md",
+      "title": "Penundaan Kosmik dan Lubang Hitam yang Punya Jadwal",
+      "path": "chatgpt/benda/Procrastination/procrastination-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.182953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-berenang.md",
+      "title": "Renungan Kolam Renang dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.183503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-berita-dunia.md",
+      "title": "Konferensi Global Penunda Keputusan",
+      "path": "chatgpt/benda/Procrastination/procrastination-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.183503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-berjalan-mundur.md",
+      "title": "Strategi Mundur Menuju Kesempurnaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.184506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-berkedip.md",
+      "title": "Klub Berkedip dan Masalah Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.184506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-berkemah.md",
+      "title": "Perkemahan yang Tertunda Tapi Tak Pernah Gagal",
+      "path": "chatgpt/benda/Procrastination/procrastination-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.184506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-berkeringat.md",
+      "title": "Sebuah Peristiwa Besar yang Tertunda Karena Keringat",
+      "path": "chatgpt/benda/Procrastination/procrastination-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.185506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-berlari.md",
+      "title": "Strategi Berlari Sang Pengejar Deadline",
+      "path": "chatgpt/benda/Procrastination/procrastination-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.185506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bernyanyi.md",
+      "title": "Simfoni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.186758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bersih-bersih-mingguan.md",
+      "title": "Klub Bersih-Bersih dan Monumen Kotoran",
+      "path": "chatgpt/benda/Procrastination/procrastination-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.187224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bersin.md",
+      "title": "Penundaan Epik Menuju Bersin Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.187224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-beruang.md",
+      "title": "Beruang, Jam Karet, dan Laporan yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.188129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bicara-cepat.md",
+      "title": "Klub Penundaan dan Mesin Kopi yang Terlalu Cepat",
+      "path": "chatgpt/benda/Procrastination/procrastination-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.188129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bintang-jatuh.md",
+      "title": "Kelebihan Bintang Jatuh dalam Urusan Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.189069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-bintang-laut.md",
+      "title": "Mengapa Bintang Laut Tidak Bisa Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.189569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-biografi.md",
+      "title": "Petualangan Hidup yang Ditunda oleh Kesibukan yang Tidak Ada",
+      "path": "chatgpt/benda/Procrastination/procrastination-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.189569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bioluminescence.md",
+      "title": "Keajaiban Cahaya Biru di Ruang Kerja Malam Hari",
+      "path": "chatgpt/benda/Procrastination/procrastination-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.189569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-biskuit.md",
+      "title": "Klub Penunda dan Biskuit yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.190761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bisnis-kripto-abal-abal.md",
+      "title": "Strategi Menunda dan Token Pisang Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.190761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bola-plastik.md",
+      "title": "Strategi Penundaan dan Misteri Bola Plastik",
+      "path": "chatgpt/benda/Procrastination/procrastination-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.192071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bonus-pembelian.md",
+      "title": "Toko Serba Ada dan Penundaan yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Procrastination/procrastination-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.192071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-buah-ara.md",
+      "title": "Strategi Menghindari Buah Ara",
+      "path": "chatgpt/benda/Procrastination/procrastination-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.192071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-buah-labu.md",
+      "title": "Labu yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.193117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-buah-segar.md",
+      "title": "Revolusi Buah di Kantor Terlambat Sejahtera",
+      "path": "chatgpt/benda/Procrastination/procrastination-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.193117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-budaya-amerika-americana.md",
+      "title": "Hari Ketika Semua Hal Ditunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.194438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-budaya-jepang.md",
+      "title": "Klub Prokrastinasi dan Samurai Sushi",
+      "path": "chatgpt/benda/Procrastination/procrastination-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.194438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-budaya-mesir-kuno.md",
+      "title": "Mumi yang Terjebak Deadline",
+      "path": "chatgpt/benda/Procrastination/procrastination-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.195497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Penunda Tugas di Zaman Mesopotamia",
+      "path": "chatgpt/benda/Procrastination/procrastination-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.195497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-budaya-viking.md",
+      "title": "Ragnar dan Seni Menunda Kehancuran",
+      "path": "chatgpt/benda/Procrastination/procrastination-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.196894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Untuk Orang yang Belum Punya Waktu",
+      "path": "chatgpt/benda/Procrastination/procrastination-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.197397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-bulan-purnama.md",
+      "title": "Malam Purnama dan Penundaan yang Epik",
+      "path": "chatgpt/benda/Procrastination/procrastination-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.197954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-burung-bangau.md",
+      "title": "Strategi Bangau untuk Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.198451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-burung-merak.md",
+      "title": "Merak, Menunda-nunda, dan Kompetisi Parade yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.198451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-burung-merpati-pos.md",
+      "title": "Klub Procrastinasi dan Insiden Burung Merpati Pos yang Luar Biasa",
+      "path": "chatgpt/benda/Procrastination/procrastination-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.199436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-burung-pemakan-bangkai.md",
+      "title": "Panduan Menunda-nunda untuk Pemula dan Seekor Burung yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Procrastination/procrastination-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.199436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-burung-unta.md",
+      "title": "Burung Unta dan Prokrastinasi Berujung Petaka di Ruang Tunggu",
+      "path": "chatgpt/benda/Procrastination/procrastination-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.200717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-cabai.md",
+      "title": "Proyek Cabai yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.200717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-catatan-kecil.md",
+      "title": "Catatan Kecil dan Seni Menunda-nunda Duniawi",
+      "path": "chatgpt/benda/Procrastination/procrastination-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.201744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-cegukan.md",
+      "title": "Klub Penundaan Nasional dan Misteri Cegukan Tak Berujung",
+      "path": "chatgpt/benda/Procrastination/procrastination-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.201744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Mengembalikan Cincin yang Tertunda karena Teh Sore",
+      "path": "chatgpt/benda/Procrastination/procrastination-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.201744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-cerita-pendek.md",
+      "title": "Klub Penunda Nasional",
+      "path": "chatgpt/benda/Procrastination/procrastination-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.202870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-cerobong-asap.md",
+      "title": "Prokrastinasi dan Misteri Cerobong Asap yang Tak Kunjung Bersih",
+      "path": "chatgpt/benda/Procrastination/procrastination-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.202870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.204077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-danau.md",
+      "title": "Misteri Danau yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.204597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-daur-ulang.md",
+      "title": "Klub Sampah yang Tidak Pernah Jadi Sampah",
+      "path": "chatgpt/benda/Procrastination/procrastination-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.204597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-desain-font.md",
+      "title": "Ketika Menunda-Nunda Berujung pada Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.205746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-desain-logo.md",
+      "title": "Lomba Desain Logo dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.205746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-dinding-tembok.md",
+      "title": "Filosofi Dinding yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.205746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-donasisumbangan.md",
+      "title": "Klub Penunda Tugas dan Rencana Donasi yang Ajaib",
+      "path": "chatgpt/benda/Procrastination/procrastination-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.206749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-dosen-filsafat.md",
+      "title": "Perdebatan Hebat di Antara Tumpukan Makalah yang Belum Dinilai",
+      "path": "chatgpt/benda/Procrastination/procrastination-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.206749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-drama-berseri.md",
+      "title": "Klub Penunda Tugas Hari Esok",
+      "path": "chatgpt/benda/Procrastination/procrastination-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.207749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-drama-sekolah.md",
+      "title": "Sekolah Menengah dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.207749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-drum-alat-musik.md",
+      "title": "Ketika Penundaan Bertemu Drum",
+      "path": "chatgpt/benda/Procrastination/procrastination-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.208942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ekonomi-global.md",
+      "title": "Perang Dagang di Meja Kerja Herman",
+      "path": "chatgpt/benda/Procrastination/procrastination-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.208942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ensiklopedia.md",
+      "title": "Ensiklopedia yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.209943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-es-krim.md",
+      "title": "Misteri Es Krim yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.209943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-es-teh.md",
+      "title": "Es Teh Dan Seni Menunda Segala Hal",
+      "path": "chatgpt/benda/Procrastination/procrastination-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.211008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-etalase-toko.md",
+      "title": "Keajaiban Toko yang Selalu Tutup Tepat Waktu",
+      "path": "chatgpt/benda/Procrastination/procrastination-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.211008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-fairytaledongeng.md",
+      "title": "Putri dalam Penundaan Kronis",
+      "path": "chatgpt/benda/Procrastination/procrastination-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.212008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-fans-club.md",
+      "title": "Klub Penggemar Penundaan Mendunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.212481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Kehidupan dan Kebiasaan Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.213006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-film-berbiaya-murah.md",
+      "title": "Produksi Film Epik yang Hampir Tidak Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.213567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-film-kartun.md",
+      "title": "Episode Terakhir yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.213567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-firaun-mesir.md",
+      "title": "Firaun yang Menunda Pembangunan Piramida",
+      "path": "chatgpt/benda/Procrastination/procrastination-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.215012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-fosil.md",
+      "title": "Fosil di Bawah Sofa dan Kebiasaan Menunda yang Fatal",
+      "path": "chatgpt/benda/Procrastination/procrastination-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.215012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-funitur-jenis-baru.md",
+      "title": "Penundaan Epik dan Revolusi Sofa Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.215012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-galaksi-bintang.md",
+      "title": "Penundaan Kosmik dan Kalender Galaksi",
+      "path": "chatgpt/benda/Procrastination/procrastination-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.216451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-game-komputer.md",
+      "title": "Ketika Kemalasan Menjadi Keahlian",
+      "path": "chatgpt/benda/Procrastination/procrastination-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.216451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gang-kecil.md",
+      "title": "Klub Penunda Kiamat",
+      "path": "chatgpt/benda/Procrastination/procrastination-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.216451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-garam-himalaya.md",
+      "title": "Strategi Garam Himalaya Untuk Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.217722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gas-mulia.md",
+      "title": "Ketika Xenon Menunggu Hari Esok",
+      "path": "chatgpt/benda/Procrastination/procrastination-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.217722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gaun-malam.md",
+      "title": "Malam Gaun dan Penundaan Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.217722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gaya-hidup-alternatif.md",
+      "title": "Klub Menunda-Nunda dan Seni Hidup dengan Santai",
+      "path": "chatgpt/benda/Procrastination/procrastination-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.219088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gaya-potongan-rambut.md",
+      "title": "Pertemuan Ajaib di Salon Penunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.219088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-gedung-bertingkat.md",
+      "title": "Lift Terjebak Dalam Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.220090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-gelembung-sabun.md",
+      "title": "Fenomena Tertunda dan Gelembung Sabun Agung",
+      "path": "chatgpt/benda/Procrastination/procrastination-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.220090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-geografi.md",
+      "title": "Peta Dunia dan Kegagalan Menentukan Arah",
+      "path": "chatgpt/benda/Procrastination/procrastination-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.220090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gerakan-lambat.md",
+      "title": "Kafe Lambat dan Penemuan Teori Prokrastinasi Kuantum",
+      "path": "chatgpt/benda/Procrastination/procrastination-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.221762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-gerhana-bulan.md",
+      "title": "Konspirasi Gerhana dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.222383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gerimis.md",
+      "title": "Gerimis dan Penundaan Besar",
+      "path": "chatgpt/benda/Procrastination/procrastination-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.222972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-gitar.md",
+      "title": "Balada Gitar dan Penundaan yang Tiada Henti",
+      "path": "chatgpt/benda/Procrastination/procrastination-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.222972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Tersibuk di Dunia yang Tak Pernah Bermain",
+      "path": "chatgpt/benda/Procrastination/procrastination-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.222972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-gosip-selebriti.md",
+      "title": "Strategi Menunda-nunda dan Gosip yang Menghancurkan Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.224387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-gunung-berapi.md",
+      "title": "Gunung Berapi Siaga dan Tugas yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.224387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-halilintar.md",
+      "title": "Petir Penunda dan Kiamat Pribadi Seorang Benny",
+      "path": "chatgpt/benda/Procrastination/procrastination-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.224387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-halte-bus.md",
+      "title": "Bus yang Tidak Pernah Tiba",
+      "path": "chatgpt/benda/Procrastination/procrastination-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.225390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-hantu.md",
+      "title": "Penundaan dan Hantu: Kisah Sebuah Kekacauan yang Melelahkan",
+      "path": "chatgpt/benda/Procrastination/procrastination-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.225390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-harapan.md",
+      "title": "Rencana Besar untuk Menyelamatkan Dunia (Nanti Saja)",
+      "path": "chatgpt/benda/Procrastination/procrastination-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.226390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-harmonika.md",
+      "title": "Seminar Nasional Manajemen Waktu dan Harmonik Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.226390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-harta-karun.md",
+      "title": "Misteri Harta Karun di Bawah Sofa",
+      "path": "chatgpt/benda/Procrastination/procrastination-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.227391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-helm.md",
+      "title": "Helm yang Harus Diselesaikan Nanti",
+      "path": "chatgpt/benda/Procrastination/procrastination-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.227772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-hewan-purba.md",
+      "title": "Penelitian Fosil Terbengkalai dan Seekor Dodo yang Sangat Kecewa",
+      "path": "chatgpt/benda/Procrastination/procrastination-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.227772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-hujan-es.md",
+      "title": "Keputusan Penting di Tengah Hujan Es",
+      "path": "chatgpt/benda/Procrastination/procrastination-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.228688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-hukum-fisika.md",
+      "title": "Penemuan Revolusioner yang Tidak Sengaja Ditunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.228688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Baru dan Seni Menunda yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Procrastination/procrastination-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.228688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-hutan-lebat.md",
+      "title": "Ketika Menunda Menjadi Seni di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Procrastination/procrastination-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.230091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-hutan-yang-lebat.md",
+      "title": "Strategi Brilian yang Hampir Terlaksana",
+      "path": "chatgpt/benda/Procrastination/procrastination-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.230091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-ikan-asin.md",
+      "title": "Klub Prokrastinasi dan Misteri Ikan Asin yang Mencurigakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.230091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-ikan-hias.md",
+      "title": "Strategi Besar Menunda-Nunda dan Ikan Hias yang Menyedihkan",
+      "path": "chatgpt/benda/Procrastination/procrastination-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.231807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ikan-hiu.md",
+      "title": "Rahasia di Balik Deadline dan Kolam Renang Ikan Hiu",
+      "path": "chatgpt/benda/Procrastination/procrastination-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.232316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ikan-mas.md",
+      "title": "Sebuah Kompetisi Ikan Mas dan Penundaan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.232316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-isi-dompet.md",
+      "title": "Dompet yang Terlalu Berat untuk Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.233258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-isi-kulkas.md",
+      "title": "Pesta yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.233258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-isyarat-tangan.md",
+      "title": "Konferensi Tangan dan Penundaan Universal",
+      "path": "chatgpt/benda/Procrastination/procrastination-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.234254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-iuran-warga.md",
+      "title": "Lomba Menunda Iuran Warga",
+      "path": "chatgpt/benda/Procrastination/procrastination-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.234254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-jalan-buntu.md",
+      "title": "Komite Penundaan Nasional dan Masalah Kursi Lipat",
+      "path": "chatgpt/benda/Procrastination/procrastination-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.234254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-jasa-pencucian.md",
+      "title": "Agen Laundry dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.235867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-jejak-kaki.md",
+      "title": "Jejak Misterius di Karpet dan Filosofi Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.235867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-joged-dangdut.md",
+      "title": "Tari Dangdut Penunda Bencana",
+      "path": "chatgpt/benda/Procrastination/procrastination-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.236868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-junk-food.md",
+      "title": "Strategi Revolusioner Menunda Pekerjaan dengan Junk Food",
+      "path": "chatgpt/benda/Procrastination/procrastination-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.236868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kabut-tebal.md",
+      "title": "Kabut, Kopi, dan Kebiasaan Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.236868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kacamata-baca.md",
+      "title": "Penemuan Revolusioner yang Tertunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.238063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kacamata.md",
+      "title": "Kacamata yang Menunda Segala Hal",
+      "path": "chatgpt/benda/Procrastination/procrastination-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.238063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kaligrafi.md",
+      "title": "Kaligrafi Terhebat yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.239067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kamus.md",
+      "title": "Kisah Kamus yang Terlupakan di Tengah Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.240265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Seni Menunda yang Berakhir Kacau",
+      "path": "chatgpt/benda/Procrastination/procrastination-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.240779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.241303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kapal-karam.md",
+      "title": "Petualangan Sia-Sia di Antara Gelombang",
+      "path": "chatgpt/benda/Procrastination/procrastination-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.241863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kapal-pesiar.md",
+      "title": "Pelayaran Tak Berujung Menuju Hari Esok",
+      "path": "chatgpt/benda/Procrastination/procrastination-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.241863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kapal-selam.md",
+      "title": "Kapal Selam di Dasar Prokrastinasi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.243055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-karakter-NPC.md",
+      "title": "Bisnis Revolusi Waktu dan NPC yang Terlalu Sibuk Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.243055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kaset-pita.md",
+      "title": "Kaset Pita dan Seni Menunda Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.243055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-keadaan-distopia.md",
+      "title": "Hari Terakhir yang Tidak Pernah Tiba",
+      "path": "chatgpt/benda/Procrastination/procrastination-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.244269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-keadaan-utopia.md",
+      "title": "Surga Tunda Hari: Kisah Utopia yang Menggantung",
+      "path": "chatgpt/benda/Procrastination/procrastination-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.244895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kebahagiaan.md",
+      "title": "Filosofi Membuat Daftar Hal yang Tak Pernah Dikerjakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.245444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kebijakan-pajak-baru.md",
+      "title": "Kerajaan Penundaan dan Pajak yang Terlalu Rumit",
+      "path": "chatgpt/benda/Procrastination/procrastination-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.245931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kebingungan.md",
+      "title": "Klub Penundaan dan Misteri Kertas Tak Bertulisan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.246442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kebosanan.md",
+      "title": "Kantor Pengembangan Waktu yang Tak Pernah Berkembang",
+      "path": "chatgpt/benda/Procrastination/procrastination-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.246933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kebun-sayur.md",
+      "title": "Kebun Sayur di Tengah Paradoks Waktu yang Terbuang",
+      "path": "chatgpt/benda/Procrastination/procrastination-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.246933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kecambah.md",
+      "title": "Kebun Kecambah dan Seni Menunda Segala Hal",
+      "path": "chatgpt/benda/Procrastination/procrastination-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.247937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kedinginan.md",
+      "title": "Sebuah Penundaan yang Membekukan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.249001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kegalauan.md",
+      "title": "Pekan Paling Sibuk yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.249515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kegiatan-merambah-pantai.md",
+      "title": "Liburan yang Tak Kunjung Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.250072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kehabisan-persediaan.md",
+      "title": "Strategi Bertahan Hidup di Dunia yang Terlalu Banyak Pilihan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.250652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kehausan.md",
+      "title": "Ketika Penundaan Bertemu Dahaga yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.251225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kehidupan-santai.md",
+      "title": "Filosofi Meja Kopi dan Kulkas Kosong",
+      "path": "chatgpt/benda/Procrastination/procrastination-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.251720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kekenyangan.md",
+      "title": "Strategi Tunda Tugas dan Perut yang Tak Mengenal Ampun",
+      "path": "chatgpt/benda/Procrastination/procrastination-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.251720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kelaparan.md",
+      "title": "Strategi Besar Menunda Makan Siang",
+      "path": "chatgpt/benda/Procrastination/procrastination-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.252723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kelelawar.md",
+      "title": "Kongres Kelelawar yang Tertunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.252723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kelomanghermit-crab.md",
+      "title": "Tugas Kelomang yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.253795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kendang-alat-musik.md",
+      "title": "Suara Kendang di Tengah Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.254330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kepanasan.md",
+      "title": "Strategi Menunda di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Procrastination/procrastination-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.254330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kepiting.md",
+      "title": "Kepiting, Prokrastinasi, dan Sebuah Konferensi yang Hampir Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.255508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Keramat dan Seni Menunda Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.256058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-keripik.md",
+      "title": "Keripik Penentu Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.256761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kerupuk.md",
+      "title": "Aroma Kerupuk dan Teori Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.256761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kesepian.md",
+      "title": "Klub Penunda Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.257799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kisah-petualangan.md",
+      "title": "Petualangan Memindahkan Kucing Dalam Waktu Tiga Hari",
+      "path": "chatgpt/benda/Procrastination/procrastination-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.257799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kliping-berita.md",
+      "title": "Klub Kliping dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.257799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-koboi.md",
+      "title": "Koboi Terakhir yang Menunda-nunda Duel",
+      "path": "chatgpt/benda/Procrastination/procrastination-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.259230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-koleksi-perangko.md",
+      "title": "Perangko Misterius dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.259862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kombinasi-warna.md",
+      "title": "Klub Prokrastinasi dan Misteri Palet Warna",
+      "path": "chatgpt/benda/Procrastination/procrastination-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.260367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-komputer-kuantum.md",
+      "title": "Komputer Kuantum, Prokrastinasi, dan Kopi Dua Jam yang Tidak Pernah Diminum",
+      "path": "chatgpt/benda/Procrastination/procrastination-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.260871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kopi-instan.md",
+      "title": "Hari Ketika Kopi Instan Hampir Menggulingkan Peradaban",
+      "path": "chatgpt/benda/Procrastination/procrastination-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.261386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kosmetik.md",
+      "title": "Klinik Kecantikan dan Penundaan yang Mengubah Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.261914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kota-bawah-tanah.md",
+      "title": "Kota Lembap dan Kebiasaan Menunda yang Fatal",
+      "path": "chatgpt/benda/Procrastination/procrastination-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.261914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kriteria-barang-mewah.md",
+      "title": "Klub Penunda Keputusan dan Kursi Berlian yang Tak Terpakai",
+      "path": "chatgpt/benda/Procrastination/procrastination-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.261914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kuda-terbang.md",
+      "title": "Penundaan Epik dan Kuda Terbang yang Bosan",
+      "path": "chatgpt/benda/Procrastination/procrastination-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.263431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kuliner-ekstrim.md",
+      "title": "Chef Terakhir yang Tak Pernah Memasak",
+      "path": "chatgpt/benda/Procrastination/procrastination-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.263942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kunang-kunang.md",
+      "title": "Malam Ketika Kunang-Kunang Menjadi Alibi",
+      "path": "chatgpt/benda/Procrastination/procrastination-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.264535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-kura-kura.md",
+      "title": "Strategi Sublim Menaklukkan Kura-Kura",
+      "path": "chatgpt/benda/Procrastination/procrastination-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.265032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-kursi-yg-nyaman.md",
+      "title": "Klub Kursi Nyaman dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.265578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lagu-pengantar-tidur.md",
+      "title": "Balada Penunda dan Simfoni Tidur",
+      "path": "chatgpt/benda/Procrastination/procrastination-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.266115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.266115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lapangan-kosong.md",
+      "title": "Strategi Besar di Lapangan Kosong",
+      "path": "chatgpt/benda/Procrastination/procrastination-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.266115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lauk-pauk.md",
+      "title": "Strategi Ayam Panggang dan Deadline yang Melebur",
+      "path": "chatgpt/benda/Procrastination/procrastination-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.267668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-laut-dalam.md",
+      "title": "Kapal Selam yang Hampir Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.267668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-lelucon.md",
+      "title": "Klub Penundaan Nasional",
+      "path": "chatgpt/benda/Procrastination/procrastination-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.268599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-lemari-besi.md",
+      "title": "Dilema Lemari Besi dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.269278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-libur-panjang.md",
+      "title": "Libur Panjang yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.269278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.270279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lukisan-abstrak.md",
+      "title": "Maestro Catatan yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.270279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-lukisan-gua.md",
+      "title": "Misteri Besar di Balik Lukisan Gua yang Belum Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.271731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-lumba-lumba.md",
+      "title": "Strategi Lumba-Lumba dalam Menunda Pekerjaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.271731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-lupa.md",
+      "title": "Konspirasi Deadline dan Kucing yang Hilang",
+      "path": "chatgpt/benda/Procrastination/procrastination-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.272732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-makan.md",
+      "title": "Ketika Perut Kosong Menjadi Alasan Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.274104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-makanan-fermentasi.md",
+      "title": "Fermentasi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.274104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mandi.md",
+      "title": "Ritual Mandi yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.275107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-manusia-masa-depan.md",
+      "title": "Perusahaan Penundaan Waktu Masa Depan",
+      "path": "chatgpt/benda/Procrastination/procrastination-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.275107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-manusia-purba.md",
+      "title": "Kampak yang Ditunda dan Evolusi yang Tersandung",
+      "path": "chatgpt/benda/Procrastination/procrastination-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.276220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-marketing.md",
+      "title": "Strategi Marketing dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.276220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-martabak.md",
+      "title": "Martabak yang Tertunda dan Hidup yang Kandas di Tepi Wajan",
+      "path": "chatgpt/benda/Procrastination/procrastination-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.276220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mata-uang-kuno.md",
+      "title": "Penundaan Abadi dan Rahasia Koin Kuno",
+      "path": "chatgpt/benda/Procrastination/procrastination-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.277548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-matahari-terbenam.md",
+      "title": "Senja, Segelas Teh, dan Meja Tugas yang Menjerit",
+      "path": "chatgpt/benda/Procrastination/procrastination-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.278032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-matahari-terbit.md",
+      "title": "Pagi yang Ditunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.278032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-matematika.md",
+      "title": "Persamaan Kekal Tidak Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.278969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-memasak.md",
+      "title": "Resep Menunda yang Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.278969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-membaca-terbalik.md",
+      "title": "Klub Literasi Terbalik dan Penundaan Paling Revolusioner",
+      "path": "chatgpt/benda/Procrastination/procrastination-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.278969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-membaca.md",
+      "title": "Klub Penunda Membaca dan Dekrit Tak Terbaca",
+      "path": "chatgpt/benda/Procrastination/procrastination-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.280436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-mengantuk.md",
+      "title": "Klub Prokrastinator Mengantuk Yang Hampir Tidak Jadi Bertemu",
+      "path": "chatgpt/benda/Procrastination/procrastination-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.280436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mengetik.md",
+      "title": "Taktik Menunda Menulis dan Misteri Keyboard yang Selalu Beralih Fungsi",
+      "path": "chatgpt/benda/Procrastination/procrastination-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.281376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-menguap-ngantuk.md",
+      "title": "Komite Penunda-Nunda dan Misteri Pekerjaan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.281376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mental-baja.md",
+      "title": "Strategi Tak Terduga Melawan Keruwetan Hidup Modern",
+      "path": "chatgpt/benda/Procrastination/procrastination-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.282313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mikroskop.md",
+      "title": "Mikroskop di Tengah Drama Deadliner",
+      "path": "chatgpt/benda/Procrastination/procrastination-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.282794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-mimpi-buruk.md",
+      "title": "Penundaan Fatal dan Mimpi Buruk yang Tak Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.282794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-mimpi.md",
+      "title": "Ketika Mimpi Menunda-nunda Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.283796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-miniatur-hewan-plastik.md",
+      "title": "Penyakit Langka yang Disebut Prokrastinasia Plastika",
+      "path": "chatgpt/benda/Procrastination/procrastination-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.283796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-minuman-non-alkohol.md",
+      "title": "Klub Minuman Non-Alkohol dan Keajaiban Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.283796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-minuman-soda.md",
+      "title": "Soda dan Penundaan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.285113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-minyak-angin.md",
+      "title": "Aroma Penundaan yang Menggelikan",
+      "path": "chatgpt/benda/Procrastination/procrastination-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.285113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.285113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-msg-monosodium-glutamat.md",
+      "title": "Pesta Monosodium dan Penundaan yang Legendaris",
+      "path": "chatgpt/benda/Procrastination/procrastination-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.286426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-mumi-mesir.md",
+      "title": "Petualangan Agung untuk Menghindari Tugas Sambil Menghidupkan Mumi",
+      "path": "chatgpt/benda/Procrastination/procrastination-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.286426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-musik-instrumental.md",
+      "title": "Simfoni Malas-Malas",
+      "path": "chatgpt/benda/Procrastination/procrastination-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.286426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-musim-gugur.md",
+      "title": "Musim Gugur Diwarnai Penundaan Besar-besaran",
+      "path": "chatgpt/benda/Procrastination/procrastination-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.287863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-nada-musik.md",
+      "title": "Simfoni yang Tak Kunjung Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.287863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-nafsu-makan.md",
+      "title": "Restoran yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.289123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-nasi.md",
+      "title": "Dilema Nasi dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.289123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-naskah-kuno.md",
+      "title": "Misteri Gulungan yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.289123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-nelayan.md",
+      "title": "Strategi Besar Nelayan dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.290534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-nostalgia.md",
+      "title": "Klub Penunda dan Mesin Ketik Masa Lalu",
+      "path": "chatgpt/benda/Procrastination/procrastination-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.290952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-novel-klasik.md",
+      "title": "Petualangan Seorang Penunda di Tengah Klub Sastra Terlarang",
+      "path": "chatgpt/benda/Procrastination/procrastination-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.290952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Seni Menunda-nunda yang Berujung Bencana",
+      "path": "chatgpt/benda/Procrastination/procrastination-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.291881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-obat-nyamuk.md",
+      "title": "Strategi Membakar Obat Nyamuk",
+      "path": "chatgpt/benda/Procrastination/procrastination-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.291881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-olahraga-tinju.md",
+      "title": "Ketika Tinju Menjadi Alasan Untuk Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.292782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-otak-yang-cerdas.md",
+      "title": "Ketika Otak Jenius Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.292782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput dan Seniman Penunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.292782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-papan-reklame.md",
+      "title": "Penundaan Abadi dan Papan Reklame yang Tak Pernah Terpasang",
+      "path": "chatgpt/benda/Procrastination/procrastination-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.294173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-paracetamol.md",
+      "title": "Pil Paracetamol yang Menentukan Masa Depan",
+      "path": "chatgpt/benda/Procrastination/procrastination-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.294173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Seni Penundaan Profesional",
+      "path": "chatgpt/benda/Procrastination/procrastination-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.294173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pedang-plastik.md",
+      "title": "Strategi Pedang Plastik dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.295519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pejalan-kaki.md",
+      "title": "Hari Ketika Pejalan Kaki Melawan Procrastinasi",
+      "path": "chatgpt/benda/Procrastination/procrastination-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.295519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pelangi-sore.md",
+      "title": "Pelangi Sore dan Seni Menunda yang Tidak Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.296386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pembaca-berita.md",
+      "title": "Pembaca Berita yang Selalu Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.296885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-penemuan-bersejarah.md",
+      "title": "Penundaan Penemuan Plakat Kuno",
+      "path": "chatgpt/benda/Procrastination/procrastination-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.297382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pengetahuan-trivia.md",
+      "title": "Kompetisi Dunia Menunda Pekerjaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.297382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-penggemukan-ternak.md",
+      "title": "Peternak Tertunda dan Sapi yang Tidak Mau Gemuk",
+      "path": "chatgpt/benda/Procrastination/procrastination-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.297382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-penghuni-apartemen.md",
+      "title": "Tetangga yang Menunda Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.298384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-penghuni-gua.md",
+      "title": "Revolusi Tertunda di Gua Tanpa Nama",
+      "path": "chatgpt/benda/Procrastination/procrastination-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.298384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-penjual-kaki-lima.md",
+      "title": "Warung Mimpi dan Janji Tak Tertunaikan",
+      "path": "chatgpt/benda/Procrastination/procrastination-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.299709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-penyakit-karangan.md",
+      "title": "Klub Penyakit Karangan dan Strategi Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.300195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-penyu.md",
+      "title": "Penyu-Penyu dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.300195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-perang-makanan.md",
+      "title": "Rapat Darurat dan Perang Spaghetti",
+      "path": "chatgpt/benda/Procrastination/procrastination-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.301165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Resolusi yang Hampir Terlaksana",
+      "path": "chatgpt/benda/Procrastination/procrastination-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.301165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-perbaikan-jalan.md",
+      "title": "Jalan Tertunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.301165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-perbaikan-rumah.md",
+      "title": "Renovasi Antara Harapan dan Kenyataan",
+      "path": "chatgpt/benda/Procrastination/procrastination-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.302573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Jalan Menuju Kekacauan",
+      "path": "chatgpt/benda/Procrastination/procrastination-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.302573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-perikanan.md",
+      "title": "Ketika Menunda-nunda Menyelamatkan Dunia (Atau Setidaknya Kolam Ikan)",
+      "path": "chatgpt/benda/Procrastination/procrastination-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.302573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-perisa-makanan-buatan.md",
+      "title": "Pabrik Perisa dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.304330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-perjalaman-antariksa.md",
+      "title": "Astronot yang Menunda-nunda ke Kejauhan",
+      "path": "chatgpt/benda/Procrastination/procrastination-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.304651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-perjalanan-darat.md",
+      "title": "Perjalanan Panjang Menuju Rapat yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.305763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-perjalanan-laut.md",
+      "title": "Kapal yang Menunda-Nunda Berlayar",
+      "path": "chatgpt/benda/Procrastination/procrastination-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.305763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-perjalanan-udara.md",
+      "title": "Strategi Penundaan di Penerbangan Paling Absurd Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.306771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-permainan-kartu.md",
+      "title": "Klub Kartu yang Tidak Pernah Memulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.306771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-permainan-sulap.md",
+      "title": "Pesulap yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Procrastination/procrastination-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.307774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-permainan-ular-tangga.md",
+      "title": "Balada Lembaga Penunda dan Ular-Tangga Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.307774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-permen-coklat.md",
+      "title": "Dunia Tanpa Deadlines dan Permen Coklat Penyelamat",
+      "path": "chatgpt/benda/Procrastination/procrastination-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.308776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-permen-rasa-baru.md",
+      "title": "Penemuan Revolusi Gula yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.309783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-persaingan-antar-kementrian.md",
+      "title": "Kementerian yang Sibuk Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.309783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-persilangan-hewan-antar-spesies.md",
+      "title": "Prokrastinasi Sempurna dan Laboratorium Kelinci-Gajah",
+      "path": "chatgpt/benda/Procrastination/procrastination-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.310786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Percobaan dan Kisah Tanaman yang Selalu Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.310786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pesawat-antik.md",
+      "title": "Kejutan di Hanggar Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.311804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pesta-tidak-jelas.md",
+      "title": "Ketika Pesta Ternyata Adalah Kompetisi Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.311804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-peta-dunia.md",
+      "title": "Klub Penunda dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.312807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-petir-menyambar.md",
+      "title": "Ketika Petir Menyambar Kebiasaan Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.312807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-piano.md",
+      "title": "Konser Piano yang Hampir Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.313812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pikiran.md",
+      "title": "Ketika Pikiran Memperdebatkan Dirinya Sendiri",
+      "path": "chatgpt/benda/Procrastination/procrastination-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.313812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pintu-gerbang.md",
+      "title": "Pintu Gerbang yang Tak Pernah Selesai Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.314814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-piring-terbang.md",
+      "title": "Piring Terbang di Atap dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.314814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pisau.md",
+      "title": "Pisau Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.315817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pistol-air.md",
+      "title": "Operasi Penundaan Total",
+      "path": "chatgpt/benda/Procrastination/procrastination-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.315817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-pizza.md",
+      "title": "Keajaiban Penundaan dan Pizza yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Procrastination/procrastination-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.316820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-plester-luka.md",
+      "title": "Dilema Plester Luka dan Prokrastinasi Seorang Tuan Rumah",
+      "path": "chatgpt/benda/Procrastination/procrastination-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.316820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pohon-tertinggi.md",
+      "title": "Penemuan Pohon Tertinggi yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.317824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-politik-nasional.md",
+      "title": "Pemilu Perdana yang Tertunda Sempurna",
+      "path": "chatgpt/benda/Procrastination/procrastination-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.317824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pomade.md",
+      "title": "Pomade yang Menunda Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.318835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-poster-pengumuman.md",
+      "title": "Klub Penunda Paling Revolusioner di Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.318835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Kebiasaan Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.319848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-protein-shake.md",
+      "title": "Klub Penunda dan Protein Shake yang Tak Terelakkan",
+      "path": "chatgpt/benda/Procrastination/procrastination-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.319848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-pupuk-kandang.md",
+      "title": "Proyek Pupuk Kandang dan Penundaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.321101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-putri-duyung.md",
+      "title": "Kisah Putri Duyung dan Manusia yang Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.321101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rakit.md",
+      "title": "Strategi Terakhir Sang Raja Penunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.322103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru yang Membingungkan dan Penundaan Epik Pak Herman",
+      "path": "chatgpt/benda/Procrastination/procrastination-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.322103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rambut-palsu.md",
+      "title": "Rencana Besar Penundaan dan Rambut Palsu",
+      "path": "chatgpt/benda/Procrastination/procrastination-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.322103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ramuan-minuman.md",
+      "title": "Proyek Minuman Ajaib yang Terlalu Lama Ditunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.323103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ransum-makanan.md",
+      "title": "Strategi Menyiasati Kehabisan Ransum di Tengah Malasnya Kehidupan",
+      "path": "chatgpt/benda/Procrastination/procrastination-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.323103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-rasa-malas.md",
+      "title": "Strategi Besar untuk Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.324103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rasa-penasaran.md",
+      "title": "Klub Penunda dan Misteri Kalender Tak Tergeser",
+      "path": "chatgpt/benda/Procrastination/procrastination-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.324103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rasi-bintang.md",
+      "title": "Lambang Zodiak dan Kebahagiaan yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.324103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-rawa-yang-seram.md",
+      "title": "Rawa Menunggu dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.325103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-rejeki-nomplok.md",
+      "title": "Ketika Rejeki Nomplok Bertemu Sang Raja Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.325103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-reklamasi-pantai.md",
+      "title": "Revolusi Pantai dan Filosofi Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.326104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rempah-rempah.md",
+      "title": "Resep Rahasia yang Hampir Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.326104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rental-kendaraan-aneh.md",
+      "title": "Agensi Kendaraan Spesialis Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.327104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-resep-nenek.md",
+      "title": "Resep Nenek dan Seni Menunda-nunda yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Procrastination/procrastination-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.327104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-restoran.md",
+      "title": "Restoran Terbaik yang Belum Pernah Dibuka",
+      "path": "chatgpt/benda/Procrastination/procrastination-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.328104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ribuan-akun-gmail.md",
+      "title": "Klub Penunda dan Tragedi 8.749 Akun Gmail",
+      "path": "chatgpt/benda/Procrastination/procrastination-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.328104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-robot.md",
+      "title": "Robot Penundaan dan Misteri Laporan yang Hilang",
+      "path": "chatgpt/benda/Procrastination/procrastination-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.329232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.330367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-rusa.md",
+      "title": "Rusa, Prokrastinasi, dan Kebetulan yang Sangat Tidak Nyaman",
+      "path": "chatgpt/benda/Procrastination/procrastination-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.330367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sambal-pedas.md",
+      "title": "Sambal, Penundaan, dan Kiamat Kuliner",
+      "path": "chatgpt/benda/Procrastination/procrastination-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.331564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja yang Sibuk Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.332209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sarung-tangan.md",
+      "title": "Kejadian Aneh di Toko Sarung Tangan",
+      "path": "chatgpt/benda/Procrastination/procrastination-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.332209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-science-fiction.md",
+      "title": "Planet Birokrasi dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.333236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sejarah.md",
+      "title": "Proyek Sejarah yang Hampir Mengubah Dunia (Tapi Tidak Jadi)",
+      "path": "chatgpt/benda/Procrastination/procrastination-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.333236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penundaan Jahat Internasional",
+      "path": "chatgpt/benda/Procrastination/procrastination-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.334424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-selfie.md",
+      "title": "Klub Prokrastinator Terbaik Sedunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.334424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-semak-belukar.md",
+      "title": "Semak Belukar dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.335427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-semboyan-perusahaan.md",
+      "title": "Strategi Menunda Tugas yang Menginspirasi Lirik Semboyan Perusahaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.336187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-senapan-mainan.md",
+      "title": "Hari Ketika Senapan Mainan dan Penundaan Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Procrastination/procrastination-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.336187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-seniman-jalanan.md",
+      "title": "Taman Seni yang Terlalu Lama Diselesaikan",
+      "path": "chatgpt/benda/Procrastination/procrastination-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.337296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sepatu-berhak-tinggi.md",
+      "title": "Peradilan Hak Tinggi",
+      "path": "chatgpt/benda/Procrastination/procrastination-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.337296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sepatu-roda.md",
+      "title": "Sepatu Roda dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.338427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Penundaan yang Berbuah Kekacauan",
+      "path": "chatgpt/benda/Procrastination/procrastination-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.338427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-serangan-hama.md",
+      "title": "Tiga Hari dalam Kekacauan Kumbang Kentang",
+      "path": "chatgpt/benda/Procrastination/procrastination-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.339436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-serangga.md",
+      "title": "Koloni Rayap dan Manusia yang Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.339436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-siaran-radio.md",
+      "title": "Radio Tertunda dan Panggilan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Procrastination/procrastination-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.340809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sinar-laser.md",
+      "title": "Dilema Laser dan Tugas yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Procrastination/procrastination-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.341332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-singkongubi.md",
+      "title": "Misteri Singkong yang Tak Pernah Jadi Keripik",
+      "path": "chatgpt/benda/Procrastination/procrastination-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.341902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sinyal-asap.md",
+      "title": "Asap yang Menunda Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.342467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sirkus.md",
+      "title": "Sirkus Penundaan yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.342467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sistem-operasi-DOS.md",
+      "title": "Operasi DOS dan Tragikomedi Penundaan",
+      "path": "chatgpt/benda/Procrastination/procrastination-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.343589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Menunda Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.343589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-skripsi-mahasiswa.md",
+      "title": "Skripsi Sang Raja Tunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.344637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-soto-jenis-baru.md",
+      "title": "Misteri Soto yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.344637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sound-effects.md",
+      "title": "Rapat Tak Tuntas dan Simfoni Pintu Berderit",
+      "path": "chatgpt/benda/Procrastination/procrastination-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.345586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-spidol-warna.md",
+      "title": "Strategi Menghindari Tugas dengan Spidol Warna dan Kambing Hitam",
+      "path": "chatgpt/benda/Procrastination/procrastination-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.346167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur yang Hampir Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.346167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir di Halaman Belakang",
+      "path": "chatgpt/benda/Procrastination/procrastination-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.346167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-suara-bising.md",
+      "title": "Kebisingan dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.347794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-suara-jangkrik.md",
+      "title": "Jangkrik dan Seni Menunda yang Mendalam",
+      "path": "chatgpt/benda/Procrastination/procrastination-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.347794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sumber-energi.md",
+      "title": "Energi Tertunda Sang Penyelamat Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.348810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-sumpit.md",
+      "title": "Sumpit Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.349371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sungai.md",
+      "title": "Strategi Jembatan Menunda Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.349874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-sunyi-senyap.md",
+      "title": "Keheningan di Balik Tugas yang Tertunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.349874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-supermarket.md",
+      "title": "Trolley, Sarden, dan Kebohongan Kecil",
+      "path": "chatgpt/benda/Procrastination/procrastination-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.350880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-supernova-bintang.md",
+      "title": "Astronomi Amatir dan Kecelakaan Kosmis",
+      "path": "chatgpt/benda/Procrastination/procrastination-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.351980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-surat-dalam-botol.md",
+      "title": "Keputusan Menunda Surga dalam Botol",
+      "path": "chatgpt/benda/Procrastination/procrastination-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.353004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-surplus-panen.md",
+      "title": "Keajaiban Prokrastinasi dan Banjir Labu di Desa Tanpa Nama",
+      "path": "chatgpt/benda/Procrastination/procrastination-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.353004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-suvenir-wisata.md",
+      "title": "Petualangan Terakhir Sebelum Besok",
+      "path": "chatgpt/benda/Procrastination/procrastination-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.354015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-taman-bunga-liar.md",
+      "title": "Kebun Bunga dan Penundaan Seumur Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.355138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tambak-ikan.md",
+      "title": "Rahasia Kolam Ikan dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.355646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Prokrastinasi Seorang Ahli Botani",
+      "path": "chatgpt/benda/Procrastination/procrastination-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.355646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tanaman-langka.md",
+      "title": "Rahasia Terakhir Si Pohon Kaktus Biru",
+      "path": "chatgpt/benda/Procrastination/procrastination-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.355646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Penundaan Epik dan Kacang Super yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Procrastination/procrastination-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.357194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Procrastination/procrastination-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.357705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tanda-tangan.md",
+      "title": "Tanda Tangan yang Menentukan Takdir",
+      "path": "chatgpt/benda/Procrastination/procrastination-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.358272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tarian-hujan.md",
+      "title": "Ritual Hujan dan Deadline yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Procrastination/procrastination-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.358845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tas-belanja.md",
+      "title": "Tas Belanja dan Seni Penundaan Profesional",
+      "path": "chatgpt/benda/Procrastination/procrastination-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.359341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tata-bahasa.md",
+      "title": "Klub Menunda Segalanya dan Tata Bahasa yang Terlupakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.359882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-teka-teki.md",
+      "title": "Klub Teka-Teki dan Kebiasaan Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.359882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-telegram.md",
+      "title": "Telegram yang Tak Pernah Terkirim",
+      "path": "chatgpt/benda/Procrastination/procrastination-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.359882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-telepati.md",
+      "title": "Klub Diskusi Pikiran yang Tidak Pernah Dijalankan",
+      "path": "chatgpt/benda/Procrastination/procrastination-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.361197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Seni Menunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.361197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir dan Para Penunda Tugas",
+      "path": "chatgpt/benda/Procrastination/procrastination-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.362536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-teropong.md",
+      "title": "Klub Penunda dan Teropong Ajaib yang Tidak Begitu Ajaib",
+      "path": "chatgpt/benda/Procrastination/procrastination-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.362536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tersandung.md",
+      "title": "Perjalanan Epik Seorang Penunda ke Kantor Pos",
+      "path": "chatgpt/benda/Procrastination/procrastination-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.363565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tidur.md",
+      "title": "Dilema Paling Penting yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Procrastination/procrastination-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.364067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Misteri Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Procrastination/procrastination-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.364571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tokoh-figuran.md",
+      "title": "Hari yang Tidak Pernah Berakhir di Meja Fotokopi",
+      "path": "chatgpt/benda/Procrastination/procrastination-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.365078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Terlalu Berat untuk Ditekan",
+      "path": "chatgpt/benda/Procrastination/procrastination-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.365078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-traktiran.md",
+      "title": "Seni Menunda Hingga Traktiran Menjadi Bencana Kolektif",
+      "path": "chatgpt/benda/Procrastination/procrastination-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.365078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-traktor.md",
+      "title": "Traktor dan Seni Menunda Hidup",
+      "path": "chatgpt/benda/Procrastination/procrastination-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.366838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-trenggiling.md",
+      "title": "Trenggiling, Tugas yang Tertunda, dan Kiamat yang Hampir Terlupakan",
+      "path": "chatgpt/benda/Procrastination/procrastination-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.366838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-tulisan-sandi.md",
+      "title": "Konspirasi Deadline dan Kode Misterius di Balik Meja Kerja",
+      "path": "chatgpt/benda/Procrastination/procrastination-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.367863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-turis-dari-planet-lain.md",
+      "title": "Panduan Wisata yang Tertunda Selamanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.367863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-udara-pegunungan.md",
+      "title": "Rapat Gawat Darurat di Ketinggian 1.800 Meter",
+      "path": "chatgpt/benda/Procrastination/procrastination-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.368764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-ukiran-tangan.md",
+      "title": "Pahat dan Penundaan di Balik Misteri Piala Kemenangan",
+      "path": "chatgpt/benda/Procrastination/procrastination-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.369298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-vampir.md",
+      "title": "Vampir yang Menunda Makan Malam",
+      "path": "chatgpt/benda/Procrastination/procrastination-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.369869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-vitamin-C.md",
+      "title": "Misteri Jeruk dan Tablet di Meja Kerja",
+      "path": "chatgpt/benda/Procrastination/procrastination-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.369869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-waktu.md",
+      "title": "Waktu yang Mencair di Tangan Pak Gunadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.369869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-warung-pojok.md",
+      "title": "Warung Pojok dan Penundaan Abadi",
+      "path": "chatgpt/benda/Procrastination/procrastination-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.371571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam di Mana Segalanya Ditunda",
+      "path": "chatgpt/benda/Procrastination/procrastination-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.371571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-wisata-alam.md",
+      "title": "Liburan yang Hampir Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Procrastination/procrastination-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.372551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-wisata-kota.md",
+      "title": "Pemandu Wisata yang Menunda Segalanya",
+      "path": "chatgpt/benda/Procrastination/procrastination-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.373056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "procrastination-zebra.md",
+      "title": "Strategi Sempurna Menunda Menulis Proposal dan Seekor Zebra",
+      "path": "chatgpt/benda/Procrastination/procrastination-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.373620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "procrastination-zombie.md",
+      "title": "Klub Penunda dan Kasus Zombie yang Terlalu Lambat",
+      "path": "chatgpt/benda/Procrastination/procrastination-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.374141+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1708,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1708,
+  "lastUpdated": "2025-05-09T03:23:31.765019+00:00"
+}

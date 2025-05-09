@@ -1,0 +1,3512 @@
+{
+  "name": "Barang Retro",
+  "path": "chatgpt/benda/Barang Retro",
+  "files": [
+    {
+      "name": "barang-retro-Ayam.md",
+      "title": "Kompetisi Ayam Dan Mesin Jahit Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.250594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Balon-Udara.md",
+      "title": "Klub Vintage dan Balon Udara yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.251707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Ban-Bekas.md",
+      "title": "Misteri Klub Pecinta Retro dan Ban Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.252711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Bantal-Guling.md",
+      "title": "Konspirasi Bantal Guling dan Radio Tahun 80-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.253227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Batu-Bata.md",
+      "title": "Klub Pecinta Radio Lawas dan Misteri Batu Bata",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.253799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Bawang-Putih.md",
+      "title": "Misteri Klub Retro dan Bawang Putih yang Tertukar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.254275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Bebek.md",
+      "title": "Misteri Bebek dan Radio Retro yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.254275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Beras.md",
+      "title": "Nostalgia Sepiring Nasi: Misteri Mesin Ketik dan Beras Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.254275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Botol-Kaca.md",
+      "title": "Klub Barang Retro dan Insiden Botol Kaca Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.255277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Mesin Tik yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.255277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Bunga-Mawar.md",
+      "title": "Romansa dan Mesin Tik di Toko Barang Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.256600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Cendol.md",
+      "title": "Cendol Retro dan Misteri Mesin Tik Zaman Bahari",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.257128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Cermin.md",
+      "title": "Refleksi di Toko Barang Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.257128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Cokelat-Batangan.md",
+      "title": "Klub Kolektor Mesin Tik dan Misteri Cokelat Batangan Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.258060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Daftar-belanja.md",
+      "title": "Perburuan Kaset dan Misteri Daftar Belanja yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.258060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Perang Dingin Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.258060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Donat.md",
+      "title": "Misteri Donat dan Mesin Jahit Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.259473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Drama-Radio.md",
+      "title": "Misteri Siaran Radio yang Menghilang di Tengah Malam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.259473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Ember-air.md",
+      "title": "Retropolis dan Ember Air yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.260473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Gamelan.md",
+      "title": "Kompetisi Gamelan Retro dan Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.260473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Gelas.md",
+      "title": "Lelang Gelas dan Barang Retro yang Hampir Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.261648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Gudang.md",
+      "title": "Gudang Retro dan Misteri Mesin Pembuat Waktu yang Tidak Bisa Membuat Waktu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.261648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Halaman-rumah.md",
+      "title": "Misteri Mesin Jahit dan Perburuan Halaman yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.262739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Ikan-tuna.md",
+      "title": "Klub Tuna dan Pemutar Kaset Neon",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.263302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Jalan-Setapak.md",
+      "title": "Misteri Ponsel Lipat dan Jalan Setapak yang Melingkar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.263897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Jam-Dinding.md",
+      "title": "Klub Jam Dinding dan Misteri Mesin Tik Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.264412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Jendela.md",
+      "title": "Misteri Jendela dengan Radio Butut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.264412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Jeruk.md",
+      "title": "Klub Peminat Radio Retro dan Jeruk Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.264412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Kacang.md",
+      "title": "Klub Piringan Hitam dan Misteri Kacang yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.265514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Kalkulator.md",
+      "title": "Klub Retro yang Membingungkan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.265514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kambing.md",
+      "title": "Kambing, Kaset Betamax, dan Misteri Desa Sumber Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.266729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Kasur.md",
+      "title": "Kasur Empuk dan Televisi Retro yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.266729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kebun-binatang.md",
+      "title": "Pameran Walkman dan Misteri Kandang Penguin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.268870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Keju.md",
+      "title": "Keju, Pemutar Kaset, dan Rahasia Duniawi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.269448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kendi-Tanah-Liat.md",
+      "title": "Misteri Klub Barang Retro dan Kendi Tanah Liat yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.269448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kentang-Goreng.md",
+      "title": "Rahasia Kentang Goreng Dan Radio Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.270969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Kerajinan-tangan.md",
+      "title": "Klub Mesin Jahit dan Misteri Kotak Vinyl",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.271632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Keranjang.md",
+      "title": "Keranjang Misterius dan Piringan Hitam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.271632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Kereta-Api.md",
+      "title": "Kereta Api, Kaset Betamax, dan Misteri yang Tidak Perlu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.272530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kertas.md",
+      "title": "Operasi Mesin Ketik dan Misteri Tinta Tak Kasat Mata",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.272530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kipas-Angin.md",
+      "title": "Klub Retro dan Konspirasi Kipas Angin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.272530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Mesin Ketik Antik yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.273533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Korek-Api.md",
+      "title": "Festival Retro dan Korek Api Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.273533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kue-lebaran.md",
+      "title": "Rahasia Resep Kue Lebaran dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.274836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Kunci-Gembok.md",
+      "title": "Misteri Gembok Kuno dan Radio Butut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.275236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Lampu-Minyak.md",
+      "title": "Klub Kolektor Lampu Minyak dan Misteri Kursi Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.275720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Lem-Uhu.md",
+      "title": "Klub Kolektor Radio Tua dan Insiden Lem Uhu yang Fatal",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.275720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Lilin.md",
+      "title": "Misi Rahasia Klub Lilin dan Pemutar Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.276772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Lonceng.md",
+      "title": "Lonceng Antik dan Konspirasi Klub Pecinta Vinyl",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.276772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Madu-Murni.md",
+      "title": "Misteri Gramofon dan Konspirasi Lebah di Balik Madu Murni",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.277714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Mainan-Anak-anak.md",
+      "title": "Perburuan Tape Kaset Misterius di Taman Bermain",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.278863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Mangga.md",
+      "title": "Klub Kolektor Radio Antik dan Misteri Mangga Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.278863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Meja.md",
+      "title": "Teka-Teki Meja Retro dan Mesin Tik Terkutuk",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.279889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Menu-sarapan.md",
+      "title": "Klub Sarapan dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.279889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Mie-Instan.md",
+      "title": "Klub Retro dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.281133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Nanas-Kaleng.md",
+      "title": "Konspirasi Klub Nanas Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.282243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Nyamuk.md",
+      "title": "Radio Kuno dan Nyamuk yang Mengira Dirinya DJ",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.282731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Obeng.md",
+      "title": "Misteri Radio Retro dan Obeng Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.282731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Oreo.md",
+      "title": "Turnamen Televisi Retro dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.283732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Pakan-Ternak.md",
+      "title": "Misteri Pabrik Radio dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.283732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Paku.md",
+      "title": "Paku Retro dan Misteri di Balik Kursi Vinyl Kuno",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.283732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Panci.md",
+      "title": "Misteri Panci Retro di Pasar Loak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.285187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Patung.md",
+      "title": "Misteri Mesin Ketik dan Patung di Galeri Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.285698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Pelelangan.md",
+      "title": "Pelelangan Paling Membingungkan di Ujung Kota",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.285698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Permen-Karet.md",
+      "title": "Misteri Mesin Fax dan Permen Karet Rasa Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.286673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Piring.md",
+      "title": "Klub Koleksi Piring Retro dan Misteri di Balik Noda Spaghetti",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.287331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Pisang.md",
+      "title": "Konspirasi Pisang dan Radio Boombox",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.287936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Pohon-kelapa.md",
+      "title": "Misteri Pemanggang Roti dan Konspirasi Kelapa",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.287936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Roti-Bakar.md",
+      "title": "Klub Roti Bakar Dan Mesin Tik yang Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.287936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Roti-Tawar.md",
+      "title": "Klub Rahasia Pemanggang Roti Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.289191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sabun.md",
+      "title": "Sabun Wangi dan Misteri Mesin Tik Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.289191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sandal-Jepit.md",
+      "title": "Misi Rahasia Klub Kolektor Sandal Jepit Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.290316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Sapi.md",
+      "title": "Klub Piringan Hitam dan Misteri Sapi yang Tersesat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.290941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sapu-Lidi.md",
+      "title": "Rahasia Klub Penyapu Antarwaktu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.290941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Selai-Kacang.md",
+      "title": "Museum Barang Retro dan Misteri Selai Kacang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.291835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Selang-Air.md",
+      "title": "Tukang Ledeng dengan Mesin Tik dan Misteri Selang Air Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.292396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Semangka.md",
+      "title": "Klub Semangka dan Radio yang Berderit",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.292396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Sendok-garpu.md",
+      "title": "Klub Kolektor Vinyl dan Sendok Garpu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.293361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sepatu.md",
+      "title": "Sepatu Retro dan Misteri Klub Vinyl Bawah Tanah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.293361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Setrika.md",
+      "title": "Persekongkolan Retro dan Setrika Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.294444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Sikat-Gigi.md",
+      "title": "Klub Retro Perawatan Gigi dan Misteri Karet Gelap",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.295082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Sisir.md",
+      "title": "Rambut, Radio, dan Revolusi Sisir",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.295725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sofa.md",
+      "title": "Sofa, Lampu Lava, dan Konspirasi Klub Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.295725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sosis.md",
+      "title": "Klub Sosis Retro yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.296690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Sprei.md",
+      "title": "Sprei dan Barang Retro dalam Konspirasi Laundry",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.297180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Susu-Kaleng.md",
+      "title": "Klub Susu Kaleng dan Misteri Radio Butut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.297180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Tanaman-hias.md",
+      "title": "Misteri Perangkat Vinyl dan Tanaman Monstera yang Rakus",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.298182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Pemutar Kaset Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.298182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Teh-Hijau.md",
+      "title": "Teh Hijau dan Kaset Betamax dalam Revolusi Ketenangan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.299285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Telur-Asin.md",
+      "title": "Klub Radio Antik dan Misteri Telur Asin Legendaris",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.299777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Radio Jadul",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.299777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Terompet.md",
+      "title": "Festival Retro dengan Kompetisi Terompet Paling Absurd",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.299777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Topi-Jerami.md",
+      "title": "Klub Rahasia untuk Pecinta Topi Jerami dan Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.301726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Uang-receh.md",
+      "title": "Klub Rahasia Mesin Ketik dan Koin Lima Ratus Perak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.302264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Udang-Goreng.md",
+      "title": "Festival Udang Goreng dan Mesin Ketik Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.302264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-Wortel.md",
+      "title": "Klub Retro dan Insiden Wortel Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.303311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-Yoghurt.md",
+      "title": "Kompetisi Retro Yogurt Terbesar di Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.303890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-action-figure.md",
+      "title": "Konspirasi Lemari Plastik dan Klub Rahasia Pensiunan Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.304396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-akrobat.md",
+      "title": "Baju Kodok dan Keajaiban Sirkus Radio",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.304881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-akuarium.md",
+      "title": "Misteri Akuarium dan Radio Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.304881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-album-foto.md",
+      "title": "Album Foto dan TV Retro yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.304881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-alien-miskroskopis.md",
+      "title": "Misteri Mikrofilm dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.306190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-alternatif-dari-internet.md",
+      "title": "Klub Koleksi Walkman dan Misteri Celana Jeans Berlubang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.306190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-alun-alun.md",
+      "title": "Misteri Kursi Lipat dan Kompetisi Bola Kasti Alun-Alun",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.307314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-alur-cerita.md",
+      "title": "Klub Kaset Pita dan Kode Rahasia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.307852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-anggota-DPR.md",
+      "title": "Konspirasi Pemutar Kaset dan Kebijakan Nasional",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.308624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-angin-ribut.md",
+      "title": "Klub Gramofon dan Hujan Angin Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.309141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-angin.md",
+      "title": "Kekuatan Angin dan Kaset Pita",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.309141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-anjing-laut.md",
+      "title": "Misteri Mesin Tik dan Klub Jazz Anjing Laut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.310100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-arsip-digital.md",
+      "title": "Museum Retro Digital dan Kasus Kaset Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.310100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-arsip-rahasia.md",
+      "title": "Misteri Kaset VHS dan Arsip Rahasia Kantor Pos Lama",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.311318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-asam-cuka.md",
+      "title": "Klub Barang Retro dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.311318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-asuransi-yang-tidak-umum.md",
+      "title": "Klub Asuransi untuk Barang Retro dan Kejutan di Dalamnya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.312150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-audisi-superhero.md",
+      "title": "Audisi Superhero dan Mesin Ketik yang Terlalu Jujur",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.312150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-awan-mendung.md",
+      "title": "Klub Pemancar Radio dan Misteri Awan Cemberut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.313094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ayam-goreng.md",
+      "title": "Ayam Goreng dan Pemutar Kaset Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.313643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-badai-salju.md",
+      "title": "Kebingungan Mesin Ketik di Tengah Badai",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.314279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bajak-laut.md",
+      "title": "Bajak Laut dan Mesin Ketik Rahasia Zaman Keemasan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.314279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-baju-baru.md",
+      "title": "Lelang Barang Retro dan Baju Baru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.315322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-baju-bekas.md",
+      "title": "Klub Rahasia Baju Bekas dan Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.315322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-baju-hazmat.md",
+      "title": "Kompetisi Vinyl Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.316538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bakso.md",
+      "title": "Misteri Bakso dan Radio Antik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.317156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-balsem-gosok.md",
+      "title": "Misteri Klub Koleksi Radio Antik dan Kekuatan Balsem Gosok",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.317668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-banjir.md",
+      "title": "Toko Barang Retro dan Banjir Tanpa Ujung",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.317668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Kolektor Barang Retro dan Perburuan Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.318652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-barang-teraneh-yang-dijual-online.md",
+      "title": "Toko Barang Retro dan Keajaiban Online yang Tak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.319180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bayangan.md",
+      "title": "Misteri Proyektor Bayangan dan Klub Retro Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.319180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Klub Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.319180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bekal-makanan.md",
+      "title": "Klub Bekal Makanan dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.320381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bekal-piknik.md",
+      "title": "Piknik Retro dan Rahasia Pemanggang Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.320381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-belalang.md",
+      "title": "Klub Vinyl dan Invasi Belalang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.321776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-belanja-bulanan.md",
+      "title": "Diskon Retro dan Perburuan Keranjang Belanja yang Epik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.321776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-benda-luar-angkasa-supermassive.md",
+      "title": "Pemutar Kaset dan Planet Superbesar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.322738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-berenang.md",
+      "title": "Ketika Kolam Renang Dipenuhi Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.322738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-berita-dunia.md",
+      "title": "Pemutar Kaset dan Konspirasi Kiamat Digital",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.323716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-berjalan-mundur.md",
+      "title": "Mesin Ketik Mundur dan Penulis Naskah yang Bingung",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.323716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-berkedip.md",
+      "title": "Klub Radio AM dan Misteri Lampu Berkedip",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.325207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-berkemah.md",
+      "title": "Petualangan Radio Tape di Tengah Hutan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.325207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-berkeringat.md",
+      "title": "Kompetisi Dansa Disko Paling Panas di Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.326465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-berlari.md",
+      "title": "Pelarian Retro yang Tidak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.326465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bernyanyi.md",
+      "title": "Kompetisi Karaoke dengan Mesin Tik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.327652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bersih-bersih-mingguan.md",
+      "title": "Revolusi Panci Klasik dan Debu Mingguan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.327652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bersin.md",
+      "title": "Klub Radio Tua dan Misteri Bersin Tanpa Akhir",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.328771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-beruang.md",
+      "title": "Kompetisi Retrogramofon dan Beruang Juara Disko",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.328771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bicara-cepat.md",
+      "title": "Misteri Kaset VHS yang Mengubah Nasib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.329773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bintang-jatuh.md",
+      "title": "Ketika Radio Jadul Menyelamatkan Malam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.329773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bintang-laut.md",
+      "title": "Klub Pecinta Barang Retro dan Skandal Bintang Laut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.330801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-biografi.md",
+      "title": "Penemuan Mesin Ketik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.330801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bioluminescence.md",
+      "title": "Lampu Lava yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.330801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-biskuit.md",
+      "title": "Klub Biskuit dan Radio Kuno",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.332267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bisnis-kripto-abal-abal.md",
+      "title": "Ketika Piringan Hitam Bertemu Blockchain",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.332849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Museum Radio Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.333442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-bonus-pembelian.md",
+      "title": "Klub Kolektor Bonus Pembelian dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.333442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-buah-ara.md",
+      "title": "Klub Gramofon dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.333442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-buah-labu.md",
+      "title": "Labu, Radio Tua, dan Kompetisi yang Tak Disangka",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.334956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-buah-segar.md",
+      "title": "Toko Kaset dan Jeruk Bergandengan Tangan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.335455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-budaya-amerika-americana.md",
+      "title": "Festival Mesin Tik dan Misteri Resep Ayam Goreng yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.336267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-budaya-jepang.md",
+      "title": "Klub Vinyl Rahasia di Balik Sushi Bar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.336864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-budaya-mesir-kuno.md",
+      "title": "Klub Vinyl dan Kutukan Firaun",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.337411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-budaya-mesopotamia-kuno.md",
+      "title": "Klub Pemutar Kaset Babilonia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.337411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-budaya-viking.md",
+      "title": "Helm Vinyl dan Saga Viking yang Absurditasnya Tak Tertandingi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.337411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai untuk Mesin Ketik yang Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.338809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bulan-purnama.md",
+      "title": "Malam Retro di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.338809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-burung-bangau.md",
+      "title": "Koleksi Vinyl dan Burung Bangau yang Tersesat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.339812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-burung-merak.md",
+      "title": "Misteri Mesin Ketik dan Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.339812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-burung-merpati-pos.md",
+      "title": "Klub Merpati Pos dan Mesin Ketik yang Terlalu Cocok",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.340637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-burung-pemakan-bangkai.md",
+      "title": "Klub Gramofon dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.341207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-burung-unta.md",
+      "title": "Kompetisi Radio Retro dan Burung Unta yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.341207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-cabai.md",
+      "title": "Kompetisi Cabai Retro Nasional yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.342161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-catatan-kecil.md",
+      "title": "Misteri Mesin Tik dan Catatan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.342670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-cegukan.md",
+      "title": "Klub Penggemar Barang Retro dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.342670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-cerita-The-Lord-of-the-Rings.md",
+      "title": "Penemuan Radio Antik di Toko Barang Bekas yang Mengubah Perang Cincin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.342670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-cerita-pendek.md",
+      "title": "Klub Kaset dan Misteri Kertas Goresan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.343816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-cerobong-asap.md",
+      "title": "Misteri Asap dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.343816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Retro Wagyu dan Mesin Ketik Berkarat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.345093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-danau.md",
+      "title": "Misteri Danau dan Klub Pemutar Kaset Terakhir",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.345652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-daur-ulang.md",
+      "title": "Klub Rahasia Perabotan Retro dan Sekotak Plastik Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.346152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-desain-font.md",
+      "title": "Toko Mesin Ketik dan Revolusi Desain Font",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.346152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-desain-logo.md",
+      "title": "Klub Logo Retro dan Insiden Mesin Tik yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.347159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-dinding-tembok.md",
+      "title": "Misteri Peralatan Retro dan Tembok yang Tidak Konsisten",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.347159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-donasisumbangan.md",
+      "title": "Lelang Barang Retro yang Memicu Perubahan Dunia (Atau Tidak Sama Sekali)",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.347159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-dosen-filsafat.md",
+      "title": "Misteri Mesin Ketik Zaman Batu dan Dosen Dengan Filosofi \"Copy-Paste\"",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.348610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-drama-berseri.md",
+      "title": "Klub Televisi Tabung dan Rahasia Pita Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.349631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-drama-sekolah.md",
+      "title": "Klub Kaset VHS Rahasia di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.349631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-drum-alat-musik.md",
+      "title": "Klub Drum dan Penemuan Kaset VHS Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.350641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ekonomi-global.md",
+      "title": "Perdagangan Kembali Kaset Pita dan Kiamat Ekonomi Global",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.351492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ensiklopedia.md",
+      "title": "Ensiklopedia Tertinggal dan Mesin Ketik Pembawa Malapetaka",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.352083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-es-krim.md",
+      "title": "Misteri Mesin Es Krim dan Retro Klub 1980-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.352588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-es-teh.md",
+      "title": "Kompetisi Retro dan Es Teh yang Membingungkan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.352588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-etalase-toko.md",
+      "title": "Toko Kenangan dan Misteri Etalase Radio Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.353634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-fairytaledongeng.md",
+      "title": "Gramofon Ajaib dan Sepatu Kaca Sang Pengangguran",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.353634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-fans-club.md",
+      "title": "Klub Kolektor Kaset dan Misteri Mesin Pemutar Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.353634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-fenomena-pasang-surut.md",
+      "title": "Klub Perekam Kaset dan Misteri Pasang Surut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.355006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-film-berbiaya-murah.md",
+      "title": "Studio Film Anggaran Rendah dan Misteri Kamera VHS Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.355574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-film-kartun.md",
+      "title": "Klub Tape Walkman dan Perburuan Episode Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.356074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-firaun-mesir.md",
+      "title": "Kaset Walkman, Firaun, dan Kutukan di Pasar Loak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.356074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-fosil.md",
+      "title": "Turntable Antik dan Fosil Dinosaurus yang Tidak Sengaja Membuat Kekacauan Arkeologi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.356990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-funitur-jenis-baru.md",
+      "title": "Ketika Kursi Vinyl Retro Bertemu Sofa Berteknologi Nano",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.357576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-galaksi-bintang.md",
+      "title": "Klub Kolektor Retro dengan Misi Luar Angkasa",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.357576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-game-komputer.md",
+      "title": "Turnamen Akhir Dunia dan Mesin Tik Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.358640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-gang-kecil.md",
+      "title": "Piringan Hitam, Mesin Ketik, dan Gang yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.359190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-garam-himalaya.md",
+      "title": "Perburuan Pemanggang Roti Retro yang Menyala-nyala",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.359788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gas-mulia.md",
+      "title": "Mesin Tik, Neon, dan Insiden Kue Nanas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.359788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gaun-malam.md",
+      "title": "Gaun Malam dan Proyektor Film Retro dalam Kompetisi Memasak Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.360788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gaya-hidup-alternatif.md",
+      "title": "Klub Retro dan Sepeda Keju Keabadian",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.361350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Disko dan Radio yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.361350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-gedung-bertingkat.md",
+      "title": "Misteri Lift, Vinyl, dan Burung yang Tidak Pernah Terbang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.361350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-gelembung-sabun.md",
+      "title": "Klub Vinyl dan Ilmu Sabun: Sebuah Kisah yang Licin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.363044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-geografi.md",
+      "title": "Atlas Vinyl dan Misteri Peta Dunia yang Salah Cetak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.363657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-gerakan-lambat.md",
+      "title": "Perburuan VHS di Klub Aerobik Slow Motion",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.364196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gerhana-bulan.md",
+      "title": "Mesin Tik, Gerhana Bulan, dan Kue Keju yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.364707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gerimis.md",
+      "title": "Piringan Hitam, Jas Hujan, dan Konspirasi Gerimis Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.365212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-gitar.md",
+      "title": "Festival Retro yang Tersesat di Nada Gitar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.365787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Kaset Betamax",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.365787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gosip-selebriti.md",
+      "title": "Skandal Mesin Tik yang Memecahkan Karir",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.367047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-gunung-berapi.md",
+      "title": "Klub Vinyl dan Gunung Berapi yang Mengancam Desa",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.368002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-halilintar.md",
+      "title": "Petualangan Lucu dengan Barang Retro dan Halilintar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.368613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-halte-bus.md",
+      "title": "Halte Bus dan Mesin Tik Retro: Sebuah Konspirasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.368613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-hantu.md",
+      "title": "Radio Tua dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.369529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-harapan.md",
+      "title": "Toko Barang Retro dan Mesin Harapan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.369529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-harmonika.md",
+      "title": "Harmonika Misterius dan Klub Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.369529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-harta-karun.md",
+      "title": "Misteri Radio Retro dan Peta Harta Karun yang Tidak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.370914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-helm.md",
+      "title": "Helm Antik dan Kompetisi Radio Butut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.370914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-hewan-purba.md",
+      "title": "Klub Vinyl dan Dinosaurus yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.372122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-hujan-es.md",
+      "title": "Klub Gramofon dan Kiamat Es Krim",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.372675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-hukum-fisika.md",
+      "title": "Teori Relativitas dan Pemutar Kaset Bekas di Toko Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.373264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-huruf-huruf-baru-di-alfabet.md",
+      "title": "Klub Mesin Tik dan Revolusi Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.373791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-hutan-lebat.md",
+      "title": "Petualangan Radio Jinjing di Hutan Tropis",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.373791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-hutan-yang-lebat.md",
+      "title": "Misteri Hutan Kaset VHS",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.374725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ikan-asin.md",
+      "title": "Klub Ikan Asin dan Pemutar Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.375269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-ikan-hias.md",
+      "title": "Keajaiban Akuarium dan Radio Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.375269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ikan-hiu.md",
+      "title": "Kompetisi Hiu dan Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.375269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ikan-mas.md",
+      "title": "Petualangan Menggila di Klub Vinyl dan Akuarium",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.376901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-isi-dompet.md",
+      "title": "Dompet Retro yang Mengubah Nasib di Toko Barang Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.376901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-isi-kulkas.md",
+      "title": "Perburuan Radio Vinyl di Era Lemari Pendingin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.377902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-isyarat-tangan.md",
+      "title": "Kompetisi Jari-Jari Nostalgia dan Kaset Walkman Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.377902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-iuran-warga.md",
+      "title": "Klub Retro dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.379165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-jalan-buntu.md",
+      "title": "Koleksi VHS Misterius dan Perjalanan Tanpa Ujung",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.379165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-jasa-pencucian.md",
+      "title": "Klub Laundry Retro dan Misteri Mesin Cuci Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.380239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Vinyl di Toko Barang Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.380239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-joged-dangdut.md",
+      "title": "Disko Dangdut dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.381471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-junk-food.md",
+      "title": "Kompetisi Micin dan Walkman di Festival Retro Nasional",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.381973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kabut-tebal.md",
+      "title": "Klub Kabut dan Kaset Tertukar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.381973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kacamata-baca.md",
+      "title": "Kompetisi Kacamata Baca dan Mesin Tik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.382925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kacamata.md",
+      "title": "Klub Retro Kacamata dan Mesin Ketik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.383477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kaligrafi.md",
+      "title": "Misteri Pena Kaligrafi dan Radio Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.383477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kamus.md",
+      "title": "Kamus Kuno dan Mesin Ketik yang Berbisik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.383477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Mesin Jukebox yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.384480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kantong-baju.md",
+      "title": "Nostalgia yang Terselip di Kantong Baju",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.384480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kapal-karam.md",
+      "title": "Kapal Karam dan Mesin Ketik yang Menyelamatkan Nyawa",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.385806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Batu Bata Radioaktif",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.385806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kapal-selam.md",
+      "title": "Kapal Selam dan Salib Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.386807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-karakter-NPC.md",
+      "title": "Klub Kaset VHS dan Misteri Toko Sewa Video",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.387231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kaset-pita.md",
+      "title": "Penemuan Revolusioner di Balik Mesin Pemutar Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.387231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-keadaan-distopia.md",
+      "title": "Kaset VHS dan Kota Tanpa Matahari",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.388472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-keadaan-utopia.md",
+      "title": "Kaset Walkman dan Perang Dunia Daging Vegan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.388472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kebahagiaan.md",
+      "title": "Klub Rahasia untuk Bahagia dengan Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.388472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kebijakan-pajak-baru.md",
+      "title": "Pajak untuk Barang Retro dan Revolusi Vinyl",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.389474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kebingungan.md",
+      "title": "Misteri Tape Kaset yang Tak Bisa Dihapus",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.389474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kebosanan.md",
+      "title": "Perangkat Retro dan Klub Kebosanan Kota Kecil",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.390788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kebun-sayur.md",
+      "title": "Teka-Teki Mesin Ketik dan Kebun Tomat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.391443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kecambah.md",
+      "title": "Kecambah yang Menyelamatkan Dunia Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.391989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kedinginan.md",
+      "title": "Mesin Tik, Dingin, dan Sepatu Roller Disko",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.391989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kegalauan.md",
+      "title": "Klub Rekaman Vinyl dan Misteri Kegalauan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.392991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Retro di Pantai Bersama Mesin Ketik dan Radio Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.392991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kehabisan-persediaan.md",
+      "title": "Ketika Mesin Ketik Jadi Barang Antik yang Paling Dicari",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.394038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kehausan.md",
+      "title": "Klub Pemurni Air dan Misteri Kulkas Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.394038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kehidupan-santai.md",
+      "title": "Klub Kaset Betamax dan Misteri Sandal Jepit",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.394038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kekenyangan.md",
+      "title": "Klub Rekreasi Perabotan Retro dan Dilema Kekenyangan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.395476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kelaparan.md",
+      "title": "Revolusi Pemanggang Roti dan Misteri Perut Keroncong",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.395985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kelelawar.md",
+      "title": "Klub Vinyl dan Kelelawar Malam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.395985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kelomanghermit-crab.md",
+      "title": "Kelomang Retro dan Mesin Ketik yang Terlalu Dicintai",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.396950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kendang-alat-musik.md",
+      "title": "Misteri Kendang Zaman Disco",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.397528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kepanasan.md",
+      "title": "Panas Retro dan Kipas Angin yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.397528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kepiting.md",
+      "title": "Kepiting dan Rahasia Walkman Supernova",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.398446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Lelang Barang Retro dan Kerang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.398446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-keripik.md",
+      "title": "Misteri Mesin Ketik dan Keripik Kentang Rasa Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.399479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kerupuk.md",
+      "title": "Klub Kerupuk Retro dan Misteri Sabun Radio",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.399479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kesepian.md",
+      "title": "Radio Tua dan Konspirasi Antenna Cinta",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.400577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kisah-petualangan.md",
+      "title": "Petualangan Mesin Ketik dan Misteri Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.401013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kliping-berita.md",
+      "title": "Klub Radiogram dan Surat Kabar Ganjil",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.401527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-koboi.md",
+      "title": "Celana Corduroy dan Misteri Barat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.401527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.402510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kombinasi-warna.md",
+      "title": "Klub Sepatu Roda Neon dan Misteri Mesin Tik Ungu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.403040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-komputer-kuantum.md",
+      "title": "Klub Radio Tua dan Misteri Perangkat Kuantum",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.403040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kopi-instan.md",
+      "title": "Mesin Ketik, Kopi Instan, dan Ambisi yang Salah Arah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.404155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kosmetik.md",
+      "title": "Kompetisi Kecantikan Retro dengan Sentuhan Lipstik Vinyl",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.404155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kota-bawah-tanah.md",
+      "title": "Misteri Klub Vinyl Bawah Tanah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.404155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Radio Tabung dan Kemewahan yang Tak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.405610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kuda-terbang.md",
+      "title": "Klub Kolektor Radio Tabung dan Kuda Terbang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.405610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kuliner-ekstrim.md",
+      "title": "Klub Sandwich Vinyl dan Omelet Berlapis Emas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.406638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Walkman yang Menyelesaikan Misteri Desa",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.406638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kura-kura.md",
+      "title": "Kura-Kura dan Radio Antik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.408006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan dan Radio Retro yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.408006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lagu-pengantar-tidur.md",
+      "title": "Klub Gramofon dan Masalah Lullaby yang Tak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.409417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lampu-hemat-energi.md",
+      "title": "Klub Retro dan Konspirasi Lampu LED",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.409417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lapangan-kosong.md",
+      "title": "Misteri Kaset Retro dan Lapangan Serba Salah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.409417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lauk-pauk.md",
+      "title": "Festival Barang Retro dan Misteri Rendang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.410797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-laut-dalam.md",
+      "title": "Misteri Kulkas Retro di Dasar Laut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.410797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-lelucon.md",
+      "title": "Klub Mesin Tik dan Kaset yang Menjadi Detektif",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.412127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lemari-besi.md",
+      "title": "Teka-Teki Lemari Besi dan Kaset Retro yang Membingungkan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.412127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-libur-panjang.md",
+      "title": "Mesin Ketik dan Drama Libur Panjang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.413769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lorong-bawah-tanah.md",
+      "title": "Klub Disko Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.413769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Mesin Pemutar Kaset",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.414800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lukisan-gua.md",
+      "title": "Misteri Kursi Lipat dan Lukisan Gua yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.414800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-lumba-lumba.md",
+      "title": "Klub Retro Lumba-Lumba dan Misteri Kaset VHS yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.416039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-lupa.md",
+      "title": "Misteri Mesin Ketik dan Klub Lupa Nasional",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.416039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-makan.md",
+      "title": "Rahasia Mesin Ketik dan Sandwich Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.416975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-makanan-fermentasi.md",
+      "title": "Klub Vinyl dan Kimchi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.416975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-mandi.md",
+      "title": "Perang Bathtub dan Radio Tabung",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.417978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-manusia-masa-depan.md",
+      "title": "Kursi Pijat Antik dan Konferensi Teknologi Masa Depan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.418492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-manusia-purba.md",
+      "title": "Radio Vintage dan Rapat Evolusi Darurat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.418492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-marketing.md",
+      "title": "Strategi Besar Penjualan Walkman yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.418492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-martabak.md",
+      "title": "Martabak Time Machine yang Tidak Melibatkan Waktu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.419860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-mata-uang-kuno.md",
+      "title": "Kolektor Vinyl dan Misteri Koin Coklat Tahun 1823",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.419860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-matahari-terbenam.md",
+      "title": "Sunset dan Kotak Kaset Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.420936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-matahari-terbit.md",
+      "title": "Kompetisi Kamera Retro di Bawah Cahaya Matahari Terbit",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.421442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-matematika.md",
+      "title": "Kalkulator Kaset dan Misteri Nomor Primadona",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.421954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-memasak.md",
+      "title": "Klub Pemanggang Piringan Hitam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.421954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-membaca-terbalik.md",
+      "title": "Turntable Tersesat di Perpustakaan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.422956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-membaca.md",
+      "title": "Klub Buku Rahasia dan Mesin Ketik dari Masa Lalu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.423500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-mengantuk.md",
+      "title": "Klub Jam Weker dan Kasur yang Tak Pernah Berdebat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.423500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-mengetik.md",
+      "title": "Mesin Ketik Misterius dan Klub Retro Terselubung",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.423500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-menguap-ngantuk.md",
+      "title": "Mesin Ketik di Zaman Mengantuk",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.424939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-mental-baja.md",
+      "title": "Klub Barang Retro Dan Mental Baja",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.424939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-mikroskop.md",
+      "title": "Klub Pecinta Vinyl dan Mikroskop yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.424939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-mimpi-buruk.md",
+      "title": "Misteri Mesin Ketik dan Mimpi Buruk",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.426340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-mimpi.md",
+      "title": "Radio Transistor dan Klub Penyiar Mimpi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.426340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-miniatur-hewan-plastik.md",
+      "title": "Klub Kolektor Retro dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.427349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-minuman-non-alkohol.md",
+      "title": "Klub Soda Cola dan Kaset Pemutar Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.427349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-minuman-soda.md",
+      "title": "Klub Soda dan Radio Butut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.427349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-minyak-angin.md",
+      "title": "Perburuan Radio Tua dan Minyak Angin Sakti di Pasar Loak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.428351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-monitor-CRT-hitam-putih.md",
+      "title": "Rahasia Klub Eksklusif Para Pemilik Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.428351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-msg-monosodium-glutamat.md",
+      "title": "Rahasia Klub MSG dan Radio Kaset 90-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.429669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-mumi-mesir.md",
+      "title": "Disko di Dalam Piramida",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.429669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-musik-instrumental.md",
+      "title": "Konser Radio Antik dan Orkestra Diam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.430511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-musim-gugur.md",
+      "title": "Festival Daun Gugur dan Mesin Ketik Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.431081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-nada-musik.md",
+      "title": "Konser Radio Tua di Tengah Pasar Loak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.431589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-nafsu-makan.md",
+      "title": "Klub Pemanggang Kaset Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.431589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-nasi.md",
+      "title": "Misteri Jam Dinding Retro dan Nasi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.432588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-naskah-kuno.md",
+      "title": "Mesin Ketik, Naskah Kuno, dan Masalah Warisan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.432588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-nelayan.md",
+      "title": "Perburuan Radio Kaset di Tengah Laut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.433672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-nostalgia.md",
+      "title": "Klub Kaset Kusut dan Misteri Mesin Pemutar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.433672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-novel-klasik.md",
+      "title": "Perpustakaan Rahasia Mesin Tik dan Jane Austen",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.433672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-obat-batuk-sirup.md",
+      "title": "Klub Retro dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.435275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-obat-nyamuk.md",
+      "title": "Klub Gramofon dan Misi Penyelamatan dari Serangan Nyamuk",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.435762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-olahraga-tinju.md",
+      "title": "Klub Tinju dan Radio Tua di Tengah Pasar Loak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.436339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-otak-yang-cerdas.md",
+      "title": "Misteri Mesin Ketik yang Mengungkap Rahasia Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.436969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Kura-kura dengan Walkman dan Revolusi Dunia Pacuan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.437469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-papan-reklame.md",
+      "title": "Perburuan Radio Tua di Tengah Hutan Billboard",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.438008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-paracetamol.md",
+      "title": "Toko Barang Retro dan Konspirasi Paracetamol",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.438008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pasar-tradisional.md",
+      "title": "Misteri Kaset Pita di Pasar Tradisional",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.439071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pedang-plastik.md",
+      "title": "Perburuan Pedang Plastik di Pasar Peninggalan Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.439535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pejalan-kaki.md",
+      "title": "Misteri Jaket Vinyl dan Pejalan Kaki Paling Tertib di Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.440037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pelangi-sore.md",
+      "title": "Misteri Kaset Betamax dan Pelangi Sore yang Terjebak di Satu Warna",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.440037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pembaca-berita.md",
+      "title": "Ketik Berita, Kencangkan Dasi, dan Sambutlah Mesin Fax",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.440037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-penemuan-bersejarah.md",
+      "title": "Misteri Besar Mesin Tik dan Batu Rosetta",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.441538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pengetahuan-trivia.md",
+      "title": "Misteri di Klub Trivia Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.441538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-penggemukan-ternak.md",
+      "title": "Revolusi Pakaian Disko untuk Sapi yang Viral",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.442585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-penghuni-apartemen.md",
+      "title": "Klub Radio Butut dan Misteri Antena Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.442585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-penghuni-gua.md",
+      "title": "Festival Barang Retro di Zaman Batu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.442585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-penjual-kaki-lima.md",
+      "title": "Pasar Nostalgia dan Misteri Mesin Kaset Tak Terhentikan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.443952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-penyakit-karangan.md",
+      "title": "Epidemik Misterius dan Mesin Ketik Zaman Kuno",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.444960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-penyu.md",
+      "title": "Klub Penyu dan Radio Kaset yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.444960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-perang-makanan.md",
+      "title": "Konspirasi Toaster dan Perang Sate vs. Spaghetti",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.446034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-perayaan-tahun-baru.md",
+      "title": "Disko Tahun Baru dan Mesin Ketik yang Membingungkan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.446034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-perbaikan-jalan.md",
+      "title": "Proyek Jalan dan Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.447041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-perbaikan-rumah.md",
+      "title": "Renovasi Retro dan Misteri Kain Tirai Bergaya Tahun 70-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.447041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Jalan Menuju Mesin Ketik yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.448054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-perikanan.md",
+      "title": "Klub Vinyl dan Ikan Asin",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.448054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-perisa-makanan-buatan.md",
+      "title": "Misteri Mesin Soda dan Kompetisi Rasa Buatan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.448054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-perjalaman-antariksa.md",
+      "title": "Peluncuran Pemanggang Roti Antarplanet",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.449398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Kejayaan Radio Kaset dan Keranjang Piknik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.449398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-perjalanan-laut.md",
+      "title": "Kisah Kapal Pesiar dan Mesin Tik Retro yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.449398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-perjalanan-udara.md",
+      "title": "Misteri Mesin Ketik di Udara",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.450870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-permainan-kartu.md",
+      "title": "Klub Kartu dan Mesin Ketik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.450870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-permainan-sulap.md",
+      "title": "Sulap Retro dan Misteri Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.450870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-permainan-ular-tangga.md",
+      "title": "Strategi Tidak Sengaja Menjadi Miliarder",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.452100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-permen-coklat.md",
+      "title": "Misteri Mesin Tik yang Membuat Coklat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.452100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-permen-rasa-baru.md",
+      "title": "Misteri Mesin VHS dan Permen Rasa Karsel",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.453110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-persaingan-antar-kementrian.md",
+      "title": "Perang Rahasia Mesin Ketik dan Kementerian Paling Tidak Berguna",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.453110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-persilangan-hewan-antar-spesies.md",
+      "title": "Kejutan Pasar Loak dan Klub Eksklusif Burung-Burung Kacukan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.454113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pabrik Radio dan Tomat Berkaki Tiga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.454113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pesawat-antik.md",
+      "title": "Misteri Mengudara di Balik Radio Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.454113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pesta-tidak-jelas.md",
+      "title": "Pesta Retro dan Misteri Mesin Ketik Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.455419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-peta-dunia.md",
+      "title": "Peta Dunia Misterius di Era Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.455419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-petir-menyambar.md",
+      "title": "Klub Elektronika Retro dan Kejadian Sambaran Petir yang Mencurigakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.456548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-piano.md",
+      "title": "Festival Piano dan Sepatu Roda Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.456548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pikiran.md",
+      "title": "Komunitas Pecinta Mesin Ketik dan Pikiran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.456548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pintu-gerbang.md",
+      "title": "Klub Rahasia Pintu Gerbang dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.457870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-piring-terbang.md",
+      "title": "Klub Gramofon dan Piring Terbang di Desa Pinggir Alam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.457870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pisau.md",
+      "title": "Pisau Antik dan Misteri Toaster Tahun 70-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.458959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pistol-air.md",
+      "title": "Kejadian Luar Biasa di Toko Elektronik Bekas",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.458959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pizza.md",
+      "title": "Misteri Pemutar Kaset dan Pizza yang Nyaris Membawa Revolusi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.459960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-plester-luka.md",
+      "title": "Klub Barang Retro dan Insiden Plester Luka yang Tak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.459960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-pohon-tertinggi.md",
+      "title": "Petualangan Velg Sepeda Antik dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.459960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-politik-nasional.md",
+      "title": "Piringan Hitam yang Mengubah Kabinet",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.461513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pomade.md",
+      "title": "Klub Pomade dan Mesin Ketik Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.461513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-poster-pengumuman.md",
+      "title": "Poster Pengumuman Hilang di Era Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.462474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-printer-makanan-3D.md",
+      "title": "Hari Di Mana Dispenser Kaset Berjumpa dengan Printer Lasagna",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.462474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-procrastination.md",
+      "title": "Mesin Ketik dan Jatuh Tempo yang Hampir Selalu Terlewat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.463476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-protein-shake.md",
+      "title": "Klub Retro Protein Shake dan Misteri Blender Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.463933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-pupuk-kandang.md",
+      "title": "Aroma Retro dan Misteri Ladang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.463933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-putri-duyung.md",
+      "title": "Misteri Mesin Ketik dan Ratu Laut",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.464934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rakit.md",
+      "title": "Petualangan Rakit dan Revolusi Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.465977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru Untuk Barang Lama",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.466621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-rambut-palsu.md",
+      "title": "Klub Rahasia Rambut Palsu dan Radio Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.466621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ramuan-minuman.md",
+      "title": "Klub Mixer dan Misteri Jukebox yang Menggelegak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.467661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ransum-makanan.md",
+      "title": "Klub Pemanggang Roti dan Ransum Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.467661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-rasa-malas.md",
+      "title": "Klub Kaset Kusut dan Sofa Pemberontakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.468687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rasa-penasaran.md",
+      "title": "Klub Pecinta Kaset VHS dan Misteri Tape Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.468687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rasi-bintang.md",
+      "title": "Klub Astrologi dan Mesin Tik Elektrik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.469704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rawa-yang-seram.md",
+      "title": "Misteri Radio Antik di Tengah Rawa Berbisik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.469704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rejeki-nomplok.md",
+      "title": "Rahasia Sebuah Mesin Tik dan Keberuntungan yang Tak Diduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.470728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-reklamasi-pantai.md",
+      "title": "Misteri Kacamata Hitam di Pasir Reklamasi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.470728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rempah-rempah.md",
+      "title": "Misteri Seorang Kolektor Rempah-Rempah Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.470728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rental-kendaraan-aneh.md",
+      "title": "Toko Barang Retro dan Misteri Rental Kendaraan Unik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.471762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-resep-nenek.md",
+      "title": "Klub Pemanggang Roti dan Rahasia Resep Kue Kuno",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.471762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-restoran.md",
+      "title": "Restoran Nostalgia dan Kompor Jengki",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.472788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-ribuan-akun-gmail.md",
+      "title": "Misteri Mesin Ketik dan Ribuan Gmail",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.472788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-robot.md",
+      "title": "Klub Robot dan Radio Lampu Listrik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.473814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-rumah-kosong.md",
+      "title": "Piringan Hitam, Kardigan Nenek, dan Rahasia di Balik Rumah Kosong",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.473814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-rusa.md",
+      "title": "Festival Retro dan Rusa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.474917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sambal-pedas.md",
+      "title": "Sambal Pedas, Televisi Tabung, dan Misteri yang Menguap",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.474917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja dan Walkman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.475946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sarung-tangan.md",
+      "title": "Klub Jempol Retro dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.475946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-science-fiction.md",
+      "title": "Klub Kaset VHS Terakhir di Bumi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.476995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sejarah.md",
+      "title": "Misteri Mesin Ketik Berlapis Emas dan Perjanjian Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.476995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Mesin Ketik Laser",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.476995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-selfie.md",
+      "title": "Klub Selfie Kamera Polaroid yang Tidak Pernah Bisa Fokus",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.478023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-semak-belukar.md",
+      "title": "Misi Rahasia Mesin Ketik dan Semak Belukar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.478023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-semboyan-perusahaan.md",
+      "title": "Klub Kaset Klasik dan Revolusi Semboyan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.479050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-senapan-mainan.md",
+      "title": "Perburuan Rahasia di Toko Barang Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.479050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-seniman-jalanan.md",
+      "title": "Pameran Seni Paling Retro yang Pernah Gagal",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.480085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi yang Mengubah Sejarah Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.480085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-sepatu-roda.md",
+      "title": "Klub Sepatu Roda dan Radio FM 80-an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.481114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sepeda-onthel.md",
+      "title": "Misteri Toko Retro dan Sepeda Onthel yang Terlalu Cepat",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.481114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-serangan-hama.md",
+      "title": "Perang Radio dan Serangan Tikus",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.481114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-serangga.md",
+      "title": "Museum Serangga dan Radio Retro yang Mengubah Nasib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.482146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-siaran-radio.md",
+      "title": "Radio Kuno dan Misteri Suara yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.482146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sinar-laser.md",
+      "title": "Klub Roller Disco dan Laser yang Salah Sasaran",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.483173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-singkongubi.md",
+      "title": "Klub Kolektor Walkman dan Perang Singkong",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.483173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sinyal-asap.md",
+      "title": "Klub Pecinta Barang Retro dan Insiden Sinyal Asap di Hari Minggu",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.484207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sirkus.md",
+      "title": "Pergelaran Sirkus dan Mesin Tik Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.484207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sistem-operasi-DOS.md",
+      "title": "Disket Misterius dan Misi DOS yang Aneh",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.485220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah di Toko Barang Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.485220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-skripsi-mahasiswa.md",
+      "title": "Skripsi Mesin Ketik dan Misteri Komite Kampus",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.485220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-soto-jenis-baru.md",
+      "title": "Ketika Soto Bertemu Walkman",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.486244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sound-effects.md",
+      "title": "Radio Jadul dan Klub Efek Suara Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.486244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-spidol-warna.md",
+      "title": "Warna-Warni Retro dan Spidol Misterius",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.487272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia Misterius Mesin Ketik Kuno di Museum yang Membosankan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.487272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapak dan Walkman yang Berderit",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.488307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-suara-bising.md",
+      "title": "Turnamen Radio Transistor dan Simfoni Ketel Uap",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.488307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-suara-jangkrik.md",
+      "title": "Kejadian Aneh di Toko Elektronik Tua",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.488307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sumber-energi.md",
+      "title": "Pembangkit Tenaga Jukebox dan Misteri Sumber Energi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.489339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-sumpit.md",
+      "title": "Perburuan Sumpit Retro di Tengah Pekan Pasar Malam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.489339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-sungai.md",
+      "title": "Misteri Bendungan dan Pemutar Kaset Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.490477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-sunyi-senyap.md",
+      "title": "Penemuan Mesin Tik Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.490477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-supermarket.md",
+      "title": "Petualangan Rak Diskon dan Radio Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.491518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-supernova-bintang.md",
+      "title": "Misteri Mesin Ketik Retro dan Supernova yang Mencurigakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.491518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-surat-dalam-botol.md",
+      "title": "Surat dalam Botol dan Mesin Ketik yang Membingungkan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.492545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-surplus-panen.md",
+      "title": "Festival Radio Kuno dan Perang Stroberi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.492545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.493557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-taman-bunga-liar.md",
+      "title": "Misteri Jam Radio dan Taman Bunga yang Bermain Perasaan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.493557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tambak-ikan.md",
+      "title": "Misteri Tersembunyi di Antara Tambak dan Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.494580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tanaman-karnivora.md",
+      "title": "Klub Gramofon dan Insiden Tanaman Pemakan Vinyl",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.494580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tanaman-langka.md",
+      "title": "Operasi Rahasia di Balik Mesin Tik dan Anggrek Hitam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.494580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Radio dan Kaset VHS yang Menyembunyikan Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.495605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tanda-baca-tambahan.md",
+      "title": "Workshop Tanda Baca dan Keajaiban Radio Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.495605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tanda-tangan.md",
+      "title": "Konspirasi Mesin Tik dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.496639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tarian-hujan.md",
+      "title": "Klub Dansa Vinyl dan Misteri Gerimis",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.496639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tas-belanja.md",
+      "title": "Tas Belanja dan Konsol Game Retro yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.497665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tata-bahasa.md",
+      "title": "Klub Mesin Tik dan Tata Bahasa Era 80an",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.497665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-teka-teki.md",
+      "title": "Misteri Kaset VHS dan Klub Pencinta Teka-Teki",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.498692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-telegram.md",
+      "title": "Agen Rahasia Telegram dan Mesin Tik Usang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.498692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-telepati.md",
+      "title": "Radio Telepati dan Misteri Vinyl yang Hilang",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.499719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-telur-mata-sapi.md",
+      "title": "Klub Rahasia Pemanggang Telur Retro",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.499719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tenaga-nuklir.md",
+      "title": "Klub Disko Nuklir dan Kaset BetaMax Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.500753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-teropong.md",
+      "title": "Klub Kolektor Retro dan Teropong Mistis",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.500753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tersandung.md",
+      "title": "Klub Rahasia Mesin Ketik dan Kecelakaan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.501779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tidur.md",
+      "title": "Masalah Tidur dan Radio Kaset Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.501779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-toko-buku-loak.md",
+      "title": "Rahasia Gramofon dan Tumpukan Buku",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.502804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tokoh-figuran.md",
+      "title": "Misteri Jukebox yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.502804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Mesin Ketik Masa Depan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.503830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-traktiran.md",
+      "title": "Klub Retro dan Traktiran yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.503830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-traktor.md",
+      "title": "Traktor Antik dan Klub Piringan Hitam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.504862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-trenggiling.md",
+      "title": "Trenggiling dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.504862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-tulisan-sandi.md",
+      "title": "Misteri Mesin Tik dan Rahasia Resep Sup Abadi",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.506076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-turis-dari-planet-lain.md",
+      "title": "Paket Turis Gagal dan Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.506076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-udara-pegunungan.md",
+      "title": "Misteri Radio Retro di Udara Pegunungan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.507099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-ukiran-tangan.md",
+      "title": "Misteri Jam Dinding dan Ukiran Tangan di Toko Barang Antik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.507099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-vampir.md",
+      "title": "Vampir Disko dan Mesin Ketik yang Terlupakan",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.508520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-vitamin-C.md",
+      "title": "Kompetisi Radio Retro dan Vitamin C yang Menggelegar",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.509268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-waktu.md",
+      "title": "Klub Jam Tangan dan Misteri Mesin Waktu yang Tidak Bergerak",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.509766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-warung-pojok.md",
+      "title": "Barang Retro Warung Pojok dan Misteri Mesin Ketik",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.509766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Disko Malam Purnama",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.510769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-wisata-alam.md",
+      "title": "Tenda Retro dan Misteri Alami yang Nyaris Membunuh Logika",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.510769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-wisata-kota.md",
+      "title": "Panduan Wisata Kota dengan Walkman dan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.510769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-zebra.md",
+      "title": "Zebra dan Kaset Pita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.510769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-zombie.md",
+      "title": "Disko Malam Terakhir dan Zombie Piringan Hitam",
+      "path": "chatgpt/benda/Barang Retro/barang-retro-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.512506+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1823,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1823,
+  "lastUpdated": "2025-05-09T03:20:37.975775+00:00"
+}

@@ -1,0 +1,3526 @@
+{
+  "name": "Sapi",
+  "path": "chatgpt/benda/Sapi",
+  "files": [
+    {
+      "name": "Sapi-Ayam.md",
+      "title": "Festival Persahabatan Sapi dan Ayam",
+      "path": "chatgpt/benda/Sapi/Sapi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.280771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Balon-Udara.md",
+      "title": "Balon Udara, Sapi, dan Rahasia Susu Rendah Lemak",
+      "path": "chatgpt/benda/Sapi/Sapi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.281805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Ban-Bekas.md",
+      "title": "Konspirasi Ban Bekas dan Sapi Paling Visioner di Desa Gubuk Lele",
+      "path": "chatgpt/benda/Sapi/Sapi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.281805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Bantal-Guling.md",
+      "title": "Revolusi Tidur dan Susu di Desa Bantal",
+      "path": "chatgpt/benda/Sapi/Sapi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.283298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Batu-Bata.md",
+      "title": "Batu Bata yang Membisiki Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.283849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Bawang-Putih.md",
+      "title": "Konspirasi Sapi dan Aroma Bawang Putih",
+      "path": "chatgpt/benda/Sapi/Sapi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.284775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Bebek.md",
+      "title": "Konspirasi Global Sapi dan Bebek",
+      "path": "chatgpt/benda/Sapi/Sapi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.284775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Beras.md",
+      "title": "Petualangan Sapi di Ladang Beras",
+      "path": "chatgpt/benda/Sapi/Sapi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.285782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Botol-Kaca.md",
+      "title": "Rahasia Sapi dan Botol Kaca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.286175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Buku-Catatan.md",
+      "title": "Konspirasi Sapi yang Mencatat",
+      "path": "chatgpt/benda/Sapi/Sapi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.286175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Bunga-Mawar.md",
+      "title": "Misteri Sapi dan Mawar yang Tidak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.287101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Cendol.md",
+      "title": "Misteri Sapi yang Mencicipi Cendol",
+      "path": "chatgpt/benda/Sapi/Sapi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.287577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Cermin.md",
+      "title": "Misteri Sapi dan Cermin yang Mengguncang Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.287577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Cokelat-Batangan.md",
+      "title": "Kejadian Aneh di Ladang Cokelat",
+      "path": "chatgpt/benda/Sapi/Sapi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.288580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Daftar-belanja.md",
+      "title": "Sapi yang Jatuh Cinta dengan Daftar Belanja",
+      "path": "chatgpt/benda/Sapi/Sapi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.288580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Dasi-Kupu-kupu.md",
+      "title": "Seminar Motivasi dan Sapi dengan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Sapi/Sapi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.289663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Donat.md",
+      "title": "Rahasia Tersembunyi di Balik Ladang Sapi dan Donat Berlubang",
+      "path": "chatgpt/benda/Sapi/Sapi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.290213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Drama-Radio.md",
+      "title": "Operasi Sapi FM",
+      "path": "chatgpt/benda/Sapi/Sapi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.290935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Ember-air.md",
+      "title": "Ember Air Yang Disalahkan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.291473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Gamelan.md",
+      "title": "Sapi dan Gamelan di Desa Paling Sunyi Sedunia",
+      "path": "chatgpt/benda/Sapi/Sapi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.291949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Gelas.md",
+      "title": "Konspirasi Gelas Kosong di Peternakan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.291949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Gudang.md",
+      "title": "Ketika Sapi Menciptakan Sistem Pemerintahan di Gudang",
+      "path": "chatgpt/benda/Sapi/Sapi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.292950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Halaman-rumah.md",
+      "title": "Misteri Sapi dan Halaman yang Mengubah Nasib",
+      "path": "chatgpt/benda/Sapi/Sapi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.292950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Ikan-tuna.md",
+      "title": "Nasib Sapi, Ikan Tuna, dan Misteri Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Sapi/Sapi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.292950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kebijaksanaan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.294343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Jam-Dinding.md",
+      "title": "Sapi yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Sapi/Sapi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.294736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Jendela.md",
+      "title": "Pemandangan Sapi di Balik Jendela",
+      "path": "chatgpt/benda/Sapi/Sapi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.295249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Jeruk.md",
+      "title": "Konspirasi Jeruk di Ladang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.295786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kacang.md",
+      "title": "Misteri Kacang yang Mengubah Takdir Seekor Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.296314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kalkulator.md",
+      "title": "Sapi yang Mengelola Anggaran dan Kalkulator Ajaib",
+      "path": "chatgpt/benda/Sapi/Sapi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.296786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kambing.md",
+      "title": "Sapi dan Kambing serta Konspirasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Sapi/Sapi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.297273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Kasur.md",
+      "title": "Dilema Kasur dan Sapi dalam Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Sapi/Sapi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.297273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kebun-binatang.md",
+      "title": "Konspirasi Besar di Taman Satwa dan Sapi yang Tidak Mau Diperah",
+      "path": "chatgpt/benda/Sapi/Sapi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.297273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Keju.md",
+      "title": "Keju dan Sapi Revolusi di Tengah Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.298346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kendi-Tanah-Liat.md",
+      "title": "Sapi dan Kendi yang Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.298346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Kentang-Goreng.md",
+      "title": "Rahasia Besar di Balik Sapi dan Kentang Goreng",
+      "path": "chatgpt/benda/Sapi/Sapi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.299604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Kerajinan-tangan.md",
+      "title": "Seni Sapi dan Rajutan Revolusi",
+      "path": "chatgpt/benda/Sapi/Sapi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.299604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Keranjang.md",
+      "title": "Sapi yang Tersinggung dan Keranjang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Sapi/Sapi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.299604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Kereta-Api.md",
+      "title": "Sapi-Sapi Kritis dan Kereta Api Misterius",
+      "path": "chatgpt/benda/Sapi/Sapi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.300976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Kertas.md",
+      "title": "Revolusi Sapi dan Manifesto Kertas Ajaib",
+      "path": "chatgpt/benda/Sapi/Sapi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.300976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kipas-Angin.md",
+      "title": "Misteri Sapi yang Selalu Berdiri di Depan Kipas Angin",
+      "path": "chatgpt/benda/Sapi/Sapi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.302047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kopi-Bubuk.md",
+      "title": "Seekor Sapi dan Misteri Kopi Bubuk di Ladang yang Berbisik",
+      "path": "chatgpt/benda/Sapi/Sapi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.302047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Korek-Api.md",
+      "title": "Seminar Kebakaran Antarspesies yang Tak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.303108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kue-lebaran.md",
+      "title": "Sapi dan Konspirasi Kue Lebaran",
+      "path": "chatgpt/benda/Sapi/Sapi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.303108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Kunci-Gembok.md",
+      "title": "Misteri Sapi dan Kunci Gembok yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.304344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Lampu-Minyak.md",
+      "title": "Misteri Sapi yang Terobsesi Lampu Minyak",
+      "path": "chatgpt/benda/Sapi/Sapi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.305088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Lem-Uhu.md",
+      "title": "Lem Uhu, Sapi, dan Misteri Peternakan yang Nyaris Terlalu Logis",
+      "path": "chatgpt/benda/Sapi/Sapi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.305088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Lilin.md",
+      "title": "Konspirasi Lilin dan Sapi di Desa Terselip",
+      "path": "chatgpt/benda/Sapi/Sapi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.306098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Lonceng.md",
+      "title": "Sapi Lonceng dan Konspirasi Desa Tersembunyi",
+      "path": "chatgpt/benda/Sapi/Sapi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.306619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Madu-Murni.md",
+      "title": "Sapi-Sapi yang Mendadak Jadi Ahli Gula dan Madu",
+      "path": "chatgpt/benda/Sapi/Sapi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.306619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Mainan-Anak-anak.md",
+      "title": "Ketika Sapi Menjadi Konsultan Mainan",
+      "path": "chatgpt/benda/Sapi/Sapi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.306619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Mangga.md",
+      "title": "Misteri Mangga dan Sapi yang Berujung pada Revolusi Restoran",
+      "path": "chatgpt/benda/Sapi/Sapi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.307979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Meja.md",
+      "title": "Sapi yang Salah Paham dan Meja yang Tidak Berdosa",
+      "path": "chatgpt/benda/Sapi/Sapi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.307979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Menu-sarapan.md",
+      "title": "Sarapan Misterius di Desa Sapi Ngantuk",
+      "path": "chatgpt/benda/Sapi/Sapi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.309151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Mie-Instan.md",
+      "title": "Konspirasi Sapi dalam Dunia Mie Instan",
+      "path": "chatgpt/benda/Sapi/Sapi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.309701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Nanas-Kaleng.md",
+      "title": "Misteri di Ladang Nanas dan Sapi yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Sapi/Sapi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.310156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Nyamuk.md",
+      "title": "Konspirasi Sapi dan Nyamuk di Desa Kembang Durian",
+      "path": "chatgpt/benda/Sapi/Sapi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.310649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Obeng.md",
+      "title": "Obeng yang Dicuri Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.311107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Oreo.md",
+      "title": "Revolusi Sapi dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.311591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Pakan-Ternak.md",
+      "title": "Sapi yang Menolak Pakan Ternak dengan Alasan Filosofis",
+      "path": "chatgpt/benda/Sapi/Sapi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.312055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Paku.md",
+      "title": "Koperasi Sapi dan Paku: Sebuah Revolusi Ekonomi Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.312055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Panci.md",
+      "title": "Misteri Lumbung dan Panci Perak",
+      "path": "chatgpt/benda/Sapi/Sapi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.313056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Patung.md",
+      "title": "Misteri Patung dan Sapi yang Selalu Mengunyah",
+      "path": "chatgpt/benda/Sapi/Sapi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.313056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Pelelangan.md",
+      "title": "Lelang Sapi dan Kode Rahasia",
+      "path": "chatgpt/benda/Sapi/Sapi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.313056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Permen-Karet.md",
+      "title": "Rahasia Sapi Mengunyah Permen Karet",
+      "path": "chatgpt/benda/Sapi/Sapi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.314419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Piring.md",
+      "title": "Seminar Sapi dan Seni Piring Kosong",
+      "path": "chatgpt/benda/Sapi/Sapi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.314419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Pisang.md",
+      "title": "Konspirasi Pisang di Lumbung Jerami",
+      "path": "chatgpt/benda/Sapi/Sapi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.314419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Pohon-kelapa.md",
+      "title": "Sapi yang Bertanya-Tanya Mengapa Pohon Kelapa Selalu Diam",
+      "path": "chatgpt/benda/Sapi/Sapi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.315766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Roti-Bakar.md",
+      "title": "Kejadian Tak Terduga di Ladang Roti Bakar",
+      "path": "chatgpt/benda/Sapi/Sapi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.315766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar di Peternakan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.315766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sabun.md",
+      "title": "Ketika Sapi Bertemu Sabun",
+      "path": "chatgpt/benda/Sapi/Sapi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.317122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Kongres Rahasia Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.318249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sapu-Lidi.md",
+      "title": "Sapi yang Tidak Mau Jalan dan Sapu Lidi yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Sapi/Sapi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.319251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Selai-Kacang.md",
+      "title": "Hari Ketika Sapi dan Selai Kacang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.319850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Selang-Air.md",
+      "title": "Konspirasi Sapi dan Selang Air",
+      "path": "chatgpt/benda/Sapi/Sapi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.320531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Semangka.md",
+      "title": "Konspirasi Sapi dan Semangka di Ladang Misterius",
+      "path": "chatgpt/benda/Sapi/Sapi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.320531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sendok-garpu.md",
+      "title": "Persekutuan Rahasia Sapi dan Sendok Garpu",
+      "path": "chatgpt/benda/Sapi/Sapi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.321459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sepatu.md",
+      "title": "Sapi yang Menuntut Sepatu",
+      "path": "chatgpt/benda/Sapi/Sapi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.321923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Sepeda.md",
+      "title": "Konspirasi Rahasia Sapi Bersepeda",
+      "path": "chatgpt/benda/Sapi/Sapi-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.321923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Setrika.md",
+      "title": "Setrika yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sapi/Sapi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.322926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Sikat-Gigi.md",
+      "title": "Sapi dan Sikat Gigi di Tengah Krisis Desa Kuningan",
+      "path": "chatgpt/benda/Sapi/Sapi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.322926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sisir.md",
+      "title": "Sapi di Tengah Ladang Sisir",
+      "path": "chatgpt/benda/Sapi/Sapi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.322926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sofa.md",
+      "title": "Perjalanan Sofa dan Sapi Menuju Peradaban Sofa-Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.324332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Sosis.md",
+      "title": "Sapi, Sosis, dan Revolusi Kantin Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.324662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Sprei.md",
+      "title": "Misteri Sprei dan Sapi yang Terlalu Kritis",
+      "path": "chatgpt/benda/Sapi/Sapi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.325133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Revolusi Industri Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.325133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Tanaman-hias.md",
+      "title": "Petualangan Gila Sapi dan Tanaman Hias",
+      "path": "chatgpt/benda/Sapi/Sapi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.326008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Tas-Sekolah.md",
+      "title": "Sapi Bergaya dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Sapi/Sapi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.326008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Teh-Hijau.md",
+      "title": "Persekongkolan Sapi dan Teh Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.326893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Telur-Asin.md",
+      "title": "Sapi Telur Asin dan Revolusi Peternakan",
+      "path": "chatgpt/benda/Sapi/Sapi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.326893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Tempe-Bacem.md",
+      "title": "Menguak Rahasia Sapi yang Membenci Tempe Bacem",
+      "path": "chatgpt/benda/Sapi/Sapi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.326893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Terompet.md",
+      "title": "Simfoni Sapi dalam Ladang Jagung",
+      "path": "chatgpt/benda/Sapi/Sapi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.328336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Menghantui Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.328336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Sapi Melankolis",
+      "path": "chatgpt/benda/Sapi/Sapi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.329453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Udang-Goreng.md",
+      "title": "Ketika Sapi dan Udang Goreng Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.329829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Wortel.md",
+      "title": "Persekutuan Rahasia Antara Sapi dan Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.330315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-Yoghurt.md",
+      "title": "Revolusi Yoghurt dan Sapi Berpikir",
+      "path": "chatgpt/benda/Sapi/Sapi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.330777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-action-figure.md",
+      "title": "Keajaiban Sapi dan Pemogokan Action Figure",
+      "path": "chatgpt/benda/Sapi/Sapi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.330777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-akrobat.md",
+      "title": "Sapi dan Akrobat di Festival Kesempurnaan Gagal",
+      "path": "chatgpt/benda/Sapi/Sapi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.331780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-akuarium.md",
+      "title": "Akuarium Dalam Dada Seekor Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.331780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-album-foto.md",
+      "title": "Misteri Album Foto dan Sapi yang Tertukar",
+      "path": "chatgpt/benda/Sapi/Sapi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.331780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-alien-miskroskopis.md",
+      "title": "Rahasia di Balik Pabrik Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.333119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-alternatif-dari-internet.md",
+      "title": "Internet Susu dan Sapi-Sapi yang Punya Agenda Tersembunyi",
+      "path": "chatgpt/benda/Sapi/Sapi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.333119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-alun-alun.md",
+      "title": "Sapi Diplomatik dan Alun-Alun yang Bingung",
+      "path": "chatgpt/benda/Sapi/Sapi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.333119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-alur-cerita.md",
+      "title": "Konspirasi Sapi dan Misteri Peternakan Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.334523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-anggota-DPR.md",
+      "title": "Sapi di Tengah Sidang",
+      "path": "chatgpt/benda/Sapi/Sapi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.334523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-angin-ribut.md",
+      "title": "Sapi yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Sapi/Sapi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.334523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-angin.md",
+      "title": "Sapi yang Tak Mau Berdamai dengan Angin",
+      "path": "chatgpt/benda/Sapi/Sapi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.335855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-anjing-laut.md",
+      "title": "Kompetisi Ekorikultur: Sapi, Anjing Laut, dan Keajaiban Sabun Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.336388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Sapi yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.336388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-arsip-rahasia.md",
+      "title": "Operasi Rahasia Susu Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.337248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-asam-cuka.md",
+      "title": "Perebutan Gelar Master Cuka di Ladang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.337248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Sapi Berbasis Kepribadian: Revolusi atau Kebingungan?",
+      "path": "chatgpt/benda/Sapi/Sapi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.337248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-audisi-superhero.md",
+      "title": "Sapi Superhero di Audisi yang Penuh Drama",
+      "path": "chatgpt/benda/Sapi/Sapi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.338526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-awan-mendung.md",
+      "title": "Sapi yang Memprotes Cuaca",
+      "path": "chatgpt/benda/Sapi/Sapi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.339137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ayam-goreng.md",
+      "title": "Kompetisi Ayam Goreng Ideal dan Sapi yang Lelah",
+      "path": "chatgpt/benda/Sapi/Sapi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.339137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-badai-salju.md",
+      "title": "Sapi-Sapi yang Menolak Menjadi Korban Cuaca",
+      "path": "chatgpt/benda/Sapi/Sapi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.340051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bajak-laut.md",
+      "title": "Konspirasi Sapi dan Bajak Laut di Lautan Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.340548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-baju-baru.md",
+      "title": "Sapi Dengan Setelan Jas dan Misteri Terbesar di Desa Rumput Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.340548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-baju-bekas.md",
+      "title": "Sapi dan Petualangan Baju Bekas yang Tak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.341410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-baju-hazmat.md",
+      "title": "Operasi Rahasia Susu Pasteurisasi Ulang",
+      "path": "chatgpt/benda/Sapi/Sapi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.341410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bakso.md",
+      "title": "Konspirasi Rahasia Sapi dan Bakso",
+      "path": "chatgpt/benda/Sapi/Sapi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.341410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-balsem-gosok.md",
+      "title": "Sapi, Balsem Gosok, dan Misteri Aroma Menthol",
+      "path": "chatgpt/benda/Sapi/Sapi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.342529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-banjir.md",
+      "title": "Sapi-Sapi dan Konspirasi Banjir Besar di Desa Susu Jaya",
+      "path": "chatgpt/benda/Sapi/Sapi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.342529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Sapi dan Sendok Lipat untuk Sup yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sapi/Sapi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.343748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-barang-retro.md",
+      "title": "Misteri Mesin Ketik dan Sapi Paling Pintar di Dusun",
+      "path": "chatgpt/benda/Sapi/Sapi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.344184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Sapi dan Paku Beraroma Lavender",
+      "path": "chatgpt/benda/Sapi/Sapi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.344184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bayangan.md",
+      "title": "Bayangan Sapi dan Konspirasi Peternakan",
+      "path": "chatgpt/benda/Sapi/Sapi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.345093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bedak-talkum.md",
+      "title": "Misteri Sapi Putih yang Terlalu Bersih",
+      "path": "chatgpt/benda/Sapi/Sapi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.345553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bekal-makanan.md",
+      "title": "Bekal Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.345553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bekal-piknik.md",
+      "title": "Misteri Bekal Piknik yang Dicuri Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.346414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-belalang.md",
+      "title": "Seminar Rahasia Sapi dan Belalang",
+      "path": "chatgpt/benda/Sapi/Sapi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.346876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-belanja-bulanan.md",
+      "title": "Sapi Supermarket dan Masalah Belanja Bulanan",
+      "path": "chatgpt/benda/Sapi/Sapi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.346876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-benda-luar-angkasa-supermassive.md",
+      "title": "Sapi yang Menatap Langit dengan Kebingungan",
+      "path": "chatgpt/benda/Sapi/Sapi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.347879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-berenang.md",
+      "title": "Kompetisi Renang Sapi Tergila di Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.347879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-berita-dunia.md",
+      "title": "Sapi yang Mengubah Judul Berita Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.347879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-berjalan-mundur.md",
+      "title": "Sapi Berjalan Mundur dan Misteri di Ladang Pak Jamiron",
+      "path": "chatgpt/benda/Sapi/Sapi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.349217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-berkedip.md",
+      "title": "Misteri Sapi Berkedip di Desa Kandang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.349217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-berkemah.md",
+      "title": "Kemah Sapi dan Misteri Susu yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.350171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-berkeringat.md",
+      "title": "Sapi Berkeringat dan Kompetisi Lari Marathon Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.350171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-berlari.md",
+      "title": "Misteri Sprint Sapi di Hari Sabtu",
+      "path": "chatgpt/benda/Sapi/Sapi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.351051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bernyanyi.md",
+      "title": "Opera Sapi di Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.351051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bersih-bersih-mingguan.md",
+      "title": "Revolusi Sapi dan Rutinitas Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Sapi/Sapi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.351940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bersin.md",
+      "title": "Kebingungan di Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.351940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-beruang.md",
+      "title": "Komedi Sapi dan Beruang yang Ditemukan di Restoran Vegetarian",
+      "path": "chatgpt/benda/Sapi/Sapi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.351940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bicara-cepat.md",
+      "title": "Sapi yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Sapi/Sapi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.353323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bintang-jatuh.md",
+      "title": "Sapi yang Menyaksikan Bintang Jatuh dan Mengubah Hidupnya",
+      "path": "chatgpt/benda/Sapi/Sapi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.353323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bintang-laut.md",
+      "title": "Pertemuan Ajaib di Tengah Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.354507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-biografi.md",
+      "title": "Biografi Sapi yang Tidak Pernah Menjadi Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.354507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bioluminescence.md",
+      "title": "Sapi yang Glowing di Tengah Malam",
+      "path": "chatgpt/benda/Sapi/Sapi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.355456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-biskuit.md",
+      "title": "Bisikan Sapi dan Revolusi Dunia Biskuit",
+      "path": "chatgpt/benda/Sapi/Sapi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.355456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bisnis-kripto-abal-abal.md",
+      "title": "Sapi yang Mengubah Dunia (Atau Setidaknya Mengubah Dompet)",
+      "path": "chatgpt/benda/Sapi/Sapi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.356335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-bola-plastik.md",
+      "title": "Proyek Sapi dan Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.356335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bonus-pembelian.md",
+      "title": "Sistem Loyalitas Sapi dan Bonus Pembelian yang Membingungkan",
+      "path": "chatgpt/benda/Sapi/Sapi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.357233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-buah-ara.md",
+      "title": "Sapi yang Tersinggung oleh Buah Ara",
+      "path": "chatgpt/benda/Sapi/Sapi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.357233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-buah-labu.md",
+      "title": "Sapi yang Menolak Menjadi Vegan",
+      "path": "chatgpt/benda/Sapi/Sapi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.357233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-buah-segar.md",
+      "title": "Sapi, Buah Segar, dan Konspirasi di Balik Jus Terbaik",
+      "path": "chatgpt/benda/Sapi/Sapi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.358329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-budaya-amerika-americana.md",
+      "title": "Festival Sapi di Kota Karburator",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.359010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-budaya-jepang.md",
+      "title": "Sapi yang Belajar Ikebana Demi Gelar Samurai",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.359010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-budaya-mesir-kuno.md",
+      "title": "Misteri Agung: Sapi-Sapi Piramid dan Rahasia Memerah di Sungai Nil",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.359983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-budaya-mesopotamia-kuno.md",
+      "title": "Sapi yang Menemukan Naskah Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.360525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-budaya-mseopotamia-kuno.md",
+      "title": "Sapi Bermata Tiga dan Misteri Tablet Mesopotamia",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.360525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-budaya-viking.md",
+      "title": "Sapi yang Memimpin Armada Viking",
+      "path": "chatgpt/benda/Sapi/Sapi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.360525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Sapi Super Panduan",
+      "path": "chatgpt/benda/Sapi/Sapi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.361904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-bulan-purnama.md",
+      "title": "Malam Sapi dan Ilusi Lunar",
+      "path": "chatgpt/benda/Sapi/Sapi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.361904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-burung-bangau.md",
+      "title": "Insiden Sapi dan Burung Bangau di Ladang Penuh Misteri",
+      "path": "chatgpt/benda/Sapi/Sapi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.361904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-burung-merak.md",
+      "title": "Konspirasi di Peternakan Pak Darjo",
+      "path": "chatgpt/benda/Sapi/Sapi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.363293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Sapi dan Merpati Pos",
+      "path": "chatgpt/benda/Sapi/Sapi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.363293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-burung-pemakan-bangkai.md",
+      "title": "Misteri Lumbung dan Klub Diskusi Antarspesies",
+      "path": "chatgpt/benda/Sapi/Sapi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.363293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-burung-unta.md",
+      "title": "Masalah di Kebun Binatang Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.364572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-cabai.md",
+      "title": "Sapi yang Menggemari Cabai dan Revolusi Kuliner di Desa Tenang",
+      "path": "chatgpt/benda/Sapi/Sapi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.364817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-catatan-kecil.md",
+      "title": "Misteri Sapi dan Catatan Kecil yang Membingungkan",
+      "path": "chatgpt/benda/Sapi/Sapi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.365934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-cegukan.md",
+      "title": "Rahasia Cegukan Sapi dan Kompetisi Susu Tahunan",
+      "path": "chatgpt/benda/Sapi/Sapi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.365934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Cincin dan Sapi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sapi/Sapi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.366976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-cerita-pendek.md",
+      "title": "Konspirasi Sapi di Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.366976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-cerobong-asap.md",
+      "title": "Misteri Sapi dan Cerobong Asap yang Tak Pernah Berhenti Mengepul",
+      "path": "chatgpt/benda/Sapi/Sapi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.366976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-daging-sapi-wagyu-termahal.md",
+      "title": "Revolusi Wagyu dan Sapi yang Memprotes",
+      "path": "chatgpt/benda/Sapi/Sapi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.367979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-danau.md",
+      "title": "Sapi Yang Mengadakan Rapat Darurat Danau",
+      "path": "chatgpt/benda/Sapi/Sapi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.367979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-daur-ulang.md",
+      "title": "Revolusi Sapi di Pabrik Pengolahan Plastik",
+      "path": "chatgpt/benda/Sapi/Sapi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.368985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-desain-font.md",
+      "title": "Ketika Sapi Menjadi Desainer Font",
+      "path": "chatgpt/benda/Sapi/Sapi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.368985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-desain-logo.md",
+      "title": "Kompetisi Desain Logo dan Sapi yang Tidak Bisa Duduk Diam",
+      "path": "chatgpt/benda/Sapi/Sapi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.369988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-dinding-tembok.md",
+      "title": "Sapi yang Merenung di Depan Tembok",
+      "path": "chatgpt/benda/Sapi/Sapi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.369988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-donasisumbangan.md",
+      "title": "Sapi Santai dan Skema Donasi yang Mengejutkan",
+      "path": "chatgpt/benda/Sapi/Sapi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.369988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-dosen-filsafat.md",
+      "title": "Seminar Sapi dan Dilema Eksistensi Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.370992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-drama-berseri.md",
+      "title": "Misteri Sapi yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Sapi/Sapi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.370992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-drama-sekolah.md",
+      "title": "Festival Sapi Terlupakan",
+      "path": "chatgpt/benda/Sapi/Sapi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.371994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-drum-alat-musik.md",
+      "title": "Sapi, Drum, dan Misteri Konser Terlarang",
+      "path": "chatgpt/benda/Sapi/Sapi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.371994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ekonomi-global.md",
+      "title": "Kejadian Aneh di Bursa Sapi Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.372998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ensiklopedia.md",
+      "title": "Ensiklopedia Sapi Internasional dan Misteri Susu Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.372998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-es-krim.md",
+      "title": "Misteri Mesin Es Krim dan Sapi yang Berpikir",
+      "path": "chatgpt/benda/Sapi/Sapi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.374001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-es-teh.md",
+      "title": "Strategi Sapi untuk Menaklukkan Es Teh",
+      "path": "chatgpt/benda/Sapi/Sapi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.374001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-etalase-toko.md",
+      "title": "Sapi yang Memahami Seni",
+      "path": "chatgpt/benda/Sapi/Sapi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.375004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-fairytaledongeng.md",
+      "title": "Keju Ajaib dan Sapi yang Membaca Puisi",
+      "path": "chatgpt/benda/Sapi/Sapi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.375004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-fans-club.md",
+      "title": "Klub Penggemar Sapi dan Misteri Susu yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.375004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-fenomena-pasang-surut.md",
+      "title": "Sapi dan Fenomena Pasang Surut yang Membingungkan",
+      "path": "chatgpt/benda/Sapi/Sapi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.376007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-film-berbiaya-murah.md",
+      "title": "Sapi dan Keajaiban Film Murah di Desa Sukakarya",
+      "path": "chatgpt/benda/Sapi/Sapi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.376007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-film-kartun.md",
+      "title": "Sapi yang Memprotes Dunia Kartun",
+      "path": "chatgpt/benda/Sapi/Sapi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.377011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-firaun-mesir.md",
+      "title": "Sapi di Balik Mahkota Firaun",
+      "path": "chatgpt/benda/Sapi/Sapi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.377011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-fosil.md",
+      "title": "Rahasia Fosil yang Tergelincir di Ladang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.378014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-funitur-jenis-baru.md",
+      "title": "Revolusi Furnitur Sapi dan Kursi yang Memerah Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.378014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-galaksi-bintang.md",
+      "title": "Petualangan Kosmik Sapi Bernama Bintang",
+      "path": "chatgpt/benda/Sapi/Sapi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.379016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-game-komputer.md",
+      "title": "Sapi-Sapi yang Menguasai eSports",
+      "path": "chatgpt/benda/Sapi/Sapi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.379016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-gang-kecil.md",
+      "title": "Misteri Sapi di Gang Sempit",
+      "path": "chatgpt/benda/Sapi/Sapi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.379016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-garam-himalaya.md",
+      "title": "Sapi, Garam Himalaya, dan Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Sapi/Sapi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.380019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-gas-mulia.md",
+      "title": "Ketika Sapi Menjadi Chemist Paripurna",
+      "path": "chatgpt/benda/Sapi/Sapi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.380019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-gaun-malam.md",
+      "title": "Sapi di Balik Gaun Malam",
+      "path": "chatgpt/benda/Sapi/Sapi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.381056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gaya-hidup-alternatif.md",
+      "title": "Sapi-Sapi Vegan dan Konferensi Hidup Alternatif",
+      "path": "chatgpt/benda/Sapi/Sapi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.381056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gaya-potongan-rambut.md",
+      "title": "Salon Sapi dan Krisis Identitas",
+      "path": "chatgpt/benda/Sapi/Sapi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.382077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gedung-bertingkat.md",
+      "title": "Ketika Sapi Memutuskan untuk Naik Gedung Bertingkat",
+      "path": "chatgpt/benda/Sapi/Sapi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.382077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gelembung-sabun.md",
+      "title": "Sapi Sabun dalam Kompetisi Kebersihan Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.383090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-geografi.md",
+      "title": "Misteri Sapi yang Tersesat di Perbatasan",
+      "path": "chatgpt/benda/Sapi/Sapi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.383090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-gerakan-lambat.md",
+      "title": "Sapi yang Menggugat Hukum Gravitasi",
+      "path": "chatgpt/benda/Sapi/Sapi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.384100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-gerhana-bulan.md",
+      "title": "Malam Penuh Konspirasi Susu di Gerhana Bulan",
+      "path": "chatgpt/benda/Sapi/Sapi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.384100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gerimis.md",
+      "title": "Ketika Sapi Menjadi Ahli Meteorologi",
+      "path": "chatgpt/benda/Sapi/Sapi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.385131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gitar.md",
+      "title": "Konser Sapi di Ladang Keju",
+      "path": "chatgpt/benda/Sapi/Sapi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.385131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Sapi yang Berbisnis",
+      "path": "chatgpt/benda/Sapi/Sapi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.386156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gosip-selebriti.md",
+      "title": "Festival Sapi Dan Skandal Celana Kulit",
+      "path": "chatgpt/benda/Sapi/Sapi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.386156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-gunung-berapi.md",
+      "title": "Sapi-Sapi yang Menantang Lava",
+      "path": "chatgpt/benda/Sapi/Sapi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.386156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-halilintar.md",
+      "title": "Sapi yang Menangkap Halilintar",
+      "path": "chatgpt/benda/Sapi/Sapi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.387180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-halte-bus.md",
+      "title": "Sapi di Halte Bus dan Keajaiban yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Sapi/Sapi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.387180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-hantu.md",
+      "title": "Misteri Sarkasme di Padang Rumput Malam Hari",
+      "path": "chatgpt/benda/Sapi/Sapi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.388207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-harapan.md",
+      "title": "Harapan Sapi dan Misteri Susu yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.388207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-harmonika.md",
+      "title": "Harmoni Sapi dan Harmonika",
+      "path": "chatgpt/benda/Sapi/Sapi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.390163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-harta-karun.md",
+      "title": "Harta Karun di Padang Rumput Desi",
+      "path": "chatgpt/benda/Sapi/Sapi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.391143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-helm.md",
+      "title": "Misteri Helm Sapi di Ladang Pak Kosim",
+      "path": "chatgpt/benda/Sapi/Sapi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.391143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-hewan-purba.md",
+      "title": "Klub Sapi dan Kepunahan Brontosaurus",
+      "path": "chatgpt/benda/Sapi/Sapi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.392210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-hujan-es.md",
+      "title": "Konspirasi Sapi dan Hujan Es",
+      "path": "chatgpt/benda/Sapi/Sapi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.392576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-hukum-fisika.md",
+      "title": "Sapi Schroedinger dan Misteri Gravitasi Lokal",
+      "path": "chatgpt/benda/Sapi/Sapi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.392576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sapi yang Menemukan Huruf Baru",
+      "path": "chatgpt/benda/Sapi/Sapi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.393469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-hutan-lebat.md",
+      "title": "Misteri Sapi dan Pohon Berbisik",
+      "path": "chatgpt/benda/Sapi/Sapi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.393956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-hutan-yang-lebat.md",
+      "title": "Misteri Sapi yang Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Sapi/Sapi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.393956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-ikan-asin.md",
+      "title": "Konspirasi Sapi dan Ikan Asin di Desa Sumber Gurih",
+      "path": "chatgpt/benda/Sapi/Sapi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.394958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-ikan-hias.md",
+      "title": "Sapi yang Mengagumi Akuarium",
+      "path": "chatgpt/benda/Sapi/Sapi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.394958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ikan-hiu.md",
+      "title": "Pertemuan Sapi dan Hiu di Tengah Konspirasi Laut-Darat",
+      "path": "chatgpt/benda/Sapi/Sapi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.394958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ikan-mas.md",
+      "title": "Sapi yang Menemukan Filoso-Fish",
+      "path": "chatgpt/benda/Sapi/Sapi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.396375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-isi-dompet.md",
+      "title": "Kisah Sapi, Isi Dompet, dan Kompetisi yang Mengejutkan",
+      "path": "chatgpt/benda/Sapi/Sapi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.396375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-isi-kulkas.md",
+      "title": "Misteri Sapi dan Kulkas Kosong",
+      "path": "chatgpt/benda/Sapi/Sapi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.397476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-isyarat-tangan.md",
+      "title": "Sapi, Isyarat Tangan, dan Konferensi Internasional Bahasa Nonverbal",
+      "path": "chatgpt/benda/Sapi/Sapi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.397476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-iuran-warga.md",
+      "title": "Perkumpulan Sapi dan Iuran Warga",
+      "path": "chatgpt/benda/Sapi/Sapi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.398495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-jalan-buntu.md",
+      "title": "Sapi yang Tersesat di Jalan Buntu",
+      "path": "chatgpt/benda/Sapi/Sapi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.398495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-jasa-pencucian.md",
+      "title": "Sapi Bersih dan Rahasia Sabun Otot",
+      "path": "chatgpt/benda/Sapi/Sapi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.398495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-jejak-kaki.md",
+      "title": "Misteri Sapi dan Jejak Kaki yang Menghilang",
+      "path": "chatgpt/benda/Sapi/Sapi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.399674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-joged-dangdut.md",
+      "title": "Sapi yang Ingin Menjadi Ratu Dangdut",
+      "path": "chatgpt/benda/Sapi/Sapi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.399674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-junk-food.md",
+      "title": "Misteri Burger Keju yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sapi/Sapi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.400921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kabut-tebal.md",
+      "title": "Misteri Sapi yang Menguap di Kabut",
+      "path": "chatgpt/benda/Sapi/Sapi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.400921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kacamata-baca.md",
+      "title": "Misteri Sapi yang Membaca di Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.400921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kacamata.md",
+      "title": "Sapi dan Kacamata di Balik Konspirasi Desa Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.402370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kaligrafi.md",
+      "title": "Seni Sapi dan Pesan Misterius di Tepi Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.402857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kamus.md",
+      "title": "Kamus, Sapi, dan Kejadian Paling Aneh di Tepi Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.403409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kantin-sekolah.md",
+      "title": "Revolusi Sapi di Kantin Sekolah",
+      "path": "chatgpt/benda/Sapi/Sapi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.403950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kantong-baju.md",
+      "title": "Kantong Baju dan Sapi yang Mencuri Perhatian",
+      "path": "chatgpt/benda/Sapi/Sapi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.404503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kapal-karam.md",
+      "title": "Ketika Sapi Menjadi Penyelamat Maritim",
+      "path": "chatgpt/benda/Sapi/Sapi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.405035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kapal-pesiar.md",
+      "title": "Pelayaran Mewah dan Sapi yang Sangat Tertib",
+      "path": "chatgpt/benda/Sapi/Sapi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.405035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kapal-selam.md",
+      "title": "Operasi Rahasia Susu Bawah Laut",
+      "path": "chatgpt/benda/Sapi/Sapi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.405035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-karakter-NPC.md",
+      "title": "Sapi yang Mencuri Perhatian di Desa Simulasi",
+      "path": "chatgpt/benda/Sapi/Sapi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.406373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kaset-pita.md",
+      "title": "Konspirasi Sapi dan Kaset Pita",
+      "path": "chatgpt/benda/Sapi/Sapi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.407376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-keadaan-distopia.md",
+      "title": "Revolusi Sapi di Zaman Distopia",
+      "path": "chatgpt/benda/Sapi/Sapi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.408377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-keadaan-utopia.md",
+      "title": "Utopi Moo Moo: Sebuah Revolusi Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.408377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kebahagiaan.md",
+      "title": "Kebahagiaan Sapi dan Teori Susu Semesta",
+      "path": "chatgpt/benda/Sapi/Sapi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.409377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kebijakan-pajak-baru.md",
+      "title": "Pajak Sapi dan Revolusi di Balik Gudang",
+      "path": "chatgpt/benda/Sapi/Sapi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.409377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kebingungan.md",
+      "title": "Misteri Sapi di Lapangan Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.410378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kebosanan.md",
+      "title": "Persekutuan Sapi dan Kebosanan di Ladang Sunyi",
+      "path": "chatgpt/benda/Sapi/Sapi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.410378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kebun-sayur.md",
+      "title": "Kebun Sayur yang Dipimpin oleh Sapi Paling Bijaksana di Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.412060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kecambah.md",
+      "title": "Misteri Tersembunyi di Peternakan Pak Wahyu",
+      "path": "chatgpt/benda/Sapi/Sapi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.412611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kedinginan.md",
+      "title": "Sapi yang Merasa Kedinginan di Usia Pensiun",
+      "path": "chatgpt/benda/Sapi/Sapi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.412611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kegalauan.md",
+      "title": "Sapi yang Menolak Mengunyah Rumput di Tengah Krisis Identitas",
+      "path": "chatgpt/benda/Sapi/Sapi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.413503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kegiatan-merambah-pantai.md",
+      "title": "Sapi-Sapi Berlibur di Pantai Pasir Emas",
+      "path": "chatgpt/benda/Sapi/Sapi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.413503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kehabisan-persediaan.md",
+      "title": "Kekacauan di Lumbung Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.414437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kehausan.md",
+      "title": "Misteri Sapi yang Haus di Kebun Jeruk",
+      "path": "chatgpt/benda/Sapi/Sapi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.414437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kehidupan-santai.md",
+      "title": "Kebijakan Sapi dan Hari Libur Nasional",
+      "path": "chatgpt/benda/Sapi/Sapi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.414437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kekenyangan.md",
+      "title": "Peternakan Tanda Bahaya",
+      "path": "chatgpt/benda/Sapi/Sapi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.415788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kelaparan.md",
+      "title": "Revolusi Sapi dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.416278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kelelawar.md",
+      "title": "Misteri Malam di Peternakan Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.416278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kelomanghermit-crab.md",
+      "title": "Revolusi Cangkang dan Lonceng Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.417156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kendang-alat-musik.md",
+      "title": "Festival Kendang Sapi di Desa Pinggir Rimba",
+      "path": "chatgpt/benda/Sapi/Sapi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.417156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kepanasan.md",
+      "title": "Sapi yang Memprotes Matahari",
+      "path": "chatgpt/benda/Sapi/Sapi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.418056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kepiting.md",
+      "title": "Duel Sapi dan Kepiting di Tengah Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.418056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perdebatan Filosofis di Antara Sapi dan Kerang",
+      "path": "chatgpt/benda/Sapi/Sapi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.418056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-keripik.md",
+      "title": "Sapi yang Lelah dengan Monopoli Keripik",
+      "path": "chatgpt/benda/Sapi/Sapi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.419456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kerupuk.md",
+      "title": "Seminar Rahasia Kerupuk dan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.419456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kesepian.md",
+      "title": "Sapi yang Tidak Mengerti Humor Manusia",
+      "path": "chatgpt/benda/Sapi/Sapi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.419456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kisah-petualangan.md",
+      "title": "Rahasia Besar di Balik Sapi Tercerdas di Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.420944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kliping-berita.md",
+      "title": "Konspirasi Global Sapi dan Kliping Berita",
+      "path": "chatgpt/benda/Sapi/Sapi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.420944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-koboi.md",
+      "title": "Koboi dan Sapi yang Menuntut Hak Suara",
+      "path": "chatgpt/benda/Sapi/Sapi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.421794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-koleksi-perangko.md",
+      "title": "Koleksi Perangko dan Rencana Revolusi Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.421794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kombinasi-warna.md",
+      "title": "Sapi yang Memilih Cat",
+      "path": "chatgpt/benda/Sapi/Sapi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.422689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-komputer-kuantum.md",
+      "title": "Rahasia Sapi yang Menguasai Komputer Kuantum",
+      "path": "chatgpt/benda/Sapi/Sapi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.422689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kopi-instan.md",
+      "title": "Kopi Instan yang Merugikan Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.424058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kosmetik.md",
+      "title": "Kecantikan Sapi dan Rahasia Lipstik Berkilauan",
+      "path": "chatgpt/benda/Sapi/Sapi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.425080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Sapi yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Sapi/Sapi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.426152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kriteria-barang-mewah.md",
+      "title": "Sapi Emas dan Lelang Kelas Atas",
+      "path": "chatgpt/benda/Sapi/Sapi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.426152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kuda-terbang.md",
+      "title": "Kompetisi Sapi Terbang dan Keberanian Seekor Kuda",
+      "path": "chatgpt/benda/Sapi/Sapi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.426152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kuliner-ekstrim.md",
+      "title": "Sapi yang Menolak Jadi Steak dan Revolusi Parmesan",
+      "path": "chatgpt/benda/Sapi/Sapi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.427585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kunang-kunang.md",
+      "title": "Ketika Sapi Memimpin Revolusi Cahaya",
+      "path": "chatgpt/benda/Sapi/Sapi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.428130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-kura-kura.md",
+      "title": "Perselisihan Sapi dan Kura-Kura di Desa Susu Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.428130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman untuk Sapi yang Gelisah",
+      "path": "chatgpt/benda/Sapi/Sapi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.429059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-lagu-pengantar-tidur.md",
+      "title": "Sapi yang Menolak Tidur di Malam Hari",
+      "path": "chatgpt/benda/Sapi/Sapi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.429059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lampu-hemat-energi.md",
+      "title": "Revolusi Energi Sapi dan Lampu di Pedesaan Ujung Gentong",
+      "path": "chatgpt/benda/Sapi/Sapi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.430154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-lapangan-kosong.md",
+      "title": "Misteri Sapi yang Tidak Mau Berdiri di Lapangan Kosong",
+      "path": "chatgpt/benda/Sapi/Sapi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.430154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lauk-pauk.md",
+      "title": "Seminar Sapi dan Lauk Pauk: Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.430154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-laut-dalam.md",
+      "title": "Misteri Susu di Dasar Samudra",
+      "path": "chatgpt/benda/Sapi/Sapi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.431607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lelucon.md",
+      "title": "Kejadian Aneh di Desa Susu Penuh Rasa",
+      "path": "chatgpt/benda/Sapi/Sapi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.432268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-lemari-besi.md",
+      "title": "Sapi yang Pandai Membuka Lemari Besi",
+      "path": "chatgpt/benda/Sapi/Sapi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.432805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-libur-panjang.md",
+      "title": "Sapi-Sapi Revolusioner dan Libur Panjang yang Nyaris Musnah",
+      "path": "chatgpt/benda/Sapi/Sapi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.433350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lorong-bawah-tanah.md",
+      "title": "Rahasia Sapi dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sapi/Sapi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.433884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Sapi yang Menatap",
+      "path": "chatgpt/benda/Sapi/Sapi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.434388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-lukisan-gua.md",
+      "title": "Misteri Sapi yang Melukis Gua",
+      "path": "chatgpt/benda/Sapi/Sapi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.434388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-lumba-lumba.md",
+      "title": "Sapi yang Berpikir Dia Lumba-Lumba",
+      "path": "chatgpt/benda/Sapi/Sapi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.435610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-lupa.md",
+      "title": "Sapi di Taman dan Misteri Lupa Kolektif",
+      "path": "chatgpt/benda/Sapi/Sapi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.436088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-makan.md",
+      "title": "Sapi yang Menjadi Konsultan Kuliner",
+      "path": "chatgpt/benda/Sapi/Sapi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.436642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-makanan-fermentasi.md",
+      "title": "Misteri Sapi Fermentasi dan Revolusi Kuliner Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.437133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-mandi.md",
+      "title": "Penemuan Sabun Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.437133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-manusia-masa-depan.md",
+      "title": "Sapi dan Revolusi Teknologi Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.438038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-manusia-purba.md",
+      "title": "Misteri Sapi yang Berbisik",
+      "path": "chatgpt/benda/Sapi/Sapi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.438538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-marketing.md",
+      "title": "Strategi Marketing Revolusioner Di Balik Sapi-Sapi Inspiratif",
+      "path": "chatgpt/benda/Sapi/Sapi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.438538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-martabak.md",
+      "title": "Petualangan Sapi Bernama Budi dan Misteri Martabak Rasa Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.439540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-mata-uang-kuno.md",
+      "title": "Misteri Koin Sapi di Desa Tanduk Lurus",
+      "path": "chatgpt/benda/Sapi/Sapi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.439540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-matahari-terbenam.md",
+      "title": "Sapi yang Menyusun Konstitusi di Tengah Matahari Terbenam",
+      "path": "chatgpt/benda/Sapi/Sapi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.440641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-matahari-terbit.md",
+      "title": "Rahasia Sapi yang Memahami Matahari Terbit",
+      "path": "chatgpt/benda/Sapi/Sapi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.441078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-matematika.md",
+      "title": "Ketika Sapi Menyelesaikan Masalah Matematika",
+      "path": "chatgpt/benda/Sapi/Sapi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.441078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-memasak.md",
+      "title": "Resep Rahasia Sup Sapi yang Tidak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Sapi/Sapi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.442080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-membaca-terbalik.md",
+      "title": "Petualangan Sapi yang Membaca Terbalik",
+      "path": "chatgpt/benda/Sapi/Sapi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.442080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-membaca.md",
+      "title": "Perpustakaan Sapi yang Membingungkan",
+      "path": "chatgpt/benda/Sapi/Sapi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.442080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mengantuk.md",
+      "title": "Klub Sapi dan Kafein yang Misterius",
+      "path": "chatgpt/benda/Sapi/Sapi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.443450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-mengetik.md",
+      "title": "Dilema Sapi Pengetik di Tengah Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.443450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-menguap-ngantuk.md",
+      "title": "Menguap Bersama Sapi di Ladang Misteri",
+      "path": "chatgpt/benda/Sapi/Sapi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.443450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mental-baja.md",
+      "title": "Sapi Baja dan Kompetisi Mental Terkeras Abad Ini",
+      "path": "chatgpt/benda/Sapi/Sapi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.444903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mikroskop.md",
+      "title": "Laboratorium Sapi dan Mikroskop",
+      "path": "chatgpt/benda/Sapi/Sapi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.444903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mimpi-buruk.md",
+      "title": "Sebuah Sapi Bernama Moortimer dan Mimpi Buruknya",
+      "path": "chatgpt/benda/Sapi/Sapi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.445916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mimpi.md",
+      "title": "Sapi yang Memimpin Asosiasi Mimpi Nasional",
+      "path": "chatgpt/benda/Sapi/Sapi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.445916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-miniatur-hewan-plastik.md",
+      "title": "Klub Sapi dan Miniatur Hewan Plastik: Sebuah Misteri di Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.446862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-minuman-non-alkohol.md",
+      "title": "Revolusi Susu Stroberi di Tangan Sapi yang Lelah",
+      "path": "chatgpt/benda/Sapi/Sapi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.447410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-minuman-soda.md",
+      "title": "Rahasia Sapi Karbonasi dan Revolusi Soda",
+      "path": "chatgpt/benda/Sapi/Sapi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.447899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-minyak-angin.md",
+      "title": "Sapi yang Bersumpah Demi Minyak Angin",
+      "path": "chatgpt/benda/Sapi/Sapi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.447899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Sapi yang Suka Debat",
+      "path": "chatgpt/benda/Sapi/Sapi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.448907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-msg-monosodium-glutamat.md",
+      "title": "Sapi dengan Rasa Umami",
+      "path": "chatgpt/benda/Sapi/Sapi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.448907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-mumi-mesir.md",
+      "title": "Misteri Susu Firaun: Sapi yang Berbisik",
+      "path": "chatgpt/benda/Sapi/Sapi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.449689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-musik-instrumental.md",
+      "title": "Konser Sonata Sapi di Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.449689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-musim-gugur.md",
+      "title": "Konspirasi Daun Gugur dan Sapi di Tengah Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.450596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-nada-musik.md",
+      "title": "Konser Moosikal Sapi-Sapi yang Tak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.450596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-nafsu-makan.md",
+      "title": "Sapi, Nafsu Makan, dan Restoran yang Tidak Pernah Menyediakan Makanan",
+      "path": "chatgpt/benda/Sapi/Sapi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.451729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-nasi.md",
+      "title": "Sapi yang Memutuskan Menjadi Konsultan Kuliner",
+      "path": "chatgpt/benda/Sapi/Sapi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.451729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-naskah-kuno.md",
+      "title": "Misteri Agung Sapi dan Naskah Kuno di Ladang Peternakan",
+      "path": "chatgpt/benda/Sapi/Sapi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.451729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-nelayan.md",
+      "title": "Sapi yang Belajar Memancing",
+      "path": "chatgpt/benda/Sapi/Sapi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.452910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-nostalgia.md",
+      "title": "Kenangan Sapi dan Aroma Rumput yang Terlupakan",
+      "path": "chatgpt/benda/Sapi/Sapi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.452910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-novel-klasik.md",
+      "title": "Klub Baca dan Sapi yang Membaca Pride and Prejudice",
+      "path": "chatgpt/benda/Sapi/Sapi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.454103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-obat-batuk-sirup.md",
+      "title": "Pertemuan Sapi Paruh Waktu dan Obat Batuk Revolusioner",
+      "path": "chatgpt/benda/Sapi/Sapi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.454519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-obat-nyamuk.md",
+      "title": "Sapi, Obat Nyamuk, dan Misteri di Peternakan Udara",
+      "path": "chatgpt/benda/Sapi/Sapi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.454519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-olahraga-tinju.md",
+      "title": "Sapi Bertinju di Arena dengan Sarung Tangan Khusus",
+      "path": "chatgpt/benda/Sapi/Sapi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.455396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-otak-yang-cerdas.md",
+      "title": "Sapi Jenius dan Masalah Identitas Otak",
+      "path": "chatgpt/benda/Sapi/Sapi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.455396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacu Sapi dan Kejayaan Keju Swiss",
+      "path": "chatgpt/benda/Sapi/Sapi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.456295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-papan-reklame.md",
+      "title": "Rencana Sapi dan Papan Reklame yang Hampir Tercerahkan",
+      "path": "chatgpt/benda/Sapi/Sapi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.456814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-paracetamol.md",
+      "title": "Misteri Sapi yang Tiba-Tiba Kebal Paracetamol",
+      "path": "chatgpt/benda/Sapi/Sapi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.456814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pasar-tradisional.md",
+      "title": "Misteri Sapi yang Menawar di Lapak Ikan Asin",
+      "path": "chatgpt/benda/Sapi/Sapi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.456814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pedang-plastik.md",
+      "title": "Persekongkolan Sapi dan Pedang Plastik yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.458107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pejalan-kaki.md",
+      "title": "Jalan Raya Sapi dan Misteri Langkah-Langkah Aneh",
+      "path": "chatgpt/benda/Sapi/Sapi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.458107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pelangi-sore.md",
+      "title": "Misteri Sore dan Sapi yang Tak Mau Beranjak",
+      "path": "chatgpt/benda/Sapi/Sapi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.459531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pembaca-berita.md",
+      "title": "Sapi yang Menjadi Bintang Utama Berita Jam Tujuh",
+      "path": "chatgpt/benda/Sapi/Sapi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.459531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-penemuan-bersejarah.md",
+      "title": "Misteri Sapi dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sapi/Sapi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.460472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pengetahuan-trivia.md",
+      "title": "Klub Sapi Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.460472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-penggemukan-ternak.md",
+      "title": "Konspirasi Sapi dan Timbangan Rahasia",
+      "path": "chatgpt/benda/Sapi/Sapi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.460472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-penghuni-apartemen.md",
+      "title": "Apartemen dengan Sapi di Lantai Empat",
+      "path": "chatgpt/benda/Sapi/Sapi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.461848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-penghuni-gua.md",
+      "title": "Sapi Filosofis dan Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Sapi/Sapi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.461848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-penjual-kaki-lima.md",
+      "title": "Misteri Sapi dan Bubur Kacang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.461848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-penyakit-karangan.md",
+      "title": "Sapi yang Menyimpan Rahasia Medis",
+      "path": "chatgpt/benda/Sapi/Sapi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.463253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-penyu.md",
+      "title": "Klub Diskusi Sapi dan Penyu",
+      "path": "chatgpt/benda/Sapi/Sapi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.463253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perang-makanan.md",
+      "title": "Sapi dan Perang Makanan",
+      "path": "chatgpt/benda/Sapi/Sapi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.464056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perayaan-tahun-baru.md",
+      "title": "Kehebohan Malam Tahun Baru di Desa Ujung Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.464857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Revolusi Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.464857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-perbaikan-rumah.md",
+      "title": "Renovasi Terbengkalai dan Sapi yang Sangat Ahli",
+      "path": "chatgpt/benda/Sapi/Sapi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.465777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Sapi di Simpang Jalan Tak Berujung",
+      "path": "chatgpt/benda/Sapi/Sapi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.466256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perikanan.md",
+      "title": "Konspirasi Susu Laut yang Menggemparkan",
+      "path": "chatgpt/benda/Sapi/Sapi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.466256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-perisa-makanan-buatan.md",
+      "title": "Sekolah Sapi untuk Rasa Buatan",
+      "path": "chatgpt/benda/Sapi/Sapi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.467255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perjalaman-antariksa.md",
+      "title": "Sapi Sapi dan Rahasia Lintasan Cosmos",
+      "path": "chatgpt/benda/Sapi/Sapi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.467689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perjalanan-darat.md",
+      "title": "Sapi yang Tidak Pernah Tertinggal",
+      "path": "chatgpt/benda/Sapi/Sapi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.468162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perjalanan-laut.md",
+      "title": "Sapi yang Menyeberangi Samudra",
+      "path": "chatgpt/benda/Sapi/Sapi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.468626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-perjalanan-udara.md",
+      "title": "Sapi dan Seminar Menerbangkan Hewan",
+      "path": "chatgpt/benda/Sapi/Sapi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.469091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-permainan-kartu.md",
+      "title": "Kasino Sapi dan Misteri Dadu Keju",
+      "path": "chatgpt/benda/Sapi/Sapi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.469563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-permainan-sulap.md",
+      "title": "Sapi Panggung dan Rahasia Topi Ajaib",
+      "path": "chatgpt/benda/Sapi/Sapi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.469563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-permainan-ular-tangga.md",
+      "title": "Sapi yang Menuntut Keadilan di Lintasan Ular Tangga",
+      "path": "chatgpt/benda/Sapi/Sapi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.470564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-permen-coklat.md",
+      "title": "Sapi dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Sapi/Sapi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.470564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-permen-rasa-baru.md",
+      "title": "Revolusi Rasa dan Seekor Sapi yang Bingung",
+      "path": "chatgpt/benda/Sapi/Sapi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.470564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-persaingan-antar-kementrian.md",
+      "title": "Perang Sapi dan Daging dalam Negeri",
+      "path": "chatgpt/benda/Sapi/Sapi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.471872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan Sapi Setengah Bebek dan Masalah Filosofis Susu Bebek",
+      "path": "chatgpt/benda/Sapi/Sapi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.472334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan Sapi dan Revolusi Salad Tumbuhan",
+      "path": "chatgpt/benda/Sapi/Sapi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.472334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pesawat-antik.md",
+      "title": "Persekutuan Tak Terduga Antara Sapi dan Pesawat Antik",
+      "path": "chatgpt/benda/Sapi/Sapi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.473209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pesta-tidak-jelas.md",
+      "title": "Pesta yang Tidak Pernah Diundang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.473209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-peta-dunia.md",
+      "title": "Peta Dunia dan Konspirasi Sapi Super",
+      "path": "chatgpt/benda/Sapi/Sapi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.473209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-petir-menyambar.md",
+      "title": "Ketika Sapi Memutuskan Jadi Ahli Meteorologi",
+      "path": "chatgpt/benda/Sapi/Sapi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.474585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-piano.md",
+      "title": "Konser Simfoni Susu dan Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.474585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pikiran.md",
+      "title": "Pikiran Sapi yang Tidak Sepenuhnya Sederhana",
+      "path": "chatgpt/benda/Sapi/Sapi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.475640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pintu-gerbang.md",
+      "title": "Kompetisi Sapi Cerdas dan Misteri Pintu Gerbang yang Mengunci",
+      "path": "chatgpt/benda/Sapi/Sapi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.475640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-piring-terbang.md",
+      "title": "Konspirasi Sapi dan Piring Terbang",
+      "path": "chatgpt/benda/Sapi/Sapi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.476644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pisau.md",
+      "title": "Misteri Pisau Sapi di Desa Tumbuh Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.476644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pistol-air.md",
+      "title": "Sekelumit Drama Sapi dan Pistol Air di Desa Tepi Ladang",
+      "path": "chatgpt/benda/Sapi/Sapi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.477866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pizza.md",
+      "title": "Ketika Sapi Menjadi Konsultan Pizza",
+      "path": "chatgpt/benda/Sapi/Sapi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.477866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-plester-luka.md",
+      "title": "Sebuah Skenario Keseleo Logika di Peternakan Moko",
+      "path": "chatgpt/benda/Sapi/Sapi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.478741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Sapi yang Tidak Mengerti Gravitasi",
+      "path": "chatgpt/benda/Sapi/Sapi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.478741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-politik-nasional.md",
+      "title": "Ketika Sapi Menjadi Anggota Dewan",
+      "path": "chatgpt/benda/Sapi/Sapi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.479637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-pomade.md",
+      "title": "Misteri Sapi Berkilau di Desa Pelumas",
+      "path": "chatgpt/benda/Sapi/Sapi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.479637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-poster-pengumuman.md",
+      "title": "Sapi Hilang dan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Sapi/Sapi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.479637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-printer-makanan-3D.md",
+      "title": "Revolusi Susu dan Steak Ala Teknologi Canggih",
+      "path": "chatgpt/benda/Sapi/Sapi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.480647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-procrastination.md",
+      "title": "Rahasia Besar Sapi Berwarna Lavender",
+      "path": "chatgpt/benda/Sapi/Sapi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.480647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-protein-shake.md",
+      "title": "Protein Shake Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.481650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-pupuk-kandang.md",
+      "title": "Komplotan Sapi dan Konspirasi Pupuk Kandang",
+      "path": "chatgpt/benda/Sapi/Sapi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.481650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-putri-duyung.md",
+      "title": "Kejadian Aneh di Ladang dan Laut",
+      "path": "chatgpt/benda/Sapi/Sapi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.482567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rakit.md",
+      "title": "Rakit dan Sapi Menuju Kejayaan",
+      "path": "chatgpt/benda/Sapi/Sapi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.483071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Sapi Filosofis",
+      "path": "chatgpt/benda/Sapi/Sapi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.483071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rambut-palsu.md",
+      "title": "Sapi yang Kehilangan Rambut Palsunya",
+      "path": "chatgpt/benda/Sapi/Sapi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.483071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ramuan-minuman.md",
+      "title": "Misteri Sapi dan Minuman Pengingat Masa Lalu",
+      "path": "chatgpt/benda/Sapi/Sapi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.484073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-ransum-makanan.md",
+      "title": "Sapi-Sapi dengan Diet Terprogram",
+      "path": "chatgpt/benda/Sapi/Sapi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.484073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-rasa-malas.md",
+      "title": "Hari Ketika Sapi Menjadi Konsultan Produktivitas",
+      "path": "chatgpt/benda/Sapi/Sapi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.485245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rasa-penasaran.md",
+      "title": "Misteri Sapi dan Kode Rahasia Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.485245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rasi-bintang.md",
+      "title": "Zodiak Sapi dan Rahasia Tersembunyi di Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.486248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rawa-yang-seram.md",
+      "title": "Misteri Rawa Sapi dan Kode Mooooorse",
+      "path": "chatgpt/benda/Sapi/Sapi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.486571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-rejeki-nomplok.md",
+      "title": "Kejutan di Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.486571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-reklamasi-pantai.md",
+      "title": "Sapi-Sapi di Pantai dan Proyek yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Sapi/Sapi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.486571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-rempah-rempah.md",
+      "title": "Misteri Sapi Pencicip Rempah-rempah",
+      "path": "chatgpt/benda/Sapi/Sapi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.487573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-rental-kendaraan-aneh.md",
+      "title": "Agen Rental Kendaraan dan Sapi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sapi/Sapi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.487573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-resep-nenek.md",
+      "title": "Misteri Resep Nenek dan Sapi yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Sapi/Sapi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.488573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-restoran.md",
+      "title": "Restoran dengan Menu Sapi yang Terlalu Jujur",
+      "path": "chatgpt/benda/Sapi/Sapi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.488573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Sapi dan Ribuan Gmail",
+      "path": "chatgpt/benda/Sapi/Sapi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.489661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-robot.md",
+      "title": "Robot Penggembala dan Sapi yang Mengira Diri Insinyur",
+      "path": "chatgpt/benda/Sapi/Sapi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.490733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rumah-kosong.md",
+      "title": "Sapi yang Mengklaim Rumah Kosong",
+      "path": "chatgpt/benda/Sapi/Sapi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.491736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-rusa.md",
+      "title": "Konferensi Rahasia Sapi dan Rusa",
+      "path": "chatgpt/benda/Sapi/Sapi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.491736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sambal-pedas.md",
+      "title": "Sapi yang Memutuskan Berbisnis Sambal",
+      "path": "chatgpt/benda/Sapi/Sapi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.492739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Petualangan Sapi dan Samurai yang Gila",
+      "path": "chatgpt/benda/Sapi/Sapi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.492739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Hilang di Ladang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.494133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-science-fiction.md",
+      "title": "Misteri Sapi yang Mengerti Teknologi",
+      "path": "chatgpt/benda/Sapi/Sapi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.494133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sejarah.md",
+      "title": "Misteri Besar di Padang Rumput: Sapi, Sejarah, dan Konspirasi Keju Tertua Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.494133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Sapi-Sapi dengan Agenda Tersembunyi",
+      "path": "chatgpt/benda/Sapi/Sapi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.495611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-selfie.md",
+      "title": "Sapi Selfie dan Konspirasi Foto Terlarang",
+      "path": "chatgpt/benda/Sapi/Sapi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.495611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-semak-belukar.md",
+      "title": "Misteri Sapi dan Semak Belukar Penuh Rahasia",
+      "path": "chatgpt/benda/Sapi/Sapi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.495611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-semboyan-perusahaan.md",
+      "title": "Revolusi Bisnis Susu dan Sapi yang Sangat Ambisius",
+      "path": "chatgpt/benda/Sapi/Sapi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.496992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-senapan-mainan.md",
+      "title": "Sapi, Senapan Mainan, dan Konspirasi Peternakan",
+      "path": "chatgpt/benda/Sapi/Sapi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.496992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-seniman-jalanan.md",
+      "title": "Sapi dan Grafiti: Kisah Revolusi Warna di Tengah Padang Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.496992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sepatu-berhak-tinggi.md",
+      "title": "Sapi dan Sepatu Berhak Tinggi dalam Kompetisi Estetika Desa Rumput Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.498373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sepatu-roda.md",
+      "title": "Petualangan Sapi dan Sepatu Roda di Lintasan Masalah Kota",
+      "path": "chatgpt/benda/Sapi/Sapi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.498373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Sapi yang Memburu Pengakuan",
+      "path": "chatgpt/benda/Sapi/Sapi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.498373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-serangan-hama.md",
+      "title": "Peternakan Lalat dan Revolusi Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.498373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-serangga.md",
+      "title": "Kejadian Aneh di Ladang Pak Jo",
+      "path": "chatgpt/benda/Sapi/Sapi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.499761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-siaran-radio.md",
+      "title": "Peternakan yang Disiarkan Langsung",
+      "path": "chatgpt/benda/Sapi/Sapi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.499761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sinar-laser.md",
+      "title": "Komplotan Sapi dan Revolusi Laser Ladang Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.500964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-singkongubi.md",
+      "title": "Sebuah Revolusi Kuliner yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sapi/Sapi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.500964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sinyal-asap.md",
+      "title": "Sapi yang Mengirim Sinyal Asap untuk Menjaga Rahasia Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.500964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sirkus.md",
+      "title": "Misteri Sapi Hebat dan Sirkus yang Hampir Gulung Tikar",
+      "path": "chatgpt/benda/Sapi/Sapi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.502441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sistem-operasi-DOS.md",
+      "title": "Ketika Sapi Berbicara dalam Bahasa DOS",
+      "path": "chatgpt/benda/Sapi/Sapi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.502441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sketsa-wajah.md",
+      "title": "Investigasi Sketsa Wajah dan Sapi yang Tidak Terduga",
+      "path": "chatgpt/benda/Sapi/Sapi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.503532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-skripsi-mahasiswa.md",
+      "title": "Strategi Brilian Sapi dalam Menyelesaikan Skripsi",
+      "path": "chatgpt/benda/Sapi/Sapi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.503532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Sapi yang Tersinggung",
+      "path": "chatgpt/benda/Sapi/Sapi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.503532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sound-effects.md",
+      "title": "Sapi Suara dan Misteri Gong yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.504534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-spidol-warna.md",
+      "title": "Revolusi Sapi dan Spidol Warna di Lembah Cemerlang",
+      "path": "chatgpt/benda/Sapi/Sapi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.504534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Sapi yang Tidak Pernah Makan Rumput",
+      "path": "chatgpt/benda/Sapi/Sapi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.505657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-suara-atau-jejak-hewan.md",
+      "title": "Misteri Sapi dan Senandung Tengah Malam",
+      "path": "chatgpt/benda/Sapi/Sapi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.505657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-suara-bising.md",
+      "title": "Sapi Bising di Tengah Ladang Tenang",
+      "path": "chatgpt/benda/Sapi/Sapi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.506808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-suara-jangkrik.md",
+      "title": "Misteri Menguapnya Sapi Desa Jangkrik",
+      "path": "chatgpt/benda/Sapi/Sapi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.507303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sumber-energi.md",
+      "title": "Revolusi Hijau yang Ternyata Cokelat",
+      "path": "chatgpt/benda/Sapi/Sapi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.507303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sumpit.md",
+      "title": "Kompetisi Sumpit Internasional dan Sapi yang Tersinggung",
+      "path": "chatgpt/benda/Sapi/Sapi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.508190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-sungai.md",
+      "title": "Misteri Sapi yang Menolak Menyeberang",
+      "path": "chatgpt/benda/Sapi/Sapi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.508190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-sunyi-senyap.md",
+      "title": "Ketika Peternakan Berubah Menjadi Tempat Pelatihan Meditasi",
+      "path": "chatgpt/benda/Sapi/Sapi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.508190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-supermarket.md",
+      "title": "Sapi Supermarket dan Keajaiban Kupon Diskon",
+      "path": "chatgpt/benda/Sapi/Sapi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.509477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-supernova-bintang.md",
+      "title": "Sapi yang Menyaksikan Ledakan Bintang",
+      "path": "chatgpt/benda/Sapi/Sapi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.509477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-surat-dalam-botol.md",
+      "title": "Rahasia Besar di Padang Penggembalaan",
+      "path": "chatgpt/benda/Sapi/Sapi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.510480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-surplus-panen.md",
+      "title": "Rahasia Sapi dan Ladang yang Kelebihan Panen",
+      "path": "chatgpt/benda/Sapi/Sapi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.510480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-suvenir-wisata.md",
+      "title": "Sapi Suvenir Dan Pengunjung Yang Menyesal",
+      "path": "chatgpt/benda/Sapi/Sapi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.511484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-taman-bunga-liar.md",
+      "title": "Sapi yang Menyukai Puisi dan Persoalan Taman Bunga Liar",
+      "path": "chatgpt/benda/Sapi/Sapi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.511922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tambak-ikan.md",
+      "title": "Ketika Sapi Menjadi Konsultan Tambak Ikan",
+      "path": "chatgpt/benda/Sapi/Sapi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.511922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tanaman-karnivora.md",
+      "title": "Misteri Perdebatan Sapi dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Sapi/Sapi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.512832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tanaman-langka.md",
+      "title": "Kejadian Aneh di Ladang Sapi dan Anggrek Berkumis",
+      "path": "chatgpt/benda/Sapi/Sapi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.513407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pesta Peternak dan Keajaiban Genetik",
+      "path": "chatgpt/benda/Sapi/Sapi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.513407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-tanda-baca-tambahan.md",
+      "title": "Sapi, Tanda Baca, dan Misteri Dapur Desa",
+      "path": "chatgpt/benda/Sapi/Sapi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.514429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tanda-tangan.md",
+      "title": "Sapi yang Menuntut Hak Cipta",
+      "path": "chatgpt/benda/Sapi/Sapi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.514429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tarian-hujan.md",
+      "title": "Konspirasi Sapi dan Rahasia Tarian Hujan",
+      "path": "chatgpt/benda/Sapi/Sapi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.515433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tas-belanja.md",
+      "title": "Misteri Sapi dan Tas Belanja yang Menggemparkan",
+      "path": "chatgpt/benda/Sapi/Sapi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.515433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-tata-bahasa.md",
+      "title": "Sapi yang Memperdebatkan Tata Bahasa",
+      "path": "chatgpt/benda/Sapi/Sapi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.516989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-teka-teki.md",
+      "title": "Misteri Sapi yang Membandel",
+      "path": "chatgpt/benda/Sapi/Sapi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.516989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-telegram.md",
+      "title": "Telegram Misterius dan Sapi Bernama Doris",
+      "path": "chatgpt/benda/Sapi/Sapi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.517991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-telepati.md",
+      "title": "Konspirasi Sapi dan Rahasia Telepati di Desa Kalangan Tanduk",
+      "path": "chatgpt/benda/Sapi/Sapi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.517991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-telur-mata-sapi.md",
+      "title": "Sapi yang Tersinggung oleh Telur Mata Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.518715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-tenaga-nuklir.md",
+      "title": "Energi Hijau yang Ternyata Berbulu",
+      "path": "chatgpt/benda/Sapi/Sapi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.519213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-teropong.md",
+      "title": "Sapi, Teropong, dan Misteri Susu yang Hilang",
+      "path": "chatgpt/benda/Sapi/Sapi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.519213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-tersandung.md",
+      "title": "Sapi dan Konspirasi di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Sapi/Sapi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.520215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tidur.md",
+      "title": "Sapi yang Tidak Mau Tidur dan Misteri Punduk Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.520215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-toko-buku-loak.md",
+      "title": "Perpustakaan Susu dan Misteri Buku Berdebu",
+      "path": "chatgpt/benda/Sapi/Sapi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.520215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tokoh-figuran.md",
+      "title": "Misteri Sapi yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Sapi/Sapi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.521701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sapi yang Setuju dan Aplikasi yang Mencurigakan",
+      "path": "chatgpt/benda/Sapi/Sapi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.522243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-traktiran.md",
+      "title": "Traktir Satu Desa dengan Sapi yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Sapi/Sapi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.522243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-traktor.md",
+      "title": "Misteri Traktor yang Ingin Jadi Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.522243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-trenggiling.md",
+      "title": "Seminar Rahasia Sapi dan Trenggiling yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sapi/Sapi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.523245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-tulisan-sandi.md",
+      "title": "Misteri Sapi yang Tak Mau Menguak Rahasia",
+      "path": "chatgpt/benda/Sapi/Sapi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.523997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-turis-dari-planet-lain.md",
+      "title": "Wisata Sapi dan Kebingungan Antarplanet",
+      "path": "chatgpt/benda/Sapi/Sapi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.524516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-udara-pegunungan.md",
+      "title": "Misteri Sapi Bernama Sulastri di Udara Pegunungan",
+      "path": "chatgpt/benda/Sapi/Sapi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.524516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan Terbaik di Desa Sapi Permai",
+      "path": "chatgpt/benda/Sapi/Sapi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.524516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-vampir.md",
+      "title": "Misteri Vampir di Ladang Sapi",
+      "path": "chatgpt/benda/Sapi/Sapi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.525894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-vitamin-C.md",
+      "title": "Sapi yang Menolak Jeruk",
+      "path": "chatgpt/benda/Sapi/Sapi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.525894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-waktu.md",
+      "title": "Sapi yang Menolak Waktu",
+      "path": "chatgpt/benda/Sapi/Sapi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.526853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-warung-pojok.md",
+      "title": "Sapi Pintar dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Sapi/Sapi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.526853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Penuh Susu dan Rahasia Bulu",
+      "path": "chatgpt/benda/Sapi/Sapi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.527742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-wisata-alam.md",
+      "title": "Sapi dan Wisata Alam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sapi/Sapi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.527742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-wisata-kota.md",
+      "title": "Sapi Sempurna dan Tur Misterius Kota Susu",
+      "path": "chatgpt/benda/Sapi/Sapi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.528713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-zebra.md",
+      "title": "Konspirasi Susu dan Garis-Garis Hitam Putih",
+      "path": "chatgpt/benda/Sapi/Sapi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.528713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sapi-zombie.md",
+      "title": "Sapi, Zombie, dan Misteri di Desa Susu Hijau",
+      "path": "chatgpt/benda/Sapi/Sapi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:46.528713+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1712,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1712,
+  "lastUpdated": "2025-05-09T03:23:46.935458+00:00"
+}

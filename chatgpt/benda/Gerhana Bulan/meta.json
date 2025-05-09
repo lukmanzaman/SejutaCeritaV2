@@ -1,0 +1,3512 @@
+{
+  "name": "Gerhana Bulan",
+  "path": "chatgpt/benda/Gerhana Bulan",
+  "files": [
+    {
+      "name": "gerhana-bulan-Ayam.md",
+      "title": "Malam Gerhana dan Ayam yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.683152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Balon-Udara.md",
+      "title": "Konspirasi Langit Malam dan Balon Udara",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.683152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Ban-Bekas.md",
+      "title": "Petualangan Ban Bekas di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.684270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Bantal-Guling.md",
+      "title": "Konspirasi Bantal Guling Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.685315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Batu-Bata.md",
+      "title": "Batu Bata dan Gerhana: Sebuah Malam yang Tak Terduga di Tepi Jalan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.685723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Bawang-Putih.md",
+      "title": "Konspirasi Lunar dan Keajaiban Bawang Putih",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.685723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Bebek.md",
+      "title": "Malam Gerhana dan Bebek yang Menyebalkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.686630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Beras.md",
+      "title": "Malam Gerhana dan Beras yang Menghilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.687196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Botol-Kaca.md",
+      "title": "Rahasia Gerhana Bulan dan Botol Kaca yang Menghilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.687971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Buku-Catatan.md",
+      "title": "Konspirasi Gerhana dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.687971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Bunga-Mawar.md",
+      "title": "Pengusaha Mawar dan Gerhana Bulan yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.687971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Cendol.md",
+      "title": "Malam Cendol dan Gerhana Bulan: Misi Rahasia Klub Astronomi Kampung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.689319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Cermin.md",
+      "title": "Gerhana Bulan di Balik Cermin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.689319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Cokelat-Batangan.md",
+      "title": "Konspirasi Gerhana dan Cokelat Batangan di Balik Warung Bu Tatik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.690408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Daftar-belanja.md",
+      "title": "Malam Gerhana dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.690960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Dasi-Kupu-kupu.md",
+      "title": "Lomba Dasi Kupu-Kupu di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.690960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Donat.md",
+      "title": "Donat Misterius dan Gerhana Bulan Terlupakan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.692010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Drama-Radio.md",
+      "title": "Pada Malam Gerhana Bulan Radio Membalas",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.692537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Ember-air.md",
+      "title": "Gerhana Bulan dan Ember Air yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.693016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Gamelan.md",
+      "title": "Malam Gerhana dan Gamelan yang Tak Sinkron",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.693016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Gelas.md",
+      "title": "Misteri Gelas yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.694017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Gudang.md",
+      "title": "Gudang Langit dan Konspirasi Gerhana yang Tidak Sengaja",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.694017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Halaman-rumah.md",
+      "title": "Halaman Rumah dan Misteri Gerhana Bulan yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.694017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Ikan-tuna.md",
+      "title": "Bulan Merah dan Konspirasi Tuna",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.695331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Jalan-Setapak.md",
+      "title": "Malam yang Terlalu Gelap untuk Jalan Setapak",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.695832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Jam-Dinding.md",
+      "title": "Bulan, Jam Dinding, dan Misteri Teh Earl Grey",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.695832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Jendela.md",
+      "title": "Gerhana Bulan di Balik Kaca Kamar Kos",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.696836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Jeruk.md",
+      "title": "Misteri Gerhana dan Klub Jeruk Rahasia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.696836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kacang.md",
+      "title": "Malam Ketika Gerhana Bulan Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.697972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kalkulator.md",
+      "title": "Gerhana Bulan dan Kalkulator Yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.697972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kambing.md",
+      "title": "Malam Penuh Drama di Padang Rumput",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.699018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kasur.md",
+      "title": "Konspirasi Kasur dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.699018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kebun-binatang.md",
+      "title": "Malam di Kebun Binatang dan Kebingungan Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.700248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Keju.md",
+      "title": "Malam Penuh Keju dan Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.701009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kendi-Tanah-Liat.md",
+      "title": "Gerhana Bulan dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.701009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kentang-Goreng.md",
+      "title": "Malam Kentang Goreng di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.701952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kerajinan-tangan.md",
+      "title": "Malam Gerhana yang Terganggu oleh Kursus Membuat Boneka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.702525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Keranjang.md",
+      "title": "Malam Gerhana dan Keranjang Terbang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.703056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kereta-Api.md",
+      "title": "Kereta Bulan yang Tertunda oleh Bayangan Kosmik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.703056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kertas.md",
+      "title": "Malam Ketika Gerhana dan Kertas Mengubah Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.703056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kipas-Angin.md",
+      "title": "Gerhana Bulan dan Misteri Kipas Angin yang Membandel",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.704486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Kopi-Bubuk.md",
+      "title": "Rencana Kopi Bubuk dan Gerhana Bulan yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.704974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Korek-Api.md",
+      "title": "Malam Saat Gerhana Bulan dan Korek Api Menjadi Pahlawan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.704974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kue-lebaran.md",
+      "title": "Misteri Gerhana Bulan dan Kue Nastar yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.705865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Kunci-Gembok.md",
+      "title": "Malam Gerhana dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.706437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Lampu-Minyak.md",
+      "title": "Konspirasi Gerhana dan Kegilaan Lampu Minyak",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.706997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Lem-Uhu.md",
+      "title": "Konspirasi Lem Uhu dan Gerhana Bulan: Sebuah Investigasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.707489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Lilin.md",
+      "title": "Lilin, Gerhana, dan Klub Paranormal yang Penuh Logika",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.708491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Lonceng.md",
+      "title": "Malam Dimana Lonceng Tak Henti Berbunyi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.708491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Madu-Murni.md",
+      "title": "Rahasia Madu di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.708491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Mainan-Anak-anak.md",
+      "title": "Gerhana Bulan, Mainan Anak-Anak, dan Misi Paling Konyol di Taman Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.710012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Mangga.md",
+      "title": "Gerhana Bulan, Mangga, dan Misteri di Pasar Malam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.710568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Meja.md",
+      "title": "Malam Gerhana di Balik Meja Bundar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.711073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Menu-sarapan.md",
+      "title": "Sarapan Terakhir Sebelum Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.711073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Mie-Instan.md",
+      "title": "Malam Gerhana Bulan dan Misi Mie Instan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.712085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Nanas-Kaleng.md",
+      "title": "Ketika Gerhana Bulan Membuat Nanas Kaleng Jadi Tren Global",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.712663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Nyamuk.md",
+      "title": "Klub Nyamuk dan Konspirasi Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.712663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Obeng.md",
+      "title": "Obeng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.712663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Oreo.md",
+      "title": "Misteri Bulan, Oreo, dan Klub Astronomi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.714206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Pakan-Ternak.md",
+      "title": "Festival Gerhana dan Misteri Sapi Super Diet",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.714206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Paku.md",
+      "title": "Paku Misterius dan Gerhana Bulan yang Tidak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.715602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Panci.md",
+      "title": "Konspirasi Gerhana Bulan dan Panci yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.716096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Patung.md",
+      "title": "Malam Penuh Komedi di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.716650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Pelelangan.md",
+      "title": "Gerhana Lunar dan Kacamata Dinosaurus",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.717147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Permen-Karet.md",
+      "title": "Malam yang Aneh di Balik Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.717147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Piring.md",
+      "title": "Festival Piring dan Misteri Langit Merah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.718149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Pisang.md",
+      "title": "Pisang yang Memutuskan Nasib Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.718149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Pohon-kelapa.md",
+      "title": "Malam Penuh Misteri di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.719439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Roti-Bakar.md",
+      "title": "Festival Roti Bakar dan Misteri Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.719925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Roti-Tawar.md",
+      "title": "Konspirasi Gerhana dan Roti Tawar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.720466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sabun.md",
+      "title": "Gerhana Bulan dan Konspirasi Sabun Mewah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.720466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.721384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Sapi.md",
+      "title": "Misteri Sapi dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.721384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Sapu-Lidi.md",
+      "title": "Konspirasi Sapu Lidi di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.721384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Selai-Kacang.md",
+      "title": "Konspirasi Selai Kacang dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.722776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Selang-Air.md",
+      "title": "Malam Gerhana yang Membawa Masalah Kebocoran",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.722776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Semangka.md",
+      "title": "Malam Gerhana dan Sekotak Semangka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.722776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sendok-garpu.md",
+      "title": "Perjamuan Misterius di Tengah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.724354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sepatu.md",
+      "title": "Malam Sepatu dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.724913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Setrika.md",
+      "title": "Malam Setrika dan Gerhana Bulan yang Fatal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.725420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sikat-Gigi.md",
+      "title": "Malam Gerhana dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.725971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Sisir.md",
+      "title": "Gerhana Bulan dan Misteri Sisir yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.726525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Sofa.md",
+      "title": "Sofa yang Membelot di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.726525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Sosis.md",
+      "title": "Sosis dan Gerhana Bulan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.726525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Sprei.md",
+      "title": "Sprei Terbang dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.728002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Susu-Kaleng.md",
+      "title": "Konspirasi Susu Kaleng dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.728002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Tanaman-hias.md",
+      "title": "Misteri Gerhana Bulan dan Tanaman Hias yang Menuntut Perhatian",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.729499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.730009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Teh-Hijau.md",
+      "title": "Malam Gerhana dan Konspirasi Daun Teh",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.730564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Telur-Asin.md",
+      "title": "Konspirasi Gerhana dan Revolusi Telur Asin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.730564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Tempe-Bacem.md",
+      "title": "Malam Tempe Bacem di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.731506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Terompet.md",
+      "title": "Malam Gerhana dan Terompet Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.732094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Topi-Jerami.md",
+      "title": "Malam Gerhana dan Konspirasi Topi Jerami",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.732094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Uang-receh.md",
+      "title": "Uang Receh yang Menyebabkan Kekacauan Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.733100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Fenomena Kosmik di Atas Meja",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.733651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Wortel.md",
+      "title": "Konspirasi Lunar dan Wortel yang Membingungkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.734186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-Yoghurt.md",
+      "title": "Ketika Gerhana Bulan Menyebabkan Krisis Yoghurt Nasional",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.734727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-action-figure.md",
+      "title": "Persekutuan Klandestin Gerhana dan Pasukan Plastik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.735267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-akrobat.md",
+      "title": "Gerhana Bulan dan Ambisi Sirkus Taman Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.735857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-akuarium.md",
+      "title": "Malam Aneh di Akuarium Bulan Purnama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.735857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-album-foto.md",
+      "title": "Malam Saat Gerhana Bulan dan Foto Kakek Menjadi Bukti Konspirasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.735857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-alien-miskroskopis.md",
+      "title": "Sebuah Gerhana dan Mikro-Ultimatum",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.737104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-alternatif-dari-internet.md",
+      "title": "Klub Rahasia Penonton Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.737104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-alun-alun.md",
+      "title": "Gerhana Bulan dan Misteri Alun-Alun yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.738349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-alur-cerita.md",
+      "title": "Gerhana Bulan dan Misteri Kucing yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.738902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-anggota-DPR.md",
+      "title": "Gerhana Bulan dan Sidang Terpenting di Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.739418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-angin-ribut.md",
+      "title": "Konspirasi Roti Isi di Tengah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.739965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-angin.md",
+      "title": "Fiasco Gerhana Bulan dan Angin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.740466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-anjing-laut.md",
+      "title": "Malam Gerhana Bulan dan Konspirasi Anjing Laut yang Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.740964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-arsip-digital.md",
+      "title": "Arsip Digital dan Gerhana Bulan yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.740964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Gerhana Bulan yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.741968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-asam-cuka.md",
+      "title": "Masalah Lunar dan Larutan Ajaib",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.741968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Gerhana Bulan: Perlindungan Astronomi untuk Kehidupan Sehari-hari",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.742976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Bawah Bayang Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.743984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-awan-mendung.md",
+      "title": "Malam Yang Menentukan Nasib Sebuah Payung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.744357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-ayam-goreng.md",
+      "title": "Misteri Gerhana Bulan dan Ayam Goreng yang Tidak Pernah Tercatat di Buku Sejarah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.744904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-badai-salju.md",
+      "title": "Bulan yang Meminta Maaf di Tengah Salju",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.745396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bajak-laut.md",
+      "title": "Bajak Laut dan Gerhana Bulan yang Salah Hitung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.745952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-baju-baru.md",
+      "title": "Malam Gerhana dan Baju Baru yang Terlalu Baru",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.745952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-baju-bekas.md",
+      "title": "Gerhana Bulan di Balik Toko Baju Bekas",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.746978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-baju-hazmat.md",
+      "title": "Malam Gerhana Bulan dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.746978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-bakso.md",
+      "title": "Konspirasi Bakso Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.747988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-balsem-gosok.md",
+      "title": "Malam Gerhana dan Keajaiban Balsem Gosok",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.748579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-banjir.md",
+      "title": "Malam Ketika Bulan Mengatur Debit Air",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.749067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Gerhana Bulan dan Kaus Kaki Anti-Kaki",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.749660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-barang-retro.md",
+      "title": "Klub Radio Antik dan Gerhana Bulan yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.750185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Gerhana Bulan dan Kursi Pijat Khusus Iguana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.750778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bayangan.md",
+      "title": "Misteri Bulan yang Malu-Malu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.750778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.750778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bekal-makanan.md",
+      "title": "Malam Gerhana dan Misteri Roti Isi Tiga Lapis",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.751991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-bekal-piknik.md",
+      "title": "Piknik Gerhana Bulan dan Masalah yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.752799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-belalang.md",
+      "title": "Gerhana Bulan di Tengah Konferensi Belalang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.753355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-belanja-bulanan.md",
+      "title": "Malam Belanja Bulanan di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.753355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-benda-luar-angkasa-supermassive.md",
+      "title": "Saat Gerhana Bulan Bertemu dengan Rapat Supermassive",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.753355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-berenang.md",
+      "title": "Malam Ketika Kolam Renang Menjadi Pusat Alam Semesta",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.754358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-berita-dunia.md",
+      "title": "Malam Gerhana dan Konferensi Pers yang Tidak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.754358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-berjalan-mundur.md",
+      "title": "Gerhana Bulan dan Seni Berjalan Mundur: Sebuah Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.755358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-berkedip.md",
+      "title": "Gerhana Bulan dan Fenomena Berkedip Nasional",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.755358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-berkemah.md",
+      "title": "Malam Ketika Gerhana Bulan Menghancurkan Rencana Liburan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.756489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-berkeringat.md",
+      "title": "Malam Panas dan Konspirasi Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.757245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-berlari.md",
+      "title": "Lari Maraton di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.757733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bernyanyi.md",
+      "title": "Paduan Suara yang Terganggu Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.757733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bersih-bersih-mingguan.md",
+      "title": "Gerhana Bulan dan Perang Sapu Terkutuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.758734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-bersin.md",
+      "title": "Saat Gerhana Bulan Bertemu Bersin Sangat Penting",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.758734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-beruang.md",
+      "title": "Malam Gerhana dan Teori Beruang Berambut Merah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.758734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bicara-cepat.md",
+      "title": "Pertemuan Rahasia di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.760168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bintang-jatuh.md",
+      "title": "Malam Dimana Gerhana Bulan dan Bintang Jatuh Berkolaborasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.760168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bintang-laut.md",
+      "title": "Misteri Gerhana Bulan dan Protes Massal Bintang Laut",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.760168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-biografi.md",
+      "title": "Gerhana Bulan dan Kisah Hidup Terlalu Kebetulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.761686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bioluminescence.md",
+      "title": "Konspirasi Cahaya Bulan: Kisah Tentang Gerhana, Alga, dan Pesanan Pizza",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.762240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-biskuit.md",
+      "title": "Gerhana Bulan dan Biskuit Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.762799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bisnis-kripto-abal-abal.md",
+      "title": "Bulan, Blockchain, dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.763301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-bola-plastik.md",
+      "title": "Bola Plastik dan Konspirasi Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.763301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Gerhana Bulan di Toko Serba Ada Mulyadi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.764255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-buah-ara.md",
+      "title": "Malam Gerhana dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.764255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-buah-labu.md",
+      "title": "Festival Labu Bulan yang Hampir Mengundang Kekacauan Total",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.764255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-buah-segar.md",
+      "title": "Rahasia Pisang di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.765828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-budaya-amerika-americana.md",
+      "title": "Gerhana Bulan dan Konspirasi Barbecue",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.766354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-budaya-jepang.md",
+      "title": "Malam yang Terganggu oleh Gerhana dan Samurai Urban",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.766856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-budaya-mesir-kuno.md",
+      "title": "Misteri Gerhana Bulan di Kuil Bastet",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.767364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-budaya-mesopotamia-kuno.md",
+      "title": "Saat Gerhana Jadi Alasan Tukang Roti Mesopotamia Gagal Lembur",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.767907+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "gerhana-bulan-budaya-viking.md",
+      "title": "Gerhana Bulan yang Mengubah Nasib Viking",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.768498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Gerhana Bulan dan Perjuangan Hidup Seorang Teknisi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.768498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-bulan-purnama.md",
+      "title": "Konspirasi Lunar di Balik Kalender Cuti Nasional",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.768498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-burung-bangau.md",
+      "title": "Konspirasi Gerhana dan Burung Bangau yang Tak Mau Pindah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.769932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-burung-merak.md",
+      "title": "Festival Perak dan Misteri Bulan Malam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.769932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-burung-merpati-pos.md",
+      "title": "Malam di Balik Sayap: Misteri Gerhana dan Merpati Pos",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.770934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-burung-pemakan-bangkai.md",
+      "title": "Malam di Antara Gerhana dan Bangkai Ayam Goreng",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.771636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-burung-unta.md",
+      "title": "Malam Gerhana dan Burung Unta yang Menolak Realitas",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.772157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-cabai.md",
+      "title": "Gerhana Bulan dan Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.772717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-catatan-kecil.md",
+      "title": "Gerhana Bulan dan Teori Konspirasi Si Tukang Pos",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.772717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-cegukan.md",
+      "title": "Malam Saat Bulan dan Hiccup Jadi Sahabat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.773707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Malam di Bawah Gerhana Bulan dan Kegilaan Cincin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.773707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-cerita-pendek.md",
+      "title": "Gerhana Bulan Paling Membingungkan di Kampung Selamet",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.773707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-cerobong-asap.md",
+      "title": "Bulan, Cerobong Asap, dan Klub Pecinta Asap",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.774938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-daging-sapi-wagyu-termahal.md",
+      "title": "Malam Gerhana dan Konspirasi Wagyu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.774938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-danau.md",
+      "title": "Perdebatan Gerhana di Tepi Danau yang Tenang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.776061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-daur-ulang.md",
+      "title": "Konspirasi Gerhana dan Plastik Tertukar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.776553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-desain-font.md",
+      "title": "Tipuan Cahaya dan Huruf yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.776553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-desain-logo.md",
+      "title": "Konspirasi Lunar dan Logo Restoran",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.777555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-dinding-tembok.md",
+      "title": "Strategi Gerhana dan Konspirasi Tembok",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.777894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-donasisumbangan.md",
+      "title": "Malam Gerhana Bulan dan Sumbangan yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.777894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-dosen-filsafat.md",
+      "title": "Malam Gerhana dan Teori Kebetulan Absolut",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.778941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-drama-berseri.md",
+      "title": "Malam Gerhana dan Episode yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.778941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-drama-sekolah.md",
+      "title": "Malam Gerhana dan Kompetisi Teater Paling Absurd",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.778941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-drum-alat-musik.md",
+      "title": "Malam Penuh Bulan, Drum, dan Kegilaan Kolektif",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.780448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-ekonomi-global.md",
+      "title": "Gerhana Bulan dan Konspirasi Harga Pisang Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.781030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-ensiklopedia.md",
+      "title": "Ensiklopedia Malam Gerhana yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.781528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-es-krim.md",
+      "title": "Festival Bulan yang Membeku di Tengah Malam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.782022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-es-teh.md",
+      "title": "Konspirasi Gerhana Bulan dan Es Teh dengan Irfan si Ahli Teori Konspirasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.782022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-etalase-toko.md",
+      "title": "Etalase Toko yang Menyebabkan Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.782947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-fairytaledongeng.md",
+      "title": "Pangeran Kentang dan Gerhana Bulan yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.783514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-fans-club.md",
+      "title": "Klub Lunar dan Masalah Kue Keju",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.783514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-fenomena-pasang-surut.md",
+      "title": "Ketika Bulan Merajuk dan Laut Membalas Dendam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.784869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-film-berbiaya-murah.md",
+      "title": "Gerhana Bulan dan Proyek Film Paling Ambisius di Dunia Desa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.784869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-film-kartun.md",
+      "title": "Malam Ketika Gerhana Bulan Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.785654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-firaun-mesir.md",
+      "title": "Firaun yang Takut Kegelapan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.785654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-fosil.md",
+      "title": "Fosil Bulan dan Konyolnya Konspirasi Lokal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.786651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-funitur-jenis-baru.md",
+      "title": "Sofa Eclipse dan Konspirasi Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.786651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-galaksi-bintang.md",
+      "title": "Malam Saat Bulan Hampir Dipecat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.787558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-game-komputer.md",
+      "title": "Gerhana Bulan dan Perjuangan Melawan Raja Pixel",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.787558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gang-kecil.md",
+      "title": "Gang Kecil dan Kegilaan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.787558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya dan Klub Pengamat Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.788873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gas-mulia.md",
+      "title": "Konspirasi Lunar dan Gas Mulia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.789617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gaun-malam.md",
+      "title": "Malam Gaun dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.789617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gaya-hidup-alternatif.md",
+      "title": "Komunitas Bumi Datar dan Festival Gerhana Terbalik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.789617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gaya-potongan-rambut.md",
+      "title": "Salon Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.791010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-gedung-bertingkat.md",
+      "title": "Lunar Lompatan dan Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.791010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-gelembung-sabun.md",
+      "title": "Fenomena Sabun Lunar: Sebuah Petualangan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.791010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-geografi.md",
+      "title": "Klub Peta dan Gerhana Bulan yang Mengejutkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.792470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-gerakan-lambat.md",
+      "title": "Malam Ketika Kota Bergerak Lambat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.792470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gerimis.md",
+      "title": "Malam Gerhana dan Klub Penggemar Gerimis",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.793505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-gitar.md",
+      "title": "Konser Akbar di Bawah Bayangan Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.794115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf di Tengah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.794705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gosip-selebriti.md",
+      "title": "Konspirasi Gerhana Bulan dan Selebriti yang Terjebak di Luar Angkasa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.794705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-gunung-berapi.md",
+      "title": "Pengamat Bulan, Gunung Berapi, dan Para Penonton Bingung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.794705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-halilintar.md",
+      "title": "Fenomena Alam yang Ternyata Hanya Kesempatan Bisnis",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.796031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-halte-bus.md",
+      "title": "Malam Tanpa Bulan di Halte Bus 42",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.796031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-hantu.md",
+      "title": "Misteri Purnama dan Kafe Hantu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.797035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-harapan.md",
+      "title": "Malam Gerhana dan Lomba Penanda Harapan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.797035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-harmonika.md",
+      "title": "Malam Harmoni di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.798227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-harta-karun.md",
+      "title": "Harta Karun di Balik Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.798620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-helm.md",
+      "title": "Malam Gerhana dan Helm Antipeluru dari Toko Serba Empat Puluh Ribu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.799127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-hewan-purba.md",
+      "title": "Konspirasi Lunar dan Dinosaurus yang Menuntut Hak Cipta",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.799623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-hujan-es.md",
+      "title": "Fenomena Alam dan Konspirasi Klub Sains Amatir",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.800173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-hukum-fisika.md",
+      "title": "Angkatan Bulan dan Kekuatan Koin Logam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.800734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konferensi Astronomi dan Perdebatan Alfabetik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.800734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-hutan-lebat.md",
+      "title": "Malam Paling Aneh di Hutan Semprong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.800734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-hutan-yang-lebat.md",
+      "title": "Rapat Rahasia di Hutan Kala Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.802419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ikan-asin.md",
+      "title": "Konspirasi Rahasia di Balik Gerhana Bulan dan Ikan Asin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.802419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-ikan-hias.md",
+      "title": "Malam Gerhana di Kolam Kompetitif",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.803421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ikan-hiu.md",
+      "title": "Konspirasi Lunar dan Rahasia Hiu di Hotel Pantai",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.803891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ikan-mas.md",
+      "title": "Malam yang Sunyi dan Teori Konspirasi Kolam Ikan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.804472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-isi-dompet.md",
+      "title": "Gerhana Bulan dan Dompet yang Kehilangan Harga Dirinya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.805088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-isi-kulkas.md",
+      "title": "Misteri Gerhana Bulan dan Kulkas Kosong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.805598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-isyarat-tangan.md",
+      "title": "Rapat Rahasia di Bawah Bayang Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.806105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-iuran-warga.md",
+      "title": "Gerhana Bulan dan Konsorsium Iuran Warga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.806105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-jalan-buntu.md",
+      "title": "Gerhana Bulan dan Jalan Buntu yang Menyebalkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.806105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-jasa-pencucian.md",
+      "title": "Malam Gerhana dan Dilema Mesin Pengering",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.807424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.807424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-joged-dangdut.md",
+      "title": "Festival Bulan Bunglon yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.808706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-junk-food.md",
+      "title": "Malam Gerhana dan Balada Tiga Gorengan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.809903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kabut-tebal.md",
+      "title": "Konspirasi Tertutup di Balik Kabut dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.810908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kacamata-baca.md",
+      "title": "Gerhana Bulan dan Misteri Kacamata Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.810908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kacamata.md",
+      "title": "Malam Dimana Kacamata Membawa Malapetaka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.812145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi di Bawah Bayang Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.812938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kamus.md",
+      "title": "Kamus yang Mengubah Nasib di Malam Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.812938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kantin-sekolah.md",
+      "title": "Gerhana Bulan dan Misteri Kentang Goreng Tak Berujung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.812938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kantong-baju.md",
+      "title": "Kantong Baju dan Gerhana Bulan yang Mengubah Hari Senin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.814273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kapal-karam.md",
+      "title": "Malam Gerhana dan Tragedi Kapal yang Terlampau Serius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.814273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kapal-pesiar.md",
+      "title": "Malam Dimana Gerhana Bulan Menghancurkan Jadwal Makan Malam Kapal Pesiar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.815274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kapal-selam.md",
+      "title": "Malam Gerhana di Bawah Laut",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.815274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-karakter-NPC.md",
+      "title": "Malam di Toko Game dengan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.815274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.816935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-keadaan-distopia.md",
+      "title": "Malam Saat Semua Orang Mengantre untuk Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.817500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-keadaan-utopia.md",
+      "title": "Malam Gerhana dan Rapat Komite Kebahagiaan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.818010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kebahagiaan.md",
+      "title": "Malam Penuh Bahagia di Balik Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.818525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kebijakan-pajak-baru.md",
+      "title": "Malam Gerhana dan Tarif Pajak Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.819025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kebingungan.md",
+      "title": "Malam di Balik Gerhana dan Kebingungan Massal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.819025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kebosanan.md",
+      "title": "Fenomena Bulan dan Kejujuan Kopi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.819991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kebun-sayur.md",
+      "title": "Malam di Kebun Sayur Ketika Bulan Merajuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.819991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kecambah.md",
+      "title": "Konspirasi Kecambah di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.819991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kedinginan.md",
+      "title": "Malam Beku dan Misteri Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.821475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kegalauan.md",
+      "title": "Gerhana Bulan dan Konspirasi Celana Dalam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.821475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kegiatan-merambah-pantai.md",
+      "title": "Malam Gerhana di Pantai Pasir Tersesat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.822538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kehabisan-persediaan.md",
+      "title": "Malam Bulan Merah dan Krisis Mi Instan di Desa Cerah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.822538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kehausan.md",
+      "title": "Malam Saat Bulan Lupa Minum",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.823539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kehidupan-santai.md",
+      "title": "Petualangan Kopi dan Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.823539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kekenyangan.md",
+      "title": "Malam Gerhana yang Sangat Menyesakkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.824583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kelaparan.md",
+      "title": "Festival Gerhana dan Revolusi Perut Kosong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.825624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kelelawar.md",
+      "title": "Malam Dimana Bulan, Kelelawar, dan Kafein Bertabrakan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.826629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kelomanghermit-crab.md",
+      "title": "Kelomang Yang Terjebak Skema Konspirasi Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.827402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kendang-alat-musik.md",
+      "title": "Gerhana Bulan dan Kendang Misterius di Malam Festival",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.828315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kepanasan.md",
+      "title": "Malam Gerhana dan Fenomena Celana Panas",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.829145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kepiting.md",
+      "title": "Malam Ketika Kepiting Merencanakan Revolusi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.829634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Gerhana dan Kerang yang Melejit",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.829634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-keripik.md",
+      "title": "Keripik di Tengah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.830680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kerupuk.md",
+      "title": "Malam Gerhana dan Kode Rahasia di Balik Kerupuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.831179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kesepian.md",
+      "title": "Bulan, Kesunyian, dan Kucing Terlatih",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.831682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kisah-petualangan.md",
+      "title": "Klub Penyintas Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.831682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kliping-berita.md",
+      "title": "Kliping Berita Misterius dan Gerhana Bulan yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.832592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-koboi.md",
+      "title": "Koboi, Gerhana, dan Kebenaran yang Setengah Matang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.833084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-koleksi-perangko.md",
+      "title": "Perangko Rahasia yang Mengubah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.833574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kombinasi-warna.md",
+      "title": "Malam Paling Berwarna di Desa Bulan Cengeng",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.833574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-komputer-kuantum.md",
+      "title": "Malam Gerhana dan Kehebohan Komputer Kuantum",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.834683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kopi-instan.md",
+      "title": "Malam Kopi Instan dan Konspirasi Lunar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.834683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kosmetik.md",
+      "title": "Konspirasi Bedak Bulan di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.835515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kota-bawah-tanah.md",
+      "title": "Malam Gerhana dan Kebodohan Kolektif di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.836040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kriteria-barang-mewah.md",
+      "title": "Lelang Gerhana: Ketika Bulan Jadi Barang Mewah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.836531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kuda-terbang.md",
+      "title": "Malam Ketika Kuda Terbang Membuat Kekacauan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.836531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kuliner-ekstrim.md",
+      "title": "Malam Gerhana dan Biskuit Lava Ayam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.837479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-kunang-kunang.md",
+      "title": "Gerhana Bulan dan Konferensi Darurat Kunang-Kunang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.837479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kura-kura.md",
+      "title": "Malam yang Aneh di Balik Cangkang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.837479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-kursi-yg-nyaman.md",
+      "title": "Malam Gerhana dan Kursi yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.838686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-lagu-pengantar-tidur.md",
+      "title": "Konser Bulan Tidur dan Pertanyaan Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.838686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lampu-hemat-energi.md",
+      "title": "Malam Gerhana dan Eksperimen yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.839986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lapangan-kosong.md",
+      "title": "Rencana Besar di Lapangan Kosong Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.840556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-lauk-pauk.md",
+      "title": "Malam Gerhana dan Misteri Tongseng yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.841055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-laut-dalam.md",
+      "title": "Festival Gerhana Bulan di Palung Tanpa Nama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.841837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lelucon.md",
+      "title": "Malam Gerhana dan Teori Sepak Bola Lunar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.842869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lemari-besi.md",
+      "title": "Lemari Besi dan Gerhana Bulan: Sebuah Strategi yang Tidak Sengaja Jenius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.842869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-libur-panjang.md",
+      "title": "Gerhana, Libur Panjang, dan Warung Sate Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.843989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-lorong-bawah-tanah.md",
+      "title": "Gerhana Bulan dan Tragedi Sandwich di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.843989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lukisan-abstrak.md",
+      "title": "Gerhana Lukisan dan Malam yang Menggantung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.843989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Gerhana Bulan yang Tak Pernah Berlaku",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.845210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Mengelola Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.845687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-lupa.md",
+      "title": "Gerhana Bulan yang Terlupakan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.845687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-makan.md",
+      "title": "Malam Gerhana dan Ritual Makan Paling Membingungkan di Desa Kucingan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.846604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-makanan-fermentasi.md",
+      "title": "Misteri Gerhana Bulan dan Festival Fermentasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.846604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mandi.md",
+      "title": "Rahasia Sabun Antigerhana di Malam Purnama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.846604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-manusia-masa-depan.md",
+      "title": "Malam Dimana Bulan Kehilangan Jadwalnya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.847999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-manusia-purba.md",
+      "title": "Malam Gerhana dan Kecelakaan Paling Awal dalam Sejarah Peradaban",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.847999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-marketing.md",
+      "title": "Strategi Marketing yang Mengorbit di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.847999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-martabak.md",
+      "title": "Operasi Rahasia Penyelamatan Gerhana dan Martabak",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.849423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Gerhana Bulan yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.849423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-matahari-terbenam.md",
+      "title": "Konferensi Langit yang Salah Kaprah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.850323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-matahari-terbit.md",
+      "title": "Hari Gerhana yang Tidak Disangka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.850812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-matematika.md",
+      "title": "Klub Gerhana Bulan dan Teorema Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.851434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-memasak.md",
+      "title": "Resep Rahasia Untuk Gerhana Bulan yang Sempurna",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.851434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-membaca-terbalik.md",
+      "title": "Rahasia Klub Peminat Gerhana yang Membaca dari Belakang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.852394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-membaca.md",
+      "title": "Klub Membaca di Bawah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.853427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-mengantuk.md",
+      "title": "Malam Dimana Gerhana Bulan Bertanggung Jawab atas Semua",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.853843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-mengetik.md",
+      "title": "Ketikan Bulan di Tengah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.853843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-menguap-ngantuk.md",
+      "title": "Konspirasi Gerhana Bulan dan Klub Orang Ngantuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.854845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mental-baja.md",
+      "title": "Gerhana Bulan dan Mental Baja di Balik Lensa Teleskop Murahan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.854845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-mikroskop.md",
+      "title": "Gerhana Bulan dan Mikroskop Serta Misteri Ketombe Kosmik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.856175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mimpi-buruk.md",
+      "title": "Sebuah Gerhana, Seekor Kucing, dan Mimpi Buruk yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.856175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mimpi.md",
+      "title": "Gerhana Bulan dan Penemuan Rahasia Klub Tidur Siang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.857213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-miniatur-hewan-plastik.md",
+      "title": "Rahasia Klub Astronomi dan Perang Miniatur Plastik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.857213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-minuman-non-alkohol.md",
+      "title": "Klub Bulan Mentari dan Kompetisi Minuman Non-Alkohol Teraneh",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.858460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-minuman-soda.md",
+      "title": "Malam Gerhana dan Revolusi Soda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.859037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-minyak-angin.md",
+      "title": "Rahasia Minyak Angin Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.859583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT yang Menghitung Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.859583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-msg-monosodium-glutamat.md",
+      "title": "Rahasia Gerhana Bulan dan MSG yang Mengubah Desa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.860579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-mumi-mesir.md",
+      "title": "Mumi yang Menyalahkan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.861260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-musik-instrumental.md",
+      "title": "Konser Simfoni di Bawah Bayangan Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.861260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-musim-gugur.md",
+      "title": "Misteri Kacau di Malam Gerhana Bulan Musim Gugur",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.861260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-nada-musik.md",
+      "title": "Simfoni Bulan yang Disalahpahami",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.862869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-nafsu-makan.md",
+      "title": "Klub Diet Rahasia di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.863365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-nasi.md",
+      "title": "Malam Nasi dan Misteri Langit",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.863868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-naskah-kuno.md",
+      "title": "Misteri Gerhana Bulan dan Keberadaan Kitab Janggal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.864426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-nelayan.md",
+      "title": "Malam Dengan Gerhana dan Gulungan Tali yang Tak Berujung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.864426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-nostalgia.md",
+      "title": "Nostalgia Gerhana dan Kursi Plastik yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.865429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-novel-klasik.md",
+      "title": "Malam yang Disabotase oleh Jane Austen",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.865429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-obat-batuk-sirup.md",
+      "title": "Malam Gerhana dan Insiden Sirup Batuk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.865429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-obat-nyamuk.md",
+      "title": "Gerhana Bulan dan Strategi Anti Nyamuk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.866429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-olahraga-tinju.md",
+      "title": "Tinju di Bawah Bayangan Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.866429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-otak-yang-cerdas.md",
+      "title": "Konspirasi Lunar dan Klub Otak Jenius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.867784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Gerhana Bulan dan Kompetisi Siput-Melawan-Kura-Kura",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.868291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-papan-reklame.md",
+      "title": "Gerhana Bulan, Papan Reklame, dan Konspirasi Nasi Goreng",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.868799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-paracetamol.md",
+      "title": "Konspirasi Farmasi di Bawah Cahaya Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.869280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Gerhana Bulan yang Hampir Membatalkan Jualan Tempe",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.870015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pedang-plastik.md",
+      "title": "Duel di Tengah Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.870515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pejalan-kaki.md",
+      "title": "Malam Yang Penuh Tanda Tanya di Trotoar Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.870515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore yang Tersipu Malu oleh Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.871521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pembaca-berita.md",
+      "title": "Bulan, Berita, dan Kekacauan yang Nyaris Logis",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.871521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-penemuan-bersejarah.md",
+      "title": "Misteri Gerhana dan Kaus Kaki Paling Bersejarah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.871521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pengetahuan-trivia.md",
+      "title": "Ketika Gerhana Bulan Membuat Klub Trivia Kacau Balau",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.873184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-penggemukan-ternak.md",
+      "title": "Ketika Gerhana Bulan Menjadi Rahasia Penggemukan Sapi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.873184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-penghuni-apartemen.md",
+      "title": "Gerhana Bulan di Balik Tirai Apartemen Gading Hijau",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.874116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-penghuni-gua.md",
+      "title": "Konspirasi Gerhana di Gua Tertutup",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.874620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-penjual-kaki-lima.md",
+      "title": "Malam Gerhana dan Kaki Lima yang Luar Biasa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.875178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-penyakit-karangan.md",
+      "title": "Malam Gerhana dan Sindrom Tepung Singkong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.875686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-penyu.md",
+      "title": "Malam Penyu dan Konspirasi Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.875686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perang-makanan.md",
+      "title": "Gerhana Bulan, Kue Pai, dan Revolusi Kantin",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.875686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.877187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perbaikan-jalan.md",
+      "title": "Konspirasi Lubang Jalan dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.877538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-perbaikan-rumah.md",
+      "title": "Malam Gerhana dan Pertempuran dengan Atap Bocor",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.878114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Bulan Merah dan Misteri Jalan Sepuluh Cabang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.878114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-perikanan.md",
+      "title": "Kompetisi Memancing Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.879045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perisa-makanan-buatan.md",
+      "title": "Festival Gerhana dan Puding Rasa Kosong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.879045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perjalaman-antariksa.md",
+      "title": "Gerhana Bulan dan Perjalanan Antariksa yang Hampir Membingungkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.880048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Gerhana yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.880048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-perjalanan-laut.md",
+      "title": "Gerhana Bulan dan Misteri Kapal Pesiar",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.880048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-perjalanan-udara.md",
+      "title": "Gerhana Bulan, Pesawat, dan Konspirasi Camilan Udara",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.881434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-permainan-kartu.md",
+      "title": "Pertemuan Rahasia Klub Kartu dan Ramalan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.881959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-permainan-sulap.md",
+      "title": "Malam Gerhana dan Pesulap yang Salah Fokus",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.882554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-permainan-ular-tangga.md",
+      "title": "Malam Purnama, Permainan Ular-Tangga, dan Klub Astronomi yang Menyimpang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.883313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-permen-coklat.md",
+      "title": "Malam Dimana Gerhana Bulan Dicurigai Sebagai Pecahan Coklat Raksasa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.883313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-permen-rasa-baru.md",
+      "title": "Ketika Gerhana Bulan Menciptakan Revolusi Permen",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.884315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-persaingan-antar-kementrian.md",
+      "title": "Operasi Gerhana dan Perseteruan Kementerian",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.884315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Peneliti Gerhana dan Kejadian yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.884315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Revolusioner di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.885688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pesawat-antik.md",
+      "title": "Gerhana Bulan dan Pesawat Antik yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.885688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pesta-tidak-jelas.md",
+      "title": "Gerhana Bulan dan Pesta yang Melibatkan Panci Sup Raksasa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.887180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-peta-dunia.md",
+      "title": "Ketika Gerhana Bulan Membawa Peta Dunia ke Meja Perundingan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.887180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-petir-menyambar.md",
+      "title": "Malam Dimana Gerhana Bulan dan Petir Menciptakan Keajaiban yang Terlalu Ruwet untuk Dipercaya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.888166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-piano.md",
+      "title": "Orkestra Bulan Total",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.888166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pikiran.md",
+      "title": "Pikiran yang Tersandung Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.888166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pintu-gerbang.md",
+      "title": "Gerbang Bulan dan Konspirasi Cahaya Malam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.889585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-piring-terbang.md",
+      "title": "Malam Penuh Bulan Dan Piring Terbang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.889585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pisau.md",
+      "title": "Pisau Bermata Dua di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.889585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pistol-air.md",
+      "title": "Malam Dimana Pistol Air Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.891070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pizza.md",
+      "title": "Misteri Pizzapocalypse di Malam Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.891467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-plester-luka.md",
+      "title": "Gerhana Bulan dan Konspirasi Plester Luka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.891957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-pohon-tertinggi.md",
+      "title": "Misteri Pohon yang Menyentuh Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.891957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-politik-nasional.md",
+      "title": "Bulan Mengundurkan Diri",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.892910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pomade.md",
+      "title": "Malam Gerhana dan Misteri Pomade Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.893409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-poster-pengumuman.md",
+      "title": "Misteri Gerhana Bulan dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.893409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-printer-makanan-3D.md",
+      "title": "Malam Gerhana dan Revolusi Donat Digital",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.894411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-procrastination.md",
+      "title": "Malam Gerhana dan Rencana yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.894411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-protein-shake.md",
+      "title": "Malam Gerhana dan Konspirasi Shake Protein",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.894411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-pupuk-kandang.md",
+      "title": "Kegemparan Gerhana dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.896136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-putri-duyung.md",
+      "title": "Kafe Bawah Laut dan Gerhana Bulan yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.896701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rakit.md",
+      "title": "Rakit Bulan dan Konspirasi Kue Cokelat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.897250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rambu-lalu-lintas-baru.md",
+      "title": "Gerhana Bulan dan Misteri Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.897824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rambut-palsu.md",
+      "title": "Malam Gerhana dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.898338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ramuan-minuman.md",
+      "title": "Gerhana Bulan dan Ramuan yang (Tidak) Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.898338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-ransum-makanan.md",
+      "title": "Festival Gerhana Bulan dan Ransum Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.898338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rasa-malas.md",
+      "title": "Gerhana Malas dan Sirkuit Balapan Sofa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.899831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rasa-penasaran.md",
+      "title": "Gerhana Bulan dan Misteri Kucing Hitam di Atap",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.899831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rasi-bintang.md",
+      "title": "Misteri Klub Astronomi dan Keju Lunar yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.900854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rawa-yang-seram.md",
+      "title": "Misteri Rawa Bulan Merah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.900854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rejeki-nomplok.md",
+      "title": "Keberuntungan dan Bulan yang Terselip di Antara Kue Donat",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.901926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-reklamasi-pantai.md",
+      "title": "Gerhana Bulan dan Konspirasi Pasir di Pantai Pancur Jernih",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.901926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rempah-rempah.md",
+      "title": "Gerhana Bulan dan Konspirasi Rempah-Rempah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.903008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rental-kendaraan-aneh.md",
+      "title": "Gerhana Bulan dan Skandal Agen Rental Kendaraan Paling Aneh di Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.904247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-resep-nenek.md",
+      "title": "Resep Nenek dan Pengaruh Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.905250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-restoran.md",
+      "title": "Malam Gerhana di Restoran Piring Kosong",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.905726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Gerhana Bulan dan Ribuan Gmail yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.906286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-robot.md",
+      "title": "Robot dan Gerhana Bulan yang Hampir Membunuh Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.906803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rumah-kosong.md",
+      "title": "Malam Gerhana dan Rahasia Rumah Nomor 13",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.907376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-rusa.md",
+      "title": "Rusa Rancu dan Gerhana Bulan yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.907886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sambal-pedas.md",
+      "title": "Malam Gerhana dan Misteri Sambal Pedas",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.907886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Malam Gerhana dan Ninja dengan Masalah Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.907886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sarung-tangan.md",
+      "title": "Kaus Kaki Lunar dan Misteri Sarung Tangan Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.909366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-science-fiction.md",
+      "title": "Konspirasi Lunar yang Membingungkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.909925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sejarah.md",
+      "title": "Konspirasi Lupa Total di Balik Gerhana Bulan dan Sejarah yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.910428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Gerhana Bulan yang Gagal Total",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.910960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-selfie.md",
+      "title": "Fenomena Gerhana dan Selfie Terlarang Desa Plinteng Wuluh",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.911686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-semak-belukar.md",
+      "title": "Misteri Gerhana dan Semak Terakhir di Tepi Desa",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.912241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-semboyan-perusahaan.md",
+      "title": "Gerhana Bulan dan Semboyan yang Terlalu Serius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.912241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-senapan-mainan.md",
+      "title": "Malam Gerhana dan Insiden Senapan Plastik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.913369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-seniman-jalanan.md",
+      "title": "Malam Gerhana dan Catatan dari Seniman Jalanan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.913952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Gerhana dan Klub Sepatu Tinggi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.914522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sepatu-roda.md",
+      "title": "Malam di Mana Sepatu Roda Menyelamatkan Astronomi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.915027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sepeda-onthel.md",
+      "title": "Konspirasi Sepeda Onthel di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.915524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-serangan-hama.md",
+      "title": "Malam Panik di Desa Cimplung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.916050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-serangga.md",
+      "title": "Ketika Serangga Menjadi Pakar Gerhana",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.916050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-siaran-radio.md",
+      "title": "Malam Panik dan Siaran Penuh Drama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.917372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sinar-laser.md",
+      "title": "Proyek Laser Lunar dan Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.917372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-singkongubi.md",
+      "title": "Persekongkolan Rahasia di Balik Gerhana Bulan dan Ubi Goreng",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.917372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sinyal-asap.md",
+      "title": "Malam Ketika Gerhana Bulan Mengacaukan Layanan Sinyal Asap",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.918794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sirkus.md",
+      "title": "Sirkus Gerhana Bulan dan Misteri Badut yang Menghilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.919322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sistem-operasi-DOS.md",
+      "title": "Malam Gerhana dan Komplotan DOS",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.919833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sketsa-wajah.md",
+      "title": "Gerhana Bulan dan Sketsa Wajah Konspirasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.920371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-skripsi-mahasiswa.md",
+      "title": "Gerhana Skripsi dan Bulan yang Tertunda",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.920871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-soto-jenis-baru.md",
+      "title": "Rahasia Soto Bulan Merah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.920871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-sound-effects.md",
+      "title": "Konser Bulan Purnama yang Tak Berirama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.921787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-spidol-warna.md",
+      "title": "Spidol Warna dan Gerhana Bulan yang Mengubah Konstelasi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.921787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-studi-tur-murid-murid-SD.md",
+      "title": "Malam Bulan yang Hampir Tak Ada",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.922798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-suara-atau-jejak-hewan.md",
+      "title": "Konspirasi Di Balik Jejak Misterius dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.922798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-suara-bising.md",
+      "title": "Gerhana Bulan dan Misteri Mesin Kopi di Balai Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.923657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-suara-jangkrik.md",
+      "title": "Malam Ganjil di Desa Cengkerik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.924166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sumber-energi.md",
+      "title": "Malam Ketika Gerhana Bulan Mengacaukan Industri Energi",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.924941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sumpit.md",
+      "title": "Malam Sumpit dan Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.925488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sungai.md",
+      "title": "Sungai yang Cemburu pada Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.925488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-sunyi-senyap.md",
+      "title": "Gerhana Bulan dan Komunitas Pencinta Keheningan Palsu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.925488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-supermarket.md",
+      "title": "Perburuan Diskon di Malam Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.926802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-supernova-bintang.md",
+      "title": "Seminar Kosmik dengan Penyelamatan yang Tak Terduga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.926802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-surat-dalam-botol.md",
+      "title": "Bulan, Botol, dan Kelinci yang Salah Paham",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.928128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-surplus-panen.md",
+      "title": "Panen Berlimpah dan Gerhana Bulan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.928646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-suvenir-wisata.md",
+      "title": "Malam Purnama dan Misteri Topi Bertanduk",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.928646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-taman-bunga-liar.md",
+      "title": "Gerhana Bulan dan Misteri Bunga Liar yang Tumbuh Terbalik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.929648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tambak-ikan.md",
+      "title": "Malam Gerhana dan Teori Konspirasi Tambak Ikan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.930013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tanaman-karnivora.md",
+      "title": "Pemuda, Gerhana Bulan, dan Tanaman Karnivora Misterius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.930013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tanaman-langka.md",
+      "title": "Gerhana Bulan dan Tanaman Langka yang Menolak Tumbuh",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.930988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Bulan, Tanaman GMO, dan Kompetisi yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.930988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tanda-baca-tambahan.md",
+      "title": "Malam Gerhana dan Konspirasi Tanda Baca",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.930988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tanda-tangan.md",
+      "title": "Tanda Tangan Kontrak Pada Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.932132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tarian-hujan.md",
+      "title": "Misteri Gerhana Bulan dan Sekte Payung Basah",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.932915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tas-belanja.md",
+      "title": "Misteri Gerhana dan Tas Belanja yang Hilang",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.932915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tata-bahasa.md",
+      "title": "Tata Bahasa di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.932915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-teka-teki.md",
+      "title": "Malam Gerhana dan Teka-Teki Kursi Plastik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.934440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-telegram.md",
+      "title": "Telegram dan Gerhana Bulan di Tengah Parade Keanehan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.934758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-telepati.md",
+      "title": "Ketika Gerhana Bulan Memecahkan Misteri Pikiran Tetangga",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.935875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-telur-mata-sapi.md",
+      "title": "Gerhana Bulan dan Telur Mata Sapi: Sebuah Misteri Kuliner Kosmik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.935875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tenaga-nuklir.md",
+      "title": "Misteri Gerhana Bulan dan Reaktor Nuklir Desa Ciklung",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.936895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-teropong.md",
+      "title": "Malam Ketika Teropong Menjadi Tiket ke Klub Eksklusif",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.936895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tersandung.md",
+      "title": "Malam Gerhana dan Rahasia Sandungan Kosmik",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.937908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tidur.md",
+      "title": "Malam Ketika Bulan Mencuri Tidur",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.937908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-toko-buku-loak.md",
+      "title": "Gerhana Bulan di Tengah Perburuan Buku Langka",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.938910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-tokoh-figuran.md",
+      "title": "Malam Gerhana dan Misteri Tukang Parkir",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.938910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Malam Saat Semua Orang Kehilangan Hak untuk Tidak Setuju",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.939913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-traktiran.md",
+      "title": "Malam Traktiran yang Terganggu oleh Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.939913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-traktor.md",
+      "title": "Traktor, Gerhana Bulan, dan Rencana Paling Brilian di Desa Pratala",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.940916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-trenggiling.md",
+      "title": "Tragedi Lunar dan Trenggiling di Tengah Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.940916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-tulisan-sandi.md",
+      "title": "Konspirasi Lunar di Tengah Malam",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.941933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-turis-dari-planet-lain.md",
+      "title": "Wisata Gerhana dan Kekacauan Antarplanet",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.941933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gerhana-bulan-udara-pegunungan.md",
+      "title": "Gerhana Bulan dan Udara Pegunungan yang Terlalu Serius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.942936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-ukiran-tangan.md",
+      "title": "Misteri Gerhana Bulan dan Tukang Ukir Tangan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.942936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-vampir.md",
+      "title": "Vampir yang Malu Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.943939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-vitamin-C.md",
+      "title": "Malam Ketika Gerhana Bulan Membutuhkan Vitamin C",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.943939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-waktu.md",
+      "title": "Malam Ketika Gerhana Bulan Menyebabkan Krisis Waktu di Kafe Terpencil",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.944942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Gerhana Bulan yang Terlalu Tepat Waktunya",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.944942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Klub Rahang Purnama",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.945946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-wisata-alam.md",
+      "title": "Malam Gerhana dan Rombongan Pencari Kupu-Kupu",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.945946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-wisata-kota.md",
+      "title": "Malam Gerhana dan Tur Misteri Kota yang Amburadul",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.946949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-zebra.md",
+      "title": "Kuda Bergaris dan Bayangan Bulan",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.946949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerhana-bulan-zombie.md",
+      "title": "Malam Penuh Drama di Balai Kota",
+      "path": "chatgpt/benda/Gerhana Bulan/gerhana-bulan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.947951+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1788,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1788,
+  "lastUpdated": "2025-05-09T03:21:30.292689+00:00"
+}

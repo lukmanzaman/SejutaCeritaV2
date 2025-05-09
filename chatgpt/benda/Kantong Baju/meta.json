@@ -1,0 +1,3512 @@
+{
+  "name": "Kantong Baju",
+  "path": "chatgpt/benda/Kantong Baju",
+  "files": [
+    {
+      "name": "kantong-baju-Ayam.md",
+      "title": "Ayam dan Misteri Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.584693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Balon-Udara.md",
+      "title": "Revolusi Balon Udara dan Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.586100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas di Kantong Baju Kecil",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.586100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Bantal-Guling.md",
+      "title": "Rahasia Tersembunyi Kantong Baju dan Bantal Guling",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.587431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Batu-Bata.md",
+      "title": "Batu Bata dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.587431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Bawang-Putih.md",
+      "title": "Misteri Kantong Baju dan Bawang Putih yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.588684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Bebek.md",
+      "title": "Filosofi Kantong dan Bebek di Tepi Danau",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.588684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Beras.md",
+      "title": "Misteri Kantong Baju dan Beras yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.588684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Botol-Kaca.md",
+      "title": "Operasi Botol Kaca dan Kantong Baju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.590029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Buku-Catatan.md",
+      "title": "Misteri Kantong Baju yang Menghancurkan Reputasi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.590518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Bunga-Mawar.md",
+      "title": "Misteri Kantong Baju dan Bunga Mawar yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.590518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Cendol.md",
+      "title": "Kantong Baju, Cendol, dan Kesepakatan Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.590518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Cermin.md",
+      "title": "Misteri Kantong Baju yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.591862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Cokelat-Batangan.md",
+      "title": "Strategi Kantong Baju dan Cokelat Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.591862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Daftar-belanja.md",
+      "title": "Misteri Kantong Baju yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.592855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Kantong Baju yang Memulai Revolusi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.592855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Donat.md",
+      "title": "Misteri Kantong Baju dan Donat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.594145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Drama-Radio.md",
+      "title": "Revolusi Kantong Baju dan Drama Radio",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.594648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Ember-air.md",
+      "title": "Kantong Baju dan Ember Air dalam Konspirasi Cuci Tangan Nasional",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.594648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Gamelan.md",
+      "title": "Misteri Kantong Baju dan Orkestra Gamelan Tersesat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.595636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Gelas.md",
+      "title": "Rahasia Kantong Baju dan Gelas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.595636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Gudang.md",
+      "title": "Misteri Kantong Baju dan Gudang yang Tidak Pernah Penuh",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.596616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Halaman-rumah.md",
+      "title": "Misteri Kantong Baju dan Rumput yang Sempurna",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.597124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Ikan-tuna.md",
+      "title": "Misteri Tuna dan Kantong Baju yang Terlalu Kecil",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.597124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Kantong Baju Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.598182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Jam-Dinding.md",
+      "title": "Misteri Kantong Baju dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.598182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Jendela.md",
+      "title": "Misteri Kantong Baju dan Jendela yang Selalu Terbuka",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.598182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Jeruk.md",
+      "title": "Kantong Baju dan Jeruk yang Menyimpan Rahasia Besar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.599550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kacang.md",
+      "title": "Rahasia Kantong Baju dan Revolusi Kacang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.600104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kalkulator.md",
+      "title": "Misteri Kalkulator Dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.600830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kambing.md",
+      "title": "Misteri Besar Kantong Baju dan Kambing yang Tersesat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.600830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kasur.md",
+      "title": "Kecelakaan Kasur dan Kantong Baju yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.600830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kebun-binatang.md",
+      "title": "Rahasia Kantong Baju dan Kebun Binatang yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.602185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Keju.md",
+      "title": "Misteri Keju di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.602185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kendi-Tanah-Liat.md",
+      "title": "Strategi Kendi Liat dan Kantong Baju di Tengah Konspirasi Toko Kelontong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.603698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kentang-Goreng.md",
+      "title": "Misteri Kantong Baju dan Kentang Goreng yang Selalu Muncul",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.603698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kerajinan-tangan.md",
+      "title": "Rahasia Kantong Baju dan Klub Rajut Tengah Malam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.604748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Keranjang.md",
+      "title": "Keruwetan Kantong Baju dan Keranjang Laundry yang Menyebalkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.605248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kereta-Api.md",
+      "title": "Perjalanan Kantong Ajaib dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.605814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kertas.md",
+      "title": "Misteri Kantong Baju yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.605814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kipas-Angin.md",
+      "title": "Misteri Kantong Baju yang Menyimpan Angin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.605814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kopi-Bubuk.md",
+      "title": "Misteri Kantong Ajaib dan Kopi Bubuk Abadi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.607193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Korek-Api.md",
+      "title": "Misteri Kantong Baju yang Menelan Korek Api",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.607193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Kue-lebaran.md",
+      "title": "Misteri Kantong Baju dan Kue Lebaran yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.608395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.608949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Lampu-Minyak.md",
+      "title": "Kantong Misterius dan Lampu Minyak Penentuan Nasib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.608949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Lem-Uhu.md",
+      "title": "Misteri Kantong Baju dan Lem Uhu Keras Kepala",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.609951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Lilin.md",
+      "title": "Konspirasi Kantong Baju dan Lilin yang Terlalu Wangi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.610550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Lonceng.md",
+      "title": "Misteri Kantong Baju dan Lonceng yang Terus Berbunyi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.611228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Madu-Murni.md",
+      "title": "Kantong Baju dan Madu Murni dalam Drama Becek di Tengah Pasar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.611228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Mainan-Anak-anak.md",
+      "title": "Misteri Kantong Baju dan Mainan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.612254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Mangga.md",
+      "title": "Misteri Kantong Baju dan Mangga Yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.612254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Meja.md",
+      "title": "Rahasia Besar Kantong Baju dan Meja Kantin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.613516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Menu-sarapan.md",
+      "title": "Kantong Baju, Menu Sarapan, dan Konspirasi Omelet yang Gagal",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.613516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Mie-Instan.md",
+      "title": "Kantong Baju dan Ramalan Mie Instan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.614476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Nanas-Kaleng.md",
+      "title": "Misteri Kantong Baju dan Nanas Kaleng",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.615249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Nyamuk.md",
+      "title": "Kantong Baju dan Nyamuk dalam Drama yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.615249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Obeng.md",
+      "title": "Obeng di Kantong Baju dan Misteri Tukang Reparasi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.616265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Oreo.md",
+      "title": "Misteri Oreo yang Menghilang di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.616265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Pakan-Ternak.md",
+      "title": "Kantong Baju dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.617341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Paku.md",
+      "title": "Konspirasi Kantong Baju dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.618124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Panci.md",
+      "title": "Kantong Baju dan Panci yang Membentuk Persekutuan Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.618124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Patung.md",
+      "title": "Patung di Sudut Kantong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.619369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Pelelangan.md",
+      "title": "Misteri Kantong Baju dan Pelelangan yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.619960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Permen-Karet.md",
+      "title": "Ketika Kantong Baju Menjadi Pusat Konspirasi Global",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.619960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Piring.md",
+      "title": "Misteri Kantong Baju dan Piring yang Tak Pernah Nyaman",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.619960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Pisang.md",
+      "title": "Kantong Ajaib dan Pisang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.621470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Pohon-kelapa.md",
+      "title": "Misteri Kantong Baju dan Pohon Kelapa yang Kebanyakan Tahu",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.621983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Roti-Bakar.md",
+      "title": "Kantong Baju dan Roti Bakar: Sebuah Petualangan Logis Namun Absurd",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.622498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Roti-Tawar.md",
+      "title": "Misteri Besar Kantong Baju dan Roti Tawar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.623074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sabun.md",
+      "title": "Misteri Sabun yang Selalu Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.623074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Selalu Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.624065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Sapi.md",
+      "title": "Misteri Kantong Baju dan Sapi Paling Rumit Sejagat Desa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.624065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Sapu-Lidi.md",
+      "title": "Misteri Kantong Baju dan Sapu Lidi yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.624065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Selai-Kacang.md",
+      "title": "Misteri Kantong Baju dan Selai Kacang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.625665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Selang-Air.md",
+      "title": "Petualangan Kantong Baju dan Selang Air",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.626242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Semangka.md",
+      "title": "Semangka di Kantong Baju Itu Adalah Sebuah Kesalahan Besar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.626767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sendok-garpu.md",
+      "title": "Misteri Kantong Baju dan Sendok Garpu yang Mencurigakan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.627388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sepatu.md",
+      "title": "Kantong Baju dan Sepatu dalam Petualangan Absurd",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.627980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Setrika.md",
+      "title": "Rahasia Kantong Baju dan Setrika yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.628512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Sikat-Gigi.md",
+      "title": "Kantong Baju dan Konspirasi Sikat Gigi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.628512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sisir.md",
+      "title": "Misteri Sisir yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.629668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Sofa.md",
+      "title": "Misteri Kantong Baju dan Sofa yang Tak Pernah Terisi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.630174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Sosis.md",
+      "title": "Misteri Kantong Baju dan Sosis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.631092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Sprei.md",
+      "title": "Misteri Sprei yang Tertukar dengan Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.631614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Kantong Baju Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.631614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Tanaman-hias.md",
+      "title": "Misteri Kantong Baju dan Tanaman Hias yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.631614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Tas-Sekolah.md",
+      "title": "Misteri Kantong Baju Tanpa Dasar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.632617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Teh-Hijau.md",
+      "title": "Misteri Kantong Baju dan Teh Hijau yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.632617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Telur-Asin.md",
+      "title": "Kantong Baju dan Rahasia Telur Asin Terhebat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.633904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Tempe-Bacem.md",
+      "title": "Kantong Baju dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.633904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Terompet.md",
+      "title": "Misteri Kantong Baju dan Terompet di Tengah Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.635420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Topi-Jerami.md",
+      "title": "Misteri Kantong Baju dan Topi Jerami yang Menyusahkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.636424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Uang-receh.md",
+      "title": "Misteri Kebocoran Kantong Baju dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.636424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Udang-Goreng.md",
+      "title": "Rahasia Kantong Baju dan Udang Goreng yang Melejitkan Karir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.637464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-Wortel.md",
+      "title": "Misteri Kantong Baju dan Wortel yang Tidak Sengaja Menjadi Detektif",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.637464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-Yoghurt.md",
+      "title": "Misteri Yogurt di Dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.638589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-action-figure.md",
+      "title": "Kantong Baju Ajaib dan Misi Rahasia Action Figure",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.638589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-akrobat.md",
+      "title": "Akrobat Kantong Baju dan Seni Mengelabui Gravitasi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.639829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-akuarium.md",
+      "title": "Misteri Kantong Baju dan Akuarium yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.640526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-album-foto.md",
+      "title": "Kantong Baju dan Album Foto Membawa Bencana Pernikahan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.641058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-alien-miskroskopis.md",
+      "title": "Petualangan Lintas Kantong yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.641058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-alternatif-dari-internet.md",
+      "title": "Kantong Baju dan Alternatif Internet dalam Revolusi Sosial Kecil",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.641058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-alun-alun.md",
+      "title": "Misteri Kantong Baju dan Alun-Alun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.642467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-alur-cerita.md",
+      "title": "Misteri Kantong Baju yang Terlalu Banyak Memuat Barang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.642467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-anggota-DPR.md",
+      "title": "Misteri Kantong Baju dan Rancangan Undang-Undang Aneh",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.643605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-angin-ribut.md",
+      "title": "Kantong Baju dan Rahasia Angin Ribut",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.644216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-angin.md",
+      "title": "Kantong Baju yang Menyimpan Angin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.644716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-anjing-laut.md",
+      "title": "Revolusi Kantong Baju di Tengah Laut",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.645220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-arsip-digital.md",
+      "title": "Kantong Baju dan Rahasia Arsip Digital",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.645769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-arsip-rahasia.md",
+      "title": "Misteri Kantong Baju dan Arsip Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.646544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-asam-cuka.md",
+      "title": "Strategi Rahasia Operasi Kantong dan Asam Cuka",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.646544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-asuransi-yang-tidak-umum.md",
+      "title": "Kantong Baju yang Membuatmu Kaya (Atau Bangkrut)",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.647609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-audisi-superhero.md",
+      "title": "Audisi Pahlawan Super dan Misteri Kantong Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.647609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-awan-mendung.md",
+      "title": "Misteri Kantong Baju dan Ramalan Cuaca yang Melibatkan Awan Mendung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.648790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ayam-goreng.md",
+      "title": "Misteri Kantong Baju dan Ayam Goreng yang Selalu Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.648790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-badai-salju.md",
+      "title": "Badai Salju dan Kantong Baju yang Terlalu Serbaguna",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.649810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bajak-laut.md",
+      "title": "Misteri Kantong Baju Kapten Bajak Laut",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.649810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-baju-baru.md",
+      "title": "Baju Baru dan Kantong yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.651141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-baju-bekas.md",
+      "title": "Misteri Kantong Baju dan Filosofi Baju Bekas",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.651141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-baju-hazmat.md",
+      "title": "Misteri Kantong Baju yang Tak Terduga di Laboratorium Hazmat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.652143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bakso.md",
+      "title": "Misteri Bakso yang Menghilang di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.652143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-balsem-gosok.md",
+      "title": "Misteri Kantong Baju dan Balsem Gosok dalam Kehidupan Pak Rendra",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.652143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-banjir.md",
+      "title": "Banjir dan Kantong Baju Terburuk di Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.653584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kantong Ajaib Dan Sumpit Tunggal Penjual Online",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.653584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-barang-retro.md",
+      "title": "Misteri Kantong Ajaib di Museum Barang Retro",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.654663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-barang-teraneh-yang-dijual-online.md",
+      "title": "Kantong Baju Ajaib dan Boneka Kodok Bersepatu Roda",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.654663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bayangan.md",
+      "title": "Bayangan yang Hilang di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.655682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bedak-talkum.md",
+      "title": "Misteri Kantong Baju yang Selalu Berdebu",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.655682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bekal-makanan.md",
+      "title": "Misteri Kantong Baju dan Bekal Makanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.655682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bekal-piknik.md",
+      "title": "Piknik dan Kantong Baju Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.657108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-belalang.md",
+      "title": "Belalang dalam Kantong Baju dan Misteri Layanan Pos",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.657108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-belanja-bulanan.md",
+      "title": "Kantong Baju dan Misteri Belanja Bulanan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.657108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Kantong Baju dan Lubang Hitam Terdekat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.658587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-berenang.md",
+      "title": "Tantangan Gaya Hidup Kantong Baju Basah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.659118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-berita-dunia.md",
+      "title": "Kantong Baju dan Perang Tersembunyi di Dunia Berita",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.659634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-berjalan-mundur.md",
+      "title": "Misteri Kantong Baju dan Langkah Mundur",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.660195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-berkedip.md",
+      "title": "Misteri Kantong Baju yang Berkedip",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.661002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-berkemah.md",
+      "title": "Misteri Kantong Baju Dan Petualangan Berkemah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.661002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-berkeringat.md",
+      "title": "Misteri Kantong Baju dan Keringat Abadi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.662004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-berlari.md",
+      "title": "Misteri Kantong Baju dan Kecepatan Lari yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.662004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bernyanyi.md",
+      "title": "Konser Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.662004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bersih-bersih-mingguan.md",
+      "title": "Misteri Kantong Baju dan Kecerdasan Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.663490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bersin.md",
+      "title": "Kantong Baju Misterius dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.663490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-beruang.md",
+      "title": "Kantong Ajaib dan Kegilaan Beruang di Hutan Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.664515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bicara-cepat.md",
+      "title": "Kantong Baju dan Perdebatan Cepat di Toko Pakaian yang Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.664515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bintang-jatuh.md",
+      "title": "Kantong Rahasia dan Ritus Bintang Jatuh",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.664515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bintang-laut.md",
+      "title": "Misteri Kantong Baju dan Bintang Laut yang Tidak Pantas Ada",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.665917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-biografi.md",
+      "title": "Biografi yang Terselip di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.665917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bioluminescence.md",
+      "title": "Petualangan Kantong Baju yang Menyala",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.666954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-biskuit.md",
+      "title": "Misteri Kantong Baju dan Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.666954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto dari Kantong Baju Tua",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.668077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bola-plastik.md",
+      "title": "Misteri Kantong Baju dan Bola Plastik Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.668613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bonus-pembelian.md",
+      "title": "Bonus Misterius dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.669129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-buah-ara.md",
+      "title": "Misteri Kantong Baju Terbesar Dunia dan Buah Ara yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.669129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-buah-labu.md",
+      "title": "Kantong Baju dan Misteri Buah Labu Kesasar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.670048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-buah-segar.md",
+      "title": "Misteri Kantong Baju dan Jeruk yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.670611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-budaya-amerika-americana.md",
+      "title": "Misteri Kantong Baju dan Festival Americana yang Gagal Total",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.670611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-budaya-jepang.md",
+      "title": "Kantong Baju Terakhir Samurai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.671959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-budaya-mesir-kuno.md",
+      "title": "Kantong Baju Firaun dan Misteri Pita Biru",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.671959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kantong Baju dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.672993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-budaya-viking.md",
+      "title": "Rahasia Kantong Baju yang Mengubah Sejarah Viking",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.672993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Keselamatan Kantong Baju dan Kekacauan yang Mengikuti",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.673997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-bulan-purnama.md",
+      "title": "Misteri Kantong Baju dan Bulan Purnama",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.674585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-burung-bangau.md",
+      "title": "Misteri Kantong Baju dan Elegansi Burung Bangau",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.675371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-burung-merak.md",
+      "title": "Burung Merak di Kantong Baju dan Misteri yang Tak Dikira",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.675918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-burung-merpati-pos.md",
+      "title": "Operasi Kantong dan Merpati yang Nyaris Epik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.675918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-burung-pemakan-bangkai.md",
+      "title": "Kantong Baju dan Burung yang Salah Paham",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.676996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-burung-unta.md",
+      "title": "Burung Unta dan Kantong Baju yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.677625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-cabai.md",
+      "title": "Misteri Kantong Baju dan Cabai Ajaib di Pasar Kamis",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.678243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-catatan-kecil.md",
+      "title": "Misteri Kantong Baju dan Catatan yang Selalu Salah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.678838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-cegukan.md",
+      "title": "Kantong Baju Berisi Kesialan dan Cegukan Abadi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.679347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Kantong Baju dan Kebijakan Pewarisan Cincin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.679886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-cerita-pendek.md",
+      "title": "Kantong Misterius di Jas Pak Herman",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.679886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-cerobong-asap.md",
+      "title": "Misteri Kantong Baju yang Menghubungkan Langit dan Asap",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.679886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Kantong Baju dan Daging Wagyu yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.681000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-danau.md",
+      "title": "Misteri Kantong Baju dan Danau yang Sangat, Sangat Disesalkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.681000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-daur-ulang.md",
+      "title": "Revolusi Kantong Baju dan Paradoks Daur Ulang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.682311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-desain-font.md",
+      "title": "Misteri Kantong Baju yang Mendefinisikan Dunia Tipografi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.682933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-desain-logo.md",
+      "title": "Kantong Baju dan Logo yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.682933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-dinding-tembok.md",
+      "title": "Kantong Baju yang Terlalu Banyak Bicara (Secara Figuratif)",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.683918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-donasisumbangan.md",
+      "title": "Kantong Baju dan Misteri Donasi Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.683918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-dosen-filsafat.md",
+      "title": "Kantong Baju dan Filosofi Kehidupan yang Terselip",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.684920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-drama-berseri.md",
+      "title": "Kantong Baju Misterius dan Serial Drama Komedi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.684920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-drama-sekolah.md",
+      "title": "Kantong Baju dan Drama yang Mengubah Dunia Sekolah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.684920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-drum-alat-musik.md",
+      "title": "Kantong Baju dan Drum: Misteri Konser yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.686261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-ekonomi-global.md",
+      "title": "Revolusi Kantong Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.686261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ensiklopedia.md",
+      "title": "Ensiklopedia, Kantong Baju, dan Sebuah Kesalahpahaman Bersejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.687748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-es-krim.md",
+      "title": "Rahasia Kantong Baju dan Es Krim yang Meleleh",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.687748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-es-teh.md",
+      "title": "Misteri Kantong Baju yang Selalu Basah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.688611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-etalase-toko.md",
+      "title": "Kantong Baju Ajaib dan Etalase Toko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.689499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-fairytaledongeng.md",
+      "title": "Rahasia Kantong Baju Raja dan Dongeng yang Tidak Pernah Dibacakan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.690163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-fans-club.md",
+      "title": "Klub Rahasia Para Pecinta Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.690703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.690703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-film-berbiaya-murah.md",
+      "title": "Kantong Ajaib dan Ambisi Film Hemat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.691752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-film-kartun.md",
+      "title": "Rahasia Kantong Baju Tuan Harjo",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.692367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-firaun-mesir.md",
+      "title": "Misteri Kantong Baju Firaun",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.692367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-fosil.md",
+      "title": "Fosil dan Kantong Baju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.693322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-funitur-jenis-baru.md",
+      "title": "Revolusi Kantong Baju dan Mebel Multifungsi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.693322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-galaksi-bintang.md",
+      "title": "Kantong Baju dan Rahasia Angkasa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.694297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-game-komputer.md",
+      "title": "Kantong Ajaib dan Konspirasi Level Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.694297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gang-kecil.md",
+      "title": "Misteri Kantong Ajaib Si Tukang Parkir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.695757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-garam-himalaya.md",
+      "title": "Kantong Baju dan Garam Himalaya: Sebuah Misteri di Kamar Ganti",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.695757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gas-mulia.md",
+      "title": "Kantong Baju, Gas Mulia, dan Tragedi Laboratorium Kecil",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.695757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gaun-malam.md",
+      "title": "Misteri Kantong Baju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.697206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gaya-hidup-alternatif.md",
+      "title": "Kantong Baju dan Revolusi Hidup Minimalis",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.697206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.698274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gedung-bertingkat.md",
+      "title": "Misteri Kantong Kemeja dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.698274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gelembung-sabun.md",
+      "title": "Petualangan Kantong Baju dan Gelembung Sabun yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.699684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-geografi.md",
+      "title": "Misteri Kantong Baju dan Lintasan Khatulistiwa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.699684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gerakan-lambat.md",
+      "title": "Misteri Kantong Baju dan Keanehan Gerakan Lambat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.699684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Rahasia Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.701183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gerimis.md",
+      "title": "Kantong Baju dan Gerimis yang Mencurigakan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.701183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gitar.md",
+      "title": "Kantong Baju dan Gitar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.701183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Kantong Baju dan Klub Golf yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.702754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-gosip-selebriti.md",
+      "title": "Perburuan Kantong Baju Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.702754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-gunung-berapi.md",
+      "title": "Bagaimana Kantong Baju dan Gunung Berapi Menjadi Sahabat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.703820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-halilintar.md",
+      "title": "Perdebatan Panas di Dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.704591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-halte-bus.md",
+      "title": "Misteri Kantong Baju di Halte Bus",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.704591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-hantu.md",
+      "title": "Misteri Kancing Yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.705568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-harapan.md",
+      "title": "Filosofi Kantong Baju dan Harapan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.705568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-harmonika.md",
+      "title": "Misteri Kantong Baju Si Pengamen dengan Harmonika Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.705568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-harta-karun.md",
+      "title": "Misteri Kantong Baju dan Harta Karun di Konferensi Strategi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.707108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-helm.md",
+      "title": "Helm yang Menyelamatkan Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.707717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-hewan-purba.md",
+      "title": "Misteri Kantong Baju dan Ayam Purba yang Mengejutkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.707717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-hujan-es.md",
+      "title": "Kisah Kantong Baju dan Hujan Es yang Tak Kenal Ampun",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.707717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-hukum-fisika.md",
+      "title": "Kantong Misterius dan Misteri Gravitasi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.709065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Baru dan Misteri Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.709596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-hutan-lebat.md",
+      "title": "Misteri Kantong Baju dan Hutan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.709596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-hutan-yang-lebat.md",
+      "title": "Misteri Kantong Baju dan Hutan yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.710761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ikan-asin.md",
+      "title": "Konspirasi Kantong Baju dan Ikan Asin di Balik Hari Senin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.710761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-ikan-hias.md",
+      "title": "Misteri Kantong Baju dan Ikan Hias yang Memantik Revolusi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.711885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ikan-hiu.md",
+      "title": "Rahasia Kantong Baju dan Hiu yang Tak Pernah Anda Duga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.711885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ikan-mas.md",
+      "title": "Kantong Baju Itu Ternyata Akuarium Portabel",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.712922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-isi-dompet.md",
+      "title": "Misteri Kantong Baju yang Tak Pernah Konsisten",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.712922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-isi-kulkas.md",
+      "title": "Perburuan Epik di Antara Kantong Baju dan Kulkas",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.713998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-isyarat-tangan.md",
+      "title": "Kantong Baju Misterius dan Konferensi Isyarat Tangan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.714565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-iuran-warga.md",
+      "title": "Kantong Baju dan Iuran Warga: Sebuah Kisah Lintas Logika",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.714565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-jalan-buntu.md",
+      "title": "Misteri Kantong Baju dan Jalan Buntu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.714565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-jasa-pencucian.md",
+      "title": "Misteri Kantong Baju yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.715888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-jejak-kaki.md",
+      "title": "Jejak Misteri dan Kantong Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.715888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-joged-dangdut.md",
+      "title": "Operasi Rahasia Kantong Baju dan Joged Dangdut",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.717184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-junk-food.md",
+      "title": "Misteri Kantong Baju dan Misi Keripik Jagung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.717184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kabut-tebal.md",
+      "title": "Kantong Baju yang Menyimpan Awan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.718104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kacamata-baca.md",
+      "title": "Misteri Kantong Baju dan Kacamata Baca Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.718664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kacamata.md",
+      "title": "Misteri Kacamata dan Kantong yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.719163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kaligrafi.md",
+      "title": "Misteri Kantong Baju dan Kaligrafi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.719904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kamus.md",
+      "title": "Kamus dan Kantong Baju yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.719904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kantin-sekolah.md",
+      "title": "Kantong Baju Ajaib Yang Tidak Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.719904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kapal-karam.md",
+      "title": "Misteri Kantong Baju dan Kapal Karam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.721375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Kantong Baju yang Menyimpan Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.721375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kapal-selam.md",
+      "title": "Kantong Baju dan Kapal Selam yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.722367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-karakter-NPC.md",
+      "title": "Kantong Baju Misterius dan NPC yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.722367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kaset-pita.md",
+      "title": "Misteri Kantong Baju yang Menolak Kaset Pita",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.723369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-keadaan-distopia.md",
+      "title": "Rahasia Kantong Baju di Dunia yang Kehilangan Kantong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.723862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-keadaan-utopia.md",
+      "title": "Kantong Baju dan Utopia yang Tertunda",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.723862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kebahagiaan.md",
+      "title": "Kantong Ajaib dan Senyum Yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.724867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kebijakan-pajak-baru.md",
+      "title": "Reformasi Pajak dan Kantong Baju Terselubung Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.724867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kebingungan.md",
+      "title": "Misteri Kantong Baju yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.725871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kebosanan.md",
+      "title": "Kantong Baju dan Seni Mengusir Kebosanan di Dunia yang Terlalu Biasa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.725871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kebun-sayur.md",
+      "title": "Misteri Kantong Baju dan Kebun Sayur",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.726863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kecambah.md",
+      "title": "Misteri Kantong Baju yang Tiba-Tiba Berkecambah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.727440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kedinginan.md",
+      "title": "Misteri Kantong Baju dan Dingin yang Tak Berujung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.728050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kegalauan.md",
+      "title": "Kantong Baju dan Krisis Identitas",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.728050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kegiatan-merambah-pantai.md",
+      "title": "Kantong Baju dan Sekte Penjelajah Pasir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.728050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kehabisan-persediaan.md",
+      "title": "Kantong Baju yang Mengubah Dunia (Atau Setidaknya Mencobanya)",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.729444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kehausan.md",
+      "title": "Kantong Baju dan Rahasia Kehausan Kolektif",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.729444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kehidupan-santai.md",
+      "title": "Misteri Kantong Baju dan Filosofi Kehidupan Santai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.730464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kekenyangan.md",
+      "title": "Misteri Kantong Baju Tanpa Dasar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.730464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kelaparan.md",
+      "title": "Kode Rahasia di Balik Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.730464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kelelawar.md",
+      "title": "Kantong Baju, Kelelawar, dan Kejeniusan yang Tak Disengaja",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.731897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kelomanghermit-crab.md",
+      "title": "Rahasia Kelomang dan Kantong Baju Paling Dicurigai di Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.731897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kendang-alat-musik.md",
+      "title": "Misteri Kantong Baju dan Kendang yang Menggetarkan Desa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.732938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kepanasan.md",
+      "title": "Kantong Baju dan Risiko Kepanasan yang Tak Pernah Diprediksi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.732938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kepiting.md",
+      "title": "Misteri Kepiting Kantong yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.734042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.734042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-keripik.md",
+      "title": "Kantong Baju dan Keripik dalam Sebuah Misteri Serba Kacau",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.735095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kerupuk.md",
+      "title": "Kerupuk dalam Kantong Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.735095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kesepian.md",
+      "title": "Kantong Baju yang Menyimpan Kesepian",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.736161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kisah-petualangan.md",
+      "title": "Kantong Baju dan Rahasia di Balik Perjalanan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.736161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kliping-berita.md",
+      "title": "Kantong Baju Kecil dan Konspirasi Besar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.736161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-koboi.md",
+      "title": "Misteri Kantong Baju Koboi dan Dasi Polkadot",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.737448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-koleksi-perangko.md",
+      "title": "Misteri Kantong Baju yang Mengubah Sejarah Filateli",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.737448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kombinasi-warna.md",
+      "title": "Misteri Kantong Baju dan Teori Warna Sepatu yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.738566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-komputer-kuantum.md",
+      "title": "Kantong Baju dan Komputer Kuantum yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.738566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kopi-instan.md",
+      "title": "Kantong Baju dan Paradoks Kopi Instan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.739570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kosmetik.md",
+      "title": "Operasi Rahasia Kantong Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.739570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kota-bawah-tanah.md",
+      "title": "Penemuan Kota Bawah Tanah dari Sebuah Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.739570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kriteria-barang-mewah.md",
+      "title": "Kantong Baju dan Standar Barang Mewah yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.741029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kuda-terbang.md",
+      "title": "Rahasia Kantong Baju dan Kuda Terbang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.741029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kuliner-ekstrim.md",
+      "title": "Rahasia Kantong Baju dan Restoran Kuliner Ekstrem",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.742033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kunang-kunang.md",
+      "title": "Misteri Kantong Baju dan Persekutuan Kunang-Kunang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.742033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-kura-kura.md",
+      "title": "Rahasia Kantong Baju dan Kura-Kura yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.742033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Membawa Masalah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.743396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lagu-pengantar-tidur.md",
+      "title": "Kantong Baju dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.743396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lampu-hemat-energi.md",
+      "title": "Kantong Baju dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.743396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-lapangan-kosong.md",
+      "title": "Misteri Kantong Baju di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.744709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lauk-pauk.md",
+      "title": "Kantong Baju Rahasia dan Teori Lauk Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.744709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-laut-dalam.md",
+      "title": "Misteri Kantong Baju di Kedalaman Laut",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.745817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-lelucon.md",
+      "title": "Misteri Kantong Baju dan Lelucon yang Salah Sasaran",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.746969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-lemari-besi.md",
+      "title": "Misteri Kantong Baju dan Lemari Besi yang Tak Terkunci",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.747551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-libur-panjang.md",
+      "title": "Kantong Baju dan Libur Panjang yang Memusingkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.747551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lorong-bawah-tanah.md",
+      "title": "Kantong Baju dan Lorong Bawah Tanah yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.748712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lukisan-abstrak.md",
+      "title": "Misteri Kantong Baju dan Lukisan yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.748712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-lukisan-gua.md",
+      "title": "Misteri Kantong Baju dan Pesan Purba",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.748712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-lumba-lumba.md",
+      "title": "Strategi Rahasia Kantong Baju dan Lumba-lumba",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.750112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-lupa.md",
+      "title": "Petualangan Kantong Ajaib yang Sebenarnya Tidak Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.751257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-makan.md",
+      "title": "Misteri Kantong Baju Tak Berujung di Restoran Lima Bintang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.751257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-makanan-fermentasi.md",
+      "title": "Misteri Kantong Baju dan Keju Tempe yang Memendam Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.752182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-mandi.md",
+      "title": "Kisah Kantong Baju dan Insiden Mandi yang Canggung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.752182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-manusia-masa-depan.md",
+      "title": "Kantong Baju dan Revolusi Masa Depan yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.752182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-manusia-purba.md",
+      "title": "Misteri Kantong Prasejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.753626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-marketing.md",
+      "title": "Strategi Pemasaran Revolusioner Kantong Baju Serbaguna",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.753626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-martabak.md",
+      "title": "Misteri Kantong Baju dan Martabak yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.754796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-mata-uang-kuno.md",
+      "title": "Misteri Kantong Baju dan Koin Kuno yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.755355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-matahari-terbenam.md",
+      "title": "Misteri Kantong Baju dan Matahari Terbenam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.755913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-matahari-terbit.md",
+      "title": "Misteri Kantong Baju dan Matahari Terbit Terlambat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.755913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-matematika.md",
+      "title": "Dilema Kantong Baju dan Aritmetika Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.756929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-memasak.md",
+      "title": "Resep Rahasia dari Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.757459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-membaca-terbalik.md",
+      "title": "Misteri Kantong Baju dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.757459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-membaca.md",
+      "title": "Misteri Literasi di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.757459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-mengantuk.md",
+      "title": "Kantong Baju dan Strategi Melawan Mengantuk",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.758799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-mengetik.md",
+      "title": "Misteri Kantong Baju yang Mengetik Sendiri",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.758799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-menguap-ngantuk.md",
+      "title": "Kantong Baju dan Dilema Menguap di Pertemuan Penting",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.759972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-mental-baja.md",
+      "title": "Strategi Rahasia dalam Dunia Kantong Baju dan Mental Baja",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.760814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-mikroskop.md",
+      "title": "Misteri Kantong Baju dan Mikroskop yang Terlalu Cermat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.761368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-mimpi-buruk.md",
+      "title": "Kantong Baju dan Mimpi Buruk yang Berujung Pada Teori Konspirasi Celana",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.761368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-mimpi.md",
+      "title": "Kantong Baju dan Misteri Mimpi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.761368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-miniatur-hewan-plastik.md",
+      "title": "Misteri Kantong Baju dan Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.763032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-minuman-non-alkohol.md",
+      "title": "Misteri Kantong Baju dan Rahasia Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.763032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-minuman-soda.md",
+      "title": "Misteri Kantong Baju dan Soda yang Tak Pernah Diminum",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.764302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-minyak-angin.md",
+      "title": "Misteri Kantong Baju dan Minyak Angin",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.764815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-monitor-CRT-hitam-putih.md",
+      "title": "Kantong Baju dan Monitor CRT Hitam Putih yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.765378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-msg-monosodium-glutamat.md",
+      "title": "Misteri Kantong Baju dan MSG dengan Kisah yang Luar Biasa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.765946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-mumi-mesir.md",
+      "title": "Misteri Kantong Baju dan Kutukan Mumi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.766523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-musik-instrumental.md",
+      "title": "Simfoni Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.766523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-musim-gugur.md",
+      "title": "Kantong Baju yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.767565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-nada-musik.md",
+      "title": "Misteri Nada Musik dari Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.767565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-nafsu-makan.md",
+      "title": "Petualangan Kantong Baju dan Diet Tanpa Akhir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.768636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-nasi.md",
+      "title": "Misi Nasi Kantong Baju dan Efek Sampingnya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.769154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-naskah-kuno.md",
+      "title": "Misteri Kantong Baju dan Naskah Kuno",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.769686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-nelayan.md",
+      "title": "Misteri Kantong Baju Nelayan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.770270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-nostalgia.md",
+      "title": "Kantong Rahasia dan Kenangan yang Tertinggal",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.770885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-novel-klasik.md",
+      "title": "Kantong Misterius dan Novel yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.770885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-obat-batuk-sirup.md",
+      "title": "Misteri Kantong Baju dan Sirup Batuk yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.770885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-obat-nyamuk.md",
+      "title": "Misteri Kantong Baju dan Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.772292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-olahraga-tinju.md",
+      "title": "Misteri Kantong Baju dan Tinju Amatir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.772292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-otak-yang-cerdas.md",
+      "title": "Misteri Kantong dan Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.773339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Tikus Kantong dan Misteri Celana Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.773845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-papan-reklame.md",
+      "title": "Kantong Baju dan Papan Reklame: Sebuah Misteri di Tengah Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.773845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-paracetamol.md",
+      "title": "Misteri Kantong Baju dan Paracetamol yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.774981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pasar-tradisional.md",
+      "title": "Misteri Kantong Baju dan Pasar Tradisional",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.775602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pedang-plastik.md",
+      "title": "Petualangan Kantong Ajaib dan Pedang Plastik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.775602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Kantong Baju yang Selalu Lapar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.776607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pelangi-sore.md",
+      "title": "Misteri Kantong Baju dan Pelangi Sore",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.776607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pembaca-berita.md",
+      "title": "Kantong Baju Misterius dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.777888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-penemuan-bersejarah.md",
+      "title": "Kantong Ajaib dan Misteri Batu Bersejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.778492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pengetahuan-trivia.md",
+      "title": "Misteri Kantong Baju dan Kompetisi Trivia Kematian",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.779017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-penggemukan-ternak.md",
+      "title": "Petualangan di Ladang dan Kantong Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.779584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-penghuni-apartemen.md",
+      "title": "Kantong Baju yang Terlalu Banyak Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.780164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-penghuni-gua.md",
+      "title": "Kantong Baju Ajaib dan Penghuni Gua yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.780670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-penjual-kaki-lima.md",
+      "title": "Kantong Ajaib Tukang Es Jeruk di Pasar Kaki Lima",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.780670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-penyakit-karangan.md",
+      "title": "Kantong Baju Terlalu Sempit untuk Semua Masalah Ini",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.781682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-penyu.md",
+      "title": "Misteri Kantong Baju dan Penyu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.782335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perang-makanan.md",
+      "title": "Kantong Baju dan Revolusi Salad",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.782929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perayaan-tahun-baru.md",
+      "title": "Misteri Kantong Baju dan Kehebohan Tahun Baru",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.783552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-perbaikan-jalan.md",
+      "title": "Kantong Baju dan Jalan Aspal yang Penuh Dilema",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.784173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.784173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kantong Baju Misterius dan Jalan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.785439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perikanan.md",
+      "title": "Kantong Baju dan Kejayaan Perikanan Kota Pantai",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.785439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perisa-makanan-buatan.md",
+      "title": "Kantong Baju dan Misteri Rasa Keju Stroberi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.786650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-perjalaman-antariksa.md",
+      "title": "Kantong Baju dan Kebijakan Antarplanet",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.787240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perjalanan-darat.md",
+      "title": "Misteri Kantong Baju dan Perjalanan Paling Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.787848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perjalanan-laut.md",
+      "title": "Misteri Kantong Baju yang Membawa Kapal ke Lautan yang Salah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.788359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-perjalanan-udara.md",
+      "title": "Rahasia Kantong Baju dan Penerbangan yang Kacau Balau",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.788876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-permainan-kartu.md",
+      "title": "Rahasia Kantong Baju dan Turnamen Kartu yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.788876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-permainan-sulap.md",
+      "title": "Sulap Misterius dan Kantong Baju Terlarang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.788876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-permainan-ular-tangga.md",
+      "title": "Misteri Kantong Baju dan Ular-Tangga yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.790361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-permen-coklat.md",
+      "title": "Kantong Baju dan Misteri Permen Coklat yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.790361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-permen-rasa-baru.md",
+      "title": "Misteri Kantong Baju dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.791720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-persaingan-antar-kementrian.md",
+      "title": "Kantong Baju dan Pertempuran Epik Antar-Kementerian",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.792286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-persilangan-hewan-antar-spesies.md",
+      "title": "Kantong Baju dan Bebek Bertanduk",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.792286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Revolusioner yang Terselip di Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.793318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Kantong Baju yang Penuh Rahasia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.793904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pesta-tidak-jelas.md",
+      "title": "Misteri Kantong Baju dan Pesta Paling Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.794458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-peta-dunia.md",
+      "title": "Misteri Kantong Baju dan Peta Dunia yang Memusingkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.794458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-petir-menyambar.md",
+      "title": "Petir dan Kantong Saku yang Terlalu Ramah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.795545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-piano.md",
+      "title": "Sebuah Kantong dan Sebuah Piano Membawa Malapetaka",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.796165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pikiran.md",
+      "title": "Kantong Baju dan Pikiran yang Memiliki Hobi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.796683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pintu-gerbang.md",
+      "title": "Rahasia Kantong Baju dan Pintu Gerbang yang Selalu Terkunci",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.797557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-piring-terbang.md",
+      "title": "Operasi Kantong Baju dan Piring Terbang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.798109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pisau.md",
+      "title": "Misteri Kantong Baju yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.798109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pistol-air.md",
+      "title": "Kantong Baju Ajaib dan Operasi Basah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.798109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pizza.md",
+      "title": "Pizza Kantong Baju dan Misteri Saos yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.799548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-plester-luka.md",
+      "title": "Kantong Ajaib dan Seni Menambal Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.799548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pohon-tertinggi.md",
+      "title": "Strategi Kantong Ajaib dan Pohon Terlalu Tinggi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.800964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-politik-nasional.md",
+      "title": "Kantong Baju dan Kekuatan Politik Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.801521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-pomade.md",
+      "title": "Misteri Kantong Baju dan Pomade yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.802065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-poster-pengumuman.md",
+      "title": "Poster yang Hilang dan Kantong yang Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.802764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-printer-makanan-3D.md",
+      "title": "Kantong Baju dan Printer Makanan 3D di Balik Revolusi Kuliner",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.803427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-procrastination.md",
+      "title": "Misteri Kantong Baju Tak Berujung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.803427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-protein-shake.md",
+      "title": "Misteri Kantong Baju dan Protein Shake yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.803427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-pupuk-kandang.md",
+      "title": "Misteri Kantong Baju dan Pupuk Kandang di Pagi yang Cerah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.804789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-putri-duyung.md",
+      "title": "Sebuah Kantong dan Sirip yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.804789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rakit.md",
+      "title": "Strategi Kantong Baju dan Rakit dalam Kekacauan Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.806074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-rambu-lalu-lintas-baru.md",
+      "title": "Kantong Baju dan Rambu Lalu Lintas yang Menentukan Takdir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.807588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-rambut-palsu.md",
+      "title": "Misteri Kantong Baju dan Rambut Palsu di Hutan Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.807588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ramuan-minuman.md",
+      "title": "Misteri Kantong Baju dan Keajaiban Teh Hijau Asam Manis",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.808600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-ransum-makanan.md",
+      "title": "Ketika Kantong Baju Menentukan Takdir Makanan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.809914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rasa-malas.md",
+      "title": "Misteri Kantong Baju yang Tidak Berujung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.810483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-rasa-penasaran.md",
+      "title": "Misteri Kantong Baju dan Rahasia yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.811070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rasi-bintang.md",
+      "title": "Misteri Kantong Baju yang Melihat Bintang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.811637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rawa-yang-seram.md",
+      "title": "Misteri Kantong Baju dan Rawa yang Menolak Keheningan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.812174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rejeki-nomplok.md",
+      "title": "Sebuah Kantong Baju dan Misteri Rejeki Nomplok",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.812174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-reklamasi-pantai.md",
+      "title": "Misteri Reklamasi Pantai dan Kantong Baju Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.812174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rempah-rempah.md",
+      "title": "Misteri Kantong Baju dan Rempah-Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.813879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-rental-kendaraan-aneh.md",
+      "title": "Kantong Baju dan Konspirasi Rental Kendaraan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.814418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-resep-nenek.md",
+      "title": "Resep Rahasia dan Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.814938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-restoran.md",
+      "title": "Restoran dengan Kantong Baju Ajaib",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.815445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-ribuan-akun-gmail.md",
+      "title": "Operasi Kantong Baju dan Gmail Tanpa Akhir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.816015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-robot.md",
+      "title": "Revolusi Kantong Baju dan Robot Pembuat Masalah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.816571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rumah-kosong.md",
+      "title": "Petualangan Kantong Baju dan Rumah yang Tidak Mau Dihuni",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.816571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-rusa.md",
+      "title": "Kantong Ajaib dan Rusa yang Terlalu Baik Hati",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.816571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sambal-pedas.md",
+      "title": "Misteri Kantong Baju dan Sambal Pedas",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.818269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kantong Baju dan Samurai yang Memikirkan Gaji",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.818269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sarung-tangan.md",
+      "title": "Petualangan Kantong Baju dan Sarung Tangan di Pusat Pengendalian Keseimbangan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.819247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-science-fiction.md",
+      "title": "Misteri Kantong Baju dan Teknologi Quantum yang Dihargai Satu Kopi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.819859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sejarah.md",
+      "title": "Misteri Kantong Baju dan Lintasan Sejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.820362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Jahat dan Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.820362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-selfie.md",
+      "title": "Kantong Baju dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.820362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-semak-belukar.md",
+      "title": "Misteri Kantong Baju dan Semak Belukar",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.821851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-semboyan-perusahaan.md",
+      "title": "Kantong Baju, Semboyan Perusahaan, dan Kegagalan yang Berkelas",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.821851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-senapan-mainan.md",
+      "title": "Misi Rahasia Kantong Baju dan Senapan Mainan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.823194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-seniman-jalanan.md",
+      "title": "Kantong Baju dan Paradoks Seni Jalanan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.823720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi dan Kantong Baju yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.824314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sepatu-roda.md",
+      "title": "Sepatu Roda dan Kantong Baju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.824841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sepeda-onthel.md",
+      "title": "Petualangan Luar Biasa Kantong Baju dan Sepeda Onthel",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.825456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-serangan-hama.md",
+      "title": "Misteri Kantong Baju dan Hama Kacau",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.825983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-serangga.md",
+      "title": "Petualangan Kantong Baju dan Serangga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.825983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-siaran-radio.md",
+      "title": "Misteri Kantong Baju dan Siaran Radio yang Mengguncang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.827015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sinar-laser.md",
+      "title": "Misteri Kantong Baju dan Sinar Laser di Tengah Kafe",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.827577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-singkongubi.md",
+      "title": "Kebenaran Kantong Baju dan Revolusi Ubi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.828131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sinyal-asap.md",
+      "title": "Kantong Baju dan Misteri Sinyal Asap di Kompleks Perumahan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.828685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sirkus.md",
+      "title": "Misteri Kantong Baju dan Sirkus yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.829216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sistem-operasi-DOS.md",
+      "title": "Kantong Baju dan DOS Sebagai Pusat Konspirasi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.829732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sketsa-wajah.md",
+      "title": "Misteri Kantong Ajaib dan Sketsa Wajah Buram",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.829732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-skripsi-mahasiswa.md",
+      "title": "Kantong Baju dan Skripsi yang Semakin Berat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.829732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-soto-jenis-baru.md",
+      "title": "Perdebatan Panas di Warung Soto",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.831019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sound-effects.md",
+      "title": "Kantong Misterius dan Orkestra Sound Effects",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.831019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-spidol-warna.md",
+      "title": "Misteri Kantong Baju dan Konspirasi Spidol Warna",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.832508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kantong Baju Guru Pendamping",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.833061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kantong Baju dan Jejak Kucing Tak Terlihat",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.833661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-suara-bising.md",
+      "title": "Misteri Kantong Baju dan Orkestra Suara Bising",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.834177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-suara-jangkrik.md",
+      "title": "Rahasia Kantong Baju dan Simfoni Jangkrik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.834699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sumber-energi.md",
+      "title": "Revolusi Energi di Dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.835226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sumpit.md",
+      "title": "Ketika Kantong Baju dan Sumpit Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.835226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-sungai.md",
+      "title": "Misteri Kantong Baju dan Sungai yang Salah Paham",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.836315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-sunyi-senyap.md",
+      "title": "Sunyi Senyap dan Kantong Baju Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.836315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-supermarket.md",
+      "title": "Misteri Kantong Baju di Aisle Makanan Beku",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.836315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-supernova-bintang.md",
+      "title": "Sebuah Kantong Baju dan Kejadian Kosmik",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.837812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-surat-dalam-botol.md",
+      "title": "Misteri Kantong Baju dan Surat Botol di Festival Kesenian",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.838566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-surplus-panen.md",
+      "title": "Misteri Kantong Baju dan Segunung Jagung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.839096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-suvenir-wisata.md",
+      "title": "Misteri Kantong Baju yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.839096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-taman-bunga-liar.md",
+      "title": "Keajaiban Berkebun di Dalam Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.840318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tambak-ikan.md",
+      "title": "Kantong Rahasia di Tambak Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.840318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tanaman-karnivora.md",
+      "title": "Misteri Kantong Baju dan Tanaman Karnivora yang Kelaparan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.840318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tanaman-langka.md",
+      "title": "Misteri Kantong Baju dan Tanaman Langka",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.841888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kantong Baju dan Tomat Raksasa GMO yang Mengubah Hidup Seorang Tukang Jahit",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.842516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tanda-baca-tambahan.md",
+      "title": "Kantong Baju dan Misteri Tanda Baca yang Memecah Belah",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.842516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tanda-tangan.md",
+      "title": "Misteri Kantong Baju dan Perburuan Tanda Tangan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.843556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tarian-hujan.md",
+      "title": "Kantong Baju yang Mengubah Nasib dan Tarian Hujan yang Tak Sengaja",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.844099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tas-belanja.md",
+      "title": "Misteri Kantong Baju yang Memakan Tas Belanja",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.844635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tata-bahasa.md",
+      "title": "Kantong Baju Yang Mengubah Dunia Tata Bahasa",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.844635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-teka-teki.md",
+      "title": "Kantong Baju dan Misteri Kancing yang Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.844635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-telegram.md",
+      "title": "Kantong Baju yang Menyelamatkan Telegram Terakhir",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.845892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-telepati.md",
+      "title": "Misteri Kantong Baju dan Telepati yang Membingungkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.845892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-telur-mata-sapi.md",
+      "title": "Misteri Kantong Baju dan Telur yang Selalu Hilang",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.847120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tenaga-nuklir.md",
+      "title": "Kantong Baju dan Reaktor Nuklir Mini",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.847688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-teropong.md",
+      "title": "Misteri Kantong Baju dan Teropong di Taman Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.848360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tersandung.md",
+      "title": "Kantong Baju dan Tragedi Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.848890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tidur.md",
+      "title": "Teori Kantong Baju dan Revolusi Tidur",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.849443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-toko-buku-loak.md",
+      "title": "Misteri Kantong Baju yang Menelan Masa Depan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.849972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tokoh-figuran.md",
+      "title": "Konspirasi Kantong Baju dan Sang Figuran Tak Terkalahkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.849972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Persetujuan Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.851122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-traktiran.md",
+      "title": "Kantong Baju dan Traktiran dalam Insiden Restoran yang Tak Terduga",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.851625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-traktor.md",
+      "title": "Traktor Yang Hanya Mau Membajak Kantong Baju",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.851625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-trenggiling.md",
+      "title": "Misteri Kantong Baju dan Trenggiling yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.851625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-tulisan-sandi.md",
+      "title": "Misteri Kantong Baju dan Sandi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.853323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Misteri Kantong Baju Berkembang Biak",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.853323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-udara-pegunungan.md",
+      "title": "Misteri Kantong Baju dan Dendam Angin Pegunungan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.854343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-ukiran-tangan.md",
+      "title": "Misteri Kantong Baju dan Seni Ukir yang Menghebohkan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.855360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-vampir.md",
+      "title": "Kantong Baju yang Mencurigakan",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.855836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-vitamin-C.md",
+      "title": "Misteri Kantong Baju dan Vitamin C yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.856403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-waktu.md",
+      "title": "Kantong Baju Waktu dan Keajaiban Sempitnya Logika",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.856970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-warung-pojok.md",
+      "title": "Warung Pojok dan Kantong Baju Misterius",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.857540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kantong Baju dan Rahasia Transformasi Malam Purnama",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.858114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-wisata-alam.md",
+      "title": "Misteri Kantong Baju dan Wisata Alam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.858114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-wisata-kota.md",
+      "title": "Misteri Kantong Baju Dalam Wisata Kota",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.858114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kantong-baju-zebra.md",
+      "title": "Misteri Kantong Baju dan Zebra yang Memakan Stroberi",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.859671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kantong-baju-zombie.md",
+      "title": "Misteri Kantong Ajaib dan Zombie yang Bingung",
+      "path": "chatgpt/benda/Kantong Baju/kantong-baju-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:48.860267+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1734,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1734,
+  "lastUpdated": "2025-05-09T03:21:55.331994+00:00"
+}

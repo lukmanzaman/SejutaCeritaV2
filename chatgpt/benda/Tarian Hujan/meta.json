@@ -1,0 +1,3512 @@
+{
+  "name": "Tarian Hujan",
+  "path": "chatgpt/benda/Tarian Hujan",
+  "files": [
+    {
+      "name": "tarian-hujan-Ayam.md",
+      "title": "Ritual Ajaib Ayam dan Koreografi Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.658960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Balon-Udara.md",
+      "title": "Festival Hujan dan Takdir Balon Udara",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.658960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Ban-Bekas.md",
+      "title": "Misteri Tarian Hujan dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.660164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Bantal-Guling.md",
+      "title": "Bantal Guling dan Tarian Hujan di Tengah Kompetisi Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.660164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Batu-Bata.md",
+      "title": "Hujan, Batu Bata, dan Tarian yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.660164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Bawang-Putih.md",
+      "title": "Ritual Hujan dan Bawang Putih yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.661238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Bebek.md",
+      "title": "Bebek Misterius dan Koreografi Langit Kelabu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.661238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Beras.md",
+      "title": "Tarian Hujan dan Konspirasi Gudang Beras",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.662275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Botol-Kaca.md",
+      "title": "Tari Hujan dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.662275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Buku-Catatan.md",
+      "title": "Misteri Tarian Hujan dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.663307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Bunga-Mawar.md",
+      "title": "Maharaja Tarian Hujan dan Misteri Mawar Merah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.663307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Cendol.md",
+      "title": "Hujan, Tarian, dan Konspirasi Es Cendol",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.663307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Cermin.md",
+      "title": "Ritual Hujan dan Kekacauan Reflektif",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.664331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Cokelat-Batangan.md",
+      "title": "Tarian Hujan dan Konspirasi Cokelat Batangan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.664331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Daftar-belanja.md",
+      "title": "Hujan, Daftar Belanja, dan Sebuah Kesepakatan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.665356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Dasi-Kupu-kupu.md",
+      "title": "Tarian Hujan dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.665356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Donat.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Donat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.666397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Drama-Radio.md",
+      "title": "Lomba Tarian Hujan dan Drama Radio yang Mencurigakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.667509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Ember-air.md",
+      "title": "Operasi Ember Hujan: Revolusi yang Tertunda",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.667509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Gamelan.md",
+      "title": "Hujan yang Menari di Irama Gamelan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.668651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Gelas.md",
+      "title": "Sebuah Ritual Hujan yang Berakhir dengan Kehancuran Kafe",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.668651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Gudang.md",
+      "title": "Gudang Hujan dan Tarian yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.669662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Halaman-rumah.md",
+      "title": "Ritual Hujan dan Misteri Halaman yang Kehilangan Rumputnya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.670676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Ikan-tuna.md",
+      "title": "Festival Tuna dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.670676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Jalan-Setapak.md",
+      "title": "Konspirasi Tarian Hujan di Jalan Setapak",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.670676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Jam-Dinding.md",
+      "title": "Hujan, Jam Dinding, dan Tarian yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.671701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Jendela.md",
+      "title": "Hujan, Jendela, dan Pertunjukan Tanpa Penonton",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.671701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Jeruk.md",
+      "title": "Jeruk, Tarian Hujan, dan Konspirasi Mikroklimat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.672726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Kacang.md",
+      "title": "Festival Hujan dan Kacang: Sebuah Keajaiban Desa Lopok",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.673254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kalkulator.md",
+      "title": "Hujan, Kalkulator, dan Sebuah Proyek Ambisius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.673254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Kambing.md",
+      "title": "Kambing, Tarian Hujan, dan Keajaiban yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.673254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kasur.md",
+      "title": "Konferensi Rahasia Tentang Tarian Hujan dan Kasur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.674257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kebun-binatang.md",
+      "title": "Tarik Tambang Tarian Hujan di Kebun Binatang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.674257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Keju.md",
+      "title": "Tarian Hujan dan Konspirasi Keju di Desa Lemak Lumer",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.675533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kendi-Tanah-Liat.md",
+      "title": "Ritual Hujan dan Perkara Kendi Warisan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.676027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Kentang-Goreng.md",
+      "title": "Ramalan Cuaca dan Kentang Goreng yang Terlalu Renyah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.676027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kerajinan-tangan.md",
+      "title": "Tari Hujan, Kerajinan Tangan, dan Klub Rahasia Payung",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.676934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Keranjang.md",
+      "title": "Misteri Tarian Hujan dan Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.677419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kereta-Api.md",
+      "title": "Tarian Hujan dan Stasiun yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.677419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kertas.md",
+      "title": "Tarian Hujan dan Konspirasi Kertas A4",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.677419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Kipas-Angin.md",
+      "title": "Revolusi Hujan di Lapangan Parkir",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.678421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Kopi-Bubuk.md",
+      "title": "Tarian Hujan dan Kopi Bubuk: Sebuah Fenomena Tak Terduga di Desa Cangkang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.678421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Korek-Api.md",
+      "title": "Ritual Tarian Hujan Dan Korek Api yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.679580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kue-lebaran.md",
+      "title": "Tarian Hujan Dan Misteri Kue Lebaran",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.679580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Kunci-Gembok.md",
+      "title": "Kunci Gembok Penari Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.679580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Lampu-Minyak.md",
+      "title": "Ritual Lampu Minyak dan Tarian yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.681032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Lem-Uhu.md",
+      "title": "Koreografi Hujan dan Lem Ajaib",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.681032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Lilin.md",
+      "title": "Tarian Hujan dan Lilin di Tengah Kompetisi Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.681032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Lonceng.md",
+      "title": "Lonceng Terakhir di Desa Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.682356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Madu-Murni.md",
+      "title": "Ritual Absurd di Balik Botol Madu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.682356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Mainan-Anak-anak.md",
+      "title": "Hujan, Mainan, dan Mitos yang Terjebak di Taman Kanak-Kanak",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.683465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Mangga.md",
+      "title": "Mangga, Tarian Hujan, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.683465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Meja.md",
+      "title": "Meja Konferensi dan Tari Hujan yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.684656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Menu-sarapan.md",
+      "title": "Pancake Hujan dan Ritual yang Luar Biasa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.685149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Mie-Instan.md",
+      "title": "Misteri Hujan dan Mie Instan di Kampung Sering Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.685681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Nanas-Kaleng.md",
+      "title": "Keganjilan di Festival Panen Desa Terkutuk",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.686195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Nyamuk.md",
+      "title": "Serangan Nyamuk dan Tari Hujan yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.686734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Obeng.md",
+      "title": "Hujan, Tarian, dan Obeng yang Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.687223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Oreo.md",
+      "title": "Ritual Tarian Hujan dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.687223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Pakan-Ternak.md",
+      "title": "Ritual Hujan dan Misteri Gabah Bercahaya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.688226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Paku.md",
+      "title": "Hujan, Paku, dan Drama di Balik Panggung Desa Kembang Tebu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.688226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Panci.md",
+      "title": "Tarian Hujan dan Takdir Sebuah Panci",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.689293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Patung.md",
+      "title": "Kompetisi Tarian Hujan dan Kejayaan Patung Tertawa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.689899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Pelelangan.md",
+      "title": "Lelang Hujan di Balik Tarian Misterius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.690509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Permen-Karet.md",
+      "title": "Festival Hujan dan Permen Karet",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.691054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Piring.md",
+      "title": "Piring-Piring yang Tersinggung di Tengah Festival Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.691546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Pisang.md",
+      "title": "Taruna Pisang dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.692075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa Menari, Hujan Pun Terkesima",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.692075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Roti-Bakar.md",
+      "title": "Ritual Roti Bakar di Desa Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.692075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Roti-Tawar.md",
+      "title": "Musim Hujan dan Kode Rahasia di Atas Roti Tawar",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.693574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sabun.md",
+      "title": "Tarian Hujan dan Sabun Sabtu Pagi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.694072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Sandal-Jepit.md",
+      "title": "Tarian Hujan dan Sandal Jepit: Sebuah Petualangan yang Terlalu Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.694609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Sapi.md",
+      "title": "Misteri Sapi dan Tarian Hujan di Desa Mendung",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.695128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Sapu-Lidi.md",
+      "title": "Kompetisi Hujan dan Sapu Lidi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.695613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Selai-Kacang.md",
+      "title": "Ritual Aneh di Balik Sukses Toko Roti Pak Arman",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.696200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Selang-Air.md",
+      "title": "Tarian Hujan di Tengah Kacau Selang Air",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.696200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Semangka.md",
+      "title": "Tarian Hujan dan Misteri Semangka yang Hilang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.696200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sendok-garpu.md",
+      "title": "Festival Hujan dan Kudeta Sendok Garpu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.697300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Sepatu.md",
+      "title": "Perusahaan Sepatu dan Ramalan Cuaca Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.697300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Setrika.md",
+      "title": "Tarian Hujan dan Setrika yang Mengubah Dunia Laundry",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.698651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sikat-Gigi.md",
+      "title": "Ritual Hujan dan Rahasia Pasta Gigi Mint",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.698651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Sisir.md",
+      "title": "Upaya Revolusioner Klub Penyisir Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.699747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sofa.md",
+      "title": "Sofa dan Tarian Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.699747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sosis.md",
+      "title": "Festival Sosis dan Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.699747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Sprei.md",
+      "title": "Sprei yang Mengubah Tradisi Tarian Hujan Selamanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.700749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Susu-Kaleng.md",
+      "title": "Festival Susu Kaleng dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.701495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Tanaman-hias.md",
+      "title": "Misteri Tarian Hujan dan Tanaman Hias yang Ajaib",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.701495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Tas-Sekolah.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Tas Sekolah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.701495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Teh-Hijau.md",
+      "title": "Tarian Hujan dan Teh Hijau di Tengah Seminar Motivasi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.702948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Telur-Asin.md",
+      "title": "Tarian Hujan dan Misteri Telur Asin",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.703516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Tempe-Bacem.md",
+      "title": "Tarian Hujan dan Tempe Bacem dalam Intrik Desa Tropis",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.704072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Terompet.md",
+      "title": "Konser Hujan di Tengah Kekeringan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.704591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Topi-Jerami.md",
+      "title": "Perseteruan Tarian Hujan dan Topi Jerami di Desa Paling Cerah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.704591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Uang-receh.md",
+      "title": "Hujan, Koin, dan Konspirasi yang Tak Sengaja",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.704591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Udang-Goreng.md",
+      "title": "Festival Udang dan Tari Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.705594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-Wortel.md",
+      "title": "Tari Hujan dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.705594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-Yoghurt.md",
+      "title": "Tarian Hujan dan Yoghurt: Sebuah Reuni yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.706954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-action-figure.md",
+      "title": "Festival Hujan dan Misteri Figur Aksi yang Hilang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.706954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-akrobat.md",
+      "title": "Festival Hujan dan Akrobat yang Tak Terencana",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.707726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-akuarium.md",
+      "title": "Strategi Menari di Tengah Genangan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.707726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-album-foto.md",
+      "title": "Album Foto yang Mengubah Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.707726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-alien-miskroskopis.md",
+      "title": "Hari Hujan dan Alien Mikro",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.708729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-alternatif-dari-internet.md",
+      "title": "Festival Hujan dan Penemuan Internet Analog",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.709494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-alun-alun.md",
+      "title": "Hujan, Alun-Alun, dan Sebuah Konspirasi Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.709494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-alur-cerita.md",
+      "title": "Konspirasi Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.709494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-anggota-DPR.md",
+      "title": "Hujan, DPR, dan Tarian yang Mengguncang Kantor",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.710958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-angin-ribut.md",
+      "title": "Sekolah Tari yang Mengubah Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.710958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-angin.md",
+      "title": "Ritual Rahasia Klub Payung dan Peluit",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.711961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-anjing-laut.md",
+      "title": "Tarian Hujan Anjing Laut dan Misteri Rintik-Rintik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.711961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-arsip-digital.md",
+      "title": "Tarian Hujan Terakhir di Balai Arsip Digital",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.711961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Tarian Hujan yang Melelahkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.713355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-asam-cuka.md",
+      "title": "Instruksi Tarian Hujan dan Keajaiban Asam Cuka",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.713355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-asuransi-yang-tidak-umum.md",
+      "title": "Tarian Hujan dan Polis Asuransi Anti-Kering",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.713355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-audisi-superhero.md",
+      "title": "Superhero yang Terjebak Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.714358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-awan-mendung.md",
+      "title": "Tarian Awan dan Konspirasi Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.714358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ayam-goreng.md",
+      "title": "Ayam Goreng dan Tarian Hujan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.715625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-badai-salju.md",
+      "title": "Kompetisi Tarian Antar Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.715625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bajak-laut.md",
+      "title": "Bajak Laut, Tarian Hujan, dan Misteri Celana Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.715625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-baju-baru.md",
+      "title": "Pesona Hujan dan Konspirasi Pakaian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.716872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-baju-bekas.md",
+      "title": "Hujan, Baju Bekas, dan Sebuah Keajaiban yang Tidak Disengaja",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.716872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-baju-hazmat.md",
+      "title": "Hujan, Hazmat, dan Harapan di Tengah Padang Tandus",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.717880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bakso.md",
+      "title": "Festival Bakso dan Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.718377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-balsem-gosok.md",
+      "title": "Ritual Rahasia Klub Tarian Hujan Desa Sembunyi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.718377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-banjir.md",
+      "title": "Perjalanan Hujan dan Teror di Desa Plumpang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.718377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ritual Cuaca dan Penemuan Kegunaan yang Mengejutkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.719742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-barang-retro.md",
+      "title": "Ritual Hujan dan Mesin Ketik Zaman Kakek",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.719742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-barang-teraneh-yang-dijual-online.md",
+      "title": "Tarian Hujan, Belut Karet, dan Petualangan Tidak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.721162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bayangan.md",
+      "title": "Bayangan yang Menari di Tengah Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.721715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bedak-talkum.md",
+      "title": "Hujan, Bedak, dan Sebuah Revolusi Kecil",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.722277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bekal-makanan.md",
+      "title": "Kompetisi Tarian Hujan dan Bekal Terbaik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.722770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bekal-piknik.md",
+      "title": "Piknik yang Terjebak dalam Hujan Tarian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.723327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-belalang.md",
+      "title": "Festival Hujan dan Misteri Belalang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.723870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-belanja-bulanan.md",
+      "title": "Ritual Belanja Bulanan yang Basah Kuyup",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.723870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Tarian Hujan dan Massa Super",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.723870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-berenang.md",
+      "title": "Konspirasi Hujan Beracun di Desa Tersembunyi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.725213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-berita-dunia.md",
+      "title": "Konferensi Tarian Hujan Internasional dan Insiden Payung Global",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.725213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-berjalan-mundur.md",
+      "title": "Kompetisi Tarian Hujan di Balik Pabrik Kacang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.726215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-berkedip.md",
+      "title": "Ketika Tarian Hujan Beradu Dengan Kedipan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.726666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-berkemah.md",
+      "title": "Muslihat Tarian Hujan dan Masalah Logistik Tenda",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.726666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-berkeringat.md",
+      "title": "Kompetisi Tarian Hujan yang Membasahi Harga Diri",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.726666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-berlari.md",
+      "title": "Konspirasi Tarian Hujan di Taman Kota",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.727669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bernyanyi.md",
+      "title": "Festival Hujan dan Nyanyian Misterius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.727669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bersih-bersih-mingguan.md",
+      "title": "Ritual Sapu dan Gerakan Gerimis",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.728896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bersin.md",
+      "title": "Bersin yang Menghapus Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.728896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-beruang.md",
+      "title": "Beruang yang Menuntut Hak Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.728896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bicara-cepat.md",
+      "title": "Pesta Hujan di Atas Tenda Pasar",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.730250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bintang-jatuh.md",
+      "title": "Malam di Desa Penari Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.730250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bintang-laut.md",
+      "title": "Tarian Hujan yang Membingungkan dan Pertemuan dengan Bintang Laut",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.730250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-biografi.md",
+      "title": "Penari Hujan yang Mengubah Riwayat Hidup",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.731252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-bioluminescence.md",
+      "title": "Festival Hujan dan Cahaya: Sebuah Bencana yang Berkilau",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.731252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-biskuit.md",
+      "title": "Rahasia Tarian Hujan dan Biskuit Paling Renyah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.732478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bisnis-kripto-abal-abal.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Dompet Digital",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.732478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bola-plastik.md",
+      "title": "Ketika Tarian Hujan dan Bola Plastik Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.732478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bonus-pembelian.md",
+      "title": "Strategi Tarian Hujan untuk Bonus Pembelian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.733480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-buah-ara.md",
+      "title": "Rahasia Tarian Hujan dan Buah Ara yang Mengubah Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.734252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-buah-labu.md",
+      "title": "Festival Hujan dan Labu yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.734798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-buah-segar.md",
+      "title": "Festival Buah Segar dan Hujan yang Menolak Datang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.735343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-budaya-amerika-americana.md",
+      "title": "Rahasia Tarian Hujan di Wilayah Barat dengan Kue Apel di Tengahnya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.735856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-budaya-jepang.md",
+      "title": "Festival Hujan Terbalik di Desa Matsukasa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.736379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-budaya-mesir-kuno.md",
+      "title": "Konspirasi Lembaga Tari Hujan Mesir Kuno",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.736379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Tari Hujan yang Nyaris Membawa Bencana di Mesopotamia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.737484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-budaya-viking.md",
+      "title": "Ritual Hujan yang Salah Alamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.737484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menarikan Hujan untuk Pemula",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.737484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Ritual Hujan yang Keliru",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.739149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-burung-bangau.md",
+      "title": "Konspirasi Bangau dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.739696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-burung-merak.md",
+      "title": "Kompetisi Merak dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.740191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-burung-merpati-pos.md",
+      "title": "Konspirasi Hujan dan Burung Merpati yang Memutuskan Pensiun",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.740676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-burung-pemakan-bangkai.md",
+      "title": "Festival Hujan dan Burung Pemakan Bangkai yang Penuh Drama",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.741231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-burung-unta.md",
+      "title": "Burung Unta, Tarian, dan Sebuah Konferensi yang Basah Kuyup",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.741744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-cabai.md",
+      "title": "Ritual Cabai Hujan yang Keliru",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.741744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-catatan-kecil.md",
+      "title": "Misteri Tarian Hujan dan Catatan Kecil",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.741744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-cegukan.md",
+      "title": "Hujan, Cegukan, dan Pelatih Tarian yang Ternyata Meteorolog",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.743197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Tarian Hujan yang Mencurigakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.743723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-cerita-pendek.md",
+      "title": "Festival Hujan yang Memukau Lalu Mengecewakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.744268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-cerobong-asap.md",
+      "title": "Festival Tarian Hujan dan Misteri Cerobong Asap",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.744268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Ritual Hujan yang Salah Alamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.744268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-danau.md",
+      "title": "Danau yang Dicurigai Mengandung Ambisi Politik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.745675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-daur-ulang.md",
+      "title": "Festival Hujan Plastik dan Rahasia Keren di Baliknya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.745675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-desain-font.md",
+      "title": "Tari Hujan dan Misteri Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.745675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-desain-logo.md",
+      "title": "Perusahaan Jasa Tarian Hujan dan Konsultan Desain Logo",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.747107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-dinding-tembok.md",
+      "title": "Kompetisi Tarian Hujan dan Misteri Tembok Tak Tertembus",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.747107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-donasisumbangan.md",
+      "title": "Tarian Hujan dan Donasi Amal yang Salah Kaprah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.748110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-dosen-filsafat.md",
+      "title": "Filosofi Tarian Hujan dan Misteri Genangan Ajaib",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.748110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-drama-berseri.md",
+      "title": "Hujan, Cinta, dan Rahasia Koreografi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.749120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-drama-sekolah.md",
+      "title": "Kompetisi Tarian Hujan Paling Dramatis di Sekolah Paling Tidak Logis",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.749120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-drum-alat-musik.md",
+      "title": "Festival Hujan dan Misteri Dukun Yang Salah Paham",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.750123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-ekonomi-global.md",
+      "title": "Tarian Hujan dan Krisis Ekonomi Semesta",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.750123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ensiklopedia.md",
+      "title": "Penari Hujan dan Misteri Ensiklopedia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.750123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-es-krim.md",
+      "title": "Tarian Hujan dan Es Krim: Sebuah Kesalahan yang Membeku",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.751517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-es-teh.md",
+      "title": "Tarian Hujan dan Revolusi Es Teh",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.751517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-etalase-toko.md",
+      "title": "Hujan, Tarian, dan Etalase yang Mencurigakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.751517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-fairytaledongeng.md",
+      "title": "Sang Penari Hujan dan Kerajaan yang Terlalu Kering",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.752899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-fans-club.md",
+      "title": "Klub Tarian Hujan dan Misteri Langit Mendung",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.752899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-fenomena-pasang-surut.md",
+      "title": "Tarian Hujan dan Misteri Pasang Surut yang Menggelikan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.752899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-film-berbiaya-murah.md",
+      "title": "Sutradara yang Terjebak dalam Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.753902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-film-kartun.md",
+      "title": "Rahasia Tarian Hujan di Studio Kartun",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.753902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-firaun-mesir.md",
+      "title": "Firaun Menari di Tengah Musim Kering",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.755174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-fosil.md",
+      "title": "Klub Fosil dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.755174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-funitur-jenis-baru.md",
+      "title": "Meja Antihujan dan Ritual yang Salah Alamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.755174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-galaksi-bintang.md",
+      "title": "Galaksi Bintang di Tengah Hujan yang Tidak Mau Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.756514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-game-komputer.md",
+      "title": "Tarian Hujan di Tengah Server Down",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.756514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gang-kecil.md",
+      "title": "Tarian Hujan di Lorong Sempit",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.757618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-garam-himalaya.md",
+      "title": "Rahasia Tarian Hujan dan Invasi Garam Himalaya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.757618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gas-mulia.md",
+      "title": "Festival Gas Mulia dan Tari Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.757618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gaun-malam.md",
+      "title": "Gaun Malam dan Hujan yang Tidak Mau Berhenti",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.759050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gaya-hidup-alternatif.md",
+      "title": "Klub Tarian Hujan dan Masalah Kelembapan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.759050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-gaya-potongan-rambut.md",
+      "title": "Kompetisi Tarian Hujan dan Potongan Rambut Terburuk",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.759050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gedung-bertingkat.md",
+      "title": "Konspirasi Tarian Hujan di Gedung Bertingkat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.759050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-gelembung-sabun.md",
+      "title": "Festival Hujan Sabun yang Berakhir Kacau",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.760432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-geografi.md",
+      "title": "Geografi, Tarian Hujan, dan Koper yang Terlalu Penuh",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.760432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gerakan-lambat.md",
+      "title": "Kompetisi Tarian Hujan Terlambat di Lapangan Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.761662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-gerhana-bulan.md",
+      "title": "Gerhana Bulan di Tengah Kompetisi Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.761662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gerimis.md",
+      "title": "Klub Tari Hujan dan Dilema Gerimis yang Lebih Cerdas dari Einstein",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.762665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gitar.md",
+      "title": "Gitar dan Hujan yang Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.762665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Ritual Hujan Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.762665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gosip-selebriti.md",
+      "title": "Tarian Hujan dan Rahasia di Balik Skandal Selebriti",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.764081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-gunung-berapi.md",
+      "title": "Pengalaman Menari Hujan di Lereng Gunung Lava",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.764081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-halilintar.md",
+      "title": "Klub Tari dan Kegilaan Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.764081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-halte-bus.md",
+      "title": "Seorang Penari Hujan di Halte Bus",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.765344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-hantu.md",
+      "title": "Hantu dan Tarian Hujan Termahal Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.765344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-harapan.md",
+      "title": "Hujan Itu Perlu Negosiasi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.765344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-harmonika.md",
+      "title": "Para Penari Hujan dan Harmoni Kaum Harmonika",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.766678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-harta-karun.md",
+      "title": "Harta Karun di Balik Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.766678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-helm.md",
+      "title": "Helm Penyelamat Hujan yang Tersesat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.766678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-hewan-purba.md",
+      "title": "Mengapa Triceratops Menari dalam Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.768034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-hujan-es.md",
+      "title": "Koreografi Cuaca dan Hujan Es yang Melabrak Logika",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.768034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-hukum-fisika.md",
+      "title": "Hujan, Fisika, dan Tarian yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.768034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akademi Tarian Hujan dan Kebingungan Linguistik Nasional",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.769487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-hutan-lebat.md",
+      "title": "Festival Hujan dan Sekumpulan Penari yang Bingung",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.769487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-hutan-yang-lebat.md",
+      "title": "Festival Hujan yang Tersesat di Hutan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.769487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-ikan-asin.md",
+      "title": "Hujan, Tarian, dan Sebungkus Ikan Asin",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.770490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ikan-hias.md",
+      "title": "Festival Hujan dan Pemberontakan Ikan Koi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.770490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ikan-hiu.md",
+      "title": "Hiu Hujan dan Tari yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.771787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-ikan-mas.md",
+      "title": "Misteri Gerakan Hujan dan Ikan Mas yang Malang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.771787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-isi-dompet.md",
+      "title": "Dompet Hujan dan Tarian yang Mengundang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.771787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-isi-kulkas.md",
+      "title": "Ritual Dapur dan Hujan Tak Berkesudahan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.773209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-isyarat-tangan.md",
+      "title": "Ritual Hujan yang Mengubah Dunia Kecil",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.773209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-iuran-warga.md",
+      "title": "Hujan yang Dibayar di Muka",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.773209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-jalan-buntu.md",
+      "title": "Tarian Hujan dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.774546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-jasa-pencucian.md",
+      "title": "Hujan, Tarian, dan Bisnis Pencucian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.774546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki yang Tiba-Tiba Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.774546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-joged-dangdut.md",
+      "title": "Ketika Hujan dan Dangdut Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.775986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-junk-food.md",
+      "title": "Ritual Rahasia di Tempat Parkir Restoran Cepat Saji",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.775986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kabut-tebal.md",
+      "title": "Kabut Tebal dan Ritus Hujan Desa Plinplan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.775986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kacamata-baca.md",
+      "title": "Tarian Hujan dan Rahasia Kacamata Baca Dr. Suryo",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.777014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kacamata.md",
+      "title": "Hujan di Tengah Hari Panas dan Misteri Kacamata",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.777014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kaligrafi.md",
+      "title": "Konspirasi Tarian Hujan dan Kaligrafi yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.778373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kamus.md",
+      "title": "Kamus Hujan dan Tarian yang Mengacaukan Segalanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.778373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kantin-sekolah.md",
+      "title": "Sebuah Rencana Tarian Hujan yang Hampir Mengubah Sejarah Kantin Sekolah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.779388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kantong-baju.md",
+      "title": "Tari Hujan dan Kantong Baju Sang Penyelamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.779388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kapal-karam.md",
+      "title": "Tari Hujan dan Kapal Karam",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.779388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kapal-pesiar.md",
+      "title": "Petaka Akibat Kursus Tarian Hujan di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.780871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kapal-selam.md",
+      "title": "Persekongkolan Basah Kapal Selam dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.780871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-karakter-NPC.md",
+      "title": "Tarian Hujan di Tengah Kekacauan Digital",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.781908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kaset-pita.md",
+      "title": "Konser Kaset Pita dan Tari Hujan yang Mengubah Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.781908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-keadaan-distopia.md",
+      "title": "Tarian Hujan Penyelamat Kehidupan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.781908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-keadaan-utopia.md",
+      "title": "Tarian Hujan di Negeri Dengan Langit Selalu Cerah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.782908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kebahagiaan.md",
+      "title": "Ketika Tarian Hujan Mengubah Ekonomi Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.782908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kebijakan-pajak-baru.md",
+      "title": "Pajak Hujan dan Tarian Nasional",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.784188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kebingungan.md",
+      "title": "Balada Hujan dan Profesor Tarian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.784188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kebosanan.md",
+      "title": "Festival Tarian Hujan dan Lembaga Kebosanan Nasional",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.784188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kebun-sayur.md",
+      "title": "Ketika Hujan Menjadi Koreografer Kebun Sayur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.785611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kecambah.md",
+      "title": "Tarian Hujan dan Persekongkolan Kecambah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.785611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kedinginan.md",
+      "title": "Ketika Tarian Hujan Menjadi Konflik Dingin",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.785611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kegalauan.md",
+      "title": "Tarian Hujan di Tengah Krisis Cinta dan Kebutuhan Ekstrem untuk Wi-Fi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.787033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kegiatan-merambah-pantai.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Pantai",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.787033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kehabisan-persediaan.md",
+      "title": "Tarian Hujan Dan Kehormatan Beras Yang Hilang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.787033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kehausan.md",
+      "title": "Tarian Hujan dan Misteri Botol Kosong",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.788399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kehidupan-santai.md",
+      "title": "Filosofi Santai dan Tarian Hujan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.788399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kekenyangan.md",
+      "title": "Sekolah Tarian Hujan dan Festival Perut Buncit",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.788399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kelaparan.md",
+      "title": "Tarian Hujan dan Insiden Kelaparan di Desa Kuyup",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.789757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kelelawar.md",
+      "title": "Tari Kelelawar dan Misteri Hujan yang Tidak Pernah Salah Waktu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.789757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kelomanghermit-crab.md",
+      "title": "Rahasia Kelomang dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.789757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Hujan yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.791209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kepanasan.md",
+      "title": "Festival Hujan yang Nyaris Memanggang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.791209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kepiting.md",
+      "title": "Ritual Kepiting di Desa Pesisir",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.791209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang Menangis dan Tarian Hujan Dimulai",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.792542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-keripik.md",
+      "title": "Tarian Hujan dan Keripik yang Membawa Hoki",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.792542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kerupuk.md",
+      "title": "Kerupuk, Tarian Hujan, dan Konspirasi di Balik Festival Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.792542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kesepian.md",
+      "title": "Tarian Hujan dan Dilema Kesepian Ramdhan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.793975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kisah-petualangan.md",
+      "title": "Misteri Hujan dan Tarian yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.793975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kliping-berita.md",
+      "title": "Tarian Hujan dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.793975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-koboi.md",
+      "title": "Koboi yang Menemukan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.795310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-koleksi-perangko.md",
+      "title": "Klub Perangko dan Koreografer Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.795310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kombinasi-warna.md",
+      "title": "Festival Warna dan Hujan yang Hampir Membunuh Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.795310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-komputer-kuantum.md",
+      "title": "Penari Hujan dan Kekacauan Kuantum",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.796734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kopi-instan.md",
+      "title": "Kopi Instan dan Tarian Hujan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.796734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kosmetik.md",
+      "title": "Hujan, Lipstik, dan Kecelakaan Kosmik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.796734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kota-bawah-tanah.md",
+      "title": "Ujian Menari di Tengah Banjir Rahasia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.798208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kriteria-barang-mewah.md",
+      "title": "Barang Mewah dan Hujan yang Tarian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.798208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Tarian Hujan yang Mengubah Ekonomi Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.798208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kuliner-ekstrim.md",
+      "title": "Festival Hujan dan Kejutan Kuliner di Desa Sirap Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.799620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kunang-kunang.md",
+      "title": "Festival Pelajaran Hujan dan Opera Serangga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.799620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kura-kura.md",
+      "title": "Kura-Kura yang Menari di Tengah Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.799620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-kursi-yg-nyaman.md",
+      "title": "Ritual Hujan dan Kursi Empuk di Tengah Konferensi Akademik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.800971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-lagu-pengantar-tidur.md",
+      "title": "Hujan yang Menari di Irama Tidur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.800971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-lampu-hemat-energi.md",
+      "title": "Festival Hujan dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.800971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-lapangan-kosong.md",
+      "title": "Ritual Tarian Hujan dan Misteri Lapangan Kosong",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.801974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-lauk-pauk.md",
+      "title": "Festival Hujan dan Misteri Hilangnya Sambal Ikan Asin",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.801974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-laut-dalam.md",
+      "title": "Ritual Basah dan Misteri Dasar Laut",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.803279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lelucon.md",
+      "title": "Tarik Topi Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.803279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lemari-besi.md",
+      "title": "Tarian Hujan dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.803279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-libur-panjang.md",
+      "title": "Strategi Terakhir di Balik Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.804533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Tarian Hujan yang Tak Sengaja",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.804533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-lukisan-abstrak.md",
+      "title": "Festival Hujan dan Misteri Coretan Berantakan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.805580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lukisan-gua.md",
+      "title": "Tari Hujan dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.805580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lumba-lumba.md",
+      "title": "Lumba-Lumba, Tarian Hujan, dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.805580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-lupa.md",
+      "title": "Hujan, Tarian, dan Masalah Lupa Kolektif di Desa Genangan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.807025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-makan.md",
+      "title": "Restoran Tarian Hujan: Ketika Hujan Jadi Bumbu Rahasia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.807025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-makanan-fermentasi.md",
+      "title": "Festival Hujan dan Asam Fermentasi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.807025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-mandi.md",
+      "title": "Hujan yang Mengerti Kode Etik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.808392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-manusia-masa-depan.md",
+      "title": "Tarian Hujan untuk Masa Depan Kering",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.808392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-manusia-purba.md",
+      "title": "Ketika Hujan Menjadi Perkara Serius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.809801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-marketing.md",
+      "title": "Strategi Marketing dan Tarian Hujan yang Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.809801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-martabak.md",
+      "title": "Martabak, Tarian Hujan, dan Konspirasi Kecil di Warung Pinggir Kota",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.809801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mata-uang-kuno.md",
+      "title": "Tarian Hujan dan Misteri Koin Kuno",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.811277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-matahari-terbenam.md",
+      "title": "Sunset dan Tarian yang Membawa Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.811277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-matahari-terbit.md",
+      "title": "Ritual Pagi yang Melibatkan Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.811277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-matematika.md",
+      "title": "Hujan, Matematika, dan Sepatu Berlampu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.812757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-memasak.md",
+      "title": "Ketika Tarian Hujan Bertemu Resep Gado-Gado",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.812757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-membaca-terbalik.md",
+      "title": "Klub Rahasia Pembaca Mundur dan Hujan yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.812757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-membaca.md",
+      "title": "Perpustakaan yang Kehujanan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.813760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-mengantuk.md",
+      "title": "Ritual Hujan yang Menyebabkan Kantuk Massal di Balai Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.813760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-mengetik.md",
+      "title": "Sekolah Tarian Hujan dan Kecepatan Mengetik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.815057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-menguap-ngantuk.md",
+      "title": "Klub Tarian Hujan dan Misteri Menguap Nasional",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.815057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mental-baja.md",
+      "title": "Tarian Hujan dan Mental Baja di Balik Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.815057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mikroskop.md",
+      "title": "Konspirasi Mikroskop dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.816437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mimpi-buruk.md",
+      "title": "Hujan, Mimpi Buruk, dan Tarian Serius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.816437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mimpi.md",
+      "title": "Pengundang Hujan dan Mimpi Peramal Palsu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.817438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-miniatur-hewan-plastik.md",
+      "title": "Hujan, Plastik, dan Sebuah Revolusi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.817438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-minuman-non-alkohol.md",
+      "title": "Tarian Hujan dan Rahasia Lemon Verbena",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.817438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-minuman-soda.md",
+      "title": "Ritual Gasifikasi yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.818834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-minyak-angin.md",
+      "title": "Pelatihan Tarian Hujan Minyak Angin dan Rahasia Keajaiban Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.818834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-monitor-CRT-hitam-putih.md",
+      "title": "Tarian Hujan dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.818834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-msg-monosodium-glutamat.md",
+      "title": "Ritual Rahasia Klub Pecinta Rasa Umami",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.820283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-mumi-mesir.md",
+      "title": "Mumi Mesir dan Tarian Hujan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.821501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-musik-instrumental.md",
+      "title": "Konser Hujan yang Hampir Membawa Kekeringan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.822934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-musim-gugur.md",
+      "title": "Tarian Hujan yang Menggagalkan Musim Gugur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.823942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-nada-musik.md",
+      "title": "Konduktor Hujan yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.825157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-nafsu-makan.md",
+      "title": "Ritual Konyol di Halaman Belakang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.826164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-nasi.md",
+      "title": "Festival Hujan dan Misteri Nasi yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.826598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-naskah-kuno.md",
+      "title": "Naskah Kuno, Tarian Hujan, dan Konspirasi Klub Pecinta Jamur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.826598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-nelayan.md",
+      "title": "Hujan yang Tak Pernah Salah Alamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.827611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-nostalgia.md",
+      "title": "Klub Tarian Hujan dan Rahasia Sepatu Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.827611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-novel-klasik.md",
+      "title": "Klub Pembaca dan Tarian Hujan Misterius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.827611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-obat-batuk-sirup.md",
+      "title": "Festival Sirup Hujan yang Hampir Membinasakan Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.828633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-obat-nyamuk.md",
+      "title": "Hujan, Obat Nyamuk, dan Misteri Festival Tahunan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.828633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-olahraga-tinju.md",
+      "title": "Tinju dan Hujan yang Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.829660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-otak-yang-cerdas.md",
+      "title": "Ritual Hujan dan Kejeniusan yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.829660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Hujan dan Ayam Berlari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.830922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-papan-reklame.md",
+      "title": "Tarian Hujan dan Nasib Papan Reklame",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.831497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-paracetamol.md",
+      "title": "Ramuan Sakit Kepala dan Penari Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.832035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Fenomena Tarian Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.832035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pedang-plastik.md",
+      "title": "Ritual Tarian Hujan dan Pedang Plastik di Lapangan Parkir Minimarket",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.832972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pejalan-kaki.md",
+      "title": "Hujan, Pejalan Kaki, dan Kompetisi Nasional Tarian yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.833541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pelangi-sore.md",
+      "title": "Tarian Hujan dan Misteri Pelangi Jam Empat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.833541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pembaca-berita.md",
+      "title": "Pembaca Berita dan Misteri Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.834691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-penemuan-bersejarah.md",
+      "title": "Misteri Tarian Hujan dan Sendok Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.834691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pengetahuan-trivia.md",
+      "title": "Hujan Trivia dan Tariannya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.834691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-penggemukan-ternak.md",
+      "title": "Konspirasi Tarian Hujan dan Sapi Super Semok",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.836314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-penghuni-apartemen.md",
+      "title": "Kompetisi Tarian Hujan di Apartemen Edelweiss",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.836895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-penghuni-gua.md",
+      "title": "Ritual Hujan dan Gua yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.837393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-penjual-kaki-lima.md",
+      "title": "Ketika Hujan Menari dan Martabak Bernyanyi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.837947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-penyakit-karangan.md",
+      "title": "Ketika Tarian Hujan Menyebabkan Epidemi Tertawa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.837947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-penyu.md",
+      "title": "Penyu dan Tarian Hujan: Kolaborasi Antara Keajaiban dan Ketidaksengajaan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.837947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-perang-makanan.md",
+      "title": "Festival Hujan dan Insiden Salad Terbang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.839397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.839397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-perbaikan-jalan.md",
+      "title": "Ketika Hujan dan Aspal Bertemu di Tengah Komedi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.840428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-perbaikan-rumah.md",
+      "title": "Menari di Tengah Hujan untuk Memperbaiki Atap",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.840428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Tarian Hujan dan Jalan Menuju Kekacauan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.841666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-perikanan.md",
+      "title": "Tari Hujan dan Misteri Nelayan yang Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.841666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-perisa-makanan-buatan.md",
+      "title": "Tarian Hujan dan Misteri Perisa Buatan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.842669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-perjalaman-antariksa.md",
+      "title": "Tarian Hujan di Stasiun Luar Angkasa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.842669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-perjalanan-darat.md",
+      "title": "Perjalanan Darat Menuju Tarian Hujan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.843877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-perjalanan-laut.md",
+      "title": "Kapten, Hujan, dan Sebuah Tarian yang Salah Kaprah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.843877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-perjalanan-udara.md",
+      "title": "Maskapai Dansa Tropis dan Raja Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.844954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-permainan-kartu.md",
+      "title": "Hujan, Kartu, dan Sebuah Kesalahpahaman",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.844954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-permainan-sulap.md",
+      "title": "Klub Sulap dan Lembaga Penelitian Meteorologi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.846036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-permainan-ular-tangga.md",
+      "title": "Kompetisi Hujan dan Tangga yang Menentang Logika",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.846554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-permen-coklat.md",
+      "title": "Tarian Hujan dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.846554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-permen-rasa-baru.md",
+      "title": "Permen Rasa Hujan dan Misteri Tarian",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.847556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-persaingan-antar-kementrian.md",
+      "title": "Tarian Hujan dan Intrik di Balik Meja Pemerintahan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.847974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-persilangan-hewan-antar-spesies.md",
+      "title": "Festival Hujan dan Misteri Ayam-Kuda",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.847974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tarian Hujan dan Revolusi Botani",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.848958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pesawat-antik.md",
+      "title": "Pesawat Antik dan Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.848958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pesta-tidak-jelas.md",
+      "title": "Tarian Hujan Terlarang di Pesta Paling Membingungkan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.848958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-peta-dunia.md",
+      "title": "Hujan yang Tersesat di Peta Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.850411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-petir-menyambar.md",
+      "title": "Festival Hujan dan Keajaiban Sambaran Petir",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.851004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-piano.md",
+      "title": "Ketika Tarian Hujan Bertemu Piano",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.851508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pikiran.md",
+      "title": "Klub Pemikir Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.852067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pintu-gerbang.md",
+      "title": "Misteri Gerbang Hujan yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.852067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-piring-terbang.md",
+      "title": "Tarian Hujan dan Piring Terbang di Tengah Festival Buaya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.852973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pisau.md",
+      "title": "Tarian Hujan dan Pisau dalam Ritual Penyembuhan Kolektif",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.852973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pistol-air.md",
+      "title": "Kompetisi Pistol Air dan Mitos Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.852973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pizza.md",
+      "title": "Tarian Hujan dan Pizza: Sebuah Petualangan Kuliner di Pinggir Hutan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.854415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-plester-luka.md",
+      "title": "Komunitas Tarian Hujan dan Kecelakaan Besar Plester Luka",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.854415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-pohon-tertinggi.md",
+      "title": "Tarian Hujan dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.855371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-politik-nasional.md",
+      "title": "Tarian Hujan dan Lobi Politik",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.856365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pomade.md",
+      "title": "Ritual Licin di Desa Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.856937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-poster-pengumuman.md",
+      "title": "Poster Pengumuman Dan Hujan yang Tidak Mau Berhenti",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.856937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-printer-makanan-3D.md",
+      "title": "Perayaan Hujan dan Revolusi Kuliner Modern",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.856937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-procrastination.md",
+      "title": "Tarian Hujan dan Procrastinasi di Tengah Krisis Air",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.858431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-protein-shake.md",
+      "title": "Ritual Protein Shake di Tengah Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.858431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-pupuk-kandang.md",
+      "title": "Upaya Tarian Hujan untuk Pupuk Super",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.859453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-putri-duyung.md",
+      "title": "Putri Duyung yang Takut Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.859453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-rakit.md",
+      "title": "Rakit Pemanggil Hujan dan Sepatu yang Licin",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.860442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rambu-lalu-lintas-baru.md",
+      "title": "Kacau Seperti Rintik di Perempatan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.861015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rambut-palsu.md",
+      "title": "Konspirasi Tarian Hujan dan Rambut Palsu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.861609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-ramuan-minuman.md",
+      "title": "Ritual Rahasia Klub Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.862163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ransum-makanan.md",
+      "title": "Ransum Hujan di Desa Mendung Abadi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.862163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rasa-malas.md",
+      "title": "Hujan di Balik Kemalasan yang Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.862163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rasa-penasaran.md",
+      "title": "Festival Hujan dan Misteri di Balik Sepatu Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.863457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-rasi-bintang.md",
+      "title": "Kompetisi Menari Hujan untuk Menyelamatkan Konstelasi Orion",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.864301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rawa-yang-seram.md",
+      "title": "Rawa yang Malu dan Tarian Hujan yang Memaksa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.864868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rejeki-nomplok.md",
+      "title": "Tarian Hujan dan Koin Keberuntungan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.865360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Tarian Hujan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.865860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-rempah-rempah.md",
+      "title": "Tarian Hujan dan Misteri Rempah-Rempah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.866402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rental-kendaraan-aneh.md",
+      "title": "Ketika Tarian Hujan Bertemu Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.866402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-resep-nenek.md",
+      "title": "Tarian Hujan dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.867461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-restoran.md",
+      "title": "Restoran dengan Menu Berdasarkan Gerak Awan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.867461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Hujan di Balik Ribuan Inbox",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.867461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-robot.md",
+      "title": "Robot yang Menari di Tengah Kegalauan Meteorologi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.868736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-rumah-kosong.md",
+      "title": "Rahasia Hujan di Rumah Nomor 17",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.868736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-rusa.md",
+      "title": "Koreografi Hujan dan Konspirasi Rusa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.869900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sambal-pedas.md",
+      "title": "Hujan, Sambal, dan Konferensi Tahunan Para Pecinta Pedas",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.869900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Hujan Membingungkan Samurai",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.870831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sarung-tangan.md",
+      "title": "Kompetisi Tarian Hujan dan Misteri Sarung Tangan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.871380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-science-fiction.md",
+      "title": "Hujan, Tarian, dan Peradaban yang Terkutuk oleh Meteorologi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.871380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sejarah.md",
+      "title": "Tarian Hujan dan Misteri Buku Sejarah yang Tertukar",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.871380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Hujan yang Tidak Mau Turun",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.872807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-selfie.md",
+      "title": "Festival Hujan dan Lensa Penghancur Ekspektasi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.873331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-semak-belukar.md",
+      "title": "Ritual Rahasia Klub Semak Sabtu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.873886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-semboyan-perusahaan.md",
+      "title": "Hujan, Semboyan, dan CEO yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.874430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-senapan-mainan.md",
+      "title": "Guru Tarian Hujan dan Senapan Mainan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.874997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-seniman-jalanan.md",
+      "title": "Festival Hujan dan Seniman yang Salah Paham",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.875504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sepatu-berhak-tinggi.md",
+      "title": "Ketika Sepatu Hak Tinggi Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.875504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Mitos Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.875504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Hujan yang Menari di Balik Misteri",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.877106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-serangan-hama.md",
+      "title": "Festival Hujan dan Invasi Belalang yang Terlalu Antusias",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.877106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-serangga.md",
+      "title": "Festival Hujan dan Persekutuan Serangga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.878159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-siaran-radio.md",
+      "title": "Ritual Radio FM dan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.878159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sinar-laser.md",
+      "title": "Lomba Tari Hujan Terbesar di Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.879073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-singkongubi.md",
+      "title": "Tarian Hujan yang Salah Alamat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.879567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sinyal-asap.md",
+      "title": "Musim Hujan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.879567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sirkus.md",
+      "title": "Tarian Hujan dan Sirkus yang Hampir Membuat Kota Bangkrut",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.880569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sistem-operasi-DOS.md",
+      "title": "Hujan yang Digerakkan oleh Perintah DOS",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.880569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sketsa-wajah.md",
+      "title": "Sketsa Hujan yang Menari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.880569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-skripsi-mahasiswa.md",
+      "title": "Tarian Hujan dan Skripsi Sang Mahasiswa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.881984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Tarian Hujan yang Mengubah Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.882536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sound-effects.md",
+      "title": "Festival Hujan dan Kegaduhan yang Mengguncang Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.883039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-spidol-warna.md",
+      "title": "Tarian Hujan dan Konspirasi Spidol Warna",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.883552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-studi-tur-murid-murid-SD.md",
+      "title": "Lomba Tarian Hujan dan Misteri Pawang yang Tertukar",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.883552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Tarian Hujan dan Jejak Tapir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.883552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-suara-bising.md",
+      "title": "Hari Ketika Tarian Hujan Mengubah Segalanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.885048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-suara-jangkrik.md",
+      "title": "Klub Tarian Hujan dan Jangkrik Terpadu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.886095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sumber-energi.md",
+      "title": "Ketika Tarian Hujan Menjadi Sumber Energi Masa Depan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.887100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-sumpit.md",
+      "title": "Tarian Hujan dan Sumpit yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.887100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sungai.md",
+      "title": "Tarian Hujan dan Sungai yang Menganggur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.887857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-sunyi-senyap.md",
+      "title": "Tari Hujan dan Misteri Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.888356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-supermarket.md",
+      "title": "Koreografi Hujan di Antara Rak Promo Supermarket",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.888859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-supernova-bintang.md",
+      "title": "Langit Menari dan Bintang Pecah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.889406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-surat-dalam-botol.md",
+      "title": "Konspirasi Tarian Hujan di Pantai Botol Pasir",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.889406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-surplus-panen.md",
+      "title": "Panen Berlimpah dan Tarian Hujan di Desa Kering Sepanjang Tahun",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.889406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-suvenir-wisata.md",
+      "title": "Tarian Hujan dan Magisnya Gantungan Kunci",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.890813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-taman-bunga-liar.md",
+      "title": "Hujan yang Menari di Atas Kebun Rahasia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.890813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tambak-ikan.md",
+      "title": "Rahasia Tarian Hujan dan Ikan Pemalu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.891922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-tanaman-karnivora.md",
+      "title": "Tarian Hujan dan Tanaman Karnivora di Festival Paling Konyol",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.892446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tanaman-langka.md",
+      "title": "Klub Tarian Hujan dan Tanaman Misterius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.892990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Tarian Hujan dan Kacang GMO Bertemu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.892990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tanda-baca-tambahan.md",
+      "title": "Tarian Hujan dan Konspirasi Tanda Baca di Desa Komalama",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.893974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tanda-tangan.md",
+      "title": "Ritual Hujan dan Kontrak yang Tak Terduga",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.893974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tas-belanja.md",
+      "title": "Misteri Hujan dan Tas Belanja yang Tak Tertandingi",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.894956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-tata-bahasa.md",
+      "title": "Perdebatan Tata Bahasa di Tengah Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.894956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-teka-teki.md",
+      "title": "Misteri Agung di Festival Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.894956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-telegram.md",
+      "title": "Ritual Telegram dan Hujan yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.896458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-telepati.md",
+      "title": "Hujan di Pikiran dan Tarian yang Tak Terlihat",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.897021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-telur-mata-sapi.md",
+      "title": "Ritual Hujan di Ladang Telur",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.897532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tenaga-nuklir.md",
+      "title": "Rahasia Tarian Hujan dan Pembangkit Nuklir Desa Pucuk Langit",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.898043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-teropong.md",
+      "title": "Penyelidik Tarian Hujan dan Teropong Peninggalan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.898561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tersandung.md",
+      "title": "Festival Hujan dan Kejadian Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.898561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-tidur.md",
+      "title": "Hujan, Tidur, dan Konspirasi Para Penari",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.899563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-toko-buku-loak.md",
+      "title": "Tarian Hujan di Tengah Buku Berdebu",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.899563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-tokoh-figuran.md",
+      "title": "Festival Hujan dan Misteri Figuran yang Kebingungan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.899563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tarian Hujan dan Tombol Setuju: Sebuah Kekacauan Digital",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.900905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-traktiran.md",
+      "title": "Festival Hujan dan Kesepakatan Aneh",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.900905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-traktor.md",
+      "title": "Traktor, Tarian Hujan, dan Petani yang Terlalu Serius",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.901906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-trenggiling.md",
+      "title": "Trenggiling dan Hujan yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.902546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-tulisan-sandi.md",
+      "title": "Misteri Hujan dan Sandi di Kampung Bulir Air",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.902546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-turis-dari-planet-lain.md",
+      "title": "Wisata Tarian Hujan dan Misteri Turis Alien",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.903548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-udara-pegunungan.md",
+      "title": "Festival Hujan dan Udara Pegunungan yang (Tidak) Terencana",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.903548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-ukiran-tangan.md",
+      "title": "Kompetisi Tarian Hujan dan Ukiran Tangan di Desa Basah-Selamanya",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.903548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-vampir.md",
+      "title": "Klub Tarian Hujan di Tengah Malam",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.904801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-vitamin-C.md",
+      "title": "Dukun, Vitamin C, dan Hujan yang Tidak Mau Turun",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.904801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-waktu.md",
+      "title": "Tarian Hujan dan Paradoks Waktu di Balai Desa",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.904801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-warung-pojok.md",
+      "title": "Ritual Hujan dan Kopi Bumbu Rahasia",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.906245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sekolah Tari yang Mencetak Penyihir Cuaca",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.906814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-wisata-alam.md",
+      "title": "Konferensi Tarian Hujan di Gunung Sempurna",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.907349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tarian-hujan-wisata-kota.md",
+      "title": "Menari di Tengah Wisata Kota yang Penuh Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.907904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-zebra.md",
+      "title": "Zebra yang Mengajarkan Tarian Hujan",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.908721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tarian-hujan-zombie.md",
+      "title": "Tarian Hujan dan Pemberontakan Zombie dalam Festival Tumpeng Basah",
+      "path": "chatgpt/benda/Tarian Hujan/tarian-hujan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.909310+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1742,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1742,
+  "lastUpdated": "2025-05-09T03:24:22.350428+00:00"
+}

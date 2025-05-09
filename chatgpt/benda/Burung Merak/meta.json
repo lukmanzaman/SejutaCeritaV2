@@ -1,0 +1,3512 @@
+{
+  "name": "Burung Merak",
+  "path": "chatgpt/benda/Burung Merak",
+  "files": [
+    {
+      "name": "burung-merak-Ayam.md",
+      "title": "Festival Agung Ayam dan Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.677179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Balon-Udara.md",
+      "title": "Parade Terbang yang Hampir Menjadi Bencana",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.677179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Ban-Bekas.md",
+      "title": "Burung Merak, Ban Bekas, dan Sirkus Administrasi Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.678283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Bantal-Guling.md",
+      "title": "Kompetisi Merak dan Bantal Guling yang Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.679302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Batu-Bata.md",
+      "title": "Burung Merak dan Misteri Batu Bata yang Melayang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.679302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Bawang-Putih.md",
+      "title": "Misteri Burung Merak dan Bawang Putih yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.679302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Bebek.md",
+      "title": "Persekongkolan Halus di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.680604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Beras.md",
+      "title": "Parade Merak dan Misteri Beras yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.680604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Botol-Kaca.md",
+      "title": "Strategi Memasarkan Burung Merak dengan Botol Kaca",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.681607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Buku-Catatan.md",
+      "title": "Misteri Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.681977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Bunga-Mawar.md",
+      "title": "Kejadian Aneh di Kompetisi Merak dan Mawar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.681977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Cendol.md",
+      "title": "Burung Merak dan Cendol: Sebuah Petualangan Festival Rasa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.681977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Cermin.md",
+      "title": "Merak di Depan Cermin dan Konspirasi Salon Kecantikan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.682980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Cokelat-Batangan.md",
+      "title": "Ketika Burung Merak Mengajarkan Seni Diplomasi Cokelat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.682980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Daftar-belanja.md",
+      "title": "Burung Merak dan Daftar Belanja: Sebuah Petualangan di Supermarket Tropis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.684463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Balik Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.684463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Donat.md",
+      "title": "Donat di Taman Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.685303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Drama-Radio.md",
+      "title": "Merak yang Bersedih dan Drama Radio yang Membingungkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.686131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Ember-air.md",
+      "title": "Kompetisi Burung Merak di Desa Ember",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.686131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Gamelan.md",
+      "title": "Konspirasi Merak dan Orkestra Gamelan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.686131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Gelas.md",
+      "title": "Festival Gelas dan Burung Merak yang Membingungkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.687133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Gudang.md",
+      "title": "Misteri Gudang dan Burung Merak yang Sangat Ambigu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.687133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Halaman-rumah.md",
+      "title": "Taktik Licik Burung Merak di Halaman Rumah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.688331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Ikan-tuna.md",
+      "title": "Strategi Rahasia Burung Merak dan Ikan Tuna di Festival Makanan Laut",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.688331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.688331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Jam-Dinding.md",
+      "title": "Jam Dinding Burung Merak dan Misteri Lomba Paling Tak Berguna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.689591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Jendela.md",
+      "title": "Burung Merak dan Jendela yang Tidak Pernah Dibersihkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.689591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Jeruk.md",
+      "title": "Misteri Jeruk dan Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.689591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kacang.md",
+      "title": "Klub Merak dan Misteri Kacang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.690592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kalkulator.md",
+      "title": "Burung Merak dan Kalkulator di Festival Kejujuran Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.690592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kambing.md",
+      "title": "Operasi Riset Rahasia Burung Merak dan Kambing",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.691750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kasur.md",
+      "title": "Petualangan Merak dan Kasur di Pusat Pelatihan Yoga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.691750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kebun-binatang.md",
+      "title": "Misteri Burung Merak dan Kebun Binatang Terbalik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.692755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Keju.md",
+      "title": "Akademi Keju dan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.693760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Burung Merak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.693760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kentang-Goreng.md",
+      "title": "Merak di Restoran Cepat Saji",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.693760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kerajinan-tangan.md",
+      "title": "Klub Merak dan Seni Kerajinan yang Nyaris Membuat Dunia Kiamat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.694760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Keranjang.md",
+      "title": "Merak di Ujung Keranjang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.694760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kereta-Api.md",
+      "title": "Burung Merak dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.696050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kertas.md",
+      "title": "Misteri Kertas Bermotif Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.696646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kipas-Angin.md",
+      "title": "Kompetisi Kecantikan Burung Merak dan Konspirasi Kipas Angin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.696646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kopi-Bubuk.md",
+      "title": "Merak Kopi dan Rahasia Aroma Terlarang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.696646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Korek-Api.md",
+      "title": "Merak, Korek Api, dan Festival yang Hampir Membakar Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.697763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Kue-lebaran.md",
+      "title": "Merak yang Membalas Budi Lewat Kue Nastar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.698413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Kunci-Gembok.md",
+      "title": "Misteri Burung Merak dengan Kunci Gembok",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.698413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Lampu-Minyak.md",
+      "title": "Burung Merak dan Lampu Minyak: Kisah Kompetisi Penerangan Terbaik di Desa Kalang-Kalang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.699314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Lem-Uhu.md",
+      "title": "Misteri Burung Merak dan Lem yang Mengubah Nasib",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.700009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Lilin.md",
+      "title": "Konspirasi Lilin dan Burung Merak di Lantai Dansa Hotel Magnolia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.700560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Lonceng.md",
+      "title": "Merak Lonceng dan Misteri di Balik Klub Bellagio",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.700560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Madu-Murni.md",
+      "title": "Perburuan Madu Murni dan Seekor Burung Merak yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.700560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Mainan-Anak-anak.md",
+      "title": "Misteri Burung Merak di Toko Mainan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.702044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Mangga.md",
+      "title": "Misteri Burung Merak dan Mangga Terlarang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.702044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Meja.md",
+      "title": "Perjamuan yang Terlalu Elegan untuk Ukuran Meja",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.703046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Parade Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.703046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Mie-Instan.md",
+      "title": "Burung Merak, Mie Instan, dan Konspirasi di Balik Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.703780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Burung Merak yang Berjalan Mundur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.703780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Nyamuk.md",
+      "title": "Konferensi Perdamaian di Antara Bulu dan Sayap",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.704913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Obeng.md",
+      "title": "Burung Merak di Taman dan Obeng yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.704913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Oreo.md",
+      "title": "Misteri Burung Merak dan Oreo yang Menghebohkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.704913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Pakan-Ternak.md",
+      "title": "Burung Merak dan Konspirasi Pakan Ternak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.706048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Paku.md",
+      "title": "Misteri Merak yang Memaku",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.706048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Panci.md",
+      "title": "Perburuan Burung Merak di Pasar Panci",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.707264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Patung.md",
+      "title": "Misteri Merak dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.707853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Pelelangan.md",
+      "title": "Strategi Menjual Seekor Merak yang Tidak Mau Berjalan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.707853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Permen-Karet.md",
+      "title": "Misteri Burung Merak dan Permen Karet di Balik Festival Keganjilan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.708895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Piring.md",
+      "title": "Piring-Piring Merak dan Revolusi Kuliner Tak Sengaja",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.708895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Pisang.md",
+      "title": "Misteri Pisang dan Burung Merak di Taman Botani",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.708895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Pohon-kelapa.md",
+      "title": "Misteri Burung Merak di Desa Kelapa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.710240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Roti-Bakar.md",
+      "title": "Klub Sarapan Pagi dan Perselisihan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.710240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Roti-Tawar.md",
+      "title": "Misteri Burung Merak dan Roti Tawar yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.711268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sabun.md",
+      "title": "Sabun, Burung Merak, dan Klub Kebersihan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.711268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sandal-Jepit.md",
+      "title": "Misteri Burung Merak di Pertemuan Sandal Jepit Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.712271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sapi.md",
+      "title": "Kompetisi Mode di Padang Rumput",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.712931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Sapu-Lidi.md",
+      "title": "Misteri Merak dan Sapu Lidi di Desa Lidiwangi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.712931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Selai-Kacang.md",
+      "title": "Misteri Burung Merak dan Sekoci Selai Kacang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.713933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Selang-Air.md",
+      "title": "Misteri Hujan Lokal di Pekarangan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.713933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Semangka.md",
+      "title": "Misteri Burung Merak dan Semangka yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.714723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Sendok-garpu.md",
+      "title": "Komedi Kompetisi Kuliner Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.715232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sepatu.md",
+      "title": "Intrik Sepatu dan Merak di Konferensi Mode",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.715232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Setrika.md",
+      "title": "Merak dan Setrika di Tengah Konferensi Manajer Laundry",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.715232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sikat-Gigi.md",
+      "title": "Burung Merak dan Rahasia Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.716575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sisir.md",
+      "title": "Misteri Kompetisi Sisir Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.716575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sofa.md",
+      "title": "Misteri Sofa dan Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.716575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Sosis.md",
+      "title": "Kompetisi Sosis dan Burung Merak di Desa Kacau",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.717577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Sprei.md",
+      "title": "Misteri Burung Merak dan Sprei yang Menghilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.718253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Susu-Kaleng.md",
+      "title": "Misteri Burung Merak dan Susu Kaleng yang Mengguncang Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.718253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Tanaman-hias.md",
+      "title": "Kompetisi Merak dan Tanaman Hias di Balik Layar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.719255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Tas-Sekolah.md",
+      "title": "Burung Merak dan Tas Sekolah yang Membingungkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.719255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Teh-Hijau.md",
+      "title": "Misteri Daun Teh Hijau dan Burung Merak Pemalu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.719255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Merak di Lapangan Parkir",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.720562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Tempe-Bacem.md",
+      "title": "Burung Merak dan Misteri Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.720562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Terompet.md",
+      "title": "Konspirasi Merak dan Terompet di Balik Kompetisi Musik Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.720562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Topi-Jerami.md",
+      "title": "Misteri Burung Merak dan Kompetisi Topi Jerami",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.722119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-Uang-receh.md",
+      "title": "Burung Merak, Uang Receh, dan Kejadian di Bank yang Menyebalkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.722119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Udang-Goreng.md",
+      "title": "Klub Eksklusif Burung Merak dan Udang Goreng",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.723122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Wortel.md",
+      "title": "Misteri Besar di Ladang Wortel dan Parade Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.723122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-Yoghurt.md",
+      "title": "Sebuah Konferensi Burung Merak dan Misteri Yoghurt",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.723122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-action-figure.md",
+      "title": "Operasi Burung Merak dan Koleksi Rahasia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.724126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-akrobat.md",
+      "title": "Burung Merak di Sirkus dan Misteri Akrobat Luar Biasa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.724126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-akuarium.md",
+      "title": "Burung Merak yang Ingin Menjadi Ahli Akuarium",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.725318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-album-foto.md",
+      "title": "Misteri Album Foto dan Burung Merak yang Lari dari Tanggung Jawab",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.725318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-alien-miskroskopis.md",
+      "title": "Misteri Burung Merak dan Invasi Mikro Alien",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.726337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-alternatif-dari-internet.md",
+      "title": "Revolusi Digital Ala Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.726337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-alun-alun.md",
+      "title": "Burung Merak yang Menuntut Hak Warga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.726337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-alur-cerita.md",
+      "title": "Misteri Burung Merak yang Tidak Pernah Berjalan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.727362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-anggota-DPR.md",
+      "title": "Merak yang Tersesat di Sidang Paripurna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.727362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-angin-ribut.md",
+      "title": "Misteri Angin Ribut dan Burung Merak yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.728422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-angin.md",
+      "title": "Merak yang Berbisik kepada Angin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.728422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-anjing-laut.md",
+      "title": "Klub Eksklusif Burung Merak dan Agen Rahasia Anjing Laut",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.729447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-arsip-digital.md",
+      "title": "Misteri File yang Hilang dan Seekor Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.729447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-arsip-rahasia.md",
+      "title": "Merak di Ruang Arsip yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.730538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-asam-cuka.md",
+      "title": "Misteri Burung Merak dan Asam Cuka",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.730538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-asuransi-yang-tidak-umum.md",
+      "title": "Merak, Polis, dan Masalah Tertutup Bulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.730538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-audisi-superhero.md",
+      "title": "Audisi Superhero dan Seekor Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.731582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-awan-mendung.md",
+      "title": "Burung Merak Konservatif dan Awan Mendung yang Terlalu Sensitif",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.731582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ayam-goreng.md",
+      "title": "Konspirasi Merak di Balik Ayam Goreng Terenak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.732607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-badai-salju.md",
+      "title": "Misteri Burung Merak di Tengah Badai Salju",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.732607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-bajak-laut.md",
+      "title": "Bajak Laut dan Burung Merak yang Sangat Tidak Berguna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.733631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-baju-baru.md",
+      "title": "Burung Merak yang Membenci Mode",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.733631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-baju-bekas.md",
+      "title": "Misteri Mode Merak di Pasar Loak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.733631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-baju-hazmat.md",
+      "title": "Operasi Merak Berbulu Hazmat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.734730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bakso.md",
+      "title": "Burung Merak dan Bakso yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.734730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-balsem-gosok.md",
+      "title": "Burung Merak dan Balsem Gosok dalam Kompetisi Paling Aneh di Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.735755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-banjir.md",
+      "title": "Banjir di Desa Perak dan Masalah Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.735755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Burung Merak dan Pemanggang Roti Tanpa Elemen Pemanas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.736780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-barang-retro.md",
+      "title": "Burung Merak dan Misteri Radio Antik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.736780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-barang-teraneh-yang-dijual-online.md",
+      "title": "Burung Merak dan Penemuan Teraneh di Toko Online",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.737804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-bayangan.md",
+      "title": "Misteri Burung Merak dan Bayangannya yang Memalukan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.737804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bedak-talkum.md",
+      "title": "Merak yang Ingin Jadi Model Bedak Talkum",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.738898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-bekal-makanan.md",
+      "title": "Bekal Makanan dan Misteri Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.739414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bekal-piknik.md",
+      "title": "Piknik, Burung Merak, dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.739414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-belalang.md",
+      "title": "Kompetisi Tari Antara Merak dan Belalang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.740658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-belanja-bulanan.md",
+      "title": "Salah Paham di Pasar Swalayan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.740658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Merak Kosmik dan Lubang Hitam Terbesar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.740658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-berenang.md",
+      "title": "Klub Renang Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.741808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-berita-dunia.md",
+      "title": "Burung Merak di Balik Layar Kebenaran",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.741808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-berjalan-mundur.md",
+      "title": "Klub Berjalan Mundur dan Burung Merak yang Tidak Pernah Mundur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.743012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-berkedip.md",
+      "title": "Misteri Besar di Balik Berkedipnya Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.743012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-berkemah.md",
+      "title": "Merak yang Melarikan Diri dan Tenda yang Bermasalah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.744014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-berkeringat.md",
+      "title": "Kompetisi Merak Berkeringat di Balik Bukit",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.744341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-berlari.md",
+      "title": "Merak, Lari, dan Kompetisi yang Menggelikan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.744341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Antar Burung di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.744341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bersih-bersih-mingguan.md",
+      "title": "Misteri Bulu Berkilauan di Hari Minggu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.745343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bersin.md",
+      "title": "Merak yang Memicu Revolusi Bersin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.745343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-beruang.md",
+      "title": "Konspirasi Pejantan Merak dan Beruang Vegetarian",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.746729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-bicara-cepat.md",
+      "title": "Burung Merak dan Seminar Bicara Cepat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.747209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bintang-jatuh.md",
+      "title": "Burung Merak dan Proyek Konstelasi Swasta",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.747687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bintang-laut.md",
+      "title": "Burung Merak yang Ambisius dan Bintang Laut yang Pesimis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.748164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-biografi.md",
+      "title": "Biografi Seekor Burung Merak yang Hampir Menjadi Penulis Bestseller",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.748648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bioluminescence.md",
+      "title": "Misteri Cahaya Malam di Taman Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.749146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-biskuit.md",
+      "title": "Misteri Sore Bersama Burung Merak dan Biskuit",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.749622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bisnis-kripto-abal-abal.md",
+      "title": "Merak yang Kaya Mendadak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.749622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bola-plastik.md",
+      "title": "Misteri Burung Merak dan Bola Plastik dalam Turnamen Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.750623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bonus-pembelian.md",
+      "title": "Misteri Bonus Pembelian dan Burung Merak yang Tidak Punya Rasa Malu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.750623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-buah-ara.md",
+      "title": "Konspirasi Merak dan Buah Ara",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.750623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-buah-labu.md",
+      "title": "Konspirasi Burung Merak dan Labu Supermarket",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.752166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-buah-segar.md",
+      "title": "Festival Buah dan Burung Merak yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.752166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-budaya-amerika-americana.md",
+      "title": "Burung Merak yang Tersangkut di Festival Pai Apel Idaho",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.753086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-budaya-jepang.md",
+      "title": "Samurai dan Burung Merak yang Berdansa di Tengah Festival",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.754212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-budaya-mesir-kuno.md",
+      "title": "Misteri Merak dan Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.754212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Merak dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.755216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-budaya-viking.md",
+      "title": "Ketika Burung Merak Bertemu Helm Viking",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.755216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Merawat Burung Merak dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.756328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-bulan-purnama.md",
+      "title": "Misteri Merak dan Bulan Purnama",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.756838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-burung-bangau.md",
+      "title": "Kompetisi Mode Burung Paling Mewah di Taman Kecil",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.757324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-burung-merpati-pos.md",
+      "title": "Balada Pos Merpati dan Merak yang Cemburu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.757324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Kebanggaan Unggas dan Misteri Aroma Busuk",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.758326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-burung-unta.md",
+      "title": "Kompetisi Mode Tingkat Tinggi: Burung Merak vs. Burung Unta",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.758326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-cabai.md",
+      "title": "Kompetisi Terpedas di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.759345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-catatan-kecil.md",
+      "title": "Misteri Burung Merak dan Catatan Kecil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.759345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-cegukan.md",
+      "title": "Kegilaan Kompetisi Merak dan Masalah Cegukan Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.759345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-cerita-The-Lord-of-the-Rings.md",
+      "title": "Burung Merak dan Cincin yang Tidak Pernah Dipakai",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.760835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-cerita-pendek.md",
+      "title": "Klub Cerita Pendek dan Burung Merak yang Perlu Terapi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.760835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-cerobong-asap.md",
+      "title": "Misteri Asap dan Merak yang Tak Pernah Pudar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.761893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Merak dan Kompetisi Kuliner Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.762248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-danau.md",
+      "title": "Peristiwa Tak Terduga di Danau Merak-Perak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.762248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-daur-ulang.md",
+      "title": "Misteri Burung Merak di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.763174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-desain-font.md",
+      "title": "Ketika Burung Merak Menjadi Desainer Font",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.763680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-desain-logo.md",
+      "title": "Merak, Logo, dan Rahasia di Balik Ekor yang Fenomenal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.763680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-dinding-tembok.md",
+      "title": "Misteri Burung Merak di Tembok Perbatasan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.763680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-donasisumbangan.md",
+      "title": "Lelang Elegan Burung Merak dan Keajaiban Donasi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.764839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-dosen-filsafat.md",
+      "title": "Seminar Burung Merak dan Sensasi Absurd di Fakultas Filsafat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.765639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-drama-berseri.md",
+      "title": "Misteri Burung Merak di Desa Bulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.766131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-drama-sekolah.md",
+      "title": "Drama Sekolah dan Burung Merak yang Jadi Sutradara",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.766612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-drum-alat-musik.md",
+      "title": "Festival Merak dan Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.767107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-ekonomi-global.md",
+      "title": "Burung Merak dan Inflasi yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.767107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-ensiklopedia.md",
+      "title": "Misteri Burung Merak dan Ensiklopedia yang Terlalu Lengkap",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.768109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-es-krim.md",
+      "title": "Kompetisi Es Krim Burung Merak Teraneh",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.768109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-es-teh.md",
+      "title": "Kompetisi Merak dan Teh: Petaka di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.768109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-etalase-toko.md",
+      "title": "Merak di Depan Etalase",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.769400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-fairytaledongeng.md",
+      "title": "Rahasia Burung Merak dan Sepasang Sepatu Kaca",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.769982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-fans-club.md",
+      "title": "Klub Penggemar Merak dan Misteri Pita Pelangi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.769982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-fenomena-pasang-surut.md",
+      "title": "Burung Merak dan Fenomena Pasang Surut",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.770885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-film-berbiaya-murah.md",
+      "title": "Kompetisi Film dan Burung Merak yang Tersinggung",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.770885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-film-kartun.md",
+      "title": "Konspirasi Burung Merak dan Dunia Film Kartun",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.771798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-firaun-mesir.md",
+      "title": "Firaun dan Kebijakan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.771798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-fosil.md",
+      "title": "Misteri Fosil Burung Merak di Kebun Raya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.771798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-funitur-jenis-baru.md",
+      "title": "Merak dan Furnitur Berbasis Kepribadian",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.773113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-galaksi-bintang.md",
+      "title": "Misteri Burung Merak yang Menguasai Langit Malam",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.773113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-game-komputer.md",
+      "title": "Perjalanan Epik Burung Merak dan Cheat Code yang Tak Diinginkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.774224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gang-kecil.md",
+      "title": "Misteri Burung Merak di Gang Sempit",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.774754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-garam-himalaya.md",
+      "title": "Misteri Burung Merak dan Garam Himalaya yang Terlalu Mahal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.775252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gas-mulia.md",
+      "title": "Misteri Burung Merak dan Gas Mulia yang Terlupakan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.775817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-gaun-malam.md",
+      "title": "Misteri Gaun Malam yang Mengubah Nasib Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.775817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-gaya-hidup-alternatif.md",
+      "title": "Klub Merak Vegan dan Revolusi Pakaian Organik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.775817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gaya-potongan-rambut.md",
+      "title": "Salon Burung Merak dan Rahasia Rambut Mohawk",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.776819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gedung-bertingkat.md",
+      "title": "Merak di Lantai Empat Puluh",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.776819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-gelembung-sabun.md",
+      "title": "Kompetisi Merak Sabun Internasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.778106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-geografi.md",
+      "title": "Misteri Burung Merak di Lembah Kartografi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.778106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gerakan-lambat.md",
+      "title": "Merak Lambat dan Konspirasi Festival Tari",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.778106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gerhana-bulan.md",
+      "title": "Perak Terbang di Bawah Gerhana",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.779434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-gerimis.md",
+      "title": "Konspirasi Basah di Bawah Ekornya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.779434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gitar.md",
+      "title": "Misteri Gitar dan Burung Merak Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.780366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Insiden Burung Merak yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.780858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-gosip-selebriti.md",
+      "title": "Klub Merak dan Rahasia Layar Perak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.781359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-gunung-berapi.md",
+      "title": "Festival Merak di Lereng Gunung Api",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.781849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-halilintar.md",
+      "title": "Parade Perak di Tengah Badai",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.781849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-halte-bus.md",
+      "title": "Halte Bus dan Burung Merak yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.782851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-hantu.md",
+      "title": "Merak yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.782851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-harapan.md",
+      "title": "Burung Merak di Balik Pagar Harapan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.783851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-harmonika.md",
+      "title": "Merak, Harmonika, dan Konspirasi di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.783851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-harta-karun.md",
+      "title": "Misteri Burung Merak dan Peta Harta di Dalam Teh Celup",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.784912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-helm.md",
+      "title": "Helm Burung Merak dan Misteri Perjalanan Keliling Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.784912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-hewan-purba.md",
+      "title": "Misteri Kebun Binatang Purba yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.785876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-hujan-es.md",
+      "title": "Konspirasi Burung Merak dan Hujan Es di Desa Kecil",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.786385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-hukum-fisika.md",
+      "title": "Merak Kuantum dan Misteri Gravitasi Lokal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.786385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Burung Merak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.786385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-hutan-lebat.md",
+      "title": "Operasi Burung Merak yang Tersesat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.788085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-hutan-yang-lebat.md",
+      "title": "Misteri Hilangnya Ekspresi Elegan Burung Merak di Hutan Lebat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.788085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ikan-asin.md",
+      "title": "Misteri Pancuran Air Burung Merak dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.789105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-ikan-hias.md",
+      "title": "Klub Eksklusif Burung Merak dan Ikan Guppy",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.789105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ikan-hiu.md",
+      "title": "Burung Merak dan Ikan Hiu dalam Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.790130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-ikan-mas.md",
+      "title": "Rencana Burung Merak dan Ikan Mas yang Hampir Revolusioner",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.790930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-isi-dompet.md",
+      "title": "Misteri Merak dan Dompet yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.790930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-isi-kulkas.md",
+      "title": "Burung Merak dan Kulkas Misterius di Kantor Pak Hendro",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.791949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-isyarat-tangan.md",
+      "title": "Kompetisi Rahasia Isyarat Tangan dan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.791949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-iuran-warga.md",
+      "title": "Merak dan Iuran Warga yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.793125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-jalan-buntu.md",
+      "title": "Burung Merak dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.793730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-jasa-pencucian.md",
+      "title": "Merak Biru dan Misteri Laundry Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.794288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-jejak-kaki.md",
+      "title": "Misteri Burung Merak dan Jejak Kaki yang Menyesatkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.794793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-joged-dangdut.md",
+      "title": "Kompetisi Joged Eksentrik dan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.794793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-junk-food.md",
+      "title": "Merak dan Burger: Sebuah Petualangan Rasa dan Bulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.795713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kabut-tebal.md",
+      "title": "Misteri Kabut dan Parade Merak di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.795713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kacamata-baca.md",
+      "title": "Burung Merak dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.795713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kacamata.md",
+      "title": "Burung Merak dengan Kacamata dan Misteri di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.797292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kaligrafi.md",
+      "title": "Misteri Tanda Tangan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.797895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kamus.md",
+      "title": "Misteri Kata-Kata dan Ekor Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.797895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kantin-sekolah.md",
+      "title": "Merak Misterius dan Misteri Menu Kantin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.798823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kantong-baju.md",
+      "title": "Merak di Kantong dan Misteri Pesta Topeng",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.798823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kapal-karam.md",
+      "title": "Misteri Burung Merak di Kapal Karam",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.799795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kapal-pesiar.md",
+      "title": "Misteri Merak di Geladak Atas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.799795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kapal-selam.md",
+      "title": "Operasi Merak Nautilus",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.799795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-karakter-NPC.md",
+      "title": "Burung Merak dan Para NPC yang Terlalu Serius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.801430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kaset-pita.md",
+      "title": "Merak, Kaset Pita, dan Konspirasi di Desa Sempurna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.802020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-keadaan-distopia.md",
+      "title": "Burung Merak dan Revolusi Bubur Jagung",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.802523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-keadaan-utopia.md",
+      "title": "Burung Merak di Taman Utopia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.803023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kebahagiaan.md",
+      "title": "Burung Merak dan Rahasia Kebahagiaan Terbesar di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.803548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kebijakan-pajak-baru.md",
+      "title": "Reformasi Pajak dan Konspirasi Burung Merak di Kantor Bupati",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.803548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kebingungan.md",
+      "title": "Misteri Lomba Merak Paling Elegan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.803548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kebosanan.md",
+      "title": "Merak dan Kebosanan di Lembah Kesunyian",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.804953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kebun-sayur.md",
+      "title": "Merak Yang Terobsesi dengan Kubis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.804953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kecambah.md",
+      "title": "Burung Merak dan Kecambah yang Pusing dengan Kompetisi Botani",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.806283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kedinginan.md",
+      "title": "Operasi Selimut untuk Merak Beku",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.806864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kegalauan.md",
+      "title": "Merak, Kegalauan, dan Sebuah Kompetisi yang Konyol",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.807373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kegiatan-merambah-pantai.md",
+      "title": "Merak yang Tersesat di Pantai Bertujuan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.807879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kehabisan-persediaan.md",
+      "title": "Burung Merak dan Krisis Serbuk Warna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.808580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kehausan.md",
+      "title": "Burung Merak dan Dilema Minuman di Tengah Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.809538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kehidupan-santai.md",
+      "title": "Merak dan Misteri Kursi Santai",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.809538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kekenyangan.md",
+      "title": "Burung Merak dan Misteri Buffet yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.810568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kelaparan.md",
+      "title": "Burung Merak dan Sekte Diet Radikal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.811072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kelelawar.md",
+      "title": "Kompetisi Mode Burung Malam",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.811624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kelomanghermit-crab.md",
+      "title": "Parade Burung Merak dan Konferensi Kelomang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.812118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Merak yang Mendebarkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.812118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kepanasan.md",
+      "title": "Burung Merak yang Menyusun Petisi Melawan Matahari",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.813018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kepiting.md",
+      "title": "Misteri Taman Kota dan Konferensi Perdamaian Unggas-Krustasea",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.813554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perang Meja Makan di Hari Minggu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.813554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-keripik.md",
+      "title": "Strategi Burung Merak dan Keripik dalam Kompetisi Kuliner",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.814571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kerupuk.md",
+      "title": "Kompetisi Kerupuk dan Burung Merak yang Memusingkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.814571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kesepian.md",
+      "title": "Merak yang Mencari Panggung di Dunia Manusia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.814571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kisah-petualangan.md",
+      "title": "Merak dan Kode Rahasia di Balik Parade Bulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.816060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kliping-berita.md",
+      "title": "Misteri Burung Merak dan Kliping Berita yang Menghebohkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.816545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-koboi.md",
+      "title": "Duet Koboi dan Burung Merak di Tengah Gurun",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.817046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-koleksi-perangko.md",
+      "title": "Misteri Burung Merak dan Perangko Tak Tertandingi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.817046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kombinasi-warna.md",
+      "title": "Konspirasi Paduan Warna di Balik Parade Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.817962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-komputer-kuantum.md",
+      "title": "Kompetisi Merak dan Misteri Komputer Kuantum",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.818476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kopi-instan.md",
+      "title": "Merak, Kopi Instan, dan Konferensi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.818476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kosmetik.md",
+      "title": "Merak dengan Lipstik dan Sebuah Kompetisi Kecantikan yang Salah Paham",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.818476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kota-bawah-tanah.md",
+      "title": "Burung Merak dan Konspirasi di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.819889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kriteria-barang-mewah.md",
+      "title": "Burung Merak dan Kursi Kriteria Kemewahan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.819889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kuda-terbang.md",
+      "title": "Parade Burung Merak dan Insiden Kuda Terbang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.821070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-kuliner-ekstrim.md",
+      "title": "Restoran Merak dan Hidangan yang Hampir Membunuhmu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.821816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kunang-kunang.md",
+      "title": "Festival Cahaya dan Bulu yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.822317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kura-kura.md",
+      "title": "Burung Merak dan Kura-Kura di Kompetisi Kehidupan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.822317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-kursi-yg-nyaman.md",
+      "title": "Klub Eksklusif Merak dan Kursi Empuk",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.822317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lagu-pengantar-tidur.md",
+      "title": "Burung Merak yang Menghina dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.823820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lampu-hemat-energi.md",
+      "title": "Pengakuan Burung Merak di Era Lampu Hemat Energi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.823820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lapangan-kosong.md",
+      "title": "Burung Merak dan Lapangan Kosong yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.823820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-lauk-pauk.md",
+      "title": "Perjamuan Merak dan Masalah Lauk Pauk yang Rumit",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.825298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-laut-dalam.md",
+      "title": "Rahasia Burung Merak di Dasar Laut",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.825298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lelucon.md",
+      "title": "Misteri Burung Merak Hilang di Konferensi Komedi Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.825298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lemari-besi.md",
+      "title": "Burung Merak dan Lemari Besi yang Mengguncang Dunia Perbankan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.826679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-libur-panjang.md",
+      "title": "Libur Panjang dan Burung Merak yang Menuntut Kehormatan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.827197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong dan Merak yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.827197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lukisan-abstrak.md",
+      "title": "Merak yang Mengkritik Seni",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.828128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-lukisan-gua.md",
+      "title": "Misteri Merak di Gua Purba",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.828644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-lumba-lumba.md",
+      "title": "Strategi Brilian Lumba-Lumba dan Burung Merak di Kolam Renang Umum",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.829144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-lupa.md",
+      "title": "Misteri Burung Merak yang Lupa Tugasnya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.829633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-makan.md",
+      "title": "Persaingan Chef dan Burung Merak yang Terlalu Penuh Gaya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.829633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-makanan-fermentasi.md",
+      "title": "Burung Merak dan Rahasia Bau di Festival Makanan Fermentasi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.830866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-mandi.md",
+      "title": "Burung Merak yang Mandi di Tengah Investigasi Sabun",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.831363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-manusia-masa-depan.md",
+      "title": "Merak dan Manusia Masa Depan: Sebuah Revolusi Mode yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.831867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-manusia-purba.md",
+      "title": "Pertemuan Ajaib di Lembah Penuh Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.832371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-marketing.md",
+      "title": "Strategi Burung Merak dan Marketing yang Dapat Membuat Anda Merasa Bingung Tapi Tertarik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.832865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-martabak.md",
+      "title": "Martabak Merak dan Misteri Aroma yang Hilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.833349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-mata-uang-kuno.md",
+      "title": "Burung Merak dan Misteri Koin Kuno",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.833838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-matahari-terbenam.md",
+      "title": "Burung Merak dan Matahari Terbenam yang Salah Tempat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.833838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-matahari-terbit.md",
+      "title": "Burung Merak yang Mencuri Matahari",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.834840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-matematika.md",
+      "title": "Paradoks Peacock dan Teorema Piyik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.834840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-memasak.md",
+      "title": "Kompetisi Merak MasterChef: Rahasia Kuliner yang Berbulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.835910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-membaca-terbalik.md",
+      "title": "Misteri Burung Merak yang Membaca Terbalik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.836478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-membaca.md",
+      "title": "Klub Membaca Burung Merak yang Menyebalkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.837009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-mengantuk.md",
+      "title": "Merak di Pagi Malas yang Menuntut Kopi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.837501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-mengetik.md",
+      "title": "Burung Merak dan Kompetisi Mengetik Tercepat Sejagat Kampung",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.838082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-menguap-ngantuk.md",
+      "title": "Misteri Kompetisi Merak Paling Menguap di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.838681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-mental-baja.md",
+      "title": "Strategi Burung Merak dan Mental Baja di Balik Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.838681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-mikroskop.md",
+      "title": "Misteri Bulu Merak dan Mikroskop yang Terlampau Besar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.840052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-mimpi-buruk.md",
+      "title": "Misteri Merak dan Kejadian Mimpi Buruk di Balik Pintu Taman",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.840052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-mimpi.md",
+      "title": "Burung Merak dan Teka-teki Mimpi di Festival Kopi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.841053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-miniatur-hewan-plastik.md",
+      "title": "Menyusun Strategi dari Burung Merak dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.841053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-minuman-non-alkohol.md",
+      "title": "Misteri Festival Merak dan Jus Tanpa Nama",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.841053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-minuman-soda.md",
+      "title": "Burung Merak di Tengah Soda yang Mendidih",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.842391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-minyak-angin.md",
+      "title": "Burung Merak dan Aroma Kemenangan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.842955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-monitor-CRT-hitam-putih.md",
+      "title": "Merak Tua dan Monitor CRT Warisan Kakek",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.843451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-msg-monosodium-glutamat.md",
+      "title": "Misteri Burung Merak dan Konspirasi MSG",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.843932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-mumi-mesir.md",
+      "title": "Misteri Merak di Balik Kain Pembalut Firaun",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.843932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-musik-instrumental.md",
+      "title": "Merak Simfoni di Konservatori Hening",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.845126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-musim-gugur.md",
+      "title": "Kejadian Aneh di Festival Merak Musim Gugur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.845126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-nada-musik.md",
+      "title": "Simfoni Burung Merak dan Misteri Nada Sumbang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.846127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-nafsu-makan.md",
+      "title": "Kompetisi Memasak Burung Merak yang Tidak Dimakan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.846617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-nasi.md",
+      "title": "Misteri Nasi dan Burung Merak di Desa Cengklok",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.846617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-naskah-kuno.md",
+      "title": "Misteri Merak dan Naskah Kuno yang Menyesatkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.847526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-nelayan.md",
+      "title": "Merak yang Mencuri Ikan dan Nelayan yang Kehilangan Akal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.848004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-nostalgia.md",
+      "title": "Merak dan Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.848495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-novel-klasik.md",
+      "title": "Misteri Burung Merak yang Membenci Jane Austen",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.848495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Burung Merak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.848495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-obat-nyamuk.md",
+      "title": "Kejadian Aneh di Taman Botani",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.849927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-olahraga-tinju.md",
+      "title": "Merak Merah dan Sarung Tinju Emas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.849927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-otak-yang-cerdas.md",
+      "title": "Balada Burung Merak dan Klub Diskusi Ilmiah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.850973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Merak dan Keledai dengan Helm Aerodinamis",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.850973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-papan-reklame.md",
+      "title": "Merak Merak di Tengah Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.852015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-paracetamol.md",
+      "title": "Misteri Klinik dan Burung Merak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.852366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pasar-tradisional.md",
+      "title": "Ketika Burung Merak Menjadi Ahli Tawar di Pasar Tradisional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.853498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pedang-plastik.md",
+      "title": "Duel di Taman Kota dengan Ayam-ayam yang Menonton",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.853498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pejalan-kaki.md",
+      "title": "Burung Merak yang Mengatur Lalu Lintas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.854513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pelangi-sore.md",
+      "title": "Merak yang Kesal dengan Pelangi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.854513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pembaca-berita.md",
+      "title": "Merak yang Mendiktekan Berita",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.854513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-penemuan-bersejarah.md",
+      "title": "Misteri Burung Merak dan Penemuan Sendok Emas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.855516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pengetahuan-trivia.md",
+      "title": "Misteri Kompetisi Burung Merak dan Kejujuran Trivia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.855516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-penggemukan-ternak.md",
+      "title": "Ketika Burung Merak Menjadi Konsultan Bisnis Ternak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.856523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-penghuni-apartemen.md",
+      "title": "Merak yang Tak Pernah Memilih Lantai",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.856523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-penghuni-gua.md",
+      "title": "Burung Merak yang Salah Tempat dan Penghuni Gua Penuh Masalah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.857526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-penjual-kaki-lima.md",
+      "title": "Merak yang Berbisnis di Tengah Pasar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.858529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-penyakit-karangan.md",
+      "title": "Merak, Penyakit Karangan, dan Seminar Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.858529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-penyu.md",
+      "title": "Misteri Taman Botani dan Sekotak Puding Mangga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.859532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-perang-makanan.md",
+      "title": "Perang Makanan di Balik Paruh Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.860537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-perayaan-tahun-baru.md",
+      "title": "Taktik Burung Merak di Malam Tahun Baru",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.860537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-perbaikan-jalan.md",
+      "title": "Merak, Aspal, dan Konspirasi Jalan Raya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.861539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Burung Merak yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.861539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Burung Merak di Labirin Jalan Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.862542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-perikanan.md",
+      "title": "Burung Merak dan Industri Perikanan yang Mengguncang Desa Sungai Sepi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.862542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-perisa-makanan-buatan.md",
+      "title": "Merak yang Terlalu Wangi dan Sandwich Rasa Pelangi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.863545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-perjalaman-antariksa.md",
+      "title": "Operasi Merak di Orbit Luar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.863545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-perjalanan-darat.md",
+      "title": "Perjalanan Road Trip yang Hampir Dihancurkan oleh Seekor Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.864549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-perjalanan-laut.md",
+      "title": "Perjalanan Akbar Kapal Laut dan Misteri Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.864549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-perjalanan-udara.md",
+      "title": "Skandal Merak di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.865552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-permainan-kartu.md",
+      "title": "Selamat Datang di Turnamen Poker Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.865552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-permainan-sulap.md",
+      "title": "Sirip Merak dan Trik Sulap yang Hampir Membawa Dunia ke Kehancuran Pameran",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.866568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-permainan-ular-tangga.md",
+      "title": "Kompetisi Burung Merak dan Ular Tangga di Festival Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.866568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-permen-coklat.md",
+      "title": "Misteri Burung Merak dan Permen Coklat di Taman Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.867580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-permen-rasa-baru.md",
+      "title": "Ketika Burung Merak Menjadi Ahli Pemasaran Permen",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.867580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-persaingan-antar-kementrian.md",
+      "title": "Merak dan Proyek Nasional yang Hampir Berbulu",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.868629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Ilmiah di Balik Burung Merak yang Tidak Mau Pamer",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.869501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Burung Merak dan Pohon Tomat-Bawang yang Menggemparkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.870415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pesawat-antik.md",
+      "title": "Sirkus Udara Misterius dan Burung Merak Bernama Darlene",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.870415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pesta-tidak-jelas.md",
+      "title": "Merak di Tengah Pesta Tanpa Nama",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.870415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-peta-dunia.md",
+      "title": "Misteri Merak yang Memahami Geografi Global",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.871907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-petir-menyambar.md",
+      "title": "Merak, Petir, dan Seminar Motivasi yang Tidak Disengaja",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.872346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-piano.md",
+      "title": "Simfoni Merak di Tengah Kekacauan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.873135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pikiran.md",
+      "title": "Pikiran Burung Merak dan Seminar Filsafat yang Kacau",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.873657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pintu-gerbang.md",
+      "title": "Misteri Burung Merak di Gerbang Tertutup",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.874458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-piring-terbang.md",
+      "title": "Burung Merak dan Misteri Piring Terbang di Lapangan Golf",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.874458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pisau.md",
+      "title": "Misteri Pisau yang Hilang di Kebun Binatang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.875478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pistol-air.md",
+      "title": "Insiden Burung Merak dan Pistol Air di Kebun Raya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.876485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-pizza.md",
+      "title": "Pizza Burung Merak dan Konspirasi Keju Tersembunyi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.876485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-plester-luka.md",
+      "title": "Plester Luka dan Burung Merak yang Lupa Diri",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.876485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pohon-tertinggi.md",
+      "title": "Kompetisi Merak Melawan Pohon",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.877533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-politik-nasional.md",
+      "title": "Merak di Tengah Kekacauan Kebijakan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.877533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pomade.md",
+      "title": "Burung Merak dan Pomade yang Mengubah Takdir",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.878560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-poster-pengumuman.md",
+      "title": "Misteri Burung Merak dan Poster yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.878560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-printer-makanan-3D.md",
+      "title": "Burung Merak dan Printer Makanan 3D: Revolusi Kuliner yang Warna-warni",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.879587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-procrastination.md",
+      "title": "Burung Merak yang Mengerti Prokrastinasi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.879587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-protein-shake.md",
+      "title": "Konspirasi Protein Shake dan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.880611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-pupuk-kandang.md",
+      "title": "Misteri Bau yang Terlalu Wangi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.880611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-putri-duyung.md",
+      "title": "Konferensi Perdamaian di Kolam Renang Hotel",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.881664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-rakit.md",
+      "title": "Burung Merak di Tengah Sungai yang Berdebat Soal Kecantikan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.881664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-rambu-lalu-lintas-baru.md",
+      "title": "Merak Lintas Jalan dan Rambu yang Membingungkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.882681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Burung Merak yang Menantang Logika",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.882681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-ramuan-minuman.md",
+      "title": "Rahasia Minuman Perak Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.883693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ransum-makanan.md",
+      "title": "Ransum Merak dan Revolusi Kantin",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.883693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-rasa-malas.md",
+      "title": "Misteri Klub Burung Merak yang Malas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.884735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-rasa-penasaran.md",
+      "title": "Misteri Logam di Ekor Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.884735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rasi-bintang.md",
+      "title": "Klub Astronomi dan Burung Merak yang Menyesal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.885766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rawa-yang-seram.md",
+      "title": "Misteri Burung Merak di Rawa Berkabut",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.885766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rejeki-nomplok.md",
+      "title": "Burung Merak, Rejeki Nomplok, dan Sebuah Kebun Yang Tidak Sengaja Terkenal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.886793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-reklamasi-pantai.md",
+      "title": "Misteri Burung Merak dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.887212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rempah-rempah.md",
+      "title": "Kompetisi Merak dan Kari",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.887212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-rental-kendaraan-aneh.md",
+      "title": "Operasional Burung Merak dan Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.888214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-resep-nenek.md",
+      "title": "Merak yang Menyimpan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.888214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-restoran.md",
+      "title": "Restoran dengan Menu yang Berkokok",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.889425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ribuan-akun-gmail.md",
+      "title": "Burung Merak dan Konspirasi Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.889922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-robot.md",
+      "title": "Kompetisi Merak Robotik yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.890557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rumah-kosong.md",
+      "title": "Misteri Burung Merak dan Rumah Kosong",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.890557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-rusa.md",
+      "title": "Kompetisi Tanpa Judul di Hutan Kabupaten Wana Lestari",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.891490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sambal-pedas.md",
+      "title": "Burung Merak yang Terobsesi dengan Sambal Pedas",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.891490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perkara Merak yang Menyebabkan Duel Samurai Paling Absurd",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.892492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sarung-tangan.md",
+      "title": "Misteri Burung Merak di Kota Sarung Tangan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.892492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-science-fiction.md",
+      "title": "Burung Merak dan Misteri Teknologi Genetika",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.892492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sejarah.md",
+      "title": "Misteri Burung Merak yang Memecahkan Revolusi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.893835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Merak Hitam dan Kursus Wajib \"Keanggunan dalam Kejahatan\"",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.894249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-selfie.md",
+      "title": "Burung Merak yang Berpose Lebih Baik dari Manusia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.894801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-semak-belukar.md",
+      "title": "Kompetisi Merak Nasional di Balik Semak Belukar",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.894801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-semboyan-perusahaan.md",
+      "title": "Merak di Balik Strategi Bisnis Perusahaan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.895859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-senapan-mainan.md",
+      "title": "Merak dan Misi di Tengah Festival Kewarganegaraan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.895859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-seniman-jalanan.md",
+      "title": "Misteri Merak dan Kapur Jalanan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.896786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sepatu-berhak-tinggi.md",
+      "title": "Strategi Burung Merak dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.896786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sepatu-roda.md",
+      "title": "Burung Merak di Arena Sepatu Roda",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.897839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sepeda-onthel.md",
+      "title": "Burung Merak dan Misteri Sepeda Onthel yang Menghilang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.897839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-serangan-hama.md",
+      "title": "Burung Merak dan Invasi Kumbang yang Mengancam Desa",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.897839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-serangga.md",
+      "title": "Misteri Parade Burung Merak dan Lalat yang Tidak Diundang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.899213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-siaran-radio.md",
+      "title": "Merak yang Tak Bisa Diam di Frekuensi FM",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.899725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sinar-laser.md",
+      "title": "Burung Merak dan Konspirasi Laser yang Menakjubkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.900246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-singkongubi.md",
+      "title": "Merak yang Menolak Jadi Maskot Festival Ubi Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.901006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sinyal-asap.md",
+      "title": "Taktik Rahasia Klub Merak Asap",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.901006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sirkus.md",
+      "title": "Misteri Besar Burung Merak dan Sirkus",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.901962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sistem-operasi-DOS.md",
+      "title": "Merak, DOS, dan Misteri di Balik Layar Monokrom",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.901962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah dan Burung Merak di Balai Kota",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.902964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-skripsi-mahasiswa.md",
+      "title": "Burung Merak di Tengah Tesis yang Berantakan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.902964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-soto-jenis-baru.md",
+      "title": "Soto Merak dan Misteri Di Balik Bulu Emasnya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.902964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-sound-effects.md",
+      "title": "Festival Merak dan Misteri Mesin Penghasil Suara",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.904297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-spidol-warna.md",
+      "title": "Festival Warna-Warni dan Burung Merak Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.904297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Burung Merak Palsu di Kebun Binatang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.904297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-suara-atau-jejak-hewan.md",
+      "title": "Misteri Merak dan Jejak Suara yang Membingungkan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.905733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-suara-bising.md",
+      "title": "Burung Merak dan Misteri Mesin Pemotong Rumput",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.906137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-suara-jangkrik.md",
+      "title": "Konspirasi Burung Merak dan Jangkrik yang Tidak Bertepuk Sebelah Tangan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.906137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sumber-energi.md",
+      "title": "Operasi Merak Listrik dan Misteri Lumbung Energi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.907139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sumpit.md",
+      "title": "Kompetisi Kuliner Antar Hewan dan Drama Sumpit yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.907139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sungai.md",
+      "title": "Perburuan Sungai yang Menyakitkan Harga Diri Seekor Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.907139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-sunyi-senyap.md",
+      "title": "Kompetisi Merak dan Keheningan yang Memecah Sunyi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.908405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-supermarket.md",
+      "title": "Burung Merak dan Supermarket Sabtu Malam",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.908405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-supernova-bintang.md",
+      "title": "Rahasia Perak Bulu Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.909407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-surat-dalam-botol.md",
+      "title": "Burung Merak dan Misteri Surat dalam Botol",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.909764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-surplus-panen.md",
+      "title": "Panen Melimpah dan Burung Merak yang Sulit Diatur",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.909764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-suvenir-wisata.md",
+      "title": "Misteri Burung Merak dan Magnet Kulkas Bermuatan Rahasia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.910765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-taman-bunga-liar.md",
+      "title": "Burung Merak yang Terjebak dalam Dilema Warna",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.910765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tambak-ikan.md",
+      "title": "Misteri Merak dan Masalah Tambak yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.911618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tanaman-karnivora.md",
+      "title": "Festival Burung Merak dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.911618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tanaman-langka.md",
+      "title": "Kompetisi Merak dan Perburuan Tanaman Langka",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.912620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Merak, Genetik, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.912620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tanda-baca-tambahan.md",
+      "title": "Kompetisi Merak dan Tanda Baca di Kota Sunyi",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.913837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.913837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tarian-hujan.md",
+      "title": "Burung Merak, Tarian Hujan, dan Konferensi Cuaca Nasional",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.913837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tas-belanja.md",
+      "title": "Ketika Burung Merak Masuk ke Supermarket",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.915183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tata-bahasa.md",
+      "title": "Klub Diskusi Tata Bahasa dan Insiden Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.915739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-teka-teki.md",
+      "title": "Misteri Papan Catur dan Burung Merak yang Tidak Mengerti Etiket",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.916229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-telegram.md",
+      "title": "Peristiwa Telegram Misterius dan Burung Merak yang Licik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.916229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-telepati.md",
+      "title": "Misteri Burung Merak yang Berbisik",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.917232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-telur-mata-sapi.md",
+      "title": "Misteri Merak dan Sarapan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.917232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tenaga-nuklir.md",
+      "title": "Merak Merah dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.917232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-teropong.md",
+      "title": "Merak di Atas Pohon yang Salah",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.919060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tersandung.md",
+      "title": "Burung Merak dan Insiden Tersandung di Kebun Raya",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.919060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-tidur.md",
+      "title": "Misteri Merak Menguap di Tengah Tidur Siang",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.919965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-toko-buku-loak.md",
+      "title": "Misteri Buku Hilang dan Burung Merak Tak Terduga",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.920456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tokoh-figuran.md",
+      "title": "Ketika Burung Merak Menjadi Aktor Utama di Desa Pinggir Hutan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.920456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Kencan Burung Merak yang Tidak Pernah Diminta Siapa Pun",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.921459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-traktiran.md",
+      "title": "Merak di Tengah Jamuan yang Terlalu Serius",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.921791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-traktor.md",
+      "title": "Traktor Ambisius dan Parade Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.921791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-trenggiling.md",
+      "title": "Feud Antar Spesies di Taman Arboretum",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.922815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tulisan-sandi.md",
+      "title": "Misteri Burung Merak dan Sandi Rahasia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.923296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-turis-dari-planet-lain.md",
+      "title": "Misteri Burung Merak dan Turis Antarplanet di Kebun Binatang Lokal",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.923784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-udara-pegunungan.md",
+      "title": "Misteri Merak dan Angin Pencemburu di Pegunungan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.924282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-ukiran-tangan.md",
+      "title": "Misteri Burung Merak dan Ukiran Tangan",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.924282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-vampir.md",
+      "title": "Misteri Merak Tidak Takut Bawang Putih",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.925272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-vitamin-C.md",
+      "title": "Strategi Nutrisi Burung Merak yang Memutarbalikkan Logika",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.925843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-waktu.md",
+      "title": "Merak, Waktu, dan Jam Tangan yang Selalu Tepat",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.925843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-warung-pojok.md",
+      "title": "Merak Menjadi Pelanggan Setia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.925843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Burung Merak di Malam Purnama",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.927329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-wisata-alam.md",
+      "title": "Panduan Wisata Paling Canggung Di Dunia",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.928035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-wisata-kota.md",
+      "title": "Kota Burung Merak yang Hampir Mengerti Pariwisata",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.928035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-zebra.md",
+      "title": "Safari dan Kode Etik Burung Merak",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.929037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merak-zombie.md",
+      "title": "Merak, Zombie, dan Festival Tarian Konyol",
+      "path": "chatgpt/benda/Burung Merak/burung-merak-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.929037+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1738,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1738,
+  "lastUpdated": "2025-05-09T03:21:01.913365+00:00"
+}

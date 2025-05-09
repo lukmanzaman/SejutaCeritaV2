@@ -1,0 +1,3512 @@
+{
+  "name": "Jasa Pencucian",
+  "path": "chatgpt/benda/Jasa Pencucian",
+  "files": [
+    {
+      "name": "jasa-pencucian-Ayam.md",
+      "title": "Ayam Kotor dan Jasa Cuci Paling Nyeleneh di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.465598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Balon-Udara.md",
+      "title": "Layanan Pencucian Bersih Mengudara",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.466614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Ban-Bekas.md",
+      "title": "Misteri Wangi Ban dan Dilema Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.467417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Bantal-Guling.md",
+      "title": "Jasa Cuci Bantal Guling dan Misteri Aroma yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.467886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Batu-Bata.md",
+      "title": "Deterjen dan Batu Bata: Kisah Jasa Cuci yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.467886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Bawang-Putih.md",
+      "title": "Saga Bawang Putih di Layanan Cuci Sepatu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.469002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Bebek.md",
+      "title": "Bebek di Balik Bisnis Cuci Kilat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.469488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Beras.md",
+      "title": "Ladang Beras dan Mesin Cuci yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.469488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Botol-Kaca.md",
+      "title": "Botol Kaca dan Rahasia di Balik Busa Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.469488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Buku-Catatan.md",
+      "title": "Rahasia Kain dan Catatan Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.470901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Bunga-Mawar.md",
+      "title": "Mawar Merah dan Seragam yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.471374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Cendol.md",
+      "title": "Agen Cuci Cendol: Sebuah Bisnis yang Berputar di Atas Logika",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.471856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Cermin.md",
+      "title": "Pengakuan Cermin di Ruang Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.471856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Cokelat-Batangan.md",
+      "title": "Laundry dan Cokelat: Petualangan di Balik Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.472735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Daftar-belanja.md",
+      "title": "Kejadian Aneh di Toko Cuci dan Belanja",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.472735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Dasi-Kupu-kupu.md",
+      "title": "Rahasia Dasi Kupu-Kupu Yang Tak Pernah Luntur",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.473617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Donat.md",
+      "title": "Operasi Donat Bersih Mengkilap",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.473617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Drama-Radio.md",
+      "title": "Pertempuran Deterjen dan Dialog Palsu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.474766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Ember-air.md",
+      "title": "Revolusi Ember dan Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.474766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Gamelan.md",
+      "title": "Jasa Cuci Gamelan dan Misteri Sabun Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.475767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Gelas.md",
+      "title": "Layanan Cuci Gelas Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.476346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Gudang.md",
+      "title": "Misteri Gudang di Balik Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.476346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Halaman-rumah.md",
+      "title": "Operasi Bersih Halaman dan Misteri Sabun Tak Berbusa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.476346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Ikan-tuna.md",
+      "title": "Laundry dan Tuna di Tengah Kekacauan Wangi Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.477636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kebersihan Abadi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.477636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Jam-Dinding.md",
+      "title": "Waktu Adalah Uang yang Perlu Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.478584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Jendela.md",
+      "title": "Layanan Cuci Jendela yang Menantang Logika",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.478584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Jeruk.md",
+      "title": "Jeruk Terakhir di Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.478584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kacang.md",
+      "title": "Operasi Detektif Kacang dan Mesin Cuci Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.479771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kalkulator.md",
+      "title": "Kalkulator yang Tidak Pernah Salah dan Jasa Cuci Rahasia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.479771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kambing.md",
+      "title": "Laundry Kambing dan Filosofi Serat Wol",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.481068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kasur.md",
+      "title": "Kasur yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.482260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kebun-binatang.md",
+      "title": "Komedi Sederhana Tentang Deterjen dan Harimau Albino",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.483265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Keju.md",
+      "title": "Pembersih Tangan Khusus Pecinta Keju",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.484312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kendi-Tanah-Liat.md",
+      "title": "Layanan Pencucian Penuh Filosofi dan Kendi Tanah Liat yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.484312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kentang-Goreng.md",
+      "title": "Layanan Cuci Plus Goreng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.484312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kerajinan-tangan.md",
+      "title": "Klub Jasa Cuci dan Kerajinan Tangan Paling Misterius di Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.485690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Keranjang.md",
+      "title": "Kejadian Aneh di Toko Cucian dan Keranjang Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.485690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kereta-Api.md",
+      "title": "Revolusi Kereta Api dan Jasa Cuci Baju",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.486730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kertas.md",
+      "title": "Misteri Berbau Sabun dan Konspirasi Kertas",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.486730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kipas-Angin.md",
+      "title": "Detektif Cucian dan Kipas Angin Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.487922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Celana yang Selalu Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.487922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Korek-Api.md",
+      "title": "Satu Korek Api dan Pencucian Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.488926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Kue-lebaran.md",
+      "title": "Misteri Rendang di Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.488926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Kunci-Gembok.md",
+      "title": "Kisah Jahil Si Kunci Gembok dan Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.488926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Laundry Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.490277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Lem-Uhu.md",
+      "title": "Detektif Jasa Laundry dan Misteri Lem Uhu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.490277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Lilin.md",
+      "title": "Misteri Sabun dan Aroma Lilin di Sudut Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.491413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Lonceng.md",
+      "title": "Lonceng Malas dan Laundry Tercepat di Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.491413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Madu-Murni.md",
+      "title": "Konspirasi Lebah dan Laundry Express",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.492482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Mainan-Anak-anak.md",
+      "title": "Misteri Terselubung di Laundry dan Kerajaan Mainan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.492482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Mangga.md",
+      "title": "Mangga Kotor dan Revolusi Laundry Tropis",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.493540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Meja.md",
+      "title": "Kehebohan di Jasa Pencucian Meja Dinamika",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.494119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Menu-sarapan.md",
+      "title": "Sarapan yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.494660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Mie-Instan.md",
+      "title": "Laundromat dan Mie Instan Keajaiban di Tengah Kehidupan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.495153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Nanas-Kaleng.md",
+      "title": "Layanan Pencucian dan Misteri Nanas Kaleng yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.495153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Nyamuk.md",
+      "title": "Sebuah Layanan Cuci dan Nyamuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.496155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Obeng.md",
+      "title": "Obeng yang Tak Pernah Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.496155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Oreo.md",
+      "title": "Pencucian Misterius dan Kebijakan Oreo",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.497486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Pakan-Ternak.md",
+      "title": "Pabrik Bersih Dan Sapi Bahagia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.497486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Paku.md",
+      "title": "Misteri Paku di Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.498594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Panci.md",
+      "title": "Layanan Cuci Panci dan Misteri Noda Abadi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.499164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Patung.md",
+      "title": "Agen Pembersih Patung dan Misteri Monumen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.499741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Pelelangan.md",
+      "title": "Lelang Cucian yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.499741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Permen-Karet.md",
+      "title": "Mesin Cuci yang Benci Permen Karet",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.499741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Piring.md",
+      "title": "Revolusi Industri Piring Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.501239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Pisang.md",
+      "title": "Pencucian Pisang dan Misteri Noda Tak Terhapuskan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.502517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Pohon-kelapa.md",
+      "title": "Laundry Kelapa dan Misteri Sabut yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.502517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar di Tempat Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.503437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Roti-Tawar.md",
+      "title": "Klinik Kebersihan dan Filosofi Roti Tawar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.503437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Sabun.md",
+      "title": "Sabun, Rahasia, dan Konspirasi Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.503437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sandal-Jepit.md",
+      "title": "Operasi Sandal Jepit di Laundry Paling Terpercaya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.504795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sapi.md",
+      "title": "Laundry Sapi dan Masalah Detergen yang Menggelitik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.504795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Sapu-Lidi.md",
+      "title": "Jasa Pencucian dan Sapu Lidi yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.504795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Selai-Kacang.md",
+      "title": "Rahasia Terbesar di Balik Jasa Pencucian dan Selai Kacang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.505797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Selang-Air.md",
+      "title": "Revolusi Selang Air dan Jasa Cuci Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.505797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Semangka.md",
+      "title": "Misteri Semangka Kotor di Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.507079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Sendok-garpu.md",
+      "title": "Misi Rahasia di Balik Tumpukan Sendok Garpu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.507544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sepatu.md",
+      "title": "Sepatu yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.508042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Setrika.md",
+      "title": "Ketika Kemeja Menemukan Takdirnya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.508042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi di Dunia Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.508042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sisir.md",
+      "title": "Klub Sisir dan Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.509414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sofa.md",
+      "title": "Revolusi Sofa dan Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.509414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Sosis.md",
+      "title": "Sosis yang Dicuci Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.510416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Sprei.md",
+      "title": "Rahasia Dibalik Sprei yang Tidak Pernah Tertukar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.510416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Susu-Kaleng.md",
+      "title": "Keajaiban Mesin Cuci dan Susu Kaleng",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.511684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Tanaman-hias.md",
+      "title": "Pewangi Semerbak dan Ranting yang Membandel",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.511684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah yang Tidak Pernah Kotor",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.511684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Teh-Hijau.md",
+      "title": "Jasa Pencucian Premium dan Teh Hijau Anti-Gravitasi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.513056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Telur-Asin.md",
+      "title": "Rahasia Telur Asin dan Laundry Paling Bersih di Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.514138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Rahasia Mesin Cuci Berlapis Drama",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.515140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Terompet.md",
+      "title": "Pembersih Pakaian Hebat dan Insiden Terompet Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.515140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Topi-Jerami.md",
+      "title": "Bisnis Cuci Kilat dan Topi Jerami Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.515140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Uang-receh.md",
+      "title": "Klub Dobi dan Misteri Lima Ratus Rupiah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.516663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng Abadi di Laundry Pak Darman",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.516663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Wortel.md",
+      "title": "Misteri Besar di Balik Bisnis Laundry Wortel",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.517566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-Yoghurt.md",
+      "title": "Yoghurt Berbusa dan Skandal Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.518077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-action-figure.md",
+      "title": "Misi Rahasia di Balik Layanan Cuci Eksklusif",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.518594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-akrobat.md",
+      "title": "Sirkus dan Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.518594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-akuarium.md",
+      "title": "Kolam Ajaib dan Deterjen Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.519497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-album-foto.md",
+      "title": "Album Foto dan Mesin Cuci yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.519497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-alien-miskroskopis.md",
+      "title": "Operasi Rahasia di Mesin Cuci Koin",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.519497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-alternatif-dari-internet.md",
+      "title": "Ketika Jasa Pencucian Menjadi Alternatif Internet",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.520667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-alun-alun.md",
+      "title": "Operasi Rahasia di Balik Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.520667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-alur-cerita.md",
+      "title": "Perusahaan Jasa Cuci yang Mencuci Segalanya Kecuali Pakaian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.521919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-anggota-DPR.md",
+      "title": "Laundry, Lobi, dan Legislasi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.522346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-angin-ribut.md",
+      "title": "Bisnis Laundry dan Angin Ribut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.522855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-angin.md",
+      "title": "Angin yang Tak Pernah Membayar Tagihan Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.523343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-anjing-laut.md",
+      "title": "Laundry Laut yang Tidak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.523872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-arsip-digital.md",
+      "title": "Misteri Baju Hilang dan Arsip Digital yang Memberontak",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.523872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-arsip-rahasia.md",
+      "title": "Operasi Rahasia di Balik Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.524778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-asam-cuka.md",
+      "title": "Misteri Bau Cuka di Tempat Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.524778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Kotoran dan Pencucian yang Menyembunyikan Rahasia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.525998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Rahasia Deterjen Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.526503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-awan-mendung.md",
+      "title": "Bisnis Laundry dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.526503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-ayam-goreng.md",
+      "title": "Ayam Goreng Laba-Laba dan Mesin Cuci Revolusioner",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.526503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-badai-salju.md",
+      "title": "Laundry dan Salju yang Tidak Pernah Cair",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.527991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bajak-laut.md",
+      "title": "Bajak Laut, Pakaian Dalam, dan Ekonomi Detergen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.529123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-baju-baru.md",
+      "title": "Pakaian yang Selalu Bersih dan Masalahnya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.529123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-baju-bekas.md",
+      "title": "Misteri Sabun yang Tidak Pernah Berbuih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.530125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-baju-hazmat.md",
+      "title": "Kamar Cuci yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.530125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bakso.md",
+      "title": "Pelanggan Setia, Deterjen Bakso, dan Misteri Noda Abadi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.531206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-balsem-gosok.md",
+      "title": "Misteri Kain Kusut dan Guru Balsem Gosok",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.531206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-banjir.md",
+      "title": "Detektif Laundry dan Bencana Basah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.532233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Bisnis Laba-Laba Laundry dan Misteri Sandal Satu Pasang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.532233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-barang-retro.md",
+      "title": "Mesin Cuci Masa Lalu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.533252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-barang-teraneh-yang-dijual-online.md",
+      "title": "Penatu Unik dan Lelang Online yang Mengejutkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.533252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bayangan.md",
+      "title": "Bayangan yang Tidak Bisa Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.533252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bedak-talkum.md",
+      "title": "Misteri Mesin Cuci dan Bedak Talkum yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.534279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bekal-makanan.md",
+      "title": "Kebijakan Cuci-Bekal Terintegrasi dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.534279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bekal-piknik.md",
+      "title": "Strategi Luar Biasa untuk Piknik Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.535306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-belalang.md",
+      "title": "Rahasia Kotor Laundry dan Kerajaan Belalang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.535306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-belanja-bulanan.md",
+      "title": "Ketika Mesin Cuci Memutuskan Hidup Anda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.536407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-benda-luar-angkasa-supermassive.md",
+      "title": "Strategi Brilian Mencuci Gravitasi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.537221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-berenang.md",
+      "title": "Kolam Renang dan Laundry: Sebuah Simbiosis yang Sulit Dipercaya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.537735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-berita-dunia.md",
+      "title": "Skandal Deterjen dan Konferensi Pers Lantai Tiga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.538262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-berjalan-mundur.md",
+      "title": "Rahasia Besar Mesin Cuci dan Jalan Mundur di Kota Purnama",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.538262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-berkedip.md",
+      "title": "Layanan Cuci Mata Cepat Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.539538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-berkemah.md",
+      "title": "Kamp Laundry dan Aneka Masalahnya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.540150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-berkeringat.md",
+      "title": "Pabrik Keringat Profesional dan Laundry Anti-Basah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.540652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-berlari.md",
+      "title": "Lari Demi Kaos Putih yang Tertukar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.541156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bernyanyi.md",
+      "title": "Harmoni di Dalam Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.541726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bersih-bersih-mingguan.md",
+      "title": "Perusahaan Bersih-Bersih dan Misteri Bau yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.541726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bersin.md",
+      "title": "Layanan Cuci Kilat dan Konspirasi Bersin Kolektif",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.541726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-beruang.md",
+      "title": "Beruang, Mesin Cuci, dan Hari yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.543147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bicara-cepat.md",
+      "title": "Drama Sederhana di Balik Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.543147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bintang-jatuh.md",
+      "title": "Laundry Galaksi dan Bintang yang Tidak Sengaja Jatuh",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.544180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bintang-laut.md",
+      "title": "Misteri Deterjen dan Bintang Laut di Tengah Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.544180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-biografi.md",
+      "title": "Kehidupan Penuh Busa dan Dilema Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.545627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bioluminescence.md",
+      "title": "Pencucian Cahaya: Kisah Jasa Laundry Fosfor yang Mengguncang Dunia Malam",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.546158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-biskuit.md",
+      "title": "Bisnis Laundry dan Krisis Biskuit: Sebuah Kisah Lapis Demi Lapis",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.546780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bisnis-kripto-abal-abal.md",
+      "title": "Mencuci Uang dan Dobi Digital",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.546780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-bola-plastik.md",
+      "title": "Strategi Mencuci Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.548183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bonus-pembelian.md",
+      "title": "Pencucian Misterius dan Bonus Ikan Mas",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.548183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-buah-ara.md",
+      "title": "Aroma Rahasia di Lantai Dua",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.549592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-buah-labu.md",
+      "title": "Labu dan Laundry: Sebuah Bisnis yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.550184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-buah-segar.md",
+      "title": "Waralaba Cuci Buah dan Drama Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.550735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-budaya-amerika-americana.md",
+      "title": "Mesin Cuci, Donat, dan Revolusi Americana",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.550735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-budaya-jepang.md",
+      "title": "Laundry Samurai dan Seni Membersihkan yang Tak Terlihat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.551738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-budaya-mesir-kuno.md",
+      "title": "Laundry Firaun dan Misteri Noda Abadi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.552465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-budaya-mesopotamia-kuno.md",
+      "title": "Kisah Laundry dan Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.552465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-budaya-viking.md",
+      "title": "Mesin Cuci dan Saga Viking Modern",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.553467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bertahan Hidup di Laundry Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.554043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-bulan-purnama.md",
+      "title": "Malam Bulan Purnama di Laundry Express",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.554558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-burung-bangau.md",
+      "title": "Bangau, Laundry, dan Konspirasi Sabun Berbusa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.555160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-burung-merak.md",
+      "title": "Burung Merak yang Menolak Mengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.555719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-burung-merpati-pos.md",
+      "title": "Burung Merpati dan Mesin Cuci yang Berputar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.556346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-burung-pemakan-bangkai.md",
+      "title": "Laundry dan Burung Pemakan Bangkai di Tengah Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.556346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-burung-unta.md",
+      "title": "Pencuci Karpet dan Burung Unta yang Tidak Mau Duduk",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.557470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-cabai.md",
+      "title": "Kejadian Aneh di Laundry Cabai",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.558035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-catatan-kecil.md",
+      "title": "Catatan Kecil di Kantor Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.558035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-cegukan.md",
+      "title": "Layanan Laundry dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.558035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kain Kotor Dari Mordor",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.559521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-cerita-pendek.md",
+      "title": "Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.560195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-cerobong-asap.md",
+      "title": "Cerobong Asap dan Mesin Cuci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.560195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Bersih Sempurna: Kisah Absurd Jasa Cuci Premium dan Daging Wagyu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.561216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-danau.md",
+      "title": "Pencucian Menyebrang Danau",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.561216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-daur-ulang.md",
+      "title": "Laundry Mencuci Sampah Daur Ulang: Sebuah Revolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.562549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-desain-font.md",
+      "title": "Ketika Mesin Cuci Bertemu Tipografi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.562549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-desain-logo.md",
+      "title": "Detergen dan Logo yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.563474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-dinding-tembok.md",
+      "title": "Tembok yang Malu-Malu dan Bisnis Cuci yang Aneh",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.564036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-donasisumbangan.md",
+      "title": "Operasi Amal Laundry Kefir",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.564536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-dosen-filsafat.md",
+      "title": "Laundry, Logika, dan Labirin Pikiran",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.565093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-drama-berseri.md",
+      "title": "Operasi Rahasia Cucian Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.565093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-drama-sekolah.md",
+      "title": "Rahasia Jas Berkeringat dan Drama Klub Seni Peran",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.566228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-drum-alat-musik.md",
+      "title": "Kisah Jasa Cuci dan Drum yang Mengubah Hidup Keluarga Sabarudin",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.566724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ekonomi-global.md",
+      "title": "Revolusi Mesin Cuci dan Keseimbangan Ekonomi Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.567293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-ensiklopedia.md",
+      "title": "Kamus, Pakaian, dan Persekongkolan Kecil",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.567862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-es-krim.md",
+      "title": "Misteri Noda dan Es Krim Rasa Cinta yang Terbuang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.568428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-es-teh.md",
+      "title": "Laundry dan Es Teh: Konspirasi Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.568955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-etalase-toko.md",
+      "title": "Misteri Bau Lemon di Etalase Kaca",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.568955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-fairytaledongeng.md",
+      "title": "Kisah Mesin Cuci Cinderella dan Perjanjian Pelanggan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.568955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-fans-club.md",
+      "title": "Klub Penggemar dan Revolusi Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.570231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Bisnis Cuci Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.570231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-film-berbiaya-murah.md",
+      "title": "Detergen, Kamera, Aksi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.571691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-film-kartun.md",
+      "title": "Petualangan Mesin Cuci Animasi di Kota Penuh Kesalahpahaman",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.571691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-firaun-mesir.md",
+      "title": "Raja Laundry dan Seprai Kerajaan Firaun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.572704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-fosil.md",
+      "title": "Laundry untuk Fosil dan Masalah yang Tidak Pernah Dibayangkan Sebelumnya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.573200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-funitur-jenis-baru.md",
+      "title": "Kursi yang Tidak Bisa Dibersihkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.573200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-galaksi-bintang.md",
+      "title": "Galaksi dan Mesin Cuci yang Terlalu Serius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.573200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-game-komputer.md",
+      "title": "Level Laundry: Jasa Pencucian Paling Pro di Dunia Game",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.574605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gang-kecil.md",
+      "title": "Misteri Sabun dan Gang Tersempit di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.574605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-garam-himalaya.md",
+      "title": "Jasa Cuci Pakaian dan Konspirasi Garam Himalaya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.574605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gas-mulia.md",
+      "title": "Dilema Deterjen dan Gas Mulia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.576100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gaun-malam.md",
+      "title": "Gaun Malam, Sabun, dan Rahasia Dunia Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.576100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gaya-hidup-alternatif.md",
+      "title": "Laundry Zen: Ketika Pencucian Bertemu Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.577868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gaya-potongan-rambut.md",
+      "title": "Salon Cuci Kilat: Potong Rambut Sambil Pakaianmu Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.577868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gedung-bertingkat.md",
+      "title": "Hari Ketika Gedung Bertingkat Menjadi Pelanggan Utama Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.578865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gelembung-sabun.md",
+      "title": "Sabun, Rahasia, dan Konspirasi Busa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.578865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-geografi.md",
+      "title": "Peta Kotor dan Mesin Jasa Pencucian Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.578865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gerakan-lambat.md",
+      "title": "Maskot Mesin Cuci dan Misteri Gerakan Lambat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.580576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gerhana-bulan.md",
+      "title": "Pencucian di Bawah Bayang Gerhana",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.581174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gerimis.md",
+      "title": "Jasa Pencucian Terbaik di Tengah Hujan Gerimis Tak Berkesudahan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.581729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gitar.md",
+      "title": "Bisnis Cuci Gitar dan Misteri Noda yang Mustahil Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.582228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-golf-atau-olahraga-mahal-lain.md",
+      "title": "Laundry Eksklusif dan Klub Golf yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.582867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-gosip-selebriti.md",
+      "title": "Skandal Mesin Pengering dan Rahasia Hollywood",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.582867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-gunung-berapi.md",
+      "title": "Lava Bersih Tanpa Bekas",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.582867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-halilintar.md",
+      "title": "Kilatan Laundry dan Revolusi Pakaian Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.584363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-halte-bus.md",
+      "title": "Halte Bus dan Konspirasi Pencucian Terencana",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.584880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-hantu.md",
+      "title": "Misteri Mesin Pengering dengan Aroma Lavender",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.585388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-harapan.md",
+      "title": "Laundry Harapan: Ketika Mimpi Ikutan Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.585887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-harmonika.md",
+      "title": "Laundry Blues Harmonik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.586390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-harta-karun.md",
+      "title": "Rahasia Deterjen dan Peta Kejayaan yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.586888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-helm.md",
+      "title": "Helm, Laundry, dan Sebuah Rahasia yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.586888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-hewan-purba.md",
+      "title": "Bisnis Pencucian Dino dan Sabun yang Hampir Punah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.587890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-hujan-es.md",
+      "title": "Grand Opening Jasa Cuci Mobil dan Hujan Es Terbesar di Kota",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.587890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-hukum-fisika.md",
+      "title": "Detergen Kuantum dan Celana Tak Berujung",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.589171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Basah dan Revolusi Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.589746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-hutan-lebat.md",
+      "title": "Misteri Laundry Hutan Tropis",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.589746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-hutan-yang-lebat.md",
+      "title": "Sabun di Tengah Rimba",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.589746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ikan-asin.md",
+      "title": "Layanan Cuci Bersih dan Ikan Asin yang Tertukar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.591363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ikan-hias.md",
+      "title": "Rahasia Sabun dan Gelembung di Balik Akuarium",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.591904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ikan-hiu.md",
+      "title": "Mencuci Hiu dengan Layanan Premium",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.591904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-ikan-mas.md",
+      "title": "Operasi Mulus Ikan Mas dan Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.591904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-isi-dompet.md",
+      "title": "Misteri Dompet yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.593534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-isi-kulkas.md",
+      "title": "Bisnis Cucian dan Misteri Ayam Beku",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.594051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-isyarat-tangan.md",
+      "title": "Tangan Tak Terlihat di Balik Jasa Cuci Kilat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.594633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-iuran-warga.md",
+      "title": "Persekutuan Jasa Cuci dan Iuran Warga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.595218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-jalan-buntu.md",
+      "title": "Misteri Mesin Cuci dan Jalan Keluar yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.595218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Layanan Laundry Sang Penyelamat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.596190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-joged-dangdut.md",
+      "title": "Tari Pakaian dan Mesin Cuci Bermotif Dangdut",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.596190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-junk-food.md",
+      "title": "Layanan Pencucian dan Burger yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.597370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kabut-tebal.md",
+      "title": "Jasa Cuci Kabut: Solusi Bersih untuk Hari yang Buram",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.597370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kacamata-baca.md",
+      "title": "Laundry dan Keajaiban Kacamata Minus",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.598410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kacamata.md",
+      "title": "Perusahaan Kacamata dan Deterjen yang Hampir Menyentuh Kesempurnaan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.598915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kaligrafi.md",
+      "title": "Toko Kaligrafi dan Laundry Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.599464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kamus.md",
+      "title": "Kamus Terjemahan Luntur & Jasa Cuci Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.599983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kantin-sekolah.md",
+      "title": "Misi Rahasia Serbet dan Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.599983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kantong-baju.md",
+      "title": "Strategi Kepanikan Kantong Baju: Sebuah Drama Kecil di Dunia Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.599983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kapal-karam.md",
+      "title": "Kapal Karam, Laundry, dan Kain yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.601373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kapal-pesiar.md",
+      "title": "Detergen, Kapal Pesiar, dan Misteri Celana Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.601373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kapal-selam.md",
+      "title": "Kapal Selam Kotor dan Revolusi Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.602477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-karakter-NPC.md",
+      "title": "Jasa Cuci yang Tak Mengenal Akhir",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.603040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kaset-pita.md",
+      "title": "Kejadian Aneh di Jasa Cuci & Tukar Pita \"Renyah Audio\"",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.603592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-keadaan-distopia.md",
+      "title": "Revolusi Detergen dan Konspirasi Kemeja Kusut",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.604095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-keadaan-utopia.md",
+      "title": "Detergen Ajaib dan Kota Tanpa Noda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.604592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kebahagiaan.md",
+      "title": "Ketika Kebahagiaan Dicuci Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.604592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kebijakan-pajak-baru.md",
+      "title": "Kisah Jasa Laundry dan Kebijakan Pajak Baru yang Mengocok Perut",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.605594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kebingungan.md",
+      "title": "Misteri Serba Salah di Toko Cuci dan Lipat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.605594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kebosanan.md",
+      "title": "Inovasi Gemilang CEO Jasa Laundry dan Perjuangan Melawan Kebosanan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.605594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kebun-sayur.md",
+      "title": "Sabun Cerdas dan Zucchini yang Terlalu Berkomitmen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.607041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kecambah.md",
+      "title": "Kecambah Misterius dan Kerajaan Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.607784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kedinginan.md",
+      "title": "Laundry dan Misteri Selimut Dingin",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.608286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kegalauan.md",
+      "title": "Jasa Laundry dan Sebuah Kegalauan yang Berbusa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.608841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kegiatan-merambah-pantai.md",
+      "title": "Usaha Cuci Pakaian dan Ekspedisi Pantai yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.608841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kehabisan-persediaan.md",
+      "title": "Misteri Deterjen yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.609843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kehausan.md",
+      "title": "Kehausan di Balik Pintu Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.609843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kehidupan-santai.md",
+      "title": "Kehidupan Santai di Tengah Revolusi Pencucian Pakaian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.609843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kekenyangan.md",
+      "title": "Laundry Lapar yang Merubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.611206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kelaparan.md",
+      "title": "Mesin Cuci dengan Kontrak Sepiring Nasi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.611206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kelelawar.md",
+      "title": "Laundry Kelelawar dan Kejadian yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.612206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kelomanghermit-crab.md",
+      "title": "Kelomang dan Revolusi Cuci Berkilau",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.612206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kendang-alat-musik.md",
+      "title": "Detergen dan Kendang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.613160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kepanasan.md",
+      "title": "Kering Tapi Tidak Pernah Basah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.613674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kepiting.md",
+      "title": "Kepiting, Jasa Cuci, dan Misteri Panci yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.614520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Cuci Kilat Kerang Keras",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.614520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-keripik.md",
+      "title": "Aroma Kesuksesan di Balik Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.614520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kerupuk.md",
+      "title": "Kerupuk, Kemeja, dan Konspirasi di Balik Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.615950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kesepian.md",
+      "title": "Mesin Cuci, Kesepian, dan Konspirasi Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.616390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kisah-petualangan.md",
+      "title": "Petualangan Berbusa di Balik Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.616892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kliping-berita.md",
+      "title": "Kertas Kusut dan Busa Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.617482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-koboi.md",
+      "title": "Detektif Pakaian dan Koboi Beraroma Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.618003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-koleksi-perangko.md",
+      "title": "Bisnis Pencucian dan Perangko: Kisah Absurd di Balik Kain Kotor",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.618497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kombinasi-warna.md",
+      "title": "Kekacauan Warna di Laundry Paling Canggih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.618497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-komputer-kuantum.md",
+      "title": "Laundry Kuantum dan Dilema Setrika Tak Terhingga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.619498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kopi-instan.md",
+      "title": "Aroma Kopi dan Seprai yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.619498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kosmetik.md",
+      "title": "Salon dan Laundry: Kesalahan yang Berakhir dengan Wajah Segar dan Kemeja Harum",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.619498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kota-bawah-tanah.md",
+      "title": "Strategi Cuci Bersih di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.620854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kriteria-barang-mewah.md",
+      "title": "Pelayanan Eksklusif Para Pencuci Barang Mewah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.621301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kuda-terbang.md",
+      "title": "Laundry dan Kuda dengan Sayap: Sebuah Bisnis di Udara",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.621301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kuliner-ekstrim.md",
+      "title": "Kuliner Ekstrem dan Deterjen Berperisa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.622310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kunang-kunang.md",
+      "title": "Kilau Layanan Cuci Kunang-Kunang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.622310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Deterjen Ekstra Wangi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.623357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Tengah Drama Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.623357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-lagu-pengantar-tidur.md",
+      "title": "Lembaga Pencucian dan Lullaby Internasional",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.624363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lampu-hemat-energi.md",
+      "title": "Waralaba Cuci Bersih Cahaya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.624363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lapangan-kosong.md",
+      "title": "Misteri Sabun Busuk di Lapangan Kosong",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.625373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-lauk-pauk.md",
+      "title": "Restoran Laundry dan Lauk Ayam Goreng",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.625983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-laut-dalam.md",
+      "title": "Jasa Laundry dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.625983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lelucon.md",
+      "title": "Petualangan Penuh Busa di Laundry Komedi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.626922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lemari-besi.md",
+      "title": "Lemari Besi Penuh Kaos Kotor",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.626922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-libur-panjang.md",
+      "title": "Libur Panjang dan Deterjen yang Membingungkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.627855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lorong-bawah-tanah.md",
+      "title": "Layanan Cuci dan Lorong Rahasia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.628348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-lukisan-abstrak.md",
+      "title": "Pembersih Kanvas dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.628348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-lukisan-gua.md",
+      "title": "Revolusi Bisnis Cuci Gua Modern",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.629350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Deterjen yang Terlalu Serius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.629350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-lupa.md",
+      "title": "Laundry Lupa Layanannya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.629350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-makan.md",
+      "title": "Restoran Laundry 24 Jam",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.630996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-makanan-fermentasi.md",
+      "title": "Bisnis Cuci Fermentasi Solusi Untuk Pakaian dan Kimchi Anda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.630996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-mandi.md",
+      "title": "Pembersih dan Pemandi Profesional: Sebuah Revolusi Layanan Multifungsi",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.630996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-manusia-masa-depan.md",
+      "title": "Laundry dan Evolusi Manusia Super Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.632015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-manusia-purba.md",
+      "title": "Laundry Zaman Batu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.632015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-marketing.md",
+      "title": "Strategi Marketing Sabun Yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.633040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-martabak.md",
+      "title": "Martabak dan Misi Besar Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.633040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-mata-uang-kuno.md",
+      "title": "Kekacauan di Laundry Koin Kuno",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.634065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-matahari-terbenam.md",
+      "title": "Detektif Laundry dan Misteri Matahari Terbenam yang Terlalu Cepat",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.634065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-matahari-terbit.md",
+      "title": "Detektif Pencucian dan Misteri Matahari Terbit",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.635090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-matematika.md",
+      "title": "Rumus Detergen dan Persamaan Paling Mengganggu Dunia Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.635090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-memasak.md",
+      "title": "Ketika Dapur Bertemu Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.636180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-membaca-terbalik.md",
+      "title": "Kehidupan Terbalik di Balik Laundry Express",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.636180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-membaca.md",
+      "title": "Perpustakaan Laundry dan Dilema Kaos Kaki Tunggal",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.637204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mengantuk.md",
+      "title": "Laundry yang Mengantuk dan Misteri Mesin Penyesuai Jam Biologis",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.637204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mengetik.md",
+      "title": "Mesin Cuci yang Mengetik Memoar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.638250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-menguap-ngantuk.md",
+      "title": "Misteri Mesin Cuci dan Kantuk Kolektif",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.639264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mental-baja.md",
+      "title": "Jasa Cuci dan Keajaiban Mental Baja",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.639264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mikroskop.md",
+      "title": "Revolusi Dunia Laundry di Bawah Mikroskop",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.640363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mimpi-buruk.md",
+      "title": "Mimpi Buruk Layanan Cuci Sipon",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.640363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-mimpi.md",
+      "title": "Laundry Mimpi dan Mesin Penghapus Stres",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.640363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-miniatur-hewan-plastik.md",
+      "title": "Misteri di Balik Jasa Cuci dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.641398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-minuman-non-alkohol.md",
+      "title": "Pertarungan Sabun dan Soda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.641398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-minuman-soda.md",
+      "title": "Panduan Membersihkan Dunia dengan Soda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.642419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-minyak-angin.md",
+      "title": "Sebuah Hari di Laundry Aromaterapi \"Luntur Wangi\"",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.642419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Cuci Bersih Monitor Tua",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.643444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-msg-monosodium-glutamat.md",
+      "title": "Laundry Rahasia dan Bumbu Penyedap",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.643444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-mumi-mesir.md",
+      "title": "Mumi Mesir dan Rahasia Bisnis Laundry Sempurna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.644533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-musik-instrumental.md",
+      "title": "Simfoni Serbuk Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.644533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-musim-gugur.md",
+      "title": "Rahasia Dedaunan dan Cuci Bersih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.645558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-nada-musik.md",
+      "title": "Jasa Pencucian Sonata",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.645558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-nafsu-makan.md",
+      "title": "Roti Lapis dan Mesin Cuci: Bisnis yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.645558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-nasi.md",
+      "title": "Laundry & Nasi: Sebuah Kisah Tentang Kesempurnaan Tak Tercapai",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.646582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-naskah-kuno.md",
+      "title": "Rahasia Naskah yang Terselip di Laundry Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.646582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-nelayan.md",
+      "title": "Perang Dingin Antara Deterjen dan Jala",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.647607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-nostalgia.md",
+      "title": "Aroma Kenangan yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.647607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-novel-klasik.md",
+      "title": "Mesin Cuci dan Rahasia Jane Austen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.648682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Misteri Mesin Cuci yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.648682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-obat-nyamuk.md",
+      "title": "Layanan Pencucian dan Rahasia Aroma Anti-Nyamuk Terlarang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.649706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-olahraga-tinju.md",
+      "title": "Detergen Knockout dan Sarung Tinju Beraroma Mawar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.649706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-otak-yang-cerdas.md",
+      "title": "Bisnis Laundry Dan Konsultan Otak Yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.650731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Keong dan Bisnis Cuci Sepatu yang Tidak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.650731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-papan-reklame.md",
+      "title": "Semua Bisa Dicuci Kecuali Rasa Malu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.651755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-paracetamol.md",
+      "title": "Bisnis Cuci dan Sakit Kepala: Sebuah Kisah Paracetamol yang Mengepel",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.651755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pasar-tradisional.md",
+      "title": "Petualangan Mesin Cuci dan Aroma Daging Beku",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.652845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pedang-plastik.md",
+      "title": "Pedang Plastik dan Deterjen yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.652845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-pejalan-kaki.md",
+      "title": "Misteri Pencucian dan Pejalan Kaki yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.653888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pelangi-sore.md",
+      "title": "Pencucian Pakaian dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.653888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-pembaca-berita.md",
+      "title": "Kisah Runtuhnya Dunia Karena Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.653888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-penemuan-bersejarah.md",
+      "title": "Kejayaan Cuci Karpet dan Misteri Batu Tua",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.654909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pengetahuan-trivia.md",
+      "title": "Keajaiban Mesin Cuci dan Kebijaksanaan Trivia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.654909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-penggemukan-ternak.md",
+      "title": "Bisnis Ternak Bersih dan Gemuk: Sebuah Petualangan Luar Biasa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.655933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-penghuni-apartemen.md",
+      "title": "Layanan Cuci Misterius di Apartemen Mawar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.655933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-penghuni-gua.md",
+      "title": "Laundry Zaman Batu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.657047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-penjual-kaki-lima.md",
+      "title": "Persaingan Panas Deterjen dan Kaki Lima",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.657047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-penyakit-karangan.md",
+      "title": "Laundry Misterius dan Epidemi \"Kain Kotor\"",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.658064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-penyu.md",
+      "title": "Penyu Yang Terobsesi Dengan Jasa Cuci Tercepat di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.658792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-perang-makanan.md",
+      "title": "Restoran Cucian dan Perang Spaghetti",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.658792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perayaan-tahun-baru.md",
+      "title": "Revolusi Detergen di Malam Tahun Baru",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.659803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-perbaikan-jalan.md",
+      "title": "Perusahaan Jalan Sempurna dan Duka Para Pengendara",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.659803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perbaikan-rumah.md",
+      "title": "Rahasia Kotoran yang Tak Mau Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.660814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Laundry dan Jalan yang Tak Pernah Berujung",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.661428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perikanan.md",
+      "title": "Kain Kotor dan Ikan Berkilau",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.662003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perisa-makanan-buatan.md",
+      "title": "Revolusi Rasa di Tumpukan Cucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.662564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perjalaman-antariksa.md",
+      "title": "Laundry Luar Angkasa dan Masalah Serbuk Bintang di Celana Dalam",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.663080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-perjalanan-darat.md",
+      "title": "Perjalanan Lintasan Sabun Terkutuk",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.663623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perjalanan-laut.md",
+      "title": "Laundry Kapal dan Rahasia Buih Lautan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.663623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-perjalanan-udara.md",
+      "title": "Maskapai Laundry dan Drama di Udara",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.664817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-permainan-kartu.md",
+      "title": "Kartu Kotor di Laundry Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.665451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-permainan-sulap.md",
+      "title": "Rahasia Deterjen Ajaib dan Trik Sulap yang Memusingkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.665451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-permainan-ular-tangga.md",
+      "title": "Strategi Kemenangan di Antara Noda dan Dadu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.666453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-permen-coklat.md",
+      "title": "Pencuci Coklat dan Misteri Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.666871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-permen-rasa-baru.md",
+      "title": "Rahasia Laundry dan Permen Rasa Sapi Panggang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.666871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Sabun dan Kementerian yang Lupa Tugasnya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.667873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-persilangan-hewan-antar-spesies.md",
+      "title": "Laundry Hewan dan Llama-O-Duck yang Mengagetkan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.667873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Daun Bersih dan Persilangan yang Salah Kaprah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.667873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pesawat-antik.md",
+      "title": "Misteri Sabun Premium dan Pesawat yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.669217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pesta-tidak-jelas.md",
+      "title": "Kekacauan Sabun dan Glitter di Balik Layanan Profesional",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.670056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-peta-dunia.md",
+      "title": "Peta Dunia Kotor dan Ambisi Laundry Internasional",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.670630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-petir-menyambar.md",
+      "title": "Petir, Pakaian, dan Kontrak yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.671140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-piano.md",
+      "title": "Layanan Cuci Piano dan Dilema Busa yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.671665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pikiran.md",
+      "title": "Laundry Pikiran dan Deterjen Kenangan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.672228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pintu-gerbang.md",
+      "title": "Kisah Revolusi Pintu Gerbang di Jasa Pencucian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.672228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-piring-terbang.md",
+      "title": "Laundry Orbit dan Piring Terbang di Atas Langit",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.673972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-pisau.md",
+      "title": "Pisau, Sabun, dan Sepak Terjang Laundry Rahasia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.674486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pistol-air.md",
+      "title": "Laundry Basah dan Konspirasi Pistol Air",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.674486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pizza.md",
+      "title": "Pizza dan Pakaian Bersih: Bisnis Revolusi Layanan Ganda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.675482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-plester-luka.md",
+      "title": "Perang Dingin Antar Pelanggan Laundry dan Klinik Luka",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.675991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Bisnis Jasa Cuci Paling Ambisius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.675991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-politik-nasional.md",
+      "title": "Di Balik Mesin Cuci: Sebuah Strategi Politik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.676994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-pomade.md",
+      "title": "Salon Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.676994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-poster-pengumuman.md",
+      "title": "Poster Hilang dan Cucian yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.676994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-printer-makanan-3D.md",
+      "title": "Rahasia di Balik Laundry dan Kuliner 3D",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.678525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-procrastination.md",
+      "title": "Misteri Terselubung di Laundry \"Santai Saja\"",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.679094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-protein-shake.md",
+      "title": "Detektif Protein dan Misteri Mesin Spin Kencang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.679816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-pupuk-kandang.md",
+      "title": "Usaha Bersih Tapi Bau",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.680385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-putri-duyung.md",
+      "title": "Jasa Cuci Kering dan Putri Duyung: Kisah Berbusa di Antara Sirip dan Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.681015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rakit.md",
+      "title": "Di Balik Bisnis Laundry dan Rakit: Sebuah Kisah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.681015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Sabun dan Rambu Sakral",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.682059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rambut-palsu.md",
+      "title": "Salon Kegagalan yang Nyaris Berhasil",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.682059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-ramuan-minuman.md",
+      "title": "Ramuan Bersih Tanpa Noda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.683139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ransum-makanan.md",
+      "title": "Bisnis Cuci dan Ransum: Ketika Noda dan Lapar Menjadi Satu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.683639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rasa-malas.md",
+      "title": "Revolusi Pencucian dan Klub Malas Internasional",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.683639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rasa-penasaran.md",
+      "title": "Misteri Mesin Cuci yang Berbisik Pelan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.683639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rasi-bintang.md",
+      "title": "Laundry Kosmik dan Pelanggan Zodiak",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.685139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rawa-yang-seram.md",
+      "title": "Pelanggan Terakhir dan Mesin Cuci yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.685139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rejeki-nomplok.md",
+      "title": "Detergen Rahasia dan Rejeki yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.686454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-reklamasi-pantai.md",
+      "title": "Bisnis Hebat yang Mengubah Pasir dan Pakaian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.686454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rempah-rempah.md",
+      "title": "Pencucian Baju dan Rempah-rempah: Bisnis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.687498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-rental-kendaraan-aneh.md",
+      "title": "Bisnis Cuci dan Rental Kendaraan Sambil Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.688142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-resep-nenek.md",
+      "title": "Rahasia Deterjen Nenek Clara",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.688663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-restoran.md",
+      "title": "Katering Cucian dan Drama Deterjen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.689191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ribuan-akun-gmail.md",
+      "title": "Misteri Bisnis Laundry dan Ribuan Gmail",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.689716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-robot.md",
+      "title": "Laundry Bot dan Misteri Noda yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.690316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rumah-kosong.md",
+      "title": "Rahasia Pencucian Misterius di Rumah Kosong",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.690316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-rusa.md",
+      "title": "Rusa, Busana, dan Sabun Berbusa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.691501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sambal-pedas.md",
+      "title": "Sambal Pedas dan Detergen Cerdas",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.691501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Dilema Cucian Kotor",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.691501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sarung-tangan.md",
+      "title": "Persekongkolan Sarung Tangan dan Jasa Pencucian Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.693520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-science-fiction.md",
+      "title": "Revolusi Laundry dan Mesin Cuci Nanokimia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.694132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-sejarah.md",
+      "title": "Mesin Cuci yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.694751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kebersihan dan Kejahatan: Di Mana Cuci Bersih adalah Kunci Dominasi Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.695426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-selfie.md",
+      "title": "Revolusi Laundry dan Selfie",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.695426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-semak-belukar.md",
+      "title": "Satu Hari di Usaha Cuci Semak Belukar Bersama Pak Joni",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.695426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-semboyan-perusahaan.md",
+      "title": "Deterjen dan Filosofi Hidup",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.696893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-senapan-mainan.md",
+      "title": "Pencucian Terbaik dan Senapan Paling Tidak Berbahaya di Dunia",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.697404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-seniman-jalanan.md",
+      "title": "Layanan Cuci Pakaian dan Manifesto Cat Semprot",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.697932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Mesin Cuci yang Mengejar Deadline",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.697932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sepatu-roda.md",
+      "title": "Pelanggan Cuci Kilat dan Sepatu Roda Berkecepatan Licin",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.698844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sepeda-onthel.md",
+      "title": "Layanan Cuci Sepeda Onthel dengan Kode Rahasia Noda",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.698844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-serangan-hama.md",
+      "title": "Kekacauan di Toko Cuci Bersih dan Serangan Hama Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.699879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-serangga.md",
+      "title": "Serangga dan Rahasia Agen Pencuci Terselubung",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.699879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-siaran-radio.md",
+      "title": "Kampanye Radio yang Mencuci Bersih Segalanya (Kecuali Pikiran Anda)",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.699879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sinar-laser.md",
+      "title": "Bisnis Cemerlang dan Celana Cemerlang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.701369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-singkongubi.md",
+      "title": "Singkong Luntur di Laundry Paling Terpercaya",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.702137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sinyal-asap.md",
+      "title": "Perusahaan Pencucian Asap dan Kebingungan Pelanggan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.702137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sirkus.md",
+      "title": "Detergen Ajaib dan Sirkus yang Kehilangan Celana",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.703061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sistem-operasi-DOS.md",
+      "title": "Detergen yang Tak Pernah Install Driver",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.703568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sketsa-wajah.md",
+      "title": "Sketsa Wajah untuk Baju yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.703568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-skripsi-mahasiswa.md",
+      "title": "Laundry dan Skripsi: Kisah Pencucian Akademis",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.704570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-soto-jenis-baru.md",
+      "title": "Rahasia Soto Polishing dan Bisnis Laundry Nano-Fiber",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.704570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-sound-effects.md",
+      "title": "Pencucian Pakaian dan Simfoni Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.704570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-spidol-warna.md",
+      "title": "Warna-Warni Kain Kotor dan Dilema Spidol Permanent",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.706087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Bus yang Berbau Lemon",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.706731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-suara-atau-jejak-hewan.md",
+      "title": "Detektif Cucian dan Jejak Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.707909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-suara-bising.md",
+      "title": "Layanan Cuci yang Terlalu Berisik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.708419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-suara-jangkrik.md",
+      "title": "Jasa Pencucian dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.708911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-sumber-energi.md",
+      "title": "Energi Bersih dan Kaus Putih yang Tidak Bersih-Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.708911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sumpit.md",
+      "title": "Pencucian Sumpit dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.709913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sungai.md",
+      "title": "Misteri Sungai yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.709913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-sunyi-senyap.md",
+      "title": "Bisikan Mesin Cuci dan Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.710990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-supermarket.md",
+      "title": "Sebuah Sistem Keanggotaan yang Sangat Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.711508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-supernova-bintang.md",
+      "title": "Jasa Pencucian Kosmik dan Masalah Supernova",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.712012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-surat-dalam-botol.md",
+      "title": "Jasa Cuci dan Botol yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.712516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-surplus-panen.md",
+      "title": "Strategi Pencucian yang Terlalu Bersih untuk Surplus Panen",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.713025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-suvenir-wisata.md",
+      "title": "Pencucian Eksklusif untuk Suvenir yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.713594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-taman-bunga-liar.md",
+      "title": "Rahasia Sabun yang Menumbuhkan Mawar",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.713594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tambak-ikan.md",
+      "title": "Kisah Sabun Ikan dan Ember Penuh Misteri",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.713594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tanaman-karnivora.md",
+      "title": "Layanan Cuci Kilat dan Kasus Tanaman Pemakan Pakaian",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.715087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tanaman-langka.md",
+      "title": "Misteri Daun Neon dan Laundry Eksklusif",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.715087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman yang Dapat Membersihkan Baju Anda Sebelum Kering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.716089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tanda-baca-tambahan.md",
+      "title": "Mesin Cuci dan Misteri Tanda Baca Tak Berguna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.716089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tanda-tangan.md",
+      "title": "Kontrak Cuci Pakaian yang Menandatangani Diri Sendiri",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.717118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tarian-hujan.md",
+      "title": "Tarian Hujan dan Misteri Deterjen yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.717118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Detergen yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.718176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tata-bahasa.md",
+      "title": "Pusat Tata Bahasa dan Laundry: Kain Kotor dan Kalimat Tak Beraturan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.718786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-teka-teki.md",
+      "title": "Penghapusan Noda dan Misteri Kaus Kaki yang Hilang",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.718786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-telegram.md",
+      "title": "Layanan Pencucian dan Telegram Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.718786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-telepati.md",
+      "title": "Telepati Kotor di Laundry Bersih",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.720092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-telur-mata-sapi.md",
+      "title": "Pancuran Kuning di Tengah Kekacauan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.720749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-tenaga-nuklir.md",
+      "title": "Detergen Fusi dan Revolusi Bisnis Laundry",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.721354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-teropong.md",
+      "title": "Petualangan Jasa Cuci dan Klub Pengamat Langit",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.721968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tersandung.md",
+      "title": "Strategi Pencucian Pakaian dan Konspirasi Tersandung yang Cerdas",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.722435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tidur.md",
+      "title": "Penemuan Revolusioner di Balik Jasa Cuci Tidur",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.722435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-toko-buku-loak.md",
+      "title": "Paradoks Deterjen dan Buku yang Lupa Diri",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.723436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tokoh-figuran.md",
+      "title": "Laundry dan Kehidupan Figuran yang Menumpuk",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.723436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Dan Laundry Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.724679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-traktiran.md",
+      "title": "Diskon Detergen dan Perjanjian Traktiran Ajaib",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.725219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-traktor.md",
+      "title": "Traktor yang Selalu Bersih di Kota Dempul",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.725219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-trenggiling.md",
+      "title": "Trenggiling dan Misteri Deterjen yang Berkilauan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.726206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-tulisan-sandi.md",
+      "title": "Rahasia di Balik Mesin Cuci yang Berdecit",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.726206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-turis-dari-planet-lain.md",
+      "title": "Turis Asing dan Perang Dingin Mesin Cuci",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.727208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-udara-pegunungan.md",
+      "title": "Bisnis Pencucian yang Menghirup Udara Pegunungan",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.727208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-ukiran-tangan.md",
+      "title": "Tangan Bersih, Tangan Bermakna",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.727208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-vampir.md",
+      "title": "Detergen Rahasia Para Drakula",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.728465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-vitamin-C.md",
+      "title": "Waralaba Pencucian dan Kekuatan Vitamin C",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.728465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-waktu.md",
+      "title": "Layanan Laundry dan Paradoks Pencucian Waktu",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.729468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-warung-pojok.md",
+      "title": "Persekutuan Kain Kotor dan Gorengan Misterius",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.730001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Laba-Laba Laundry dan Misteri Bulu di Mesin Pengering",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.730647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-wisata-alam.md",
+      "title": "Wisata Alam, Detergen Ekstra, dan Misteri Tanpa Busa",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.730647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jasa-pencucian-wisata-kota.md",
+      "title": "Wisata Laundry Keliling: Petualangan Menghapus Noda dan Mencuci Cerita",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.731649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-zebra.md",
+      "title": "Zebra dalam Drama Sabun",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.731649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jasa-pencucian-zombie.md",
+      "title": "Laundry dan Mayat Hidup dalam Harmoni yang Aneh",
+      "path": "chatgpt/benda/Jasa Pencucian/jasa-pencucian-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.731649+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1776,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1776,
+  "lastUpdated": "2025-05-09T03:21:47.635904+00:00"
+}

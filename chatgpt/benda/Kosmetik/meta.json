@@ -1,0 +1,3512 @@
+{
+  "name": "Kosmetik",
+  "path": "chatgpt/benda/Kosmetik",
+  "files": [
+    {
+      "name": "kosmetik-Ayam.md",
+      "title": "Ayam, Lipstik, dan Rahasia di Balik Pewarna Alami",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.987801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Balon-Udara.md",
+      "title": "Balon Udara, Lipstik, dan Kecantikan di Atas Awan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.987801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Ban-Bekas.md",
+      "title": "Revolusi Kecantikan Ban Bekas",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.988926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Bantal-Guling.md",
+      "title": "Eksperimen Kecantikan dan Bantal Guling Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.988926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Batu-Bata.md",
+      "title": "Rahasia Di Balik Lipstik dan Bata Bata Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.988926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Bawang-Putih.md",
+      "title": "Perang Wangi: Kosmetik Bawang Putih dan Revolusi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.990372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Bebek.md",
+      "title": "Bebek Lipstik dan Skandal Kompetisi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.990372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Beras.md",
+      "title": "Kosmetik, Beras, dan Misteri di Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.991523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Botol-Kaca.md",
+      "title": "Perjalanan Luar Biasa Sebuah Serum Anti-Penuaan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.991523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Buku-Catatan.md",
+      "title": "Rahasia di Balik Lipstik dan Buku Catatan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.992559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Bunga-Mawar.md",
+      "title": "Rahasia Mawar di Parfum Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.992559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Cendol.md",
+      "title": "Salep Kecantikan dan Cendol Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.993724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Cermin.md",
+      "title": "Cermin Kebenaran dan Lipstik yang Hilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.994841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Cokelat-Batangan.md",
+      "title": "Kompetisi Kecantikan dan Cokelat Batangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.994841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Daftar-belanja.md",
+      "title": "Lipstik, Maskara, dan Misteri Daftar Belanja yang Hilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.995940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Kosmetik Revolusi Peradaban",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.996469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Donat.md",
+      "title": "Rahasia Lipstik Donat: Kisah Sebuah Revolusi Palsu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.996469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Drama-Radio.md",
+      "title": "Lipstik Rahasia di Balik Drama Radio",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.997782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Ember-air.md",
+      "title": "Kompetisi Kosmetik dan Ember Air",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.997782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Gamelan.md",
+      "title": "Revolusi Rias Wajah Dan Gong",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.997782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Gelas.md",
+      "title": "Revolusi Kecantikan di Toko Gelas",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.998803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Gudang.md",
+      "title": "Revolusi Kosmetik di Gudang Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.999830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Halaman-rumah.md",
+      "title": "Kejadian Aneh di Kompetisi Halaman Paling Glamor",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.999830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Ikan-tuna.md",
+      "title": "Rahasia di Balik Krim Wajah Aroma Tuna",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.000846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kecantikan yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.000846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Jam-Dinding.md",
+      "title": "Jam Dinding dan Lipstik yang Hampir Membuat Perjanjian Damai",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.001902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Jendela.md",
+      "title": "Salon Kecantikan dengan Pandangan Kejutan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.001902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Jeruk.md",
+      "title": "Jeruk Konspirasi dan Lipstik Beraroma Lemon",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.002917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kacang.md",
+      "title": "Revolusi Kacang dan Lipstik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.002917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kalkulator.md",
+      "title": "Lipstik Logaritma dan Rumus Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.002917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kambing.md",
+      "title": "Salon Kecantikan dan Kambing yang Terlalu Cantik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.004365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kasur.md",
+      "title": "Rahasia Kasur Berwajah Cantik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.004365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kebun-binatang.md",
+      "title": "Lipstik Panda dan Maskara Flamingo",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.005316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Keju.md",
+      "title": "Peluncuran Produk Kecantikan dari Keju Premium",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.005316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kendi-Tanah-Liat.md",
+      "title": "Peluncuran Kosmetik Revolusioner di Tengah Drama Kendi Tanah Liat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.006220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kentang-Goreng.md",
+      "title": "Sekarat di Antara Lipstik dan Kentang Goreng",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.006220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kerajinan-tangan.md",
+      "title": "Kejadian Aneh di Kompetisi Lipstik dan Origami Nasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.007157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Keranjang.md",
+      "title": "Keranjang Kosmetik dan Misteri Lipstik Menghilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.007157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kereta-Api.md",
+      "title": "Lipstik Kereta Ekspres: Kisah Bisnis dan Rel yang Beradu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.007157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kertas.md",
+      "title": "Lipstik Dan Memo Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.008519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Kipas-Angin.md",
+      "title": "Peluncuran Kosmetik di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.008519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Kopi-Bubuk.md",
+      "title": "Ketika Kopi Bubuk Bertemu dengan Maskara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.008519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Korek-Api.md",
+      "title": "Lipstik Api dan Maskara Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.009859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kue-lebaran.md",
+      "title": "Lipstik, Syrup, dan Misteri Kue Nastar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.009859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Kunci-Gembok.md",
+      "title": "Lipstik dan Gembok Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.010841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Lampu-Minyak.md",
+      "title": "Rahasia Wajah Glowing di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.010841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Lem-Uhu.md",
+      "title": "Formula Rahasia di Balik Kompetisi Kecantikan Kota Kecil",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.010841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Lilin.md",
+      "title": "Wajah Mengkilap dan Lilin yang Licin",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.011843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Lonceng.md",
+      "title": "Klinik Kecantikan dan Misteri Lonceng Berbunyi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.011843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Madu-Murni.md",
+      "title": "Kosmetik Rahasia Madu Murni dan Kompetisi Kecantikan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.011843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Mainan-Anak-anak.md",
+      "title": "Rahasia Lipstik Glow-in-the-Dark dan Robot Dino Tertawa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.013577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Mangga.md",
+      "title": "Kompetisi Lipstik Mangga dan Skandal di Baliknya",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.014038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Meja.md",
+      "title": "Kompetisi Meja dan Kosmetik yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.014500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Menu-sarapan.md",
+      "title": "Revolusi Kosmetik Sarapan Pagi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.014500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Mie-Instan.md",
+      "title": "Sekolah Kecantikan dan Mie Instan: Revolusi Dua Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.015362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Nanas-Kaleng.md",
+      "title": "Aroma Wajah Tropis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.015362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Nyamuk.md",
+      "title": "Operasi Rahasia Nyamuk Tanpa Cela",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.016276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Obeng.md",
+      "title": "Operasi Makeover dan Obeng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.016276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Oreo.md",
+      "title": "Kompetisi Kosmetik dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.017379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Pakan-Ternak.md",
+      "title": "Industri Kecantikan dan Revolusi Jerami Beraroma Lavender",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.017819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Paku.md",
+      "title": "Revolusi Kecantikan di Toko Bangunan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.017819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Panci.md",
+      "title": "Panci, Bedak, dan Salon Kecantikan Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.018700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Patung.md",
+      "title": "Salon Para Patung dan Fenomena Kosmetik Abadi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.018700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Pelelangan.md",
+      "title": "Pelelangan Serum Ajaib dan Misteri Aroma Alpukat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.018700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Permen-Karet.md",
+      "title": "Rahasia Wajah Segar dan Napas Manis di Balik Perusahaan Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.019702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Piring.md",
+      "title": "Salep Ajaib dan Piring Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.020359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Pisang.md",
+      "title": "Pisang dan Lipstik dalam Perang Dingin Dunia Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.021383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Pohon-kelapa.md",
+      "title": "Rahasia Kecantikan Dari Pulau Kelapa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.021383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Roti-Bakar.md",
+      "title": "Salon Roti Bakar dan Bedak Wajah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.021383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Roti-Tawar.md",
+      "title": "Revolusi Kosmetik dan Roti Tawar di Kampung Seribu Aroma",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.022766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sabun.md",
+      "title": "Konspirasi Sabun dan Kosmetik di Hotel Bintang Lima",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.023254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sandal-Jepit.md",
+      "title": "Rahasia Sandal Jepit Berteknologi Tinggi dan Lipstik Anti-Kiamat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.023731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sapi.md",
+      "title": "Rahasia Sapi Berlipstik di Tengah Kota",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.023731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sapu-Lidi.md",
+      "title": "Sekolah Kosmetik dan Sapu Lidi: Revolusi Kecantikan atau Kegilaan Total?",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.024820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Selai-Kacang.md",
+      "title": "Rahasia Kecantikan dan Selai Kacang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.024820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Selang-Air.md",
+      "title": "Kompetisi Make-up Berbasis Selang Air di Desa Tepi Hujan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.025823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Semangka.md",
+      "title": "Revolusi Kecantikan dan Semangka",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.025823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sendok-garpu.md",
+      "title": "Kompetisi Seni Kuliner Wajah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.025823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sepatu.md",
+      "title": "Sepatu Berkilau dan Lipstik Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.027205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Setrika.md",
+      "title": "Spa Wajah dan Pelicin Pakaian: Sebuah Kegagalan yang Terencana",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.027205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi dan Lipstik Anti Gravitasi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.028184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sisir.md",
+      "title": "Revolusi Sisir Beraroma Almond",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.028184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Sofa.md",
+      "title": "Rapat Darurat di Emporium Sofistikasi dan Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.028184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Sosis.md",
+      "title": "Riasan Sosis: Revolusi Industri Kecantikan dan Kuliner",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.029766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Sprei.md",
+      "title": "Sprei dan Lipstik dengan Plot yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.029766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Susu-Kaleng.md",
+      "title": "Misteri Kosmetik dan Susu Kaleng di Balik Layar Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.029766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Tanaman-hias.md",
+      "title": "Paradoks Lipstik dan Monstera",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.029766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Tas-Sekolah.md",
+      "title": "Rahasia di Balik Lipstik dan Ransel",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.031208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Teh-Hijau.md",
+      "title": "Rahasia Teh Hijau dan Kosmetik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.031932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Telur-Asin.md",
+      "title": "Kompetisi Wajah Segar dengan Telur Asin dan Lipstik Aroma Ikan Teri",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.031932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Tempe-Bacem.md",
+      "title": "Revolusi Tempe Bacem dalam Dunia Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.031932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Terompet.md",
+      "title": "Kompetisi Terompet Kosmetik Internasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.033213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Topi-Jerami.md",
+      "title": "Kompetisi Kecantikan di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.033213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Uang-receh.md",
+      "title": "Lipstik, Koin, dan Konspirasi Warung Kecil",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.033213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-Udang-Goreng.md",
+      "title": "Rahasia Kecantikan Udang Goreng",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.034215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Wortel.md",
+      "title": "Revolusi Kecantikan dan Wortel Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.034215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-Yoghurt.md",
+      "title": "Revolusi Wajah Berlapis Yoghurt",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.035536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-action-figure.md",
+      "title": "Operasi Rahasia di Balik Bedak dan Plastik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.035536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-akrobat.md",
+      "title": "Sirkus Lipstik dan Bedak",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.035536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-akuarium.md",
+      "title": "Rahasia Riasan Duyung dan Manajer Akuarium yang Penuh Ambisi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.036777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-album-foto.md",
+      "title": "Salon Kecantikan dan Album Foto Misteri",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.036777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-alien-miskroskopis.md",
+      "title": "Lipstik Alien dan Revolusi Kecantikan Nano",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.037698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-alternatif-dari-internet.md",
+      "title": "Ketika Lipstik Menjadi Mata Uang Virtual",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.037698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-alun-alun.md",
+      "title": "Alun-Alun dan Lipstik yang Membingungkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.037698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-alur-cerita.md",
+      "title": "Rahasia Maskara yang Mengubah Jalan Hidup",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.038700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-anggota-DPR.md",
+      "title": "Skandal Lipstik dan Sidang Anggaran",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.038700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-angin-ribut.md",
+      "title": "Rahasia Lipstik Anti Angin Ribut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.039985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-angin.md",
+      "title": "Angin Kosmetik dan Revolusi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.039985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-anjing-laut.md",
+      "title": "Revolusi Lipstik dan Anjing Laut di Pantai Utara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.039985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-arsip-digital.md",
+      "title": "Lipstik Rahasia dan Arsip Digital yang Memecahkan Segalanya",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.041409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-arsip-rahasia.md",
+      "title": "Lipstik Konspirasi di Balik Laci Arsip Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.042400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-asam-cuka.md",
+      "title": "Rahasia Kecantikan yang Menusuk Hidung",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.042400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-asuransi-yang-tidak-umum.md",
+      "title": "Birokrasi Lipstik dan Polis Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.043444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Lipstik Ajaib",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.043444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-awan-mendung.md",
+      "title": "Riasan Terakhir di Tengah Langit Kelabu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.044457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ayam-goreng.md",
+      "title": "Ayam Goreng dan Lipstik Warna Sambal",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.044457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-badai-salju.md",
+      "title": "Salon Kecantikan di Tengah Badai Salju",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.044457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bajak-laut.md",
+      "title": "Kapal Bajak Laut dan Perang Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.045482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-baju-baru.md",
+      "title": "Kompetisi Kosmetik dan Baju Baru Paling Membingungkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.045482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-baju-bekas.md",
+      "title": "Kosmetik Antibau dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.046507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-baju-hazmat.md",
+      "title": "Kehebohan di Balik Masker Anti-Radiasi Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.046507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bakso.md",
+      "title": "Revolusi Kulit Wajah dan Rasa Bakso",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.047531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-balsem-gosok.md",
+      "title": "Rahasia Balsem Gosok Multiguna dan Kosmetik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.047531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-banjir.md",
+      "title": "Lipstik Anti Banjir dan Misteri Salon Terapung",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.048556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lipstik Warna Tidak Terlihat dan Mesin Pembuat Asap untuk Selfie",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.048556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-barang-retro.md",
+      "title": "Lipstik dan Jam Dinding Disco: Sebuah Kisah Persaingan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.049587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-barang-teraneh-yang-dijual-online.md",
+      "title": "Bisnis Lipstik Anti-Gravitasi dan Kacamata untuk Melihat Udara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.049587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bayangan.md",
+      "title": "Bayangan yang Menolak Tampil di Cermin",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.049587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bedak-talkum.md",
+      "title": "Konspirasi Kosmetik dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.050604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bekal-makanan.md",
+      "title": "Rahasia di Balik Lipstik Rasa Nasi Goreng",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.050604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bekal-piknik.md",
+      "title": "Piknik Wajah Sempurna",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.051625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-belalang.md",
+      "title": "Perjalanan Kosmetik dan Belalang Menuju Panggung Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.051625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-belanja-bulanan.md",
+      "title": "Strategi Belanja Bulanan yang Mengubah Dunia Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.052649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-benda-luar-angkasa-supermassive.md",
+      "title": "Lipstik Galaksi dan Misteri Lubang Hitam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.052649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-berenang.md",
+      "title": "Kolam Renang dan Alis Permanen: Tragedi Kosmetik di Klub Renang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.053681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-berita-dunia.md",
+      "title": "Krim Wajah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.054023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-berjalan-mundur.md",
+      "title": "Salon Kecantikan Berjalan Mundur",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.054706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-berkedip.md",
+      "title": "Perusahaan Maskara yang Mengklaim Bisa Mengubah Hidup Anda (Secara Harfiah)",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.054706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-berkemah.md",
+      "title": "Lipstik di Tengah Hutan Pancawarna",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.055725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-berkeringat.md",
+      "title": "Rahasia di Balik Peluncuran Produk Kosmetik Anti-Berkeringat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.055725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-berlari.md",
+      "title": "Lipstik Cepat untuk Lari Maraton",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.055725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bernyanyi.md",
+      "title": "Kompetisi Lipstik dan Lagu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.056767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bersih-bersih-mingguan.md",
+      "title": "Revolusi Wajah Bersih dan Lantai Kinclong",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.056767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bersin.md",
+      "title": "Seminar Kecantikan dan Krisis Bersin Nasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.057856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-beruang.md",
+      "title": "Beruang Foundation dan Blush Saga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.057856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bicara-cepat.md",
+      "title": "Persaingan Ketat di Salon Kilat Tanpa Ampun",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.058881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bintang-jatuh.md",
+      "title": "Malam yang Penuh Glitter Kosmetik dan Meteor",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.058881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bintang-laut.md",
+      "title": "Rahasia Kecantikan Bintang Laut di Festival Glamour Laut Dalam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.058881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-biografi.md",
+      "title": "Rahasia Riasan dan Sejarah yang Tak Pernah Ditulis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.059897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-bioluminescence.md",
+      "title": "Cahaya Ajaib di Balik Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.059897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-biskuit.md",
+      "title": "Rahasia di Balik Lipstik Rasa Biskuit",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.060918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bisnis-kripto-abal-abal.md",
+      "title": "Lipstik Kripto dan Skema Ponzi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.060918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik dan Revolusi Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.061949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bonus-pembelian.md",
+      "title": "Rahasia Besar di Balik Bonus Lipstik Gratis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.061949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-buah-ara.md",
+      "title": "Rahasia Kecantikan Buah Ara dan Kontroversi Krim Anti-Penuaan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.062973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-buah-labu.md",
+      "title": "Festival Kecantikan Labu dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.062973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-buah-segar.md",
+      "title": "Rahasia Di Balik Masker Wajah Pisang yang Tidak Pernah Matang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.062973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-budaya-amerika-americana.md",
+      "title": "Lipstik dan Legenda Jalan Raya 66",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.063997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-budaya-jepang.md",
+      "title": "Kabuki Mask dan Rahasia Kecantikan yang Tertukar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.063997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-budaya-mesir-kuno.md",
+      "title": "Masker Cleopatra dan Misteri Bedak Dewa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.065021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Kecantikan Mesopotamia dan Kekacauan di Toko Kosmetik Modern",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.065021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-budaya-viking.md",
+      "title": "Pusat Kebugaran Wajah Viking dan Lipstik Beraroma Kapal Perang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.066000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Wajah Sempurna dan Misteri Buku Manual Tersulit di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.066689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-bulan-purnama.md",
+      "title": "Malam Purnama dan Lipstik yang Tak Bisa Kendalikan Diri",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.066689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-burung-bangau.md",
+      "title": "Burung Bangau dan Revolusi Kosmetik yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.067636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-burung-merak.md",
+      "title": "Salon Kecantikan dan Burung Merak di Tengah Konspirasi Wangi-Wangian",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.067636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-burung-merpati-pos.md",
+      "title": "Lipstik, Merpati, dan Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.067636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-burung-pemakan-bangkai.md",
+      "title": "Lipstik, Burung Bangkai, dan Konferensi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.069025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-burung-unta.md",
+      "title": "Salon Kecantikan Burung Unta dan Lipstik Anti-Lari",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.069025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-cabai.md",
+      "title": "Rahasia Lipstik Pedas di Balik Layar Industri Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.069882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-catatan-kecil.md",
+      "title": "Rahasia Bedak Ajaib di Balik Salon Kecil Jalan Mawar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.069882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-cegukan.md",
+      "title": "Perang Cegukan di Tengah Revolusi Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.069882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perebutan Lipstik Warna Mithril",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.071271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-cerita-pendek.md",
+      "title": "Fenomena Lipstik Tak Kasat Mata",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.071271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-cerobong-asap.md",
+      "title": "Misteri Bedak Asap di Desa Pucat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.072710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-daging-sapi-wagyu-termahal.md",
+      "title": "Sekolah Kuliner Kosmetik Wagyu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.073931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-danau.md",
+      "title": "Danau Lipstik dan Misteri Kecantikan Sepintas",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.074305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-daur-ulang.md",
+      "title": "Lipstik Limbah dan Maskara Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.074791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-desain-font.md",
+      "title": "Rahasia Tipografi Wajah dan Revolusi Lipstik Helvetica",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.075268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-desain-logo.md",
+      "title": "Pemberontakan Lipstik dan Logo yang Tak Terlihat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.075268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-dinding-tembok.md",
+      "title": "Rahasia Tembok dengan Foundation 12-Lapis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.076271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-donasisumbangan.md",
+      "title": "Lipstik yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.076603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-dosen-filsafat.md",
+      "title": "Seminar Lipstik dan Logika",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.076603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-drama-berseri.md",
+      "title": "Serial Kosmetik: Pembersih Wajah dan Dilema Kehidupan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.077605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-drama-sekolah.md",
+      "title": "Hari Dimana Eyeliner Menentukan Nilai Ujian",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.077605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-drum-alat-musik.md",
+      "title": "Salon Drumbeat Estetika dan Kekacauan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.077605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ekonomi-global.md",
+      "title": "Maskara Ekonomi dan Lipstik Kapitalisme",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.078876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ensiklopedia.md",
+      "title": "Rahasia Kulit Mulus dan Ensiklopedia yang Hilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.079596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-es-krim.md",
+      "title": "Kecantikan Dingin di Balik Lensa Es Krim",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.080100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-es-teh.md",
+      "title": "Es Teh dan Palet Warna Wajah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.080100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-etalase-toko.md",
+      "title": "Revolusi Kosmetik di Etalase Toko Bu Rahmi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.081019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-fairytaledongeng.md",
+      "title": "Salon Tiga Belas dan Misteri Serum Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.081019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-fans-club.md",
+      "title": "Klub Penggemar dan Maskara Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.082021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-fenomena-pasang-surut.md",
+      "title": "Salon Tepi Pantai dan Rahasia Pasang Surut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.082021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-film-berbiaya-murah.md",
+      "title": "Lipstik yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.082021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-film-kartun.md",
+      "title": "Skandal Lipstik di Dunia Animasi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.083348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-firaun-mesir.md",
+      "title": "Rahasia Lipstik Cleopatra di Balik Pembangunan Piramida",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.083864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-fosil.md",
+      "title": "Riasan Purba dan Rahasia Fosil Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.083864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-funitur-jenis-baru.md",
+      "title": "Kursi Multifungsi dan Lipstik Beraroma Bawang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.084874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-galaksi-bintang.md",
+      "title": "Klinik Kecantikan Kosmos",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.084874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-game-komputer.md",
+      "title": "Toko Kosmetik Virtual dan Kompetisi Krim Wajah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.086048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gang-kecil.md",
+      "title": "Gang Kecil dan Lipstik Paling Menyebalkan di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.086048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-garam-himalaya.md",
+      "title": "Garam Himalaya dan Maskara Kebingungan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.087156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gas-mulia.md",
+      "title": "Lipstik Neon dan Balada Gas Mulia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.087156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gaun-malam.md",
+      "title": "Dunia Kecantikan dan Gaun Malam yang Tersesat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.088160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gaya-hidup-alternatif.md",
+      "title": "Kecantikan Adalah Gaya Hidup Alternatif yang Tak Pernah Anda Duga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.088160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gaya-potongan-rambut.md",
+      "title": "Konspirasi Hairdresser dan Lipstik yang Terlalu Serius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.089228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gedung-bertingkat.md",
+      "title": "Lipstik di Balik Jendela Lantai 57",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.090226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gelembung-sabun.md",
+      "title": "Perusahaan Sabun dan Lipstik yang Hampir Menguasai Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.090570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-geografi.md",
+      "title": "Peta Wajah dan Lipstik Benua",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.090570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gerakan-lambat.md",
+      "title": "Salon Lambat dan Revolusi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.091572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gerhana-bulan.md",
+      "title": "Konspirasi Gerhana dan Lipstik Abadi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.091572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-gerimis.md",
+      "title": "Rahasia di Balik Lipstik Anti-Gerimis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.092765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gitar.md",
+      "title": "Konser Glam dan Rahasia Lipstik Ajaib",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.092765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-golf-atau-olahraga-mahal-lain.md",
+      "title": "Rahasia Wajah Mulus di Lapangan Golf",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.093675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gosip-selebriti.md",
+      "title": "Serum Ajaib dan Skandal Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.094229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-gunung-berapi.md",
+      "title": "Lipstik Lava dan Revolusi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.095108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-halilintar.md",
+      "title": "Rahasia Dibalik Maskara Anti-Halilintar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.095605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-halte-bus.md",
+      "title": "Kosmetik Revolusioner dan Halte Bus yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.095605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-hantu.md",
+      "title": "Salon Cantik Hantu dan Logika yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.096608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-harapan.md",
+      "title": "Harapan dalam Botol Lipstik Berwarna \"Optimisme Cerah\"",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.096608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-harmonika.md",
+      "title": "Harmoni Lipstik dan Nada Harmonik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.096608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-harta-karun.md",
+      "title": "Lipstik, Maskara, dan Peta Harta Karun",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.098083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-helm.md",
+      "title": "Pelindung Wajah dan Revolusi Blush On",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.098591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-hewan-purba.md",
+      "title": "Lipstik Trilobita dan Perjuangan di Salon Zaman Kapur",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.099150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-hujan-es.md",
+      "title": "Lipstik Tahan Badai",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.099695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-hukum-fisika.md",
+      "title": "Lipstik Gravitasi dan Maskara Kuantum",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.100186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Lipstik dan Huruf Baru",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.100691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-hutan-lebat.md",
+      "title": "Lipstik di Tengah Rimba Tropis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.100691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-hutan-yang-lebat.md",
+      "title": "Sekelumit Lipstik di Hutan Tropis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.100691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ikan-asin.md",
+      "title": "Rahasia Wajah Glowing dan Aroma Dapur di Balik Layar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.102087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ikan-hias.md",
+      "title": "Lipstik untuk Ikan Cupang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.102087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-ikan-hiu.md",
+      "title": "Lipstik Hiu dan Rahasia Kecantikan di Samudra Selatan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.103446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ikan-mas.md",
+      "title": "Paten Serum Wajah Ikan Mas: Revolusi Kosmetik atau Kesalahan Fatal?",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.103446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-isi-dompet.md",
+      "title": "Strategi Pemasaran Lipstik yang Membingungkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.104705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-isi-kulkas.md",
+      "title": "Rahasia Lipstik dan Keju Mozarella",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.104705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-isyarat-tangan.md",
+      "title": "Rahasia Besar di Balik Kompetisi Rias Wajah Internasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.105708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-iuran-warga.md",
+      "title": "Kosmetik Revolusioner dan Iuran Warga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.105708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-jalan-buntu.md",
+      "title": "Lipstik Hilang di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.106553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-jasa-pencucian.md",
+      "title": "Rahasia Wajah Bersinar di Mesin Cuci",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.106553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Salon Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.107765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Lipstik Ajaib di Kampung Merona",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.108357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-junk-food.md",
+      "title": "Lipstik Ayam Goreng dan Drama di Dunia Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.108897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kabut-tebal.md",
+      "title": "Kabut Kosmetik dan Konspirasi Salon di Kota Beruap",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.109459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kacamata-baca.md",
+      "title": "Sekolah Kecantikan dan Kacamata Membaca",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.109459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kacamata.md",
+      "title": "Salon Penuh Misteri dan Kacamata Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.110372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kaligrafi.md",
+      "title": "Kompetisi Rias Wajah dan Kaligrafi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.110372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kamus.md",
+      "title": "Kamus Kosmetik dan Revolusi Wajah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.110372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kantin-sekolah.md",
+      "title": "Kontroversi Lip Gloss di Kantin SMP Negeri 13",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.111769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kantong-baju.md",
+      "title": "Ketika Kosmetik dan Kantong Baju Berkolaborasi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.111769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kapal-karam.md",
+      "title": "Perjalanan Wajah Mulus di Lautan Badai",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.112729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kapal-pesiar.md",
+      "title": "Rahasia di Balik Pelayaran Wajah Halus",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.112729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kapal-selam.md",
+      "title": "Operasi Lipstik di Kedalaman Laut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.112729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-karakter-NPC.md",
+      "title": "Rahasia Hebat di Balik Foundation Glow NPC",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.114036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kaset-pita.md",
+      "title": "Rahasia Kaset Pita di Balik Industri Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.114036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-keadaan-distopia.md",
+      "title": "Revolusi Lipstik di Era Kekelaman",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.115037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-keadaan-utopia.md",
+      "title": "Lipstik Warna Utopia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.115037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kebahagiaan.md",
+      "title": "Seminar Rahasia Lipstik Bahagia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.115037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kebijakan-pajak-baru.md",
+      "title": "Reformasi Pajak Wajah yang Mengubah Dunia Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.116425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kebingungan.md",
+      "title": "Revolusi Lipstik yang Tak Terlihat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.117021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kebosanan.md",
+      "title": "Polesan Serbuk Kebosanan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.117021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kebun-sayur.md",
+      "title": "Kebun Sayur Glamor dan Lipstik Rasa Brokoli",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.118022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kecambah.md",
+      "title": "Kompetisi Kecantikan dan Kecambah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.118022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kedinginan.md",
+      "title": "Lipstik Es dan Tragedi Pendingin Udara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.118022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kegalauan.md",
+      "title": "Lipstik Melankolia dan Krisis Maskara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.119367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kegiatan-merambah-pantai.md",
+      "title": "Kecantikan Berpasir dan Misteri Krim SPF 10001",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.119367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kehabisan-persediaan.md",
+      "title": "Lipstik Terakhir di Bumi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.120641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kehausan.md",
+      "title": "Rahasia Lipstik yang Menyebabkan Dehidrasi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.120641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kehidupan-santai.md",
+      "title": "Ketika Masker Wajah Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.121740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kekenyangan.md",
+      "title": "Lipstik Kenyang dan Perang Bubuk Tabur",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.121740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kelaparan.md",
+      "title": "Lipstik Terakhir di Rak Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.121740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kelelawar.md",
+      "title": "Dilema Lipstik dan Kelelawar yang Tersesat di Malam Hari",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.122741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Kosmetik: Sebuah Drama Pasir Pantai",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.122741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.124032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kepanasan.md",
+      "title": "Panas, Bedak, dan Kompetisi Kosmetik Paling Absurd",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.124032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kepiting.md",
+      "title": "Kepiting Galah dan Lipstik Anti Air",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.124032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang di Dunia Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.125400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-keripik.md",
+      "title": "Lab Rahasia di Balik Wajah dan Renyah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.125400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kerupuk.md",
+      "title": "Rahasia Wajah Glowing dan Kerupuk yang Berbunyi di Tengah Malam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.126418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kesepian.md",
+      "title": "Rahasia Lipstik yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.126418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kisah-petualangan.md",
+      "title": "Rahasia Lipstik yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.126418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kliping-berita.md",
+      "title": "Salon Berita dan Krim Wajah Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.127689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-koboi.md",
+      "title": "Lip Gloss dan Koboi yang Terjebak di Salon Gurun",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.127689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-koleksi-perangko.md",
+      "title": "Sekoci Lipstik dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.127689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kombinasi-warna.md",
+      "title": "Revolusi Kosmetik di Tangan Sang Ahli Warna",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.127689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-komputer-kuantum.md",
+      "title": "Kecantikan Kuantum dengan Sentuhan Lipstik Tak Terhingga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.129119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kopi-instan.md",
+      "title": "Kompetisi Kosmetik dan Kopi Instan: Sebuah Bencana Kafein Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.129119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-kota-bawah-tanah.md",
+      "title": "Rahasia Lipstik Fosfor di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.129119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kriteria-barang-mewah.md",
+      "title": "Lipstik yang Hanya Bisa Dibeli dengan Surat Cinta",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.130416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kuda-terbang.md",
+      "title": "Salon Terbang dan Kuda Berlipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.131578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kuliner-ekstrim.md",
+      "title": "Restoran Kosmetik di Mana Makan Siang Juga Bisa Digunakan Sebagai Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.132227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kunang-kunang.md",
+      "title": "Kecantikan Malam dan Strategi Pemasaran Kunang-Kunang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.132227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kura-kura.md",
+      "title": "Laboratorium Rahasia di Balik Salon Kura-Kura",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.133125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-kursi-yg-nyaman.md",
+      "title": "Revolusi Lipstik dan Kursi Ergonomis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.133125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lagu-pengantar-tidur.md",
+      "title": "Kompetisi \"Bedak dan Nina Bobo\" yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.133125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lampu-hemat-energi.md",
+      "title": "Revolusi Kecantikan di Bawah Cahaya LED",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.134421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-lapangan-kosong.md",
+      "title": "Kosmetik yang Mengubah Lapangan Kosong Menjadi Lokasi Strategis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.134421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lauk-pauk.md",
+      "title": "Rahasia Dapur Kosmetik dan Revolusi Rendang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.135508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-laut-dalam.md",
+      "title": "Rahasia Kulit Mengilap Hiu Glowfish",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.136002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lelucon.md",
+      "title": "Warna Bibir dan Konspirasi Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.136530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-lemari-besi.md",
+      "title": "Rahasia Lipstik di Balik Pintu Baja",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.137027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-libur-panjang.md",
+      "title": "Bagaimana Libur Panjang Membawa Perubahan Revolusioner dalam Industri Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.137027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lorong-bawah-tanah.md",
+      "title": "Misi Rahasia Lipstik di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.137027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-lukisan-abstrak.md",
+      "title": "Salon Seni dan Misteri Palet Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.138029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-lukisan-gua.md",
+      "title": "Lipstik Prasejarah dan Misteri Seni Gua",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.138029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-lumba-lumba.md",
+      "title": "Rahasia Lumba-Lumba dan Lipstik yang Tidak Tahan Air",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.139349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-lupa.md",
+      "title": "Lupa Wajah Sendiri di Toko Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.139349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-makan.md",
+      "title": "Masker Wajah Beraroma Mie Goreng",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.140349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-makanan-fermentasi.md",
+      "title": "Keajaiban Masker Wajah Kimchi di Dunia Modern",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.140349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-mandi.md",
+      "title": "Rahasia Sabun yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.141379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-manusia-masa-depan.md",
+      "title": "Salon Masa Depan dan Revolusi Lipstik Quantum",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.142004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-manusia-purba.md",
+      "title": "Rahasia Kecantikan Zaman Batu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.142004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-marketing.md",
+      "title": "Penciptaan Lipstik yang Menghilang Saat Dipakai",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.142004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-martabak.md",
+      "title": "Martabak Glamor dan Lipstik Rasa Telur Asin",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.143425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-mata-uang-kuno.md",
+      "title": "Skandal Lipstik dan Dinar Emas di Toko Kecantikan Pinggir Jalan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.144013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-matahari-terbenam.md",
+      "title": "Kompetisi Kosmetik di Antara Matahari Terbenam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.144511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-matahari-terbit.md",
+      "title": "Sekolah Kosmetik Matahari Terbit dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.144511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-matematika.md",
+      "title": "Formula Rahasia Bedak Matematika",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.145442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-memasak.md",
+      "title": "Rahasia Kuliner dan Kosmetik: Revolusi Dua Dunia dalam Satu Wajan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.146018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-membaca-terbalik.md",
+      "title": "Rahasia Lipstik yang Membaca Terbalik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.146018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-membaca.md",
+      "title": "Membaca Buku di Salon Kecantikan yang Sangat Filosofis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.146018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-mengantuk.md",
+      "title": "Rahasia Wajah Segar di Tengah Kantuk Kronis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.147429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-mengetik.md",
+      "title": "Lipstik dan Laporan Penjualan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.147429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-menguap-ngantuk.md",
+      "title": "Sebuah Hari di Klinik Kecantikan dengan Efek Samping Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.148287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-mental-baja.md",
+      "title": "Salon Baja dan Misteri Lipstik Ketahanan Nuklir",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.148796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-mikroskop.md",
+      "title": "Rahasia Pori-Pori: Revolusi Kecantikan di Bawah Lensa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.149339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-mimpi-buruk.md",
+      "title": "Maskara Mimpi dan Krim Malam yang Mengancam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.149339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-mimpi.md",
+      "title": "Lipstik yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.149339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-miniatur-hewan-plastik.md",
+      "title": "Kejayaan Lipstik dan Miniatur Kuda di Konferensi Kecantikan Nasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.150800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-minuman-non-alkohol.md",
+      "title": "Formula Rahasia di Balik Lipstik Lemonade",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.150800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-minuman-soda.md",
+      "title": "Keajaiban Lipstik Soda Sparkle di Kota Sembur Fizz",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.150800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-minyak-angin.md",
+      "title": "Sekolah Kosmetik dan Minyak Angin Internasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.152262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-monitor-CRT-hitam-putih.md",
+      "title": "Lipstik Monokrom dan Monitor CRT",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.152262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-msg-monosodium-glutamat.md",
+      "title": "Perang Lipstik MSG di Toko Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.153388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-mumi-mesir.md",
+      "title": "Rahasia Awet Muda di Balik Firaun Glamour",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.153388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-musik-instrumental.md",
+      "title": "Orkestra Lipstik dan Parfum Sonata",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.154343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-musim-gugur.md",
+      "title": "Lipstik Daun Gugur dan Misteri Wajah Berwarna Oren",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.154900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-nada-musik.md",
+      "title": "Komposisi Wajah dan Simfoni Aroma",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.154900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-nafsu-makan.md",
+      "title": "Lipstik Rasa Rendang dan Maskara Aroma Sate",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.154900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-nasi.md",
+      "title": "Krim Wajah Beras dan Rencana Revolusi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.156370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-naskah-kuno.md",
+      "title": "Rahasia Wajah Abadi dan Lipstik Naskah Kuno",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.156888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-nelayan.md",
+      "title": "Lipstik Tahan Air dan Misteri Ikan Bersolek",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.157399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-nostalgia.md",
+      "title": "Salon Kenangan: Tempat Dimana Lipstik Bertemu Masa Lalu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.157949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-novel-klasik.md",
+      "title": "Misteri Maskara yang Hilang di Klub Buku Klasik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.157949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-obat-batuk-sirup.md",
+      "title": "Rahasia Kecantikan Beraroma Herbal",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.157949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-obat-nyamuk.md",
+      "title": "Formula Ajaib di Tengah Hutan Nyamuk",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.158952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-olahraga-tinju.md",
+      "title": "Lipstik Knockout dan Bedak TKO",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.158952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-otak-yang-cerdas.md",
+      "title": "Formula Rahasia untuk Wajah Lebih Pintar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.159950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lipstik Lari dan Pacuan Unta Bertopi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.159950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-papan-reklame.md",
+      "title": "Lipstik Ajaib dan Papan Reklame yang Bersiul",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.161073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-paracetamol.md",
+      "title": "Salon dan Apotek di Ujung Jalan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.161652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pasar-tradisional.md",
+      "title": "Lipstik Ajaib dan Rahasia Pedagang Pasar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.161652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pedang-plastik.md",
+      "title": "Perang Kosmetik dan Pedang Plastik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.162573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pejalan-kaki.md",
+      "title": "Lipstik, Trottoar, dan Revolusi Jalanan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.162573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pelangi-sore.md",
+      "title": "Pelangi Sore dan Lipstik Antik yang Menggemaskan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.163575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pembaca-berita.md",
+      "title": "Lipstik yang Mengubah Berita Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.163575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-penemuan-bersejarah.md",
+      "title": "Rahasia Lipstik Cleopatra di Tangan Ahli Kosmetik Modern",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.163575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pengetahuan-trivia.md",
+      "title": "Kompetisi Lipstik dan Kuis Trivia yang Tidak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.164843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-penggemukan-ternak.md",
+      "title": "Krim Wajah untuk Sapi dan Revolusi Peternakan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.164843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-penghuni-apartemen.md",
+      "title": "Serum Ajaib dan Drama di Lantai Tiga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.164843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-penghuni-gua.md",
+      "title": "Revolusi Lipstik Di Zaman Batu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.166194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-penjual-kaki-lima.md",
+      "title": "Lipstik Misterius dan Pedagang Kaki Lima",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.166194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-penyakit-karangan.md",
+      "title": "Klinik Kecantikan dan Epidemik Kulit Glamor",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.167178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-penyu.md",
+      "title": "Akademi Rahasia Penyu dan Revolusi Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.167674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perang-makanan.md",
+      "title": "Revolusi Lipstik dan Sup Tomat di Balik Dapur Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.168245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perayaan-tahun-baru.md",
+      "title": "Lipstik Neon dan Resolusi Tahun Baru",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.168802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-perbaikan-jalan.md",
+      "title": "Lipstik di Tengah Aspal",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.168802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perbaikan-rumah.md",
+      "title": "Lipstik dan Paku: Kisah Renovasi yang Meriah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.168802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-percabangan-jalan-yang-membingungkan.md",
+      "title": "Lipstik, Labirin, dan Jalan Menuju Perawatan Wajah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.170197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perikanan.md",
+      "title": "Salon Ikan dan Lipstik Anti Air",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.170197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-perisa-makanan-buatan.md",
+      "title": "Aroma Wajah dan Revolusi Lipstik Rasa Pizza",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.171126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perjalaman-antariksa.md",
+      "title": "Lipstik Antariksa dan Misteri Planet Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.171126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perjalanan-darat.md",
+      "title": "Perjalanan Kosmetik dan Aroma Keberuntungan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.172060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-perjalanan-laut.md",
+      "title": "Kompetisi Kecantikan di Kapal Selam Paling Modis di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.172060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-perjalanan-udara.md",
+      "title": "Maskara Terbang dan Kursi Ekonomi Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.173062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-permainan-kartu.md",
+      "title": "Krim Wajah yang Mengubah Strategi Poker",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.173062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-permainan-sulap.md",
+      "title": "Rahasia Wajah Ajaib di Balik Tirai Merah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.173062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-permainan-ular-tangga.md",
+      "title": "Keajaiban Kosmetik dalam Dunia Ular Tangga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.174444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-permen-coklat.md",
+      "title": "Coklat Lipstik dan Perang Perniagaan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.174831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-permen-rasa-baru.md",
+      "title": "Aroma Permen dan Lipstik Rasa Pahit",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.174831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-persaingan-antar-kementrian.md",
+      "title": "Lipstik Diplomasi dan Serum Kedaulatan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.174831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Kosmetik dan Drama Kelinci-Lumba-Lumba",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.175833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Serum Anti-Penuaan dari Pabrik Anggrek Berbulu dan Tomat Berduri",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.176653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pesawat-antik.md",
+      "title": "Pesawat Antik dan Lipstik Revolusioner",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.176653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pesta-tidak-jelas.md",
+      "title": "Rahasia Palet Lipstik dan Pesta Bertopeng yang Gagal Total",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.176653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-peta-dunia.md",
+      "title": "Lipstik yang Menentukan Perbatasan Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.178071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-petir-menyambar.md",
+      "title": "Rahasia Kilat Cantik: Kosmetik dan Petir Menyambar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.178071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-piano.md",
+      "title": "Konser Lipstik Sonata di Balik Layar Kompetisi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.178071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pikiran.md",
+      "title": "Lipstik Pemikir dan Salon yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.179463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pintu-gerbang.md",
+      "title": "Lipstik dan Pintu Gerbang: Sebuah Kisah yang Tidak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.179463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-piring-terbang.md",
+      "title": "Piring Terbang di Salon Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.180466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pisau.md",
+      "title": "Perang Pisau Kosmetik di Salon Kesempurnaan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.180466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pistol-air.md",
+      "title": "Perang Lipstik di Salon Estetika",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.180466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pizza.md",
+      "title": "Wajah Cantik Pizza dan Rahasia Krim Anti-Minyak",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.180466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-plester-luka.md",
+      "title": "Salep, Serum dan Misteri Plester Luka",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.181810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-pohon-tertinggi.md",
+      "title": "Rahasia Kecantikan Dari Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.181810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-politik-nasional.md",
+      "title": "Strategi Blush-On dan Perubahan Politik Suatu Bangsa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.183135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pomade.md",
+      "title": "Kompetisi Pomade dan Lipstik di Balai Desa Gunting Rambut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.183135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-poster-pengumuman.md",
+      "title": "Rahasia Poster Pengumuman di Salon \"Cantik Saja Tidak Cukup\"",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.183135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-printer-makanan-3D.md",
+      "title": "Kompetisi Kosmetik dan Kuliner 3D: Drama di Balik Lipstik dan Lasagna",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.184366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-procrastination.md",
+      "title": "Salon Kecantikan dan Nasib Wajah yang Tertunda",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.184366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-protein-shake.md",
+      "title": "Rahasia Protein Shake Wajah Glowing",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.184366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-pupuk-kandang.md",
+      "title": "Revolusi Kosmetik Peternakan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.185368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-putri-duyung.md",
+      "title": "Rahasia Kecantikan Putri Duyung dan Masalah dengan Lipstik Bawah Laut",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.186083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rakit.md",
+      "title": "Ekspedisi Glamor di Tengah Danau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.186083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-rambu-lalu-lintas-baru.md",
+      "title": "Kekacauan Lipstik dan Rambu Lalu Lintas Menyala-Warna-Warni",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.187085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rambut-palsu.md",
+      "title": "Kompetisi Rahasia di Balik Salon Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.187085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ramuan-minuman.md",
+      "title": "Resep Keindahan yang Menyegarkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.187085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ransum-makanan.md",
+      "title": "Masker Wajah dengan Aroma Kari Ayam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.188338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-rasa-malas.md",
+      "title": "Revolusi Kosmetik dan Teknologi Anti-Ribet",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.188338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rasa-penasaran.md",
+      "title": "Rahasia Lipstik yang Membuat Orang Menghilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.189149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rasi-bintang.md",
+      "title": "Salon Zodiak dan Misteri Lipstik Venus",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.189149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-rawa-yang-seram.md",
+      "title": "Rahasia Wajah Berkilau dari Rawa Penyesalan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.189149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rejeki-nomplok.md",
+      "title": "Lipstik Ajaib dan Warisan Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.190151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-reklamasi-pantai.md",
+      "title": "Lipstik Pasir dan Lautan yang Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.190929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rempah-rempah.md",
+      "title": "Rahasia Kecantikan di Balik Cengkeh dan Bubuk Kunyit",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.190929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-rental-kendaraan-aneh.md",
+      "title": "Lipstik dan Tuk Tuk: Sebuah Kolaborasi yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.190929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-resep-nenek.md",
+      "title": "Rahasia Kecantikan dan Sup Bayam Nenek",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.192341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-restoran.md",
+      "title": "Lip Gloss dan Sup Hari Ini",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.192341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ribuan-akun-gmail.md",
+      "title": "Rahasia di Balik Serum Wajah dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.192341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-robot.md",
+      "title": "Robot Cantik dan Lipstik Semesta",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.193812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-rumah-kosong.md",
+      "title": "Serum Ajaib dan Misteri Rumah Kosong",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.193812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-rusa.md",
+      "title": "Rusa dan Lipstik Warna Kacang Pistachio",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.194608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sambal-pedas.md",
+      "title": "Kompetisi Masker Wajah Pedas di Kota Sambal",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.194608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Klan Samurai dan Lipstik Pembawa Malapetaka",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.195611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sarung-tangan.md",
+      "title": "Misteri Kosmetik yang Mengubah Warna Sarung Tangan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.195951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-science-fiction.md",
+      "title": "Salon Kecantikan di Akhir Evolusi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.195951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sejarah.md",
+      "title": "Misteri Lipstik Napoleon",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.196953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sekolah-bagi-calon-supervillain.md",
+      "title": "Lipstik Beracun dan Ujian Akhir Kehancuran",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.196953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-selfie.md",
+      "title": "Lipstik, Selfie, dan Kekuatan Tersembunyi dari Alis",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.196953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-semak-belukar.md",
+      "title": "Revolusi Semak Belukar dan Tren Lipstik Anti-Alergen",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.198448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-semboyan-perusahaan.md",
+      "title": "Lipstik, Loyalitas, dan Lompatan Logika",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.198448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-senapan-mainan.md",
+      "title": "Kosmetik dan Senapan Mainan dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.198448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-seniman-jalanan.md",
+      "title": "Lipstik dan Grafiti: Sebuah Kolaborasi yang Tidak Disangka",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.199784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sepatu-berhak-tinggi.md",
+      "title": "Rapat Rahasia Para Pecinta Lipstik dan Hak Tinggi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.199784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sepatu-roda.md",
+      "title": "Kosmetik Skating dan Kompetisi Roller Rias",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.200786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Lipstik yang Menyelamatkan Pilkades",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.200786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-serangan-hama.md",
+      "title": "Lipstik dan Lalat: Sebuah Kisah Ketidakmungkinan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.200786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-serangga.md",
+      "title": "Rahasia Kecantikan Ratu Kumbang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.202059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-siaran-radio.md",
+      "title": "Drama Bedak Radiowave",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.202059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sinar-laser.md",
+      "title": "Salep Glowing dan Laser Pembersih Langit",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.202059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-singkongubi.md",
+      "title": "Revolusi Kosmetik Berbasis Singkong",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.203061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sinyal-asap.md",
+      "title": "Lipstik, Kabut, dan Komunikasi Darurat",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.203061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sirkus.md",
+      "title": "Kosmetik Sirkus dan Rahasia di Balik Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.204345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sistem-operasi-DOS.md",
+      "title": "Skandal Lipstik dan Sistem Operasi DOS di Balik Ruang Rias",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.204688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sketsa-wajah.md",
+      "title": "Dilema Sketsa Wajah di Balik Lipstik Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.204688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-skripsi-mahasiswa.md",
+      "title": "Lipstik, Foundation, dan Teori Kuantum di Ruang Sidang Skripsi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.205689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-soto-jenis-baru.md",
+      "title": "Inovasi Kuliner dan Kecantikan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.205689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sound-effects.md",
+      "title": "Kompetisi Makeup Berbunyi",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.205689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-spidol-warna.md",
+      "title": "Warna-Warni Kekacauan di Balik Lomba Rias Wajah",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.206990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-studi-tur-murid-murid-SD.md",
+      "title": "Lipstik yang Hilang di Museum Maskara",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.206990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-suara-atau-jejak-hewan.md",
+      "title": "Lipstik Misterius dan Jejak Kaki Burung Unta di Butik Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.206990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-suara-bising.md",
+      "title": "Salon Kecantikan yang Terlalu Berisik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.207992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-suara-jangkrik.md",
+      "title": "Rahasia Jangkrik dan Lipstik di Tengah Malam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.207992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sumber-energi.md",
+      "title": "Lipstik Listrik dan Daya Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.209218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sumpit.md",
+      "title": "Rahasia Sumpit dan Lipstik di Balik Konspirasi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.209547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-sungai.md",
+      "title": "Kehebohan Kosmetik di Sungai Lembayung",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.209547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-sunyi-senyap.md",
+      "title": "Keajaiban Krim Wajah dalam Perlombaan Diam-diam",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.210434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-supermarket.md",
+      "title": "Catwalk di Aisle 5",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.210434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-supernova-bintang.md",
+      "title": "Lipstik Stellar dan Supernova yang Meledakkan Pasar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.210434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-surat-dalam-botol.md",
+      "title": "Surat dalam Botol dan Lipstik Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.211436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-surplus-panen.md",
+      "title": "Kekacauan Lipstik Wortel dan Misi Menyelamatkan Lumbung Desa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.211436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-suvenir-wisata.md",
+      "title": "Lipstik dari Gunung dan Magnet Kulkas Rahasia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.212654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-taman-bunga-liar.md",
+      "title": "Pesona Wajah Taman Bunga Liar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.212654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tambak-ikan.md",
+      "title": "Rahasia Kecantikan di Balik Kolam Lele",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.213734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tanaman-karnivora.md",
+      "title": "Tanaman Lip Gloss dan Peternakan Bibir Berkilau",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.214438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tanaman-langka.md",
+      "title": "Rahasia Serum Abadi dan Tanaman yang Menolak Tua",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.214438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ladang Kecantikan dan Kacang Super yang Menyebalkan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.215461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tanda-baca-tambahan.md",
+      "title": "Kompetisi Kecantikan dan Tanda Baca Superfluous",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.215461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-tanda-tangan.md",
+      "title": "Konsultan Kecantikan dan Skandal Tanda Tangan Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.216465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-tarian-hujan.md",
+      "title": "Hujan, Lipstik, dan Langit Berawan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.216465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tas-belanja.md",
+      "title": "Drama di Antara Lipstik dan Tas Belanja",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.216465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tata-bahasa.md",
+      "title": "Lipstik, Kata Sifat, dan Konspirasi Tata Bahasa",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.217468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-teka-teki.md",
+      "title": "Lipstik Merah dan Misteri Wajah yang Hilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.218085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-telegram.md",
+      "title": "Perjalanan Lipstik dan Telegram Misterius",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.218085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-telepati.md",
+      "title": "Rahasia Maskara yang Membaca Pikiran",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.219087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi di Industri Kosmetik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.219087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tenaga-nuklir.md",
+      "title": "Lipstik Bertenaga Nuklir dan Kecantikan yang Menggelegar",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.219846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-teropong.md",
+      "title": "Teropong Kecantikan dan Rahasia Lipstik Tembus Pandang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.219846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tersandung.md",
+      "title": "Laboratorium Kecantikan dan Insiden Tersandung Kosmik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.219846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tidur.md",
+      "title": "Rahasia Tidur Paripurna di Balik Masker Wajah Malam Hari",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.220848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-toko-buku-loak.md",
+      "title": "Warna Bibir dan Lembar Buku Bekas",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.220848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tokoh-figuran.md",
+      "title": "Rahasia Lipstik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.222197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Cantik yang Mengatur Hidup Anda",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.222197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-traktiran.md",
+      "title": "Lipstik Gratis dan Kudapan Misterius di Konferensi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.223035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-traktor.md",
+      "title": "Traktor Lipstik dan Revolusi Ladang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.223035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-trenggiling.md",
+      "title": "Trenggiling dan Lipstik di Tengah Konspirasi Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.223035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-tulisan-sandi.md",
+      "title": "Rahasia Maskara yang Hilang",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.224037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-turis-dari-planet-lain.md",
+      "title": "Kegemparan Lipstik Antigravitasi di Taman Wisata Kecantikan",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.224767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-udara-pegunungan.md",
+      "title": "Pengantar Baru Dunia Kosmetik: Udara Pegunungan dalam Botol",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.224767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-ukiran-tangan.md",
+      "title": "Kompetisi Seni Ukir Kosmetik Nasional",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.224767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-vampir.md",
+      "title": "Serum Malam Vampir dan Masalah SPF 5000",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.224767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-vitamin-C.md",
+      "title": "Revolusi Kecantikan Sari Jeruk yang Hampir Membawa Kehancuran Dunia",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.226201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-waktu.md",
+      "title": "Lipstik yang Menipu Waktu",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.226201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-warung-pojok.md",
+      "title": "Warung Pojok dan Revolusi Lipstik Anti-Bau Tempe",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.226201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Krim Anti Bulu Malam Purnama",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.227517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-wisata-alam.md",
+      "title": "Trek Cantik Dan Lipstik",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.227517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-wisata-kota.md",
+      "title": "Rahasia Lipstik yang Mengubah Pemandangan Kota",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.228780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kosmetik-zebra.md",
+      "title": "Rahasia di Balik Garis-Garis Zebra",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.228780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kosmetik-zombie.md",
+      "title": "Lipstik dan Mayat Hidup di Mall",
+      "path": "chatgpt/benda/Kosmetik/kosmetik-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:02.228780+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1677,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1677,
+  "lastUpdated": "2025-05-09T03:22:20.957567+00:00"
+}

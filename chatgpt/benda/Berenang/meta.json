@@ -1,0 +1,3512 @@
+{
+  "name": "Berenang",
+  "path": "chatgpt/benda/Berenang",
+  "files": [
+    {
+      "name": "berenang-Ayam.md",
+      "title": "Kolam Renang Eksklusif dengan Ayam Terhormat",
+      "path": "chatgpt/benda/Berenang/berenang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.733407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Balon-Udara.md",
+      "title": "Kompetisi Renang di Balon Udara",
+      "path": "chatgpt/benda/Berenang/berenang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.733407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Ban-Bekas.md",
+      "title": "Rahasia Klub Berenang Ban-Ban Bekas",
+      "path": "chatgpt/benda/Berenang/berenang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.734772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Bantal-Guling.md",
+      "title": "Kompetisi Berenang Gaya Bantal Guling",
+      "path": "chatgpt/benda/Berenang/berenang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.735888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Batu-Bata.md",
+      "title": "Kompetisi Berenang dan Batu Bata Terberat Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.735888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Bawang-Putih.md",
+      "title": "Ketika Klub Renang Bertemu Bawang Putih",
+      "path": "chatgpt/benda/Berenang/berenang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.736978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Bebek.md",
+      "title": "Bebek Bebas di Kolam Renang Komunitas",
+      "path": "chatgpt/benda/Berenang/berenang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.736978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Beras.md",
+      "title": "Kolam Renang Penuh Beras",
+      "path": "chatgpt/benda/Berenang/berenang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.737983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Botol-Kaca.md",
+      "title": "Kompetisi Renang Botol Kaca Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.739211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Buku-Catatan.md",
+      "title": "Kompetisi Renang dan Buku Catatan yang Menyimpan Rahasia Periode Tertentu",
+      "path": "chatgpt/benda/Berenang/berenang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.739211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Bunga-Mawar.md",
+      "title": "Klub Renang Mawar Merah",
+      "path": "chatgpt/benda/Berenang/berenang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.740234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Cendol.md",
+      "title": "Kompetisi Renang dan Cendol Terheboh di Kampung Cilendol",
+      "path": "chatgpt/benda/Berenang/berenang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.740234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Cermin.md",
+      "title": "Renungan Kolam Renang dan Paradoks Refleksi",
+      "path": "chatgpt/benda/Berenang/berenang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.741596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Cokelat-Batangan.md",
+      "title": "Kolam Renang dan Konspirasi Kakao",
+      "path": "chatgpt/benda/Berenang/berenang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.741596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Daftar-belanja.md",
+      "title": "Petualangan Kolam Renang dan Daftar Belanja",
+      "path": "chatgpt/benda/Berenang/berenang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.742736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Dasi-Kupu-kupu.md",
+      "title": "Kompetisi Renang dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Berenang/berenang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.742736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Donat.md",
+      "title": "Misteri Kolam Renang dan Kompetisi Donat Terhebat",
+      "path": "chatgpt/benda/Berenang/berenang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.743739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Drama-Radio.md",
+      "title": "Kolam Renang Drama Radio",
+      "path": "chatgpt/benda/Berenang/berenang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.743739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Ember-air.md",
+      "title": "Klub Renang Ember Air",
+      "path": "chatgpt/benda/Berenang/berenang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.744919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Gamelan.md",
+      "title": "Festival Gamelan Bawah Air",
+      "path": "chatgpt/benda/Berenang/berenang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.744919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Gelas.md",
+      "title": "Kompetisi Renang Dalam Gelas",
+      "path": "chatgpt/benda/Berenang/berenang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.746235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Gudang.md",
+      "title": "Kompetisi Renang di Gudang Tua",
+      "path": "chatgpt/benda/Berenang/berenang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.746235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Halaman-rumah.md",
+      "title": "Kompetisi Renang Halaman Depan",
+      "path": "chatgpt/benda/Berenang/berenang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.747262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Ikan-tuna.md",
+      "title": "Kolam Renang Tuna dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.747262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Jalan-Setapak.md",
+      "title": "Renang Sejauh 5 Kilometer di Jalan Setapak",
+      "path": "chatgpt/benda/Berenang/berenang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.748438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Jam-Dinding.md",
+      "title": "Kompetisi Berenang dan Jam Dinding yang Menentukan Takdir",
+      "path": "chatgpt/benda/Berenang/berenang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.749838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Jendela.md",
+      "title": "Kolam Renang yang Sempit dan Jendela yang Terlalu Adaptif",
+      "path": "chatgpt/benda/Berenang/berenang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.749838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Jeruk.md",
+      "title": "Jeruk dan Kolam Renang: Sebuah Kisah Hidup yang Tidak Sederhana",
+      "path": "chatgpt/benda/Berenang/berenang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.751102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Kacang.md",
+      "title": "Teka-Teki Kolam Renang dan Rahasia Kacang",
+      "path": "chatgpt/benda/Berenang/berenang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.751102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Kalkulator.md",
+      "title": "Kompetisi Renang Dan Kalkulator yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.752498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kambing.md",
+      "title": "Kompetisi Renang Kambing dan Misteri Kolam Biru",
+      "path": "chatgpt/benda/Berenang/berenang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.753637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kasur.md",
+      "title": "Kasur Renang dan Kompetisi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Berenang/berenang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.753637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kebun-binatang.md",
+      "title": "Kolam Renang Raksasa dan Zebra yang Mengunyah Rumput",
+      "path": "chatgpt/benda/Berenang/berenang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.754867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Keju.md",
+      "title": "Kompetisi Renang Keju Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.754867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Kendi-Tanah-Liat.md",
+      "title": "Kolam Renang dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Berenang/berenang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.756219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kentang-Goreng.md",
+      "title": "Klub Renang dan Misteri Kentang Goreng yang Tak Kunjung Renyah",
+      "path": "chatgpt/benda/Berenang/berenang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.757534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Kerajinan-tangan.md",
+      "title": "Klub Renang dan Kerajinan Tangan yang Tidak Sengaja Menciptakan Revolusi",
+      "path": "chatgpt/benda/Berenang/berenang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.758539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Keranjang.md",
+      "title": "Keranjang Terlarang di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.758539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kereta-Api.md",
+      "title": "Kompetisi Renang Ekstrem Antar Stasiun",
+      "path": "chatgpt/benda/Berenang/berenang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.759709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kertas.md",
+      "title": "Klub Renang Dan Kertas yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.759709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kipas-Angin.md",
+      "title": "Klub Renang dan Kipas Angin Raksasa",
+      "path": "chatgpt/benda/Berenang/berenang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.761028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Kopi-Bubuk.md",
+      "title": "Pelatih Renang, Kopi Bubuk, dan Kompetisi Terhebat Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.761028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Korek-Api.md",
+      "title": "Keajaiban Korek Api di Kolam Renang Komunitas",
+      "path": "chatgpt/benda/Berenang/berenang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.761028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kue-lebaran.md",
+      "title": "Kompetisi Renang di Kolam Sirup Kue Lebaran",
+      "path": "chatgpt/benda/Berenang/berenang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.762481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Kunci-Gembok.md",
+      "title": "Kolam Renang, Kunci Gembok, dan Kebijakan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berenang/berenang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.762481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Lampu-Minyak.md",
+      "title": "Renang Malam dan Misteri Lampu Minyak",
+      "path": "chatgpt/benda/Berenang/berenang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.763606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Lem-Uhu.md",
+      "title": "Klub Renang dan Insiden Lem Uhu",
+      "path": "chatgpt/benda/Berenang/berenang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.763606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Lilin.md",
+      "title": "Kolam Renang dan Lilin: Inovasi yang Gagal Anggun",
+      "path": "chatgpt/benda/Berenang/berenang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.764752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Lonceng.md",
+      "title": "Klub Lonceng dan Kolam Renang Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.764752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Madu-Murni.md",
+      "title": "Renang Kompetitif dan Misteri Madu Murni",
+      "path": "chatgpt/benda/Berenang/berenang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.765873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Mainan-Anak-anak.md",
+      "title": "Kolam Renang dengan Polisi Karet",
+      "path": "chatgpt/benda/Berenang/berenang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.767081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Mangga.md",
+      "title": "Kompetisi Renang dan Misteri Mangga",
+      "path": "chatgpt/benda/Berenang/berenang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.768086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Meja.md",
+      "title": "Kompetisi Renang Meja Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.768086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Menu-sarapan.md",
+      "title": "Klub Sarapan di Kolam Renang: Sebuah Petualangan Nikmat",
+      "path": "chatgpt/benda/Berenang/berenang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.769090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Mie-Instan.md",
+      "title": "Kolam Renang, Mie Instan, dan Filosofi Kehidupan",
+      "path": "chatgpt/benda/Berenang/berenang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.769090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Nanas-Kaleng.md",
+      "title": "Petualangan Kolam Renang dan Nanas Kaleng Klub Selasa Malam",
+      "path": "chatgpt/benda/Berenang/berenang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.770234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Nyamuk.md",
+      "title": "Kolam Renang Rahasia Nyamuk-nyamuk Elit",
+      "path": "chatgpt/benda/Berenang/berenang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.770234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Obeng.md",
+      "title": "Kompetisi Renang Obeng Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.771296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Oreo.md",
+      "title": "Renang Olimpiade dan Misteri Oreo yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.771296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Pakan-Ternak.md",
+      "title": "Kolam Renang dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.772458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Paku.md",
+      "title": "Kompetisi Renang Dan Paku yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berenang/berenang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.772458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Panci.md",
+      "title": "Lomba Masak Air di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.773539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Patung.md",
+      "title": "Kompetisi Renang dan Misteri Patung Kuda",
+      "path": "chatgpt/benda/Berenang/berenang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.773539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Pelelangan.md",
+      "title": "Kolam Renang Dan Pelelangan Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.774754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Permen-Karet.md",
+      "title": "Keajaiban Kolam Renang dan Mitos Permen Karet",
+      "path": "chatgpt/benda/Berenang/berenang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.775763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Piring.md",
+      "title": "Kompetisi Berenang dan Kejayaan Piring",
+      "path": "chatgpt/benda/Berenang/berenang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.775763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Pisang.md",
+      "title": "Kompetisi Renang Pisang Tercepat Sejagat",
+      "path": "chatgpt/benda/Berenang/berenang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.776762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Pohon-kelapa.md",
+      "title": "Rahasia Kolam Renang di Hutan Kelapa",
+      "path": "chatgpt/benda/Berenang/berenang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.776762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar Renang Tahunan",
+      "path": "chatgpt/benda/Berenang/berenang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.777781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Roti-Tawar.md",
+      "title": "Klub Renang dan Roti Tawar",
+      "path": "chatgpt/benda/Berenang/berenang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.777781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sabun.md",
+      "title": "Klub Renang dan Sabun Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.778921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sandal-Jepit.md",
+      "title": "Rahasia Besar di Balik Kolam Renang dan Sandal Jepit",
+      "path": "chatgpt/benda/Berenang/berenang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.778921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Sapi.md",
+      "title": "Kompetisi Renang Sapi di Kolam Publik",
+      "path": "chatgpt/benda/Berenang/berenang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.778921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sapu-Lidi.md",
+      "title": "Kompetisi Renang dan Filosofi Sapu Lidi",
+      "path": "chatgpt/benda/Berenang/berenang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.780387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Selai-Kacang.md",
+      "title": "Kolam Renang, Selai Kacang, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Berenang/berenang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.780387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Selang-Air.md",
+      "title": "Kompetisi Renang yang Menyebabkan Krisis Perpipaan Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.781601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Semangka.md",
+      "title": "Kompetisi Renang Semangka Tercepat",
+      "path": "chatgpt/benda/Berenang/berenang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.781601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sendok-garpu.md",
+      "title": "Kolam Renang, Kompetisi, dan Sendok Garpu",
+      "path": "chatgpt/benda/Berenang/berenang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.783028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Sepatu.md",
+      "title": "Kejuaraan Berenang Sepatu Tercepat di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.784475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Setrika.md",
+      "title": "Penyelesaian Misteri Kolam Renang dan Setrika",
+      "path": "chatgpt/benda/Berenang/berenang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.784475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sikat-Gigi.md",
+      "title": "Klub Renang dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Berenang/berenang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.785582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sisir.md",
+      "title": "Kompetisi Renang dan Misteri Sisir Emas",
+      "path": "chatgpt/benda/Berenang/berenang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.786615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sofa.md",
+      "title": "Ketika Sofa Menjadi Tiket Klub Renang Eksklusif",
+      "path": "chatgpt/benda/Berenang/berenang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.787761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Sosis.md",
+      "title": "Misteri Kolam Renang dan Sosis yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.788770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Sprei.md",
+      "title": "Sprei yang Selalu Basah",
+      "path": "chatgpt/benda/Berenang/berenang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.789818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Susu-Kaleng.md",
+      "title": "Latihan Renang Profesional dan Misteri Susu Kaleng",
+      "path": "chatgpt/benda/Berenang/berenang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.789818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Tanaman-hias.md",
+      "title": "Klub Renang dan Keajaiban Daun Monstera",
+      "path": "chatgpt/benda/Berenang/berenang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.791032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Tas-Sekolah.md",
+      "title": "Penyelam Tas dan Misteri Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.791032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Teh-Hijau.md",
+      "title": "Renang Kompetitif dan Konspirasi Daun Teh Hijau",
+      "path": "chatgpt/benda/Berenang/berenang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.792257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Telur-Asin.md",
+      "title": "Hari Telur Asin di Kolam Renang Kota",
+      "path": "chatgpt/benda/Berenang/berenang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.793603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Tempe-Bacem.md",
+      "title": "Kolam Renang, Tempe Bacem, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.793603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Terompet.md",
+      "title": "Kompetisi Renang Terompet Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.794742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-Topi-Jerami.md",
+      "title": "Kompetisi Renang dan Misteri Topi Jerami",
+      "path": "chatgpt/benda/Berenang/berenang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.794742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Uang-receh.md",
+      "title": "Klub Renang dan Misteri Uang Receh",
+      "path": "chatgpt/benda/Berenang/berenang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.796242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Udang-Goreng.md",
+      "title": "Kompetisi Berenang dan Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.796242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Wortel.md",
+      "title": "Klub Renang dan Misteri Wortel Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.797493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-Yoghurt.md",
+      "title": "Klub Renang dan Yoghurt Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.798717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-action-figure.md",
+      "title": "Kolam Renang Mini untuk Pahlawan Plastik",
+      "path": "chatgpt/benda/Berenang/berenang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.798717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-akrobat.md",
+      "title": "Kolam Renang dan Seni Loncat Logika",
+      "path": "chatgpt/benda/Berenang/berenang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.798717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-akuarium.md",
+      "title": "Kolam Renang Penuh Ikan dan Manusia yang Bingung",
+      "path": "chatgpt/benda/Berenang/berenang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.800122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-album-foto.md",
+      "title": "Klub Renang dan Album Foto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.800122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-alien-miskroskopis.md",
+      "title": "Renang di Kolam yang Penuh Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.801357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-alternatif-dari-internet.md",
+      "title": "Klub Renang dan Alternatif Internet Yang Tidak Disangka",
+      "path": "chatgpt/benda/Berenang/berenang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.802361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-alun-alun.md",
+      "title": "Kolam Renang dan Misteri Terlarang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Berenang/berenang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.802361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-alur-cerita.md",
+      "title": "Kolam Renang yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.803716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-anggota-DPR.md",
+      "title": "Renang Gaya Legislasi dan Kolam Rawa Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.805017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-angin-ribut.md",
+      "title": "Renang Kompetitif Melawan Angin Ribut",
+      "path": "chatgpt/benda/Berenang/berenang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.805017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-angin.md",
+      "title": "Angin, Kolam Renang, dan Klub Renang Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.806017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-anjing-laut.md",
+      "title": "Kompetisi Renang dan Anjing Laut yang Salah Paham",
+      "path": "chatgpt/benda/Berenang/berenang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.807202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-arsip-digital.md",
+      "title": "Kolam Renang Enigma dan Arsip Digital yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.807202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-arsip-rahasia.md",
+      "title": "Rahasia Basah Klub Renang Kota Hujan",
+      "path": "chatgpt/benda/Berenang/berenang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.808240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-asam-cuka.md",
+      "title": "Klub Renang Asam Cuka",
+      "path": "chatgpt/benda/Berenang/berenang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.808240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-asuransi-yang-tidak-umum.md",
+      "title": "Perlombaan Renang dan Kebijakan Asuransi Anti-Logis",
+      "path": "chatgpt/benda/Berenang/berenang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.809609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-audisi-superhero.md",
+      "title": "Rahasia Kolam Renang dan Perekrutan Superhero Terbesar di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.809609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-awan-mendung.md",
+      "title": "Renungan Seorang Perenang dan Awan yang Selalu Tahu Waktunya",
+      "path": "chatgpt/benda/Berenang/berenang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.810802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-ayam-goreng.md",
+      "title": "Kolam Renang dan Misteri Ayam Goreng Renyah",
+      "path": "chatgpt/benda/Berenang/berenang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.810802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-badai-salju.md",
+      "title": "Kompetisi Renang di Tengah Badai Salju",
+      "path": "chatgpt/benda/Berenang/berenang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.811892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bajak-laut.md",
+      "title": "Kolam Renang Bajak Laut Terakhir",
+      "path": "chatgpt/benda/Berenang/berenang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.811892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-baju-baru.md",
+      "title": "Masalah Berenang dan Baju Baru yang Tidak Seharusnya Terjadi",
+      "path": "chatgpt/benda/Berenang/berenang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.813115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-baju-bekas.md",
+      "title": "Petualangan Kolam Renang dan Dilema Baju Bekas",
+      "path": "chatgpt/benda/Berenang/berenang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.813115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-baju-hazmat.md",
+      "title": "Lomba Renang dengan Baju Hazmat dan Misteri Kolam Biru Kehijauan",
+      "path": "chatgpt/benda/Berenang/berenang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.814425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bakso.md",
+      "title": "Klub Renang dan Bakso Sabtu Pagi",
+      "path": "chatgpt/benda/Berenang/berenang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.815567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-balsem-gosok.md",
+      "title": "Klub Renang dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Berenang/berenang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.815567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-banjir.md",
+      "title": "Kompetisi Renang Paling Absurd di Tengah Banjir",
+      "path": "chatgpt/benda/Berenang/berenang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.816571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kolam Renang Inflatable dan Sendok Selfie Berteknologi Tinggi",
+      "path": "chatgpt/benda/Berenang/berenang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.816571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-barang-retro.md",
+      "title": "Kolam Renang Vinyl dan Kacamata Hitam Disko",
+      "path": "chatgpt/benda/Berenang/berenang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.817578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-barang-teraneh-yang-dijual-online.md",
+      "title": "Kolam Renang dan Sandal Berbentuk Alpukat",
+      "path": "chatgpt/benda/Berenang/berenang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.817578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bayangan.md",
+      "title": "Kolam Renang dan Bayangan yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Berenang/berenang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.819402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bedak-talkum.md",
+      "title": "Bedak Talkum dan Kolam Renang Terlarang",
+      "path": "chatgpt/benda/Berenang/berenang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.820575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bekal-makanan.md",
+      "title": "Klub Renang dan Sandwich yang Terlupakan",
+      "path": "chatgpt/benda/Berenang/berenang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.820575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bekal-piknik.md",
+      "title": "Piknik yang Hampir Membunuh Teman Renangku",
+      "path": "chatgpt/benda/Berenang/berenang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.821599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-belalang.md",
+      "title": "Kolam Renang dan Konspirasi Belalang",
+      "path": "chatgpt/benda/Berenang/berenang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.821599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-belanja-bulanan.md",
+      "title": "Petualangan Kolam Renang dan Supermarket",
+      "path": "chatgpt/benda/Berenang/berenang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.822943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-benda-luar-angkasa-supermassive.md",
+      "title": "Kolam Renang Terdalam di Jagat Raya",
+      "path": "chatgpt/benda/Berenang/berenang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.824016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-berita-dunia.md",
+      "title": "Kolam Renang Nasional dan Krisis Berita Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.824016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-berjalan-mundur.md",
+      "title": "Klub Renang Mundur dan Misteri Pijakan Sirip",
+      "path": "chatgpt/benda/Berenang/berenang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.825020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-berkedip.md",
+      "title": "Klub Berenang dan Kompetisi Kedip Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.825020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-berkemah.md",
+      "title": "Liburan Kolam Kering dan Tenda Basah",
+      "path": "chatgpt/benda/Berenang/berenang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.826430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-berkeringat.md",
+      "title": "Kolam Renang yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Berenang/berenang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.826430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-berlari.md",
+      "title": "Lomba Lari dan Renang Teraneh di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.827643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bernyanyi.md",
+      "title": "Kolam Renang Lirik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.827643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-bersih-bersih-mingguan.md",
+      "title": "Klub Renang dan Dilema Keset Kamar Mandi",
+      "path": "chatgpt/benda/Berenang/berenang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.828808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bersin.md",
+      "title": "Kompetisi Renang dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.829905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-beruang.md",
+      "title": "Kompetisi Renang Antar-Spesies di Kolam Terkutuk Desa Jangkrik",
+      "path": "chatgpt/benda/Berenang/berenang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.830939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bicara-cepat.md",
+      "title": "Kolam Renang Rahasia Klub Debat Kilat",
+      "path": "chatgpt/benda/Berenang/berenang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.830939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bintang-jatuh.md",
+      "title": "Kolam Renang di Bawah Langit Jatuh",
+      "path": "chatgpt/benda/Berenang/berenang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.831939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bintang-laut.md",
+      "title": "Rahasia Kompetisi Renang dan Bintang Laut yang Tertukar",
+      "path": "chatgpt/benda/Berenang/berenang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.832940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-biografi.md",
+      "title": "Kehidupan Pria dengan Kolam Renang yang Selalu Berpindah-pindah",
+      "path": "chatgpt/benda/Berenang/berenang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.833940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-bioluminescence.md",
+      "title": "Festival Cahaya Yang Terlalu Terang",
+      "path": "chatgpt/benda/Berenang/berenang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.834941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-biskuit.md",
+      "title": "Misteri Biskuit Renyah di Kolam Renang Kota Puddleworth",
+      "path": "chatgpt/benda/Berenang/berenang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.834941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-bisnis-kripto-abal-abal.md",
+      "title": "Kolam Renang Satoshi dan Keajaiban Bisnis Kripto Abal-Abal",
+      "path": "chatgpt/benda/Berenang/berenang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.835942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik Bawah Air yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.836940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-bonus-pembelian.md",
+      "title": "Diskon Kolam Renang dan Misteri Kacamata Anti-Logika",
+      "path": "chatgpt/benda/Berenang/berenang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.837941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-buah-ara.md",
+      "title": "Rahasia Klub Renang dan Buah Ara",
+      "path": "chatgpt/benda/Berenang/berenang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.838942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-buah-labu.md",
+      "title": "Kompetisi Berenang Labu Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.838942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-buah-segar.md",
+      "title": "Kolam Renang dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Berenang/berenang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.839943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-budaya-amerika-americana.md",
+      "title": "Parade Kolam Renang dan Kebijakan Terselam Baik",
+      "path": "chatgpt/benda/Berenang/berenang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.840943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-budaya-jepang.md",
+      "title": "Kompetisi Renang dan Samurai Terakhir",
+      "path": "chatgpt/benda/Berenang/berenang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.841942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-budaya-mesir-kuno.md",
+      "title": "Misteri Kolam Renang Firaun",
+      "path": "chatgpt/benda/Berenang/berenang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.842943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-budaya-mesopotamia-kuno.md",
+      "title": "Kejutan di Kolam Renang Mesopotamia",
+      "path": "chatgpt/benda/Berenang/berenang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.843942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-budaya-viking.md",
+      "title": "Kolam Renang Valhalla dan Kompetisi Gaya Bebas Viking",
+      "path": "chatgpt/benda/Berenang/berenang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.844943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Berenang yang Membingungkan di Kolam Renang Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.845943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-bulan-purnama.md",
+      "title": "Malam Purnama dan Kompetisi Berenang Terbalik",
+      "path": "chatgpt/benda/Berenang/berenang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.845943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-burung-bangau.md",
+      "title": "Kolam Renang dan Burung Bangau yang Tersinggung",
+      "path": "chatgpt/benda/Berenang/berenang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.846943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-burung-merak.md",
+      "title": "Kompetisi Renang dan Burung Merak yang Kesal",
+      "path": "chatgpt/benda/Berenang/berenang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.847941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-burung-merpati-pos.md",
+      "title": "Kolam Renang dan Konferensi Merpati",
+      "path": "chatgpt/benda/Berenang/berenang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.848944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-burung-pemakan-bangkai.md",
+      "title": "Kolam Renang dan Burung yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Berenang/berenang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.848944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-burung-unta.md",
+      "title": "Hari Ketika Burung Unta Belajar Berenang",
+      "path": "chatgpt/benda/Berenang/berenang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.849944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-cabai.md",
+      "title": "Kompetisi Renang Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.850943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-catatan-kecil.md",
+      "title": "Kolam Renang Misterius dan Catatan Tanpa Nama",
+      "path": "chatgpt/benda/Berenang/berenang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.851944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-cegukan.md",
+      "title": "Kolam Renang dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Berenang/berenang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.851944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kolam Renang dan Cincin yang Terlalu Cocok",
+      "path": "chatgpt/benda/Berenang/berenang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.852945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-cerita-pendek.md",
+      "title": "Kolam Renang Termewah di Dunia yang Tidak Pernah Terisi Air",
+      "path": "chatgpt/benda/Berenang/berenang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.853946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-cerobong-asap.md",
+      "title": "Kompetisi Renang Vertikal dan Asap Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.853946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-daging-sapi-wagyu-termahal.md",
+      "title": "Kolam Renang Sous-Vide dan Keajaiban Wagyu  Ajaib",
+      "path": "chatgpt/benda/Berenang/berenang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.854948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-danau.md",
+      "title": "Klub Renang dan Misteri Danau yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Berenang/berenang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.855945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-daur-ulang.md",
+      "title": "Kolam Renang, Plastik, dan Rahasia Bangau yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.855945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-desain-font.md",
+      "title": "Renang Font Sans-Serif",
+      "path": "chatgpt/benda/Berenang/berenang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.857222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-desain-logo.md",
+      "title": "Klub Renang dan Dilema Logo Ikan yang Tersenyum",
+      "path": "chatgpt/benda/Berenang/berenang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.858264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-dinding-tembok.md",
+      "title": "Kolam Renang yang Berakhir di Dinding",
+      "path": "chatgpt/benda/Berenang/berenang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.858264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-donasisumbangan.md",
+      "title": "Kolam Renang Amal dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Berenang/berenang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.859268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-dosen-filsafat.md",
+      "title": "Dosen Filsafat yang Tenggelam dalam Renungan (dan Kolam Renang)",
+      "path": "chatgpt/benda/Berenang/berenang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.859268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-drama-berseri.md",
+      "title": "Klub Renang dan Misteri Kembung Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.860270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-drama-sekolah.md",
+      "title": "Klub Renang dan Misteri Drama Panggung",
+      "path": "chatgpt/benda/Berenang/berenang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.860270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-drum-alat-musik.md",
+      "title": "Kompetisi Renang Perkusi yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.861268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ekonomi-global.md",
+      "title": "Renang Kompetitif dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Berenang/berenang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.862395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-ensiklopedia.md",
+      "title": "Klub Renang dan Misteri Ensiklopedia yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.862395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-es-krim.md",
+      "title": "Misteri Besar Kolam Renang Es Krim",
+      "path": "chatgpt/benda/Berenang/berenang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.863531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-es-teh.md",
+      "title": "Klub Renang dan Misteri Es Teh Tawar",
+      "path": "chatgpt/benda/Berenang/berenang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.864620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-etalase-toko.md",
+      "title": "Petualangan Kolam dan Kaca Etalase",
+      "path": "chatgpt/benda/Berenang/berenang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.864620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-fairytaledongeng.md",
+      "title": "Kolam Renang dan Kompetisi Putri Duyung yang Tak Direncanakan",
+      "path": "chatgpt/benda/Berenang/berenang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.865656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-fans-club.md",
+      "title": "Klub Renang dan Keajaiban Kolam 4,5 Meter",
+      "path": "chatgpt/benda/Berenang/berenang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.865656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-fenomena-pasang-surut.md",
+      "title": "Kolam Renang Berpasang Surut",
+      "path": "chatgpt/benda/Berenang/berenang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.866786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-film-berbiaya-murah.md",
+      "title": "Bioskop Pinggir Kolam dan Rahasia Mega-Hemat",
+      "path": "chatgpt/benda/Berenang/berenang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.866786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-film-kartun.md",
+      "title": "Kompetisi Renang dan Misteri Sepatu Kartun",
+      "path": "chatgpt/benda/Berenang/berenang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.867898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-firaun-mesir.md",
+      "title": "Kolam Renang Firaun dan Kompetisi Terhebat Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.867898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-fosil.md",
+      "title": "Penyelam yang Menemukan Fosil Peselam Purba",
+      "path": "chatgpt/benda/Berenang/berenang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.868989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-funitur-jenis-baru.md",
+      "title": "Kursi Renang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.868989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-galaksi-bintang.md",
+      "title": "Kolam Renang Kosmik dan Kompetisi Terhebat",
+      "path": "chatgpt/benda/Berenang/berenang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.870221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-game-komputer.md",
+      "title": "Kompetisi Renang Dunia Maya",
+      "path": "chatgpt/benda/Berenang/berenang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.870221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gang-kecil.md",
+      "title": "Petualangan Renang di Gang yang Mustahil",
+      "path": "chatgpt/benda/Berenang/berenang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.871344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-garam-himalaya.md",
+      "title": "Klub Renang dan Filosofi Garam Himalaya",
+      "path": "chatgpt/benda/Berenang/berenang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.871344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gas-mulia.md",
+      "title": "Kolam Renang Neon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.871344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gaun-malam.md",
+      "title": "Gaun Malam dan Kolam Renang yang Tak Pernah Mengering",
+      "path": "chatgpt/benda/Berenang/berenang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.872835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gaya-hidup-alternatif.md",
+      "title": "Klub Renang Filosofis dan Teori Hidup Basah",
+      "path": "chatgpt/benda/Berenang/berenang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.872835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gaya-potongan-rambut.md",
+      "title": "Kompetisi Renang dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Berenang/berenang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.874118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gedung-bertingkat.md",
+      "title": "Renang Vertikal di Gedung 89 Lantai",
+      "path": "chatgpt/benda/Berenang/berenang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.874118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gelembung-sabun.md",
+      "title": "Kolam Renang dan Misteri Gelembung Sabun Raksasa",
+      "path": "chatgpt/benda/Berenang/berenang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.875267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-geografi.md",
+      "title": "Peta yang Selalu Basah",
+      "path": "chatgpt/benda/Berenang/berenang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.875267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gerakan-lambat.md",
+      "title": "Kolam Renang Lambat di Balik Papan Pengumuman",
+      "path": "chatgpt/benda/Berenang/berenang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.876398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gerhana-bulan.md",
+      "title": "Klub Renang dan Misteri Si Bulan",
+      "path": "chatgpt/benda/Berenang/berenang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.876398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gerimis.md",
+      "title": "Kolam Renang, Gerimis, dan Filosofi Konyol di Hari Sabtu",
+      "path": "chatgpt/benda/Berenang/berenang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.877720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gitar.md",
+      "title": "Konser Kolam Renang: Sebuah Aksi Nyata atau Sebuah Kesalahan Kolosal?",
+      "path": "chatgpt/benda/Berenang/berenang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.878956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Eksklusif Aqua-Golf dan Masalah Sepatu Basah",
+      "path": "chatgpt/benda/Berenang/berenang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.878956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gosip-selebriti.md",
+      "title": "Kolam Renang Rahasia dan Skandal Selebriti",
+      "path": "chatgpt/benda/Berenang/berenang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.878956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-gunung-berapi.md",
+      "title": "Kolam Terapi Vulkanik dan Misteri Kacamata Renang",
+      "path": "chatgpt/benda/Berenang/berenang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.880385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-halilintar.md",
+      "title": "Klub Renang dan Teori Petir yang Terlalu Dekat dengan Kebenaran",
+      "path": "chatgpt/benda/Berenang/berenang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.880385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-halte-bus.md",
+      "title": "Petualangan Kolam Renang Halte Bus",
+      "path": "chatgpt/benda/Berenang/berenang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.880385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-hantu.md",
+      "title": "Kolam Renang dan Hantu yang Tak Bisa Berenang",
+      "path": "chatgpt/benda/Berenang/berenang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.881882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-harapan.md",
+      "title": "Klub Renang dan Harapan yang Tertunda",
+      "path": "chatgpt/benda/Berenang/berenang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.883151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-harmonika.md",
+      "title": "Kompetisi Renang dan Harmonika di Kolam Kota",
+      "path": "chatgpt/benda/Berenang/berenang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.883151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-harta-karun.md",
+      "title": "Perburuan Harta Karun yang Tenggelam di Tengah Kolam Renang Umum",
+      "path": "chatgpt/benda/Berenang/berenang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.884331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-helm.md",
+      "title": "Renang di Kolam Helm Internasional",
+      "path": "chatgpt/benda/Berenang/berenang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.885429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-hewan-purba.md",
+      "title": "Renang Marathon di Kolam Prasejarah",
+      "path": "chatgpt/benda/Berenang/berenang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.886660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-hujan-es.md",
+      "title": "Kolam Renang di Tengah Krisis Bola Es",
+      "path": "chatgpt/benda/Berenang/berenang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.886660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-hukum-fisika.md",
+      "title": "Kolam Renang Anti-Gravitasi dan Konspirasi Basah",
+      "path": "chatgpt/benda/Berenang/berenang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.887661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kompetisi Renang dan Abjad Baru yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.887661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-hutan-lebat.md",
+      "title": "Hutan Lebat dan Kolam Renang yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Berenang/berenang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.889093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-hutan-yang-lebat.md",
+      "title": "Renang di Sungai Misterius dan Misteri Hutan yang Lebat",
+      "path": "chatgpt/benda/Berenang/berenang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.889093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ikan-asin.md",
+      "title": "Klub Renang dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Berenang/berenang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.890527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ikan-hias.md",
+      "title": "Kelas Renang untuk Ikan Hias",
+      "path": "chatgpt/benda/Berenang/berenang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.891618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ikan-hiu.md",
+      "title": "Klub Renang dan Hiu yang Salah Paham",
+      "path": "chatgpt/benda/Berenang/berenang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.891618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ikan-mas.md",
+      "title": "Perlombaan Renang dan Insiden Ikan Mas",
+      "path": "chatgpt/benda/Berenang/berenang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.892758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-isi-dompet.md",
+      "title": "Renang Kompetitif dan Dompet Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.892758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-isi-kulkas.md",
+      "title": "Misi Besar Kolam Renang dan Kulkas",
+      "path": "chatgpt/benda/Berenang/berenang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.893887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-isyarat-tangan.md",
+      "title": "Kolam Renang Rahasia dan Isyarat Tangan yang Terlarang",
+      "path": "chatgpt/benda/Berenang/berenang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.895063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-iuran-warga.md",
+      "title": "Kolam Renang, Iuran Warga, dan Seekor Bebek yang Tidak Ada",
+      "path": "chatgpt/benda/Berenang/berenang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.895063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-jalan-buntu.md",
+      "title": "Rahasia Kolam Renang yang Tidak Menuju Ke Mana-Mana",
+      "path": "chatgpt/benda/Berenang/berenang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.896088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-jasa-pencucian.md",
+      "title": "Kolam Renang dan Kemeja yang Diblender",
+      "path": "chatgpt/benda/Berenang/berenang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.897093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-jejak-kaki.md",
+      "title": "Jejak Misterius di Kolam Renang Kota Tepi Air",
+      "path": "chatgpt/benda/Berenang/berenang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.897093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-joged-dangdut.md",
+      "title": "Kolam Renang dan Dangdut Tengah Malam",
+      "path": "chatgpt/benda/Berenang/berenang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.898196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-junk-food.md",
+      "title": "Kolam Renang Kelebihan Sodium dan Misteri Burger Mengapung",
+      "path": "chatgpt/benda/Berenang/berenang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.898196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kabut-tebal.md",
+      "title": "Kabut Kolam dan Kejadian yang Tidak Terlihat",
+      "path": "chatgpt/benda/Berenang/berenang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.899605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kacamata-baca.md",
+      "title": "Strategi Kacamata Baca di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.900981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kacamata.md",
+      "title": "Klub Renang dan Misteri Kacamata Anti-Logika",
+      "path": "chatgpt/benda/Berenang/berenang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.900981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kaligrafi.md",
+      "title": "Renang Kaligrafi di Kolam Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.901983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kamus.md",
+      "title": "Kamus Renang dan Kehebohan di Kolam",
+      "path": "chatgpt/benda/Berenang/berenang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.901983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kantin-sekolah.md",
+      "title": "Rahasia Sup Kantin dan Kolam Renang Terlarang",
+      "path": "chatgpt/benda/Berenang/berenang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.902983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kantong-baju.md",
+      "title": "Rahasia di Balik Kantong Baju Basah",
+      "path": "chatgpt/benda/Berenang/berenang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.904129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kapal-karam.md",
+      "title": "Kompetisi Berenang di Tengah Kapal Karam",
+      "path": "chatgpt/benda/Berenang/berenang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.904129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kapal-pesiar.md",
+      "title": "Renang di Tengah Kapal Pesiar yang Terbalik",
+      "path": "chatgpt/benda/Berenang/berenang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.905129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kapal-selam.md",
+      "title": "Kolam Renang dan Rahasia Kapal Selam Mini",
+      "path": "chatgpt/benda/Berenang/berenang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.906412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-karakter-NPC.md",
+      "title": "Kolam Renang dan Logika yang Kacau",
+      "path": "chatgpt/benda/Berenang/berenang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.907413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kaset-pita.md",
+      "title": "Kolam Renang Rahasia dan Kaset Pita Nostalgia",
+      "path": "chatgpt/benda/Berenang/berenang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.908465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-keadaan-distopia.md",
+      "title": "Kolam Renang Terakhir di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.909580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-keadaan-utopia.md",
+      "title": "Peraturan Renang di Kolam Sempurna",
+      "path": "chatgpt/benda/Berenang/berenang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.909580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kebahagiaan.md",
+      "title": "Klub Kebahagiaan Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.910608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kebijakan-pajak-baru.md",
+      "title": "Hukum Pajak Kolam Renang dan Revolusi Bikini",
+      "path": "chatgpt/benda/Berenang/berenang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.911612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kebingungan.md",
+      "title": "Kolam Renang dan Misteri Kursus Renang",
+      "path": "chatgpt/benda/Berenang/berenang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.912611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kebosanan.md",
+      "title": "Kolam Renang dan Konspirasi Kebosanan",
+      "path": "chatgpt/benda/Berenang/berenang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.913813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kebun-sayur.md",
+      "title": "Kolam Misteri di Tengah Kebun Bayam",
+      "path": "chatgpt/benda/Berenang/berenang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.914824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kecambah.md",
+      "title": "Kejadian Aneh di Kolam Kecambah",
+      "path": "chatgpt/benda/Berenang/berenang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.915822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kedinginan.md",
+      "title": "Klub Renang Terbaik di Dunia (Yang Tidak Pernah Renang)",
+      "path": "chatgpt/benda/Berenang/berenang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.915822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kegalauan.md",
+      "title": "Renungan Kolam Renang dan Pertanyaan Tak Terjawab",
+      "path": "chatgpt/benda/Berenang/berenang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.917003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Renang Misterius di Pantai Tanpa Garis Pantai",
+      "path": "chatgpt/benda/Berenang/berenang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.918004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kehabisan-persediaan.md",
+      "title": "Kolam Renang dan Strategi Bertahan Hidup ala Klub Kebugaran",
+      "path": "chatgpt/benda/Berenang/berenang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.918004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kehausan.md",
+      "title": "Pesona Kolam Renang yang Tak Ada Habisnya",
+      "path": "chatgpt/benda/Berenang/berenang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.919001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kehidupan-santai.md",
+      "title": "Klub Renang Pagi Yang Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.919001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kekenyangan.md",
+      "title": "Kolam Renang dan Kejahatan Buffet All-You-Can-Eat",
+      "path": "chatgpt/benda/Berenang/berenang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.920003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kelaparan.md",
+      "title": "Kompetisi Renang dengan Hadiah Makan Siang Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.921002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kelelawar.md",
+      "title": "Klub Renang Malam dan Kelelawar Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.922002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kelomanghermit-crab.md",
+      "title": "Kolam Renang, Kelomang, dan Kode Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.923135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kendang-alat-musik.md",
+      "title": "Kompetisi Berenang dan Kendang yang Hampir Melibatkan Pompa Ban",
+      "path": "chatgpt/benda/Berenang/berenang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.923135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kepanasan.md",
+      "title": "Kolam Renang Misterius di Tengah Gurun",
+      "path": "chatgpt/benda/Berenang/berenang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.924143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kepiting.md",
+      "title": "Kepiting Penyelam dan Kompetisi Renang Terpinggirkan",
+      "path": "chatgpt/benda/Berenang/berenang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.925146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Persekutuan Renang dan Kerang",
+      "path": "chatgpt/benda/Berenang/berenang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.926581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-keripik.md",
+      "title": "Kolam Renang dan Misteri Keripik yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.927588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kerupuk.md",
+      "title": "Kompetisi Berenang dan Kerupuk Teraneh di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.927588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kesepian.md",
+      "title": "Kolam Renang yang Mengerti Kesepian",
+      "path": "chatgpt/benda/Berenang/berenang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.928593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kisah-petualangan.md",
+      "title": "Kolam Renang Rahasia di Balik Kios Jus Mangga",
+      "path": "chatgpt/benda/Berenang/berenang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.929590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kliping-berita.md",
+      "title": "Kolam Renang dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.929590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-koboi.md",
+      "title": "Koboi Renang di Tengah Ladang Kaktus",
+      "path": "chatgpt/benda/Berenang/berenang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.930605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-koleksi-perangko.md",
+      "title": "Klub Renang dan Perangko yang Hampir Membawa Dunia ke Ambang Kekacauan",
+      "path": "chatgpt/benda/Berenang/berenang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.931624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kombinasi-warna.md",
+      "title": "Kompetisi Renang dan Misteri Warna-Warni yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.931624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-komputer-kuantum.md",
+      "title": "Kolam Renang dan Algoritma Kuantum",
+      "path": "chatgpt/benda/Berenang/berenang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.933051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kopi-instan.md",
+      "title": "Kopi Instan dan Kolam Renang Rasa Vanilla Latte",
+      "path": "chatgpt/benda/Berenang/berenang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.934057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kosmetik.md",
+      "title": "Kolam Renang dan Lipstik Warna Biru Langit",
+      "path": "chatgpt/benda/Berenang/berenang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.935066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kota-bawah-tanah.md",
+      "title": "Rahasia Kolam Renang di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Berenang/berenang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.935066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kriteria-barang-mewah.md",
+      "title": "Kolam Renang Mewah dan Misteri Kacamata Berlian",
+      "path": "chatgpt/benda/Berenang/berenang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.936381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kuda-terbang.md",
+      "title": "Kompetisi Renang Sambil Memikirkan Kuda Terbang",
+      "path": "chatgpt/benda/Berenang/berenang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.937388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kuliner-ekstrim.md",
+      "title": "Kompetisi Renang dengan Hidangan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.938431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-kunang-kunang.md",
+      "title": "Kolam Renang Bioluminesensi dan Misteri Kunang-Kunang",
+      "path": "chatgpt/benda/Berenang/berenang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.938431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kura-kura.md",
+      "title": "Kompetisi Renang Kura-Kura Tercepat di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.939437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-kursi-yg-nyaman.md",
+      "title": "Petualangan Kursi di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.939437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lagu-pengantar-tidur.md",
+      "title": "Renang Tengah Malam dan Nyanyian yang Keliru",
+      "path": "chatgpt/benda/Berenang/berenang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.940816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lampu-hemat-energi.md",
+      "title": "Klub Renang Malam dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Berenang/berenang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.940816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-lapangan-kosong.md",
+      "title": "Kolam Renang di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Berenang/berenang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.942022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-lauk-pauk.md",
+      "title": "Kolam Renang, Ikan Goreng, dan Konspirasi Kecil di Desa Cempluk",
+      "path": "chatgpt/benda/Berenang/berenang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.942022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-laut-dalam.md",
+      "title": "Klub Renang Laut Dalam",
+      "path": "chatgpt/benda/Berenang/berenang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.943245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-lelucon.md",
+      "title": "Rahasia Kolam Renang yang Tidak Terapung",
+      "path": "chatgpt/benda/Berenang/berenang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.943245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-lemari-besi.md",
+      "title": "Kompetisi Renang dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Berenang/berenang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.944418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-libur-panjang.md",
+      "title": "Kolam Renang Terlarang dan Libur Panjang yang Aneh",
+      "path": "chatgpt/benda/Berenang/berenang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.944418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Klub Renang Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.945515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lukisan-abstrak.md",
+      "title": "Kolam Renang dan Misteri Warna-Warna Abstrak",
+      "path": "chatgpt/benda/Berenang/berenang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.946524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-lukisan-gua.md",
+      "title": "Misteri Kolam Renang dan Gua yang Tidak Bisa Digambar",
+      "path": "chatgpt/benda/Berenang/berenang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.946524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Klub Renang Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.947555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lupa.md",
+      "title": "Kolam Renang dan Misteri Celana yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.947555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-makan.md",
+      "title": "Kompetisi Renang dan Makan di Kolam Clorofin",
+      "path": "chatgpt/benda/Berenang/berenang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.948570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-makanan-fermentasi.md",
+      "title": "Kolam Renang Rasa Kimchi dan Misteri Desain Topeng Penyelam",
+      "path": "chatgpt/benda/Berenang/berenang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.948570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-mandi.md",
+      "title": "Kompetisi Mandi-Perenang yang Berakhir Absurd",
+      "path": "chatgpt/benda/Berenang/berenang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.949595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-manusia-masa-depan.md",
+      "title": "Kolam Renang dan Evolusi yang Salah Paham",
+      "path": "chatgpt/benda/Berenang/berenang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.949595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-manusia-purba.md",
+      "title": "Evolusi Kolam Renang dan Dilema Manusia Purba",
+      "path": "chatgpt/benda/Berenang/berenang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.950766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-marketing.md",
+      "title": "Kolam Renang dan Strategi Marketing yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.950766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-martabak.md",
+      "title": "Kejutan Kolam Renang dan Martabak Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.951842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-mata-uang-kuno.md",
+      "title": "Kolam Renang dan Koin Terlarang",
+      "path": "chatgpt/benda/Berenang/berenang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.951842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-matahari-terbenam.md",
+      "title": "Rahasia Kolam Renang dan Matahari Terbenam yang Paling Ajaib",
+      "path": "chatgpt/benda/Berenang/berenang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.951842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-matahari-terbit.md",
+      "title": "Kenapa Orang-Orang Mulai Berenang di Kolam yang Salah",
+      "path": "chatgpt/benda/Berenang/berenang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.953139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-matematika.md",
+      "title": "Renang Integral dan Persamaan Kecepatan",
+      "path": "chatgpt/benda/Berenang/berenang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.954342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-memasak.md",
+      "title": "Sup Kuah Kolam dan Renang Gaya Kukus",
+      "path": "chatgpt/benda/Berenang/berenang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.955346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-membaca-terbalik.md",
+      "title": "Klub Renang dan Membaca Terbalik",
+      "path": "chatgpt/benda/Berenang/berenang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.955346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-membaca.md",
+      "title": "Klub Buku Berenang dan Misteri Novel yang Basah",
+      "path": "chatgpt/benda/Berenang/berenang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.955346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-mengantuk.md",
+      "title": "Klub Renang dan Kasur Tiup yang Aneh",
+      "path": "chatgpt/benda/Berenang/berenang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.956737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-mengetik.md",
+      "title": "Kolam Renang dan Keyboard: Sebuah Kisah Tentang Koordinasi yang Dipertanyakan",
+      "path": "chatgpt/benda/Berenang/berenang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.956737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-menguap-ngantuk.md",
+      "title": "Klub Renang yang Mengantarkan Mimpi",
+      "path": "chatgpt/benda/Berenang/berenang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.956737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-mental-baja.md",
+      "title": "Kompetisi Renang Teraneh di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.958172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-mikroskop.md",
+      "title": "Kolam Renang dan Mikroskop yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Berenang/berenang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.958172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-mimpi-buruk.md",
+      "title": "Kolam Renang dan Misteri Kacamata Anti-Realita",
+      "path": "chatgpt/benda/Berenang/berenang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.959279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-mimpi.md",
+      "title": "Kolam Renang di Dalam Mimpi",
+      "path": "chatgpt/benda/Berenang/berenang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.959279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-miniatur-hewan-plastik.md",
+      "title": "Klub Berenang dan Miniatur Kuda Nil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.960283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-minuman-non-alkohol.md",
+      "title": "Renang Kompetitif dan Misteri Jus Wortel",
+      "path": "chatgpt/benda/Berenang/berenang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.960283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-minuman-soda.md",
+      "title": "Kompetisi Renang dan Keajaiban Gelembung Soda",
+      "path": "chatgpt/benda/Berenang/berenang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.961413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-minyak-angin.md",
+      "title": "Kompetisi Berenang Paling Pedas di Belantara Suburbia",
+      "path": "chatgpt/benda/Berenang/berenang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.961413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Kolam Renang yang Menjadi Masalah",
+      "path": "chatgpt/benda/Berenang/berenang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.962609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-msg-monosodium-glutamat.md",
+      "title": "Kompetisi Renang MSG Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.962609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-mumi-mesir.md",
+      "title": "Rahasia Kolam Renang Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Berenang/berenang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.963698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-musik-instrumental.md",
+      "title": "Simfoni Sirip yang Mengubah Kolam Renang Jadi Orkestra",
+      "path": "chatgpt/benda/Berenang/berenang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.963698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-musim-gugur.md",
+      "title": "Renang Musim Gugur dan Misteri Daun Maple",
+      "path": "chatgpt/benda/Berenang/berenang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.964702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-nada-musik.md",
+      "title": "Kompetisi Renang Simfoni: Keajaiban Kolam dan Nada",
+      "path": "chatgpt/benda/Berenang/berenang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.964702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-nafsu-makan.md",
+      "title": "Kompetisi Renang dan Sup Krim Jagung Tercepat",
+      "path": "chatgpt/benda/Berenang/berenang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.965935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-nasi.md",
+      "title": "Kompetisi Berenang Nasi di Kolam Beras",
+      "path": "chatgpt/benda/Berenang/berenang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.965935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-naskah-kuno.md",
+      "title": "Keajaiban di Kolam Renang Arkeologis",
+      "path": "chatgpt/benda/Berenang/berenang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.965935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-nelayan.md",
+      "title": "Kompetisi Berenang Melawan Nelayan",
+      "path": "chatgpt/benda/Berenang/berenang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.967359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-nostalgia.md",
+      "title": "Kolam Renang Kenangan dan Misteri Celana Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.967359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-novel-klasik.md",
+      "title": "Misteri Kolam Renang dan Klub Pembaca yang Terjebak",
+      "path": "chatgpt/benda/Berenang/berenang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.968501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-obat-batuk-sirup.md",
+      "title": "Kompetisi Renang dan Ramuan Sirup Batuk",
+      "path": "chatgpt/benda/Berenang/berenang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.968501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-obat-nyamuk.md",
+      "title": "Kolam Renang Misterius dan Aroma Obat Nyamuk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berenang/berenang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.969501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-olahraga-tinju.md",
+      "title": "Kolam Renang Tinju dan Misteri Sarung Tangan Hijau",
+      "path": "chatgpt/benda/Berenang/berenang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.969501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-otak-yang-cerdas.md",
+      "title": "Kejadian Aneh di Kolam Renang Einstein",
+      "path": "chatgpt/benda/Berenang/berenang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.970530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Renang dan Pacuan Siput Laut",
+      "path": "chatgpt/benda/Berenang/berenang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.970530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-papan-reklame.md",
+      "title": "Penyelam yang Terjebak Iklan",
+      "path": "chatgpt/benda/Berenang/berenang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.971594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-paracetamol.md",
+      "title": "Klub Renang dan Konspirasi Paracetamol",
+      "path": "chatgpt/benda/Berenang/berenang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.971594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pasar-tradisional.md",
+      "title": "Renang Kompetitif di Kolam Ikan Pasar Tradisional",
+      "path": "chatgpt/benda/Berenang/berenang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.972623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pedang-plastik.md",
+      "title": "Duel Plastik di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.972623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pejalan-kaki.md",
+      "title": "Kolam Renang Pejalan Kaki",
+      "path": "chatgpt/benda/Berenang/berenang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.973640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pelangi-sore.md",
+      "title": "Kolam Renang Misterius Dengan Pelangi Tak Berujung",
+      "path": "chatgpt/benda/Berenang/berenang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.973640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pembaca-berita.md",
+      "title": "Segelas Berita dan Kolam Renang Berkabut",
+      "path": "chatgpt/benda/Berenang/berenang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.974657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penemuan-bersejarah.md",
+      "title": "Misteri Kolam Renang dan Artefak Lupa Nama",
+      "path": "chatgpt/benda/Berenang/berenang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.974657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pengetahuan-trivia.md",
+      "title": "Kolam Renang Misteri dan Kompetisi Trivia Terselubung",
+      "path": "chatgpt/benda/Berenang/berenang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.976031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penggemukan-ternak.md",
+      "title": "Peternakan Terapung dan Kompetisi Renang Paling Ambisius",
+      "path": "chatgpt/benda/Berenang/berenang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.976031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penghuni-apartemen.md",
+      "title": "Kolam Renang dan Misteri Waktu Cemberut",
+      "path": "chatgpt/benda/Berenang/berenang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.976031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penghuni-gua.md",
+      "title": "Kompetisi Renang dalam Gua dan Misteri Sumber Air Hangat",
+      "path": "chatgpt/benda/Berenang/berenang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.977483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penjual-kaki-lima.md",
+      "title": "Pedagang Gorengan dan Kolam Renang yang Tersesat di Tengah Kota",
+      "path": "chatgpt/benda/Berenang/berenang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.977483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-penyakit-karangan.md",
+      "title": "Kolam Renang yang Menyembuhkan Segala Penyakit Kecuali Flu",
+      "path": "chatgpt/benda/Berenang/berenang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.977483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-penyu.md",
+      "title": "Kompetisi Renang Penyu Tercepat di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.978940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-perang-makanan.md",
+      "title": "Kolam Renang dan Kue Tiramisu yang Berbahaya",
+      "path": "chatgpt/benda/Berenang/berenang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.978940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-perayaan-tahun-baru.md",
+      "title": "Kolam Renang yang Menyimpan Rahasia Tahun Baru",
+      "path": "chatgpt/benda/Berenang/berenang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.978940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-perbaikan-jalan.md",
+      "title": "Kolam Renang di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Berenang/berenang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.980270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-perbaikan-rumah.md",
+      "title": "Kolam Renang dan Dilema Palu yang Tak Sengaja",
+      "path": "chatgpt/benda/Berenang/berenang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.980270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Percabangan di Kolam Renang dan Misteri Pilihan Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.981352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-perikanan.md",
+      "title": "Kolam Renang dengan Aturan yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berenang/berenang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.981352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-perisa-makanan-buatan.md",
+      "title": "Keajaiban Kolam Renang Rasa Strawberry",
+      "path": "chatgpt/benda/Berenang/berenang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.982413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-perjalaman-antariksa.md",
+      "title": "Kolam Renang Kosmik dan Kacamata Renang yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.982413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-perjalanan-darat.md",
+      "title": "Perjalanan Darat Kolam Renang Terbesar di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.983430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-perjalanan-laut.md",
+      "title": "Klub Renang dan Kebetulan di Tengah Samudra",
+      "path": "chatgpt/benda/Berenang/berenang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.983430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-perjalanan-udara.md",
+      "title": "Klub Renang di Bandara dan Masalah yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Berenang/berenang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.984577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-permainan-kartu.md",
+      "title": "Petualangan Kartu Basah di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.984577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-permainan-sulap.md",
+      "title": "Misteri Kolam Renang dan Pesulap yang Nyaris Tenggelam",
+      "path": "chatgpt/benda/Berenang/berenang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.985626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-permainan-ular-tangga.md",
+      "title": "Klub Renang dan Dadu Raksasa yang Merusak Hari Minggu",
+      "path": "chatgpt/benda/Berenang/berenang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.985626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-permen-coklat.md",
+      "title": "Kolam Renang Misterius dan Permen Coklat yang Licin",
+      "path": "chatgpt/benda/Berenang/berenang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.986686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-permen-rasa-baru.md",
+      "title": "Kolam Renang dan Permen dengan Rasa yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Berenang/berenang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.986686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Renang Kementerian dan Misteri Lobak Plastik",
+      "path": "chatgpt/benda/Berenang/berenang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.987688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-persilangan-hewan-antar-spesies.md",
+      "title": "Kolam Renang Eksklusif dan Misteri Persilangan Genetik",
+      "path": "chatgpt/benda/Berenang/berenang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.987688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Klub Renang dan Tomat Berbulu",
+      "path": "chatgpt/benda/Berenang/berenang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.987688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pesawat-antik.md",
+      "title": "Kolam Renang dan Pesawat Antik yang Terlalu Serius",
+      "path": "chatgpt/benda/Berenang/berenang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.989139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pesta-tidak-jelas.md",
+      "title": "Ketika Berenang Menjadi Tes Masuk ke Klub Rahasia",
+      "path": "chatgpt/benda/Berenang/berenang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.989139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-peta-dunia.md",
+      "title": "Kompetisi Renang dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.990400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-petir-menyambar.md",
+      "title": "Renang Listrik: Panduan Bertahan Hidup bagi Pemula",
+      "path": "chatgpt/benda/Berenang/berenang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.990400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-piano.md",
+      "title": "Kompetisi Piano Bawah Air yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.991590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pikiran.md",
+      "title": "Renang Pikir dan Kolam Filsafat",
+      "path": "chatgpt/benda/Berenang/berenang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.991590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pintu-gerbang.md",
+      "title": "Kolam Renang dan Pintu Gerbang Misterius yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Berenang/berenang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.992591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-piring-terbang.md",
+      "title": "Kolam Renang dan Rahasia Piring Terbang",
+      "path": "chatgpt/benda/Berenang/berenang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.992591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pisau.md",
+      "title": "Renang Kompetitif dan Pisau Pemotong Salad",
+      "path": "chatgpt/benda/Berenang/berenang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.993636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-pistol-air.md",
+      "title": "Petualangan Kolam Renang dan Misteri Pistol Air",
+      "path": "chatgpt/benda/Berenang/berenang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.993636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pizza.md",
+      "title": "Kolam Renang Pizza dan Misteri Saus yang Hilang",
+      "path": "chatgpt/benda/Berenang/berenang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.994740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-plester-luka.md",
+      "title": "Plester Luka dan Kejadian di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.994740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pohon-tertinggi.md",
+      "title": "Kolam Renang di Puncak Pohon Terbesar",
+      "path": "chatgpt/benda/Berenang/berenang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.995740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-politik-nasional.md",
+      "title": "Kecelakaan Kolam Renang dan Krisis Kabinet",
+      "path": "chatgpt/benda/Berenang/berenang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.995740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pomade.md",
+      "title": "Rencana Rahasia Klub Pomade Renang",
+      "path": "chatgpt/benda/Berenang/berenang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.996783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-poster-pengumuman.md",
+      "title": "Misteri Renang dan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.996783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-printer-makanan-3D.md",
+      "title": "Lomba Renang dan Printer Makanan di Kolam Kompetisi",
+      "path": "chatgpt/benda/Berenang/berenang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.997930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-procrastination.md",
+      "title": "Ketika Kolam Renang Menjadi Alibi Sempurna",
+      "path": "chatgpt/benda/Berenang/berenang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.997930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-protein-shake.md",
+      "title": "Kolam Renang dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.999115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-pupuk-kandang.md",
+      "title": "Kompetisi Renang Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.999115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-putri-duyung.md",
+      "title": "Kolam Renang Terlarang di Balik Pasar Ikan",
+      "path": "chatgpt/benda/Berenang/berenang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.000233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rakit.md",
+      "title": "Strategi Genial di Tengah Danau",
+      "path": "chatgpt/benda/Berenang/berenang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.000233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Kejadian di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.001518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rambut-palsu.md",
+      "title": "Kompetisi Renang dan Rambut Palsu yang Melampaui Nalar",
+      "path": "chatgpt/benda/Berenang/berenang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.001518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ramuan-minuman.md",
+      "title": "Ramuan Rahasia di Kolam Renang Kota Kecil",
+      "path": "chatgpt/benda/Berenang/berenang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.002676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ransum-makanan.md",
+      "title": "Ransum Terakhir Di Kolam Renang Misterius",
+      "path": "chatgpt/benda/Berenang/berenang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.003958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rasa-malas.md",
+      "title": "Kolam Renang yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Berenang/berenang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.004963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rasa-penasaran.md",
+      "title": "Kolam Renang yang Lebih Dalam dari Rasa Penasaran",
+      "path": "chatgpt/benda/Berenang/berenang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.004963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rasi-bintang.md",
+      "title": "Kolam Renang Bintang dan Kompetisi Paling Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.006137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rawa-yang-seram.md",
+      "title": "Petualangan Kolam Alam yang Salah Paham",
+      "path": "chatgpt/benda/Berenang/berenang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.006137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rejeki-nomplok.md",
+      "title": "Kolam Renang Rahasia dan Kejutan Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berenang/berenang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.007346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-reklamasi-pantai.md",
+      "title": "Pantai, Berenang, dan Gugatan Pasir yang Luar Biasa",
+      "path": "chatgpt/benda/Berenang/berenang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.008737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rempah-rempah.md",
+      "title": "Perjamuan Bumbu di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.008737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-rental-kendaraan-aneh.md",
+      "title": "Petualangan Air dan Kendaraan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berenang/berenang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.009795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-resep-nenek.md",
+      "title": "Klub Renang dan Rahasia Resep Sup Nenek",
+      "path": "chatgpt/benda/Berenang/berenang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.011003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-restoran.md",
+      "title": "Restoran dengan Kolam Renang Terbesar di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.012085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-ribuan-akun-gmail.md",
+      "title": "Kolam Renang dan Masalah Gmail yang Menenggelamkan",
+      "path": "chatgpt/benda/Berenang/berenang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.012085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-robot.md",
+      "title": "Kolam Renang dan Robot dengan Kepribadian yang Tidak Lazim",
+      "path": "chatgpt/benda/Berenang/berenang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.012085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rumah-kosong.md",
+      "title": "Kolam Renang dan Misteri Logis Rumah Tak Bertuan",
+      "path": "chatgpt/benda/Berenang/berenang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.013552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-rusa.md",
+      "title": "Rusa dan Kolam Renang yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.013552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sambal-pedas.md",
+      "title": "Kompetisi Renang Sambal Pedas Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.014781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kolam Renang Rahasia Para Ninja",
+      "path": "chatgpt/benda/Berenang/berenang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.014781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sarung-tangan.md",
+      "title": "Sarung Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berenang/berenang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.016185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-science-fiction.md",
+      "title": "Kolam Renang dengan Teknologi Anti-Ciprat",
+      "path": "chatgpt/benda/Berenang/berenang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.017215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sejarah.md",
+      "title": "Klub Renang dan Misteri Peradaban yang Tenggelam",
+      "path": "chatgpt/benda/Berenang/berenang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.018344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sekolah-bagi-calon-supervillain.md",
+      "title": "Tiga Puluh Enam Gaya Renang Untuk Menaklukkan Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.018344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-selfie.md",
+      "title": "Kolam Renang dan Selfie Sang Juara",
+      "path": "chatgpt/benda/Berenang/berenang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.019346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-semak-belukar.md",
+      "title": "Misteri Kolam Renang Di Semak Belukar",
+      "path": "chatgpt/benda/Berenang/berenang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.019346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-semboyan-perusahaan.md",
+      "title": "Kolam Renang Korporat dan Filosofi yang Menyelam Lebih Dalam",
+      "path": "chatgpt/benda/Berenang/berenang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.020431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-senapan-mainan.md",
+      "title": "Renang, Senapan Mainan, dan Sekelompok Bebek Plastik yang Tidak Bersalah",
+      "path": "chatgpt/benda/Berenang/berenang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.020431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-seniman-jalanan.md",
+      "title": "Kolam Renang Terlarang dan Seniman Jalanan yang Kebanyakan Janji",
+      "path": "chatgpt/benda/Berenang/berenang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.021661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sepatu-berhak-tinggi.md",
+      "title": "Renang Gaya Berhak Tinggi dengan Kebanggaan Nasional",
+      "path": "chatgpt/benda/Berenang/berenang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.021661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sepatu-roda.md",
+      "title": "Kompetisi Renang Sepatu Roda Tahunan Kebanggaan Desa",
+      "path": "chatgpt/benda/Berenang/berenang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.023035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sepeda-onthel.md",
+      "title": "Balapan Sepeda di Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.024067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-serangan-hama.md",
+      "title": "Kolam Renang dan Kecoak Bersepatu Selam",
+      "path": "chatgpt/benda/Berenang/berenang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.024067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-serangga.md",
+      "title": "Kompetisi Renang dan Serangga yang Gagal Total",
+      "path": "chatgpt/benda/Berenang/berenang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.025132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-siaran-radio.md",
+      "title": "Kolam Renang FM 107.9",
+      "path": "chatgpt/benda/Berenang/berenang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.025132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sinar-laser.md",
+      "title": "Kolam Renang Laser dan Klub Renang Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.026424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-singkongubi.md",
+      "title": "Kolam Renang dan Konspirasi Besar Ubi Rebus",
+      "path": "chatgpt/benda/Berenang/berenang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.027842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sinyal-asap.md",
+      "title": "Hari Ketika Sinyal Asap Menjadi Panduan Renang",
+      "path": "chatgpt/benda/Berenang/berenang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.027842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sirkus.md",
+      "title": "Petualangan Kolam Renang dan Sirkus yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.028847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sistem-operasi-DOS.md",
+      "title": "Kolam Renang dan Dosa Teknologi",
+      "path": "chatgpt/benda/Berenang/berenang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.028847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sketsa-wajah.md",
+      "title": "Kolam Renang Detektif dan Sketsa Wajah yang Menyaru",
+      "path": "chatgpt/benda/Berenang/berenang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.030008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-skripsi-mahasiswa.md",
+      "title": "Kolam Renang dan Kutukan Skripsi",
+      "path": "chatgpt/benda/Berenang/berenang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.030008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-soto-jenis-baru.md",
+      "title": "Rahasia Soto Renang dan Kompetisi yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.031437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sound-effects.md",
+      "title": "Klub Renang dan Symphony Kuak-Kuak",
+      "path": "chatgpt/benda/Berenang/berenang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.032627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-spidol-warna.md",
+      "title": "Kolam Renang Misterius dan Spidol Warna-Warni",
+      "path": "chatgpt/benda/Berenang/berenang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.032627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-studi-tur-murid-murid-SD.md",
+      "title": "Kolam Renang dengan Keajaiban Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.033960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-suara-atau-jejak-hewan.md",
+      "title": "Kolam Renang Misterius dan Jejak Jejak yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.035043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-suara-bising.md",
+      "title": "Kolam Renang yang Menolak Sunyi",
+      "path": "chatgpt/benda/Berenang/berenang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.036063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-suara-jangkrik.md",
+      "title": "Kolam Renang Misterius dan Jangkrik yang Terlalu Profesional",
+      "path": "chatgpt/benda/Berenang/berenang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.036063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sumber-energi.md",
+      "title": "Kolam Renang Nuklir dan Misteri Celana Selam",
+      "path": "chatgpt/benda/Berenang/berenang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.036063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sumpit.md",
+      "title": "Kompetisi Renang dan Sumpit Terhebat di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.037522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-sungai.md",
+      "title": "Ritual Sungai dan Misteri Kacamata Anti Gravitasi",
+      "path": "chatgpt/benda/Berenang/berenang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.037522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-sunyi-senyap.md",
+      "title": "Kolam Renang Tersepi di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.038890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-supermarket.md",
+      "title": "Renang Bebas di Lorong Diskon",
+      "path": "chatgpt/benda/Berenang/berenang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.038890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-supernova-bintang.md",
+      "title": "Kolam Renang Bintang dan Supernova yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.040048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-surat-dalam-botol.md",
+      "title": "Petualangan Akbar Kolam Renang dan Misteri Botol",
+      "path": "chatgpt/benda/Berenang/berenang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.040048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-surplus-panen.md",
+      "title": "Kolam Renang Terkutuk dan Permasalahan Timun",
+      "path": "chatgpt/benda/Berenang/berenang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.042397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-suvenir-wisata.md",
+      "title": "Petualangan Kolam Renang dan Magnet Kulkas Berbahaya",
+      "path": "chatgpt/benda/Berenang/berenang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.042397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-taman-bunga-liar.md",
+      "title": "Ketika Kolam Renang Menjadi Taman Bunga",
+      "path": "chatgpt/benda/Berenang/berenang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.043819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tambak-ikan.md",
+      "title": "Petualangan di Tambak Sempit yang Ditakuti",
+      "path": "chatgpt/benda/Berenang/berenang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.043819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tanaman-karnivora.md",
+      "title": "Kolam Renang dan Kebun yang Mengunyah",
+      "path": "chatgpt/benda/Berenang/berenang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.045317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tanaman-langka.md",
+      "title": "Kolam Renang Paling Misterius di Tengah Kebun Botani",
+      "path": "chatgpt/benda/Berenang/berenang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.045317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kolam Renang dan Tomat Super Mengganggu",
+      "path": "chatgpt/benda/Berenang/berenang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.046341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tanda-baca-tambahan.md",
+      "title": "Kolam Renang Misterius dan Tanda Baca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.046341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tanda-tangan.md",
+      "title": "Kolam Renang dengan Kontrak Tersembunyi",
+      "path": "chatgpt/benda/Berenang/berenang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.047709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tarian-hujan.md",
+      "title": "Festival Kolam dan Hujan: Sebuah Catatan Ketidaksengajaan yang Berharga",
+      "path": "chatgpt/benda/Berenang/berenang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.047709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tas-belanja.md",
+      "title": "Kejadian Aneh di Kolam Renang dan Tas Belanja",
+      "path": "chatgpt/benda/Berenang/berenang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.048903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tata-bahasa.md",
+      "title": "Klub Renang dan Seminar Tata Bahasa",
+      "path": "chatgpt/benda/Berenang/berenang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.048903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-teka-teki.md",
+      "title": "Kolam Renang Misterius dan Klub Teka-Teki Rabu Malam",
+      "path": "chatgpt/benda/Berenang/berenang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.050275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-telegram.md",
+      "title": "Kompetisi Renang dan Telegram yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berenang/berenang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.050275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-telepati.md",
+      "title": "Kolam Renang Rahasia Klub Telepati",
+      "path": "chatgpt/benda/Berenang/berenang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.051449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-telur-mata-sapi.md",
+      "title": "Misteri Kolam Renang dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Berenang/berenang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.051449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tenaga-nuklir.md",
+      "title": "Kompetisi Renang Nuklir: Sebuah Keajaiban di Kolam Kota",
+      "path": "chatgpt/benda/Berenang/berenang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.052582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-teropong.md",
+      "title": "Teropong Misterius dan Kolam Renang yang Tak Terduga",
+      "path": "chatgpt/benda/Berenang/berenang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.052582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tersandung.md",
+      "title": "Klub Berenang Paling Tidak Sengaja di Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.053810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tidur.md",
+      "title": "Klub Insomnia Bawah Air",
+      "path": "chatgpt/benda/Berenang/berenang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.053810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-toko-buku-loak.md",
+      "title": "Sebuah Masalah Perpustakaan dan Kolam Renang",
+      "path": "chatgpt/benda/Berenang/berenang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.054954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tokoh-figuran.md",
+      "title": "Kolam Renang dan Filosofi Cemplung",
+      "path": "chatgpt/benda/Berenang/berenang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.054954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kolam Renang Digital dan Ancaman Tombol Setuju",
+      "path": "chatgpt/benda/Berenang/berenang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.056118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-traktiran.md",
+      "title": "Persekutuan Kolam Renang dan Traktiran Makan Siang",
+      "path": "chatgpt/benda/Berenang/berenang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.056118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-traktor.md",
+      "title": "Kompetisi Gaya Bebas Traktor-Berenang di Desa Pinggir Kali",
+      "path": "chatgpt/benda/Berenang/berenang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.057194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-trenggiling.md",
+      "title": "Renang Kompetitif dan Kekacauan Trenggiling",
+      "path": "chatgpt/benda/Berenang/berenang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.057194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-tulisan-sandi.md",
+      "title": "Klub Renang dan Misteri Huruf-Huruf Aneh",
+      "path": "chatgpt/benda/Berenang/berenang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.058638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-turis-dari-planet-lain.md",
+      "title": "Kolam Renang Hotel dan Turis Berwarna Hijau Pupus",
+      "path": "chatgpt/benda/Berenang/berenang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.059859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-udara-pegunungan.md",
+      "title": "Kolam Renang di Ketinggian dan Persoalan Paru-Paru",
+      "path": "chatgpt/benda/Berenang/berenang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.059859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-ukiran-tangan.md",
+      "title": "Kompetisi Renang dan Ukiran Tangan Terhebat Dunia",
+      "path": "chatgpt/benda/Berenang/berenang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.060976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-vampir.md",
+      "title": "Kolam Renang Malam Hari dan Rahasia di Balik Pelampung",
+      "path": "chatgpt/benda/Berenang/berenang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.062141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-vitamin-C.md",
+      "title": "Klub Renang Jeruk yang Nyaris Melegenda",
+      "path": "chatgpt/benda/Berenang/berenang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.062141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-waktu.md",
+      "title": "Kolam Renang dengan Jam Dinding yang Selalu Maju 3 Menit",
+      "path": "chatgpt/benda/Berenang/berenang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.063140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-warung-pojok.md",
+      "title": "Kolam Renang Terlarang dan Rahasia Soto Tersembunyi",
+      "path": "chatgpt/benda/Berenang/berenang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.063140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Renang dan Misteri Manusia Ikan di Kolam Renang Malam Hari",
+      "path": "chatgpt/benda/Berenang/berenang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.064396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-wisata-alam.md",
+      "title": "Kompetisi Renang di Sungai Paling Curang Sedunia",
+      "path": "chatgpt/benda/Berenang/berenang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.065763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-wisata-kota.md",
+      "title": "Petualangan Kolam Renang di Tengah Kota",
+      "path": "chatgpt/benda/Berenang/berenang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.066763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-zebra.md",
+      "title": "Kolam Renang Zebra yang Membingungkan",
+      "path": "chatgpt/benda/Berenang/berenang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.066763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berenang-zombie.md",
+      "title": "Kolam Renang Luar Biasa dan Klub Zombie Pagi Hari",
+      "path": "chatgpt/benda/Berenang/berenang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.066763+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1732,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1732,
+  "lastUpdated": "2025-05-09T03:20:44.664854+00:00"
+}

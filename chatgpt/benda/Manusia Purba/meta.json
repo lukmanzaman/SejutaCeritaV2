@@ -1,0 +1,3512 @@
+{
+  "name": "Manusia Purba",
+  "path": "chatgpt/benda/Manusia Purba",
+  "files": [
+    {
+      "name": "manusia-purba-Ayam.md",
+      "title": "Ayam Pertama di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.920467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Balon-Udara.md",
+      "title": "Penemuan Agung dan Masalah Angin di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.922175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Ban-Bekas.md",
+      "title": "Evolusi Ban Bekas dan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.922747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Bantal-Guling.md",
+      "title": "Perburuan Bantal Guling di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.922747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Batu-Bata.md",
+      "title": "Evolusi yang Tersandung Batu Bata",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.923618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Bawang-Putih.md",
+      "title": "Misteri Aroma Menyengat di Era Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.924076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Bebek.md",
+      "title": "Sebuah Evolusi yang Sangat Tidak Sengaja",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.924076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Beras.md",
+      "title": "Rahasia Beras dalam Era Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.924076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Botol-Kaca.md",
+      "title": "Botol Kaca dan Revolusi Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.925078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Buku-Catatan.md",
+      "title": "Kegaduhan di Gua Catatan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.925078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Bunga-Mawar.md",
+      "title": "Mawar Merah dan Peradaban yang Tertunda",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.926230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Cendol.md",
+      "title": "Ramuan Hijau dan Evolusi yang Gagal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.926644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Cermin.md",
+      "title": "Cermin yang Membingungkan Evolusi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.926644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.927646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Daftar-belanja.md",
+      "title": "Insiden Daftar Belanja di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.927646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Dasi-Kupu-kupu.md",
+      "title": "Evolusi Dasi Kupu-Kupu dan Manusia Purba yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.928391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Donat.md",
+      "title": "Rahasia Donat Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.928953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Drama-Radio.md",
+      "title": "Ketika Manusia Purba Mendengarkan Drama Radio",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.928953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Ember-air.md",
+      "title": "Ember dan Evolusi yang Basah Kuyup",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.928953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Gamelan.md",
+      "title": "Misteri Orkestra Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.930326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Gelas.md",
+      "title": "Gelas Trilogi Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.930326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Gudang.md",
+      "title": "Gudang Rahasia dan Keajaiban Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.931328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Halaman-rumah.md",
+      "title": "Misteri Rumput yang Tidak Tumbuh dan Manusia Purba dengan Sekop",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.931328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Ikan-tuna.md",
+      "title": "Saat Manusia Purba Bertemu Ikan Tuna dan Diciptakanlah Diplomasi Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.931328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Masa Depan yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.932487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Jam-Dinding.md",
+      "title": "Strategi Waktu Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.932487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Jendela.md",
+      "title": "Jendela dan Manusia Purba yang Kelewat Pintar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.933363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Jeruk.md",
+      "title": "Jeruk Sang Revolusi Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.933363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kacang.md",
+      "title": "Kacang Kacang di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.934233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kalkulator.md",
+      "title": "Perhitungan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.934233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kambing.md",
+      "title": "Perjalanan Epik ke Pasar Kambing Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.935332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kasur.md",
+      "title": "Peradaban Kasur dan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.935332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kebun-binatang.md",
+      "title": "Misteri Fosil yang Hidup di Kebun Binatang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.936378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Keju.md",
+      "title": "Keju, Manusia Purba, dan Revolusi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.936378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Zaman Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.937253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Revolusi Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.937717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kerajinan-tangan.md",
+      "title": "Pengrajin Purba dan Keajaiban Kursi Tiga Kaki",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.938264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Keranjang.md",
+      "title": "Penemuan Revolusioner di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.938264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kereta-Api.md",
+      "title": "Lokomotif Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.938264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kertas.md",
+      "title": "Misteri Gulungan Kertas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.939336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Kipas-Angin.md",
+      "title": "Evolusi dan Angin Sejuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.939336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Manusia Purba di Zaman yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.940525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Korek-Api.md",
+      "title": "Petualangan Korek Api di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.940525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kue-lebaran.md",
+      "title": "Petualangan Manusia Purba dalam Menguak Misteri Kue Lebaran",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.940525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Kunci-Gembok.md",
+      "title": "Misteri Gembok Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.941883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.941883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Lem-Uhu.md",
+      "title": "Lem Uhu dan Revolusi Sosial Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.941883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Lilin.md",
+      "title": "Kejadian Aneh di Gua Batu Kuno",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.943265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Lonceng.md",
+      "title": "Penemuan Lonceng Pertama yang Secara Tak Sengaja Membawa Revolusi Mode",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.943265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Madu-Murni.md",
+      "title": "Evolusi Madu dan Dilema Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.944266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Mainan-Anak-anak.md",
+      "title": "Keajaiban Tersembunyi di Gua Plastik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.944266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Mangga.md",
+      "title": "Evolusi Mangga dan Kejatuhan Peradaban Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.944266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Meja.md",
+      "title": "Evolusi Meja dan Kegalauan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.945576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Menu-sarapan.md",
+      "title": "Sarapan Pertama dalam Sejarah dan Kacau Balau di Gua Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.945576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Mie-Instan.md",
+      "title": "Revolusi Kuliner Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.945576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.946865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Nyamuk.md",
+      "title": "Evolusi Nyamuk dan Tarian Primitif",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.947353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Obeng.md",
+      "title": "Obeng dan Revolusi Peralatan Pertama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.948045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Oreo.md",
+      "title": "Misteri Kerupuk Hitam Dalam Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.948743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Pakan-Ternak.md",
+      "title": "Revolusi Pertanian Pertama yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.948743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Paku.md",
+      "title": "Revolusi Besar Paku dan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.948743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Panci.md",
+      "title": "Panci Misterius dan Revolusi Kuliner Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.950233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Patung.md",
+      "title": "Rahasia Patung dan Manusia Purba yang Tidak Terduga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.950838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Pelelangan.md",
+      "title": "Dinosaurus, Batu, dan Lelang Paling Absurd di Zaman Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.950838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Permen-Karet.md",
+      "title": "Peradaban Permen Karet Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.951732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Piring.md",
+      "title": "Rahasia Evolusi dan Piring Terbang yang Tidak Terbang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.951732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Pisang.md",
+      "title": "Pisang Revolusi dan Keruntuhan Kekaisaran Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.952734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Pohon-kelapa.md",
+      "title": "Misteri Kelapa yang Terlalu Berstrategi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.953087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Roti-Bakar.md",
+      "title": "Evolusi yang Terpanggang Sempurna",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.953087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Roti-Tawar.md",
+      "title": "Evolusi Roti Tawar dan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.954088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sabun.md",
+      "title": "Dilema Sabun di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.954088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sandal-Jepit.md",
+      "title": "Misteri Besar Sandal Jepit Langka Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.954088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sapi.md",
+      "title": "Rahasia Evolusi dan Sapi yang Sulit Dipahami",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.955478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Peradaban Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.955478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Selai-Kacang.md",
+      "title": "Evolusi Selai Kacang dan Kecerdasan Primitif",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.955478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Selang-Air.md",
+      "title": "Misteri Selang Air Purba di Lembah Tertutup",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.956478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Semangka.md",
+      "title": "Revolusi Semangka di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.956478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sendok-garpu.md",
+      "title": "Revolusi Garpu di Era Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.957657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Sepatu.md",
+      "title": "Misteri Sepatu Tertua di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.958207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Setrika.md",
+      "title": "Evolusi Setrika dan Peradaban yang Tak Terduga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.958207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sikat-Gigi.md",
+      "title": "Revolusi Oral di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.958207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sisir.md",
+      "title": "Rahasia Besar di Balik Sisir Pertama dalam Sejarah Manusia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.959531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Sofa.md",
+      "title": "Sofa dan Manusia Purba di Tengah Keabsurdan Modern",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.959531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Sosis.md",
+      "title": "Evolusi Sosis dan Peradaban Manusia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.960532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Sprei.md",
+      "title": "Revolusi Sprei di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.961225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Susu-Kaleng.md",
+      "title": "Suara Aneh di Gua dan Susu Kaleng Misterius",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.961225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Tanaman-hias.md",
+      "title": "Peradaban Manusia Purba dan Rahasia Bonsai Sakti",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.962099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Evolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.962099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Teh-Hijau.md",
+      "title": "Teh Hijau dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.963004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Telur-Asin.md",
+      "title": "Suatu Hari di Zaman Batu: Revolusi Telur Asin",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.963004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Tempe-Bacem.md",
+      "title": "Manusia Purba dan Tempe Bacem dalam Konspirasi Kuliner Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.963004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Terompet.md",
+      "title": "Ketika Manusia Purba Menemukan Terompet Pertama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.964007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Evolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.964007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Uang-receh.md",
+      "title": "Rahasia Manusia Purba dan Uang Receh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.965314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Udang-Goreng.md",
+      "title": "Udang Goreng dan Rahasia Evolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.965754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-Wortel.md",
+      "title": "Rahasia Manusia Purba dan Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.965754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-Yoghurt.md",
+      "title": "Rahasia Peradaban Yoghurt yang Hilang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.966640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-action-figure.md",
+      "title": "Ketika Manusia Purba Menemukan Mainan Plastik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.966640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-akrobat.md",
+      "title": "Sirkus Batu dan Lompatan Zaman",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.967643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-akuarium.md",
+      "title": "Aquarium Zaman Batu dan Masalah Evolusi yang Tak Selesai",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.967960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-album-foto.md",
+      "title": "Masa Lalu dalam Bingkai Foto",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.967960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-alien-miskroskopis.md",
+      "title": "Ketika Manusia Purba Menemukan Masalah Mikro",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.968962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-alternatif-dari-internet.md",
+      "title": "Ketika Manusia Purba Bertemu \"Jaringan Batu\"",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.968962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-alun-alun.md",
+      "title": "Festival Batu dan Alun-Alun Waktu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.968962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-alur-cerita.md",
+      "title": "Rahasia Batu yang Tak Mau Dipindahkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.970206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-anggota-DPR.md",
+      "title": "Seminar Evolusi dan Pasal-pasal Misterius",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.970206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-angin-ribut.md",
+      "title": "Angin Ribut yang Menghancurkan Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.970206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-angin.md",
+      "title": "Rahasia Angin dan Strategi Kepala Suku",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.971505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-anjing-laut.md",
+      "title": "Pertemuan di Antara Es dan Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.971505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-arsip-digital.md",
+      "title": "Manuskrip Purba dan Kode Rahasia Modern",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.972506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Manusia Purba yang Tersesat di Kantor Modern",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.972506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-asam-cuka.md",
+      "title": "Asam Cuka dan Evolusi Manusia Purba yang Terlupakan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.973625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Perburuan Mammoth",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.973625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.973625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-awan-mendung.md",
+      "title": "Strategi Hidup di Zaman Purba Ketika Awan Mendung Menjadi Ancaman Utama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.974855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-ayam-goreng.md",
+      "title": "Petualangan Renyah di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.975564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-badai-salju.md",
+      "title": "Perburuan Mammoth dan Teori Revolusi Sendok",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.975564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bajak-laut.md",
+      "title": "Kapal Bajak Laut dan Gua yang Salah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.976486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-baju-baru.md",
+      "title": "Evolusi Mode di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.976981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-baju-bekas.md",
+      "title": "Lelang Fashion Prasejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.976981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-baju-hazmat.md",
+      "title": "Konspirasi Purbakala dan Baju Hazmat Bau Karet",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.977982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bakso.md",
+      "title": "Bakso dan Evolusi: Sebuah Kisah Kecerdasan Primitif",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.977982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-balsem-gosok.md",
+      "title": "Balsem Gosok dan Penemuan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.977982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-banjir.md",
+      "title": "Banjir Besar dan Keputusan Paling Konyol Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.979305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Revolusioner di Gua Belanja Online",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.979799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-barang-retro.md",
+      "title": "Mesin Tik dan Peradaban Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.979799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-barang-teraneh-yang-dijual-online.md",
+      "title": "Lelang Sabun Batu Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.980800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bayangan.md",
+      "title": "Bayangan yang Menolak Pergi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.980800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bedak-talkum.md",
+      "title": "Bedak Talkum dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.981596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bekal-makanan.md",
+      "title": "Revolusi Bekal Makanan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.981596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bekal-piknik.md",
+      "title": "Piknik Bersejarah dan Misteri Mayones Hilang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.981596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-belalang.md",
+      "title": "Strategi Belalang dengan Otak Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.982994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-belanja-bulanan.md",
+      "title": "Peradaban Belanja Bulanan Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.982994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-benda-luar-angkasa-supermassive.md",
+      "title": "Rahasia Batu yang Menatap Langit",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.982994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-berenang.md",
+      "title": "Evolusi Konyol di Kolam Renang Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.984389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-berita-dunia.md",
+      "title": "Dunia Modern yang Membuat Manusia Purba Bingung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.984389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-berjalan-mundur.md",
+      "title": "Evolusi Terbalik di Jalan yang Salah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.985496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-berkedip.md",
+      "title": "Misteri Berkedipnya Leluhur Kita",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.985496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-berkemah.md",
+      "title": "Ketika Manusia Purba Membuat Tenda",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.986392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-berkeringat.md",
+      "title": "Berkeringat Demi Evolusi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.986392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-berlari.md",
+      "title": "Kompetisi Lari Zaman Batu yang Sungguh Tak Masuk Akal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.987298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bernyanyi.md",
+      "title": "Konser Pertama dalam Sejarah Manusia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.987298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bersih-bersih-mingguan.md",
+      "title": "Bersih-Bersih Mingguan di Era Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.987298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bersin.md",
+      "title": "Bersin yang Mengubah Sejarah Evolusi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.988393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-beruang.md",
+      "title": "Konferensi Beruang dan Manusia Purba yang Hampir Berhasil",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.988393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bicara-cepat.md",
+      "title": "Kecepatan Bicara dan Kehidupan Masa Lalu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.989395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bintang-jatuh.md",
+      "title": "Komite Batu dan Bintang Misterius",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.989395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bintang-laut.md",
+      "title": "Kompetisi Memahat Patung Bintang Laut di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.990659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-biografi.md",
+      "title": "Memoar Rahasia Seorang Homo Pithicus",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.990659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bioluminescence.md",
+      "title": "Cahaya di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.990659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-biskuit.md",
+      "title": "Evolusi Biskuit dan Peradaban Manusia yang Sulit Dipahami",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.991735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bisnis-kripto-abal-abal.md",
+      "title": "Kekacauan Zaman Batu dan Token GuaCoin",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.991735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bola-plastik.md",
+      "title": "Bola Plastik dan Evolusi yang Terlalu Cepat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.991735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-bonus-pembelian.md",
+      "title": "Diskon Spesial Mammoth Plus Bonus Batu Pemantik Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.993044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Revolusi Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.993044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-buah-labu.md",
+      "title": "Strategi Rahasia Manusia Purba dan Misteri Buah Labu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.994364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-buah-segar.md",
+      "title": "Strategi Bertahan Hidup Manusia Purba dan Misteri Buah Segar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.994364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-budaya-amerika-americana.md",
+      "title": "Fosil yang Tersesat di Festival Pai",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.994364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-budaya-jepang.md",
+      "title": "Perjalanan Waktu ke Festival Sushi Pertama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.995816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-budaya-mesir-kuno.md",
+      "title": "Misteri Batu Berbulu di Delta Nil",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.995816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-budaya-mesopotamia-kuno.md",
+      "title": "Klub Gores Batu dan Glif Tanah Liat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.995816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-budaya-viking.md",
+      "title": "Rapat Rahasia di Gua yang Salah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.996819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup untuk Manusia Purba yang Baru Saja Menemukan Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.996819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-bulan-purnama.md",
+      "title": "Suku Purba yang Salah Paham dengan Bulan Purnama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.998131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-burung-bangau.md",
+      "title": "Strategi Burung Bangau dan Permadani Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.998131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-burung-merak.md",
+      "title": "Peradaban Batu dan Bulu: Ketika Manusia Purba Menemukan Burung Merak",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.999269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-burung-merpati-pos.md",
+      "title": "Evolusi Pesan yang Terlalu Cepat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.999269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-burung-pemakan-bangkai.md",
+      "title": "Perburuan Kejuaraan Batu dan Bangkai",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.999269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-burung-unta.md",
+      "title": "Rahasia Kecepatan Burung Unta dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:10.999269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-cabai.md",
+      "title": "Cabai Merah dan Evolusi Yang Tak Terduga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.000736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-catatan-kecil.md",
+      "title": "Rahasia Catatan Kecil yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.000736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-cegukan.md",
+      "title": "Misteri Cegukan yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.002048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-cerita-The-Lord-of-the-Rings.md",
+      "title": "Cincin, Kapak, dan Masalah dengan Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.002048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-cerita-pendek.md",
+      "title": "Klub Filosofi Gua",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.002048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-cerobong-asap.md",
+      "title": "Cerobong Asap dan Manusia Purba yang Bingung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.003048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-daging-sapi-wagyu-termahal.md",
+      "title": "Kemewahan Wagyu di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.003048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-danau.md",
+      "title": "Evolusi Danau dan Manusia Purba yang Bingung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.004288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-daur-ulang.md",
+      "title": "Rahasia Plastik Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.004288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-desain-font.md",
+      "title": "Rahasia Hilang di Gua Tipografi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.004288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-desain-logo.md",
+      "title": "Evolusi Branding di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.005690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok dan Manusia Purba yang Kebingungan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.006315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-donasisumbangan.md",
+      "title": "Kegiatan Amal Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.006315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-dosen-filsafat.md",
+      "title": "Seminar Evolusi dan Logika di Gua Karst",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.007316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-drama-berseri.md",
+      "title": "Serial Drama Gua Tertutup dan Misteri Tulang Hilang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.007316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-drama-sekolah.md",
+      "title": "Sekolah Purba dan Kompetisi Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.007316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-drum-alat-musik.md",
+      "title": "Revolusi Drum Pertama dalam Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.008711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-ekonomi-global.md",
+      "title": "Peradaban Batu dan Bursa Saham",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.008711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-ensiklopedia.md",
+      "title": "Ensiklopedia yang Tidak Sengaja Menciptakan Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.009471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-es-krim.md",
+      "title": "Ekspedisi Mammoth dan Misteri Es Krim Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.009471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-es-teh.md",
+      "title": "Rahasia Es Teh Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.009471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-etalase-toko.md",
+      "title": "Keajaiban Etalase Kaca dan Evolusi yang Salah Paham",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.011134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-fairytaledongeng.md",
+      "title": "Kisah Batu Api yang Tertukar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.011134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-fans-club.md",
+      "title": "Klub Penggemar Manusia Purba dan Masalah dengan Tulang Ilegal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.011134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang Surut dan Evolusi Keputusan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.012570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-film-berbiaya-murah.md",
+      "title": "Sabtu Malam di Gua Film Studio",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.012570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-film-kartun.md",
+      "title": "Ketika Manusia Purba Bertemu Studio Animasi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.012570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-firaun-mesir.md",
+      "title": "Konspirasi Granit dan Tulang Belulang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.013920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-fosil.md",
+      "title": "Konferensi Fosil dan Kegagalan Mesin Waktu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.013920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi Batu di Masa Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.015017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-galaksi-bintang.md",
+      "title": "Evolusi Bintang dan Gua Rahasia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.015017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-game-komputer.md",
+      "title": "Zaman Batu Multiplayer Online",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.016065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gang-kecil.md",
+      "title": "Bisnis Warung Kopi Zaman Batu di Gang Sempit",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.016065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Desa Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.016065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-gas-mulia.md",
+      "title": "Ketika Manusia Purba dan Gas Mulia Bertemu di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.017522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gaun-malam.md",
+      "title": "Gaun Malam dan Misteri Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.017522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-gaya-hidup-alternatif.md",
+      "title": "Ketika Zaman Batu Bertemu Yoga Veganisme",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.017522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-gaya-potongan-rambut.md",
+      "title": "Salon Pertama di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.018840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gedung-bertingkat.md",
+      "title": "Evolusi di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.018840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gelembung-sabun.md",
+      "title": "Evolusi Busa Sabun dan Keajaiban Prasejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.018840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-geografi.md",
+      "title": "Peta, Punggung Gunung, dan Seekor Mammoth yang Bingung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.019842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gerakan-lambat.md",
+      "title": "Evolusi yang Terlalu Lambat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.019842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gerhana-bulan.md",
+      "title": "Malam Ketika Bulan Dicuri",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.019842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-gerimis.md",
+      "title": "Gerimis yang Mengubah Nasib Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.021103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gitar.md",
+      "title": "Gitar dan Evolusi yang Tertunda",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.021103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Mammoth yang Tersesat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.022401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gosip-selebriti.md",
+      "title": "Klub Gosip Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.022401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-gunung-berapi.md",
+      "title": "Gunung Berapi dan Strategi Bisnis Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.022401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-halilintar.md",
+      "title": "Petir yang Membawa Revolusi Alat Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.023619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-halte-bus.md",
+      "title": "Revolusi Batu di Halte Bus",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.023619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-hantu.md",
+      "title": "Kerajaan Batu dan Seminar Hantu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.024639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-harapan.md",
+      "title": "Kisah Menakjubkan Tentang Gua, Api, dan Harapan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.024639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-harmonika.md",
+      "title": "Kompetisi Harmonik Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.025664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-harta-karun.md",
+      "title": "Misteri Gigi Emas dan Manusia Purba yang Terobsesi Pajak",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.025664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-helm.md",
+      "title": "Helm Misterius dan Kegilaan Homo Sapien",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.026706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-hewan-purba.md",
+      "title": "Perdebatan Filosofis Manusia Purba dan Dinosaurus Vegetarian",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.026706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-hujan-es.md",
+      "title": "Hujan Es dan Strategi Bertahan Hidup ala Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.026706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-hukum-fisika.md",
+      "title": "Evolusi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.027730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Abjad Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.027730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-hutan-lebat.md",
+      "title": "Manusia Purba dan Hutan Lebat yang Tak Bersahabat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.028823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-hutan-yang-lebat.md",
+      "title": "Strategi Perburuan yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.028823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-ikan-asin.md",
+      "title": "Misteri Besar di Gua Dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.028823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ikan-hias.md",
+      "title": "Revolusi Akuarium Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.029840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ikan-hiu.md",
+      "title": "Keajaiban Fosil dan Hiu Tukang Kritik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.029840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ikan-mas.md",
+      "title": "Kisah Ajaib Manusia Purba dan Ikan Mas di Kolam Tak Berujung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.030860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-isi-dompet.md",
+      "title": "Dompet Pertama di Dunia dan Lelaki yang Kehilangan Batu Kecilnya",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.030860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-isi-kulkas.md",
+      "title": "Rahasia Daging Beku dan Manusia Purba yang Terjebak Modernitas",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.031885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-isyarat-tangan.md",
+      "title": "Revolusi Jempol Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.031885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-iuran-warga.md",
+      "title": "Rapat Besar di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.032975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-jalan-buntu.md",
+      "title": "Jalan Buntu di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.032975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-jasa-pencucian.md",
+      "title": "Evolusi Sabun dan Kaus Daun: Kisah Jasa Cuci Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.032975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Tanpa Pemilik di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.034000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-joged-dangdut.md",
+      "title": "Evolusi Dangdut dan Manusia Purba yang Berjoget di Gua",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.034000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-junk-food.md",
+      "title": "Penemuan Besar di Gua Burger",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.035024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kabut-tebal.md",
+      "title": "Kabut Tepat di Tengah Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.035024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kacamata-baca.md",
+      "title": "Misteri Kacamata di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.036049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kacamata.md",
+      "title": "Evolusi Optik dan Dilema Kacamata Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.036049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kaligrafi.md",
+      "title": "Misteri Guratan Tertua",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.037140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kamus.md",
+      "title": "Kamus Purba dan Dilema Bahasa Zog",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.037140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kantin-sekolah.md",
+      "title": "Misteri Dinosaurus di Kantin Sekolah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.038193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kantong-baju.md",
+      "title": "Evolusi Kantong dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.038193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kapal-karam.md",
+      "title": "Kapal Karam dan Rahasia Rahang Besar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.038193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Peradaban Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.039218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kapal-selam.md",
+      "title": "Kapal Selam dan Klub Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.039218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-karakter-NPC.md",
+      "title": "Peradaban Terakhir di Lembah Pixel",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.040242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kaset-pita.md",
+      "title": "Kaset Pita dan Rahasia Evolusi Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.041057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-keadaan-distopia.md",
+      "title": "Peradaban Ubi Rebus dan Kekacauan Futuristik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.041057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-keadaan-utopia.md",
+      "title": "Persoalan Batu dan Pisang: Kisah Utopia Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.042011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kebahagiaan.md",
+      "title": "Rahasia Kebahagiaan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.042011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kebijakan-pajak-baru.md",
+      "title": "Manusia Purba dan Pajak Batu Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.042936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kebingungan.md",
+      "title": "Lelaki Purba dan Rahasia Pisang Terlarang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.042936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kebosanan.md",
+      "title": "Sebuah Hari yang Membosankan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.042936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kebun-sayur.md",
+      "title": "Kebun Sayur dan Evolusi Spontan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.044247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kecambah.md",
+      "title": "Revolusi Botani di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.044247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kedinginan.md",
+      "title": "Strategi Bertahan Hidup Manusia Purba yang Tidak Biasa",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.045250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kegalauan.md",
+      "title": "Kegalauan Batu dan Dilema Makanan Mentah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.045638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Kerang dan Filosofi Manusia Purba: Drama Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.045638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kehabisan-persediaan.md",
+      "title": "Perjalanan Epik untuk Menemukan Sebuah Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.046591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kehausan.md",
+      "title": "Konferensi Peradaban di Tengah Gurun",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.047084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kehidupan-santai.md",
+      "title": "Gua Santuy dan Klub Prasejarah Pagi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.047084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kekenyangan.md",
+      "title": "Perburuan yang Berakhir di Pesta Makan Malam Primordial",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.048086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kelaparan.md",
+      "title": "Strategi Paling Aneh Tapi Masuk Akal untuk Menangkap Mammoth",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.048086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kelelawar.md",
+      "title": "Konferensi Kelelawar dan Manusia Purba di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.048086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kelomanghermit-crab.md",
+      "title": "Ketika Manusia Purba Bertemu Kelomang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.049698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kendang-alat-musik.md",
+      "title": "Konser Pertama dalam Sejarah yang Hampir Membuat Semua Orang Tuli",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.049698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kepanasan.md",
+      "title": "Evolusi di Tengah Panas",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.049698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kepiting.md",
+      "title": "Kepiting, Manusia Purba, dan Penemuan Tak Sengaja",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.051033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Raksasa dan Kejatuhan Peradaban Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.051033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-keripik.md",
+      "title": "Misteri Keripik di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.052034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kerupuk.md",
+      "title": "Kerupuk dan Keajaiban di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.052034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kesepian.md",
+      "title": "Kesepian Neanderthal dan Komedi Eksistensi Prasejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.052034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kisah-petualangan.md",
+      "title": "Manual Menggali Kentang dan Kesalahpahaman Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.053379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kliping-berita.md",
+      "title": "Surat Kabar Zaman Batu dan Kasus Misteri Kentang Hilang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.053379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-koboi.md",
+      "title": "Asal Usul Topi Koboi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.053379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-koleksi-perangko.md",
+      "title": "Misteri Perangko di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.054830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kombinasi-warna.md",
+      "title": "Perburuan Warna Biru yang Hilang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.054830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-komputer-kuantum.md",
+      "title": "Ketika Manusia Purba Bertemu Komputer Kuantum",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.055582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kopi-instan.md",
+      "title": "Kopi Instan dan Evolusi yang Salah Kaprah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.055582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kosmetik.md",
+      "title": "Rahasia Kulit Bersinar di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.056583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kota-bawah-tanah.md",
+      "title": "Rencana Kota yang Tertunda Lima Puluh Ribu Tahun",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.057029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kriteria-barang-mewah.md",
+      "title": "Ketika Manusia Purba Memburu Barang Mewah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.057029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kuda-terbang.md",
+      "title": "Kejutan Kuda Terbang di Lembah Primata",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.058032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kuliner-ekstrim.md",
+      "title": "Petualangan Dapur Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.058032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-kunang-kunang.md",
+      "title": "Peradaban yang Tertunda karena Kunang-Kunang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.058032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kura-kura.md",
+      "title": "Eksperimen Gua dan Kecepatan Kura-kura",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.059311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman Pertama dalam Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.059311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-lagu-pengantar-tidur.md",
+      "title": "Simfoni Dinosaurus dan Rahasia Tidur Leluhur",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.059311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lampu-hemat-energi.md",
+      "title": "Cahaya Abadi di Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.060573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Membingungkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.060573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lauk-pauk.md",
+      "title": "Rahasia Dapur Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.061558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-laut-dalam.md",
+      "title": "Misteri Fosil dan Keberadaan Celah Bawah Laut",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.061558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lelucon.md",
+      "title": "Kera Berbulu dan Masalah Ekonomi Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.062559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Asal-Usul Prasmanan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.062559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-libur-panjang.md",
+      "title": "Libur Panjang yang Terlalu Panjang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.063634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lorong-bawah-tanah.md",
+      "title": "Operasi Lorong Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.063634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lukisan-abstrak.md",
+      "title": "Eksperimen Seni di Gua yang Salah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.064421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-lukisan-gua.md",
+      "title": "Rahasia Lukisan Gua dan Klub Seniman Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.064421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lumba-lumba.md",
+      "title": "Misteri Evolusi dan Rahasia Lumba-Lumba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.065382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-lupa.md",
+      "title": "Klub Pemikir Zaman Batu dan Misteri Pisang yang Terlupakan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.065382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-makan.md",
+      "title": "Perjamuan Akbar Ala Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.066318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-makanan-fermentasi.md",
+      "title": "Sauerkraut dan Evolusi yang Gagal Paham",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.066318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-mandi.md",
+      "title": "Strategi Sabun di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.066318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-manusia-masa-depan.md",
+      "title": "Peradaban Tulang dan Chip",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.067638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-marketing.md",
+      "title": "Strategi Pemasaran Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.067638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-martabak.md",
+      "title": "Misteri Martabak Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.067638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-mata-uang-kuno.md",
+      "title": "Dilema Ekonomi di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.067638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Rahasia Periuk Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.069073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-matahari-terbit.md",
+      "title": "Fajar yang Salah Kaprah di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.069864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-matematika.md",
+      "title": "Pertemuan Klandestin di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.069864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-memasak.md",
+      "title": "Resep Rahasia Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.070866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-membaca-terbalik.md",
+      "title": "Klub Buku Gua dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.070866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-membaca.md",
+      "title": "Klub Membaca Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.071779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-mengantuk.md",
+      "title": "Misteri Mengapa Manusia Purba Mengantuk di Tengah Revolusi Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.071779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-mengetik.md",
+      "title": "Evolusi Ketikan: Sebuah Petualangan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.071779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-menguap-ngantuk.md",
+      "title": "Klub Tidur Tengah Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.073078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-mental-baja.md",
+      "title": "Perburuan Paling Tidak Masuk Akal di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.073646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-mikroskop.md",
+      "title": "Misteri Manusia Purba dan Mikroskop Terkutuk",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.074272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-mimpi-buruk.md",
+      "title": "Ketika Homo Erectus Menemukan Bahwa Tidur Itu Berbahaya",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.074272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-mimpi.md",
+      "title": "Ketika Manusia Purba Bermimpi Tentang Penemuan Garpu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.074272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-miniatur-hewan-plastik.md",
+      "title": "Museum Miniatur dan Manusia Purba yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.075274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-minuman-non-alkohol.md",
+      "title": "Teh Hijau dan Revolusi Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.076043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-minuman-soda.md",
+      "title": "Soda Primitif dan Revolusi Gelembung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.076043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-minyak-angin.md",
+      "title": "Rahasia Kesegaran di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.077081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-monitor-CRT-hitam-putih.md",
+      "title": "Evolusi yang Menyala di Layar CRT",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.077081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-msg-monosodium-glutamat.md",
+      "title": "Manusia Purba dan Rahasia MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.077081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-mumi-mesir.md",
+      "title": "Klub Diskusi Arkeolog Gagal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.078325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-musik-instrumental.md",
+      "title": "Konser Gua Purba dan Simfoni Tulang Raksasa",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.078325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-musim-gugur.md",
+      "title": "Musim Jatuhnya Daun dan Evolusi yang Lupa Berdiskusi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.078325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-nada-musik.md",
+      "title": "Harmoni Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.079327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-nafsu-makan.md",
+      "title": "Misteri Besar Kentang Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.080074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-nasi.md",
+      "title": "Revolusi Nasi di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.080074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-naskah-kuno.md",
+      "title": "Rahasia Batu Berduri dan Naskah yang Terbalik",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.080074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-nelayan.md",
+      "title": "Perburuan Ikan Purba yang Berakhir di Warung Kopi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.081084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-nostalgia.md",
+      "title": "Klub Nostalgia Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.081084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-novel-klasik.md",
+      "title": "Klub Buku di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.082386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-obat-batuk-sirup.md",
+      "title": "Strategi Batuk Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.082733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-obat-nyamuk.md",
+      "title": "Evolusi Kejeniusan dan Perang Nyamuk",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.082733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-olahraga-tinju.md",
+      "title": "Gua Tinju dan Evolusi Strategi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.083735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-otak-yang-cerdas.md",
+      "title": "Otak di Gua dan Revolusi Pisang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.083735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Olahraga Resmi Pertama Dunia: Lomba Keong Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.083735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-papan-reklame.md",
+      "title": "Strategi Papan Reklame di Era Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.085073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-paracetamol.md",
+      "title": "Peradaban Paracetamol di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.085073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pasar-tradisional.md",
+      "title": "Wacana Pisang dan Kesalahpahaman di Pasar Tradisional",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.086403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pedang-plastik.md",
+      "title": "Evolusi Tidak Sengaja dan Pedang Plastik yang Terlalu Mahal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.086403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pejalan-kaki.md",
+      "title": "Misteri Jalan Raya dan Manusia Purba yang Kebingungan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.086403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore di Lembah Batu Raksasa",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.087724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pembaca-berita.md",
+      "title": "Prasejarah Siaran Langsung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.087724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-penemuan-bersejarah.md",
+      "title": "Rahasia Panci Batu Tertua di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.088726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pengetahuan-trivia.md",
+      "title": "Seminar Trivia di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.089057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-penggemukan-ternak.md",
+      "title": "Rencana Revolusi Diet Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.089057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-penghuni-apartemen.md",
+      "title": "Misteri Leluhur di Lantai Tujuh",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.089967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-penghuni-gua.md",
+      "title": "Pertemuan Aneh di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.089967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-penjual-kaki-lima.md",
+      "title": "Ketika Manusia Purba Bertemu Sate Kaki Lima",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.089967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-penyakit-karangan.md",
+      "title": "Penemuan Menakjubkan Dr. Grog dan Penyakit yang Belum Pernah Ada",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.091408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-penyu.md",
+      "title": "Penyu Prasejarah dan Dilema Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.091408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perang-makanan.md",
+      "title": "Konflik Besar Sup Belerang dan Daging Mammoth",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.092211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru Pertama di Gua Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.092211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perbaikan-jalan.md",
+      "title": "Jalan Berlubang di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.093213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perbaikan-rumah.md",
+      "title": "Renovasi Gua dan Evolusi yang Tersandung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.093549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Zaman Batu dan Dilema Jalan Cabang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.093549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perikanan.md",
+      "title": "Hari Ketika Ikan Menolak Ditangkap",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.094551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perisa-makanan-buatan.md",
+      "title": "Aroma Rasa Masa Lalu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.094551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perjalaman-antariksa.md",
+      "title": "Batu dan Bintang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.094551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-perjalanan-darat.md",
+      "title": "Perjalanan Darat Zaman Batu yang Membingungkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.095914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-perjalanan-laut.md",
+      "title": "Ekspedisi Bahtera Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.096411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-perjalanan-udara.md",
+      "title": "Maskapai Terbang Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.096411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-permainan-kartu.md",
+      "title": "Klub Kartu Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.097371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-permainan-sulap.md",
+      "title": "Rahasia Sulap Pertama di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.097863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-permainan-ular-tangga.md",
+      "title": "Strategi Licik Manusia Purba dalam Kompetisi Batu Ular-Tangga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.097863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-permen-coklat.md",
+      "title": "Revolusi Kakao di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.098747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-permen-rasa-baru.md",
+      "title": "Sebuah Permen untuk Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.098747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-persaingan-antar-kementrian.md",
+      "title": "Persaingan Kementerian dan Dilema Fosil Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.099919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Evolusi di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.099919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Evolusi Rasa di Lembah Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.099919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pesawat-antik.md",
+      "title": "Rahasia Penerbangan Purba yang Membingungkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.101326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pesta-tidak-jelas.md",
+      "title": "Perjamuan di Gua Antarbatu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.101326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-peta-dunia.md",
+      "title": "Peta Dunia dan Penemuan Purba yang Tak Terduga",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.102330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-petir-menyambar.md",
+      "title": "Petir yang Menemukan Kembali Roda",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.102951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-piano.md",
+      "title": "Piano Purba dan Evolusi yang Nyaris Gagal",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.102951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pikiran.md",
+      "title": "Renungan Prasejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.102951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang yang Membingungkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.104308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-piring-terbang.md",
+      "title": "Misteri Purba dan Piring Terbang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.104308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pisau.md",
+      "title": "Pisau, Tulang, dan Keributan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.105329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pistol-air.md",
+      "title": "Peradaban Dimulai dari Pistol Air",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.105329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pizza.md",
+      "title": "Penemuan Pizza Pertama dan Evolusi yang Salah Kaprah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.106111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-plester-luka.md",
+      "title": "Strategi Penyembuhan Manusia Purba yang Tak Disangka",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.106111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pohon-tertinggi.md",
+      "title": "Misteri Pohon yang Selalu Menangis",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.107113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-politik-nasional.md",
+      "title": "Debat Besar di Gua Batu: Strategi Manusia Purba untuk Pemilu Modern",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.107512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-pomade.md",
+      "title": "Manusia Purba dan Revolusi Pomade",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.107512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-poster-pengumuman.md",
+      "title": "Poster Pengumuman untuk Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.108513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-printer-makanan-3D.md",
+      "title": "Evolusi Rasa di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.108513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-procrastination.md",
+      "title": "Strategi Rahasia Menunda Kepunahan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.108513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-protein-shake.md",
+      "title": "Protein Shake Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.108513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-pupuk-kandang.md",
+      "title": "Peradaban dan Aroma yang Tak Terlupakan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.109835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-putri-duyung.md",
+      "title": "Pertemuan Canggung di Pantai Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.110579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rakit.md",
+      "title": "Rakit Purba dan Dilema Sang Inovator",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.110579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rambu-lalu-lintas-baru.md",
+      "title": "Peradaban Batu Bertemu Rambu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.111834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rambut-palsu.md",
+      "title": "Penemuan Revolusioner Rambut Palsu di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.111834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ramuan-minuman.md",
+      "title": "Resep Misterius dari Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.112836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ransum-makanan.md",
+      "title": "Perburuan Akbar dan Ransum Misterius",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.112836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rasa-malas.md",
+      "title": "Evolusi Malas: Kisah Penemuan Kursi Pertama di Dunia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.112836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-rasa-penasaran.md",
+      "title": "Rahasia Batu yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.114196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-rasi-bintang.md",
+      "title": "Pemukim Zaman Batu dan Kebingungan Kosmis",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.114537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Kalender Besar yang Salah Cetak",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.114537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-rejeki-nomplok.md",
+      "title": "Warisan Ajaib di Balik Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.114537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Revolusi Homo Erectus",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.115539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rempah-rempah.md",
+      "title": "Komplotan Rempah-Rempah Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.115539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rental-kendaraan-aneh.md",
+      "title": "Bisnis Kendaraan Bebatuan dan Masalah Antar Generasi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.116893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-resep-nenek.md",
+      "title": "Rahasia Sup Purba dan Kompetisi Memasak Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.116893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-restoran.md",
+      "title": "Restoran Batu-Batu Pertama dan Tantangan Menu di Zaman Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.116893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-ribuan-akun-gmail.md",
+      "title": "Ketika Manusia Purba Menemukan Gmail",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.118231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-robot.md",
+      "title": "Ketika Robot dan Manusia Purba Bersatu Karena Sebuah Pisang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.118231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rumah-kosong.md",
+      "title": "Misteri Fosil di Ruang Tamu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.118231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-rusa.md",
+      "title": "Ketika Manusia Purba Bertemu Rusa yang Terlalu Pintar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.119534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sambal-pedas.md",
+      "title": "Sambal Pedas dan Evolusi yang Terlupakan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.119534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Catatan Hilangnya Samurai dan Penemuan Gua",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.120536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Gua Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.120924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-science-fiction.md",
+      "title": "Ketika Homo Erectus Bertemu dengan Wi-Fi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.120924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sejarah.md",
+      "title": "Arkeolog, Manusia Purba, dan Rahasia di Balik Batu yang Tidak Pernah Bergerak",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.121826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Manusia Purba yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.121826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-selfie.md",
+      "title": "Evolusi Selfie dan Nenek Moyang yang Bingung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.121826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-semak-belukar.md",
+      "title": "Dilema Evolusi dan Semak Belukar yang Menyebalkan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.123238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-semboyan-perusahaan.md",
+      "title": "Ketika Manusia Purba Bertemu Semboyan Perusahaan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.123717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-senapan-mainan.md",
+      "title": "Revolusi Peradaban dengan Senapan Air",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.123717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-seniman-jalanan.md",
+      "title": "Ketika Manusia Purba Bertemu Muralis Kota",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.124810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sepatu-berhak-tinggi.md",
+      "title": "Evolusi Sepatu dan Kisah Manusia Purba yang Terjebak Gaya",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.124810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sepatu-roda.md",
+      "title": "Sepatu Roda dan Peradaban Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.125811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sepeda-onthel.md",
+      "title": "Misteri Evolusi dan Sepeda Onthel yang Terlupakan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.126163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-serangan-hama.md",
+      "title": "Ketika Manusia Purba dan Belalang Mengadakan Konferensi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.126163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-serangga.md",
+      "title": "Para Pemburu Zaman Batu dan Masalah Kacang Kecil",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.126163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-siaran-radio.md",
+      "title": "Frekuensi Waktu Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.127241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sinar-laser.md",
+      "title": "Rahasia Teknologi Purba yang Tidak Sengaja Dikubur",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.127241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-singkongubi.md",
+      "title": "Revolusi Singkong di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.127241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sinyal-asap.md",
+      "title": "Strategi Sinyal Asap Terbaik untuk Menyampaikan Pesan Penting",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.128830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sirkus.md",
+      "title": "Sirkus Batu dan Pertunjukan Tanpa Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.128830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sistem-operasi-DOS.md",
+      "title": "Zaman Batu Bertemu Komputer Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.129832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.130183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-skripsi-mahasiswa.md",
+      "title": "Ketika Manusia Purba Membimbing Skripsi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.130183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-soto-jenis-baru.md",
+      "title": "Misteri Soto yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.131245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sound-effects.md",
+      "title": "Konser Akustik Pertama dalam Sejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.131245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-spidol-warna.md",
+      "title": "Revolusi Seni di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.131245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Manusia Purba Bertemu Studi Tur SD",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.132248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Mamalia Berkaki Satu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.132996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-suara-bising.md",
+      "title": "Kompetisi Gong Paling Berisik di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.132996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-suara-jangkrik.md",
+      "title": "Suara Jangkrik yang Menyelamatkan Evolusi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.132996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sumber-energi.md",
+      "title": "Revolusi Api yang Salah Sasaran",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.134319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sumpit.md",
+      "title": "Sumpit Pertama dalam Sejarah Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.134319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-sungai.md",
+      "title": "Ketika Manusia Purba Menemukan Sungai yang Berbicara Lewat Arusnya",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.135222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-sunyi-senyap.md",
+      "title": "Dunia yang Terlalu Sepi untuk Tidak Lucu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.135222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-supermarket.md",
+      "title": "Diskon Purba di Lorong 12",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.136252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-supernova-bintang.md",
+      "title": "Ketika Manusia Purba Menyaksikan Ledakan Bintang",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.136252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-surat-dalam-botol.md",
+      "title": "Misteri Botol di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.137335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-surplus-panen.md",
+      "title": "Saat Manusia Purba Bingung dengan Panen Berlebih",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.137335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-suvenir-wisata.md",
+      "title": "Museum Batu dan Lengan Dinosaurus yang Tak Sengaja Terjual",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.138337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-taman-bunga-liar.md",
+      "title": "Evolusi Kecantikan dan Bunga yang Membenci Manusia",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.138683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tambak-ikan.md",
+      "title": "Tambak Ikan di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.138683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tanaman-karnivora.md",
+      "title": "Perang Taktis Manusia Purba dan Tanaman Karnivora",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.139684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tanaman-langka.md",
+      "title": "Ketika Manusia Purba Bertemu dengan Tanaman yang Tidak Bisa Diajak Bicara",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.139684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Pertanian Pertama yang Hampir Menggagalkan Peradaban",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.139684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tanda-baca-tambahan.md",
+      "title": "Peradaban Huruf dan Kegilaan Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.140685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tanda-tangan.md",
+      "title": "Ketika Manusia Purba Bertemu Konsep Tanda Tangan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.141387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tarian-hujan.md",
+      "title": "Hujan yang Tertunda dan Dilema Suku Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.141387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tas-belanja.md",
+      "title": "Penemuan Tas Belanja di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.142388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tata-bahasa.md",
+      "title": "Tata Bahasa dan Evolusi Gaya Bicara Homo Gramatikus",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.142388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-teka-teki.md",
+      "title": "Klub Teka-Teki Manusia Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.143165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-telegram.md",
+      "title": "Revolusi Telegram di Gua Purba",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.143165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-telepati.md",
+      "title": "Evolusi Pikiran yang Sedikit Terlalu Cepat",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.144167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-telur-mata-sapi.md",
+      "title": "Petualangan Manusia Purba Dalam Mengejar Telur Sempurna",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.144167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tenaga-nuklir.md",
+      "title": "Ketika Manusia Purba Bertemu dengan Isotop Pemalu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.144167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-teropong.md",
+      "title": "Misteri Teropong dan Manusia Purba yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.145416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tersandung.md",
+      "title": "Revolusi Batu dan Masalah Tersandung",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.145903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tidur.md",
+      "title": "Ketika Manusia Purba Menemukan Cara Tidur yang Salah Kaprah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.145903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-toko-buku-loak.md",
+      "title": "Dinosaurus dalam Diskon Besar",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.146905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-tokoh-figuran.md",
+      "title": "Kompetisi Memahat Batu Nasional Prasejarah",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.146905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Manusia Purba Menemukan Tombol Setuju",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.146905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-traktiran.md",
+      "title": "Traktiran Terbesar dalam Sejarah Manusia (Purba)",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.148187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-traktor.md",
+      "title": "Misteri Traktor dan Revolusi Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.148187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-trenggiling.md",
+      "title": "Trenggiling dan Manusia Purba di Balik Mitos Batu Panas",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.148187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi di Gua Berbulu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.149861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-turis-dari-planet-lain.md",
+      "title": "Piknik Antarplanet dan Penemuan Api",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.149861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-udara-pegunungan.md",
+      "title": "Klub Paru-paru Berbulu di Lereng Pegunungan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.150977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan dan Rahasia Sarung Tangan Kuno",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.151532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-vampir.md",
+      "title": "Perdebatan Strategi Bertahan Hidup Antara Manusia Purba dan Vampir",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.151532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-vitamin-C.md",
+      "title": "Konspirasi Jeruk di Zaman Batu",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.152535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-waktu.md",
+      "title": "Ketika Manusia Purba Menemukan Jam Pasir",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.152535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-warung-pojok.md",
+      "title": "Kisah Warung Pojok dan Manusia Purba yang Haus Promosi",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.152535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Eksperimen Fosil dan Dilema Purnama",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.153881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-wisata-alam.md",
+      "title": "Wisata Edukasi ke Zaman Purba yang Berakhir Kacau",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.153881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-wisata-kota.md",
+      "title": "Tur Kota dan Kecerdasan Primitif",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.153881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia-purba-zebra.md",
+      "title": "Zebra dan Rahasia Garis-Garis Hitam Putih",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.155187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-zombie.md",
+      "title": "Zaman Batu dan Ancaman Mayat Berjalan",
+      "path": "chatgpt/benda/Manusia Purba/manusia-purba-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.155187+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1749,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1749,
+  "lastUpdated": "2025-05-09T03:22:38.248521+00:00"
+}

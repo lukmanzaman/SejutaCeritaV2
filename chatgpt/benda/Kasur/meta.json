@@ -1,0 +1,3519 @@
+{
+  "name": "Kasur",
+  "path": "chatgpt/benda/Kasur",
+  "files": [
+    {
+      "name": "Kasur-Ayam.md",
+      "title": "Kasur Ayam dan Kompetisi Tidur Tercepat",
+      "path": "chatgpt/benda/Kasur/Kasur-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.218899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Balon-Udara.md",
+      "title": "Balon Udara yang Terjebak di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.218899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Ban-Bekas.md",
+      "title": "Kasur Empuk dan Ban Bekas Revolusioner",
+      "path": "chatgpt/benda/Kasur/Kasur-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.219741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Bantal-Guling.md",
+      "title": "Konspirasi Kenyamanan: Misteri di Balik Kasur dan Bantal Guling",
+      "path": "chatgpt/benda/Kasur/Kasur-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.220359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Batu-Bata.md",
+      "title": "Konspirasi Kasur dan Batu Bata",
+      "path": "chatgpt/benda/Kasur/Kasur-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.220359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Bawang-Putih.md",
+      "title": "Kasur Bawang dan Konspirasi Nyamuk Vampir",
+      "path": "chatgpt/benda/Kasur/Kasur-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.220359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Bebek.md",
+      "title": "Ketika Kasur dan Bebek Menjadi Kunci Rahasia di Hotel Tiga Bintang",
+      "path": "chatgpt/benda/Kasur/Kasur-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.221736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Beras.md",
+      "title": "Misteri Beras di Dalam Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.221736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Botol-Kaca.md",
+      "title": "Misteri Kasur Tertukar dan Botol Kaca yang Tidak Pecah",
+      "path": "chatgpt/benda/Kasur/Kasur-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.221736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Buku-Catatan.md",
+      "title": "Misteri Kasur Mewah dan Buku Catatan Kecil",
+      "path": "chatgpt/benda/Kasur/Kasur-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.222738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Bunga-Mawar.md",
+      "title": "Kompetisi Kasur dan Mawar Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.222738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Cendol.md",
+      "title": "Kasur dan Cendol: Sebuah Petualangan Rasa dan Rebah",
+      "path": "chatgpt/benda/Kasur/Kasur-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.223972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Cermin.md",
+      "title": "Kasur dan Cermin dalam Skenario yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Kasur/Kasur-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.224296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Cokelat-Batangan.md",
+      "title": "Kasur Cokelat dan Konspirasi Kecil di Toko Serba Ada",
+      "path": "chatgpt/benda/Kasur/Kasur-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.224926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Daftar-belanja.md",
+      "title": "Intrik Kasur dan Daftar Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.225398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu dan Kasur Hotel Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.225880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Donat.md",
+      "title": "Kasur Donat dan Konspirasi Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.226343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Drama-Radio.md",
+      "title": "Kasur Penentu Takdir di Radio Tengah Malam",
+      "path": "chatgpt/benda/Kasur/Kasur-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.227081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Ember-air.md",
+      "title": "Operasi Kasur dan Ember Air",
+      "path": "chatgpt/benda/Kasur/Kasur-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.227081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Gamelan.md",
+      "title": "Ketika Kasur Bertemu Gamelan",
+      "path": "chatgpt/benda/Kasur/Kasur-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.228101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Gelas.md",
+      "title": "Kasur dan Gelas dalam Persidangan yang Tak Biasa",
+      "path": "chatgpt/benda/Kasur/Kasur-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.228101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Gudang.md",
+      "title": "Misteri Kasur dan Gudang yang Membingungkan",
+      "path": "chatgpt/benda/Kasur/Kasur-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.229113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Halaman-rumah.md",
+      "title": "Konspirasi Kasur dan Kecemasan Halaman",
+      "path": "chatgpt/benda/Kasur/Kasur-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.229607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Ikan-tuna.md",
+      "title": "Petualangan Mencurigakan di Antara Kasur dan Ikan Tuna",
+      "path": "chatgpt/benda/Kasur/Kasur-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.229607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Jalan-Setapak.md",
+      "title": "Misteri Kasur yang Hilang di Jalan Setapak",
+      "path": "chatgpt/benda/Kasur/Kasur-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.230454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Jam-Dinding.md",
+      "title": "Konspirasi Kasur dan Jam Dinding di Apartemen 17B",
+      "path": "chatgpt/benda/Kasur/Kasur-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.230454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Jendela.md",
+      "title": "Konspirasi Kasur Empat Dimensi",
+      "path": "chatgpt/benda/Kasur/Kasur-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.230454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Jeruk.md",
+      "title": "Kasur Jeruk dan Misteri Malam yang Tak Terjawab",
+      "path": "chatgpt/benda/Kasur/Kasur-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.231736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kacang.md",
+      "title": "Kasur, Kacang, dan Konspirasi di Balik Tidur Siang",
+      "path": "chatgpt/benda/Kasur/Kasur-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.231736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kalkulator.md",
+      "title": "Misteri Kasur Diskon dan Kalkulator Gagal",
+      "path": "chatgpt/benda/Kasur/Kasur-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.232738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kambing.md",
+      "title": "Misteri Kasur Berbulu Kambing",
+      "path": "chatgpt/benda/Kasur/Kasur-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.232738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kebun-binatang.md",
+      "title": "Panduan Mengelola Kebun Binatang dengan Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.232738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Keju.md",
+      "title": "Misteri Kasur Keju dan Mimpi yang Tidak Terselesaikan",
+      "path": "chatgpt/benda/Kasur/Kasur-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.234095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kendi-Tanah-Liat.md",
+      "title": "Kasur Ekonomis dan Kendi Tanah Liat Anti-Gravitasi",
+      "path": "chatgpt/benda/Kasur/Kasur-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.234095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kentang-Goreng.md",
+      "title": "Misteri Kasur dan Kentang Goreng di Hotel Tiga Bintang",
+      "path": "chatgpt/benda/Kasur/Kasur-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.234095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kerajinan-tangan.md",
+      "title": "Kasur Rajutan Ajaib",
+      "path": "chatgpt/benda/Kasur/Kasur-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.235296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Keranjang.md",
+      "title": "Revolusi Kasur dan Keranjang di Toko Perabotan Kecil",
+      "path": "chatgpt/benda/Kasur/Kasur-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.235805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kereta-Api.md",
+      "title": "Misteri Kasur yang Melarikan Diri dari Kereta Ekspres",
+      "path": "chatgpt/benda/Kasur/Kasur-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.236263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Kertas.md",
+      "title": "Misteri Kasur yang Tidak Pernah Terlipat",
+      "path": "chatgpt/benda/Kasur/Kasur-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.236912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kipas-Angin.md",
+      "title": "Konspirasi Kipas Angin dan Kasur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.236912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kopi-Bubuk.md",
+      "title": "Revolusi Kasur dan Kopi Bubuk: Sebuah Perang Dingin di Antaranya",
+      "path": "chatgpt/benda/Kasur/Kasur-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.236912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Korek-Api.md",
+      "title": "Malam yang Membara di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.238099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kue-lebaran.md",
+      "title": "Kasur dan Kue Lebaran Dalam Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.238099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Kunci-Gembok.md",
+      "title": "Misteri Kasur Gembok di Apartemen 17B",
+      "path": "chatgpt/benda/Kasur/Kasur-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.238099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Lampu-Minyak.md",
+      "title": "Perkara Kasur, Lampu Minyak, dan Konferensi Penemuan",
+      "path": "chatgpt/benda/Kasur/Kasur-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.239592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Lem-Uhu.md",
+      "title": "Ketika Kasur dan Lem Uhu Menyelamatkan Hari",
+      "path": "chatgpt/benda/Kasur/Kasur-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.239934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Lilin.md",
+      "title": "Operasi Rahasia Kasur 17 dan Lilin Konspirasi",
+      "path": "chatgpt/benda/Kasur/Kasur-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.239934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Lonceng.md",
+      "title": "Lonceng Kasur dan Misteri Klub Tidur Siang",
+      "path": "chatgpt/benda/Kasur/Kasur-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.240869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Madu-Murni.md",
+      "title": "Revolusi Kasur Madu",
+      "path": "chatgpt/benda/Kasur/Kasur-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.240869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Kasur dan Mainan Anak-anak",
+      "path": "chatgpt/benda/Kasur/Kasur-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.241735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Mangga.md",
+      "title": "Kasur Mangga dan Konspirasi Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.242215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Meja.md",
+      "title": "Kompetisi Kasur-Meja Terhebat di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.242215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Menu-sarapan.md",
+      "title": "Misteri Kasur Sarapan Spesial",
+      "path": "chatgpt/benda/Kasur/Kasur-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.243217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Mie-Instan.md",
+      "title": "Kasur, Mie Instan, dan Konspirasi Tersembunyi",
+      "path": "chatgpt/benda/Kasur/Kasur-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.243217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Nanas-Kaleng.md",
+      "title": "Malam Penuh Intrik di Toko Perabot Bekas",
+      "path": "chatgpt/benda/Kasur/Kasur-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.243217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Nyamuk.md",
+      "title": "Kasur Anti-Nyamuk yang Mengundang Masalah",
+      "path": "chatgpt/benda/Kasur/Kasur-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.244551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Obeng.md",
+      "title": "Insiden Kasur yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kasur/Kasur-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.245067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Oreo.md",
+      "title": "Misteri Kasur Berlapis Oreo",
+      "path": "chatgpt/benda/Kasur/Kasur-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.245067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Pakan-Ternak.md",
+      "title": "Lelang Kasur dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Kasur/Kasur-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.246004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Paku.md",
+      "title": "Misteri Kasur yang Mendadak Terlalu Tegas",
+      "path": "chatgpt/benda/Kasur/Kasur-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.246469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Panci.md",
+      "title": "Perselingkuhan Epik di Balik Kasur dan Panci",
+      "path": "chatgpt/benda/Kasur/Kasur-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.247041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Patung.md",
+      "title": "Patung yang Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.247041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Pelelangan.md",
+      "title": "Lelang Kasur dan Misteri di Balik Keempukannya",
+      "path": "chatgpt/benda/Kasur/Kasur-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.248042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Permen-Karet.md",
+      "title": "Operasi Rahasia Kasur dan Permen Karet",
+      "path": "chatgpt/benda/Kasur/Kasur-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.248042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Piring.md",
+      "title": "Konspirasi Kasur dan Piring di Balik Restoran Mewah",
+      "path": "chatgpt/benda/Kasur/Kasur-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.248042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Pisang.md",
+      "title": "Kasur Pisang dan Rahasia Tidur yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.249752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Pohon-kelapa.md",
+      "title": "Kompetisi Kasur Melawan Pohon Kelapa di Desa Pinggir Pantai",
+      "path": "chatgpt/benda/Kasur/Kasur-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.250318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Roti-Bakar.md",
+      "title": "Revolusi Kasur Roti Bakar",
+      "path": "chatgpt/benda/Kasur/Kasur-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.250807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Roti-Tawar.md",
+      "title": "Insiden Kasur dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Kasur/Kasur-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.250807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sabun.md",
+      "title": "Seminar Kasur dan Sabun: Revolusi Kebersihan dan Kenyamanan",
+      "path": "chatgpt/benda/Kasur/Kasur-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.251703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Sandal-Jepit.md",
+      "title": "Konspirasi Kasur dan Sandal Jepit",
+      "path": "chatgpt/benda/Kasur/Kasur-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.252246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sapi.md",
+      "title": "Misteri Kasur Berbulu dan Sapi yang Bersungguh-Sungguh",
+      "path": "chatgpt/benda/Kasur/Kasur-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.252246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sapu-Lidi.md",
+      "title": "Misteri Kasur Ganda dan Sekte Pembersih Lantai",
+      "path": "chatgpt/benda/Kasur/Kasur-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.253405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Selai-Kacang.md",
+      "title": "Konspirasi Kasur dan Selai Kacang di Toko Kasur Surya Sentosa",
+      "path": "chatgpt/benda/Kasur/Kasur-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.254113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Selang-Air.md",
+      "title": "Revolusi Pernikahan Air Mancur Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.254587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Semangka.md",
+      "title": "Revolusi Kasur dan Semangka di Tengah Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.255059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Sendok-garpu.md",
+      "title": "Konspirasi Sarapan di Kasur Empuk",
+      "path": "chatgpt/benda/Kasur/Kasur-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.255514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Sepatu.md",
+      "title": "Sebuah Misteri Kasur dan Sepatu di Penginapan Pinggir Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.255514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Sepeda.md",
+      "title": "Misteri Sepeda dan Kasur yang Menolak Bersahabat",
+      "path": "chatgpt/benda/Kasur/Kasur-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.256356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Setrika.md",
+      "title": "Kasur Setrika dan Misteri Terbakar di Hotel Bintang Tiga",
+      "path": "chatgpt/benda/Kasur/Kasur-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.256356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sikat-Gigi.md",
+      "title": "Misi Konspirasi Kasur dan Sikat Gigi",
+      "path": "chatgpt/benda/Kasur/Kasur-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.257409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sisir.md",
+      "title": "Operasi Sisir Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.257409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sofa.md",
+      "title": "Rencana Kacau di Toko Perabot Tidur-Tempat-Duduk",
+      "path": "chatgpt/benda/Kasur/Kasur-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.258454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sosis.md",
+      "title": "Strategi Pemasaran Sosis yang Membuat Orang Tidur Nyenyak",
+      "path": "chatgpt/benda/Kasur/Kasur-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.258454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Sprei.md",
+      "title": "Perang Dingin Antara Kasur dan Sprei",
+      "path": "chatgpt/benda/Kasur/Kasur-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.258454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Susu-Kaleng.md",
+      "title": "Kompetisi Kasur dan Susu Kaleng Terhebat di Desa Lurus",
+      "path": "chatgpt/benda/Kasur/Kasur-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.259698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Tanaman-hias.md",
+      "title": "Kasur yang Terlalu Nyaman dan Persaingan Tanaman Monstera",
+      "path": "chatgpt/benda/Kasur/Kasur-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.259698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Tas-Sekolah.md",
+      "title": "Kasur Bergeser dan Tas Berdesakan",
+      "path": "chatgpt/benda/Kasur/Kasur-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.260889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Teh-Hijau.md",
+      "title": "Konspirasi Kasur dan Teh Hijau di Balik Lomba Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.261437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Telur-Asin.md",
+      "title": "Misi Rahasia Telur Asin dan Kasur Sang Komandan",
+      "path": "chatgpt/benda/Kasur/Kasur-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.261437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Dilema Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.262515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Terompet.md",
+      "title": "Kasur yang Membawa Konspirasi dan Terompet yang Menggelegar",
+      "path": "chatgpt/benda/Kasur/Kasur-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.262515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Kasur yang Membingungkan",
+      "path": "chatgpt/benda/Kasur/Kasur-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.263667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Uang-receh.md",
+      "title": "Kasur dan Revolusi Ekonomi Receh",
+      "path": "chatgpt/benda/Kasur/Kasur-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.264655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Kasur yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Kasur/Kasur-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.265120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Wortel.md",
+      "title": "Kasur Revolusi dan Wortel Konspirasi",
+      "path": "chatgpt/benda/Kasur/Kasur-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.265120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Yoghurt.md",
+      "title": "Ketika Kasur dan Yoghurt Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.266122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-action-figure.md",
+      "title": "Konspirasi di Balik Kasur Orthopedik dan Koleksi Action Figure",
+      "path": "chatgpt/benda/Kasur/Kasur-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.266122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-akrobat.md",
+      "title": "Sirkus Kasur dan Akrobat Malang",
+      "path": "chatgpt/benda/Kasur/Kasur-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.266122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-akuarium.md",
+      "title": "Perjuangan Seorang Penyelam Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.267508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-album-foto.md",
+      "title": "Kasur Berlapis Kenangan dan Album Tanpa Akhir",
+      "path": "chatgpt/benda/Kasur/Kasur-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.267508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-alien-miskroskopis.md",
+      "title": "Invasi Mikro di Balik Spring Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.268291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-alternatif-dari-internet.md",
+      "title": "Revolusi Kasur dengan Teknologi Alternatif Internet",
+      "path": "chatgpt/benda/Kasur/Kasur-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.268291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-alun-alun.md",
+      "title": "Revolusi Kasur di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Kasur/Kasur-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.269176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-alur-cerita.md",
+      "title": "Kasur dan Konspirasi Hotel Bintang Lima",
+      "path": "chatgpt/benda/Kasur/Kasur-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.269658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-anggota-DPR.md",
+      "title": "Konspirasi Kasur dan Anggota DPR",
+      "path": "chatgpt/benda/Kasur/Kasur-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.269658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-angin-ribut.md",
+      "title": "Angin Ribut dan Masalah Kasur yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kasur/Kasur-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.269658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-angin.md",
+      "title": "Kasur Terbang dan Konspirasi Angin Malam",
+      "path": "chatgpt/benda/Kasur/Kasur-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.270661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-anjing-laut.md",
+      "title": "Kompetisi Tidur Nyenyak Internasional dan Fenomena Anjing Laut Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.270661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-arsip-digital.md",
+      "title": "Arsip Digital dan Kasur yang Tak Kenal Lelah",
+      "path": "chatgpt/benda/Kasur/Kasur-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.271928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-arsip-rahasia.md",
+      "title": "Misteri Kasur dan Arsip Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.272404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-asam-cuka.md",
+      "title": "Ketika Kasur dan Asam Cuka Menyelamatkan Hari",
+      "path": "chatgpt/benda/Kasur/Kasur-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.272404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-asuransi-yang-tidak-umum.md",
+      "title": "Agen Asuransi dan Kasur yang Merindukan Keberuntungan",
+      "path": "chatgpt/benda/Kasur/Kasur-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.272404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Kasur Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.273693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-awan-mendung.md",
+      "title": "Misteri Kasur Outdoor dan Awan Mendung yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Kasur/Kasur-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.273693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-ayam-goreng.md",
+      "title": "Kompetisi Kasur vs Ayam Goreng",
+      "path": "chatgpt/benda/Kasur/Kasur-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.274694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-badai-salju.md",
+      "title": "Kasur Penerbang dan Klub Penyintas",
+      "path": "chatgpt/benda/Kasur/Kasur-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.274694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bajak-laut.md",
+      "title": "Petualangan Kapten Bajak Laut di Kerajaan Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.274694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-baju-baru.md",
+      "title": "Sebuah Kasur dan Baju Baru yang Membawa Malapetaka Kecil",
+      "path": "chatgpt/benda/Kasur/Kasur-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.276062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-baju-bekas.md",
+      "title": "Misteri Kasur yang Menyukai Baju Bekas",
+      "path": "chatgpt/benda/Kasur/Kasur-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.276062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-baju-hazmat.md",
+      "title": "Seminar Kasur dan Revolusi Baju Hazmat",
+      "path": "chatgpt/benda/Kasur/Kasur-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.277566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-bakso.md",
+      "title": "Konspirasi Kasur dan Bakso",
+      "path": "chatgpt/benda/Kasur/Kasur-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.278076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-balsem-gosok.md",
+      "title": "Misteri Kasur Anti Pegal dan Mafia Balsem Gosok",
+      "path": "chatgpt/benda/Kasur/Kasur-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.278548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-banjir.md",
+      "title": "Kasur Terapung dan Keajaiban Banjir",
+      "path": "chatgpt/benda/Kasur/Kasur-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.279030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kasur Super Cerdas dan Kegagalan Bisnis Sikat Gigi untuk Semangka",
+      "path": "chatgpt/benda/Kasur/Kasur-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.279030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-barang-retro.md",
+      "title": "Misteri di Toko Kasur Klasik",
+      "path": "chatgpt/benda/Kasur/Kasur-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.280065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-barang-teraneh-yang-dijual-online.md",
+      "title": "Misi Kasur Terapung dan Patung Jerapah Miniatur",
+      "path": "chatgpt/benda/Kasur/Kasur-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.280065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bayangan.md",
+      "title": "Kasur Bayangan dan Konspirasi di Balik Tirai",
+      "path": "chatgpt/benda/Kasur/Kasur-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.280065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bedak-talkum.md",
+      "title": "Akademi Peradilan Bedak Talkum",
+      "path": "chatgpt/benda/Kasur/Kasur-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.281485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bekal-makanan.md",
+      "title": "Festival Kasur dan Bekal Makanan: Kejanggalan yang Tertata",
+      "path": "chatgpt/benda/Kasur/Kasur-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.281485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bekal-piknik.md",
+      "title": "Piknik Kasur di Bukit Kembang Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.282386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-belalang.md",
+      "title": "Kasur Kasual dan Belalang Petualang",
+      "path": "chatgpt/benda/Kasur/Kasur-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.282866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-belanja-bulanan.md",
+      "title": "Pertemuan Rahasia di Alam Kasur Supermarket",
+      "path": "chatgpt/benda/Kasur/Kasur-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.283338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-benda-luar-angkasa-supermassive.md",
+      "title": "Perjalanan Epik Kasur ke Lubang Hitam",
+      "path": "chatgpt/benda/Kasur/Kasur-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.283828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-berenang.md",
+      "title": "Kompetisi Kasur Renang Tahunan",
+      "path": "chatgpt/benda/Kasur/Kasur-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.283828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-berita-dunia.md",
+      "title": "Revolusi Kasur dan Berita Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.284830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-berjalan-mundur.md",
+      "title": "Kasus Aneh di Toko Kasur Bekas",
+      "path": "chatgpt/benda/Kasur/Kasur-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.284830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-berkedip.md",
+      "title": "Kasur Berkedip dan Rahasia Tidur yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.284830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-berkemah.md",
+      "title": "Kasur Camping dan Misteri Bantal Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.286207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-berkeringat.md",
+      "title": "Kasur Elastis dan Klub Olahraga Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.286608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-berlari.md",
+      "title": "Marathon Kasur Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Kasur/Kasur-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.286608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bernyanyi.md",
+      "title": "Kompetisi Opera Kasur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.287573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bersih-bersih-mingguan.md",
+      "title": "Operasi Mingguan dan Misteri Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.288136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bersin.md",
+      "title": "Komplotan Debu dan Konspirasi Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.288136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-beruang.md",
+      "title": "Petualangan Kasur Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.289042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bicara-cepat.md",
+      "title": "Konspirasi Kasur dan Dialog yang Berkecepatan Cahaya",
+      "path": "chatgpt/benda/Kasur/Kasur-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.289042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-bintang-jatuh.md",
+      "title": "Kasur Terkutuk dan Kompetisi Astronomi",
+      "path": "chatgpt/benda/Kasur/Kasur-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.290211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bintang-laut.md",
+      "title": "Konspirasi Kasur dan Bintang Laut",
+      "path": "chatgpt/benda/Kasur/Kasur-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.290211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-biografi.md",
+      "title": "Biografi di Tengah Kegaduhan Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.290211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-bioluminescence.md",
+      "title": "Petualangan Kasur dengan Cahaya yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Kasur/Kasur-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.290211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-biskuit.md",
+      "title": "Kasur Yang Memiliki Agenda Rahasia Untuk Biskuit",
+      "path": "chatgpt/benda/Kasur/Kasur-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.291579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bisnis-kripto-abal-abal.md",
+      "title": "Revolusi Kasur Crypto dan Mimpi Besar yang Berakhir dengan Pahit",
+      "path": "chatgpt/benda/Kasur/Kasur-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.293039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bola-plastik.md",
+      "title": "Kompetisi Kasur-Bola Plastik dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Kasur/Kasur-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.294046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-bonus-pembelian.md",
+      "title": "Promo Kasur dan Bonus yang Tidak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.295052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-buah-ara.md",
+      "title": "Petualangan Lembut di Dunia Kasur dan Buah Ara",
+      "path": "chatgpt/benda/Kasur/Kasur-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.296286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-buah-labu.md",
+      "title": "Misteri Matras dan Labu di Toko Tidur Siang",
+      "path": "chatgpt/benda/Kasur/Kasur-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.297297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-buah-segar.md",
+      "title": "Tidur Sehat dan Konspirasi Buah Tropis",
+      "path": "chatgpt/benda/Kasur/Kasur-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.298325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-budaya-amerika-americana.md",
+      "title": "Petualangan Kasur di Tengah Americana",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.299382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-budaya-jepang.md",
+      "title": "Rahasia Kasur Ninja dan Seni Tidur Jepang yang Tak Tertandingi",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.299382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-budaya-mesir-kuno.md",
+      "title": "Petualangan Kasur di Karnak",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.300386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-budaya-mesopotamia-kuno.md",
+      "title": "Ekspedisi Kasur Mesopotamia Kuno",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.301439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-budaya-mseopotamia-kuno.md",
+      "title": "Kasur Rahasia Hammurabi",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.302453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-budaya-viking.md",
+      "title": "Saga Kasur Edisi Viking",
+      "path": "chatgpt/benda/Kasur/Kasur-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.302453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Kasur dengan Buku Manual yang Mustahil Dimengerti",
+      "path": "chatgpt/benda/Kasur/Kasur-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.303490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-bulan-purnama.md",
+      "title": "Dialektika Kasur dan Bulan Purnama",
+      "path": "chatgpt/benda/Kasur/Kasur-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.304545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-burung-bangau.md",
+      "title": "Bangau yang Terjebak dalam Protokol Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.305792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-burung-merak.md",
+      "title": "Burung Merak di Atas Kasur Empuk",
+      "path": "chatgpt/benda/Kasur/Kasur-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.305792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-burung-merpati-pos.md",
+      "title": "Operasi Kasur dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Kasur/Kasur-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.306802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-burung-pemakan-bangkai.md",
+      "title": "Persaingan Bisnis Kasur dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kasur/Kasur-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.308283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-burung-unta.md",
+      "title": "Kasur, Burung Unta, dan Misteri di Hotel Purba",
+      "path": "chatgpt/benda/Kasur/Kasur-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.308283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-cabai.md",
+      "title": "Rahasia Kasur Pedas di Tepi Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.309289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.310425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-cegukan.md",
+      "title": "Kasur yang Membawa Cegukan ke Level Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.310425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Epik Kasur Anti-Lelah",
+      "path": "chatgpt/benda/Kasur/Kasur-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.311502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-cerita-pendek.md",
+      "title": "Konspirasi Kasur di Lantai Tiga",
+      "path": "chatgpt/benda/Kasur/Kasur-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.312511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-cerobong-asap.md",
+      "title": "Misteri Kasur Melawan Asap",
+      "path": "chatgpt/benda/Kasur/Kasur-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.313897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-daging-sapi-wagyu-termahal.md",
+      "title": "Kasur Empuk, Wagyu Mahal, dan Sebuah Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.314963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-danau.md",
+      "title": "Pesanggrahan Kasur Terapung dan Misteri Danau Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.314963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-daur-ulang.md",
+      "title": "Revolusi Tidur Ramah Lingkungan",
+      "path": "chatgpt/benda/Kasur/Kasur-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.315974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-desain-font.md",
+      "title": "Misteri Kasur Helvetica",
+      "path": "chatgpt/benda/Kasur/Kasur-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.316997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-desain-logo.md",
+      "title": "Desain Logo Untuk Kasur yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kasur/Kasur-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.318017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-dinding-tembok.md",
+      "title": "Peristiwa Tak Terduga di Antara Kasur dan Dinding",
+      "path": "chatgpt/benda/Kasur/Kasur-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.318017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-donasisumbangan.md",
+      "title": "Kampanye Kasur untuk Kebaikan",
+      "path": "chatgpt/benda/Kasur/Kasur-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.319151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-dosen-filsafat.md",
+      "title": "Kasur, Filosofi, dan Kopi Dingin di Hari Kamis",
+      "path": "chatgpt/benda/Kasur/Kasur-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.320195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-drama-berseri.md",
+      "title": "Perang Kasur di Kompleks Melati",
+      "path": "chatgpt/benda/Kasur/Kasur-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.321206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-drama-sekolah.md",
+      "title": "Kasur Paling Misterius di Akademi Tunas Bangsa",
+      "path": "chatgpt/benda/Kasur/Kasur-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.321206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-drum-alat-musik.md",
+      "title": "Konser Dramatis di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.322208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ekonomi-global.md",
+      "title": "Kasur Inflasi: Konspirasi Ekonomi di Balik Kenyamanan",
+      "path": "chatgpt/benda/Kasur/Kasur-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.323239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ensiklopedia.md",
+      "title": "Misteri Kasur dan Ensiklopedia yang Sungguh Tidak Perlu",
+      "path": "chatgpt/benda/Kasur/Kasur-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.324258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-es-krim.md",
+      "title": "Kasur Es Krim dan Hukum Kekehidupan Baru",
+      "path": "chatgpt/benda/Kasur/Kasur-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.324258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-es-teh.md",
+      "title": "Kasur Berbunyi dan Es Teh yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kasur/Kasur-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.325369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-etalase-toko.md",
+      "title": "Kasur, Etalase, dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.326399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-fairytaledongeng.md",
+      "title": "Kasur Raja yang Selalu Berpindah Tempat",
+      "path": "chatgpt/benda/Kasur/Kasur-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.327452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-fans-club.md",
+      "title": "Klub Rahasia Penggemar Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.327452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-fenomena-pasang-surut.md",
+      "title": "Fenomena Kasur Pasang Surut dan Konspirasi Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.328479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-film-berbiaya-murah.md",
+      "title": "Film Kasur dan Konspirasi Murah",
+      "path": "chatgpt/benda/Kasur/Kasur-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.329506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-film-kartun.md",
+      "title": "Operasi Kasur dan Kartun yang Tertunda",
+      "path": "chatgpt/benda/Kasur/Kasur-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.330606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-firaun-mesir.md",
+      "title": "Misteri Kasur Firaun dan Inventor Tidur Abadi",
+      "path": "chatgpt/benda/Kasur/Kasur-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.330606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-fosil.md",
+      "title": "Misteri Fosil di Balik Kasur Berlapis",
+      "path": "chatgpt/benda/Kasur/Kasur-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.331657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-funitur-jenis-baru.md",
+      "title": "Revolusi Tidur dan Kursi: Kisah Percobaan yang Tak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.338954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-galaksi-bintang.md",
+      "title": "Kasur Bintang dan Klub Astronomi Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.338954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-game-komputer.md",
+      "title": "Persekongkolan Kasur Gaming: Sebuah Fenomena Tak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.340015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gang-kecil.md",
+      "title": "Kasur di Gang Sempit Membawa Petaka",
+      "path": "chatgpt/benda/Kasur/Kasur-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.341081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-garam-himalaya.md",
+      "title": "Klub Kasur Himalaya dan Misteri Aroma Asin",
+      "path": "chatgpt/benda/Kasur/Kasur-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.341081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gas-mulia.md",
+      "title": "Kasur Helium dan Kebangkitan Komunitas Tidur Vertikal",
+      "path": "chatgpt/benda/Kasur/Kasur-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.342479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gaun-malam.md",
+      "title": "Kasur Bermotif Gaun Malam",
+      "path": "chatgpt/benda/Kasur/Kasur-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.342479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gaya-hidup-alternatif.md",
+      "title": "Filosofi Kasur dan Sekte Tidur Nyenyak",
+      "path": "chatgpt/benda/Kasur/Kasur-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.343486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gaya-potongan-rambut.md",
+      "title": "Pertempuran Kasur dan Rambut di Salon Pinggiran Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.343486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gedung-bertingkat.md",
+      "title": "Kasur yang Terlalu Nyaman untuk Gedung Bertingkat",
+      "path": "chatgpt/benda/Kasur/Kasur-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.344494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gelembung-sabun.md",
+      "title": "Keajaiban Kasur Berbusa di Tengah Taman Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.344494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-geografi.md",
+      "title": "Perjalanan Kasur Melawan Peta Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.345356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gerakan-lambat.md",
+      "title": "Kasur Tertinggal dalam Gerakan Lambat",
+      "path": "chatgpt/benda/Kasur/Kasur-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.345356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gerhana-bulan.md",
+      "title": "Kasur Berpihak Pada Pencinta Gerhana",
+      "path": "chatgpt/benda/Kasur/Kasur-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.346321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gerimis.md",
+      "title": "Misteri Kasur Basah dan Gerimis Abadi",
+      "path": "chatgpt/benda/Kasur/Kasur-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.346321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-gitar.md",
+      "title": "Konspirasi Kasur Empuk dan Gitar Melodius",
+      "path": "chatgpt/benda/Kasur/Kasur-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.347296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf di Atas Kasur: Sebuah Revolusi Olahraga Mahal",
+      "path": "chatgpt/benda/Kasur/Kasur-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.347296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gosip-selebriti.md",
+      "title": "Skandal Kasur Selebriti dan Agen Gosip Terlarang",
+      "path": "chatgpt/benda/Kasur/Kasur-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.347296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-gunung-berapi.md",
+      "title": "Perkara Kasur Vulkanis yang Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.348498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-halilintar.md",
+      "title": "Kasur Halilintar dan Dilema Asuransi Cuaca",
+      "path": "chatgpt/benda/Kasur/Kasur-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.348498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-halte-bus.md",
+      "title": "Kasur di Halte dan Misteri Penumpang yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Kasur/Kasur-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.349681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-hantu.md",
+      "title": "Kasur Paling Nyaman di Dunia yang Tidak Pernah Terjual",
+      "path": "chatgpt/benda/Kasur/Kasur-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.350180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-harapan.md",
+      "title": "Kasur Harapan di Toko Paling Nyeleneh di Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.350180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-harmonika.md",
+      "title": "Misteri Kasur dan Harmonika yang Terlupakan",
+      "path": "chatgpt/benda/Kasur/Kasur-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.351078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-harta-karun.md",
+      "title": "Misteri Kasur Sultan dan Harta Karun di Baliknya",
+      "path": "chatgpt/benda/Kasur/Kasur-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.351078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-helm.md",
+      "title": "Kasur Antipeluru dan Helm Pemikir",
+      "path": "chatgpt/benda/Kasur/Kasur-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.351078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-hewan-purba.md",
+      "title": "Ketika Kasur Menjadi Kunci Evolusi (Namun Bukan Dengan Cara yang Anda Bayangkan)",
+      "path": "chatgpt/benda/Kasur/Kasur-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.352080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-hujan-es.md",
+      "title": "Kasur yang Tersangkut di Atap dan Hujan Es yang Menyusul",
+      "path": "chatgpt/benda/Kasur/Kasur-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.353112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-hukum-fisika.md",
+      "title": "Kasur Elastis dan Misteri Gravitasi Lokal",
+      "path": "chatgpt/benda/Kasur/Kasur-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.353112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Kasur dan Huruf Xaj",
+      "path": "chatgpt/benda/Kasur/Kasur-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.353112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-hutan-lebat.md",
+      "title": "Misteri Kasur Mewah di Tengah Hutan",
+      "path": "chatgpt/benda/Kasur/Kasur-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.354831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-hutan-yang-lebat.md",
+      "title": "Perburuan Kasur yang Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Kasur/Kasur-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.354831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-ikan-asin.md",
+      "title": "Kasur, Ikan Asin, dan Skenario Paling Absurd di Desa Panggang",
+      "path": "chatgpt/benda/Kasur/Kasur-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.354831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ikan-hias.md",
+      "title": "Berkebun di Atas Kasur: Petualangan Ikan Hias dan Pemiliknya",
+      "path": "chatgpt/benda/Kasur/Kasur-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.356175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ikan-hiu.md",
+      "title": "Kasur, Hiu, dan Konspirasi Tidur yang Terlupakan",
+      "path": "chatgpt/benda/Kasur/Kasur-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.356175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ikan-mas.md",
+      "title": "Kasur, Ikan Mas, dan Misteri Restoran Terapung",
+      "path": "chatgpt/benda/Kasur/Kasur-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.357177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-isi-dompet.md",
+      "title": "Ketika Kasur Lebih Paham Keuangan Daripada Kamu",
+      "path": "chatgpt/benda/Kasur/Kasur-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.357529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-isi-kulkas.md",
+      "title": "Kasur Rahasia dan Teori Konspirasi Kulkas",
+      "path": "chatgpt/benda/Kasur/Kasur-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.357529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-isyarat-tangan.md",
+      "title": "Kasur Protokoler dan Seni Isyarat Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.357529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-iuran-warga.md",
+      "title": "Kasur dan Iuran Warga dalam Drama Absurd",
+      "path": "chatgpt/benda/Kasur/Kasur-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.358562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-jalan-buntu.md",
+      "title": "Misteri Kasur di Jalan Buntu",
+      "path": "chatgpt/benda/Kasur/Kasur-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.358562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-jasa-pencucian.md",
+      "title": "Misteri Kasur Hotel dan Deterjen yang Berbisik",
+      "path": "chatgpt/benda/Kasur/Kasur-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.359730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-jejak-kaki.md",
+      "title": "Misteri Kasur Berjejak Kaki di Apartemen Nomor 12B",
+      "path": "chatgpt/benda/Kasur/Kasur-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.359730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-joged-dangdut.md",
+      "title": "Konspirasi Kasur Dangdut yang Mengejutkan",
+      "path": "chatgpt/benda/Kasur/Kasur-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.359730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-junk-food.md",
+      "title": "Revolusi Kalori di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.360956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kabut-tebal.md",
+      "title": "Misteri Menjemput Kasur di Dalam Kabut",
+      "path": "chatgpt/benda/Kasur/Kasur-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.360956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kacamata-baca.md",
+      "title": "Misteri Kasur dan Kacamata di Apartemen Nomor Dua Belas",
+      "path": "chatgpt/benda/Kasur/Kasur-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.360956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kacamata.md",
+      "title": "Operasi Rahasia di Toko Perabotan",
+      "path": "chatgpt/benda/Kasur/Kasur-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.362243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kaligrafi.md",
+      "title": "Kasur, Kaligrafi, dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.362243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kamus.md",
+      "title": "Pertemuan Ajaib: Kasur dan Kamus",
+      "path": "chatgpt/benda/Kasur/Kasur-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.363245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kantin-sekolah.md",
+      "title": "Kantin dan Kasur yang Membingungkan",
+      "path": "chatgpt/benda/Kasur/Kasur-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.363245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kantong-baju.md",
+      "title": "Misteri Kasur yang Selalu Berpindah Tempat",
+      "path": "chatgpt/benda/Kasur/Kasur-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.363245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kapal-karam.md",
+      "title": "Kasur Terapung dan Kapal Karam yang Tidak Cocok dengan Jadwal",
+      "path": "chatgpt/benda/Kasur/Kasur-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.363245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kasur Tempur yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.365292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kapal-selam.md",
+      "title": "Operasi Kasur Kapal Selam",
+      "path": "chatgpt/benda/Kasur/Kasur-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.365292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-karakter-NPC.md",
+      "title": "Kasur Pengaduan dan Klub NPC yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.366294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kaset-pita.md",
+      "title": "Konspirasi Kasur dan Kaset Pita: Sebuah Penyelidikan yang Terlupakan",
+      "path": "chatgpt/benda/Kasur/Kasur-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.366294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-keadaan-distopia.md",
+      "title": "Revolusi Kasur di Dunia Tanpa Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.367018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-keadaan-utopia.md",
+      "title": "Kasur Revolusi dan Janji Keadaan Utopia",
+      "path": "chatgpt/benda/Kasur/Kasur-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.367018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kebahagiaan.md",
+      "title": "Petualangan Mencari Kasur Bahagia",
+      "path": "chatgpt/benda/Kasur/Kasur-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.367018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Kasur Memori",
+      "path": "chatgpt/benda/Kasur/Kasur-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.368298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kebingungan.md",
+      "title": "Malam Penuh Misteri di Toko Kasur Diskon",
+      "path": "chatgpt/benda/Kasur/Kasur-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.368298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kebosanan.md",
+      "title": "Revolusi Kasur dan Kejenuhan di Ruang Tunggu",
+      "path": "chatgpt/benda/Kasur/Kasur-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.369617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kebun-sayur.md",
+      "title": "Konspirasi Kasur dan Lobak Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.369617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kecambah.md",
+      "title": "Kasur di Tengah Ladang Kecambah",
+      "path": "chatgpt/benda/Kasur/Kasur-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.370719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kedinginan.md",
+      "title": "Keputusan Sulit di Antara Kasur dan Hawa Dingin",
+      "path": "chatgpt/benda/Kasur/Kasur-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.370719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kegalauan.md",
+      "title": "Percakapan Galau di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.371616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Kasur di Pantai yang Penuh Intrik",
+      "path": "chatgpt/benda/Kasur/Kasur-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.372102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kehabisan-persediaan.md",
+      "title": "Insiden Kasur dan Krisis Persediaan di Penginapan Lelah-Lelah",
+      "path": "chatgpt/benda/Kasur/Kasur-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.372102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kehausan.md",
+      "title": "Malam Panjang di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.373105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kehidupan-santai.md",
+      "title": "Kasur yang Merancang Strategi Hidup",
+      "path": "chatgpt/benda/Kasur/Kasur-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.373105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kekenyangan.md",
+      "title": "Kasur Dengan Konspirasi Kekenyangan",
+      "path": "chatgpt/benda/Kasur/Kasur-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.373105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kelaparan.md",
+      "title": "Perang Dingin di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.374449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kelelawar.md",
+      "title": "Kasur di Loteng dan Kelelawar yang Menyebalkan",
+      "path": "chatgpt/benda/Kasur/Kasur-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.374449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Kasur yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Kasur/Kasur-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.375450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kendang-alat-musik.md",
+      "title": "Kasur Kendang dan Konspirasi Malam",
+      "path": "chatgpt/benda/Kasur/Kasur-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.375450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kepanasan.md",
+      "title": "Kasur Yang Menguji Segala Logika",
+      "path": "chatgpt/benda/Kasur/Kasur-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.376246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kepiting.md",
+      "title": "Misteri Kasur Pasir dan Kepiting yang Tidak Berbahagia",
+      "path": "chatgpt/benda/Kasur/Kasur-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.376246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kasur, Kerang, dan Kompetisi Tidur Teraneh Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.377248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-keripik.md",
+      "title": "Kasur Keripik dan Misteri di Balik Festival Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.377248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kerupuk.md",
+      "title": "Rahasia di Balik Kasur Empuk dan Kerupuk Renyah",
+      "path": "chatgpt/benda/Kasur/Kasur-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.378013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kesepian.md",
+      "title": "Kasur yang Selalu Memberi Jawaban Salah",
+      "path": "chatgpt/benda/Kasur/Kasur-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.378013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kisah-petualangan.md",
+      "title": "Kasur, Penyelamatan, dan Konspirasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kasur/Kasur-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.379214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kliping-berita.md",
+      "title": "Investigasi Kasur dan Kliping Berita di Kota Cekikikan",
+      "path": "chatgpt/benda/Kasur/Kasur-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.379214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-koboi.md",
+      "title": "Duel Tengah Malam di Lembah Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.379994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-koleksi-perangko.md",
+      "title": "Misi Rahasia di Balik Kasur dan Koleksi Perangko",
+      "path": "chatgpt/benda/Kasur/Kasur-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.379994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kombinasi-warna.md",
+      "title": "Kasur Pelangi dan Perburuan Warna yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.379994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-komputer-kuantum.md",
+      "title": "Ketika Kasur dan Komputer Kuantum Bertemu di Ruang Uji Coba",
+      "path": "chatgpt/benda/Kasur/Kasur-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.381318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kopi-instan.md",
+      "title": "Teori Konspirasi di Balik Kasur dan Kopi Instan",
+      "path": "chatgpt/benda/Kasur/Kasur-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.381800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kosmetik.md",
+      "title": "Perang Bantal di Antara Wajah Cantik",
+      "path": "chatgpt/benda/Kasur/Kasur-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.381800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kota-bawah-tanah.md",
+      "title": "Kasur dan Konspirasi Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Kasur/Kasur-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.381800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kriteria-barang-mewah.md",
+      "title": "Seminar Kasur Mewah dan Kelas Sosial di Hotel Bintang Lima",
+      "path": "chatgpt/benda/Kasur/Kasur-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.383218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kuda-terbang.md",
+      "title": "Kasur Terbang dan Klub Kuda yang Salah Paham",
+      "path": "chatgpt/benda/Kasur/Kasur-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.383218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kuliner-ekstrim.md",
+      "title": "Festival Kasur dan Soto Vulkanik",
+      "path": "chatgpt/benda/Kasur/Kasur-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.383218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kunang-kunang.md",
+      "title": "Kasur Mewah dan Kunang-Kunang yang Pemalu",
+      "path": "chatgpt/benda/Kasur/Kasur-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.383218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-kura-kura.md",
+      "title": "Kasur Pintar yang Membenci Kura-Kura",
+      "path": "chatgpt/benda/Kasur/Kasur-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.384571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-kursi-yg-nyaman.md",
+      "title": "Kompetisi Kasur dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kasur/Kasur-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.384571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lagu-pengantar-tidur.md",
+      "title": "Sekte Rahasia Kasur dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.385898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lampu-hemat-energi.md",
+      "title": "Revolusi Tidur dan Cahaya: Sebuah Kesalahpahaman Mahakarya",
+      "path": "chatgpt/benda/Kasur/Kasur-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.385898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lapangan-kosong.md",
+      "title": "Misteri Kasur dan Lapangan Kosong",
+      "path": "chatgpt/benda/Kasur/Kasur-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.385898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-lauk-pauk.md",
+      "title": "Kasur, Lauk Pauk, dan Revolusi Tidur Nyaman",
+      "path": "chatgpt/benda/Kasur/Kasur-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.387271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-laut-dalam.md",
+      "title": "Kasur Terakhir di Laut Dalam",
+      "path": "chatgpt/benda/Kasur/Kasur-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.387271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-lelucon.md",
+      "title": "Malam di Balik Kasur Hotel",
+      "path": "chatgpt/benda/Kasur/Kasur-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.387271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lemari-besi.md",
+      "title": "Kasur, Lemari Besi, dan Skema yang Nyaris Jenius",
+      "path": "chatgpt/benda/Kasur/Kasur-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.388466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-libur-panjang.md",
+      "title": "Misteri Kasur Liburan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.388466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lorong-bawah-tanah.md",
+      "title": "Konspirasi Kasur di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Kasur/Kasur-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.388466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-lukisan-abstrak.md",
+      "title": "Misteri Kasur dan Lukisan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Kasur/Kasur-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.389816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lukisan-gua.md",
+      "title": "Misteri Kasur Prasejarah",
+      "path": "chatgpt/benda/Kasur/Kasur-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.390509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lumba-lumba.md",
+      "title": "Klub Kasur dan Lumba-Lumba",
+      "path": "chatgpt/benda/Kasur/Kasur-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.391407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-lupa.md",
+      "title": "Misteri Kasur Hotel Nomor 12",
+      "path": "chatgpt/benda/Kasur/Kasur-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.391407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-makan.md",
+      "title": "Kasur Restoran dan Malam yang Mengenyangkan",
+      "path": "chatgpt/benda/Kasur/Kasur-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.391407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-makanan-fermentasi.md",
+      "title": "Kasur Fermentasi dan Revolusi Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.392877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-mandi.md",
+      "title": "Kasur yang Menginspirasi Revolusi Kebersihan",
+      "path": "chatgpt/benda/Kasur/Kasur-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.392877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-manusia-masa-depan.md",
+      "title": "Revolusi Tidur Era Post-Ultrasonic",
+      "path": "chatgpt/benda/Kasur/Kasur-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.393748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-manusia-purba.md",
+      "title": "Teori Evolusi Kasur dan Peradaban yang Bangkit dari Tumpukan Jerami",
+      "path": "chatgpt/benda/Kasur/Kasur-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.394278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-marketing.md",
+      "title": "Revolusi Tidur dengan Sentuhan Marketing yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kasur/Kasur-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.394278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-martabak.md",
+      "title": "Kasur Martabak dan Misteri di Balik Lembar Kain",
+      "path": "chatgpt/benda/Kasur/Kasur-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.395280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-mata-uang-kuno.md",
+      "title": "Misteri Kasur Kuno yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Kasur/Kasur-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.395730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-matahari-terbenam.md",
+      "title": "Petualangan Kasur di Ladang Matahari Terbenam",
+      "path": "chatgpt/benda/Kasur/Kasur-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.395730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-matahari-terbit.md",
+      "title": "Kasur Kamuflase dan Drama Matahari Terbit",
+      "path": "chatgpt/benda/Kasur/Kasur-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.396731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-matematika.md",
+      "title": "Matematika, Kasur, dan Rahasia di Balik Tidur Nyenyak",
+      "path": "chatgpt/benda/Kasur/Kasur-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.396731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-memasak.md",
+      "title": "Kasur Pancake dan Kompetisi Masak Paling Aneh",
+      "path": "chatgpt/benda/Kasur/Kasur-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.396731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-membaca-terbalik.md",
+      "title": "Kasur Terbalik dan Klub Membaca Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.398187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-membaca.md",
+      "title": "Di Balik Kasur yang Membaca Manusia",
+      "path": "chatgpt/benda/Kasur/Kasur-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.398668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-mengantuk.md",
+      "title": "Konspirasi Kasur dan Klub Mengantuk Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.398668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-mengetik.md",
+      "title": "Ketika Kasur Menjadi Kunci Skripsi yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.399670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-menguap-ngantuk.md",
+      "title": "Konspirasi Kasur Anti Menguap",
+      "path": "chatgpt/benda/Kasur/Kasur-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.399670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-mental-baja.md",
+      "title": "Kasur Baja dan Penguasa Tidur yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Kasur/Kasur-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.399670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-mikroskop.md",
+      "title": "Mencari Kebenaran di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.400670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Kasur Anti-Gravitasi",
+      "path": "chatgpt/benda/Kasur/Kasur-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.401750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-mimpi.md",
+      "title": "Konspirasi Kasur dan Klub Mimpi Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.402759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia di Toko Kasur dan Miniatur",
+      "path": "chatgpt/benda/Kasur/Kasur-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.402759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-minuman-non-alkohol.md",
+      "title": "Kasur, Es Teh, dan Kompetisi Paling Absurd di Kota Kecil",
+      "path": "chatgpt/benda/Kasur/Kasur-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.402759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-minuman-soda.md",
+      "title": "Bagaimana Kasur dan Minuman Soda Menyelamatkan Kota dari Krisis Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.404793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-minyak-angin.md",
+      "title": "Misteri Kasur Terkutuk dan Minyak Angin Sakti",
+      "path": "chatgpt/benda/Kasur/Kasur-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.404793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Kasur dan Monitor CRT Hitam Putih di Lantai Empat",
+      "path": "chatgpt/benda/Kasur/Kasur-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.405797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-msg-monosodium-glutamat.md",
+      "title": "Kasur, MSG, dan Konspirasi di Balik Nyaman Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.405797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-mumi-mesir.md",
+      "title": "Misteri Kasur Pharaoh yang Tak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.406800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-musik-instrumental.md",
+      "title": "Simfoni di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.406800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-musim-gugur.md",
+      "title": "Perjalanan Kasur Berbulu dan Daun Berguguran",
+      "path": "chatgpt/benda/Kasur/Kasur-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.408303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-nada-musik.md",
+      "title": "Orkestra di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.409305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-nafsu-makan.md",
+      "title": "Kasur yang Mengatur Pola Makan",
+      "path": "chatgpt/benda/Kasur/Kasur-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.409305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-nasi.md",
+      "title": "Kompetisi Kasur dan Nasi Terheboh di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.409305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-naskah-kuno.md",
+      "title": "Misteri Kasur Antik dan Naskah Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kasur/Kasur-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.410699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-nelayan.md",
+      "title": "Misteri Kasur di Tengah Laut",
+      "path": "chatgpt/benda/Kasur/Kasur-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.410699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-nostalgia.md",
+      "title": "Kenangan di Balik Kasur Empuk",
+      "path": "chatgpt/benda/Kasur/Kasur-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.410699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-novel-klasik.md",
+      "title": "Misteri Kasur dan Klub Bacaan Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.412194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-obat-batuk-sirup.md",
+      "title": "Kasur Sirup dan Misi Tersembunyi di Balik Busa",
+      "path": "chatgpt/benda/Kasur/Kasur-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.412194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-obat-nyamuk.md",
+      "title": "Misi Kasur dan Obat Nyamuk di Tengah Konspirasi Komunitas Pulau Nyamuk",
+      "path": "chatgpt/benda/Kasur/Kasur-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.413017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-olahraga-tinju.md",
+      "title": "Pertarungan Akbar di Arena Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.413017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-otak-yang-cerdas.md",
+      "title": "Misteri Kasur Super Cerdas dan Otak Penemu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kasur/Kasur-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.414019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Kasur dan Lumba-Lumba Darat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.414437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-papan-reklame.md",
+      "title": "Memoar Marketing di Tengah Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.414437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-paracetamol.md",
+      "title": "Misteri Kasur Anti-Rindu dan Sekotak Paracetamol",
+      "path": "chatgpt/benda/Kasur/Kasur-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.414437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Misi Rahasia Kasur Berkualitas",
+      "path": "chatgpt/benda/Kasur/Kasur-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.415439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pedang-plastik.md",
+      "title": "Duel Epik di Toko Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.415439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pejalan-kaki.md",
+      "title": "Misteri Kasur Berjalan dan Pejalan Kaki yang Bingung",
+      "path": "chatgpt/benda/Kasur/Kasur-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.416662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pelangi-sore.md",
+      "title": "Konspirasi Kasur dan Pelangi Sore",
+      "path": "chatgpt/benda/Kasur/Kasur-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.416662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pembaca-berita.md",
+      "title": "Kebenaran di Balik Kasur Berita",
+      "path": "chatgpt/benda/Kasur/Kasur-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.417770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penemuan-bersejarah.md",
+      "title": "Misteri Kasur Napoleon: Revolusi Tidur dan Sejarah yang Menguap",
+      "path": "chatgpt/benda/Kasur/Kasur-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.418777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pengetahuan-trivia.md",
+      "title": "Misteri Kasur dan Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.419431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penggemukan-ternak.md",
+      "title": "Revolusi Kasur dan Sapi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Kasur/Kasur-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.419431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-penghuni-apartemen.md",
+      "title": "Misteri Kasur dan Penghuni Penuh Curiga",
+      "path": "chatgpt/benda/Kasur/Kasur-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.420464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penghuni-gua.md",
+      "title": "Saat Kasur Revolusioner Membawa Gua ke Era Modern",
+      "path": "chatgpt/benda/Kasur/Kasur-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.420464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penjual-kaki-lima.md",
+      "title": "Kasur Lari dan Penjual Kaki Lima: Sebuah Kisah Kebetulan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kasur/Kasur-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.421488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penyakit-karangan.md",
+      "title": "Kasur Terakhir di Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Kasur/Kasur-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.421488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-penyu.md",
+      "title": "Persekongkolan Kasur dan Penyu di Desa Ujung Pasir",
+      "path": "chatgpt/benda/Kasur/Kasur-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.421488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perang-makanan.md",
+      "title": "Revolusi Kasur di Tengah Perang Sereal",
+      "path": "chatgpt/benda/Kasur/Kasur-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.422521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Kasur Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.422521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-perbaikan-jalan.md",
+      "title": "Kasur, Jalan, dan Konspirasi Aspal",
+      "path": "chatgpt/benda/Kasur/Kasur-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.423534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-perbaikan-rumah.md",
+      "title": "Renovasi Akbar dan Kasur yang Lolos dari Takdirnya",
+      "path": "chatgpt/benda/Kasur/Kasur-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.423534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Kasur di Persimpangan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Kasur/Kasur-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.424545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perikanan.md",
+      "title": "Misteri Kasur Berbau Ikan",
+      "path": "chatgpt/benda/Kasur/Kasur-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.424545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-perisa-makanan-buatan.md",
+      "title": "Kasur Rasa Stroberi dan Nasib Juru Coba yang Malang",
+      "path": "chatgpt/benda/Kasur/Kasur-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.425569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perjalaman-antariksa.md",
+      "title": "Kasur di Orbit dan Insiden Seprai Melayang",
+      "path": "chatgpt/benda/Kasur/Kasur-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.425569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perjalanan-darat.md",
+      "title": "Petualangan Tidur Berjalan",
+      "path": "chatgpt/benda/Kasur/Kasur-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.426601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-perjalanan-laut.md",
+      "title": "Ekspedisi Kasur yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Kasur/Kasur-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.427089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-perjalanan-udara.md",
+      "title": "Kasur yang Terjebak dalam Perjalanan Udara",
+      "path": "chatgpt/benda/Kasur/Kasur-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.427630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-permainan-kartu.md",
+      "title": "Turnamen Kasur dan Aib Kartu yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kasur/Kasur-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.427630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-permainan-sulap.md",
+      "title": "Konspirasi Kasur dan Pesulap Amatir",
+      "path": "chatgpt/benda/Kasur/Kasur-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.427630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga di Atas Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.429094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-permen-coklat.md",
+      "title": "Operasi Kasur Coklat",
+      "path": "chatgpt/benda/Kasur/Kasur-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.429094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-permen-rasa-baru.md",
+      "title": "Inovasi Permen dan Konspirasi Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.430157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-persaingan-antar-kementrian.md",
+      "title": "Kasur Diplomatik dan Kode Rahasia Kementerian",
+      "path": "chatgpt/benda/Kasur/Kasur-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.430663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-persilangan-hewan-antar-spesies.md",
+      "title": "Kompetisi Kasur dan Koala-Kucing Terbang",
+      "path": "chatgpt/benda/Kasur/Kasur-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.430663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ketika Kasur Menjadi Ladang Eksperimen",
+      "path": "chatgpt/benda/Kasur/Kasur-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.430663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pesawat-antik.md",
+      "title": "Penerbangan Kasur ke Masa Lalu",
+      "path": "chatgpt/benda/Kasur/Kasur-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.431964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Kasur yang Tidak Jelas",
+      "path": "chatgpt/benda/Kasur/Kasur-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.432759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-peta-dunia.md",
+      "title": "Peta Dunia di Atas Kasur yang Tidak Pernah Ditemui",
+      "path": "chatgpt/benda/Kasur/Kasur-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.432759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-petir-menyambar.md",
+      "title": "Petir dan Kasur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.432759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-piano.md",
+      "title": "Konser Piano di Atas Kasur Melenting",
+      "path": "chatgpt/benda/Kasur/Kasur-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.432759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pikiran.md",
+      "title": "Kasur, Pikiran, dan Misteri di Balik Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.434161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pintu-gerbang.md",
+      "title": "Misteri Kasur dan Pintu Gerbang",
+      "path": "chatgpt/benda/Kasur/Kasur-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.434161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-piring-terbang.md",
+      "title": "Kasur Terbang dan Piring yang Terlalu Serius",
+      "path": "chatgpt/benda/Kasur/Kasur-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.434161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pisau.md",
+      "title": "Kasur dan Pisau: Sebuah Kisah Restoran yang Salah Sasaran",
+      "path": "chatgpt/benda/Kasur/Kasur-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.435435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pistol-air.md",
+      "title": "Operasi Kasur dan Pistol Air: Misi yang Terlalu Serius untuk Tidak Tertawa",
+      "path": "chatgpt/benda/Kasur/Kasur-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.436158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-pizza.md",
+      "title": "Kasur Pizza dan Misteri Kelembapan Abadi",
+      "path": "chatgpt/benda/Kasur/Kasur-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.436158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-plester-luka.md",
+      "title": "Kasur Yang Tahu Semua Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.436158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pohon-tertinggi.md",
+      "title": "Petualangan Kasur yang Menyentuh Pucuk Pohon",
+      "path": "chatgpt/benda/Kasur/Kasur-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.437160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-politik-nasional.md",
+      "title": "Kasur-Kasur Revolusi: Sebuah Skandal yang Membuat Bangsa Terlelap",
+      "path": "chatgpt/benda/Kasur/Kasur-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.438100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pomade.md",
+      "title": "Misteri Kasur Berlipat dan Pomade Legendaris",
+      "path": "chatgpt/benda/Kasur/Kasur-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.438100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-poster-pengumuman.md",
+      "title": "Operasi Kasur dan Poster Pengumuman yang Tidak Biasa",
+      "path": "chatgpt/benda/Kasur/Kasur-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.438100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-printer-makanan-3D.md",
+      "title": "Kasur Pintar dan Printer Makanan 3D yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Kasur/Kasur-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.439476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-procrastination.md",
+      "title": "Kasur Sebagai Alibi Semesta",
+      "path": "chatgpt/benda/Kasur/Kasur-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.439476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-protein-shake.md",
+      "title": "Kasur Multi-Fungsi dan Revolusi Protein Shake",
+      "path": "chatgpt/benda/Kasur/Kasur-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.439476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-pupuk-kandang.md",
+      "title": "Kasur Organik dan Revolusi Pertanian Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.440753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-putri-duyung.md",
+      "title": "Kasur Malang dan Putri Duyung yang Salah Tempat",
+      "path": "chatgpt/benda/Kasur/Kasur-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.440753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rakit.md",
+      "title": "Petualangan Kasur dan Rakit di Tengah Kota",
+      "path": "chatgpt/benda/Kasur/Kasur-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.441646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rambu-lalu-lintas-baru.md",
+      "title": "Kasur Revolusioner dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Kasur/Kasur-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.441646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rambut-palsu.md",
+      "title": "Misteri Kasur Tak Bertuan dan Rambut Palsu yang Menyusahkan",
+      "path": "chatgpt/benda/Kasur/Kasur-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.441646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-ramuan-minuman.md",
+      "title": "Kasur Elit dan Ramuan Rahasia Klub Tidur Siang",
+      "path": "chatgpt/benda/Kasur/Kasur-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.443033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-ransum-makanan.md",
+      "title": "Kasur Ransum dan Misi Tempur Rasa",
+      "path": "chatgpt/benda/Kasur/Kasur-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.443033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rasa-malas.md",
+      "title": "Pertemuan Rahasia Klub Pecinta Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.444225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rasa-penasaran.md",
+      "title": "Misteri Kasur yang Selalu Kembali",
+      "path": "chatgpt/benda/Kasur/Kasur-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.445026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-rasi-bintang.md",
+      "title": "Horoskop Tidur dan Kasur Penuh Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.445026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-rawa-yang-seram.md",
+      "title": "Misteri Kasur Premium di Tengah Rawa",
+      "path": "chatgpt/benda/Kasur/Kasur-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.446029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rejeki-nomplok.md",
+      "title": "Kasur yang Mengubah Hidup Pak Waldi",
+      "path": "chatgpt/benda/Kasur/Kasur-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.446029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-reklamasi-pantai.md",
+      "title": "Misteri Kasur Terapung di Tengah Proyek Reklamasi",
+      "path": "chatgpt/benda/Kasur/Kasur-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.447107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rempah-rempah.md",
+      "title": "Kompetisi Kasur Rempah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.447107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-rental-kendaraan-aneh.md",
+      "title": "Pelarian Kasur dan Kendaraan Aneh",
+      "path": "chatgpt/benda/Kasur/Kasur-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.448172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-resep-nenek.md",
+      "title": "Kasur Resep Nenek dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.448172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-restoran.md",
+      "title": "Restoran Kasur dan Revolusi Kenyamanan Kuliner",
+      "path": "chatgpt/benda/Kasur/Kasur-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.448172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ribuan-akun-gmail.md",
+      "title": "Operasi Kasur dan Konspirasi Ribuan Gmail",
+      "path": "chatgpt/benda/Kasur/Kasur-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.449606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-robot.md",
+      "title": "Revolusi Tidur dan Robot yang Lelah",
+      "path": "chatgpt/benda/Kasur/Kasur-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.450025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-rumah-kosong.md",
+      "title": "Misteri Kasur di Rumah Kosong",
+      "path": "chatgpt/benda/Kasur/Kasur-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.450025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-rusa.md",
+      "title": "Konspirasi Kasur dan Rusa di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Kasur/Kasur-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.450025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sambal-pedas.md",
+      "title": "Ketika Kasur dan Sambal Pedas Menjadi Rahasia Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.451298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kisah Kasur yang Mengubah Sejarah Samurai",
+      "path": "chatgpt/benda/Kasur/Kasur-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.451864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sarung-tangan.md",
+      "title": "Sarung Tangan di Bawah Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.451864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-science-fiction.md",
+      "title": "Kasur Kodok dan Perang Bintang yang Tak Terlihat",
+      "path": "chatgpt/benda/Kasur/Kasur-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.451864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Revolusi Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.452866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-selfie.md",
+      "title": "Operasi Kasur dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.454174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-semak-belukar.md",
+      "title": "Misi Rahasia Kasur dan Semak Belukar",
+      "path": "chatgpt/benda/Kasur/Kasur-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.454651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-semboyan-perusahaan.md",
+      "title": "Kasur Dengan Semboyan Hidup: Di Antara Tidur dan Ambisi",
+      "path": "chatgpt/benda/Kasur/Kasur-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.454651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-senapan-mainan.md",
+      "title": "Kasur di Pusat Pelatihan Taktik",
+      "path": "chatgpt/benda/Kasur/Kasur-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.455653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-seniman-jalanan.md",
+      "title": "Kasur yang Melawan Gravitasi Sosial",
+      "path": "chatgpt/benda/Kasur/Kasur-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.455653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kasur Misterius di Kamar Nomor 7",
+      "path": "chatgpt/benda/Kasur/Kasur-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.456415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sepatu-roda.md",
+      "title": "Balapan Kasur Beroda di Arena Parkir Malam Hari",
+      "path": "chatgpt/benda/Kasur/Kasur-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.456415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sepeda-onthel.md",
+      "title": "Misteri Kasur Terbang dan Sepeda Onthel yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kasur/Kasur-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.457416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-serangan-hama.md",
+      "title": "Operasi Rahasia Divisi Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.457416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-serangga.md",
+      "title": "Petualangan Kasur yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Kasur/Kasur-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.458913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-siaran-radio.md",
+      "title": "Konspirasi Kasur dan Frekuensi Radio",
+      "path": "chatgpt/benda/Kasur/Kasur-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.458913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sinar-laser.md",
+      "title": "Kompetisi Kasur Laser dan Misteri Keju Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.458913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-singkongubi.md",
+      "title": "Kasur Singkong dan Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.460077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sinyal-asap.md",
+      "title": "Operasi Rahasia Kasur Sinyal",
+      "path": "chatgpt/benda/Kasur/Kasur-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.460554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sirkus.md",
+      "title": "Sirkus Kasur Tertinggi di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.461024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sistem-operasi-DOS.md",
+      "title": "Kasur DOS 3.1 dan Perangkap Tidur Tanpa Akhir",
+      "path": "chatgpt/benda/Kasur/Kasur-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.461024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Membuat Kasur Jadi Masalah",
+      "path": "chatgpt/benda/Kasur/Kasur-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.462026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-skripsi-mahasiswa.md",
+      "title": "Kasur yang Menyerap Skripsi",
+      "path": "chatgpt/benda/Kasur/Kasur-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.462026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-soto-jenis-baru.md",
+      "title": "Soto Kasur dan Revolusi Restoran Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.462026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sound-effects.md",
+      "title": "Kasur Bermasalah dan Konser Efek Suara",
+      "path": "chatgpt/benda/Kasur/Kasur-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.463436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-spidol-warna.md",
+      "title": "Kompetisi Kasur Warna-Warni yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.463436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Epik Menuju Pabrik Kasur Impian",
+      "path": "chatgpt/benda/Kasur/Kasur-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.463436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suara Lembut dan Jejak di Karpet",
+      "path": "chatgpt/benda/Kasur/Kasur-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.464745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-suara-bising.md",
+      "title": "Konspirasi Kasur dan Simfoni Ketukan Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.465138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-suara-jangkrik.md",
+      "title": "Konspirasi Kasur dan Jangkrik di Malam Tak Terduga",
+      "path": "chatgpt/benda/Kasur/Kasur-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.465138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sumber-energi.md",
+      "title": "Revolusi Energi di Tengah Tumpukan Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.466140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sumpit.md",
+      "title": "Akademi Kasur dan Sumpit yang Misterius",
+      "path": "chatgpt/benda/Kasur/Kasur-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.466140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-sungai.md",
+      "title": "Perjalanan Epik Kasur dan Sungai",
+      "path": "chatgpt/benda/Kasur/Kasur-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.466140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-sunyi-senyap.md",
+      "title": "Konspirasi Kasur di Desa Hening",
+      "path": "chatgpt/benda/Kasur/Kasur-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.466140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-supermarket.md",
+      "title": "Petualangan Kasur Diskon di Supermarket Tirta Jaya",
+      "path": "chatgpt/benda/Kasur/Kasur-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.467472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-supernova-bintang.md",
+      "title": "Keajaiban Kasur Anti Gravitasi dan Supernova yang Tertahan",
+      "path": "chatgpt/benda/Kasur/Kasur-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.468202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-surat-dalam-botol.md",
+      "title": "Misteri Kasur Terapung dan Botol Bermuatan Pesan",
+      "path": "chatgpt/benda/Kasur/Kasur-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.468202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-surplus-panen.md",
+      "title": "Komplotan Kasur di Tengah Krisis Gandum",
+      "path": "chatgpt/benda/Kasur/Kasur-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.469204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-suvenir-wisata.md",
+      "title": "Suvenir Kasur dan Perjalanan ke Desa Tersembunyi",
+      "path": "chatgpt/benda/Kasur/Kasur-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.469565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-taman-bunga-liar.md",
+      "title": "Misteri Tidur Nyenyak di Tengah Taman",
+      "path": "chatgpt/benda/Kasur/Kasur-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.470106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tambak-ikan.md",
+      "title": "Misteri Kasur Terapung di Tambak",
+      "path": "chatgpt/benda/Kasur/Kasur-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.470106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tanaman-karnivora.md",
+      "title": "Misteri Kasur Empuk dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Kasur/Kasur-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.471475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tanaman-langka.md",
+      "title": "Misteri Kasur Empuk dan Tanaman Perangai Anggun",
+      "path": "chatgpt/benda/Kasur/Kasur-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.471475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kasur dan Tanaman GMO di Desa Kacau",
+      "path": "chatgpt/benda/Kasur/Kasur-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.471475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tanda-baca-tambahan.md",
+      "title": "Misteri Kasur dan Tanda Baca Ajaib",
+      "path": "chatgpt/benda/Kasur/Kasur-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.472766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tanda-tangan.md",
+      "title": "Kasur yang Terlalu Formal untuk Tidur",
+      "path": "chatgpt/benda/Kasur/Kasur-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.472766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tarian-hujan.md",
+      "title": "Festival Kasur dan Hujan",
+      "path": "chatgpt/benda/Kasur/Kasur-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.473768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tas-belanja.md",
+      "title": "Petualangan Kasur yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kasur/Kasur-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.474169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tata-bahasa.md",
+      "title": "Kasur dan Krisis Tata Bahasa di Penginapan Gramatika",
+      "path": "chatgpt/benda/Kasur/Kasur-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.474169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-teka-teki.md",
+      "title": "Misteri Kasur dan Teka-teki yang Membuat Kepala Berdenyut",
+      "path": "chatgpt/benda/Kasur/Kasur-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.474169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-telegram.md",
+      "title": "Operasi Kasur Telegram",
+      "path": "chatgpt/benda/Kasur/Kasur-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.475171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-telepati.md",
+      "title": "Misteri Kasur Telepati dan Program Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.475171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-telur-mata-sapi.md",
+      "title": "Misteri Kasur dan Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.475171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tenaga-nuklir.md",
+      "title": "Kasur Nuklir dan Teori Tidur Super Efisien",
+      "path": "chatgpt/benda/Kasur/Kasur-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.476492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-teropong.md",
+      "title": "Misteri Kasur yang Tidak Bisa Diam dan Teropong yang Terlalu Tajam",
+      "path": "chatgpt/benda/Kasur/Kasur-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.477182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tersandung.md",
+      "title": "Kasur yang Terlalu Nyaman dan Persoalan Tersandung yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kasur/Kasur-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.477182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tidur.md",
+      "title": "Insomnia yang Membentuk Peradaban",
+      "path": "chatgpt/benda/Kasur/Kasur-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.478496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-toko-buku-loak.md",
+      "title": "Kasur Terbang dan Misteri Harga Buku",
+      "path": "chatgpt/benda/Kasur/Kasur-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.479570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tokoh-figuran.md",
+      "title": "Misteri Kasur di Hotel Tiga Bantal",
+      "path": "chatgpt/benda/Kasur/Kasur-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.479570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pengakuan Kasur dan Persetujuan Digital",
+      "path": "chatgpt/benda/Kasur/Kasur-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.480573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-traktiran.md",
+      "title": "Traktiran Kasur di Festival Tidur Nasional",
+      "path": "chatgpt/benda/Kasur/Kasur-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.481792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-traktor.md",
+      "title": "Misteri Kasur yang Melayang di Atas Ladang Jagung",
+      "path": "chatgpt/benda/Kasur/Kasur-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.481792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-trenggiling.md",
+      "title": "Trenggiling di Balik Kasur",
+      "path": "chatgpt/benda/Kasur/Kasur-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.482757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-tulisan-sandi.md",
+      "title": "Kasur Konspirasi dan Sandal Misteri",
+      "path": "chatgpt/benda/Kasur/Kasur-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.483249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-turis-dari-planet-lain.md",
+      "title": "Kasur Berteknologi Tinggi dan Turis yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Kasur/Kasur-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.483249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-udara-pegunungan.md",
+      "title": "Kasur Pegunungan dan Senja yang Berhembus",
+      "path": "chatgpt/benda/Kasur/Kasur-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.483249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-ukiran-tangan.md",
+      "title": "Misteri Kasur Bertanda Ukiran Tangan",
+      "path": "chatgpt/benda/Kasur/Kasur-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.484846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-vampir.md",
+      "title": "Misteri Kasur Empuk dan Vampir Insomniak",
+      "path": "chatgpt/benda/Kasur/Kasur-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.484846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-vitamin-C.md",
+      "title": "Kompetisi Tidur Paling Sehat di Dunia",
+      "path": "chatgpt/benda/Kasur/Kasur-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.484846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-waktu.md",
+      "title": "Misteri Jam Tidur yang Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.485848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-warung-pojok.md",
+      "title": "Misteri Kasur yang Tidak Bisa Dijual",
+      "path": "chatgpt/benda/Kasur/Kasur-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.485848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kegilaan Kasur di Kampung Bulan Purnama",
+      "path": "chatgpt/benda/Kasur/Kasur-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.487022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-wisata-alam.md",
+      "title": "Kasur Camping dan Misteri Tenda Hilang",
+      "path": "chatgpt/benda/Kasur/Kasur-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.487022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-wisata-kota.md",
+      "title": "Kasur Turistik dan Mimpi yang Berlebihan",
+      "path": "chatgpt/benda/Kasur/Kasur-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.487022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-zebra.md",
+      "title": "Kasur, Zebra, dan Konspirasi Tidur yang Gagal Total",
+      "path": "chatgpt/benda/Kasur/Kasur-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.488311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-zombie.md",
+      "title": "Revolusi Kasur dan Zombie: Sebuah Tragedi Tidur yang Tidak Lazim",
+      "path": "chatgpt/benda/Kasur/Kasur-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.488311+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1747,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1747,
+  "lastUpdated": "2025-05-09T03:21:58.420629+00:00"
+}

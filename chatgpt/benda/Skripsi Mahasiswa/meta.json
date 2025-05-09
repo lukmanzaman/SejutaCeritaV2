@@ -1,0 +1,3512 @@
+{
+  "name": "Skripsi Mahasiswa",
+  "path": "chatgpt/benda/Skripsi Mahasiswa",
+  "files": [
+    {
+      "name": "skripsi-mahasiswa-Ayam.md",
+      "title": "Skripsi Ayam dan Keajaiban di Lantai Tiga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.595580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Balon-Udara.md",
+      "title": "Skripsi yang Terbang Lebih Tinggi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.595580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Ban-Bekas.md",
+      "title": "Skripsi Mahasiswa dan Ban Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.596629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Bantal-Guling.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Bantal Guling",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.597652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Batu-Bata.md",
+      "title": "Skripsi Batu Bata dan Kegilaan Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.597652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Bawang-Putih.md",
+      "title": "Bawang Putih dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.598850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Bebek.md",
+      "title": "Kegelisahan Bebek dan Mahasiswa Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.598850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Beras.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Beras Nasional",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.600080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Botol-Kaca.md",
+      "title": "Botol Kaca dan Skripsi yang Berujung pada Kekacauan Akademis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.600080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Buku-Catatan.md",
+      "title": "Skripsi dan Buku Catatan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.601241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Bunga-Mawar.md",
+      "title": "Skripsi dan Mawar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.602274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Cendol.md",
+      "title": "Skripsi Rasa Cendol dan Dilema Mahasiswa Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.602274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Cermin.md",
+      "title": "Cermin Itu Tidak Membantu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.603310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Cokelat-Batangan.md",
+      "title": "Strategi Cokelat untuk Skripsi yang Terbengkalai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.603310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Daftar-belanja.md",
+      "title": "Skripsi Paling Kaya Rasa di Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.604351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Dasi-Kupu-kupu.md",
+      "title": "Misteri Besar Dasi Kupu-kupu dan Skripsi yang Menyusut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.604351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Donat.md",
+      "title": "Skripsi Donat dan Mahasiswa yang Hampir Gila",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.605368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Drama-Radio.md",
+      "title": "Drama Radio dan Skripsi yang Mengubah Dunia Tapi Tidak Selesai-Selesai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.606403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Ember-air.md",
+      "title": "Skripsi dan Ember Misterius di Fakultas Teknik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.606403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Gamelan.md",
+      "title": "Simfoni Akhir Gamelan Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.607676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Gelas.md",
+      "title": "Gelas-Gelas Skripsi dan Konspirasi Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.607676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Gudang.md",
+      "title": "Skripsi yang Berakhir di Gudang yang Salah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.608709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Halaman-rumah.md",
+      "title": "Skripsi di Bawah Ancaman Pohon Mangga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.609723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Ikan-tuna.md",
+      "title": "Skripsi dan Misteri Ikan Tuna yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.609723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Jalan-Setapak.md",
+      "title": "Skripsi di Ujung Jalan Setapak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.610820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Jam-Dinding.md",
+      "title": "Skripsi yang Terkunci oleh Jam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.610820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Jendela.md",
+      "title": "Skripsi yang Menghilang Lewat Jendela",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.611863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Jeruk.md",
+      "title": "Skripsi Jeruk dan Teori Sirkular yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.611863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Kacang.md",
+      "title": "Skripsi Mahasiswa dan Kacang: Sebuah Penelitian yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.613342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kalkulator.md",
+      "title": "Kalkulator dan Skripsi yang Hampir Membawa Mahasiswa ke Penjara",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.614365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Kambing.md",
+      "title": "Skripsi Mahasiswa dan Kambing yang Memiliki Jadwal Lebih Sibuk",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.615408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Kasur.md",
+      "title": "Skripsi Mahasiswa dan Kasur yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.616427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kebun-binatang.md",
+      "title": "Penelitian Akademik di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.616427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Keju.md",
+      "title": "Skripsi Keju dan Perjuangan di Antara Parutan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.617467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Skripsi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.618480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kentang-Goreng.md",
+      "title": "Skripsi Kentang Goreng Sebagai Penyebab Krisis Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.618480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kerajinan-tangan.md",
+      "title": "Skripsi Rajutan dan Misteri Kertas Krep",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.619514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Keranjang.md",
+      "title": "Keranjang Skripsi dan Dosa Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.620547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kereta-Api.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Kereta Api",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.620547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kertas.md",
+      "title": "Skripsi dan Tumpukan Kertas: Sebuah Tragedi Komedi Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.621588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kipas-Angin.md",
+      "title": "Skripsi dan Revolusi Kipas Angin Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.622619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kopi-Bubuk.md",
+      "title": "Skripsi Kopi Bubuk dan Teori Kejatuhan yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.622619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Korek-Api.md",
+      "title": "Korek Api Tersembunyi dan Keajaiban Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.622619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kue-lebaran.md",
+      "title": "Skripsi yang Mengancam Persediaan Kue Nastar Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.624061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Kunci-Gembok.md",
+      "title": "Skripsi Terkunci dan Rahasia di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.625308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Lampu-Minyak.md",
+      "title": "Krisis Skripsi dan Misteri Lampu Minyak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.625308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Lem-Uhu.md",
+      "title": "Perjuangan Skripsi dan Lem Uhu yang Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.626336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Lilin.md",
+      "title": "Lilin dan Skripsi Mahasiswa: Sebuah Kisah Cahaya di Tengah Kegelapan Akademis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.627349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Lonceng.md",
+      "title": "Skripsi Yang Berdentang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.627349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Madu-Murni.md",
+      "title": "Madu Murni dan Skripsi Mahasiswa yang Terlalu Manis untuk Dipercaya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.628385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Mainan-Anak-anak.md",
+      "title": "Skripsi, Boneka Beruang, dan Misteri Plastik Berwarna-Warni",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.628385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Mangga.md",
+      "title": "Mangga Luar Biasa dalam Penelitian Skripsi yang Hampir Membuat Dunia Berhenti Berputar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.629404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Meja.md",
+      "title": "Persekutuan Meja dan Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.630441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Menu-sarapan.md",
+      "title": "Sarapan Skripsi dan Misteri Telur Setengah Matang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.630441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Mie-Instan.md",
+      "title": "Skripsi, Mie Instan, dan Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.631533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Nanas-Kaleng.md",
+      "title": "Skripsi Nanas dan Teori Kehidupan yang Mengupas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.632549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Nyamuk.md",
+      "title": "Skripsi Mahasiswa dan Nyamuk yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.632549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Obeng.md",
+      "title": "Skripsi Mahasiswa dan Obeng yang Mengubah Takdir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.633829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Oreo.md",
+      "title": "Skripsi, Oreo, dan Misteri Kode Rahasia di Balik Meja Perpustakaan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.635858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Pakan-Ternak.md",
+      "title": "Skripsi Ayam dan Revolusi Industri Pakan Ternak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.636924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Paku.md",
+      "title": "Skripsi yang Terganjal oleh Sebuah Paku",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.636924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Panci.md",
+      "title": "Panci dan Skripsi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.638171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Patung.md",
+      "title": "Misteri Patung yang Tidak Pernah Diterima Sebagai Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.639259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Pelelangan.md",
+      "title": "Skripsi yang Dilelang di Balai Kota",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.639259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Permen-Karet.md",
+      "title": "Skripsi, Permen Karet, dan Teori Konspirasi yang Melelahkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.640263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Piring.md",
+      "title": "Skripsi Mahasiswa dan Piring Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.640263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Pisang.md",
+      "title": "Skripsi Pisang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.640263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Pohon-kelapa.md",
+      "title": "Skripsi dan Misteri Pohon Kelapa Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.641703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Roti-Bakar.md",
+      "title": "Skripsi dan Roti Bakar yang Menyelamatkan Dunia Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.641703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Roti-Tawar.md",
+      "title": "Skripsi Roti Tawar dan Konspirasi Tepung Penghilang Data",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.641703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Sabun.md",
+      "title": "Skripsi Mahasiswa dan Revolusi Sabun Organik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.643125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sandal-Jepit.md",
+      "title": "Skripsi Mahasiswa dan Misteri Sandal Jepit",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.643125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sapi.md",
+      "title": "Skripsi, Sapi, dan Seni Memerah Teori",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.644205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sapu-Lidi.md",
+      "title": "Skripsi Chairul dan Sapu Lidi Ajaib yang Sama Sekali Tidak Ajaib",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.644205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Selai-Kacang.md",
+      "title": "Skripsi, Selai Kacang, dan Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.645307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Selang-Air.md",
+      "title": "Drama Akademik dan Selang Air yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.645307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Semangka.md",
+      "title": "Semangka, Skripsi, dan Teori Konspirasi di Sudut Perpustakaan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.646484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Sendok-garpu.md",
+      "title": "Skripsi Mahasiswa Sendok Garpu: Sebuah Studi yang Mengguncang Dunia Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.646484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sepatu.md",
+      "title": "Skripsi Misterius dan Sepatu Berlarian",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.647679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Setrika.md",
+      "title": "Skripsi Mahasiswa dan Misteri Setrika Penghilang Data",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.648369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sikat-Gigi.md",
+      "title": "Ketika Sikat Gigi Menentukan Kelulusan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.648369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sisir.md",
+      "title": "Skripsi dan Sisir Seharga Sebuah Gelar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.649370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sofa.md",
+      "title": "Skripsi Mahasiswa dan Sofa yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.649732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sosis.md",
+      "title": "Skripsi dan Sosis yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.649732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Sprei.md",
+      "title": "Skripsi Mahasiswa dengan Sprei sebagai Alibi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.649732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Susu-Kaleng.md",
+      "title": "Skripsi Susu Kaleng dan Strategi Bertahan Hidup di Semester Akhir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.650734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Tanaman-hias.md",
+      "title": "Skripsi Tanaman Hias yang Hampir Membunuh Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.650734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Tas-Sekolah.md",
+      "title": "Skripsi yang Hilang dan Tas Sekolah yang Terlalu Penuh",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.652038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Teh-Hijau.md",
+      "title": "Skripsi, Teh Hijau, dan Rahasia yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.652612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Telur-Asin.md",
+      "title": "Skripsi, Telur Asin, dan Rahasia di Balik Rasa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.653149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Tempe-Bacem.md",
+      "title": "Skripsi, Tempe Bacem, dan Rahasia Universitas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.653149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Terompet.md",
+      "title": "Skripsi Mahasiswa dan Terompet Kebebasan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.654212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Skripsi yang Tak Pernah Lulus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.654212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Uang-receh.md",
+      "title": "Skripsi, Receh, dan Konspirasi Kantin",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.654212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-Udang-Goreng.md",
+      "title": "Skripsi Udang Goreng dan Kisah Mahasiswa yang Terjebak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.655213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Wortel.md",
+      "title": "Skripsi, Wortel, dan Teori Konspirasi Fakultas Pertanian",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.656309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-Yoghurt.md",
+      "title": "Skripsi dan Yoghurt Sebagai Alasan Kehidupan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.656309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-action-figure.md",
+      "title": "Skripsi Rahasia dan Pasukan Miniatur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.657366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-akrobat.md",
+      "title": "Skripsi, Akrobat, dan Sepatu yang Terlalu Licin",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.657366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-akuarium.md",
+      "title": "Skripsi dan Akuarium dengan Keputusan yang Memecah Belah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.658312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-album-foto.md",
+      "title": "Skripsi Rahasia dan Album Foto yang Mengungkap Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.658312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-alien-miskroskopis.md",
+      "title": "Skripsi dan Alien Mikroskopis di Dalam Tabung Reaksi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.658312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-alternatif-dari-internet.md",
+      "title": "Skripsi dan Misteri di Balik Alternatif Internet",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.659315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-alun-alun.md",
+      "title": "Skripsi Yang Membuat Alun-Alun Jadi Tontonan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.659315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-alur-cerita.md",
+      "title": "Skripsi Mahasiswa dan Misteri Kehilangan Judul Bab III",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.660541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-anggota-DPR.md",
+      "title": "Skripsi yang Mengguncang Gedung Parlemen",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.660541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-angin-ribut.md",
+      "title": "Skripsi Mahasiswa dan Angin Ribut yang Kebetulan Sangat Menyukai Statistik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.660541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-angin.md",
+      "title": "Hembusan Skripsi yang Terbawa Angin",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.661997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-anjing-laut.md",
+      "title": "Anjing Laut, Skripsi, dan Kegilaan Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.662599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-arsip-digital.md",
+      "title": "Skripsi yang Tersesat dalam Arsip Digital",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.662599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-arsip-rahasia.md",
+      "title": "Skripsi Mahasiswa dan Arsip Rahasia yang Mengguncang Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.663596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-asam-cuka.md",
+      "title": "Skripsi Tentang Asam Cuka dan Mahasiswa yang Hampir Menyerah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.663596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-asuransi-yang-tidak-umum.md",
+      "title": "Skripsi, Asuransi, dan Perusahaan yang Menjual Ketidakpastian",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.663596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-audisi-superhero.md",
+      "title": "Skripsi Terakhir dan Audisi Superhero: Dua Dunia Saling Tabrak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.665001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-awan-mendung.md",
+      "title": "Skripsi dan Ramalan Cuaca yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.665001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ayam-goreng.md",
+      "title": "Skripsi Ayam Goreng dan Dilema Mahasiswa Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.665963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-badai-salju.md",
+      "title": "Mahasiswa Skripsi dan Badai Salju yang Hampir Menulis Dirinya Sendiri",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.666516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bajak-laut.md",
+      "title": "Skripsi Mahasiswa dan Bajak Laut yang Mengubah Jurusan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.667014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-baju-baru.md",
+      "title": "Saat Skripsi Bertemu dengan Baju Baru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.667509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-baju-bekas.md",
+      "title": "Ketika Skripsi dan Baju Bekas Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.667509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-baju-hazmat.md",
+      "title": "Baju Hazmat dan Skripsi yang Tertunda",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.667509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bakso.md",
+      "title": "Skripsi, Bakso, dan Rahasia di Balik Kuah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.667509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-balsem-gosok.md",
+      "title": "Skripsi, Balsem Gosok, dan Rahasia di Balik Ruang Konsultasi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.669313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-banjir.md",
+      "title": "Skripsi Mahasiswa dan Banjir yang Melibatkan Kecoa Berjas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.669313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Skripsi dan Sendok Pengaduk Sup dengan Wi-Fi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.670314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-barang-retro.md",
+      "title": "Skripsi Mesin Ketik dan Revolusi Kotak Makan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.670787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-barang-teraneh-yang-dijual-online.md",
+      "title": "Skripsi, Kucing Listrik, dan Sepatu Anti-Gravitasi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.671295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bayangan.md",
+      "title": "Bayangan Panjang di Depan Meja Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.671295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bedak-talkum.md",
+      "title": "Skripsi dan Asap Bedak yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.671295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bekal-makanan.md",
+      "title": "Skripsi dan Bekal Ayam Goreng Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.672692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bekal-piknik.md",
+      "title": "Skripsi dan Sandwich: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.672692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-belalang.md",
+      "title": "Skripsi Belalang dan Konspirasi Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.672692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-belanja-bulanan.md",
+      "title": "Strategi Belanja Demi Bab Tiga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.674045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-benda-luar-angkasa-supermassive.md",
+      "title": "Skripsi, Lubang Hitam, dan Dosen Pembimbing yang Selalu Lapar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.674502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berenang.md",
+      "title": "Skripsi Akhir dan Renang Gaya Bebas di Kolam Kehidupan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.675062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berita-dunia.md",
+      "title": "Skripsi dan Kiamat yang Ditunda",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.675585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berjalan-mundur.md",
+      "title": "Skripsi yang Berjalan Mundur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.676085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berkedip.md",
+      "title": "Skripsi yang Tergantung Pada Kedipan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.676085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berkemah.md",
+      "title": "Camping Skripsi dan Misteri Teori Paragraf Ketiga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.677092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-berkeringat.md",
+      "title": "Seminar Skripsi dan Misteri Keringat Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.677092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-berlari.md",
+      "title": "Skripsi yang Menyusahkan Lutut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.678095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bernyanyi.md",
+      "title": "Skripsi Bernyanyi dan Keajaiban Seminar Proposal",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.678535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bersih-bersih-mingguan.md",
+      "title": "Bersih-Bersih Skripsi dan Drama Mingguan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.678535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bersin.md",
+      "title": "Ketika Bersin Menjadi Variabel Penentu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.679504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-beruang.md",
+      "title": "Beruang, Skripsi, dan Sebuah Konspirasi di Pusat Dokumentasi Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.679987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bicara-cepat.md",
+      "title": "Seminar Skripsi dan Sang Ahli Bicara Cepat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.679987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bintang-jatuh.md",
+      "title": "Konspirasi Skripsi dan Bintang Jatuh",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.679987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bintang-laut.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Bintang Laut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.680990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-biografi.md",
+      "title": "Skripsi Biografi yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.680990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bioluminescence.md",
+      "title": "Skripsi yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.682315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-biskuit.md",
+      "title": "Skripsi Biskuit dan Krisis Identitas Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.682649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-bisnis-kripto-abal-abal.md",
+      "title": "Skripsi Mahasiswa dan Skema Kripto Paling Abal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.683163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bola-plastik.md",
+      "title": "Bola Plastik dan Skripsi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.683163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bonus-pembelian.md",
+      "title": "Skripsi Jilid Tiga dan Bonus Pembelian yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.683163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-buah-ara.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.684568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-buah-labu.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Besar Buah Labu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.684568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-buah-segar.md",
+      "title": "Skripsi Mangga dan Pelajaran Hidup yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.685570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-budaya-amerika-americana.md",
+      "title": "Skripsi dan Misteri Revolusi Cheeseburger Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.685570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-budaya-jepang.md",
+      "title": "Kedai Ramen Skripsi: Sebuah Petualangan Berbumbu Absurd",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.686570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-budaya-mesir-kuno.md",
+      "title": "Skripsi Rahasia dan Ekskavasi Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.686958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-budaya-mesopotamia-kuno.md",
+      "title": "Skripsi, Sumeria, dan Strategi Menghindari Sidang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.687446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-budaya-viking.md",
+      "title": "Ketika Skripsi dan Viking Menjadi Masalah Serius di Fakultas Sejarah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.687446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Skripsi dan Manual Kopi Instan yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.688448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-bulan-purnama.md",
+      "title": "Bulan Purnama dan Skripsi yang Hampir Membunuh",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.688787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-burung-bangau.md",
+      "title": "Skripsi dan Burung Bangau di Tepi Kolam Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.688787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-burung-merak.md",
+      "title": "Skripsi, Burung Merak, dan Kegilaan Akademis yang Tak Terelakkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.689789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-burung-merpati-pos.md",
+      "title": "Skripsi Mahasiswa dan Burung Merpati Pos yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.689789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-burung-pemakan-bangkai.md",
+      "title": "Perburuan Data Skripsi yang Menelan Daging Mentah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.689789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-burung-unta.md",
+      "title": "Skripsi, Burung Unta, dan Sebuah Kesalahpahaman Epik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.691115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-cabai.md",
+      "title": "Skripsi dan Cabai yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.691492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-catatan-kecil.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Catatan Kecil",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.691492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-cegukan.md",
+      "title": "Sang Penemu Metode Cegukan dalam Penelitian Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.692493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-cerita-The-Lord-of-the-Rings.md",
+      "title": "Skripsi yang Menentukan Nasib Dunia (dan Nilai A)",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.692493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-cerita-pendek.md",
+      "title": "Skripsi Yang Menjadi Cerita Pendek (Tanpa Sengaja)",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.693494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-cerobong-asap.md",
+      "title": "Skripsi yang Tersangkut di Cerobong Asap",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.693494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-daging-sapi-wagyu-termahal.md",
+      "title": "Skripsi Wagyu dan Dilema Sebuah Lidah Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.693494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-danau.md",
+      "title": "Petualangan Skripsi dan Danau yang Mengguncang Logika",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.694785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-daur-ulang.md",
+      "title": "Skripsi Ambyar dan Revolusi Daur Ulang Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.694785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-desain-font.md",
+      "title": "Skripsi, Font, dan Tragedi Tipografi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.694785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-desain-logo.md",
+      "title": "Desain Logo yang Mengubah Dunia Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.696111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-dinding-tembok.md",
+      "title": "Tembok Tesis yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.696111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-donasisumbangan.md",
+      "title": "Skripsi Dengan Judul yang Menyumbang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.697049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-dosen-filsafat.md",
+      "title": "Skripsi yang Menguji Ketabahan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.697557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-drama-berseri.md",
+      "title": "Skripsi Mahasiswa dan Drama Berseri yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.698364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-drama-sekolah.md",
+      "title": "Skripsi yang Tersesat di Tengah Panggung Drama",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.698364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-drum-alat-musik.md",
+      "title": "Skripsi yang Berdentum dalam Nada Ketukan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.698364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ekonomi-global.md",
+      "title": "Skripsi Mahasiswa dan Nasib Ekonomi Global",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.699791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ensiklopedia.md",
+      "title": "Mahasiswa, Skripsi, dan Ensiklopedia yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.699791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-es-krim.md",
+      "title": "Dilema Skripsi dan Es Krim Rasa Panik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.701017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-es-teh.md",
+      "title": "Skripsi, Es Teh, dan Teori Konspirasi Kantin Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.701463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-etalase-toko.md",
+      "title": "Skripsi Mahasiswa dan Etalase Toko yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.701463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-fairytaledongeng.md",
+      "title": "Skripsi Mahasiswa dan Kerajaan Dongeng: Sebuah Kisah Menggelikan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.702387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-fans-club.md",
+      "title": "Skripsi dan Fans Club: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.702882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-fenomena-pasang-surut.md",
+      "title": "Skripsi Pasang Surut dan Gelombang Keputusasaan Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.703366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-film-berbiaya-murah.md",
+      "title": "Skripsi Mahasiswa dan Film Berbiaya Murah yang Mempermalukan Lelucon Alam Semesta",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.703876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-film-kartun.md",
+      "title": "Skripsi dan Teori Animasi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.703876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-firaun-mesir.md",
+      "title": "Skripsi Mahasiswa dan Firaun yang Terjebak Birokrasi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.705020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-fosil.md",
+      "title": "Skripsi Fosil dan Misteri Asal Mula Sendok",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.705020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-funitur-jenis-baru.md",
+      "title": "Skripsi Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.705020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-galaksi-bintang.md",
+      "title": "Skripsi yang Menentukan Orbit Galaksi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.706383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-game-komputer.md",
+      "title": "Skripsi Itu Game Level Terakhir yang Tidak Pernah Tamat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.706383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gang-kecil.md",
+      "title": "Skripsi Mahasiswa dan Gang Kecil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.706383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-garam-himalaya.md",
+      "title": "Skripsi Mahasiswa dan Garam Himalaya: Sebuah Kekacauan yang Terlalu Serius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.707384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gas-mulia.md",
+      "title": "Gas Mulia dan Bab Tiga Skripsi yang Menguap",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.707384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gaun-malam.md",
+      "title": "Skripsi dan Gaun Malam Terakhir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.708664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gaya-hidup-alternatif.md",
+      "title": "Skripsi dan Gaya Hidup Alternatif: Kisah Mahasiswa yang Memutuskan Hidup Sebagai Kura-Kura",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.709279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gaya-potongan-rambut.md",
+      "title": "Skripsi Mahasiswa dan Gaya Potongan Rambut: Sebuah Studi Lapangan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.709279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gedung-bertingkat.md",
+      "title": "Ketika Skripsi Menara Gading Benar-Benar Menjadi Menara",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.710387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gelembung-sabun.md",
+      "title": "Skripsi Busa dan Gelembung Sabun Takdir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.710751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-geografi.md",
+      "title": "Perjalanan Epik di Dalam Peta Dunia Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.711238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gerakan-lambat.md",
+      "title": "Skripsi Pelan-Pelan Tidak Menghentikan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.711238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gerhana-bulan.md",
+      "title": "Skripsi Mahasiswa dan Gerhana Bulan yang Mengatur Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.712241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gerimis.md",
+      "title": "Gerimis Skripsi dan Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.712592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gitar.md",
+      "title": "Skripsi Mahasiswa dan Gitar Paling Terkenal di Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.713088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-golf-atau-olahraga-mahal-lain.md",
+      "title": "Dosen, Golf, dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.713088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-gosip-selebriti.md",
+      "title": "Skripsi Mahasiswa dan Misteri Gosip Selebriti",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.713088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-gunung-berapi.md",
+      "title": "Skripsi Mahasiswa dan Gunung Berapi yang Sukar Didefinisikan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.714518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-halilintar.md",
+      "title": "Petir Skripsi dan Dosen yang Tersambar Teori",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.714518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-halte-bus.md",
+      "title": "Skripsi Tertunda di Halte Bus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.715520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-hantu.md",
+      "title": "Ketika Skripsi Bertemu Hantu di Perpustakaan Malam Hari",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.715520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-harapan.md",
+      "title": "Skripsi Mahasiswa yang Hampir Membelah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.716321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-harmonika.md",
+      "title": "Skripsi Mahasiswa dan Harmoni Harmonika",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.716827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-harta-karun.md",
+      "title": "Misteri Skripsi dan Peta Harta Karun Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.716827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-helm.md",
+      "title": "Misteri Helm Anti-Stres dan Skripsi yang Menguji Mental",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.716827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-hewan-purba.md",
+      "title": "Skripsi Tentang Kecoa Purba dan Krisis Identitas Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.718250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-hujan-es.md",
+      "title": "Skripsi Mahasiswa dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.718250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-hukum-fisika.md",
+      "title": "Skripsi dan Gravitasi yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.718250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-huruf-huruf-baru-di-alfabet.md",
+      "title": "Skripsi Mahasiswa dan Alfabet yang Menambah Huruf Baru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.719675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-hutan-lebat.md",
+      "title": "Skripsi Terakhir dan Hutan yang Tak Pernah Lulus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.719675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-hutan-yang-lebat.md",
+      "title": "Skripsi, Hutan, dan Dosen yang Hilang Arah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.720592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-ikan-asin.md",
+      "title": "Penelitian Revolusioner tentang Korelasi Ikan Asin dan Produktivitas Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.720592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ikan-hias.md",
+      "title": "Skripsi Ikan Hias dan Mahasiswa yang Hampir Gila",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.721595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-ikan-hiu.md",
+      "title": "Rahasia Skripsi dan Hiu yang Berbahaya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.722184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-ikan-mas.md",
+      "title": "Ketika Ikan Mas Menjadi Variabel Penelitian",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.722184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-isi-dompet.md",
+      "title": "Keajaiban Skripsi yang Terlalu Mahal",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.722184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-isi-kulkas.md",
+      "title": "Dilema Skripsi dan Kulkas Kosong di Tengah Malam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.723678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-isyarat-tangan.md",
+      "title": "Skripsi Mahasiswa dan Kode Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.723678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-iuran-warga.md",
+      "title": "Komedi Birokrasi di Tengah Skripsi dan Iuran Warga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.724866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-jalan-buntu.md",
+      "title": "Skripsi, Kambing, dan Jalan Buntu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.724866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-jasa-pencucian.md",
+      "title": "Skripsi Kotor dan Revolusi Laundry",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.724866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Bab Metodologi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.725980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-joged-dangdut.md",
+      "title": "Skripsi, Joged Dangdut, dan Rahasia Spionase Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.725980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-junk-food.md",
+      "title": "Skripsi Mahasiswa dan Tragedi Renyah di Tengah Malam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.727274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kabut-tebal.md",
+      "title": "Kabut Skripsi dan Dosen Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.727274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kacamata-baca.md",
+      "title": "Petualangan Skripsi dan Kacamata Misterius di Tengah Malam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.727274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kacamata.md",
+      "title": "Skripsi Mahasiswa dan Misteri Kacamata Pemecah Kode",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.728733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Skripsi dan Misteri Tinta Biru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.728733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kamus.md",
+      "title": "Skripsi Sang Mahasiswa dan Kamus yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.729731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kantin-sekolah.md",
+      "title": "Skripsi yang Membawa Aroma Gulai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.729731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kantong-baju.md",
+      "title": "Kantong Baju Mahasiswa yang Penuh Teka-Teki",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.730512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kapal-karam.md",
+      "title": "Kapal Karam dan Skripsi yang Terjebak di Antara Lembar Bab 3",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.731013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kapal-pesiar.md",
+      "title": "Perjalanan Skripsi Menuju Lautan Kebingungan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.731515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kapal-selam.md",
+      "title": "Skripsi Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.731515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-karakter-NPC.md",
+      "title": "Skripsi dan NPC yang Menemukan Tujuan Hidupnya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.731515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kaset-pita.md",
+      "title": "Skripsi Kaset Pita dan Mahasiswa yang Terjebak dalam Spiral Logika",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.732737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-keadaan-distopia.md",
+      "title": "Skripsi dan Kota yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.732737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-keadaan-utopia.md",
+      "title": "Skripsi Mahasiswa dan Kebijakan Utopia yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.734016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kebahagiaan.md",
+      "title": "Kebahagiaan Adalah Skripsi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.734461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kebijakan-pajak-baru.md",
+      "title": "Skripsi Mahasiswa dan Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.734976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kebingungan.md",
+      "title": "Skripsi dan Seni Menemukan Kebingungan Baru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.735478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kebosanan.md",
+      "title": "Konspirasi Kantin dan Skripsi Terlarang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.735966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kebun-sayur.md",
+      "title": "Skripsi, Terong, dan Rahasia Kebun Sayur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.736457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kecambah.md",
+      "title": "Skripsi Mahasiswa dan Kecambah yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.736943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kedinginan.md",
+      "title": "Skripsi dan Jaket Beku Terbesar di Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.736943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kegalauan.md",
+      "title": "Skripsi dan Rahasia di Balik Mesin Fotokopi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.737945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kegiatan-merambah-pantai.md",
+      "title": "Skripsi dan Misteri Pasir Pantai Berbintik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.737945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kehabisan-persediaan.md",
+      "title": "Skripsi dan Keajaiban Printer Berlapis Debu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.738945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kehausan.md",
+      "title": "Skripsi dan Kehausan di Tengah Konspirasi Mesin Penjual Minuman Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.739337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kehidupan-santai.md",
+      "title": "Dilema Skripsi dan Sesi Santai di Warung Kopi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.739337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kekenyangan.md",
+      "title": "Ketika Skripsi Mahasiswa Menjadi Hidangan Utama",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.740339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kelaparan.md",
+      "title": "Skripsi dan Strategi Melawan Lapar yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.740776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kelelawar.md",
+      "title": "Drama Akhir Skripsi dan Kejadian di Loteng Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.740776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kelomanghermit-crab.md",
+      "title": "Kelomang Skripsi dan Konspirasi Garam Laut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.741779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kendang-alat-musik.md",
+      "title": "Skripsi yang Bergetar di Antara Pukulan Kendang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.741779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kepanasan.md",
+      "title": "Skripsi Mahasiswa dan Misteri AC yang Tidak Pernah Menyala",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.741779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kepiting.md",
+      "title": "Kepiting dan Skripsi: Drama Akademik yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.743164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Skripsi Kerang dan Mahasiswa yang Terlalu Serius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.743164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-keripik.md",
+      "title": "Skripsi, Keripik, dan Misteri Dunia Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.744066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kerupuk.md",
+      "title": "Skripsi, Kerupuk, dan Rahasia Laboratorium Lantai Tiga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.744066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kesepian.md",
+      "title": "Dosa Akademik dan Rahasia Kantin Tengah Malam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.745029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kisah-petualangan.md",
+      "title": "Skripsi yang Tersesat di Negeri Entah Berantah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.745531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kliping-berita.md",
+      "title": "Skripsi dan Kliping Berita yang Mengubah Dunia (Atau Tidak Sama Sekali)",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.746027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-koboi.md",
+      "title": "Skripsi Mahasiswa dan Koboi yang Salah Jurusan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.746027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-koleksi-perangko.md",
+      "title": "Skripsi Perangko dan Kode Rahasia yang Tak Sengaja Tertemukan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.747029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kombinasi-warna.md",
+      "title": "Kode Warna Terakhir yang Mengubah Dunia Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.747029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-komputer-kuantum.md",
+      "title": "Mahasiswa Skripsi dan Komputer Kuantum yang Berbahaya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.748033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri Skripsi yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.748485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kosmetik.md",
+      "title": "Rahasia Skripsi dan Lipstik yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.748997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kota-bawah-tanah.md",
+      "title": "Kota Rahasia di Bawah Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.749502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kriteria-barang-mewah.md",
+      "title": "Skripsi Berjudul Tas Kulit Buaya dan Teori Kemewahan Modern",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.750004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kuda-terbang.md",
+      "title": "Kuda Terbang dan Skripsi Mahasiswa yang Berujung pada Seminar Paling Ajaib",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.750004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-kuliner-ekstrim.md",
+      "title": "Skripsi Mahasiswa dan Makaroni Rasa Baterai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.751007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kunang-kunang.md",
+      "title": "Skripsi Mahasiswa dan Revolusi Kunang-Kunang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.751007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kura-kura.md",
+      "title": "Skripsi Mahasiswa dan Kura-Kura Berkecepatan Lambat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.751007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Skripsi Penuh Plot Twist",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.752340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-lagu-pengantar-tidur.md",
+      "title": "Skripsi, Lullaby, dan Mahasiswa yang Nyaris Meledak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.752803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Paradoks Skripsi Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.753319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Rahasia Skripsi Abadi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.753811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-lauk-pauk.md",
+      "title": "Skripsi Ayam Goreng dan Teori Sambal Universal",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.753811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-laut-dalam.md",
+      "title": "Skripsi Terberat di Lautan Paling Dalam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.754813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-lelucon.md",
+      "title": "Skripsi dan Misteri Kematian Cincau",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.754813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lemari-besi.md",
+      "title": "Skripsi yang Terkurung di Lemari Besi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.754813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-libur-panjang.md",
+      "title": "Libur Panjang dan Skripsi yang Menghilang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.755813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Skripsi Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.755813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lukisan-abstrak.md",
+      "title": "Skripsi yang Terjebak dalam Lukisan Abstrak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.757244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Skripsi yang Terlalu Jujur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.757760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-lumba-lumba.md",
+      "title": "Skripsi, Lumba-Lumba, dan Kebijakan Kampus yang Menggelikan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.758252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-lupa.md",
+      "title": "Misteri Skripsi yang Tidak Pernah Ditulis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.758252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-makan.md",
+      "title": "Skripsi yang Menyantap Sarapan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.759173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-makanan-fermentasi.md",
+      "title": "Skripsi Tempe: Perjuangan di Antara Jamur dan Deadline",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.759173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-mandi.md",
+      "title": "Tesis Mandi dan Teori Gelombang Sabun",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.759173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-manusia-masa-depan.md",
+      "title": "Skripsi yang Mengubah Masa Depan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.760620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-manusia-purba.md",
+      "title": "Teori Evolusi yang Tersangkut di Printer Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.760620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-marketing.md",
+      "title": "Strategi Marketing Skripsi Mahasiswa yang Menyelamatkan Dunia (Katanya)",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.760620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-martabak.md",
+      "title": "Skripsi Mahasiswa dan Martabak: Sebuah Simfoni Logika yang Gila",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.762028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-mata-uang-kuno.md",
+      "title": "Skripsi, Mata Uang Kuno, dan Kehidupan yang Sempurna",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.762028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-matahari-terbenam.md",
+      "title": "Skripsi Mahasiswa dan Matahari Terbenam yang Selalu Terlambat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.763031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-matahari-terbit.md",
+      "title": "Matahari Terbit yang Menolak Terbit",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.763464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-matematika.md",
+      "title": "Seminar Skripsi dan Keajaiban Bilangan Prima",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.763464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-memasak.md",
+      "title": "Skripsi dan Sup Krim Bayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.764452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-membaca-terbalik.md",
+      "title": "Skripsi Terbalik dan Logika Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.765256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-membaca.md",
+      "title": "Skripsi Mahasiswa dan Perpustakaan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.765256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-mengantuk.md",
+      "title": "Strategi Skripsi dan Filosofi Tidur Siang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.766259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-mengetik.md",
+      "title": "Skripsi Pengantar Duka dan Keyboard yang Mengetuk Sendiri (Ternyata Tidak)",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.766685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-menguap-ngantuk.md",
+      "title": "Skripsi dan Seni Menguap yang Terlupakan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.766685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-mental-baja.md",
+      "title": "Skripsi Mahasiswa dan Mental Baja yang Tak Sengaja Dipalsukan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.767688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-mikroskop.md",
+      "title": "Skripsi Mikroskop dan Misteri Jejak Kecil",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.768081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-mimpi-buruk.md",
+      "title": "Skripsi dan Kafe Rahasia Penciptaan Mimpi Buruk",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.768081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-mimpi.md",
+      "title": "Skripsi di Antara Pagi dan Mimpi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.768999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-miniatur-hewan-plastik.md",
+      "title": "Skripsi, Miniatur Hewan Plastik, dan Keajaiban Statistik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.768999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-minuman-non-alkohol.md",
+      "title": "Pabrik Minuman dan Judul Skripsi Mahasiswa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.768999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-minuman-soda.md",
+      "title": "Soda dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.770263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-minyak-angin.md",
+      "title": "Minyak Angin dan Skripsi yang Melawan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.770263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-monitor-CRT-hitam-putih.md",
+      "title": "Skripsi Terjebak dalam Monokrom",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.771266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-msg-monosodium-glutamat.md",
+      "title": "Fenomena Skripsi Monosodium Glutamat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.771266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-mumi-mesir.md",
+      "title": "Skripsi yang Tersandera di Antara Mumi dan Deadline",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.772455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-musik-instrumental.md",
+      "title": "Simfoni Skripsi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.772455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-musim-gugur.md",
+      "title": "Penantian Daun Gugur dan Skripsi yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.773458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-nada-musik.md",
+      "title": "Sonata Skripsi dan Orkestra Kegelisahan Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.773458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-nafsu-makan.md",
+      "title": "Teori Skripsi dan Nasi Goreng Takdir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.774244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-nasi.md",
+      "title": "Skripsi dan Nasi: Sebuah Persamaan yang Sulit Dicerna",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.774244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-naskah-kuno.md",
+      "title": "Skripsi Mahasiswa dan Konspirasi Naskah Kuno",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.775269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-nelayan.md",
+      "title": "Sebuah Skripsi dan Jaring Nelayan yang Memancing Keabsurdan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.775733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-nostalgia.md",
+      "title": "Skripsi yang Tersesat di Masa Lalu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.776230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-novel-klasik.md",
+      "title": "Skripsi yang Hampir Membunuh Tolstoy",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.776230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-obat-batuk-sirup.md",
+      "title": "Ketika Obat Batuk Menjadi Judul Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.777154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-obat-nyamuk.md",
+      "title": "Skripsi, Obat Nyamuk, dan Konspirasi Tingkat Kosmik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.777661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-olahraga-tinju.md",
+      "title": "Tinju Skripsi dan Dosen yang Selalu Siap di Ring",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.777661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-otak-yang-cerdas.md",
+      "title": "Skripsi yang Menuntut Balas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.777661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Siput dan Skripsi yang Tertunda",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.779103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-papan-reklame.md",
+      "title": "Skripsi yang Disponsori oleh Papan Reklame",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.779103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-paracetamol.md",
+      "title": "Epidemik Skripsi dan Revolusi Paracetamol",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.780105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pasar-tradisional.md",
+      "title": "Skripsi Termahal di Pasar Tradisional",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.780441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pedang-plastik.md",
+      "title": "Pedang Plastik dan Teori Skripsi yang Tak Tertandingi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.780941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pejalan-kaki.md",
+      "title": "Skripsi Mahasiswa dan Lintasan Pejalan Kaki yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.781432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pelangi-sore.md",
+      "title": "Skripsi yang Menangkap Pelangi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.781925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pembaca-berita.md",
+      "title": "Skripsi Mahasiswa dan Pembaca Berita yang Terjebak dalam Konspirasi Judul",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.782431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-penemuan-bersejarah.md",
+      "title": "Skripsi Mahasiswa dan Misteri Sendok Perunggu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.782957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pengetahuan-trivia.md",
+      "title": "Tuan Skripsi dan Klub Trivia Terlarang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.782957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-penggemukan-ternak.md",
+      "title": "Skripsi Ternak dan Kelebihan Berat Badan Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.782957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-penghuni-apartemen.md",
+      "title": "Skripsi dan Misteri Apartemen Blok 12",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.784109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-penghuni-gua.md",
+      "title": "Skripsi dan Rahasia Fosil Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.785229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-penjual-kaki-lima.md",
+      "title": "Skripsi Mahasiswa dan Penjual Es Teh yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.785229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-penyakit-karangan.md",
+      "title": "Virus Skripsi dan Epidemi Bibliografi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.786249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-penyu.md",
+      "title": "Penyu, Skripsi, dan Rahasia di Balik Cangkang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.786249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-perang-makanan.md",
+      "title": "Skripsi, Spaghetti, dan Strategi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.787280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Skripsi yang Meledak-ledak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.787280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-perbaikan-jalan.md",
+      "title": "Skripsi Mahasiswa dan Proyek Lubang Tak Berujung",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.788377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-perbaikan-rumah.md",
+      "title": "Ketika Skripsi dan Renovasi Rumah Bertabrakan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.788377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-percabangan-jalan-yang-membingungkan.md",
+      "title": "Skripsi dan Labirin Jalan Menuju Titik Nol",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.789393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-perikanan.md",
+      "title": "Skripsi Maulana dan Misteri Ikan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.789393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-perisa-makanan-buatan.md",
+      "title": "Skripsi Terakhir dan Rasa Ayam yang Hilang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.790445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-perjalaman-antariksa.md",
+      "title": "Skripsi Mahasiswa dan Misi Kolonisasi Mars",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.790445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-perjalanan-darat.md",
+      "title": "Skripsi, Jalan Raya, dan Teori Konspirasi Rest Area",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.791487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-perjalanan-laut.md",
+      "title": "Proposal Penelitian di Tengah Lautan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.791487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-perjalanan-udara.md",
+      "title": "Ketika Skripsi Bertemu Dengan Turbulensi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.792512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-permainan-kartu.md",
+      "title": "Strategi Skripsi dan Poker di Balik Layar Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.792512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-permainan-sulap.md",
+      "title": "Skripsi dan Trik Sulap yang Mengubah Nasib",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.793538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-permainan-ular-tangga.md",
+      "title": "Skripsi Sampurna dan Ular Tangga Takdir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.794357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-permen-coklat.md",
+      "title": "Skripsi, Permen Coklat, dan Kejadian Luar Biasa di Ruang Bimbingan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.794852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-permen-rasa-baru.md",
+      "title": "Permen Rasa Skripsi dan Mahasiswa yang Hampir Waras",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.795393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-persaingan-antar-kementrian.md",
+      "title": "Skripsi dan Sengketa Dua Kementerian",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.795890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-persilangan-hewan-antar-spesies.md",
+      "title": "Skripsi Tentang Kelinci Berparuh Bebek yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.796389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Persilangan Bunga Stroberi dan Skripsi yang Hampir Lulus Sendiri",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.796389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pesawat-antik.md",
+      "title": "Skripsi Mahasiswa dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.796389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pesta-tidak-jelas.md",
+      "title": "Skripsi Mahasiswa dan Pesta yang Berujung pada Dilema Statistik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.797541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-peta-dunia.md",
+      "title": "Skripsi, Peta Dunia, dan Rahasia Segitiga Parkiran Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.798266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-petir-menyambar.md",
+      "title": "Skripsi Terkejut 2023",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.798770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-piano.md",
+      "title": "Skripsi Mahasiswa dan Piano Misterius di Ruang Seminar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.799264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pikiran.md",
+      "title": "Pikiran yang Tersesat di Labirin Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.799264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pintu-gerbang.md",
+      "title": "Skripsi dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.800198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-piring-terbang.md",
+      "title": "Skripsi Mahasiswa dan Rahasia Piring Terbang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.800198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pisau.md",
+      "title": "Pisau, Skripsi, dan Mahasiswa yang Hampir Waras",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.800198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pistol-air.md",
+      "title": "Strategi Skripsi dan Perang Air di Kampus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.801544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pizza.md",
+      "title": "Pizza, Skripsi, dan Sebuah Misteri Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.801544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-plester-luka.md",
+      "title": "Skripsi Yang Terluka Tapi Bukan di Bagian Teori",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.802613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-pohon-tertinggi.md",
+      "title": "Penelitian Mahasiswa dan Pohon yang Menolak Diukur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.802613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-politik-nasional.md",
+      "title": "Skripsi Misterius dan Pemilu Penuh Drama",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.803767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pomade.md",
+      "title": "Pomade Misterius dan Skripsi yang Menyisir Peradaban",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.804267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-poster-pengumuman.md",
+      "title": "Poster Hilang dan Skripsi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.804267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Skripsi Maha-Idealis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.804267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-procrastination.md",
+      "title": "Skripsi yang Menyebabkan Kiamat Mini",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.805548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-protein-shake.md",
+      "title": "Protein Shake Sang Penyelamat Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.805548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-pupuk-kandang.md",
+      "title": "Strategi Skripsi dan Revolusi Pupuk",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.806756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-putri-duyung.md",
+      "title": "Skripsi Mahasiswa dan Putri Duyung dalam Konspirasi Akademis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.806756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rakit.md",
+      "title": "Strategi Skripsi di Tengah Sungai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.806756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-rambu-lalu-lintas-baru.md",
+      "title": "Skripsi Mahasiswa dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.808041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rambut-palsu.md",
+      "title": "Skripsi Mahasiswa dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.808559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Skripsi yang Hampir Lulus",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.809057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-ransum-makanan.md",
+      "title": "Strategi Skripsi dan Ransum Ayam Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.809057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rasa-malas.md",
+      "title": "Seminar Skripsi dan Perang Total Melawan Ketiadaan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.810058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-rasa-penasaran.md",
+      "title": "Skripsi yang Tertukar dan Misteri Tinta Biru",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.810058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rasi-bintang.md",
+      "title": "Skripsi dan Konspirasi Zodiak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.810058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rawa-yang-seram.md",
+      "title": "Misteri Skripsi di Rawa Lintah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.811469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rejeki-nomplok.md",
+      "title": "Skripsi, Ayam, dan Angka Jutaan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.811469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-reklamasi-pantai.md",
+      "title": "Skripsi Pasir dan Kekeliruan Besar",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.812412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-rempah-rempah.md",
+      "title": "Skripsi Rempah dan Drama di Balik Daun Salam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.812920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-rental-kendaraan-aneh.md",
+      "title": "Skripsi, Sepeda Lipat, dan Konspirasi Kode QR",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.813450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-resep-nenek.md",
+      "title": "Skripsi, Sambal, dan Strategi Bertahan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.813950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-restoran.md",
+      "title": "Restoran Skripsi: Tempat Makan dan Menyelesaikan Tugas Akhir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.813950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-ribuan-akun-gmail.md",
+      "title": "Rahasia Skripsi dan Persekutuan Akun Gmail",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.813950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-robot.md",
+      "title": "Robot Skripsi yang Terlalu Pintar untuk Tugasnya",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.815380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-rumah-kosong.md",
+      "title": "Skripsi Mahasiswa dan Rumah Kosong yang Menggugat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.815380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-rusa.md",
+      "title": "Rusa di Tengah Krisis Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.815380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sambal-pedas.md",
+      "title": "Skripsi Mahasiswa dan Sambal Pedas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.816821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Skripsi yang Mengubah Sejarah Samurai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.816821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sarung-tangan.md",
+      "title": "Sarung Tangan Penentu Masa Depan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.817843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-science-fiction.md",
+      "title": "Skripsi Mahasiswa dan Mesin Kebenaran Quantum",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.818244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sejarah.md",
+      "title": "Skripsi Mahasiswa dan Misteri Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.818754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sekolah-bagi-calon-supervillain.md",
+      "title": "Skripsi Gagal dan Akademi Supervillain",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.819269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-selfie.md",
+      "title": "Skripsi Selfie dan Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.819269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-semak-belukar.md",
+      "title": "Skripsi di Tengah Kebun Raya yang Penuh Intrik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.819269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-semboyan-perusahaan.md",
+      "title": "Skripsi Mahasiswa dan Semboyan Perusahaan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.820692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-senapan-mainan.md",
+      "title": "Tangan Kanan Skripsi, Tangan Kiri Senapan Mainan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.820692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-seniman-jalanan.md",
+      "title": "Skripsi dan Kanvas yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.821774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Krisis Skripsi: Sebuah Komedi Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.822305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sepatu-roda.md",
+      "title": "Skripsi Mahasiswa dan Sepatu Roda Dalam Lintasan Keabsurdan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.822797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sepeda-onthel.md",
+      "title": "Skripsi Mahasiswa dan Sepeda Onthel yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.823306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-serangan-hama.md",
+      "title": "Skripsi dan Hama yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.823306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-serangga.md",
+      "title": "Kekacauan Akademik dan Koloni Serangga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.824242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-siaran-radio.md",
+      "title": "Skripsi Mahasiswa dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.824242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sinar-laser.md",
+      "title": "Skripsi Laser dan Mahasiswa yang Terjebak di Ruang Sidang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.824242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-singkongubi.md",
+      "title": "Skripsi Singkong dengan Cita Rasa Krisis",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.825658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sinyal-asap.md",
+      "title": "Seminar Skripsi dan Revolusi Sinyal Asap",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.825658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sirkus.md",
+      "title": "Skripsi Mahasiswa dan Sirkus Besar Universitas Mandiri",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.825658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sistem-operasi-DOS.md",
+      "title": "Sebuah Skripsi DOS yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.827148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sketsa-wajah.md",
+      "title": "Misteri Sketsa Tak Selesai dan Skripsi yang Hilang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.827590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-soto-jenis-baru.md",
+      "title": "Soto Rahasia dan Skripsi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.828196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sound-effects.md",
+      "title": "Skripsi Mahasiswa dan Efek Suara yang Mengubah Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.828792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-spidol-warna.md",
+      "title": "Warna-Warni Skripsi dan Misteri Spidol yang Hilang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.828792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-studi-tur-murid-murid-SD.md",
+      "title": "Drama Skripsi dan Perjalanan Studi Tur yang Diluar Dugaan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.829702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Kampus Sudut Barat",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.829702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-suara-bising.md",
+      "title": "Dilema Skripsi dan Simfoni Pengeboran",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.829702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-suara-jangkrik.md",
+      "title": "Skripsi Jangkrik Lintas Fakultas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.831152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sumber-energi.md",
+      "title": "Rahasia Energi Tak Terduga di Balik Skripsi Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.831152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sumpit.md",
+      "title": "Skripsi Mahasiswa dan Sumpit yang Menyulut Revolusi Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.831152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-sungai.md",
+      "title": "Skripsi Mahasiswa dan Sungai yang Tidak Mengalir ke Laut",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.832556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-sunyi-senyap.md",
+      "title": "Sunyi Senyap di Perpustakaan Skripsi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.832556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-supermarket.md",
+      "title": "Ketika Skripsi Berbelanja di Supermarket",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.833634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-supernova-bintang.md",
+      "title": "Keajaiban Skripsi dan Supernova yang Tak Sengaja",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.833634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-surat-dalam-botol.md",
+      "title": "Skripsi yang Menyandera Lautan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.833634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-surplus-panen.md",
+      "title": "Surplus Panen dan Skripsi yang Tak Kunjung Rampung",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.835089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-suvenir-wisata.md",
+      "title": "Skripsi, Suvenir, dan Kegilaan yang (Hampir) Masuk Akal",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.835089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-taman-bunga-liar.md",
+      "title": "Skripsi dan Taman Bunga yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.836486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tambak-ikan.md",
+      "title": "Skripsi dan Tambak Ikan Sebagai Jalan Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.836486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tanaman-karnivora.md",
+      "title": "Skripsi Mahasiswa dan Tanaman Karnivora yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.837759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tanaman-langka.md",
+      "title": "Skripsi Itu Tentang Tanaman yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.837759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Skripsi dan Misteri Daun yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.839305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tanda-baca-tambahan.md",
+      "title": "Skripsi Mahasiswa dan Tanda Baca yang Tak Terduga",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.839305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tanda-tangan.md",
+      "title": "Perjalanan Mahasiswa Mencari Tanda Tangan Sang Dosen",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.840261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tarian-hujan.md",
+      "title": "Skripsi Hujan dan Misteri Tari",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.840261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tas-belanja.md",
+      "title": "Skripsi yang Tertukar di Antara Lipatan Diskon",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.840261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tata-bahasa.md",
+      "title": "Skripsi yang Menjadi Musuh Tata Bahasa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.840261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-teka-teki.md",
+      "title": "Teka-Teki Bab 4 yang Mengubah Nasib",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.841763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-telegram.md",
+      "title": "Skripsi Mahasiswa dan Bot Telegram yang Menyebalkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.842513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-telepati.md",
+      "title": "Skripsi Telepatik dan Nasib Mahasiswa Tingkat Akhir",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.843018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-telur-mata-sapi.md",
+      "title": "Skripsi dan Rahasia Telur Mata Sapi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.843018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tenaga-nuklir.md",
+      "title": "Penelitian Skripsi dan Reaktor Nuklir yang Hampir Meledak",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.843930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-teropong.md",
+      "title": "Ketika Skripsi, Teropong, dan Burung Kutilang Membaur Jadi Bencana",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.844450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tersandung.md",
+      "title": "Tersandung di Tangga Kehidupan Akademik",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.844450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-tidur.md",
+      "title": "Skripsi yang Menghitung Jam Tidur Mahasiswa",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.844450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-toko-buku-loak.md",
+      "title": "Misteri Skripsi yang Hilang di Balik Tumpukan Buku Bekas",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.845931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tokoh-figuran.md",
+      "title": "Skripsi Mahasiswa dan Misteri Tokoh Figuran yang Tak Terlupakan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.845931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Skripsi dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.845931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-traktiran.md",
+      "title": "Traktiran Skripsi dan Konspirasi Kantin",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.846933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-traktor.md",
+      "title": "Traktor Skripsi dan Teori Revolusi Ladang",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.846933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-trenggiling.md",
+      "title": "Trenggiling dan Skripsi yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.848255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-tulisan-sandi.md",
+      "title": "Skripsi Rahasia dan Teka-Teki Kafe Tengah Malam",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.848255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-turis-dari-planet-lain.md",
+      "title": "Skripsi Mahasiswa dan Wisata Antargalaksi",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.848255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-udara-pegunungan.md",
+      "title": "Rahasia di Balik Angin Pegunungan dan Skripsi yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.849683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-ukiran-tangan.md",
+      "title": "Misteri Skripsi dan Ukiran Tangan Rahasia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.849683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-vampir.md",
+      "title": "Mahasiswa Skripsi dan Vampir yang Kebetulan Sangat Selektif",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.850684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-vitamin-C.md",
+      "title": "Skripsi Mahasiswa dan Misteri Vitamin C",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.850684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-waktu.md",
+      "title": "Skripsi yang Hampir Menghancurkan Kalender Dunia",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.851741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-warung-pojok.md",
+      "title": "Skripsi Kopi dan Warung Pojok",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.852189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Skripsi di Tengah Bulan Purnama",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.852686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-wisata-alam.md",
+      "title": "Strategi Skripsi di Tengah Hutan Lintas Harapan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.853190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-wisata-kota.md",
+      "title": "Skripsi dan Wisata Kota yang Membingungkan",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.853190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "skripsi-mahasiswa-zebra.md",
+      "title": "Skripsi yang Ditulis Zebra",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.854152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skripsi-mahasiswa-zombie.md",
+      "title": "Skripsi Mahasiswa dan Fenomena Zombie di Perpustakaan Utama",
+      "path": "chatgpt/benda/Skripsi Mahasiswa/skripsi-mahasiswa-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.854645+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1764,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1764,
+  "lastUpdated": "2025-05-09T03:24:06.455417+00:00"
+}

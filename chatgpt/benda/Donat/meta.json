@@ -1,0 +1,3526 @@
+{
+  "name": "Donat",
+  "path": "chatgpt/benda/Donat",
+  "files": [
+    {
+      "name": "Donat-Ayam.md",
+      "title": "Misteri Donat Ayam di Toko Roti Pak Leman",
+      "path": "chatgpt/benda/Donat/Donat-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.504976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Donat yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.505775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Ban-Bekas.md",
+      "title": "Misteri Donat dan Ban Bekas di Pelabuhan Tua",
+      "path": "chatgpt/benda/Donat/Donat-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.505775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Bantal-Guling.md",
+      "title": "Donat dan Bantal Guling dalam Konspirasi Kontes Tidur Nasional",
+      "path": "chatgpt/benda/Donat/Donat-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.506780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Batu-Bata.md",
+      "title": "Donat dan Batu Bata dalam Kompetisi yang Mengguncang Kota",
+      "path": "chatgpt/benda/Donat/Donat-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.508001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Bawang-Putih.md",
+      "title": "Donat Bawang Putih dan Rahasia Klub Roti Malam",
+      "path": "chatgpt/benda/Donat/Donat-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.508001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Bebek.md",
+      "title": "Misteri Donat dan Bebek di Tepi Kolam",
+      "path": "chatgpt/benda/Donat/Donat-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.508969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Beras.md",
+      "title": "Misteri Kompetisi Donat dan Beras di Desa Kacau Manis",
+      "path": "chatgpt/benda/Donat/Donat-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.509448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Botol-Kaca.md",
+      "title": "Misteri Donat yang Hilang di Balik Botol Kaca",
+      "path": "chatgpt/benda/Donat/Donat-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.509964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Buku-Catatan.md",
+      "title": "Misteri Donat yang Hilang dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Donat/Donat-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.510445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Bunga-Mawar.md",
+      "title": "Misteri Donat dan Mawar yang Mengguncang Kampung Halaman",
+      "path": "chatgpt/benda/Donat/Donat-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.510959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Cendol.md",
+      "title": "Strategi Donat dan Cendol: Sebuah Petualangan Penuh Kekeliruan",
+      "path": "chatgpt/benda/Donat/Donat-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.510959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Cermin.md",
+      "title": "Donat, Cermin, dan Rahasia Kantin Sekolah",
+      "path": "chatgpt/benda/Donat/Donat-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.512005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Cokelat-Batangan.md",
+      "title": "Misteri Donat dan Cokelat Batangan: Petualangan Ranti di Toko Roti",
+      "path": "chatgpt/benda/Donat/Donat-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.512455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Daftar-belanja.md",
+      "title": "Donat Terlarang di Pasar Malam",
+      "path": "chatgpt/benda/Donat/Donat-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.512961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Dasi-Kupu-kupu.md",
+      "title": "Misteri Donat Hilang dan Klub Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Donat/Donat-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.512961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Drama-Radio.md",
+      "title": "Donat Dalam Drama Radio Pagi",
+      "path": "chatgpt/benda/Donat/Donat-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.513986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Ember-air.md",
+      "title": "Donat dan Ember Air di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Donat/Donat-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.514544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Gamelan.md",
+      "title": "Orkestra Donat di Tengah Kegalauan Tradisi",
+      "path": "chatgpt/benda/Donat/Donat-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.514544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Gelas.md",
+      "title": "Kejadian Aneh di Warung Kopi Donat dan Gelas",
+      "path": "chatgpt/benda/Donat/Donat-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.514544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Gudang.md",
+      "title": "Misteri Donat Gudang dan Rencana Besar yang Terlalu Besar",
+      "path": "chatgpt/benda/Donat/Donat-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.516102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Halaman-rumah.md",
+      "title": "Misteri Donat yang Hilang di Halaman Depan",
+      "path": "chatgpt/benda/Donat/Donat-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.516102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Ikan-tuna.md",
+      "title": "Misteri Donat Tuna di Pasar Minggu",
+      "path": "chatgpt/benda/Donat/Donat-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.517115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Jalan-Setapak.md",
+      "title": "Rahasia Jalan Setapak Donat",
+      "path": "chatgpt/benda/Donat/Donat-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.517653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding yang Menolak Donat",
+      "path": "chatgpt/benda/Donat/Donat-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.518123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Jendela.md",
+      "title": "Investigasi Donat di Balik Jendela",
+      "path": "chatgpt/benda/Donat/Donat-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.518594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Jeruk.md",
+      "title": "Konspirasi Donat dan Jeruk di Balik Layar Sarapan",
+      "path": "chatgpt/benda/Donat/Donat-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.518594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kacang.md",
+      "title": "Konspirasi Donat Kacang Klub Tengah Malam",
+      "path": "chatgpt/benda/Donat/Donat-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.519718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kalkulator.md",
+      "title": "Kalkulator Misterius Donat Bankir",
+      "path": "chatgpt/benda/Donat/Donat-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.519718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kambing.md",
+      "title": "Konspirasi Donat dan Kambing di Desa Bulu Mentega",
+      "path": "chatgpt/benda/Donat/Donat-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.519718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kasur.md",
+      "title": "Kasur Bermotif Donat dan Masalah yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.520720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kebun-binatang.md",
+      "title": "Kejanggalan Sistem Kupon Donat Kebun Binatang",
+      "path": "chatgpt/benda/Donat/Donat-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.520720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Keju.md",
+      "title": "Kompetisi Donat vs Keju yang Mengguncang Desa",
+      "path": "chatgpt/benda/Donat/Donat-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.522056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kendi-Tanah-Liat.md",
+      "title": "Misteri Donat yang Hilang dan Kendi yang Salah Tempat",
+      "path": "chatgpt/benda/Donat/Donat-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.522056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kentang-Goreng.md",
+      "title": "Misi Rahasia Donat dan Kentang Goreng",
+      "path": "chatgpt/benda/Donat/Donat-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.522056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kerajinan-tangan.md",
+      "title": "Donat Dan Dilema Seni Rajut",
+      "path": "chatgpt/benda/Donat/Donat-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.523114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Keranjang.md",
+      "title": "Donat Dan Kesepakatan Keranjang Misterius",
+      "path": "chatgpt/benda/Donat/Donat-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.524048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kereta-Api.md",
+      "title": "Misteri Kereta Api dan Donat Tanpa Lubang",
+      "path": "chatgpt/benda/Donat/Donat-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.524800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kertas.md",
+      "title": "Konspirasi Donat dan Kertas di Kantor Tua",
+      "path": "chatgpt/benda/Donat/Donat-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.524800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kipas-Angin.md",
+      "title": "Donat dan Kipas Angin di Tengah Konspirasi Kudapan",
+      "path": "chatgpt/benda/Donat/Donat-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.524800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kopi-Bubuk.md",
+      "title": "Donat Bubuk Kopi dan Persekongkolan Rahasia Kantin",
+      "path": "chatgpt/benda/Donat/Donat-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.526131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Korek-Api.md",
+      "title": "Petualangan Donat yang Melebihi Logika Korek Api",
+      "path": "chatgpt/benda/Donat/Donat-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.526613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Kue-lebaran.md",
+      "title": "Operasi Rahasia Donat dan Kue Lebaran",
+      "path": "chatgpt/benda/Donat/Donat-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.527077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Kunci-Gembok.md",
+      "title": "Misteri Donat dan Kunci Gembok di Toko Roti Pak Rudy",
+      "path": "chatgpt/benda/Donat/Donat-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.527538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Lampu-Minyak.md",
+      "title": "Misteri Donat dan Lampu Minyak di Balik Kedai Tua",
+      "path": "chatgpt/benda/Donat/Donat-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.527997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Lem-Uhu.md",
+      "title": "Donat dan Lem Uhu: Sebuah Eksperimen di Balik Meja Kantor",
+      "path": "chatgpt/benda/Donat/Donat-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.528474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Lilin.md",
+      "title": "Donat Lilin dan Konspirasi Pesta Ulang Tahun",
+      "path": "chatgpt/benda/Donat/Donat-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.528929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Lonceng.md",
+      "title": "Misteri Donat dan Lonceng yang Mengubah Sejarah Kecil",
+      "path": "chatgpt/benda/Donat/Donat-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.528929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Madu-Murni.md",
+      "title": "Donat Madu dan Misteri Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.529931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Mainan-Anak-anak.md",
+      "title": "Operasi Donat Rahasia di Taman Mainan",
+      "path": "chatgpt/benda/Donat/Donat-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.529931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Mangga.md",
+      "title": "Donat dan Mangga dalam Perdebatan Paling Penting di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.529931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Meja.md",
+      "title": "Misteri Meja Donat yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Donat/Donat-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.531278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Menu-sarapan.md",
+      "title": "Misteri Donat Tertukar di Restoran Sarapan",
+      "path": "chatgpt/benda/Donat/Donat-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.531687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Mie-Instan.md",
+      "title": "Teori Konspirasi Donat dan Mie Instan",
+      "path": "chatgpt/benda/Donat/Donat-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.531687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Nanas-Kaleng.md",
+      "title": "Konspirasi Donat dan Nanas Kaleng di Toko Roti Pak Surya",
+      "path": "chatgpt/benda/Donat/Donat-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.532575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Nyamuk.md",
+      "title": "Misteri Donat dan Nyamuk yang Menggigit di Malam Jumat",
+      "path": "chatgpt/benda/Donat/Donat-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.532575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Obeng.md",
+      "title": "Kafe Donat dan Misteri Obeng Aneh",
+      "path": "chatgpt/benda/Donat/Donat-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.533676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Oreo.md",
+      "title": "Konspirasi Donat dan Oreo di Balik Layar Kue Dunia",
+      "path": "chatgpt/benda/Donat/Donat-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.533676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Pakan-Ternak.md",
+      "title": "Donat Super Ekonomis dan Misteri Heboh di Desa Pakan Ternak",
+      "path": "chatgpt/benda/Donat/Donat-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.533676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Paku.md",
+      "title": "Misteri Donat yang Tak Pernah Terjatuh",
+      "path": "chatgpt/benda/Donat/Donat-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.534678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Panci.md",
+      "title": "Ketika Donat dan Panci Menjadi Pahlawan yang Tidak Diduga",
+      "path": "chatgpt/benda/Donat/Donat-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.534678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Patung.md",
+      "title": "Misteri Donat di Museum Patung",
+      "path": "chatgpt/benda/Donat/Donat-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.535987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Pelelangan.md",
+      "title": "Donat Termahal Dunia dan Insiden di Balai Lelang",
+      "path": "chatgpt/benda/Donat/Donat-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.535987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Permen-Karet.md",
+      "title": "Misteri Donat Karet Mengguncang Kota",
+      "path": "chatgpt/benda/Donat/Donat-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.537005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Piring.md",
+      "title": "Strategi Rahasia Donat dan Piring",
+      "path": "chatgpt/benda/Donat/Donat-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.537005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Pisang.md",
+      "title": "Misteri Pisang dan Donat di Tengah Toko Roti",
+      "path": "chatgpt/benda/Donat/Donat-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.537005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Pohon-kelapa.md",
+      "title": "Misteri Donat Hilang di Pulau Kelapa",
+      "path": "chatgpt/benda/Donat/Donat-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.538486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Roti-Bakar.md",
+      "title": "Misteri Kompetisi Sarapan Terbesar di Kota Serentak",
+      "path": "chatgpt/benda/Donat/Donat-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.538901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Roti-Tawar.md",
+      "title": "Misi Rahasia Donat dan Roti Tawar",
+      "path": "chatgpt/benda/Donat/Donat-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.538901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sabun.md",
+      "title": "Misteri Sabun Donat yang Menggelinding",
+      "path": "chatgpt/benda/Donat/Donat-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.539903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sandal-Jepit.md",
+      "title": "Misteri Donat Hilang di Festival Sandal Jepit",
+      "path": "chatgpt/benda/Donat/Donat-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.539903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sapi.md",
+      "title": "Konspirasi Donat dan Sapi di Desa Lembu Manis",
+      "path": "chatgpt/benda/Donat/Donat-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.539903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sapu-Lidi.md",
+      "title": "Donat Raksasa dan Proyek Kebersihan Nasional",
+      "path": "chatgpt/benda/Donat/Donat-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.541297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Selai-Kacang.md",
+      "title": "Donat Selai Kacang dan Misteri Koperasi Karyawan",
+      "path": "chatgpt/benda/Donat/Donat-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.541297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Selang-Air.md",
+      "title": "Ketika Donat Jadi Penyebab Revolusi Selang Air",
+      "path": "chatgpt/benda/Donat/Donat-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.542117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Semangka.md",
+      "title": "Seminar Donat dan Revolusi Semangka",
+      "path": "chatgpt/benda/Donat/Donat-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.542117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sendok-garpu.md",
+      "title": "Perang Donat dan Sendok Garpu",
+      "path": "chatgpt/benda/Donat/Donat-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.542988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sepatu.md",
+      "title": "Operasi Donat Sepatu dan Konspirasi Ragi",
+      "path": "chatgpt/benda/Donat/Donat-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.543453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sepeda.md",
+      "title": "Donat dan Sepeda dalam Persaingan Ekonomi Lokal",
+      "path": "chatgpt/benda/Donat/Donat-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.543920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Setrika.md",
+      "title": "Donat yang Mencurigakan dan Setrika yang Terlalu Panas",
+      "path": "chatgpt/benda/Donat/Donat-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.543920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sikat-Gigi.md",
+      "title": "Perusahaan Donat dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Donat/Donat-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.543920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sisir.md",
+      "title": "Donat Sisir dan Konspirasi Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.545300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Sofa.md",
+      "title": "Misteri Donat di Balik Sofa",
+      "path": "chatgpt/benda/Donat/Donat-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.546557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sosis.md",
+      "title": "Pertemuan Aneh di Pasar Tengah Malam",
+      "path": "chatgpt/benda/Donat/Donat-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.546557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sprei.md",
+      "title": "Konspirasi Donat dan Sprei di Balik Hotel Mewah",
+      "path": "chatgpt/benda/Donat/Donat-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.547310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Susu-Kaleng.md",
+      "title": "Konspirasi Donat Susu Kaleng",
+      "path": "chatgpt/benda/Donat/Donat-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.547310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Tanaman-hias.md",
+      "title": "Misteri Donat Hilang di Festival Tanaman Hias",
+      "path": "chatgpt/benda/Donat/Donat-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.548182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Donat Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.548726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Teh-Hijau.md",
+      "title": "Donat Hijau dan Teh yang Tidak Pernah Panas",
+      "path": "chatgpt/benda/Donat/Donat-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.549202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Telur-Asin.md",
+      "title": "Misteri Donat dan Telur Asin di Konferensi Kuliner Internasional",
+      "path": "chatgpt/benda/Donat/Donat-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.549202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Tempe-Bacem.md",
+      "title": "Persekutuan Donat dan Tempe Bacem yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.550204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Terompet.md",
+      "title": "Donat Terompet dan Misteri Klub Musik Pagi",
+      "path": "chatgpt/benda/Donat/Donat-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.550204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Topi-Jerami.md",
+      "title": "Donat dan Topi Jerami dalam Konspirasi Pasar Minggu",
+      "path": "chatgpt/benda/Donat/Donat-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.550204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Uang-receh.md",
+      "title": "Donat Terakhir di Negeri Tanpa Kembalian",
+      "path": "chatgpt/benda/Donat/Donat-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.551625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-Udang-Goreng.md",
+      "title": "Lomba Masak Tabrak Rasa",
+      "path": "chatgpt/benda/Donat/Donat-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.552061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Wortel.md",
+      "title": "Kompetisi Kuliner Donat Melawan Wortel",
+      "path": "chatgpt/benda/Donat/Donat-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.552061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Yoghurt.md",
+      "title": "Kompetisi Donat dan Yoghurt Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.553063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-action-figure.md",
+      "title": "Skandal Gula dan Plastik di Toko Hobi Sebelah Kantor Polisi",
+      "path": "chatgpt/benda/Donat/Donat-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.553063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-akrobat.md",
+      "title": "Sirkus Donat dan Keajaiban Akrobat",
+      "path": "chatgpt/benda/Donat/Donat-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.553063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-akuarium.md",
+      "title": "Misteri Donat di Dasar Akuarium",
+      "path": "chatgpt/benda/Donat/Donat-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.554425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-album-foto.md",
+      "title": "Donat dan Album Foto yang Nyaris Mengakhiri Dunia",
+      "path": "chatgpt/benda/Donat/Donat-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.554425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-alien-miskroskopis.md",
+      "title": "Donat Penyelamat dan Koloni Alien Tak Terlihat",
+      "path": "chatgpt/benda/Donat/Donat-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.554425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-alternatif-dari-internet.md",
+      "title": "Donat yang Mengguncang Dunia Digital",
+      "path": "chatgpt/benda/Donat/Donat-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.555892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-alun-alun.md",
+      "title": "Misteri Donat Hilang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Donat/Donat-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.556394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-alur-cerita.md",
+      "title": "Donat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Donat/Donat-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.556394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-anggota-DPR.md",
+      "title": "Kebijakan Donat Nasional",
+      "path": "chatgpt/benda/Donat/Donat-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.557265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-angin-ribut.md",
+      "title": "Donat Angin dan Teori Konspirasi Toko Roti",
+      "path": "chatgpt/benda/Donat/Donat-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.558029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-angin.md",
+      "title": "Donat yang Tertiup Angin",
+      "path": "chatgpt/benda/Donat/Donat-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.558807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-anjing-laut.md",
+      "title": "Misteri Donat Hilang di Pantai Anjing Laut",
+      "path": "chatgpt/benda/Donat/Donat-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.558807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-arsip-digital.md",
+      "title": "Donat dan Arsip Digital: Konspirasi Gluten di Balik Password yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.558807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-arsip-rahasia.md",
+      "title": "Operasi Donat Rahasia",
+      "path": "chatgpt/benda/Donat/Donat-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.559896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-asam-cuka.md",
+      "title": "Donat dan Asam Cuka di Tengah Revolusi Kuliner",
+      "path": "chatgpt/benda/Donat/Donat-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.560648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-asuransi-yang-tidak-umum.md",
+      "title": "Insiden Donat Yang Mengubah Dunia Asuransi",
+      "path": "chatgpt/benda/Donat/Donat-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.561185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-audisi-superhero.md",
+      "title": "Superhero dan Donat yang Memecahkan Segalanya",
+      "path": "chatgpt/benda/Donat/Donat-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.561740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-awan-mendung.md",
+      "title": "Donat yang Menyebabkan Hujan",
+      "path": "chatgpt/benda/Donat/Donat-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.562541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ayam-goreng.md",
+      "title": "Misteri Donat Ayam Goreng yang Mengguncang Desa Sentosa",
+      "path": "chatgpt/benda/Donat/Donat-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.562541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-badai-salju.md",
+      "title": "Donat, Badai Salju, dan Teorema Glukosa Termal",
+      "path": "chatgpt/benda/Donat/Donat-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.562541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bajak-laut.md",
+      "title": "Kapten Gula dan Misteri Lubang Donat",
+      "path": "chatgpt/benda/Donat/Donat-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.564025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-baju-baru.md",
+      "title": "Donat dan Baju Baru yang Mengubah Nasib",
+      "path": "chatgpt/benda/Donat/Donat-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.564025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-baju-bekas.md",
+      "title": "Donat dan Baju Bekas di Tengah Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Donat/Donat-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.565026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-baju-hazmat.md",
+      "title": "Misteri Donat Terkutuk di Pabrik Baju Hazmat",
+      "path": "chatgpt/benda/Donat/Donat-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.565501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bakso.md",
+      "title": "Misteri Donat dan Bakso di Balik Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Donat/Donat-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.565501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-balsem-gosok.md",
+      "title": "Misteri Aroma Donat di Balik Klinik Penyembuhan Alternatif",
+      "path": "chatgpt/benda/Donat/Donat-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.566396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-banjir.md",
+      "title": "Donat Karamel dan Misteri Banjir Tanpa Akhir",
+      "path": "chatgpt/benda/Donat/Donat-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.566869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Donat dan Barang Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.567350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-barang-retro.md",
+      "title": "Misteri Donat Vinyl dan Radio AM yang Berbisik",
+      "path": "chatgpt/benda/Donat/Donat-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.567832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-barang-teraneh-yang-dijual-online.md",
+      "title": "Donat yang Mengubah Takdir dan Kursi Pijat Berbentuk Walrus",
+      "path": "chatgpt/benda/Donat/Donat-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.567832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bayangan.md",
+      "title": "Bayangan Donat yang Menghilang",
+      "path": "chatgpt/benda/Donat/Donat-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.568834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bedak-talkum.md",
+      "title": "Konspirasi Donat Bedak Talkum",
+      "path": "chatgpt/benda/Donat/Donat-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.568834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bekal-makanan.md",
+      "title": "Misteri Donat dan Bekal yang Mengubah Sejarah Kantin",
+      "path": "chatgpt/benda/Donat/Donat-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.568834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bekal-piknik.md",
+      "title": "Konspirasi Donat di Tengah Hutan",
+      "path": "chatgpt/benda/Donat/Donat-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.570107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-belalang.md",
+      "title": "Teori Konspirasi Donat dan Belalang",
+      "path": "chatgpt/benda/Donat/Donat-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.570107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-belanja-bulanan.md",
+      "title": "Misteri Donat dan Keranjang Belanja yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Donat/Donat-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.570979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-benda-luar-angkasa-supermassive.md",
+      "title": "Donat Kosmik dan Misteri Gravitasi yang Menggila",
+      "path": "chatgpt/benda/Donat/Donat-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.571478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-berenang.md",
+      "title": "Kompetisi Renang Donat Internasional",
+      "path": "chatgpt/benda/Donat/Donat-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.571478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-berita-dunia.md",
+      "title": "Donat Diplomasi dan Kabar dari Luar Negeri",
+      "path": "chatgpt/benda/Donat/Donat-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.572481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-berjalan-mundur.md",
+      "title": "Donat, Langkah Mundur, dan Misteri Kompetisi Pelik",
+      "path": "chatgpt/benda/Donat/Donat-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.573018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-berkedip.md",
+      "title": "Misteri Donat yang Berkedip",
+      "path": "chatgpt/benda/Donat/Donat-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.573018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-berkemah.md",
+      "title": "Strategi Donat di Tengah Hutan",
+      "path": "chatgpt/benda/Donat/Donat-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.574110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-berkeringat.md",
+      "title": "Misteri Donat Berkeringat di Pojok Kafe",
+      "path": "chatgpt/benda/Donat/Donat-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.574110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-berlari.md",
+      "title": "Lomba Lari Donat Tercepat di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.574110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bernyanyi.md",
+      "title": "Operasi Donat Harmoni",
+      "path": "chatgpt/benda/Donat/Donat-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.575313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-bersih-bersih-mingguan.md",
+      "title": "Proyek Donat dan Revolusi Bersih-Bersih",
+      "path": "chatgpt/benda/Donat/Donat-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.575313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bersin.md",
+      "title": "Misteri Besar di Balik Efek Donat dan Bersin",
+      "path": "chatgpt/benda/Donat/Donat-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.576188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-beruang.md",
+      "title": "Beruang, Donat, dan Kekacauan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Donat/Donat-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.576680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bicara-cepat.md",
+      "title": "Operasi Rahasia Donat Berlubang",
+      "path": "chatgpt/benda/Donat/Donat-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.577146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bintang-jatuh.md",
+      "title": "Donat Kosmik dan Misteri Bintang Jatuh di Tepi Kafe",
+      "path": "chatgpt/benda/Donat/Donat-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.577657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-bintang-laut.md",
+      "title": "Operasi Donat dan Bintang Laut",
+      "path": "chatgpt/benda/Donat/Donat-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.577657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-biografi.md",
+      "title": "Kehidupan Donat dan Jejak Tersembunyi Glazur",
+      "path": "chatgpt/benda/Donat/Donat-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.577657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bioluminescence.md",
+      "title": "Misteri Donat Bercahaya di Malam Hari",
+      "path": "chatgpt/benda/Donat/Donat-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.579116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-biskuit.md",
+      "title": "Konspirasi Donat dan Biskuit di Balik Meja Rapat",
+      "path": "chatgpt/benda/Donat/Donat-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.579465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bisnis-kripto-abal-abal.md",
+      "title": "Donat Blockchain dan Skema Tawa Ponzi",
+      "path": "chatgpt/benda/Donat/Donat-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.579465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-bola-plastik.md",
+      "title": "Kompetisi Donat Plastik Terbesar di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.579465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bonus-pembelian.md",
+      "title": "Bonus Pembelian Donat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Donat/Donat-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.580802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-buah-ara.md",
+      "title": "Konferensi Donat dan Buah Ara: Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.581297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-buah-labu.md",
+      "title": "Donat Labu dan Kejadian Paling Membingungkan di Toko Roti Pak Sugeng",
+      "path": "chatgpt/benda/Donat/Donat-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.581759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-buah-segar.md",
+      "title": "Klub Donat dan Buah Segar: Pertemuan yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.581759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-budaya-amerika-americana.md",
+      "title": "Misteri Donat Raksasa di Route 66",
+      "path": "chatgpt/benda/Donat/Donat-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.582762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-budaya-jepang.md",
+      "title": "Samurai Donat dan Rahasia Lubang",
+      "path": "chatgpt/benda/Donat/Donat-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.582762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-budaya-mesir-kuno.md",
+      "title": "Misteri Firaun dan Donat Berlubang Kesempurnaan",
+      "path": "chatgpt/benda/Donat/Donat-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.582762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Donat Mesopotamia dan Rahasia Tablet Perunggu",
+      "path": "chatgpt/benda/Donat/Donat-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.584180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-budaya-mseopotamia-kuno.md",
+      "title": "Donat Sumeria dan Misteri Resep yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.585467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-budaya-viking.md",
+      "title": "Saga Donat dan Viking di Tanah Salju",
+      "path": "chatgpt/benda/Donat/Donat-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.585830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Donat Terakhir dan Buku Manual yang Membingungkan",
+      "path": "chatgpt/benda/Donat/Donat-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.586465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-bulan-purnama.md",
+      "title": "Misteri Donat Purnama di Kota Sontoloyo",
+      "path": "chatgpt/benda/Donat/Donat-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.586958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-burung-bangau.md",
+      "title": "Misteri Donat yang Hilang di Taman Bangau",
+      "path": "chatgpt/benda/Donat/Donat-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.586958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-burung-merak.md",
+      "title": "Burung Merak dan Kasus Donat yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.587960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-burung-merpati-pos.md",
+      "title": "Donat dan Burung Merpati Pos yang Bekerja Lembur",
+      "path": "chatgpt/benda/Donat/Donat-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.587960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-burung-pemakan-bangkai.md",
+      "title": "Donat dan Burung Pemakan Bangkai di Tengah Kekacauan Pasar Lokal",
+      "path": "chatgpt/benda/Donat/Donat-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.587960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-burung-unta.md",
+      "title": "Burung Unta dan Donat Misterius",
+      "path": "chatgpt/benda/Donat/Donat-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.589400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-cabai.md",
+      "title": "Resep Rahasia Pedas Manis dan Bencana yang Mengikutinya",
+      "path": "chatgpt/benda/Donat/Donat-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.589787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-catatan-kecil.md",
+      "title": "Misteri Donat yang Tak Pernah Hilang",
+      "path": "chatgpt/benda/Donat/Donat-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.590272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-cegukan.md",
+      "title": "Donat dan Cegukan di Tengah Krisis Nasional",
+      "path": "chatgpt/benda/Donat/Donat-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.590741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-cerita-The-Lord-of-the-Rings.md",
+      "title": "Donat Terakhir di Dunia Tengah",
+      "path": "chatgpt/benda/Donat/Donat-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.591226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-cerita-pendek.md",
+      "title": "Donat dan Penyidik yang Tak Lapar",
+      "path": "chatgpt/benda/Donat/Donat-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.591758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-cerobong-asap.md",
+      "title": "Misteri Donat yang Terjebak di Cerobong Asap",
+      "path": "chatgpt/benda/Donat/Donat-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.592298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-daging-sapi-wagyu-termahal.md",
+      "title": "Donat Wagyu dan Revolusi Kuliner Terbesar Sejak Pisau Tajam",
+      "path": "chatgpt/benda/Donat/Donat-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.593404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-danau.md",
+      "title": "Misteri Donat yang Mengapung di Danau",
+      "path": "chatgpt/benda/Donat/Donat-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.593404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-daur-ulang.md",
+      "title": "Misteri Sampah Donat di Kota Kecil",
+      "path": "chatgpt/benda/Donat/Donat-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.593404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-desain-font.md",
+      "title": "Donat Helvetica dan Misteri Huruf Hilang",
+      "path": "chatgpt/benda/Donat/Donat-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.594855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-desain-logo.md",
+      "title": "Donat, Desain Logo, dan Sebuah Konferensi yang Mencurigakan",
+      "path": "chatgpt/benda/Donat/Donat-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.595285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-dinding-tembok.md",
+      "title": "Misteri Donat yang Hilang di Balik Dinding",
+      "path": "chatgpt/benda/Donat/Donat-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.595776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-donasisumbangan.md",
+      "title": "Donat Amal yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.596247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-dosen-filsafat.md",
+      "title": "Donat dan Paradoks Keberlanjutan",
+      "path": "chatgpt/benda/Donat/Donat-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.596780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-drama-berseri.md",
+      "title": "Misteri Donat dan Drama Kehidupan",
+      "path": "chatgpt/benda/Donat/Donat-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.596780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-drama-sekolah.md",
+      "title": "Donat, Drama, dan Rahasia Besar Kompetisi Antar Kelas",
+      "path": "chatgpt/benda/Donat/Donat-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.597667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-drum-alat-musik.md",
+      "title": "Donat dan Drum dalam Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Donat/Donat-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.597667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ekonomi-global.md",
+      "title": "Konspirasi Donat dan Ekonomi Global",
+      "path": "chatgpt/benda/Donat/Donat-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.599408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ensiklopedia.md",
+      "title": "Donat yang Tersesat dalam Ensiklopedia",
+      "path": "chatgpt/benda/Donat/Donat-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.599408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-es-krim.md",
+      "title": "Perdebatan Filosofis di Toko Es Krim dan Donat",
+      "path": "chatgpt/benda/Donat/Donat-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.599408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-es-teh.md",
+      "title": "Konspirasi Donat dan Es Teh di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Donat/Donat-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.600862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-etalase-toko.md",
+      "title": "Donat Misterius di Toko Kecil Pinggir Jalan",
+      "path": "chatgpt/benda/Donat/Donat-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.601411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-fairytaledongeng.md",
+      "title": "Misteri Donat Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.601916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-fans-club.md",
+      "title": "Klub Donat dan Konspirasi Gula Bubuk",
+      "path": "chatgpt/benda/Donat/Donat-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.601916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-fenomena-pasang-surut.md",
+      "title": "Donat Pasang Surut dan Konspirasi Kuliner Pantai",
+      "path": "chatgpt/benda/Donat/Donat-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.601916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-film-berbiaya-murah.md",
+      "title": "Donat Donat Revolusioner dan Sutradara Beranggaran Pas-Pasan",
+      "path": "chatgpt/benda/Donat/Donat-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.603300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-film-kartun.md",
+      "title": "Donat dan Konspirasi Kartun Tengah Malam",
+      "path": "chatgpt/benda/Donat/Donat-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.603807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-firaun-mesir.md",
+      "title": "Misteri Donat di Piramida Agung",
+      "path": "chatgpt/benda/Donat/Donat-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.604287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-fosil.md",
+      "title": "Teori Donat dan Fosil: Revolusi Arkeologi yang Menggoyang Dunia",
+      "path": "chatgpt/benda/Donat/Donat-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.604287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-funitur-jenis-baru.md",
+      "title": "Donat dan Kursi Duduk-Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.605162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-galaksi-bintang.md",
+      "title": "Konspirasi Donat Kosmik di Kafe Astrofisika",
+      "path": "chatgpt/benda/Donat/Donat-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.605644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-game-komputer.md",
+      "title": "Petualangan Epik Donat dan Level Bonus yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.605644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gang-kecil.md",
+      "title": "Donat Misterius di Gang Sempit",
+      "path": "chatgpt/benda/Donat/Donat-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.606646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-garam-himalaya.md",
+      "title": "Konspirasi Donat dan Garam Himalaya di Kafe Pojok Kota",
+      "path": "chatgpt/benda/Donat/Donat-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.606646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gas-mulia.md",
+      "title": "Misteri Donat Helium di Kafe Pinggiran Kota",
+      "path": "chatgpt/benda/Donat/Donat-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.606646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-gaun-malam.md",
+      "title": "Donat dan Gaun Malam di Balik Misteri Gala Amal",
+      "path": "chatgpt/benda/Donat/Donat-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.608022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gaya-hidup-alternatif.md",
+      "title": "Sekte Donat dan Filosofi Lubang Hidup",
+      "path": "chatgpt/benda/Donat/Donat-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.608405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gaya-potongan-rambut.md",
+      "title": "Rahasia Donat Berlubang dan Gaya Rambut Poni Tiga Lapis",
+      "path": "chatgpt/benda/Donat/Donat-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.608898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-gedung-bertingkat.md",
+      "title": "Misteri Donat Raksasa di Gedung Bertingkat",
+      "path": "chatgpt/benda/Donat/Donat-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.609401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-gelembung-sabun.md",
+      "title": "Donat Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.609878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-geografi.md",
+      "title": "Donat dan Misteri Peta Geografi",
+      "path": "chatgpt/benda/Donat/Donat-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.610410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-gerakan-lambat.md",
+      "title": "Kejuaraan Donat Lambat: Sebuah Kisah Lembut dan Lumer",
+      "path": "chatgpt/benda/Donat/Donat-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.610989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gerhana-bulan.md",
+      "title": "Misteri Donat Hilang Saat Gerhana Bulan",
+      "path": "chatgpt/benda/Donat/Donat-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.610989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gerimis.md",
+      "title": "Misteri Donat Basah Basah",
+      "path": "chatgpt/benda/Donat/Donat-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.612348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gitar.md",
+      "title": "Kisah Kafe Donat dan Gitar yang Mengubah Hidup",
+      "path": "chatgpt/benda/Donat/Donat-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.612923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Donat dan Golf Terapi",
+      "path": "chatgpt/benda/Donat/Donat-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.613427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-gosip-selebriti.md",
+      "title": "Klub Donat dan Skandal Hollywood",
+      "path": "chatgpt/benda/Donat/Donat-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.613947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-gunung-berapi.md",
+      "title": "Donat Terakhir di Gunung Berapi",
+      "path": "chatgpt/benda/Donat/Donat-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.614506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-halilintar.md",
+      "title": "Misteri Donat Halilintar",
+      "path": "chatgpt/benda/Donat/Donat-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.615059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-halte-bus.md",
+      "title": "Donat, Halte Bus, dan Misteri Pengangguran Penuh Gula",
+      "path": "chatgpt/benda/Donat/Donat-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.615059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-hantu.md",
+      "title": "Misteri Donat Berlubang di Toko Pak Kurmin",
+      "path": "chatgpt/benda/Donat/Donat-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.616108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-harapan.md",
+      "title": "Donat dan Harapan di Hari Selasa yang Aneh",
+      "path": "chatgpt/benda/Donat/Donat-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.616787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-harmonika.md",
+      "title": "Kompetisi Donat Bernyanyi di Kota Piringan",
+      "path": "chatgpt/benda/Donat/Donat-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.617283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-harta-karun.md",
+      "title": "Misteri Donat dan Harta Karun yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.617826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-helm.md",
+      "title": "Konspirasi Helm Donat di Balik Kompetisi Kuliner Kota",
+      "path": "chatgpt/benda/Donat/Donat-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.618315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-hewan-purba.md",
+      "title": "Misteri Donat dan Ayam Raksasa Purba",
+      "path": "chatgpt/benda/Donat/Donat-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.618840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-hujan-es.md",
+      "title": "Donat Hujan Es dan Misteri Ratusan Payung",
+      "path": "chatgpt/benda/Donat/Donat-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.618840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-hukum-fisika.md",
+      "title": "Teori Donat Gravitasi dan Kafe Misterius",
+      "path": "chatgpt/benda/Donat/Donat-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.618840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf Baru dan Donat yang Tidak Pernah Bulat",
+      "path": "chatgpt/benda/Donat/Donat-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.620111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-hutan-lebat.md",
+      "title": "Misteri Donat di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Donat/Donat-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.620111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-hutan-yang-lebat.md",
+      "title": "Donat dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Donat/Donat-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.621209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-ikan-asin.md",
+      "title": "Misteri Donat Berminyak dan Ikan Asin yang Menyelinap",
+      "path": "chatgpt/benda/Donat/Donat-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.621209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-ikan-hias.md",
+      "title": "Donat dan Akuarium Revolusioner Pak Wisnu",
+      "path": "chatgpt/benda/Donat/Donat-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.622111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ikan-hiu.md",
+      "title": "Rencana Brilian yang Hampir Sukses (Tapi Tidak)",
+      "path": "chatgpt/benda/Donat/Donat-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.622111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ikan-mas.md",
+      "title": "Rahasia Donat dan Ikan Mas di Balik Kolam Taman Kota",
+      "path": "chatgpt/benda/Donat/Donat-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.623014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-isi-dompet.md",
+      "title": "Misteri Donat yang Hilang dan Dompet yang Kehabisan Uang",
+      "path": "chatgpt/benda/Donat/Donat-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.623014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-isi-kulkas.md",
+      "title": "Donat dan Konspirasi Kulkas Kosong",
+      "path": "chatgpt/benda/Donat/Donat-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.623985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-isyarat-tangan.md",
+      "title": "Donat-Diplomasi dan Gerakan Tangan Rahasia",
+      "path": "chatgpt/benda/Donat/Donat-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.623985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-iuran-warga.md",
+      "title": "Donat dan Skema Iuran Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Donat/Donat-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.623985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-jalan-buntu.md",
+      "title": "Misteri Donat di Jalan Buntu",
+      "path": "chatgpt/benda/Donat/Donat-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.625604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-jasa-pencucian.md",
+      "title": "Donat yang Terlalu Bersih untuk Dimakan",
+      "path": "chatgpt/benda/Donat/Donat-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.626093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-jejak-kaki.md",
+      "title": "Donat Detektif dan Jejak Kaki Misterius",
+      "path": "chatgpt/benda/Donat/Donat-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.626593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-joged-dangdut.md",
+      "title": "Donat Dangdut dan Konspirasi di Pasar Malam",
+      "path": "chatgpt/benda/Donat/Donat-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.626593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-junk-food.md",
+      "title": "Donat di Balik Revolusi Junk Food",
+      "path": "chatgpt/benda/Donat/Donat-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.626593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kabut-tebal.md",
+      "title": "Misteri Donat yang Menghilang dalam Kabut",
+      "path": "chatgpt/benda/Donat/Donat-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.627942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kacamata-baca.md",
+      "title": "Konspirasi Donat dan Kacamata Baca",
+      "path": "chatgpt/benda/Donat/Donat-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.627942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kacamata.md",
+      "title": "Donat Detektif dan Kacamata Pemecah Misteri",
+      "path": "chatgpt/benda/Donat/Donat-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.627942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kaligrafi.md",
+      "title": "Seni Donat dan Kaligrafi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.628944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kamus.md",
+      "title": "Donat dan Kamus di Tengah Konspirasi Klub Bahasa",
+      "path": "chatgpt/benda/Donat/Donat-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.628944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kantin-sekolah.md",
+      "title": "Revolusi Donat di Kantin Sekolah",
+      "path": "chatgpt/benda/Donat/Donat-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.630260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kantong-baju.md",
+      "title": "Misteri Donat yang Hilang di Kantong Baju",
+      "path": "chatgpt/benda/Donat/Donat-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.630260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kapal-karam.md",
+      "title": "Kapal Karam dan Donat yang Mengubah Takdir",
+      "path": "chatgpt/benda/Donat/Donat-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.630260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kapal-pesiar.md",
+      "title": "Misteri Donat di Dek Utama",
+      "path": "chatgpt/benda/Donat/Donat-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.631741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kapal-selam.md",
+      "title": "Konspirasi Donat Bawah Laut",
+      "path": "chatgpt/benda/Donat/Donat-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.631741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-karakter-NPC.md",
+      "title": "Donat Hilang dan Misteri NPC di Toko Roti",
+      "path": "chatgpt/benda/Donat/Donat-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.632860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kaset-pita.md",
+      "title": "Donat Filosofis dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Donat/Donat-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.632860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-keadaan-distopia.md",
+      "title": "Donat Keselamatan di Dunia Tanpa Harapan",
+      "path": "chatgpt/benda/Donat/Donat-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.633863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-keadaan-utopia.md",
+      "title": "Kota Tanpa Lubang",
+      "path": "chatgpt/benda/Donat/Donat-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.633863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kebahagiaan.md",
+      "title": "Kebahagiaan Tersembunyi di Lubang Donat",
+      "path": "chatgpt/benda/Donat/Donat-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.633863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kebijakan-pajak-baru.md",
+      "title": "Revolusi Donat dan Pajak yang Membingungkan",
+      "path": "chatgpt/benda/Donat/Donat-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.635298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kebingungan.md",
+      "title": "Misteri Donat yang Tidak Terputus",
+      "path": "chatgpt/benda/Donat/Donat-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.636040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kebosanan.md",
+      "title": "Donat Penyelamat Bosan",
+      "path": "chatgpt/benda/Donat/Donat-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.636040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kebun-sayur.md",
+      "title": "Misteri Donat di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Donat/Donat-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.637042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kecambah.md",
+      "title": "Misteri Donat dan Kecambah di Toko Roti Pak Gundala",
+      "path": "chatgpt/benda/Donat/Donat-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.637848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kedinginan.md",
+      "title": "Donat, Dingin, dan Teori Konspirasi Lapis Gula",
+      "path": "chatgpt/benda/Donat/Donat-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.637848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kegalauan.md",
+      "title": "Donat Donat yang Penuh Kegalauan",
+      "path": "chatgpt/benda/Donat/Donat-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.637848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kegiatan-merambah-pantai.md",
+      "title": "Konspirasi Gula di Pantai Pasir Mawar",
+      "path": "chatgpt/benda/Donat/Donat-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.639513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kehabisan-persediaan.md",
+      "title": "Krisis Donat di Kota Glazurika",
+      "path": "chatgpt/benda/Donat/Donat-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.639513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kehausan.md",
+      "title": "Kehausan dan Konspirasi Donat Tanpa Lubang",
+      "path": "chatgpt/benda/Donat/Donat-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.640504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kehidupan-santai.md",
+      "title": "Misteri Besar: Donat yang Tidak Pernah Bisa Dimakan",
+      "path": "chatgpt/benda/Donat/Donat-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.640989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kekenyangan.md",
+      "title": "Donat Kritis dan Strategi Penuh Lemak",
+      "path": "chatgpt/benda/Donat/Donat-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.641486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kelaparan.md",
+      "title": "Perdebatan Filosofis di Luar Toko Donat",
+      "path": "chatgpt/benda/Donat/Donat-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.641974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kelelawar.md",
+      "title": "Misteri Donat yang Hilang dan Kelelawar yang Malas",
+      "path": "chatgpt/benda/Donat/Donat-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.641974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kelomanghermit-crab.md",
+      "title": "Revolusi Donat di Pantai Kecil",
+      "path": "chatgpt/benda/Donat/Donat-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.642976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kendang-alat-musik.md",
+      "title": "Kompetisi Donat dan Kendang di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Donat/Donat-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.642976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kepanasan.md",
+      "title": "Donat Pemanas dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.643995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kepiting.md",
+      "title": "Siapa yang Memesan Donat Kepiting Ini",
+      "path": "chatgpt/benda/Donat/Donat-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.643995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Gourmet dengan Menu Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.644948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-keripik.md",
+      "title": "Donat dan Keripik Sebagai Simbol Kekuasaan di Balik Layar Kantin Kantor",
+      "path": "chatgpt/benda/Donat/Donat-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.645450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kerupuk.md",
+      "title": "Revolusi Donat dan Kerupuk",
+      "path": "chatgpt/benda/Donat/Donat-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.645925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kesepian.md",
+      "title": "Donat Kesepian Dan Konspirasi Terselubung",
+      "path": "chatgpt/benda/Donat/Donat-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.646927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kisah-petualangan.md",
+      "title": "Donat yang Mengubah Takdir Dunia (dan Meja Bundar yang Terlalu Sempit)",
+      "path": "chatgpt/benda/Donat/Donat-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.646927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kliping-berita.md",
+      "title": "Donat Konspirasi dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Donat/Donat-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.647967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-koboi.md",
+      "title": "Duel Donat di Padang Pasir",
+      "path": "chatgpt/benda/Donat/Donat-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.647967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-koleksi-perangko.md",
+      "title": "Misteri Donat Lubang Kosong dan Perangko Beraroma Mint",
+      "path": "chatgpt/benda/Donat/Donat-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.647967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kombinasi-warna.md",
+      "title": "Donat Berwarna Gelap dalam Dunia yang Terlalu Terang",
+      "path": "chatgpt/benda/Donat/Donat-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.649349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-komputer-kuantum.md",
+      "title": "Operasi Donat Kuantum",
+      "path": "chatgpt/benda/Donat/Donat-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.649852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kopi-instan.md",
+      "title": "Donat Kopi dan Konspirasi Kantin",
+      "path": "chatgpt/benda/Donat/Donat-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.650325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kosmetik.md",
+      "title": "Revolusi Donat Berkilau",
+      "path": "chatgpt/benda/Donat/Donat-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.650798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kota-bawah-tanah.md",
+      "title": "Misteri Donat dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Donat/Donat-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.650798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kriteria-barang-mewah.md",
+      "title": "Donat Sultan dan Standar Kemewahan yang Membingungkan",
+      "path": "chatgpt/benda/Donat/Donat-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.650798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kuda-terbang.md",
+      "title": "Kuda Terbang dan Misteri Donat Kosong Tengahnya",
+      "path": "chatgpt/benda/Donat/Donat-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.652070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kuliner-ekstrim.md",
+      "title": "Fenomena Donat Vulkanik dan Kompetisi Kuliner Ekstrim",
+      "path": "chatgpt/benda/Donat/Donat-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.652070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kunang-kunang.md",
+      "title": "Donat dalam Konspirasi Cahaya Malam",
+      "path": "chatgpt/benda/Donat/Donat-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.653071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-kura-kura.md",
+      "title": "Kura-Kura Donat dan Konspirasi Krim Vanila",
+      "path": "chatgpt/benda/Donat/Donat-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.653071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Donat yang Terlalu Strategis",
+      "path": "chatgpt/benda/Donat/Donat-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.653071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lagu-pengantar-tidur.md",
+      "title": "Donat, Lagu Pengantar Tidur, dan Misteri di Kota Kecil",
+      "path": "chatgpt/benda/Donat/Donat-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.654471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lampu-hemat-energi.md",
+      "title": "Misteri Donat dan Lampu Hemat Energi di Kantor Pemerintah",
+      "path": "chatgpt/benda/Donat/Donat-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.654869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-lapangan-kosong.md",
+      "title": "Misteri Donat dan Lapangan Kosong",
+      "path": "chatgpt/benda/Donat/Donat-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.655365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lauk-pauk.md",
+      "title": "Donat Ayam Geprek dan Konspirasi Kuliner",
+      "path": "chatgpt/benda/Donat/Donat-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.655910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-laut-dalam.md",
+      "title": "Misteri Donat dan Ekspedisi Laut Dalam",
+      "path": "chatgpt/benda/Donat/Donat-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.656396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lelucon.md",
+      "title": "Konspirasi Donat dan Klub Tertawa Rahasia",
+      "path": "chatgpt/benda/Donat/Donat-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.656882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lemari-besi.md",
+      "title": "Misteri Donat di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Donat/Donat-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.657387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Donat yang Tidak Pernah Dihabiskan",
+      "path": "chatgpt/benda/Donat/Donat-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.657387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lorong-bawah-tanah.md",
+      "title": "Misteri Donat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Donat/Donat-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.658475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lukisan-abstrak.md",
+      "title": "Seni Donat dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.658475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lukisan-gua.md",
+      "title": "Misteri Donat di Gua Kuno",
+      "path": "chatgpt/benda/Donat/Donat-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.658475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-lumba-lumba.md",
+      "title": "Donat, Lumba-Lumba, dan Konspirasi Sirip Gula",
+      "path": "chatgpt/benda/Donat/Donat-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.660076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-lupa.md",
+      "title": "Misteri Donat yang Lupa Diri",
+      "path": "chatgpt/benda/Donat/Donat-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.660580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-makan.md",
+      "title": "Donat dan Seni Makan yang Memecahkan Logika",
+      "path": "chatgpt/benda/Donat/Donat-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.661084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-makanan-fermentasi.md",
+      "title": "Klub Donat Fermentasi dan Misteri Aroma Asam",
+      "path": "chatgpt/benda/Donat/Donat-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.661084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-mandi.md",
+      "title": "Konspirasi di Bak Mandi Donat",
+      "path": "chatgpt/benda/Donat/Donat-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.662087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-manusia-masa-depan.md",
+      "title": "Revolusi Donat di Era Pasca-Manusia",
+      "path": "chatgpt/benda/Donat/Donat-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.662087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-manusia-purba.md",
+      "title": "Misteri Donat dan Manusia Purba yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Donat/Donat-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.663295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-marketing.md",
+      "title": "Strategi Pemasaran Donat yang Dipimpin oleh Kejeniusan Nyeleneh",
+      "path": "chatgpt/benda/Donat/Donat-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.663295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-martabak.md",
+      "title": "Persaingan Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.664407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-mata-uang-kuno.md",
+      "title": "Skandal Donat Berlubang dan Koin Perak yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.664407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-matahari-terbenam.md",
+      "title": "Sekotak Donat di Tepi Matahari Terbenam",
+      "path": "chatgpt/benda/Donat/Donat-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.664407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-matahari-terbit.md",
+      "title": "Misteri Donat dan Matahari di Horizon",
+      "path": "chatgpt/benda/Donat/Donat-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.665499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-matematika.md",
+      "title": "Misteri Donat Mengerikan dan Matematika yang Menggila",
+      "path": "chatgpt/benda/Donat/Donat-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.665499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-memasak.md",
+      "title": "Donat yang Mengubah Definisi Memasak",
+      "path": "chatgpt/benda/Donat/Donat-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.666815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-membaca-terbalik.md",
+      "title": "Misteri Donat Terbalik di Perpustakaan Kota",
+      "path": "chatgpt/benda/Donat/Donat-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.666815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-membaca.md",
+      "title": "Donat dan Misteri Bacaan yang Tak Pernah Tamat",
+      "path": "chatgpt/benda/Donat/Donat-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.667819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-mengantuk.md",
+      "title": "Donat dan Rasa Mengantuk di Tengah Malam yang Malas",
+      "path": "chatgpt/benda/Donat/Donat-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.667819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-mengetik.md",
+      "title": "Donat dan Keyboard yang Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.668823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-menguap-ngantuk.md",
+      "title": "Donat yang Membuat Orang Ngantuk: Kasus Misterius Toko Roti Samping Jalan",
+      "path": "chatgpt/benda/Donat/Donat-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.668823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-mental-baja.md",
+      "title": "Operasi Donat Baja",
+      "path": "chatgpt/benda/Donat/Donat-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.669916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-mikroskop.md",
+      "title": "Konspirasi Donat dan Mikroskop yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/benda/Donat/Donat-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.669916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-mimpi-buruk.md",
+      "title": "Ketika Donat Menjadi Teror Malam Hari",
+      "path": "chatgpt/benda/Donat/Donat-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.670922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-mimpi.md",
+      "title": "Ketika Donat Menyebabkan Revolusi Tidur",
+      "path": "chatgpt/benda/Donat/Donat-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.670922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-miniatur-hewan-plastik.md",
+      "title": "Komplotan Donat dan Rahasia Miniatur Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Donat/Donat-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.671997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-minuman-non-alkohol.md",
+      "title": "Kisah Pencarian Donat Terbaik dan Minuman yang Tidak Pernah Dipesan",
+      "path": "chatgpt/benda/Donat/Donat-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.671997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-minuman-soda.md",
+      "title": "Konspirasi Donat dan Soda di Balik Pintu Kafe Sempit",
+      "path": "chatgpt/benda/Donat/Donat-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.671997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-minyak-angin.md",
+      "title": "Rahasia Donat dan Minyak Angin di Toko Roti Pinggir Jalan",
+      "path": "chatgpt/benda/Donat/Donat-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.673481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-monitor-CRT-hitam-putih.md",
+      "title": "Donat Yang Tersangka dan Monitor CRT Hitam Putih Yang Terlalu Jujur",
+      "path": "chatgpt/benda/Donat/Donat-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.673481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-msg-monosodium-glutamat.md",
+      "title": "Donat Rahasia Monosodium Glutamat dan Revolusi Rasa",
+      "path": "chatgpt/benda/Donat/Donat-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.674587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-mumi-mesir.md",
+      "title": "Donat Rahasia Faraon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Donat/Donat-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.674587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-musik-instrumental.md",
+      "title": "Konser Donat dan Sonata Glazur",
+      "path": "chatgpt/benda/Donat/Donat-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.674587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-musim-gugur.md",
+      "title": "Donat Musim Gugur dan Misteri Daun Maple",
+      "path": "chatgpt/benda/Donat/Donat-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.676042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-nada-musik.md",
+      "title": "Simfoni Donat yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.676042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-nafsu-makan.md",
+      "title": "Misteri Donat yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Donat/Donat-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.677122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-nasi.md",
+      "title": "Donat dan Nasi dalam Konspirasi Kuliner",
+      "path": "chatgpt/benda/Donat/Donat-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.677122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-naskah-kuno.md",
+      "title": "Rahasia Donat dan Gulungan Kuno yang Tidak Sengaja Terungkap",
+      "path": "chatgpt/benda/Donat/Donat-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.678126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-nelayan.md",
+      "title": "Donat Donat Penuh Misteri di Pelabuhan Sunyi",
+      "path": "chatgpt/benda/Donat/Donat-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.678126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-nostalgia.md",
+      "title": "Aroma Masa Lalu dan Donat yang Membawa Bencana",
+      "path": "chatgpt/benda/Donat/Donat-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.679185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-novel-klasik.md",
+      "title": "Misteri Donat yang Hilang di Klub Novel Klasik",
+      "path": "chatgpt/benda/Donat/Donat-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.679185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-obat-batuk-sirup.md",
+      "title": "Donat Sirup Batuk dan Konspirasi Kesehatan Nasional",
+      "path": "chatgpt/benda/Donat/Donat-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.680238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-obat-nyamuk.md",
+      "title": "Donat dan Obat Nyamuk di Tengah Konspirasi Aroma",
+      "path": "chatgpt/benda/Donat/Donat-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.680238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-olahraga-tinju.md",
+      "title": "Tinju Donat dan Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Donat/Donat-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.680238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-otak-yang-cerdas.md",
+      "title": "Misteri Donat dan Otak Jenius di Tepi Kota",
+      "path": "chatgpt/benda/Donat/Donat-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.681640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Trenggiling dan Donat Misterius",
+      "path": "chatgpt/benda/Donat/Donat-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.681640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-papan-reklame.md",
+      "title": "Misteri Donat Hilang di Depan Papan Reklame",
+      "path": "chatgpt/benda/Donat/Donat-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.682671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-paracetamol.md",
+      "title": "Perang Donat di Apotek Tepi Kota",
+      "path": "chatgpt/benda/Donat/Donat-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.682671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pasar-tradisional.md",
+      "title": "Donat Termahal di Pasar Tradisional",
+      "path": "chatgpt/benda/Donat/Donat-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.683735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pedang-plastik.md",
+      "title": "Persekutuan Donat dan Pedang Plastik",
+      "path": "chatgpt/benda/Donat/Donat-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.683735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-pejalan-kaki.md",
+      "title": "Donat Gigih dan Pejalan Kaki yang Bingung",
+      "path": "chatgpt/benda/Donat/Donat-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.683735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pelangi-sore.md",
+      "title": "Donat Misterius dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Donat/Donat-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.685176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-pembaca-berita.md",
+      "title": "Donat Berlubang dan Berita yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Donat/Donat-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.685176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penemuan-bersejarah.md",
+      "title": "Misteri Donat dan Rahasia Kota Tua",
+      "path": "chatgpt/benda/Donat/Donat-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.686306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pengetahuan-trivia.md",
+      "title": "Rahasia Donat dan Klub Trivia Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.686306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-penggemukan-ternak.md",
+      "title": "Donat Rahasia dan Misteri Sapi Super Gendut",
+      "path": "chatgpt/benda/Donat/Donat-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.686306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penghuni-apartemen.md",
+      "title": "Misteri Donat dan Tetangga yang Terlalu Peduli",
+      "path": "chatgpt/benda/Donat/Donat-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.687806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penghuni-gua.md",
+      "title": "Misteri Donat di Gua Gurita",
+      "path": "chatgpt/benda/Donat/Donat-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.687806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penjual-kaki-lima.md",
+      "title": "Donat Filosofis dan Penjual yang Hampir Menguasai Dunia",
+      "path": "chatgpt/benda/Donat/Donat-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.688885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penyakit-karangan.md",
+      "title": "Krisis Krispy di Klinik Kesehatan",
+      "path": "chatgpt/benda/Donat/Donat-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.688885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-penyu.md",
+      "title": "Penyu, Donat, dan Teori Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.689960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-perang-makanan.md",
+      "title": "Donat di Medan Perang Kantin",
+      "path": "chatgpt/benda/Donat/Donat-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.689960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Donat yang Hilang Secara Sistematis",
+      "path": "chatgpt/benda/Donat/Donat-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.691154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-perbaikan-jalan.md",
+      "title": "Operasi Lubang Donat",
+      "path": "chatgpt/benda/Donat/Donat-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.691154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-perbaikan-rumah.md",
+      "title": "Renovasi dan Donat: Sebuah Kekacauan yang Menggugah Selera",
+      "path": "chatgpt/benda/Donat/Donat-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.692214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Donat di Persimpangan Jalan",
+      "path": "chatgpt/benda/Donat/Donat-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.692214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-perikanan.md",
+      "title": "Misteri Donat dan Perikanan di Desa Kecil",
+      "path": "chatgpt/benda/Donat/Donat-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.693281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-perisa-makanan-buatan.md",
+      "title": "Donat Rasa Keputusan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Donat/Donat-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.693281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-perjalaman-antariksa.md",
+      "title": "Donat Kosmik dan Misi Rahasia di Orbit Mars",
+      "path": "chatgpt/benda/Donat/Donat-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.694342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-perjalanan-darat.md",
+      "title": "Donat, Jalan Raya, dan Misteri Rombongan Pelari Pagi",
+      "path": "chatgpt/benda/Donat/Donat-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.694342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-perjalanan-laut.md",
+      "title": "Ekspedisi Donat dan Misteri Lautan",
+      "path": "chatgpt/benda/Donat/Donat-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.695489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-perjalanan-udara.md",
+      "title": "Pilot Donat dan Misteri Penerbangan Cokelat",
+      "path": "chatgpt/benda/Donat/Donat-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.695489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-permainan-kartu.md",
+      "title": "Donat Strategis dan Misteri Permainan Kartu",
+      "path": "chatgpt/benda/Donat/Donat-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.696564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-permainan-sulap.md",
+      "title": "Donat yang Menghilang di Tangan Pesulap",
+      "path": "chatgpt/benda/Donat/Donat-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.696564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-permainan-ular-tangga.md",
+      "title": "Donat Terakhir dan Pertaruhan Ular Tangga",
+      "path": "chatgpt/benda/Donat/Donat-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.697596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-permen-coklat.md",
+      "title": "Donat dan Permen Coklat yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Donat/Donat-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.697596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-permen-rasa-baru.md",
+      "title": "Inovasi Donat yang Menyulut Perang Rasa",
+      "path": "chatgpt/benda/Donat/Donat-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.698691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-persaingan-antar-kementrian.md",
+      "title": "Perang Donat dan Kebijakan Glazur Nasional",
+      "path": "chatgpt/benda/Donat/Donat-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.698691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Donat dalam Dunia Persilangan Spesies",
+      "path": "chatgpt/benda/Donat/Donat-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.698691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Donat Teratai dan Pohon Pisang yang Menuntut Hak Cipta",
+      "path": "chatgpt/benda/Donat/Donat-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.700101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-pesawat-antik.md",
+      "title": "Operasi Rahasia Donat Zeppelin",
+      "path": "chatgpt/benda/Donat/Donat-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.700101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pesta-tidak-jelas.md",
+      "title": "Pesta Donat dan Misteri Tamu yang Tak Diundang",
+      "path": "chatgpt/benda/Donat/Donat-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.700101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-peta-dunia.md",
+      "title": "Misteri Donat Dunia",
+      "path": "chatgpt/benda/Donat/Donat-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.701564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-petir-menyambar.md",
+      "title": "Petir Donat dan Revolusi Kue Goreng",
+      "path": "chatgpt/benda/Donat/Donat-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.701564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-piano.md",
+      "title": "Donat Sonata di Balik Panggung",
+      "path": "chatgpt/benda/Donat/Donat-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.701564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pikiran.md",
+      "title": "Donat dan Pikiran: Revolusi Makanan di Kedai Filosofi",
+      "path": "chatgpt/benda/Donat/Donat-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.702898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pintu-gerbang.md",
+      "title": "Donat dan Pintu Gerbang Sempit Menuju Kekacauan",
+      "path": "chatgpt/benda/Donat/Donat-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.702898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-piring-terbang.md",
+      "title": "Donat yang Mengubah Peradaban dan Piring Terbang yang Salah Parkir",
+      "path": "chatgpt/benda/Donat/Donat-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.703908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pisau.md",
+      "title": "Misteri Donat dan Pisau di Toko Roti Pak Guntur",
+      "path": "chatgpt/benda/Donat/Donat-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.703908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pistol-air.md",
+      "title": "Operasi Donat dan Pistol Air di Tengah Kehebohan Kantor",
+      "path": "chatgpt/benda/Donat/Donat-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.704911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pizza.md",
+      "title": "Perundingan Donat dan Pizza yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Donat/Donat-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.704911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-plester-luka.md",
+      "title": "Donat Terakhir dan Plester Luka di Balik Konspirasi Kesehatan",
+      "path": "chatgpt/benda/Donat/Donat-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.704911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-pohon-tertinggi.md",
+      "title": "Kompetisi Donat di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Donat/Donat-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.706320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-politik-nasional.md",
+      "title": "Revolusi Donat di Tengah Politik Nasional",
+      "path": "chatgpt/benda/Donat/Donat-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.706320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pomade.md",
+      "title": "Donat, Pomade, dan Rahasia Kafe Tersembunyi",
+      "path": "chatgpt/benda/Donat/Donat-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.707328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-poster-pengumuman.md",
+      "title": "Poster Donat dan Misteri Lapis Gula",
+      "path": "chatgpt/benda/Donat/Donat-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.707328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-printer-makanan-3D.md",
+      "title": "Petualangan Donat 3D dan Tekanan Sosial di Kantor",
+      "path": "chatgpt/benda/Donat/Donat-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.707328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-procrastination.md",
+      "title": "Strategi Donat dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Donat/Donat-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.708748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-protein-shake.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.708748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-pupuk-kandang.md",
+      "title": "Donat Pupuk Kandang: Revolusi Kuliner yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Donat/Donat-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.709748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-putri-duyung.md",
+      "title": "Donat dan Putri Duyung di Tengah Konspirasi Pasir Pantai",
+      "path": "chatgpt/benda/Donat/Donat-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.709748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-rakit.md",
+      "title": "Rakit Donat dan Konspirasi Sarapan",
+      "path": "chatgpt/benda/Donat/Donat-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.710819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Donat yang Membingungkan",
+      "path": "chatgpt/benda/Donat/Donat-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.710819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rambut-palsu.md",
+      "title": "Misteri Donat Berlubang Ganda dan Rambut Palsu Yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.711894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ramuan-minuman.md",
+      "title": "Misteri Donat dan Elixir Keberanian",
+      "path": "chatgpt/benda/Donat/Donat-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.711894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-ransum-makanan.md",
+      "title": "Dilema Donat dan Ransum di Tengah Hutan Belantara",
+      "path": "chatgpt/benda/Donat/Donat-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.712972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rasa-malas.md",
+      "title": "Donat dan Dilema Seorang Karyawan Malas",
+      "path": "chatgpt/benda/Donat/Donat-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.712972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-rasa-penasaran.md",
+      "title": "Misteri Donat yang Tak Pernah Bisa Dimakan",
+      "path": "chatgpt/benda/Donat/Donat-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.712972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rasi-bintang.md",
+      "title": "Konspirasi Donat dan Ramalan Bintang",
+      "path": "chatgpt/benda/Donat/Donat-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.714435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rawa-yang-seram.md",
+      "title": "Misteri Donat dan Rawa Bernyanyi",
+      "path": "chatgpt/benda/Donat/Donat-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.714435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Donat Misterius di Toko Sebelah",
+      "path": "chatgpt/benda/Donat/Donat-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.714435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-reklamasi-pantai.md",
+      "title": "Konspirasi Donat di Balik Reklamasi Pantai",
+      "path": "chatgpt/benda/Donat/Donat-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.715904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rempah-rempah.md",
+      "title": "Donat Rempah-Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.715904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-rental-kendaraan-aneh.md",
+      "title": "Donat dan Kendaraan yang Terlalu Aneh untuk Disebut Mobil",
+      "path": "chatgpt/benda/Donat/Donat-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.715904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-resep-nenek.md",
+      "title": "Operasi Donat Rahasia Nenek Gendis",
+      "path": "chatgpt/benda/Donat/Donat-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.717335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-restoran.md",
+      "title": "Restoran Donat dan Misteri Rasa yang Menghilang",
+      "path": "chatgpt/benda/Donat/Donat-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.717335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-ribuan-akun-gmail.md",
+      "title": "Operasi Donat dan Ribuan Gmail",
+      "path": "chatgpt/benda/Donat/Donat-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.717335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-robot.md",
+      "title": "Operasi Rahasia Donat Bot",
+      "path": "chatgpt/benda/Donat/Donat-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.718805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-rumah-kosong.md",
+      "title": "Misteri Donat dan Rumah Kosong yang Terlalu Bersih",
+      "path": "chatgpt/benda/Donat/Donat-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.719940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-rusa.md",
+      "title": "Kompetisi Donat dan Rusa yang Salah Arah",
+      "path": "chatgpt/benda/Donat/Donat-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.719940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sambal-pedas.md",
+      "title": "Donat Sambal Terpedas di Dunia",
+      "path": "chatgpt/benda/Donat/Donat-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.721008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Donat dan Keajaiban Lubang Tengah",
+      "path": "chatgpt/benda/Donat/Donat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.721008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sarung-tangan.md",
+      "title": "Konspirasi Donat Sarung Tangan",
+      "path": "chatgpt/benda/Donat/Donat-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.721008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-science-fiction.md",
+      "title": "Donat Penyelamat Misi Antarplanet",
+      "path": "chatgpt/benda/Donat/Donat-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.722395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sejarah.md",
+      "title": "Misteri Donat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Donat/Donat-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.722395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sekolah-bagi-calon-supervillain.md",
+      "title": "Donat Dan Rencana Jahat di Akademi Villainy",
+      "path": "chatgpt/benda/Donat/Donat-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.723410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-selfie.md",
+      "title": "Donat, Selfie, dan Misteri Lapar Kolektif",
+      "path": "chatgpt/benda/Donat/Donat-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.723410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-semak-belukar.md",
+      "title": "Misi Donat di Tengah Semak Misterius",
+      "path": "chatgpt/benda/Donat/Donat-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.723410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-semboyan-perusahaan.md",
+      "title": "Donat, Semboyan, dan Rencana Bisnis yang Nyaris Jenius",
+      "path": "chatgpt/benda/Donat/Donat-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.724411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-senapan-mainan.md",
+      "title": "Donat Revolusi dan Konspirasi Senapan Air",
+      "path": "chatgpt/benda/Donat/Donat-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.724411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-seniman-jalanan.md",
+      "title": "Donat Terakhir di Trotoar Penuh Konspirasi",
+      "path": "chatgpt/benda/Donat/Donat-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.725744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sepatu-berhak-tinggi.md",
+      "title": "Donat, Sepatu Berhak Tinggi, dan Konspirasi Café Tersembunyi",
+      "path": "chatgpt/benda/Donat/Donat-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.725744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sepatu-roda.md",
+      "title": "Kompetisi Paling Menggelinding di Kota Kecil",
+      "path": "chatgpt/benda/Donat/Donat-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.726784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Donat yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.726784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-serangan-hama.md",
+      "title": "Donat Donat di Tengah Malapetaka Kumbang",
+      "path": "chatgpt/benda/Donat/Donat-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.726784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-serangga.md",
+      "title": "Misteri Krisis Donat dan Serangga di Toko Gula Erni",
+      "path": "chatgpt/benda/Donat/Donat-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.726784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-siaran-radio.md",
+      "title": "Revolusi Donat di Frekuensi FM",
+      "path": "chatgpt/benda/Donat/Donat-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.728266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sinar-laser.md",
+      "title": "Strategi Donat dan Sinar Laser dalam Perang Dingin Pasar Kue",
+      "path": "chatgpt/benda/Donat/Donat-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.728266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-singkongubi.md",
+      "title": "Ketika Donat Bertemu Singkong di Pasar Tradisional",
+      "path": "chatgpt/benda/Donat/Donat-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.729561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sinyal-asap.md",
+      "title": "Konspirasi Donat dan Asap di Bukit Serabi",
+      "path": "chatgpt/benda/Donat/Donat-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.729561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sirkus.md",
+      "title": "Sirkus Donat dan Misteri Lingkaran Gula",
+      "path": "chatgpt/benda/Donat/Donat-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.729561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sistem-operasi-DOS.md",
+      "title": "Donat yang Memformat Disk",
+      "path": "chatgpt/benda/Donat/Donat-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.730974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sketsa-wajah.md",
+      "title": "Detektif Donat dan Rahasia Sketsa Wajah",
+      "path": "chatgpt/benda/Donat/Donat-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.730974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-skripsi-mahasiswa.md",
+      "title": "Donat dan Skripsi yang Nyaris Menghancurkan Universitas",
+      "path": "chatgpt/benda/Donat/Donat-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.732042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-soto-jenis-baru.md",
+      "title": "Revolusi Kuliner Donat Soto yang Tak Terduga",
+      "path": "chatgpt/benda/Donat/Donat-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.732042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sound-effects.md",
+      "title": "Operasi Donat yang Berbunyi",
+      "path": "chatgpt/benda/Donat/Donat-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.733177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-spidol-warna.md",
+      "title": "Donat Pink dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Donat/Donat-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.733177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-studi-tur-murid-murid-SD.md",
+      "title": "Donat, Anak SD, dan Misteri Lubang yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.734227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-suara-atau-jejak-hewan.md",
+      "title": "Konspirasi Donat dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Donat/Donat-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.734227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-suara-bising.md",
+      "title": "Donat dan Suara Bising Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Donat/Donat-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.735295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-suara-jangkrik.md",
+      "title": "Seminar Donat dan Keheningan Malam",
+      "path": "chatgpt/benda/Donat/Donat-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.736656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sumber-energi.md",
+      "title": "Donat Sebagai Bahan Bakar Revolusioner",
+      "path": "chatgpt/benda/Donat/Donat-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.737952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sumpit.md",
+      "title": "Kompetisi Donat Sumpit Internasional",
+      "path": "chatgpt/benda/Donat/Donat-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.737952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-sungai.md",
+      "title": "Sungai Donat: Sebuah Misteri yang Terselip di Lubang Tengah",
+      "path": "chatgpt/benda/Donat/Donat-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.737952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-sunyi-senyap.md",
+      "title": "Misteri Toko Donat yang Tidak Pernah Berisik",
+      "path": "chatgpt/benda/Donat/Donat-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.739384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-supermarket.md",
+      "title": "Misteri Donat Kosong dan Supermarket Tak Berujung",
+      "path": "chatgpt/benda/Donat/Donat-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.740664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-supernova-bintang.md",
+      "title": "Donat Kosmik dan Dilema Astrofisika",
+      "path": "chatgpt/benda/Donat/Donat-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.741701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-surat-dalam-botol.md",
+      "title": "Donat Misterius dan Botol yang Tak Sengaja Tersangkut di Lautan",
+      "path": "chatgpt/benda/Donat/Donat-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.742719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-surplus-panen.md",
+      "title": "Krisis Donat dan Panen Berlebih di Desa Gula Pasir",
+      "path": "chatgpt/benda/Donat/Donat-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.742719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-suvenir-wisata.md",
+      "title": "Donat Suvenir dan Misteri Turis yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.744033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-taman-bunga-liar.md",
+      "title": "Misteri Donat Hilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Donat/Donat-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.744033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tambak-ikan.md",
+      "title": "Rahasia Donat di Tambak Ikan",
+      "path": "chatgpt/benda/Donat/Donat-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.745100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tanaman-karnivora.md",
+      "title": "Misteri Donat dan Rencana Tanaman Pemangsa",
+      "path": "chatgpt/benda/Donat/Donat-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.745100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tanaman-langka.md",
+      "title": "Misteri Donat dan Anggrek Sialang",
+      "path": "chatgpt/benda/Donat/Donat-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.746708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Penemuan Epik Donat GMO yang Mengubah Dunia",
+      "path": "chatgpt/benda/Donat/Donat-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.746708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Toko Donat",
+      "path": "chatgpt/benda/Donat/Donat-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.747710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-tanda-tangan.md",
+      "title": "Donat Kesepakatan dan Misteri Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Donat/Donat-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.748871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tarian-hujan.md",
+      "title": "Misteri Donat dan Ritual Tarian Hujan",
+      "path": "chatgpt/benda/Donat/Donat-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.749923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-tas-belanja.md",
+      "title": "Misteri Donat dan Tas Belanja yang Mengguncang Supermarket",
+      "path": "chatgpt/benda/Donat/Donat-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.749923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tata-bahasa.md",
+      "title": "Donat dan Tata Bahasa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Donat/Donat-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.751173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-teka-teki.md",
+      "title": "Misteri Donat Hilang di Kantor Kecil",
+      "path": "chatgpt/benda/Donat/Donat-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.751893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-telegram.md",
+      "title": "Operasi Rahasia Donat Telegram",
+      "path": "chatgpt/benda/Donat/Donat-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.751893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-telepati.md",
+      "title": "Donat Telepati dan Keajaiban di Kantor Kecil",
+      "path": "chatgpt/benda/Donat/Donat-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.752875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-telur-mata-sapi.md",
+      "title": "Restoran Dengan Menu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Donat/Donat-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.752875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-tenaga-nuklir.md",
+      "title": "Donat Atomik dan Krisis Energi Kota Kecil",
+      "path": "chatgpt/benda/Donat/Donat-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.753882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-teropong.md",
+      "title": "Misteri Donat yang Terlupakan",
+      "path": "chatgpt/benda/Donat/Donat-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.753882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tersandung.md",
+      "title": "Donat, Tersandung, dan Sebuah Konspirasi Gula",
+      "path": "chatgpt/benda/Donat/Donat-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.754887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tidur.md",
+      "title": "Misteri Donat Kosong di Tengah Malam",
+      "path": "chatgpt/benda/Donat/Donat-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.754887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-toko-buku-loak.md",
+      "title": "Misteri Donat di Antara Rak-Rak Usang",
+      "path": "chatgpt/benda/Donat/Donat-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.755946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-tokoh-figuran.md",
+      "title": "Sosok Misterius di Balik Lubang Donat",
+      "path": "chatgpt/benda/Donat/Donat-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.755946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Donat Persetujuan dan Revolusi Digital yang Manis",
+      "path": "chatgpt/benda/Donat/Donat-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.756949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-traktiran.md",
+      "title": "Traktiran Donat dan Misteri Filosofis di Ruang Rapat",
+      "path": "chatgpt/benda/Donat/Donat-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.756949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-traktor.md",
+      "title": "Traktor Donat dan Konspirasi Gula Misterius",
+      "path": "chatgpt/benda/Donat/Donat-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.757953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-trenggiling.md",
+      "title": "Operasi Trenggiling dan Donat Revolusioner",
+      "path": "chatgpt/benda/Donat/Donat-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.757953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-tulisan-sandi.md",
+      "title": "Misteri Donat Berkode di Balik Etalase",
+      "path": "chatgpt/benda/Donat/Donat-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.758958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-turis-dari-planet-lain.md",
+      "title": "Misteri Donat dan Turis Antarplanet",
+      "path": "chatgpt/benda/Donat/Donat-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.758958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-udara-pegunungan.md",
+      "title": "Kabar Aneh dari Lembah Donat",
+      "path": "chatgpt/benda/Donat/Donat-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.759961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-ukiran-tangan.md",
+      "title": "Kasus Donat dan Ukiran Tangan yang Menyebabkan Revolusi Kecil di Toko Roti",
+      "path": "chatgpt/benda/Donat/Donat-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.759961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-vampir.md",
+      "title": "Vampir yang Terjebak di Kedai Donat",
+      "path": "chatgpt/benda/Donat/Donat-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.760964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-vitamin-C.md",
+      "title": "Keajaiban Donat dan Vitamin C di Tengah Kota",
+      "path": "chatgpt/benda/Donat/Donat-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.760964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-waktu.md",
+      "title": "Konspirasi Donat Jamur Waktu",
+      "path": "chatgpt/benda/Donat/Donat-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.761984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-warung-pojok.md",
+      "title": "Misteri Donat Hilang di Warung Pojok",
+      "path": "chatgpt/benda/Donat/Donat-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.761984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Donat dan Werewolf yang Terluka Hatinya",
+      "path": "chatgpt/benda/Donat/Donat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.762934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-wisata-alam.md",
+      "title": "Klub Donat Menaklukkan Alam",
+      "path": "chatgpt/benda/Donat/Donat-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.763465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Donat-wisata-kota.md",
+      "title": "Tur Donat Penuh Misteri di Kota Paling Membingungkan",
+      "path": "chatgpt/benda/Donat/Donat-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-zebra.md",
+      "title": "Donat, Zebra, dan Misteri di Taman Kota",
+      "path": "chatgpt/benda/Donat/Donat-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-zombie.md",
+      "title": "Misteri Donat di Hari Kiamat",
+      "path": "chatgpt/benda/Donat/Donat-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:26.764846+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1726,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1726,
+  "lastUpdated": "2025-05-09T03:21:12.776538+00:00"
+}

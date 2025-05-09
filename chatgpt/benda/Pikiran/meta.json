@@ -1,0 +1,3512 @@
+{
+  "name": "Pikiran",
+  "path": "chatgpt/benda/Pikiran",
+  "files": [
+    {
+      "name": "pikiran-Ayam.md",
+      "title": "Pikiran Ayam dan Kegagalan Revolusi Filsafat",
+      "path": "chatgpt/benda/Pikiran/pikiran-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.340674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Balon-Udara.md",
+      "title": "Penerbangan Pikiran dan Balon Udara di Atas Kota yang Bingung",
+      "path": "chatgpt/benda/Pikiran/pikiran-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.341696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Ban-Bekas.md",
+      "title": "Pikiran yang Tersandung di Tumpukan Ban Bekas",
+      "path": "chatgpt/benda/Pikiran/pikiran-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.341696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Bantal-Guling.md",
+      "title": "Pikiran dan Bantal di Tengah Malam yang Absurd",
+      "path": "chatgpt/benda/Pikiran/pikiran-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.343410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Batu-Bata.md",
+      "title": "Pikiran yang Terperangkap di Antara Batu Bata",
+      "path": "chatgpt/benda/Pikiran/pikiran-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.343410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Bawang-Putih.md",
+      "title": "Pikiran dalam Kabut Bawang Putih",
+      "path": "chatgpt/benda/Pikiran/pikiran-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.344423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Bebek.md",
+      "title": "Pikiran Bebek dan Bebek yang Memikirkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.344423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Beras.md",
+      "title": "Pikiran yang Terkunci dalam Sekarung Beras",
+      "path": "chatgpt/benda/Pikiran/pikiran-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.344423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Botol-Kaca.md",
+      "title": "Pikiran yang Terjebak dalam Botol",
+      "path": "chatgpt/benda/Pikiran/pikiran-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.345439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Buku-Catatan.md",
+      "title": "Pikiran yang Tertulis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.345439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Bunga-Mawar.md",
+      "title": "Pikiran yang Berduri dan Mawar yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.346462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Cendol.md",
+      "title": "Pikiran yang Tersesat di Antara Cendol",
+      "path": "chatgpt/benda/Pikiran/pikiran-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.346462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Cermin.md",
+      "title": "Refleksi di Balik Cermin",
+      "path": "chatgpt/benda/Pikiran/pikiran-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.347496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Cokelat-Batangan.md",
+      "title": "Konspirasi Kakao dan Pikiran yang Terbelah",
+      "path": "chatgpt/benda/Pikiran/pikiran-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.347496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Daftar-belanja.md",
+      "title": "Pikiran Yang Menuntut Kembalian",
+      "path": "chatgpt/benda/Pikiran/pikiran-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.347496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Dasi-Kupu-kupu.md",
+      "title": "Pikiran yang Terbelit di Leher",
+      "path": "chatgpt/benda/Pikiran/pikiran-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.348523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Donat.md",
+      "title": "Pikiran yang Melubang dan Donat yang Menggoyang",
+      "path": "chatgpt/benda/Pikiran/pikiran-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.348523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Drama-Radio.md",
+      "title": "Rahasia Besar di Balik Frekuensi Radio 99.7 FM",
+      "path": "chatgpt/benda/Pikiran/pikiran-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.349533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Ember-air.md",
+      "title": "Pikiran yang Tumpah ke Dalam Ember",
+      "path": "chatgpt/benda/Pikiran/pikiran-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.349533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Gamelan.md",
+      "title": "Suara Pikiran dan Gamelan",
+      "path": "chatgpt/benda/Pikiran/pikiran-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.349533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Gelas.md",
+      "title": "Pikiran, Gelas, dan Persekongkolan di Warung Kopi",
+      "path": "chatgpt/benda/Pikiran/pikiran-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.350560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Gudang.md",
+      "title": "Pikiran Gudang dan Gudang Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.350560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Halaman-rumah.md",
+      "title": "Pikiran dan Halaman Rumah",
+      "path": "chatgpt/benda/Pikiran/pikiran-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.351615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Ikan-tuna.md",
+      "title": "Pikiran yang Gagal Mencintai Tuna",
+      "path": "chatgpt/benda/Pikiran/pikiran-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.351615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Jalan-Setapak.md",
+      "title": "Pikiran yang Berbelok di Jalan Setapak",
+      "path": "chatgpt/benda/Pikiran/pikiran-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.352641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Pikiran yang Terjebak",
+      "path": "chatgpt/benda/Pikiran/pikiran-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.352641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Jendela.md",
+      "title": "Rencana Pikiran yang Terjebak di Jendela",
+      "path": "chatgpt/benda/Pikiran/pikiran-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.352641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Jeruk.md",
+      "title": "Pikiran Jeruk dan Misteri Paling Tidak Masuk Akal di Kota Tepi Sungai",
+      "path": "chatgpt/benda/Pikiran/pikiran-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.353717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kacang.md",
+      "title": "Rahasia Pikiran dan Kacang dalam Seminar Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.353717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Kalkulator.md",
+      "title": "Hitungan yang Terlalu Jauh",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.354744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kambing.md",
+      "title": "Pikiran Kambing dan Seminar Filosofis yang Mengguncang Desa",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.354744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kasur.md",
+      "title": "Kasur yang Membuat Orang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.354744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kebun-binatang.md",
+      "title": "Pikiran Tuan Norman dan Kebun Binatang Lucid",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.355778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Keju.md",
+      "title": "Keju dan Pikiran dalam Pertarungan Epik di Konferensi Neurosains",
+      "path": "chatgpt/benda/Pikiran/pikiran-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.355778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kendi-Tanah-Liat.md",
+      "title": "Pikiran yang Terjebak di Warisan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.357099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kentang-Goreng.md",
+      "title": "Pikiran yang Tergoreng",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.357703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kerajinan-tangan.md",
+      "title": "Klub Merajut Pikiran dan Misteri Benang Kusut",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.357703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Keranjang.md",
+      "title": "Pikiran Dalam Keranjang",
+      "path": "chatgpt/benda/Pikiran/pikiran-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.357703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Kereta-Api.md",
+      "title": "Pikiran yang Berbelok Seperti Rel Kereta Api",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.357703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Kertas.md",
+      "title": "Misteri Kertas yang Menyebabkan Pikiran Membeku",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.359467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kipas-Angin.md",
+      "title": "Perdebatan Pikiran dan Kipas Angin di Ruang Rapat Lingkungan Tropis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.359467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Kopi-Bubuk.md",
+      "title": "Pikiran yang Terbolak-Balik di Kedai Kopi",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.359467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Korek-Api.md",
+      "title": "Korek Api yang Menyalakan Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.360468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Kue-lebaran.md",
+      "title": "Pikiran Kritis dan Kue Nastar yang Tertukar",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.361165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Kunci-Gembok.md",
+      "title": "Ketika Kunci Gembok Menjadi Jawaban Segala Masalah",
+      "path": "chatgpt/benda/Pikiran/pikiran-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.361165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Lampu-Minyak.md",
+      "title": "Pikiran Misterius dan Lampu Minyak Tua",
+      "path": "chatgpt/benda/Pikiran/pikiran-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.361165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Lem-Uhu.md",
+      "title": "Pikiran yang Tertempel di Mana-mana",
+      "path": "chatgpt/benda/Pikiran/pikiran-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.362167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Lilin.md",
+      "title": "Lilin Pemikir dari Kafe Filosofis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.362167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Lonceng.md",
+      "title": "Pikiran yang Berdering di Desa Lonceng",
+      "path": "chatgpt/benda/Pikiran/pikiran-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.363329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Madu-Murni.md",
+      "title": "Misteri Pikiran dan Rahasia Madu Murni",
+      "path": "chatgpt/benda/Pikiran/pikiran-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.363329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Mainan-Anak-anak.md",
+      "title": "Pikiran Kecil di Balik Mainan Besar",
+      "path": "chatgpt/benda/Pikiran/pikiran-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.364345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Mangga.md",
+      "title": "Pikiran Mangga dan Dilema Filosofis di Kebun Tropis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.364345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Meja.md",
+      "title": "Konferensi Pikiran dan Meja yang Dimulai dengan Masalah Kursi",
+      "path": "chatgpt/benda/Pikiran/pikiran-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.365367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Menu-sarapan.md",
+      "title": "Pikiran Sarapan dan Filosofi Roti Panggang",
+      "path": "chatgpt/benda/Pikiran/pikiran-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.365785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Mie-Instan.md",
+      "title": "Pikiran dan Mie Instan dalam Sebuah Konspirasi Dapur",
+      "path": "chatgpt/benda/Pikiran/pikiran-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.365785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Nanas-Kaleng.md",
+      "title": "Misteri Pikiran dan Nanas Kaleng di Ruang Tunggu",
+      "path": "chatgpt/benda/Pikiran/pikiran-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.365785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Nyamuk.md",
+      "title": "Ketika Nyamuk Menjadi Konsultan Kehidupan",
+      "path": "chatgpt/benda/Pikiran/pikiran-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.366788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Obeng.md",
+      "title": "Obeng Besar dan Pikiran yang Lebih Besar Lagi",
+      "path": "chatgpt/benda/Pikiran/pikiran-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.366788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Oreo.md",
+      "title": "Pikiran yang Tersandera oleh Oreo",
+      "path": "chatgpt/benda/Pikiran/pikiran-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.367972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Pakan-Ternak.md",
+      "title": "Pikiran dalam Ladang dan Konflik Pakan Ternak",
+      "path": "chatgpt/benda/Pikiran/pikiran-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.367972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Paku.md",
+      "title": "Pikiran yang Menancap di Paku",
+      "path": "chatgpt/benda/Pikiran/pikiran-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.368974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Panci.md",
+      "title": "Pikiran yang Melebur di Dapur Misterius",
+      "path": "chatgpt/benda/Pikiran/pikiran-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.369425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Patung.md",
+      "title": "Patung yang Menyimpan Rahasia Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.369425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Pelelangan.md",
+      "title": "Lelang Pikiran dan Misteri Sandiwara Otak",
+      "path": "chatgpt/benda/Pikiran/pikiran-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.370414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Permen-Karet.md",
+      "title": "Misteri Besar di Balik Permen Karet yang Tak Kunjung Habis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.370414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Piring.md",
+      "title": "Pikiran Piring dan Filosofi Sarapan",
+      "path": "chatgpt/benda/Pikiran/pikiran-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.371415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Pisang.md",
+      "title": "Pikiran Pisang dan Perkara yang Menggelitik",
+      "path": "chatgpt/benda/Pikiran/pikiran-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.371415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Pohon-kelapa.md",
+      "title": "Misteri Pikiran dan Pohon Kelapa Yang Tak Tersentuh Angin",
+      "path": "chatgpt/benda/Pikiran/pikiran-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.371415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Roti-Bakar.md",
+      "title": "Pikiran yang Memanggang Roti",
+      "path": "chatgpt/benda/Pikiran/pikiran-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.372663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Roti-Tawar.md",
+      "title": "Seminar Revolusi Pikiran dan Roti Tawar",
+      "path": "chatgpt/benda/Pikiran/pikiran-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.373117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sabun.md",
+      "title": "Sabun Pikiran dan Konferensi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.373117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Sandal-Jepit.md",
+      "title": "Sandal Jepit yang Mengungkap Rahasia Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.374008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sapi.md",
+      "title": "Pikiran Sapi dan Filsafat Susu",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.374008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sapu-Lidi.md",
+      "title": "Hari Ketika Pikiran Menguji Sapu Lidi",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.374008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Selai-Kacang.md",
+      "title": "Misteri Pikiran dan Selai Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.375312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Selang-Air.md",
+      "title": "Pikiran yang Terjebak di Ladang Selang Air",
+      "path": "chatgpt/benda/Pikiran/pikiran-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.375312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Semangka.md",
+      "title": "Pikiran yang Terlalu Sibuk untuk Sebutir Semangka",
+      "path": "chatgpt/benda/Pikiran/pikiran-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.375312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sendok-garpu.md",
+      "title": "Pikiran yang Tersesat di Antara Sendok dan Garpu",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.376314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sepatu.md",
+      "title": "Misteri Ilmiah di Rak Sepatu",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.376314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Setrika.md",
+      "title": "Setrika Pikiran dan Klub Rahasia Tukang Gosok",
+      "path": "chatgpt/benda/Pikiran/pikiran-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.377463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Sikat-Gigi.md",
+      "title": "Pikiran yang Tersikat",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.377463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sisir.md",
+      "title": "Misteri Sisir yang Menghidupkan Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.377463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sofa.md",
+      "title": "Pikiran yang Tersesat di Antara Lipatan Sofa",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.378466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Sosis.md",
+      "title": "Pemikiran Filosofis Seorang Tukang Sosis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.379668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Sprei.md",
+      "title": "Sprei yang Mengerti Pikiran Anda",
+      "path": "chatgpt/benda/Pikiran/pikiran-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.380763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Susu-Kaleng.md",
+      "title": "Pikiran Yang Tersesat di Antara Susu Kaleng",
+      "path": "chatgpt/benda/Pikiran/pikiran-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.380763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Tanaman-hias.md",
+      "title": "Klub Rapat Pikiran dan Daun Hijau",
+      "path": "chatgpt/benda/Pikiran/pikiran-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.381786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Tas-Sekolah.md",
+      "title": "Misteri Pikiran Tas Sekolah",
+      "path": "chatgpt/benda/Pikiran/pikiran-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.382799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Teh-Hijau.md",
+      "title": "Teh Hijau dan Pikiran yang Menentang Logika",
+      "path": "chatgpt/benda/Pikiran/pikiran-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.382799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Telur-Asin.md",
+      "title": "Konferensi Pikiran dan Telur Asin",
+      "path": "chatgpt/benda/Pikiran/pikiran-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.383802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Tempe-Bacem.md",
+      "title": "Pikiran Agung dan Tempe Bacem yang Melawan Takdir",
+      "path": "chatgpt/benda/Pikiran/pikiran-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.384241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Terompet.md",
+      "title": "Terompet Pikiran dan Misteri Hari Rabu",
+      "path": "chatgpt/benda/Pikiran/pikiran-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.384241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Topi-Jerami.md",
+      "title": "Pikiran yang Terbagi dan Topi Jerami yang Terlalu Besar",
+      "path": "chatgpt/benda/Pikiran/pikiran-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.385253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Uang-receh.md",
+      "title": "Pikiran yang Uang Recehnya Tak Pernah Habis",
+      "path": "chatgpt/benda/Pikiran/pikiran-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.385253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng dan Pikiran yang Tersesat",
+      "path": "chatgpt/benda/Pikiran/pikiran-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.386275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Wortel.md",
+      "title": "Pikiran Wortel dan Konferensi Rahasia di Taman Belakang",
+      "path": "chatgpt/benda/Pikiran/pikiran-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.386275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-Yoghurt.md",
+      "title": "Pikiran yang Terperangkap di Lembah Yoghurt",
+      "path": "chatgpt/benda/Pikiran/pikiran-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.387309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-action-figure.md",
+      "title": "Pikiran yang Menyalahkan Action Figure",
+      "path": "chatgpt/benda/Pikiran/pikiran-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.387309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-akrobat.md",
+      "title": "Pikiran yang Melompat Lebih Tinggi dari Tiang Lompat Galah",
+      "path": "chatgpt/benda/Pikiran/pikiran-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.387309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-akuarium.md",
+      "title": "Pikiran Ikan dan Akuarium Kebingungan",
+      "path": "chatgpt/benda/Pikiran/pikiran-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.388336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-album-foto.md",
+      "title": "Misteri Album Foto yang Mengguncang Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.388336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-alien-miskroskopis.md",
+      "title": "Pikiran yang Berdesing dan Alien Seukuran Sawi Hijau",
+      "path": "chatgpt/benda/Pikiran/pikiran-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.389362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-alternatif-dari-internet.md",
+      "title": "Ketika Internet Menawarkan Alternatif untuk Pikiran Anda",
+      "path": "chatgpt/benda/Pikiran/pikiran-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.389362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-alun-alun.md",
+      "title": "Misteri Pikiran di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Pikiran/pikiran-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.390389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-alur-cerita.md",
+      "title": "Kejadian Aneh di Balik Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Pikiran/pikiran-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.390389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-anggota-DPR.md",
+      "title": "Rapat Pikiran dan Anggota Dewan yang Berakhir dengan Sebuah Resolusi Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.390389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-angin-ribut.md",
+      "title": "Angin Ribut dan Pikiran yang Tidak Sinkron",
+      "path": "chatgpt/benda/Pikiran/pikiran-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.391423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-angin.md",
+      "title": "Pikiran yang Berangin",
+      "path": "chatgpt/benda/Pikiran/pikiran-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.391423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-anjing-laut.md",
+      "title": "Pikiran Unik Tuan Kippers dan Anjing Laut Filosofis",
+      "path": "chatgpt/benda/Pikiran/pikiran-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.392449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-arsip-digital.md",
+      "title": "Arsip Digital Kebingungan Kolektif",
+      "path": "chatgpt/benda/Pikiran/pikiran-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.392449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Memicu Pikiran Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.393475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-asam-cuka.md",
+      "title": "Klub Pikiran Asam Cuka",
+      "path": "chatgpt/benda/Pikiran/pikiran-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.393475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-asuransi-yang-tidak-umum.md",
+      "title": "Agen Asuransi Pikiran dan Kegilaan Hari Minggu",
+      "path": "chatgpt/benda/Pikiran/pikiran-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.393475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-audisi-superhero.md",
+      "title": "Kompetisi Superhero Teraneh di Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.394502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-awan-mendung.md",
+      "title": "Klub Awan Mendung dan Pikiran Cemas",
+      "path": "chatgpt/benda/Pikiran/pikiran-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.394502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ayam-goreng.md",
+      "title": "Misteri Pikiran Ayam Goreng yang Tak Pernah Digoreng",
+      "path": "chatgpt/benda/Pikiran/pikiran-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.395536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-badai-salju.md",
+      "title": "Pikiran yang Terjebak di Tengah Badai Salju",
+      "path": "chatgpt/benda/Pikiran/pikiran-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.395536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bajak-laut.md",
+      "title": "Kapal Bajak Laut dan Seminar Pikiran Positif",
+      "path": "chatgpt/benda/Pikiran/pikiran-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.396585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-baju-baru.md",
+      "title": "Pikiran Baju Baru dan Seminar yang Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.396585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-baju-bekas.md",
+      "title": "Pikiran Penuh Lipatan dan Rak Baju Bekas",
+      "path": "chatgpt/benda/Pikiran/pikiran-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.397597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-baju-hazmat.md",
+      "title": "Pikiran yang Mencurigakan di Balik Baju Hazmat",
+      "path": "chatgpt/benda/Pikiran/pikiran-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.397597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bakso.md",
+      "title": "Pikiran Bakso dan Kompetisi Filosofis",
+      "path": "chatgpt/benda/Pikiran/pikiran-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.397597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-balsem-gosok.md",
+      "title": "Pikiran yang Membandel dan Balsem Gosok Ajaib",
+      "path": "chatgpt/benda/Pikiran/pikiran-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.398623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-banjir.md",
+      "title": "Pikiran yang Banjir dan Banjir yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.398623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Topeng Pikiran dan Kaktus Berkumis",
+      "path": "chatgpt/benda/Pikiran/pikiran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.399657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-barang-retro.md",
+      "title": "Pertemuan Rahasia Klub Pikir Mesin Tik",
+      "path": "chatgpt/benda/Pikiran/pikiran-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.399657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Pikiran dan Barang-Barang Aneh dari Internet",
+      "path": "chatgpt/benda/Pikiran/pikiran-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.399657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bayangan.md",
+      "title": "Seminar Pikiran yang Tidak Pernah Mampir",
+      "path": "chatgpt/benda/Pikiran/pikiran-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.400870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bedak-talkum.md",
+      "title": "Pikiran yang Menepuk Bedak Talkum",
+      "path": "chatgpt/benda/Pikiran/pikiran-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.400870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bekal-makanan.md",
+      "title": "Pikiran, Bekal Makanan, dan Misteri di Ruang Istirahat Kantor",
+      "path": "chatgpt/benda/Pikiran/pikiran-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.401889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bekal-piknik.md",
+      "title": "Piknik Pikiran dan Sandwich yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Pikiran/pikiran-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.401889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-belalang.md",
+      "title": "Pikiran Belalang dan Masalah Filosofis di Lapangan Golf",
+      "path": "chatgpt/benda/Pikiran/pikiran-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.401889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-belanja-bulanan.md",
+      "title": "Pikiran yang Belanja Bulanan di Tengah Krisis Supermarket",
+      "path": "chatgpt/benda/Pikiran/pikiran-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.402912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-benda-luar-angkasa-supermassive.md",
+      "title": "Pikiran yang Menyusut di Tengah Lubang Hitam",
+      "path": "chatgpt/benda/Pikiran/pikiran-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.402912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-berenang.md",
+      "title": "Kolam Renang Pemikiran dan Kesadaran Mendalam",
+      "path": "chatgpt/benda/Pikiran/pikiran-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.403947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-berita-dunia.md",
+      "title": "Ketika Pikiran Menjadi Trending Topic",
+      "path": "chatgpt/benda/Pikiran/pikiran-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.403947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-berjalan-mundur.md",
+      "title": "Pikiran Mundur dan Sepatu yang Salah Arah",
+      "path": "chatgpt/benda/Pikiran/pikiran-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.404981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-berkedip.md",
+      "title": "Klub Berkedip Eksklusif",
+      "path": "chatgpt/benda/Pikiran/pikiran-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.404981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-berkemah.md",
+      "title": "Pikiran yang Melintir di Tengah Hutan",
+      "path": "chatgpt/benda/Pikiran/pikiran-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.406008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-berkeringat.md",
+      "title": "Pikiran Basah dan Keringat Filosofis di Kompetisi Sauna Nasional",
+      "path": "chatgpt/benda/Pikiran/pikiran-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.406008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-berlari.md",
+      "title": "Pikiran yang Berlari Lebih Cepat dari Kaki",
+      "path": "chatgpt/benda/Pikiran/pikiran-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.407018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bernyanyi.md",
+      "title": "Pikiran Bernyanyi di Tengah Kompetisi Paduan Suara",
+      "path": "chatgpt/benda/Pikiran/pikiran-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.407018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bersih-bersih-mingguan.md",
+      "title": "Pikiran yang Terjebak dalam Drama Debu Mingguan",
+      "path": "chatgpt/benda/Pikiran/pikiran-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.408039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bersin.md",
+      "title": "Pikiran yang Hidungnya Terlalu Aktif",
+      "path": "chatgpt/benda/Pikiran/pikiran-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.408039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-beruang.md",
+      "title": "Pikiran yang Melahirkan Beruang",
+      "path": "chatgpt/benda/Pikiran/pikiran-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.409044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bicara-cepat.md",
+      "title": "Seminar Pelatihan Berbicara Cepat untuk Burung Kakatua Pemula",
+      "path": "chatgpt/benda/Pikiran/pikiran-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.409044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bintang-jatuh.md",
+      "title": "Sebuah Malam dengan Pikiran yang Menyebalkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.409044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bintang-laut.md",
+      "title": "Klub Studi Pikiran dan Bintang Laut",
+      "path": "chatgpt/benda/Pikiran/pikiran-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.410069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-biografi.md",
+      "title": "Biografi yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Pikiran/pikiran-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.410069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bioluminescence.md",
+      "title": "Rahasia Cahaya Pikiran di Taman Luminous",
+      "path": "chatgpt/benda/Pikiran/pikiran-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.411119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-biskuit.md",
+      "title": "Pikiran yang Memburu Biskuit",
+      "path": "chatgpt/benda/Pikiran/pikiran-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.411119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bisnis-kripto-abal-abal.md",
+      "title": "Pikiran yang Dikaburkan Oleh Blockchain",
+      "path": "chatgpt/benda/Pikiran/pikiran-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.412153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-bola-plastik.md",
+      "title": "Misteri Pikiran dan Bola Plastik di Lapangan Parkir",
+      "path": "chatgpt/benda/Pikiran/pikiran-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.412153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bonus-pembelian.md",
+      "title": "Pikiran yang Mengganggu dan Bonus Pembelian yang Tidak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.413180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-buah-ara.md",
+      "title": "Klub Diskusi Pikiran dan Buah Ara",
+      "path": "chatgpt/benda/Pikiran/pikiran-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.413180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-buah-labu.md",
+      "title": "Ketika Pikiran Berjumpa dengan Buah Labu",
+      "path": "chatgpt/benda/Pikiran/pikiran-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.413180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-buah-segar.md",
+      "title": "Pikiran yang Terbagi dan Perang Buah Segar",
+      "path": "chatgpt/benda/Pikiran/pikiran-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.414208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-budaya-amerika-americana.md",
+      "title": "Festival Pai dan Kejadian di Kota Herringbone",
+      "path": "chatgpt/benda/Pikiran/pikiran-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.414208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-budaya-jepang.md",
+      "title": "Klub Origami Rahasia dan Filosofi Teh Hijau yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.415235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-budaya-mesir-kuno.md",
+      "title": "Misteri Pikir Mesir Kuno dan Keajaiban Kucing yang Salah Tafsir",
+      "path": "chatgpt/benda/Pikiran/pikiran-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.415235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet yang Tak Mau Diterjemahkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.416307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-budaya-viking.md",
+      "title": "Perdebatan Besar di Meja Valhalla",
+      "path": "chatgpt/benda/Pikiran/pikiran-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.416307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Pikiran dan Cara Menggunakannya dengan Benar",
+      "path": "chatgpt/benda/Pikiran/pikiran-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.417335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-bulan-purnama.md",
+      "title": "Ketika Pikiran Menjadi Bulan Purnama",
+      "path": "chatgpt/benda/Pikiran/pikiran-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.417335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-burung-bangau.md",
+      "title": "Pikiran Burung Bangau yang Sangat Sibuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.418363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-burung-merak.md",
+      "title": "Merak dan Pikiran yang Mendadak Menjadi Viral",
+      "path": "chatgpt/benda/Pikiran/pikiran-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.418363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-burung-merpati-pos.md",
+      "title": "Pikiran yang Terbang Lebih Cepat dari Merpati Pos",
+      "path": "chatgpt/benda/Pikiran/pikiran-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.419385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-burung-pemakan-bangkai.md",
+      "title": "Pikiran Burung dan Analisis Sandwich Beracun",
+      "path": "chatgpt/benda/Pikiran/pikiran-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.419385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-burung-unta.md",
+      "title": "Pikiran yang Lupa Mematikan Lampu dan Seekor Burung Unta",
+      "path": "chatgpt/benda/Pikiran/pikiran-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.420417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-cabai.md",
+      "title": "Cabai Pikiran dan Konspirasi di Warung Pecel Lele",
+      "path": "chatgpt/benda/Pikiran/pikiran-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.420417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-catatan-kecil.md",
+      "title": "Catatan Kecil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pikiran/pikiran-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.420417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-cegukan.md",
+      "title": "Pikiran yang Berdengung dan Cegukan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Pikiran/pikiran-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.421443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kompetisi Cincin: Perlombaan Legendaris di Pegunungan Kentang",
+      "path": "chatgpt/benda/Pikiran/pikiran-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.421443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-cerita-pendek.md",
+      "title": "Petualangan Pikiranku yang Terlalu Sibuk untuk Diriku Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.422470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-cerobong-asap.md",
+      "title": "Cerobong Asap dan Pikiran yang Mengacaukan Kompetisi Nasional",
+      "path": "chatgpt/benda/Pikiran/pikiran-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.422470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-daging-sapi-wagyu-termahal.md",
+      "title": "Pikiran Wagyu dan Restoran Eksklusif",
+      "path": "chatgpt/benda/Pikiran/pikiran-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.423498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-danau.md",
+      "title": "Pikiran yang Tersesat di Danau Kesadaran",
+      "path": "chatgpt/benda/Pikiran/pikiran-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.423498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-daur-ulang.md",
+      "title": "Pikiran yang Mencoba Mengelola Sampah",
+      "path": "chatgpt/benda/Pikiran/pikiran-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.424531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-desain-font.md",
+      "title": "Pikiran, Desain Font, dan Konferensi Tipografi yang Gagal Total",
+      "path": "chatgpt/benda/Pikiran/pikiran-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.424531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-desain-logo.md",
+      "title": "Logo Pikiran yang Meleset",
+      "path": "chatgpt/benda/Pikiran/pikiran-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.424531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-dinding-tembok.md",
+      "title": "Tembok, Pikiran, dan Seminar yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Pikiran/pikiran-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.425558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-donasisumbangan.md",
+      "title": "Pikiran Kolektif dan Donasi Kabur",
+      "path": "chatgpt/benda/Pikiran/pikiran-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.425558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Pikiran yang Tak Pernah Menyerah",
+      "path": "chatgpt/benda/Pikiran/pikiran-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.426607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-drama-berseri.md",
+      "title": "Konspirasi Kantin dan Misteri Sendok Plastik",
+      "path": "chatgpt/benda/Pikiran/pikiran-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.426607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-drama-sekolah.md",
+      "title": "Pikiran Kolektif Klub Teater yang Kelewat Ambisius",
+      "path": "chatgpt/benda/Pikiran/pikiran-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.427634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-drum-alat-musik.md",
+      "title": "Orkestra Pikiran dan Ketukan Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.427634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ekonomi-global.md",
+      "title": "Ekonomi Pikiran dalam Pertemuan Rahasia Klub Sapiens",
+      "path": "chatgpt/benda/Pikiran/pikiran-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.428653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-ensiklopedia.md",
+      "title": "Ensiklopedia Pikiran Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.428653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-es-krim.md",
+      "title": "Pikiran yang Membeku di Tengah Krisis Es Krim",
+      "path": "chatgpt/benda/Pikiran/pikiran-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.428653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-es-teh.md",
+      "title": "Seminar Pikiran dan Es Teh: Sebuah Petualangan Absurd di Ruang Ber-AC",
+      "path": "chatgpt/benda/Pikiran/pikiran-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.429678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-etalase-toko.md",
+      "title": "Pikiran-Pikiran yang Dijual di Etalase",
+      "path": "chatgpt/benda/Pikiran/pikiran-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.429678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-fairytaledongeng.md",
+      "title": "Pikiran Sang Putri dan Misteri Sepatu yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Pikiran/pikiran-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.430706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-fans-club.md",
+      "title": "Klub Pikiran yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.430706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-fenomena-pasang-surut.md",
+      "title": "Gelombang Pikiran dan Pasang Surut Akal",
+      "path": "chatgpt/benda/Pikiran/pikiran-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.431795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-film-berbiaya-murah.md",
+      "title": "Pikiran Pintar dan Film Murah: Sebuah Komedi Serba Salah",
+      "path": "chatgpt/benda/Pikiran/pikiran-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.431795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-film-kartun.md",
+      "title": "Dunia Pikiran yang Menghancurkan Klise Kartun",
+      "path": "chatgpt/benda/Pikiran/pikiran-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.432813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-firaun-mesir.md",
+      "title": "Ketika Firaun Menciptakan Klub Pemikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.432813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-fosil.md",
+      "title": "Misteri Pikiran dan Fosil di Balik Lab Ilmiah",
+      "path": "chatgpt/benda/Pikiran/pikiran-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.433812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-funitur-jenis-baru.md",
+      "title": "Kursi Pintar dengan Filosofi Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.433812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-galaksi-bintang.md",
+      "title": "Ketika Pikiran Manusia Menjadi Pemandu Wisata Galaksi",
+      "path": "chatgpt/benda/Pikiran/pikiran-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.434811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-game-komputer.md",
+      "title": "Pikiran Piksel dan Kekacauan Kode",
+      "path": "chatgpt/benda/Pikiran/pikiran-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.434811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gang-kecil.md",
+      "title": "Pikiran yang Menyelinap di Gang Kecil",
+      "path": "chatgpt/benda/Pikiran/pikiran-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.435996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-garam-himalaya.md",
+      "title": "Pikiran yang Berbumbu Garam Himalaya",
+      "path": "chatgpt/benda/Pikiran/pikiran-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.435996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gas-mulia.md",
+      "title": "Klub Pikiran dan Gas Mulia",
+      "path": "chatgpt/benda/Pikiran/pikiran-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.437017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gaun-malam.md",
+      "title": "Pikiran Gaun Malam dan Konspirasi Rahasia di Ruang Ganti",
+      "path": "chatgpt/benda/Pikiran/pikiran-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.437017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Pemikir Tangan Kanan",
+      "path": "chatgpt/benda/Pikiran/pikiran-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.438028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Pikiran yang Menyesatkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.438028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Tahu Segalanya (Kecuali Hal-hal Penting)",
+      "path": "chatgpt/benda/Pikiran/pikiran-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.439054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gelembung-sabun.md",
+      "title": "Pikiran Berbusa di Pemandian Umum",
+      "path": "chatgpt/benda/Pikiran/pikiran-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.439054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-geografi.md",
+      "title": "Peta Pikiran yang Menyesatkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.440082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gerakan-lambat.md",
+      "title": "Pemilihan Sabun di Toko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pikiran/pikiran-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.440082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gerhana-bulan.md",
+      "title": "Konspirasi Pikiran di Bawah Gerhana",
+      "path": "chatgpt/benda/Pikiran/pikiran-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.440082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gerimis.md",
+      "title": "Pikiran Basah di Tengah Gerimis",
+      "path": "chatgpt/benda/Pikiran/pikiran-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.441139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-gitar.md",
+      "title": "Pikiran yang Seperti Senar Gitar",
+      "path": "chatgpt/benda/Pikiran/pikiran-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.441139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-golf-atau-olahraga-mahal-lain.md",
+      "title": "Pikiran yang Melayang di Lapangan Golf",
+      "path": "chatgpt/benda/Pikiran/pikiran-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.442167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gosip-selebriti.md",
+      "title": "Pikiran Tidak Sengaja dan Gosip yang Tumbuh Liar",
+      "path": "chatgpt/benda/Pikiran/pikiran-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.442167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-gunung-berapi.md",
+      "title": "Pikiran Panas dan Gunung Berapi yang Gelisah",
+      "path": "chatgpt/benda/Pikiran/pikiran-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.443193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-halilintar.md",
+      "title": "Kilatan Pikiran dan Halilintar",
+      "path": "chatgpt/benda/Pikiran/pikiran-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.443193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-halte-bus.md",
+      "title": "Halte Bus dan Pikiran yang Berjalan Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.444220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-hantu.md",
+      "title": "Pikiran yang Merasa Dihantui oleh Hantu",
+      "path": "chatgpt/benda/Pikiran/pikiran-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.444220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-harapan.md",
+      "title": "Pikiran yang Terjebak di Antrean Harapan",
+      "path": "chatgpt/benda/Pikiran/pikiran-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.445253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-harmonika.md",
+      "title": "Pikiran-Pikiran yang Harmonis dan Sedikit Mengganggu",
+      "path": "chatgpt/benda/Pikiran/pikiran-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.445253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-harta-karun.md",
+      "title": "Misteri Peta Harta Karun dalam Pikiran Seorang Lelaki yang Terlalu Banyak Memikirkan Segalanya",
+      "path": "chatgpt/benda/Pikiran/pikiran-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.445253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-helm.md",
+      "title": "Helm Pikiran dan Revolusi Sarapan Dingin",
+      "path": "chatgpt/benda/Pikiran/pikiran-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.446279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-hewan-purba.md",
+      "title": "Pikiran Brilian Dinosaurus dan Klub Filosofi Rahasia",
+      "path": "chatgpt/benda/Pikiran/pikiran-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.446279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-hujan-es.md",
+      "title": "Pikiran yang Membeku di Tengah Hujan Es",
+      "path": "chatgpt/benda/Pikiran/pikiran-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.447361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-hukum-fisika.md",
+      "title": "Hari Ketika Gravitasi Menyerah",
+      "path": "chatgpt/benda/Pikiran/pikiran-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.447361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Pikiran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.448385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-hutan-lebat.md",
+      "title": "Pikiran yang Tersesat di Hutan Lebat",
+      "path": "chatgpt/benda/Pikiran/pikiran-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.448385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-hutan-yang-lebat.md",
+      "title": "Pikiran yang Tersesat di Hutan yang Hampir Menyerah",
+      "path": "chatgpt/benda/Pikiran/pikiran-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.449419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-ikan-asin.md",
+      "title": "Pikiran dan Konspirasi Ikan Asin di Kantor Pos Kecil",
+      "path": "chatgpt/benda/Pikiran/pikiran-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.449419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-ikan-hias.md",
+      "title": "Pikiran yang Berputar di Akuarium Ikan Hias",
+      "path": "chatgpt/benda/Pikiran/pikiran-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.450445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ikan-hiu.md",
+      "title": "Pikiran Tajam dan Ikan Hiu yang Berpendidikan",
+      "path": "chatgpt/benda/Pikiran/pikiran-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.450445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ikan-mas.md",
+      "title": "Pikiran yang Melompat dan Kolam Ikan Mas",
+      "path": "chatgpt/benda/Pikiran/pikiran-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.450445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-isi-dompet.md",
+      "title": "Pikiran dan Dompet yang Tak Pernah Sepemikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.451471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-isi-kulkas.md",
+      "title": "Pikiran yang Membeku di Kulkas",
+      "path": "chatgpt/benda/Pikiran/pikiran-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.451471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-isyarat-tangan.md",
+      "title": "Tangan Tertuduh dan Pikiran Pemberontak",
+      "path": "chatgpt/benda/Pikiran/pikiran-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.452497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-iuran-warga.md",
+      "title": "Ketika Pikiran Warga Ditagih Secara Bulanan",
+      "path": "chatgpt/benda/Pikiran/pikiran-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.452497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-jalan-buntu.md",
+      "title": "Misteri Pikiran yang Tidak Mau Menjawab",
+      "path": "chatgpt/benda/Pikiran/pikiran-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.453531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-jasa-pencucian.md",
+      "title": "Layanan Cuci Pikiran dan Mimpi Basah",
+      "path": "chatgpt/benda/Pikiran/pikiran-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.453531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-jejak-kaki.md",
+      "title": "Dimana Jejak Kaki Menuntun Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.454657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-joged-dangdut.md",
+      "title": "Keajaiban Psikologi Dangdut di Balik Layar Lomba Joged Desa",
+      "path": "chatgpt/benda/Pikiran/pikiran-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.455227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-junk-food.md",
+      "title": "Pikiran yang Lapar di Tengah Revolusi Junk Food",
+      "path": "chatgpt/benda/Pikiran/pikiran-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.455227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kabut-tebal.md",
+      "title": "Pikiran yang Tersesat di Kabut",
+      "path": "chatgpt/benda/Pikiran/pikiran-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.455227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kacamata-baca.md",
+      "title": "Pikiran yang Kabur di Balik Lensa Kacamata",
+      "path": "chatgpt/benda/Pikiran/pikiran-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.456501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kacamata.md",
+      "title": "Seminar Pikiran dan Kacamata",
+      "path": "chatgpt/benda/Pikiran/pikiran-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.457186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kaligrafi.md",
+      "title": "Seni Kaligrafi di Balik Kasus Kebingungan Pikiran Massal",
+      "path": "chatgpt/benda/Pikiran/pikiran-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.457759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kamus.md",
+      "title": "Kamus Pikiran dan Kegagalan Berpikir Logis",
+      "path": "chatgpt/benda/Pikiran/pikiran-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.458313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kantin-sekolah.md",
+      "title": "Pikiran Kolektif dan Misteri Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Pikiran/pikiran-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.458852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kantong-baju.md",
+      "title": "Kantong Baju dan Pikiran yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Pikiran/pikiran-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.459359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kapal-karam.md",
+      "title": "Pikiran yang Karam di Antara Pulau-Pulau Logika",
+      "path": "chatgpt/benda/Pikiran/pikiran-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.459359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kapal-pesiar.md",
+      "title": "Pikiran Terjebak di Kapal Pesiar",
+      "path": "chatgpt/benda/Pikiran/pikiran-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.460503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kapal-selam.md",
+      "title": "Kapal Selam Pikiran dan Logika yang Hampir Tidak Logis",
+      "path": "chatgpt/benda/Pikiran/pikiran-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.460503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-karakter-NPC.md",
+      "title": "NPC yang Tiba-Tiba Menyadari Mereka NPC",
+      "path": "chatgpt/benda/Pikiran/pikiran-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.460503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kaset-pita.md",
+      "title": "Pikiran, Kaset Pita, dan Kursus Mengingat yang Terlalu Jenius",
+      "path": "chatgpt/benda/Pikiran/pikiran-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.461867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-keadaan-distopia.md",
+      "title": "Hari-Hari Tanpa Gravitasi",
+      "path": "chatgpt/benda/Pikiran/pikiran-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.461867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-keadaan-utopia.md",
+      "title": "Piknik Pikiran di Negeri Semua Tahu",
+      "path": "chatgpt/benda/Pikiran/pikiran-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.461867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kebahagiaan.md",
+      "title": "Pikiran Bahagia yang Mengatur Antrian di Kantor Pos",
+      "path": "chatgpt/benda/Pikiran/pikiran-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.463234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kebijakan-pajak-baru.md",
+      "title": "Pajak Pikiran dan Kesejahteraan Nasional: Sebuah Komedi Pemerintahan",
+      "path": "chatgpt/benda/Pikiran/pikiran-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.463234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kebingungan.md",
+      "title": "Insiden Kursi di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Pikiran/pikiran-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.464238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kebosanan.md",
+      "title": "Pikiran yang Bosan dan Masalahnya yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pikiran/pikiran-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.464238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kebun-sayur.md",
+      "title": "Pikiran yang Tersesat di Ladang Lobak",
+      "path": "chatgpt/benda/Pikiran/pikiran-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.465342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kecambah.md",
+      "title": "Konspirasi Kecambah dan Pikiran Kolektif",
+      "path": "chatgpt/benda/Pikiran/pikiran-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.465342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kedinginan.md",
+      "title": "Klub Rahasia Penyintas Pendingin Udara",
+      "path": "chatgpt/benda/Pikiran/pikiran-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.466258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kegalauan.md",
+      "title": "Rapat Rahasia untuk Menentukan Keberadaan Tisu Basah",
+      "path": "chatgpt/benda/Pikiran/pikiran-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.466826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Pikiran di Pantai dengan Sepatu Anti-Kerang",
+      "path": "chatgpt/benda/Pikiran/pikiran-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.466826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kehabisan-persediaan.md",
+      "title": "Pikiran yang Kehabisan Stok dan Krisis Logistik di Otak Kanan",
+      "path": "chatgpt/benda/Pikiran/pikiran-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.467790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kehausan.md",
+      "title": "Sekolah Minum yang Menjerumuskan",
+      "path": "chatgpt/benda/Pikiran/pikiran-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.468304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kehidupan-santai.md",
+      "title": "Pikiran-Pikiran yang Terlalu Sibuk untuk Kehidupan yang Terlalu Santai",
+      "path": "chatgpt/benda/Pikiran/pikiran-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.468304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kekenyangan.md",
+      "title": "Pikiran yang Kekenyangan dan Perut yang Kebingungan",
+      "path": "chatgpt/benda/Pikiran/pikiran-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.469346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kelaparan.md",
+      "title": "Pikiran yang Lapar dan Lapar yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.469346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kelelawar.md",
+      "title": "Pikiran di Kepala dan Kelelawar di Loteng",
+      "path": "chatgpt/benda/Pikiran/pikiran-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.469346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kelomanghermit-crab.md",
+      "title": "Revolusi Filosofis di Dalam Tempurung",
+      "path": "chatgpt/benda/Pikiran/pikiran-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.470693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kendang-alat-musik.md",
+      "title": "Pikiran yang Berbunyi Seperti Kendang",
+      "path": "chatgpt/benda/Pikiran/pikiran-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.470693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kepanasan.md",
+      "title": "Pikiran Panas dan Rencana yang Meleleh di Kota Tersepi di Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.471695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kepiting.md",
+      "title": "Kepiting dan Pikiran yang Terjebak Diskusi",
+      "path": "chatgpt/benda/Pikiran/pikiran-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.472123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Pikiran, Kerang, dan Revolusi di Restoran Pantai",
+      "path": "chatgpt/benda/Pikiran/pikiran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.472123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-keripik.md",
+      "title": "Pikiran yang Terjebak di Antara Keripik dan Realitas",
+      "path": "chatgpt/benda/Pikiran/pikiran-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.473125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kerupuk.md",
+      "title": "Seminar Kerupuk dan Pikiran: Sebuah Studi yang Renyah",
+      "path": "chatgpt/benda/Pikiran/pikiran-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.473125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kesepian.md",
+      "title": "Terjebak di Pikiran Milik Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.474383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kisah-petualangan.md",
+      "title": "Sepatu Lari dan Rahasia di Balik Marathon Tercepat",
+      "path": "chatgpt/benda/Pikiran/pikiran-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.474950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Pikiran yang Berbelok",
+      "path": "chatgpt/benda/Pikiran/pikiran-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.474950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-koboi.md",
+      "title": "Duel Pikiran di Padang Pasir",
+      "path": "chatgpt/benda/Pikiran/pikiran-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.474950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-koleksi-perangko.md",
+      "title": "Pikiran yang Tersesat di Dunia Perangko",
+      "path": "chatgpt/benda/Pikiran/pikiran-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.476280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kombinasi-warna.md",
+      "title": "Misteri Pikiran dan Warna yang Menggelitik",
+      "path": "chatgpt/benda/Pikiran/pikiran-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.476280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-komputer-kuantum.md",
+      "title": "Pikiran yang Tersesat di Antara Kubikel dan Komputer Kuantum",
+      "path": "chatgpt/benda/Pikiran/pikiran-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.477283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kopi-instan.md",
+      "title": "Pikiran yang Terjebak di Warung Kopi Instan",
+      "path": "chatgpt/benda/Pikiran/pikiran-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.477283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kosmetik.md",
+      "title": "Pikiran yang Berlapis Lipstik",
+      "path": "chatgpt/benda/Pikiran/pikiran-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.478328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kota-bawah-tanah.md",
+      "title": "Pikiran-Pikiran yang Tersesat di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Pikiran/pikiran-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.478328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kriteria-barang-mewah.md",
+      "title": "Pikiran yang Terjebak dalam Sepatu Mewah",
+      "path": "chatgpt/benda/Pikiran/pikiran-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.479576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kuda-terbang.md",
+      "title": "Pikiran yang Menyeret Kuda ke Langit",
+      "path": "chatgpt/benda/Pikiran/pikiran-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.479967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kuliner-ekstrim.md",
+      "title": "Restoran Rahasia dari Ladang Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.479967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kunang-kunang.md",
+      "title": "Pikiran yang Berkedip Seperti Kunang-Kunang",
+      "path": "chatgpt/benda/Pikiran/pikiran-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.479967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-kura-kura.md",
+      "title": "Kura-Kura yang Selalu Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.481315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Pikiran yang Terjebak",
+      "path": "chatgpt/benda/Pikiran/pikiran-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.481315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-lagu-pengantar-tidur.md",
+      "title": "Orkestra Pikiran dan Lullaby Terlarang",
+      "path": "chatgpt/benda/Pikiran/pikiran-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.482317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lampu-hemat-energi.md",
+      "title": "Pikiran yang Menyala di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Pikiran/pikiran-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.482317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lapangan-kosong.md",
+      "title": "Pikiran yang Hilang di Lapangan Kosong",
+      "path": "chatgpt/benda/Pikiran/pikiran-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.482317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-lauk-pauk.md",
+      "title": "Pikiran Ayam dan Sup yang Terlalu Dalam",
+      "path": "chatgpt/benda/Pikiran/pikiran-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.482317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-laut-dalam.md",
+      "title": "Pikiran yang Terjebak di Kedalaman Laut",
+      "path": "chatgpt/benda/Pikiran/pikiran-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.484029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-lelucon.md",
+      "title": "Filosofi Teh Hangat dan Pintu yang Tidak Mau Terkunci",
+      "path": "chatgpt/benda/Pikiran/pikiran-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.484029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lemari-besi.md",
+      "title": "Misteri Lemari Besi yang Mengunci Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.484029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-libur-panjang.md",
+      "title": "Pikiran yang Libur Panjang",
+      "path": "chatgpt/benda/Pikiran/pikiran-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.485429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Pikiran yang Terlalu Jujur",
+      "path": "chatgpt/benda/Pikiran/pikiran-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.485912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-lukisan-abstrak.md",
+      "title": "Galeri Pikiran yang Tersesat",
+      "path": "chatgpt/benda/Pikiran/pikiran-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.485912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lukisan-gua.md",
+      "title": "Pikiran Jenius dan Lukisan Gua yang Tersinggung",
+      "path": "chatgpt/benda/Pikiran/pikiran-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.486914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-lumba-lumba.md",
+      "title": "Pikiran Tersesat dan Konferensi Lumba-Lumba",
+      "path": "chatgpt/benda/Pikiran/pikiran-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.486914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-lupa.md",
+      "title": "Klub Lupa Total dan Pikiran yang Tersesat",
+      "path": "chatgpt/benda/Pikiran/pikiran-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.486914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-makan.md",
+      "title": "Pengakuan Chef yang Menyukai Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.488380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-makanan-fermentasi.md",
+      "title": "Pikiran Ajaib dan Revolusi Makanan Fermentasi",
+      "path": "chatgpt/benda/Pikiran/pikiran-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.488380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-mandi.md",
+      "title": "Pikiran yang Basah",
+      "path": "chatgpt/benda/Pikiran/pikiran-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.488380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-manusia-masa-depan.md",
+      "title": "Simulator Pikiran dan Perang Tiga Kopi",
+      "path": "chatgpt/benda/Pikiran/pikiran-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.489381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-manusia-purba.md",
+      "title": "Konferensi Pikiran Pertama di Zaman Batu",
+      "path": "chatgpt/benda/Pikiran/pikiran-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.490135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-marketing.md",
+      "title": "Pikiran yang Dijual di Pasar Raya Ide",
+      "path": "chatgpt/benda/Pikiran/pikiran-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.490135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-martabak.md",
+      "title": "Pikiran yang Terjebak dalam Martabak",
+      "path": "chatgpt/benda/Pikiran/pikiran-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.491036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-mata-uang-kuno.md",
+      "title": "Koin Pikiran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.491036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-matahari-terbenam.md",
+      "title": "Pikiran yang Bertaruh dengan Matahari",
+      "path": "chatgpt/benda/Pikiran/pikiran-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.491036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-matahari-terbit.md",
+      "title": "Pikiran yang Berdebat dengan Matahari",
+      "path": "chatgpt/benda/Pikiran/pikiran-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.492383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-matematika.md",
+      "title": "Konspirasi Matematika di Balik Mesin Fotokopi Kantor",
+      "path": "chatgpt/benda/Pikiran/pikiran-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.492383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-memasak.md",
+      "title": "Masak Pikiran untuk Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.493387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-membaca-terbalik.md",
+      "title": "Misteri Pikiran Terbalik",
+      "path": "chatgpt/benda/Pikiran/pikiran-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.493746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-membaca.md",
+      "title": "Klub Rahasia Pembaca Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.494309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-mengantuk.md",
+      "title": "Pikiran Mengantuk dan Kursi Kantor yang Terlalu Banyak Berbicara",
+      "path": "chatgpt/benda/Pikiran/pikiran-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.494309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-mengetik.md",
+      "title": "Ketika Pikiran Memutuskan untuk Mengetik Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.494309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-menguap-ngantuk.md",
+      "title": "Kantor Konsultan Masalah Menguap yang Melelahkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.495311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-mental-baja.md",
+      "title": "Pikiran Baja dan Misteri di Balik Mesin Kopi Kantor",
+      "path": "chatgpt/benda/Pikiran/pikiran-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.495311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-mikroskop.md",
+      "title": "Pikiran Seukuran Kuman dan Masalahnya di Laboratorium",
+      "path": "chatgpt/benda/Pikiran/pikiran-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.496614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-mimpi-buruk.md",
+      "title": "Seminar Nasional Tentang Mimpi Buruk yang Salah Alamat",
+      "path": "chatgpt/benda/Pikiran/pikiran-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.496614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-mimpi.md",
+      "title": "Pikiran yang Bermimpi dan Mimpi yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.496614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-miniatur-hewan-plastik.md",
+      "title": "Klub Miniatur Gajah Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.498125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-minuman-non-alkohol.md",
+      "title": "Pikiran Cemerlang dan Lemon Tea yang Hampir Membahayakan Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.498125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-minuman-soda.md",
+      "title": "Pikiran Berbusa dan Keajaiban Soda",
+      "path": "chatgpt/benda/Pikiran/pikiran-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.498125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-minyak-angin.md",
+      "title": "Misteri Melelahkan Minyak Angin dan Pikiran yang Terpecah",
+      "path": "chatgpt/benda/Pikiran/pikiran-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.499127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-monitor-CRT-hitam-putih.md",
+      "title": "Pikiran yang Ingin Menonton Dirinya Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.499127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-msg-monosodium-glutamat.md",
+      "title": "Pikiran yang Ber-MSG: Misteri di Restoran Rasa Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.500387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-mumi-mesir.md",
+      "title": "Pikiran-Pikiran Aneh di Balik Perban Mumi",
+      "path": "chatgpt/benda/Pikiran/pikiran-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.500387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-musik-instrumental.md",
+      "title": "Konser Otak Yang Hampir Membawa Dunia Pada Krisis Internasional",
+      "path": "chatgpt/benda/Pikiran/pikiran-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.500387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-musim-gugur.md",
+      "title": "Pikiran yang Berjatuhan seperti Daun",
+      "path": "chatgpt/benda/Pikiran/pikiran-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.501390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-nada-musik.md",
+      "title": "Konser Paduan Suara Pikiran yang Terdengar Aneh",
+      "path": "chatgpt/benda/Pikiran/pikiran-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.501390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-nafsu-makan.md",
+      "title": "Pikiran yang Lapar dan Perut yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.502641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-nasi.md",
+      "title": "Pikiran Nasi dan Filosofi Kantin",
+      "path": "chatgpt/benda/Pikiran/pikiran-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.502641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-naskah-kuno.md",
+      "title": "Rahasia Resep Rahasia yang Tertulis di Naskah Kuno",
+      "path": "chatgpt/benda/Pikiran/pikiran-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.503356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-nelayan.md",
+      "title": "Pikiran Yang Tersangkut di Jala Nelayan",
+      "path": "chatgpt/benda/Pikiran/pikiran-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.503356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-nostalgia.md",
+      "title": "Pikiran Nostalgia dan Kopi yang Selalu Terlalu Panas",
+      "path": "chatgpt/benda/Pikiran/pikiran-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.503356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-novel-klasik.md",
+      "title": "Perpustakaan Pikiran dan Novel yang Membingungkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.504358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-obat-batuk-sirup.md",
+      "title": "Pikiran yang Tersedak oleh Sirup Obat Batuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.504358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-obat-nyamuk.md",
+      "title": "Pikiran yang Digigit Nyamuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.505576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-olahraga-tinju.md",
+      "title": "Pikiran yang Meninju dan Tinju yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.505576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-otak-yang-cerdas.md",
+      "title": "Klub Debat Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.505576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Hamster dan Pemikiran yang Melampaui Logika",
+      "path": "chatgpt/benda/Pikiran/pikiran-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.506579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-papan-reklame.md",
+      "title": "Pikiran di Balik Papan Reklame",
+      "path": "chatgpt/benda/Pikiran/pikiran-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.506579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-paracetamol.md",
+      "title": "Otak yang Berpikir Paracetamol adalah Solusi Segalanya",
+      "path": "chatgpt/benda/Pikiran/pikiran-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.506579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Pikiran yang Mengepul",
+      "path": "chatgpt/benda/Pikiran/pikiran-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.507776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pedang-plastik.md",
+      "title": "Duel Pikiran di Taman Bermain",
+      "path": "chatgpt/benda/Pikiran/pikiran-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.507776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pejalan-kaki.md",
+      "title": "Pikiran yang Berjalan Lebih Cepat dari Pejalan Kaki",
+      "path": "chatgpt/benda/Pikiran/pikiran-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.509205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pelangi-sore.md",
+      "title": "Pelangi Sore dan Pikiran yang Terlalu Sibuk untuk Sadar",
+      "path": "chatgpt/benda/Pikiran/pikiran-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.509205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pembaca-berita.md",
+      "title": "Pengumuman Berita dan Pikiran yang Tersesat di Antara Mereka",
+      "path": "chatgpt/benda/Pikiran/pikiran-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.509205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penemuan-bersejarah.md",
+      "title": "Kebohongan Terbesar dalam Sejarah Panci Pembuat Sup",
+      "path": "chatgpt/benda/Pikiran/pikiran-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.510777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-pengetahuan-trivia.md",
+      "title": "Klub Trivia di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Pikiran/pikiran-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.510777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penggemukan-ternak.md",
+      "title": "Revolusi Pikiran dan Sapi Gemuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.510777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penghuni-apartemen.md",
+      "title": "Pikiran Kolektif di Lantai Tujuh",
+      "path": "chatgpt/benda/Pikiran/pikiran-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.511779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penghuni-gua.md",
+      "title": "Pikiran yang Tersesat di Gua Wyrmpuddle",
+      "path": "chatgpt/benda/Pikiran/pikiran-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.512489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penjual-kaki-lima.md",
+      "title": "Pikiran yang Terpecah di Warung Pecel Lele",
+      "path": "chatgpt/benda/Pikiran/pikiran-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.512489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penyakit-karangan.md",
+      "title": "Pikiran yang Terjebak di Klinik Kesehatan Mental yang Salah",
+      "path": "chatgpt/benda/Pikiran/pikiran-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.513492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-penyu.md",
+      "title": "Penyu yang Berpikir Dua Kali Sebelum Sarapan",
+      "path": "chatgpt/benda/Pikiran/pikiran-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.513492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perang-makanan.md",
+      "title": "Perang Makanan di Pikiran yang Tertata",
+      "path": "chatgpt/benda/Pikiran/pikiran-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.513492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dan Pikiran yang Tidak Sengaja Tertukar",
+      "path": "chatgpt/benda/Pikiran/pikiran-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.514722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-perbaikan-jalan.md",
+      "title": "Jalan Pikiran yang Aspal",
+      "path": "chatgpt/benda/Pikiran/pikiran-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.515130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-perbaikan-rumah.md",
+      "title": "Renovasi Pikiran dan Dinding yang Runtuh",
+      "path": "chatgpt/benda/Pikiran/pikiran-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.515130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-percabangan-jalan-yang-membingungkan.md",
+      "title": "Paradoks di Persimpangan Jalan",
+      "path": "chatgpt/benda/Pikiran/pikiran-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.515130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perikanan.md",
+      "title": "Pikiran yang Basah dan Ikan yang Bijaksana",
+      "path": "chatgpt/benda/Pikiran/pikiran-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.516587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-perisa-makanan-buatan.md",
+      "title": "Pikiran yang Mengolah dan Lidah yang Berbohong",
+      "path": "chatgpt/benda/Pikiran/pikiran-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.517150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perjalaman-antariksa.md",
+      "title": "Pikiran di Antariksa dan Dilema Kantin Kosmik",
+      "path": "chatgpt/benda/Pikiran/pikiran-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.517884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-perjalanan-darat.md",
+      "title": "Filosofi Sepatu Kiri di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Pikiran/pikiran-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.517884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perjalanan-laut.md",
+      "title": "Kapal Selam dan Pikiran yang Kelewat Pintar",
+      "path": "chatgpt/benda/Pikiran/pikiran-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.517884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-perjalanan-udara.md",
+      "title": "Pikiran yang Terbang Lebih Cepat dari Pesawat",
+      "path": "chatgpt/benda/Pikiran/pikiran-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.519205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-permainan-kartu.md",
+      "title": "Keajaiban Klub Kartu dan Pikiran yang Membingungkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.519205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-permainan-sulap.md",
+      "title": "Pesulap dan Pikiran yang Terlalu Cerdas untuk Dunia Ini",
+      "path": "chatgpt/benda/Pikiran/pikiran-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.520094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-permainan-ular-tangga.md",
+      "title": "Seminar Strategi Ular Tangga dan Pikiran Manusia Modern",
+      "path": "chatgpt/benda/Pikiran/pikiran-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.520094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-permen-coklat.md",
+      "title": "Pikiran Manusia dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Pikiran/pikiran-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.521097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-permen-rasa-baru.md",
+      "title": "Pikiran Manusia dan Revolusi Permen Rasa Baru di Dunia Kuliner",
+      "path": "chatgpt/benda/Pikiran/pikiran-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.521490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-persaingan-antar-kementrian.md",
+      "title": "Revolusi Tisu Toilet Antar Kementerian",
+      "path": "chatgpt/benda/Pikiran/pikiran-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.521490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Diskusi Pikiran Ayam dan Ikan Lumba-Lumba",
+      "path": "chatgpt/benda/Pikiran/pikiran-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.521490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Rahasia untuk Tanaman yang Bosan",
+      "path": "chatgpt/benda/Pikiran/pikiran-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.522492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-pesawat-antik.md",
+      "title": "Pesawat Tua dan Pikiran yang Tidak Sengaja Terbang",
+      "path": "chatgpt/benda/Pikiran/pikiran-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.523687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-pesta-tidak-jelas.md",
+      "title": "Pikiran dan Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Pikiran/pikiran-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.523687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-peta-dunia.md",
+      "title": "Pikiran Peta Dunia dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Pikiran/pikiran-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.524688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-petir-menyambar.md",
+      "title": "Pikiran yang Tersambar Petir",
+      "path": "chatgpt/benda/Pikiran/pikiran-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.525642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-piano.md",
+      "title": "Konser Pikiran dan Piano yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pikiran/pikiran-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.525642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pintu-gerbang.md",
+      "title": "Pikiran Pintar dan Gerbang yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Pikiran/pikiran-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.526646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-piring-terbang.md",
+      "title": "Pikiran yang Menyalahkan Piring Terbang",
+      "path": "chatgpt/benda/Pikiran/pikiran-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.526646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pisau.md",
+      "title": "Pisau Berpikir dan Pikiran yang Tajam",
+      "path": "chatgpt/benda/Pikiran/pikiran-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.527646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pistol-air.md",
+      "title": "Pikiran dan Pistol Air",
+      "path": "chatgpt/benda/Pikiran/pikiran-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.527646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pizza.md",
+      "title": "Pikiran, Pizza, dan Klub \"Duh!\"",
+      "path": "chatgpt/benda/Pikiran/pikiran-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.528757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-plester-luka.md",
+      "title": "Plester Luka dan Pikiran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.528757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-pohon-tertinggi.md",
+      "title": "Konferensi Pikiran dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Pikiran/pikiran-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.529785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-politik-nasional.md",
+      "title": "Revolusi Serius Teh Panas dan Otak Nasional",
+      "path": "chatgpt/benda/Pikiran/pikiran-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.529785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-pomade.md",
+      "title": "Strategi Pomade Dalam Revolusi Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.530812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-poster-pengumuman.md",
+      "title": "Pikiran yang Terjebak dalam Poster Pengumuman",
+      "path": "chatgpt/benda/Pikiran/pikiran-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.530812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-printer-makanan-3D.md",
+      "title": "Pikiran di Balik Pasta Carbonara Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.531859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-procrastination.md",
+      "title": "Dilema Besar dalam Memilih Warna Dinding",
+      "path": "chatgpt/benda/Pikiran/pikiran-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.531859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-protein-shake.md",
+      "title": "Pikiran, Protein Shake, dan Misteri Gym Paling Aneh",
+      "path": "chatgpt/benda/Pikiran/pikiran-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.531859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-pupuk-kandang.md",
+      "title": "Pikiran, Pupuk Kandang, dan Misteri Lahan Subur",
+      "path": "chatgpt/benda/Pikiran/pikiran-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.532886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-putri-duyung.md",
+      "title": "Sebuah Pikiran yang Berbisik di Tepi Laut",
+      "path": "chatgpt/benda/Pikiran/pikiran-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.532886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rakit.md",
+      "title": "Pikiran dan Rakit yang Saling Berusaha Memahami",
+      "path": "chatgpt/benda/Pikiran/pikiran-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.533920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rambu-lalu-lintas-baru.md",
+      "title": "Pikiran Liar di Balik Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Pikiran/pikiran-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.533920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rambut-palsu.md",
+      "title": "Misteri Wig yang Membingungkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.534946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-ramuan-minuman.md",
+      "title": "Pikiran yang Tercampur dalam Segelas Minuman",
+      "path": "chatgpt/benda/Pikiran/pikiran-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.534946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ransum-makanan.md",
+      "title": "Ketika Pikiran Dihadapkan dengan Ransum Makanan Tak Terduga",
+      "path": "chatgpt/benda/Pikiran/pikiran-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.534946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rasa-malas.md",
+      "title": "Klub Renungan Sofa dan Misteri Kaus Kaki Hilang",
+      "path": "chatgpt/benda/Pikiran/pikiran-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.535974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rasa-penasaran.md",
+      "title": "Misteri Kunci yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Pikiran/pikiran-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.537001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-rasi-bintang.md",
+      "title": "Klub Diskusi Pikiran dan Rasi Bintang yang Memusingkan",
+      "path": "chatgpt/benda/Pikiran/pikiran-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.537001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-rawa-yang-seram.md",
+      "title": "Rawa dan Pikiran yang Tidak Sepantasnya Berdampingan",
+      "path": "chatgpt/benda/Pikiran/pikiran-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.537001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-rejeki-nomplok.md",
+      "title": "Pikiran Uang dan Dosa Kecil Kue Bolu",
+      "path": "chatgpt/benda/Pikiran/pikiran-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.538035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-reklamasi-pantai.md",
+      "title": "Pikiran Pasir dan Birokrasi Pantai",
+      "path": "chatgpt/benda/Pikiran/pikiran-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.538035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rempah-rempah.md",
+      "title": "Bumbu Rahasia di Dalam Kepala",
+      "path": "chatgpt/benda/Pikiran/pikiran-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.539062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-rental-kendaraan-aneh.md",
+      "title": "Pikiran Seharga Sewa Kendaraan Per Jam",
+      "path": "chatgpt/benda/Pikiran/pikiran-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.539062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-resep-nenek.md",
+      "title": "Warisan Kuliner dan Pikiran yang Menyelinap",
+      "path": "chatgpt/benda/Pikiran/pikiran-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.540142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-restoran.md",
+      "title": "Restoran Pikiran Dengan Menu Tak Terlihat",
+      "path": "chatgpt/benda/Pikiran/pikiran-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.540142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-ribuan-akun-gmail.md",
+      "title": "Revolusi Pikiran dan Spam Gmail yang Menggila",
+      "path": "chatgpt/benda/Pikiran/pikiran-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.541172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-robot.md",
+      "title": "Dilema Robot Psikolog dan Pikiran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.541172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-rumah-kosong.md",
+      "title": "Pikiran yang Berpindah dan Rumah yang Tak Pernah Dihuni",
+      "path": "chatgpt/benda/Pikiran/pikiran-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.541172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-rusa.md",
+      "title": "Pikiran yang Berlari Lebih Cepat dari Rusa",
+      "path": "chatgpt/benda/Pikiran/pikiran-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.542205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sambal-pedas.md",
+      "title": "Pikiran yang Membara di Warung Sambal Pak Jabrik",
+      "path": "chatgpt/benda/Pikiran/pikiran-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.542205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kecamuk Pikiran Seorang Ninja yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.543233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sarung-tangan.md",
+      "title": "Sarung Tangan yang Membaca Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.543233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-science-fiction.md",
+      "title": "Mesin Pemikir dan Dilema Teh Hijau",
+      "path": "chatgpt/benda/Pikiran/pikiran-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.544260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sejarah.md",
+      "title": "Pikiran yang Nyasar di Museum Sejarah Nasional",
+      "path": "chatgpt/benda/Pikiran/pikiran-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.544260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Pikiran Gelap dan Strategi Kejahatan",
+      "path": "chatgpt/benda/Pikiran/pikiran-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.544260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-selfie.md",
+      "title": "Pikiran di Balik Selfie yang Hilang",
+      "path": "chatgpt/benda/Pikiran/pikiran-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.545288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-semak-belukar.md",
+      "title": "Pikiran yang Berkeliaran di Antara Semak Belukar",
+      "path": "chatgpt/benda/Pikiran/pikiran-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.545288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-semboyan-perusahaan.md",
+      "title": "Pikiran Kreatif dan Slogan Perusahaan",
+      "path": "chatgpt/benda/Pikiran/pikiran-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.546346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-senapan-mainan.md",
+      "title": "Pikiran yang Diperdebatkan dan Senapan Mainan Berbahaya",
+      "path": "chatgpt/benda/Pikiran/pikiran-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.546346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-seniman-jalanan.md",
+      "title": "Pikiran-Pikiran yang Melukis Trotoar",
+      "path": "chatgpt/benda/Pikiran/pikiran-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.546346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Sepatu Hak Tinggi yang Menginjak Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.547372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sepatu-roda.md",
+      "title": "Pikiran yang Meluncur di Atas Roda",
+      "path": "chatgpt/benda/Pikiran/pikiran-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.548174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sepeda-onthel.md",
+      "title": "Pikiran Miring dan Sepeda Onthel Berkecepatan Rendah",
+      "path": "chatgpt/benda/Pikiran/pikiran-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.548174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-serangan-hama.md",
+      "title": "Hama Pikiran dan Insiden di Desa Sempit Sempurna",
+      "path": "chatgpt/benda/Pikiran/pikiran-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.549176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-serangga.md",
+      "title": "Seminar Pikiran dan Kepik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pikiran/pikiran-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.549176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-siaran-radio.md",
+      "title": "Pikiran yang Tersesat di Frekuensi 108.9",
+      "path": "chatgpt/benda/Pikiran/pikiran-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.550215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sinar-laser.md",
+      "title": "Pikiran Jenius dan Laser yang Melenceng",
+      "path": "chatgpt/benda/Pikiran/pikiran-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.550215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-singkongubi.md",
+      "title": "Misteri Ubi dan Pikiran yang Tersesat di Desa Sentulwangi",
+      "path": "chatgpt/benda/Pikiran/pikiran-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.551216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sinyal-asap.md",
+      "title": "Pikiran yang Asap dan Asap yang Berpikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.551733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sirkus.md",
+      "title": "Pikiran yang Terjebak dalam Sirkus",
+      "path": "chatgpt/benda/Pikiran/pikiran-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.551733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sistem-operasi-DOS.md",
+      "title": "Pikiran yang Terkunci dalam DOS: Sebuah Kisah Absurd tentang Kesalahpahaman Digital",
+      "path": "chatgpt/benda/Pikiran/pikiran-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.551733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sketsa-wajah.md",
+      "title": "Kantor Konsultasi Pikiran dan Sketsa Wajah",
+      "path": "chatgpt/benda/Pikiran/pikiran-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.552735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-skripsi-mahasiswa.md",
+      "title": "Seminar Skripsi dan Pikiran yang Berdebat",
+      "path": "chatgpt/benda/Pikiran/pikiran-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.552735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Pikiran yang Berkelana",
+      "path": "chatgpt/benda/Pikiran/pikiran-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.553934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sound-effects.md",
+      "title": "Pikiran Berbunyi dan Misteri Suara-Suara",
+      "path": "chatgpt/benda/Pikiran/pikiran-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.553934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-spidol-warna.md",
+      "title": "Pikiran yang Hobi Mewarnai",
+      "path": "chatgpt/benda/Pikiran/pikiran-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.553934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-studi-tur-murid-murid-SD.md",
+      "title": "Pikiran Superkompleks di Balik Studi Tur SD ke Pabrik Kertas Bekas",
+      "path": "chatgpt/benda/Pikiran/pikiran-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.554936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Anjing di Tengah Kota",
+      "path": "chatgpt/benda/Pikiran/pikiran-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.554936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-suara-bising.md",
+      "title": "Pikiran yang Berisik dan Kopi yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Pikiran/pikiran-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.556178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-suara-jangkrik.md",
+      "title": "Konser Jangkrik dan Pikiran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Pikiran/pikiran-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.556178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sumber-energi.md",
+      "title": "Konferensi Pikiran dan Energi: Revolusi Kopi Tanpa Kafein",
+      "path": "chatgpt/benda/Pikiran/pikiran-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.556942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-sumpit.md",
+      "title": "Pikiran yang Terjebak di Restoran Sushi",
+      "path": "chatgpt/benda/Pikiran/pikiran-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.556942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sungai.md",
+      "title": "Pikiran yang Mengalir Seperti Sungai",
+      "path": "chatgpt/benda/Pikiran/pikiran-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.556942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-sunyi-senyap.md",
+      "title": "Kantor Konsultan Pikiran dan Keheningan",
+      "path": "chatgpt/benda/Pikiran/pikiran-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.557944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-supermarket.md",
+      "title": "Pikiran yang Tersesat di Lorong Diskon",
+      "path": "chatgpt/benda/Pikiran/pikiran-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.557944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-supernova-bintang.md",
+      "title": "Pikiran yang Meledak dan Supernova yang Tersinggung",
+      "path": "chatgpt/benda/Pikiran/pikiran-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.559261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-surat-dalam-botol.md",
+      "title": "Pikiran yang Terjebak di Pantai Masalah",
+      "path": "chatgpt/benda/Pikiran/pikiran-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.559261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-surplus-panen.md",
+      "title": "Pikiran yang Terlalu Subur",
+      "path": "chatgpt/benda/Pikiran/pikiran-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.559261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-suvenir-wisata.md",
+      "title": "Pikiran yang Terjebak di Toko Suvenir",
+      "path": "chatgpt/benda/Pikiran/pikiran-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.560484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-taman-bunga-liar.md",
+      "title": "Pikiran Liar di Taman Bunga yang Lebih Liar Lagi",
+      "path": "chatgpt/benda/Pikiran/pikiran-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.561211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tambak-ikan.md",
+      "title": "Revolusi Pikiran di Tambak Ikan",
+      "path": "chatgpt/benda/Pikiran/pikiran-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.561211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tanaman-karnivora.md",
+      "title": "Pikiran yang Dimakan dan Tanaman yang Berpikir",
+      "path": "chatgpt/benda/Pikiran/pikiran-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.562213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tanaman-langka.md",
+      "title": "Klub Pikiran di Kebun Botani",
+      "path": "chatgpt/benda/Pikiran/pikiran-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.562213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pikiran yang Menjadi Tanaman dan Sebaliknya",
+      "path": "chatgpt/benda/Pikiran/pikiran-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.562213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tanda-baca-tambahan.md",
+      "title": "Ketika Tanda Baca Menjadi Masalah Negara",
+      "path": "chatgpt/benda/Pikiran/pikiran-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.563489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tanda-tangan.md",
+      "title": "Pikiran yang Tertanda",
+      "path": "chatgpt/benda/Pikiran/pikiran-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.563489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tarian-hujan.md",
+      "title": "Pikiran yang Menari di Tengah Hujan",
+      "path": "chatgpt/benda/Pikiran/pikiran-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.563489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tas-belanja.md",
+      "title": "Pikiran yang Berbelanja",
+      "path": "chatgpt/benda/Pikiran/pikiran-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.564718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tata-bahasa.md",
+      "title": "Seminar Bahasa dan Pikiran yang Terlalu Jenius untuk Dimengerti",
+      "path": "chatgpt/benda/Pikiran/pikiran-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.564718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-teka-teki.md",
+      "title": "Misteri Kecerdasan Kopi Dingin",
+      "path": "chatgpt/benda/Pikiran/pikiran-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.564718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-telegram.md",
+      "title": "Pikiran yang Kehilangan Sinyal",
+      "path": "chatgpt/benda/Pikiran/pikiran-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.565720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-telepati.md",
+      "title": "Pikiran yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Pikiran/pikiran-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.566451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-telur-mata-sapi.md",
+      "title": "Perdebatan Filosofis di Balik Wajan",
+      "path": "chatgpt/benda/Pikiran/pikiran-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.566451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tenaga-nuklir.md",
+      "title": "Pikiran yang Meledak-Ledak",
+      "path": "chatgpt/benda/Pikiran/pikiran-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.566451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-teropong.md",
+      "title": "Klub Teropong dan Pikiran yang Terlalu Tajam",
+      "path": "chatgpt/benda/Pikiran/pikiran-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.567492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tersandung.md",
+      "title": "Pikiran Tersandung di Toko Sepatu",
+      "path": "chatgpt/benda/Pikiran/pikiran-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.567492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tidur.md",
+      "title": "Seminar Pikiran dan Tidur yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Pikiran/pikiran-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.568658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-toko-buku-loak.md",
+      "title": "Pikiran yang Tersesat di Antara Rak Usang",
+      "path": "chatgpt/benda/Pikiran/pikiran-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.568658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tokoh-figuran.md",
+      "title": "Pikiran yang Mendadak Jadi Pekerjaan Sambilan",
+      "path": "chatgpt/benda/Pikiran/pikiran-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.568658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Setuju yang Membuat Anda Ragu",
+      "path": "chatgpt/benda/Pikiran/pikiran-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.570113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-traktiran.md",
+      "title": "Pikiran yang Lapar dan Traktiran yang Berbahaya",
+      "path": "chatgpt/benda/Pikiran/pikiran-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.570113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-traktor.md",
+      "title": "Traktor yang Membajak Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.571114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-trenggiling.md",
+      "title": "Trenggiling dan Pikiran yang Menolak Bersatu",
+      "path": "chatgpt/benda/Pikiran/pikiran-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.571114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tulisan-sandi.md",
+      "title": "Kode Rahasia di Balik Seminar Membosankan",
+      "path": "chatgpt/benda/Pikiran/pikiran-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.571114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-turis-dari-planet-lain.md",
+      "title": "Turis Kosmik dan Pikiran yang Berantakan",
+      "path": "chatgpt/benda/Pikiran/pikiran-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.572400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-udara-pegunungan.md",
+      "title": "Misteri Pikiran yang Terjebak di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Pikiran/pikiran-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.572400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-ukiran-tangan.md",
+      "title": "Keajaiban Ukiran Pikiran di Desa Berbatu",
+      "path": "chatgpt/benda/Pikiran/pikiran-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.572400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-vampir.md",
+      "title": "Klub Pikiran Vampir dan Masalah Etika Penyerapan Ingatan",
+      "path": "chatgpt/benda/Pikiran/pikiran-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.573958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-vitamin-C.md",
+      "title": "Pikiran Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Pikiran/pikiran-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.573958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-waktu.md",
+      "title": "Teka-Teki Kalender yang Selalu Maju Tapi Tidak Pernah Mundur",
+      "path": "chatgpt/benda/Pikiran/pikiran-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.573958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-warung-pojok.md",
+      "title": "Pikiran yang Tersesat di Warung Pojok",
+      "path": "chatgpt/benda/Pikiran/pikiran-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.574960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Rahasia Kebiasaan Malam",
+      "path": "chatgpt/benda/Pikiran/pikiran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.575659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-wisata-alam.md",
+      "title": "Piknik Pikiran dan Misteri Ke Mana Perginya Tas Ransel",
+      "path": "chatgpt/benda/Pikiran/pikiran-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.575659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-wisata-kota.md",
+      "title": "Pikiran yang Tersesat di Kota Sendiri",
+      "path": "chatgpt/benda/Pikiran/pikiran-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.576661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-zebra.md",
+      "title": "Ketika Zebra Menjadi Terapis Pikiran",
+      "path": "chatgpt/benda/Pikiran/pikiran-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.576661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-zombie.md",
+      "title": "Seminar Otak dan Gelombang Zombie",
+      "path": "chatgpt/benda/Pikiran/pikiran-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.576661+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1729,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1729,
+  "lastUpdated": "2025-05-09T03:23:24.164287+00:00"
+}

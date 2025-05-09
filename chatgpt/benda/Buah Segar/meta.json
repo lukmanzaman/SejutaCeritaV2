@@ -1,0 +1,3512 @@
+{
+  "name": "Buah Segar",
+  "path": "chatgpt/benda/Buah Segar",
+  "files": [
+    {
+      "name": "buah-segar-Ayam.md",
+      "title": "Ayam Segar dan Kompetisi Buah Terlarang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.862501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Balon-Udara.md",
+      "title": "Festival Buah Langit: Sebuah Kisah Balon dan Pisang Terbang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.863009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Ban-Bekas.md",
+      "title": "Petualangan Klub Penyegar dan Penggulung",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.863535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Bantal-Guling.md",
+      "title": "Kompetisi Buah Segar dan Bantal Guling Nasional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.863535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Batu-Bata.md",
+      "title": "Kompetisi Buah Segar dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.864465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Bawang-Putih.md",
+      "title": "Keajaiban Pasar Tradisional dan Misteri Bawang Putih",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.864954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Bebek.md",
+      "title": "Operasi Rahasia Bebek dan Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.865493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Beras.md",
+      "title": "Sekolah Masak Buah Segar dan Beras: Ketika Kuliner Bertemu Filosofi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.865493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Botol-Kaca.md",
+      "title": "Kompetisi Buah Segar dan Botol Kaca Lintas Pasar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.866505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Buku-Catatan.md",
+      "title": "Buah Segar dan Rahasia Buku Catatan Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.866505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Bunga-Mawar.md",
+      "title": "Misteri Aroma Stroberi Mawar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.867389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Cendol.md",
+      "title": "Cendol dan Konspirasi Buah Segar di Pasar Tengah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.867932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Cermin.md",
+      "title": "Misteri Pisang yang Selalu Kembali",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.867932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Cokelat-Batangan.md",
+      "title": "Kompetisi Buah Segar dan Cokelat Batangan yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.868900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Daftar-belanja.md",
+      "title": "Sebuah Kesalahan Fatal di Pasar Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.869382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Dasi-Kupu-kupu.md",
+      "title": "Kejutan Pesta Buah dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.869382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Donat.md",
+      "title": "Klub Donat dan Jeruk yang Tak Disangka",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.870384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Drama-Radio.md",
+      "title": "Misteri Buah dan Drama Radio di Pasar Tradisional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.870384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Ember-air.md",
+      "title": "Kompetisi Buah Segar dan Ember Air di Desa Serba Salah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.870384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Gamelan.md",
+      "title": "Konser Jeruk dan Gamelan untuk Kemakmuran Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.871941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Gelas.md",
+      "title": "Klub Rahasia untuk Buah dan Gelas",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.871941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Gudang.md",
+      "title": "Gudang Rahasia Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.872873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Halaman-rumah.md",
+      "title": "Misteri Mangga yang Tiba-Tiba Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.872873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Ikan-tuna.md",
+      "title": "Kompetisi Kuliner Tuna dan Buah-Buahan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.873791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Jalan-Setapak.md",
+      "title": "Misteri Peta Jeruk dan Jalan Setapak yang Menyesatkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.873791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Jam-Dinding.md",
+      "title": "Konspirasi Pisang dan Jam Dinding",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.873791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Jendela.md",
+      "title": "Kompetisi Buah Segar Melalui Jendela",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.874792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Jeruk.md",
+      "title": "Konspirasi Jeruk dan Revolusi Salad Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.874792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kacang.md",
+      "title": "Persekongkolan Pisang dan Kacang di Pasar Tradisional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.876113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kalkulator.md",
+      "title": "Misteri Kalkulator dan Buah Segar di Toko Buah Pak Sobron",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.876903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kambing.md",
+      "title": "Jeruk, Kambing, dan Aroma Persahabatan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.877467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Kasur.md",
+      "title": "Persekongkolan Buah dan Kasur di Kota Pinggiran",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.877931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kebun-binatang.md",
+      "title": "Strategi Pisang dan Revolusi Jeruk di Kebun Binatang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.877931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Keju.md",
+      "title": "Rahasia Klub Keju dan Buah-Buahan Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.878915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kendi-Tanah-Liat.md",
+      "title": "Misteri Buah Segar dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.878915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Kentang-Goreng.md",
+      "title": "Perseteruan Epik Buah Segar dan Kentang Goreng di Festival Makanan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.878915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Kerajinan-tangan.md",
+      "title": "Klub Jeruk Tangan dan Misteri Pisau Ukir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.880116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Keranjang.md",
+      "title": "Keranjang Buah dari Klub Detektif Amatir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.880116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Kereta-Api.md",
+      "title": "Stasiun Jeruk Manis dan Misteri Kereta Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.881576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kertas.md",
+      "title": "Pelajaran Hidup dari Pisang dan Lembar Kertas A4",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.882131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kipas-Angin.md",
+      "title": "Strategi Angin Segar di Tengah Kebun Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.882131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kopi-Bubuk.md",
+      "title": "Perseteruan Kopi dan Buah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.883176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Korek-Api.md",
+      "title": "Korek Api dan Persaingan Buah-Buahan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.883722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Kue-lebaran.md",
+      "title": "Buah Segar dan Kue Lebaran di Tengah Skema Kompetisi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.883722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Kunci-Gembok.md",
+      "title": "Misteri Buah Segar dan Kunci Gembok",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.884755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Lampu-Minyak.md",
+      "title": "Konspirasi Lampu Minyak dan Kerajaan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.884755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Lem-Uhu.md",
+      "title": "Revolusi Rasa dan Perekat Ajaib",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.885803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Lilin.md",
+      "title": "Konspirasi Lilin dan Buah-buahan Segar di Desa Pincuk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.886347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Lonceng.md",
+      "title": "Pasar Buah dan Kompetisi Lonceng Terbising",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.886347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Madu-Murni.md",
+      "title": "Kompetisi Madu Murni dan Persatuan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.887311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Mainan-Anak-anak.md",
+      "title": "Perang Stroberi dan Kereta Mainan yang Tak Terbendung",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.887796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Mangga.md",
+      "title": "Kompetisi Buah Segar Teraneh di Desa Tanjung Lezat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.888288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Meja.md",
+      "title": "Kompetisi Meja dan Buah: Duel Paling Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.888288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Menu-sarapan.md",
+      "title": "Kompetisi Sarapan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.888288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Mie-Instan.md",
+      "title": "Persekongkolan Rahasia Buah Segar dan Mie Instan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.889695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Nanas-Kaleng.md",
+      "title": "Perang Dingin di Antara Buah Segar dan Nanas Kaleng",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.889695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Nyamuk.md",
+      "title": "Kerajaan Tropis dan Komite Nyamuk Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.890811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Obeng.md",
+      "title": "Obeng, Buah Segar, dan Sebuah Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.890811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Oreo.md",
+      "title": "Perjalanan Epik Sang Pakar Smoothie",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.891869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Pakan-Ternak.md",
+      "title": "Persekongkolan Buah dan Pakan di Ladang Pak Suripto",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.892963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Paku.md",
+      "title": "Kompetisi Buah Segar dan Paku yang Mengguncang Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.892963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Panci.md",
+      "title": "Bagaimana Panci dan Buah Segar Menyelesaikan Krisis Rapat Komunitas",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.892963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Patung.md",
+      "title": "Festival Jeruk dan Patung Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.894382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Pelelangan.md",
+      "title": "Lelang Buah Termahal yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.894382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Permen-Karet.md",
+      "title": "Akademi Buah Segar dan Permen Karet",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.894382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Piring.md",
+      "title": "Misteri di Balik Kompetisi Piring dan Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.895974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Pisang.md",
+      "title": "Klub Eksklusif Sejuta Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.896480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Pohon-kelapa.md",
+      "title": "Misteri Klub Pecinta Buah dan Pohon Kelapa yang Nyentrik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.896480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Roti-Bakar.md",
+      "title": "Kejahatan Roti Bakar dan Konspirasi Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.897440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Roti-Tawar.md",
+      "title": "Konspirasi Besar di Balik Toko Buah Segar dan Roti Tawar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.897941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Sabun.md",
+      "title": "Kafe Buah dan Sabun, Tempat Nongkrong Paling \"Segar\"",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.897941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sandal-Jepit.md",
+      "title": "Kompetisi Sandal Jepit dan Buah Tropis: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.897941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sapi.md",
+      "title": "Mangga yang Tidak Mau Dimakan dan Sapi yang Tak Sengaja Jadi Peneliti",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.899306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sapu-Lidi.md",
+      "title": "Kompetisi Sapu Lidi dan Buah Segar di Desa Kringet",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.900361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Selai-Kacang.md",
+      "title": "Kompetisi Dapur Misterius yang Mengubah Hidup",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.900774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Selang-Air.md",
+      "title": "Kebun Buah Segar dan Misteri Selang Air yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.901369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Semangka.md",
+      "title": "Konspirasi Semangka di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.901947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sendok-garpu.md",
+      "title": "Konspirasi Salad Buah di Desa Sendok Garpu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.902514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sepatu.md",
+      "title": "Kompetisi Sepatu Jeruk yang Absurdius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.903036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Setrika.md",
+      "title": "Seminar Penyetrikaan Buah untuk Masa Depan Cerah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.903036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Sikat-Gigi.md",
+      "title": "Kejuaraan Buah Segar dan Sikat Gigi di Desa Gigi Manis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.903036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sisir.md",
+      "title": "Misteri Sisir dan Pisang yang Tidak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.904365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Sofa.md",
+      "title": "Kompetisi Sofa dan Buah-Buahan Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.904939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sosis.md",
+      "title": "Festival Kuliner dan Konspirasi Sosis Berbuah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.905485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Sprei.md",
+      "title": "Misteri Sprei dan Buah Segar di Festival Tidur Tahunan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.905485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Susu-Kaleng.md",
+      "title": "Kompetisi Kuliner Antar Desa dengan Misteri Susu Kaleng dan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.905485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Tanaman-hias.md",
+      "title": "Buah-Buahan, Tanaman Hias, dan Klub Rahasia di Balik Tukang Sayur",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.906895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Pisang yang Tidak Pernah Lembek",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.906895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Teh-Hijau.md",
+      "title": "Persekongkolan Epik Antara Buah Segar dan Teh Hijau",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.906895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Telur-Asin.md",
+      "title": "Klub Gastronomi Rahasia dan Konspirasi Telur Asin",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.908288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Tempe-Bacem.md",
+      "title": "Petualangan Tempe Bacem dan Pasar Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.909560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Terompet.md",
+      "title": "Orkestra Jeruk dan Rahasia yang Terungkap",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.910442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Topi-Jerami.md",
+      "title": "Persekongkolan Topi Jerami dan Pasar Buah Rahasia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.910442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Uang-receh.md",
+      "title": "Persekongkolan Pisang dan Koin Lima Ratus",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.911504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Udang-Goreng.md",
+      "title": "Kompetisi Kuliner Paling Absurdi di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.912084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-Wortel.md",
+      "title": "Konspirasi Vitamin di Balik Layar Restoran Vegan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.912084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-Yoghurt.md",
+      "title": "Konspirasi Buah Segar dan Yoghurt di Desa Tropikajaya",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.912084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-action-figure.md",
+      "title": "Operasi Rahasia Buah Persik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.913621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-akrobat.md",
+      "title": "Sirkus Tropis dan Kompetisi Pisang Terbang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.914140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-akuarium.md",
+      "title": "Strategi Rahasia Jeruk dan Akuarium Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.914690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-album-foto.md",
+      "title": "Buah Segar dan Album Foto di Balik Perburuan Warisan Keluarga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.915330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-alien-miskroskopis.md",
+      "title": "Rahasia Buah Segar yang Terlalu Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.915902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-alternatif-dari-internet.md",
+      "title": "Kompetisi Buah Segar dan Internet yang Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.916415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-alun-alun.md",
+      "title": "Kompetisi Buah Segar di Tengah Alun-Alun yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.916415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-alur-cerita.md",
+      "title": "Insiden Buah Segar yang Menggoyang Pasar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.916415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-anggota-DPR.md",
+      "title": "Skandal Jeruk di Bawah Meja",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.917624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-angin-ribut.md",
+      "title": "Festival Jeruk Tropis dan Angin Ribut yang Tidak Pernah Terlihat Sebelumnya",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.918371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-angin.md",
+      "title": "Kegilaan di Pasar Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.918865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-anjing-laut.md",
+      "title": "Misteri Jeruk yang Selalu Basah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.919422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-arsip-digital.md",
+      "title": "Arsip Digital dan Buah Mangga yang Terlalu Manis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.919949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-arsip-rahasia.md",
+      "title": "Misteri Jeruk di Laci Arsip",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.919949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-asam-cuka.md",
+      "title": "Kompetisi Kuliner Buah dan Cuka: Sebuah Drama Beraroma Tajam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.919949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-asuransi-yang-tidak-umum.md",
+      "title": "Apel Hijau dan Polis Aneh: Kisah Asuransi yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.920952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-audisi-superhero.md",
+      "title": "Audisi Superhero dan Konspirasi Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.920952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-awan-mendung.md",
+      "title": "Buah Segar dan Awan Mendung di Tengah Kompetisi Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.922295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ayam-goreng.md",
+      "title": "Ayam Goreng dan Revolusi Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.922866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-badai-salju.md",
+      "title": "Sebuah Kompetisi Buah Segar di Tengah Badai Salju",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.922866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bajak-laut.md",
+      "title": "Petualangan Bajak Laut dan Jeruk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.922866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-baju-baru.md",
+      "title": "Kompetisi Mode Buah dan Jahitan Fantasi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.924452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-baju-bekas.md",
+      "title": "Pasar Minggu dan Konspirasi Jeruk Bali",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.925057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-baju-hazmat.md",
+      "title": "Operasi Jeruk Bebas Kontaminasi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.925057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bakso.md",
+      "title": "Konspirasi Bakso dan Jeruk Bali",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.926298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-balsem-gosok.md",
+      "title": "Misteri Kompetisi Salad yang Penuh Aroma",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.926298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-banjir.md",
+      "title": "Festival Buah Paling Basah di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.927138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perjalanan Pisang dan Mesin Pemotong Rambut untuk Kucing Botak",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.927733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-barang-retro.md",
+      "title": "Buah Segar dan Radio Antik di Tengah Konspirasi Pasar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.928245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Buah Segar dan Sepatu untuk Ayam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.928808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bayangan.md",
+      "title": "Misteri Buah Segar dan Bayangan yang Tak Terlihat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.929307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bedak-talkum.md",
+      "title": "Misteri Buah Segar dan Bedak Talkum di Balik Lomba Memahat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.929307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-bekal-makanan.md",
+      "title": "Bekal Revolusioner: Misteri Buah Segar di Kantin Sekolah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.930301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-bekal-piknik.md",
+      "title": "Piknik Buah-Buahan dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.930301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-belalang.md",
+      "title": "Festival Buah Segar dan Konspirasi Belalang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.930301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-belanja-bulanan.md",
+      "title": "Perburuan Mangga Misterius di Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.931832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-benda-luar-angkasa-supermassive.md",
+      "title": "Konferensi Pers Buah-Buahan dan Lubang Hitam Terbesar di Alam Semesta",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.932418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-berenang.md",
+      "title": "Kompetisi Renang Buah Segar dalam Kolam Jus Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.932935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-berita-dunia.md",
+      "title": "Konferensi Pers Jeruk vs Apel dalam Krisis Ekonomi Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.933440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-berjalan-mundur.md",
+      "title": "Kompetisi Jalan Mundur dan Insiden Pisang Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.933440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-berkedip.md",
+      "title": "Klub Mata Kedip dan Jeruk Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.933440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-berkemah.md",
+      "title": "Wisata Buah Segar yang Terselubung dalam Misteri Tenda",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.934442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-berkeringat.md",
+      "title": "Kompetisi Lari Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.934442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-berlari.md",
+      "title": "Konspirasi Olahraga Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.935659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bernyanyi.md",
+      "title": "Festival Melon Bernyanyi dan Misteri Nada Fals",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.935659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bersih-bersih-mingguan.md",
+      "title": "Strategi Cerdas Menata Buah dan Bersih-Bersih",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.935659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bersin.md",
+      "title": "Konspirasi Jeruk di Balik Festival Bersin Nasional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.936661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-beruang.md",
+      "title": "Persaingan Bisnis Jus dan Seekor Beruang yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.937387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bicara-cepat.md",
+      "title": "Buah Segar dan Konferensi Rahasia di Pasar Tengah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.937387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bintang-jatuh.md",
+      "title": "Festival Buah dan Bintang yang Luar Biasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.938442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bintang-laut.md",
+      "title": "Konferensi Buah Tropis dan Bintang Laut untuk Masa Depan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.938442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-biografi.md",
+      "title": "Memoar Kiwi yang Tak Pernah Digigit",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.938442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-bioluminescence.md",
+      "title": "Festival Cahaya dan Jeruk Neon",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.939939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-biskuit.md",
+      "title": "Pertemuan Rahasia Klub Buah dan Biskuit",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.939939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bisnis-kripto-abal-abal.md",
+      "title": "Jerukcoin dan Konspirasi Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.941024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bola-plastik.md",
+      "title": "Kompetisi Luar Biasa di Taman Kota",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.941522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-bonus-pembelian.md",
+      "title": "Diskon Pisang dan Misteri Bonus Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.941522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-buah-ara.md",
+      "title": "Kompetisi Buah Segar dengan Kejutan Ara",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.942482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-buah-labu.md",
+      "title": "Strategi Besar Buah Segar dan Labu untuk Mendominasi Pasar Global",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.942482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-budaya-amerika-americana.md",
+      "title": "Festival Apel dan Misteri Jus Americana",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.943484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-budaya-jepang.md",
+      "title": "Ketika Buah Segar Menjadi Samurai",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.943484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-budaya-mesir-kuno.md",
+      "title": "Misteri Jeruk Sakral di Lembah Nil",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.943484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-budaya-mesopotamia-kuno.md",
+      "title": "Peradaban Buah Segar yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.944838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-budaya-viking.md",
+      "title": "Kompetisi Memahat Semangka di Desa Viking Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.944838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengupas Jeruk dengan Filosofi Tingkat Lanjut",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.946145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-bulan-purnama.md",
+      "title": "Kompetisi Buah Purnama di Desa Jeruk Manis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.946145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-burung-bangau.md",
+      "title": "Misteri Buah Segar dan Burung Bangau yang Mengejutkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.947051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-burung-merak.md",
+      "title": "Kompetisi Merak Tropis dan Misteri Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.947051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-burung-merpati-pos.md",
+      "title": "Persaingan Bisnis Jus dan Drama Pos Merpati",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.948053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-burung-pemakan-bangkai.md",
+      "title": "Buah Segar dan Burung Pemakan Bangkai: Sebuah Komedi Tropikal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.948581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-burung-unta.md",
+      "title": "Burung Unta di Festival Jus Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.948581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-cabai.md",
+      "title": "Perang Dingin Antar Salad Buah dan Sambal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.948581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-catatan-kecil.md",
+      "title": "Misteri Pisang yang Berbicara Lewat Catatan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.950066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-cegukan.md",
+      "title": "Klub Buah dan Misteri Cegukan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.950066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Pesta Buah dengan Aroma Gondor",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.951085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-cerita-pendek.md",
+      "title": "Misteri Buah Segar di Pasar Tersembunyi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.951840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-cerobong-asap.md",
+      "title": "Misteri Buah Segar dan Cerobong Asap",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.952347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Buah Segar di Balik Layar Restoran Eksklusif",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.952917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-danau.md",
+      "title": "Danau, Buah Segar, dan Reuni Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.953545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-daur-ulang.md",
+      "title": "Perang Pisang dan Salad yang Terlupakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.954058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-desain-font.md",
+      "title": "Tipografi Tropikal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.954058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-desain-logo.md",
+      "title": "Buah Segar dan Logo: Revolusi Branding di Pasar Tradisional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.955271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-dinding-tembok.md",
+      "title": "Misteri Jeruk Segar di Tembok Bata",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.955835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-donasisumbangan.md",
+      "title": "Strategi Buah Segar untuk Menyelesaikan Masalah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.956362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-dosen-filsafat.md",
+      "title": "Buah Segar dan Logika Ontologis di Kebun Filsafat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.956878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-drama-berseri.md",
+      "title": "Persaingan Buah-buahan dan Drama di Pasar Gila",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.957456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-drama-sekolah.md",
+      "title": "Perang Buah di Akademi Tropikalis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.957966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-drum-alat-musik.md",
+      "title": "Kompetisi Drum Buah Segar yang Mengguncang Pasar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.957966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ekonomi-global.md",
+      "title": "Buah Segar dan Perdagangan Dunia yang Mendadak Rumit",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.957966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-ensiklopedia.md",
+      "title": "Misteri Buah Segar dan Ensiklopedia yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.959275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-es-krim.md",
+      "title": "Kompetisi Es Krim Tropis dan Drama Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.960000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-es-teh.md",
+      "title": "Konspirasi Jeruk Bali dan Teori Es Teh",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.960559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-etalase-toko.md",
+      "title": "Kisah Etalase Buah Segar yang Terlalu Jujur",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.960559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-fairytaledongeng.md",
+      "title": "Pangeran Nanas dan Persekutuan Rasa Manis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.961526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-fans-club.md",
+      "title": "Klub Semangka dan Misteri Aroma Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.962070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-fenomena-pasang-surut.md",
+      "title": "Klub Buah Pasang Surut dan Misteri Jeruk yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.962070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-film-berbiaya-murah.md",
+      "title": "Buah Segar di Balik Layar Murah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.962070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-film-kartun.md",
+      "title": "Buah Segar, Film Kartun, dan Misteri Pisang yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.963278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-firaun-mesir.md",
+      "title": "Piramida Buah dan Kekacauan di Pasar Mesir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.964051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-fosil.md",
+      "title": "Klub Penyelamat Fosil dan Semangka Terakhir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.964608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-funitur-jenis-baru.md",
+      "title": "Sofa Nanas dan Meja Mangga: Revolusi Perabotan Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.965110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-galaksi-bintang.md",
+      "title": "Mangga Supernova dan Misteri Pasar Malam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.966097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-game-komputer.md",
+      "title": "Strategi Buah Tropis dalam Dunia Game",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.966097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gang-kecil.md",
+      "title": "Misteri Pisang dan Persekutuan Rahasia di Gang Buntu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.966097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-garam-himalaya.md",
+      "title": "Konspirasi Salad Buah di Desa Puncak Himalaya",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.967281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gas-mulia.md",
+      "title": "Klub Rahasia Penyuling Buah dan Gas Mulia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.967281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gaun-malam.md",
+      "title": "Perjamuan Buah Tropis dan Gaun Malam yang Licin",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.968588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gaya-hidup-alternatif.md",
+      "title": "Klub Buah Segar dan Krisis Identitas Veganisme",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.969088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gaya-potongan-rambut.md",
+      "title": "Salon Tropis dan Misteri Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.969662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gedung-bertingkat.md",
+      "title": "Konspirasi Buah Segar dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.969662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gelembung-sabun.md",
+      "title": "Lomba Sains Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.969662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-geografi.md",
+      "title": "Misteri Buah Tropis di Titik Nol Bujur",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.971082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gerakan-lambat.md",
+      "title": "Kompetisi Lari Pisang Lambat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.971082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gerhana-bulan.md",
+      "title": "Festival Buah Segar dan Gerhana Bulan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.972155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gerimis.md",
+      "title": "Gerimis dan Buah Segar di Balik Rencana Besar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.972155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-gitar.md",
+      "title": "Konser Buah Segar di Tengah Ladang Stroberi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.973245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kejadian Luar Biasa di Turnamen Golf Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.973245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gosip-selebriti.md",
+      "title": "Skandal Pisang di Tengah Pesta Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.974561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-gunung-berapi.md",
+      "title": "Lomba Buah Segar Terlarang di Kaki Gunung Lahar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.975129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-halilintar.md",
+      "title": "Perjuangan Buah Tropis Melawan Cuaca Ekstrim",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.975129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-halte-bus.md",
+      "title": "Buah Segar di Tengah Drama Halte Bus",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.976251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hantu.md",
+      "title": "Misteri Buah Segar dan Hantu Pemalu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.976251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-harapan.md",
+      "title": "Hari Ketika Pisang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.977270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-harmonika.md",
+      "title": "Konspirasi Buah Segar dan Harmonika di Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.977270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-harta-karun.md",
+      "title": "Perburuan Harta Karun Buah Segar di Kebun Penuh Konspirasi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.978270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-helm.md",
+      "title": "Helm Fantasi dan Revolusi Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.978270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hewan-purba.md",
+      "title": "Pasar Buah Segar dan Dinosaurus yang Tidak Sengaja Jadi Ahli Gizi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.978270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hujan-es.md",
+      "title": "Klub Buah dan Cuaca Ekstrem",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.979805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hukum-fisika.md",
+      "title": "Pasar Buah dan Teori Hukum Gravitasi Lokal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.979805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Huruf Baru dan Salad Buah Abadi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.979805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hutan-lebat.md",
+      "title": "Misteri Buah Segar di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.981300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-hutan-yang-lebat.md",
+      "title": "Misteri Pisang Merah di Hutan Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.981858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ikan-asin.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.981858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-ikan-hias.md",
+      "title": "Kompetisi Buah Segar dan Ikan Hias yang Nyaris Memecah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.982824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ikan-hiu.md",
+      "title": "Kompetisi Juara Jus dan Hiu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.982824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ikan-mas.md",
+      "title": "Kejadian Aneh di Pasar Buah dan Kolam Ikan Mas",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.982824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-isi-dompet.md",
+      "title": "Pertarungan Epik di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.984154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Buah Persik yang Terlalu Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.984154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-isyarat-tangan.md",
+      "title": "Kompetisi Apel dan Jempol",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.984154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-iuran-warga.md",
+      "title": "Festival Buah Segar dan Iuran Warga yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.985304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-jalan-buntu.md",
+      "title": "Jalan Buntu dan Pepaya Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.985304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-jasa-pencucian.md",
+      "title": "Misteri Buah Segar dan Rahasia Mesin Cuci Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.986732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Buah Segar di Pasar Dini Hari",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.986732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-joged-dangdut.md",
+      "title": "Festival Mangga dan Dangdut: Ketika Buah dan Musik Bersatu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.987734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-junk-food.md",
+      "title": "Perang Dingin Antara Salad Buah dan Burger Goreng",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.987734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kabut-tebal.md",
+      "title": "Kabut Tebal dan Buah Segar di Desa Terpencil",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.987734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kacamata-baca.md",
+      "title": "Misteri Buah Tropis dan Kacamata yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.989043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kacamata.md",
+      "title": "Misteri Buah Segar dan Kacamata di Pasar Sayur Modern",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.989043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Buah Segar Terbesar di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.990064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kamus.md",
+      "title": "Konspirasi Kamus dan Buah-Buahan di Pasar Pagi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.990064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kantin-sekolah.md",
+      "title": "Kantin dan Konspirasi Pisang Lenyap",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.990064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kantong-baju.md",
+      "title": "Misteri Buah Segar di Kantong Baju",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.991411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kapal-karam.md",
+      "title": "Perompak Buah Tropis dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.991411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kapal-pesiar.md",
+      "title": "Liburan Tropis dan Perseteruan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.992412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kapal-selam.md",
+      "title": "Misteri Buah Tropis di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.992412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-karakter-NPC.md",
+      "title": "Pasar Buah dan Misteri NPC yang Tidak Pernah Membeli",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.993431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kaset-pita.md",
+      "title": "Klub Penggemar Kaset Pita dan Pisang Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.993431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-keadaan-distopia.md",
+      "title": "Revolusi Jeruk di Negeri Tanpa Vitamin C",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.994649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-keadaan-utopia.md",
+      "title": "Republik Pisang: Utopia Buah-buahan Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.994649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kebahagiaan.md",
+      "title": "Festival Buah Bahagia di Desa Piroklim",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.995839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.995839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kebingungan.md",
+      "title": "Perburuan Alpukat yang Mengguncang Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.995839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kebosanan.md",
+      "title": "Petualangan Luar Biasa di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.997346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kebun-sayur.md",
+      "title": "Rahasia Agung di Balik Kebun Organik Pak Joko",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.997346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kecambah.md",
+      "title": "Konspirasi Salad di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.998350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kedinginan.md",
+      "title": "Kode Rahasia di Balik Pisang Beku",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.998350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kegalauan.md",
+      "title": "Klub Pisang Menggantung dan Rasa Hidup yang Melelahkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.998350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Jeruk dan Pasir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.999614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kehabisan-persediaan.md",
+      "title": "Perang Buah Segar di Supermarket Pinggiran",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.000196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kehausan.md",
+      "title": "Kehausan di Tengah Konferensi Buah-Buahan Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.000771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kehidupan-santai.md",
+      "title": "Buah-buahan Tropis dan Misteri Kehidupan yang Sangat Santai",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.000771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kekenyangan.md",
+      "title": "Masalah Buah dan Kebijakan Kantor",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.000771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kelaparan.md",
+      "title": "Kompetisi Buah Segar dan Perut Kosong",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.002198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kelelawar.md",
+      "title": "Festival Buah dan Kelelawar yang Hampir Sukses",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.002198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kelomanghermit-crab.md",
+      "title": "Festival Buah Tropis dan Penipuan Kelomang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.003657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Buah Segar yang Mengguncang Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.004218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kepanasan.md",
+      "title": "Misteri Pisang yang Terlalu Panas untuk Dipegang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.004831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kepiting.md",
+      "title": "Kompetisi Kuliner Buah Tropis Melawan Kepiting Raksasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.004831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Pasar Malam yang Terlalu Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.005747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-keripik.md",
+      "title": "Festival Buah dan Keripik yang Mengubah Takdir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.006306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kerupuk.md",
+      "title": "Kompetisi Kuliner Buah Segar dan Kerupuk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.006306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kesepian.md",
+      "title": "Klub Jeruk Kesepian di Pinggir Kota",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.007412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kisah-petualangan.md",
+      "title": "Buah Segar dan Petualangan di Pasar Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.007412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kliping-berita.md",
+      "title": "Klub Jeruk dan Misteri Tajuk Utama",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.008841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-koboi.md",
+      "title": "Perjanjian Buah Segar di Lembah Kaktus",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.008841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-koleksi-perangko.md",
+      "title": "Klub Buah dan Perangko yang Terlalu Serius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.009843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kombinasi-warna.md",
+      "title": "Festival Warna dan Buah Segar di Desa Nangka",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.010319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-komputer-kuantum.md",
+      "title": "Revolusi Pisang Kuantum",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.010921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kopi-instan.md",
+      "title": "Kompetisi Rasa Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.011498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kosmetik.md",
+      "title": "Revolusi Wajah Tropis di Tengah Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.011498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kota-bawah-tanah.md",
+      "title": "Misteri Jeruk di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.011498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Alpukat Platinum",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.012985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kuda-terbang.md",
+      "title": "Klub Pegiat Buah dan Kuda Terbang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.012985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kuliner-ekstrim.md",
+      "title": "Kompetisi Memasak Buah Segar Terpolarisasi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.014060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kunang-kunang.md",
+      "title": "Festival Buah Segar dan Kehebohan Kunang-Kunang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.014060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-kura-kura.md",
+      "title": "Turnamen Buah dan Kura-Kura: Sebuah Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.015063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-kursi-yg-nyaman.md",
+      "title": "Kompetisi Buah dan Kursi di Desa Santai",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.015063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Lullaby dan Jeruk Utuh dengan Takdir yang Tidak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.015944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-lampu-hemat-energi.md",
+      "title": "Kompetisi Buah Segar dan Lampu Hemat Energi: Siapa yang Lebih Berperan Penting dalam Kehidupan Modern?",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.015944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lapangan-kosong.md",
+      "title": "Kompetisi Buah Segar di Lapangan Kosong",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.016989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lauk-pauk.md",
+      "title": "Perseteruan di Pasar Buah dan Lauk Pauk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.016989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-laut-dalam.md",
+      "title": "Mangga yang Tersesat di Palung Mariana",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.016989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lelucon.md",
+      "title": "Kompetisi Pisang Paling Lucu di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.018425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-lemari-besi.md",
+      "title": "Misteri Buah Segar dalam Lemari Besi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.018425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-libur-panjang.md",
+      "title": "Libur Panjang dan Konspirasi Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.019588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lorong-bawah-tanah.md",
+      "title": "Konspirasi Alpukat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.019588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-lukisan-abstrak.md",
+      "title": "Rahasia Pisang Abstrak dan Persik Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.019588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lukisan-gua.md",
+      "title": "Kebenaran yang Tersembunyi di Balik Pisang dan Pigmen Prasejarah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.020879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-lumba-lumba.md",
+      "title": "Lumbalumba dan Buah Segar dalam Kesegaran yang Melampaui Logika",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.020879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-lupa.md",
+      "title": "Buah-buahan yang Membuat Lupa dan Perjalanan ke Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.021883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-makan.md",
+      "title": "Ketika Pisang Membuat Peraturan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.021883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-makanan-fermentasi.md",
+      "title": "Perang Dingin di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.022883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-mandi.md",
+      "title": "Spa Buah Tropis dan Misteri Jeruk yang Hilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.022883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-manusia-masa-depan.md",
+      "title": "Buah Segar dan Revolusi Nutrisi Masa Depan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.022883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-manusia-purba.md",
+      "title": "Buah Segar dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.024272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-marketing.md",
+      "title": "Strategi Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.024895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-martabak.md",
+      "title": "Pertemuan Rahasia Klub Buah Segar dan Martabak",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.024895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-mata-uang-kuno.md",
+      "title": "Misteri Jeruk dan Koin Emas di Pasar Pinggir Kota",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.024895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-matahari-terbenam.md",
+      "title": "Kompetisi Buah Segar dan Matahari Terbenam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.026308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-matahari-terbit.md",
+      "title": "Festival Jeruk yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.026822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-matematika.md",
+      "title": "Misteri Pisang Fibonacci di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.026822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-memasak.md",
+      "title": "Resep Rahasia Buah Segar yang Membuat Tukang Masak Bingung",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.027753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-membaca-terbalik.md",
+      "title": "Detektif Buah Segar dan Misteri Membaca Terbalik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.027753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-membaca.md",
+      "title": "Klub Literasi dan Persaingan Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.028755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mengantuk.md",
+      "title": "Mengantuk di Tengah Ladang Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.028755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mengetik.md",
+      "title": "Misteri Jeruk di Keyboard Kuno",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.028755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-menguap-ngantuk.md",
+      "title": "Kompetisi Buah Tidur Nasional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.029755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mental-baja.md",
+      "title": "Kompetisi Buah Segar dan Mental Baja",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.029755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mikroskop.md",
+      "title": "Misteri Jeruk Mikro dan Klub Detektif Sains",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.031133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mimpi-buruk.md",
+      "title": "Buah Buahan di Balik Dapur Mimpi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.031705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-mimpi.md",
+      "title": "Mimpi-Mimpi Buah Tropis dan Konspirasi Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.031705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-miniatur-hewan-plastik.md",
+      "title": "Klub Buah Segar dan Kejadian Aneh di Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.031705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-minuman-non-alkohol.md",
+      "title": "Klub Minuman Segar dan Keajaiban Pisang yang Terlupakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.033174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-minuman-soda.md",
+      "title": "Misteri Kompetisi Jus Terbaik yang Nyaris Menghancurkan Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.033174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-minyak-angin.md",
+      "title": "Kompetisi Jus dan Angin: Kisah Absurd di Tepi Pasar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.034674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Pisang di Lab Rahasia CRT",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.034674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-msg-monosodium-glutamat.md",
+      "title": "Festival Buah Segar dan MSG: Sebuah Revolusi Rasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.034674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-mumi-mesir.md",
+      "title": "Teka-Teki Buah Segar dan Klub Eksklusif Mumi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.036126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-musik-instrumental.md",
+      "title": "Orkestra Buah Tropis di Balik Kebun",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.036126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-musim-gugur.md",
+      "title": "Strategi Rahasia Memperjuangkan Buah Segar di Musim Gugur",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.036126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-nada-musik.md",
+      "title": "Orkestra Pisang dan Simfoni Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.037127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-nafsu-makan.md",
+      "title": "Klub Rahasia Pemakan Kulit Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.037127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-nasi.md",
+      "title": "Revolusi Nasi dan Persatuan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.038316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-naskah-kuno.md",
+      "title": "Misteri Jeruk Paling Tua di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.038316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-nelayan.md",
+      "title": "Nelayan dan Misteri Buah Segar yang Tidak Pernah Busuk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.039318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-nostalgia.md",
+      "title": "Kenangan yang Tiba-Tiba Berbau Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.039318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-novel-klasik.md",
+      "title": "Misteri Novel Klasik di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.039318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-obat-batuk-sirup.md",
+      "title": "Klub Riset Buah Tropis dan Efek Samping Obat Batuk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.040936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-obat-nyamuk.md",
+      "title": "Klub Buah Tropis dan Misteri Aroma Ajaib",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.041575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-olahraga-tinju.md",
+      "title": "Rahasia Klub Tinju Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.042147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-otak-yang-cerdas.md",
+      "title": "Misteri Jus Jeruk dan Otak Terpintar di Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.042147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Balapan Buah dan Kura-Kura",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.043149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-papan-reklame.md",
+      "title": "Papan Reklame Buah Segar dan Konspirasi Alpukat",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.043511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-paracetamol.md",
+      "title": "Konspirasi Jus Jeruk dan Tablet Pereda Nyeri",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.043511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pasar-tradisional.md",
+      "title": "Warung Durian dan Teori Konspirasi Mangga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.044513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pedang-plastik.md",
+      "title": "Perang Dingin Supermarket dan Pemberontakan Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.044513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pejalan-kaki.md",
+      "title": "Misteri Pisang di Trotoar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.044513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pelangi-sore.md",
+      "title": "Festival Buah Segar dan Dilema Pelangi Sore",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.045857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pembaca-berita.md",
+      "title": "Buah Segar dan Reporter Berita yang Terjebak di Tengah Kekacauan Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.046488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-penemuan-bersejarah.md",
+      "title": "Misteri Pisang Penyelamat Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.046488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pengetahuan-trivia.md",
+      "title": "Kompetisi Buah Segar dan Misteri Trivia di Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.047385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-penggemukan-ternak.md",
+      "title": "Revolusi Jeruk dan Domba yang Tidak Diduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.047385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-penghuni-apartemen.md",
+      "title": "Pertempuran Mangga di Lantai Lima",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.048386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-penghuni-gua.md",
+      "title": "Konspirasi Jeruk di Era Batu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.048386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-penjual-kaki-lima.md",
+      "title": "Rintisan Revolusi Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.048386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-penyakit-karangan.md",
+      "title": "Epidemi Pisang Resah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.049386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-penyu.md",
+      "title": "Penyu, Nanas, dan Misteri Salad Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.049386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-perang-makanan.md",
+      "title": "Perang Stroberi di Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.050808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perayaan-tahun-baru.md",
+      "title": "Kompetisi Buah Segar di Malam Tahun Baru",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.051364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-perbaikan-jalan.md",
+      "title": "Revolusi Buah Segar di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.051364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Konspirasi Buah Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.052386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jeruk dan Jalan yang Berliku",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.052903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perikanan.md",
+      "title": "Kompetisi Memasak Terheboh di Pasar Ikan dan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.053478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perisa-makanan-buatan.md",
+      "title": "Perang Stroberi dan Esens Rasa Buatan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.053478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-perjalaman-antariksa.md",
+      "title": "Misi Pisang di Orbit Geostasioner",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.053478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perjalanan-darat.md",
+      "title": "Roadtrip Mangga dan Jeruk yang Bikin Penasaran",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.054921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perjalanan-laut.md",
+      "title": "Kapal Nanas dan Rahasia Laut Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.054921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Persaingan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.056028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-permainan-kartu.md",
+      "title": "Turnamen Buah Segar dan Kartu Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.056028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-permainan-sulap.md",
+      "title": "Rahasia Pisang dan Rahasia Lebih Besar Lagi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.057030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-permainan-ular-tangga.md",
+      "title": "Pasar Buah dan Ular-Tangga yang Mengubah Hidup",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.057030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-permen-coklat.md",
+      "title": "Strategi Rahasia di Balik Kontes Buah dan Cokelat Tahunan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.057870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-permen-rasa-baru.md",
+      "title": "Revolusi Rasa di Desa Buah Lupa Diri",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.057870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-persaingan-antar-kementrian.md",
+      "title": "Perang Stroberi: Kisah Persaingan Segar di Balik Layar Kementerian",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.058810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan Apel yang Terkapar dan Ayam-Belut yang Bingung",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.058810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ekspedisi Rahasia untuk Menemukan Buah Sempurna",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.058810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pesawat-antik.md",
+      "title": "Jeruk Segar dan Penerbangan Burung Besi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.060628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pesta-tidak-jelas.md",
+      "title": "Misteri Mangga dan Pesta Penghargaan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.060628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-peta-dunia.md",
+      "title": "Konspirasi Buah Tropis dan Peta Dunia yang Tertukar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.061615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-petir-menyambar.md",
+      "title": "Petir dan Buah di Ladang Misterius",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.062150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-piano.md",
+      "title": "Konser Buah Segar dan Piano yang Mengubah Hidup",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.062665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pikiran.md",
+      "title": "Pikiran yang Terlalu Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.062665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Buah Segar di Desa Lonceng",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.062665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-piring-terbang.md",
+      "title": "Konspirasi Jus Buah dan Revolusi Piring Terbang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.064121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pisau.md",
+      "title": "Pisau, Buah Segar, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.064121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pistol-air.md",
+      "title": "Perang Buah dan Pistol Air di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.065124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-pizza.md",
+      "title": "Perang Dingin Antara Pizza dan Salad Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.065124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-plester-luka.md",
+      "title": "Klub Rahasia Buah Segar dan Plester Luka",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.066395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pohon-tertinggi.md",
+      "title": "Kompetisi Buah Segar di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.066984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-politik-nasional.md",
+      "title": "Revolusi Jeruk di Negeri Pisang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.066984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pomade.md",
+      "title": "Misteri Rambut Buah yang Berkilau",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.068124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-poster-pengumuman.md",
+      "title": "Kompetisi Poster Apel Terbaik di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.068124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-printer-makanan-3D.md",
+      "title": "Revolusi Pisang: Printer Makanan 3D dan Misteri Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.068124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-procrastination.md",
+      "title": "Klub Buah Segar dan Dilema Menunda-nunda",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.069570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-protein-shake.md",
+      "title": "Misteri Kompetisi Smoothie Teraneh di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.069999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-pupuk-kandang.md",
+      "title": "Kebun Terpadu dan Misteri Aroma Leci",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.070501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-putri-duyung.md",
+      "title": "Festival Buah Tropis dan Putri Duyung yang Berambisi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.071015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rakit.md",
+      "title": "Rakit Buah Segar dan Misteri Sungai Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.071574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.072074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rambut-palsu.md",
+      "title": "Klub Buah Segar dan Konspirasi Rambut Palsu",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.072074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-ramuan-minuman.md",
+      "title": "Rahasia Jus Mangga yang Hampir Menghancurkan Ekonomi Desa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.072074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-ransum-makanan.md",
+      "title": "Perang Dingin Buah Segar dan Ransum Makanan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.073732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rasa-malas.md",
+      "title": "Hari Ketika Semua Jeruk Menghilang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.074433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rasa-penasaran.md",
+      "title": "Misteri Jeruk yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.074433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rasi-bintang.md",
+      "title": "Astrologi Buah Segar dan Rahasia Pisang Scorpio",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.075412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rawa-yang-seram.md",
+      "title": "Misteri Buah Segar di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.075964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-rejeki-nomplok.md",
+      "title": "Keajaiban Buah Segar dan Rejeki Nomplok",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.075964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-reklamasi-pantai.md",
+      "title": "Konspirasi Jeruk dan Kelapa di Pantai Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.075964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-rempah-rempah.md",
+      "title": "Misteri Aroma Jeruk dan Lada Hitam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.077350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-rental-kendaraan-aneh.md",
+      "title": "Buah Segar, Sepeda Pisang, dan Misteri di Jalanan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.077350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-resep-nenek.md",
+      "title": "Rahasia Tersembunyi di Balik Buah Segar Nenek",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.077350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-restoran.md",
+      "title": "Restoran dengan Menu Buah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.078841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-ribuan-akun-gmail.md",
+      "title": "Revolusi Email di Kebun Jeruk",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.079438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-robot.md",
+      "title": "Revolusi Buah Segar di Ladang Mekatronik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.080044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-rumah-kosong.md",
+      "title": "Misteri Buah Segar di Rumah Kosong",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.080551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-rusa.md",
+      "title": "Rusa dan Misteri Buah yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.080551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sambal-pedas.md",
+      "title": "Kompetisi Rasa dan Kejatuhan Mangga Sakti",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.080551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Salad dan Perselisihan Mangga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.082031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sarung-tangan.md",
+      "title": "Konspirasi Jeruk Nipis dan Sarung Tangan di Pasar Tengah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.082031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-science-fiction.md",
+      "title": "Teknologi Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.083031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sejarah.md",
+      "title": "Misteri Buah Segar di Balik Revolusi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.083031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Buah Jahat: Revolusi dalam Dunia Supervillain",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.083031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-selfie.md",
+      "title": "Perang Merek Buah dan Selfie Paling Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.084659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-semak-belukar.md",
+      "title": "Persekutuan Buah Segar dan Semak Belukar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.085169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-semboyan-perusahaan.md",
+      "title": "Terjebak dalam Kompetisi Semboyan Buah Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.085169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-senapan-mainan.md",
+      "title": "Kompetisi Buah Segar Paling Mematikan di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.086174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-seniman-jalanan.md",
+      "title": "Festival Jeruk dan Kekacauan Kreatif",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.086174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sepatu-berhak-tinggi.md",
+      "title": "Lomba Mode Buah Tropis dan Sepatu Berhak Tinggi di Halte Bus",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.087176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sepatu-roda.md",
+      "title": "Klub Sepatu Roda dan Buah Segar dengan Aturan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.087176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sepeda-onthel.md",
+      "title": "Petualangan Sepeda Onthel dan Strategi Jeruk Tropikal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.087176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-serangan-hama.md",
+      "title": "Invasi Buah dan Perangkap Kecerdasan Buatan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.088808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-serangga.md",
+      "title": "Kompetisi Buah dan Serangga Terbesar di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.089381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-siaran-radio.md",
+      "title": "Stasiun Radio dan Konspirasi Jeruk Bali",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.089898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sinar-laser.md",
+      "title": "Kompetisi Buah Laser Nasional",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.089898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-singkongubi.md",
+      "title": "Rahasia Perkumpulan Buah dan Ubi di Balik Pasar Senin",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.090900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sinyal-asap.md",
+      "title": "Misteri Pisang dan Sinyal Asap yang Membingungkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.090900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sirkus.md",
+      "title": "Sirkus Buah Segar dan Misteri Pisang Terbang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.090900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sistem-operasi-DOS.md",
+      "title": "Persekongkolan Buah Segar dan DOS di Balik Kebun Rahasia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.092258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sketsa-wajah.md",
+      "title": "Misteri Buah Segar dan Sketsa yang Membingungkan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.092258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-skripsi-mahasiswa.md",
+      "title": "Skripsi Jeruk: Sebuah Penelitian yang Serius Tapi Sedikit Konyol",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.093341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-soto-jenis-baru.md",
+      "title": "Revolusi Soto Tropikal di Warung Buah Pak Marto",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.094041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sound-effects.md",
+      "title": "Kompetisi Buah Segar dengan Efek Suara",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.094041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-spidol-warna.md",
+      "title": "Konspirasi Warna Mangga di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.094955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia Buah-Buahan dan Studi Tur Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.095462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-suara-atau-jejak-hewan.md",
+      "title": "Misteri Pisang dan Jejak Burung yang Aneh",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.095462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-suara-bising.md",
+      "title": "Konser Jeruk dan Simfoni Blender",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.095462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-suara-jangkrik.md",
+      "title": "Teori Konspirasi Buah Tropis dan Orkestra Malam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.096934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sumber-energi.md",
+      "title": "Revolusi Energi dari Kebun Mangga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.096934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sumpit.md",
+      "title": "Kompetisi Sumpit Buah di Desa Tropika",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.098012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-sungai.md",
+      "title": "Misteri Buah Segar di Sungai Tegar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.098957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-sunyi-senyap.md",
+      "title": "Kompetisi Keheningan dan Kejutan Buah-Buahan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.099459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-supermarket.md",
+      "title": "Revolusi Pisang Tanpa Label Harga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.099459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-supernova-bintang.md",
+      "title": "Supernova dan Kebun Jeruk di Tengah Problematika Kosmik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.100474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-surat-dalam-botol.md",
+      "title": "Misteri Botol Jeruk di Pulau Terpencil",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.101042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-surplus-panen.md",
+      "title": "Ketika Buah Menjadi Masalah Negara",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.101042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-suvenir-wisata.md",
+      "title": "Misteri Buah Segar dari Toko Suvenir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.102370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-taman-bunga-liar.md",
+      "title": "Petualangan Epik Buah dan Bunga di Sebuah Taman Liar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.102370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tambak-ikan.md",
+      "title": "Festival Buah Segar dan Tambak Ikan yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.102370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tanaman-karnivora.md",
+      "title": "Klub Rahasia Mangga dan Mawar Berduri",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.103745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tanaman-langka.md",
+      "title": "Klub Buah Segar dan Insiden Tanaman Langka",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.103745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rahasia Pisang yang Tidak Pernah Lelah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.104748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tanda-baca-tambahan.md",
+      "title": "Kompetisi Buah Segar dan Tanda Baca Ekstra di Desa Komak-Komik",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.105183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tanda-tangan.md",
+      "title": "Buah Segar dan Tanda Tangan dalam Skandal Penipuan Vitamin C",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.105183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tarian-hujan.md",
+      "title": "Rahasia Buah Segar dan Tarian Hujan di Desa Kunyit Basah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.106185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tas-belanja.md",
+      "title": "Tas Belanja, Buah Segar, dan Wawancara Kerja yang Luar Biasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.106185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tata-bahasa.md",
+      "title": "Pepaya dalam Pusaran Tata Bahasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.107257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-teka-teki.md",
+      "title": "Misteri Jeruk yang Tidak Pernah Dikupas",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.107257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-telegram.md",
+      "title": "Kompetisi Telegram dan Buah Segar Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.108309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-telepati.md",
+      "title": "Telepati Buah: Kisah Pasar Minggu yang Tidak Biasa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.108309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-telur-mata-sapi.md",
+      "title": "Misteri Sarapan yang Mengundang Tawa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.108309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tenaga-nuklir.md",
+      "title": "Jeruk Nuklir dan Revolusi Energi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.109706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-teropong.md",
+      "title": "Misteri Buah Segar di Balik Lensa",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.109706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tersandung.md",
+      "title": "Misteri Pisang dan Ketidakberuntungan Langkah Kaki",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.110708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tidur.md",
+      "title": "Misteri Tidur dan Sepotong Semangka",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.110708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-toko-buku-loak.md",
+      "title": "Misteri Pisang yang Hilang di Toko Buku Loak",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.110708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tokoh-figuran.md",
+      "title": "Pertarungan Epik di Pasar Buah",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.112139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Revolusi Jus yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.112139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-traktiran.md",
+      "title": "Strategi Menyelamatkan Dunia dengan Buah dan Traktiran",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.113148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-traktor.md",
+      "title": "Kompetisi Buah Segar dan Traktor Terhebat di Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.113690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-trenggiling.md",
+      "title": "Klub Trenggiling dan Mangga yang Nyaris Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.113690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-tulisan-sandi.md",
+      "title": "Buah Segar dan Misteri Tulisan Sandi di Pasar Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.114626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-turis-dari-planet-lain.md",
+      "title": "Kampung Buah dan Turis Antarbintang",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.115196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-udara-pegunungan.md",
+      "title": "Petualangan Penuh Vitamin di Lembah Udara Segar",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.115196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-ukiran-tangan.md",
+      "title": "Kompetisi Ukir Buah dan Konspirasi Nanas",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.116292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-vampir.md",
+      "title": "Klub Buah Segar yang Mengungkap Rahasia Vampir",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.116292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-vitamin-C.md",
+      "title": "Revolusi Buah Segar di Balik Vitamin C yang Terlupakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.117393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-waktu.md",
+      "title": "Waktu yang Diperas dan Buah yang Terlupakan",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.117393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-warung-pojok.md",
+      "title": "Warung Pojok dan Revolusi Pisang Abadi",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.118404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Buah Segar dan Werewolf yang Terjebak Diet Keto",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.118404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-wisata-alam.md",
+      "title": "Misteri Mangga Hilang di Lembah Tropikal",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.118404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buah-segar-wisata-kota.md",
+      "title": "Festival Buah Segar dan Keanehan Kota Rendam",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.119841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-zebra.md",
+      "title": "Safari Buah dan Dilema Zebra Tropis",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.119841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buah-segar-zombie.md",
+      "title": "Buah Segar dan Keajaiban Zombie yang Tak Terduga",
+      "path": "chatgpt/benda/Buah Segar/buah-segar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.119841+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1705,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1705,
+  "lastUpdated": "2025-05-09T03:20:56.324865+00:00"
+}

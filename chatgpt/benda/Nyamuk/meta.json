@@ -1,0 +1,3526 @@
+{
+  "name": "Nyamuk",
+  "path": "chatgpt/benda/Nyamuk",
+  "files": [
+    {
+      "name": "Nyamuk-Ayam.md",
+      "title": "Konspirasi Nyamuk di Kandang Ayam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.373891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Balon-Udara.md",
+      "title": "Klub Nyamuk dan Balon Udara yang Tidak Pernah Menyerah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.374380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Ban-Bekas.md",
+      "title": "Revolusi Nyamuk di Ladang Ban Bekas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.374380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Bantal-Guling.md",
+      "title": "Nyamuk dan Bantal Guling dalam Kisah Kehebohan Malam di Desa Kentang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.374380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Batu-Bata.md",
+      "title": "Batu Bata dan Nyamuk di Tengah Malam yang Bising",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.375641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Bawang-Putih.md",
+      "title": "Klub Nyamuk dan Revolusi Bawang Putih",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.375641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Bebek.md",
+      "title": "Bebek yang Mengira Nyamuk Adalah Agen Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.376587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Beras.md",
+      "title": "Persekongkolan Nyamuk dan Beras",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.376587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Botol-Kaca.md",
+      "title": "Botol, Nyamuk, dan Kesalahpahaman Ilmiah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.377433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Buku-Catatan.md",
+      "title": "Nyamuk Mencatat dan Misteri Bekas Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.377902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Bunga-Mawar.md",
+      "title": "Persekongkolan Nyamuk dan Mawar Merah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.377902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Cendol.md",
+      "title": "Misi Rahasia Nyamuk dan Cendol di Tengah Perkampungan Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.378904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Cermin.md",
+      "title": "Nyamuk yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.378904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Cokelat-Batangan.md",
+      "title": "Nyamuk dan Cokelat dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.378904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Daftar-belanja.md",
+      "title": "Nyamuk di Balik Misteri Daftar Belanja",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.380218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Nyamuk dan Dasi Kupu-Kupu di Balik Pesta Gala",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.380218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Donat.md",
+      "title": "Krisis Nyamuk Dan Donat di Taman Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.380218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Drama-Radio.md",
+      "title": "Nyamuk yang Jadi Bintang Radio",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.381509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Ember-air.md",
+      "title": "Nyamuk dan Ember Air di Tengah Konspirasi Desa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.381509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Gamelan.md",
+      "title": "Nyamuk dan Gamelan dalam Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.382360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Gelas.md",
+      "title": "Strategi Gelas dan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.382360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Gudang.md",
+      "title": "Operasi Gudang Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.383211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Halaman-rumah.md",
+      "title": "Perang Strategis di Halaman Belakang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.383211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Ikan-tuna.md",
+      "title": "Konsultasi Ekosistem yang Kebetulan Terjadi di Restoran Sushi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.384223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Jalan-Setapak.md",
+      "title": "Jalan Setapak dan Nyamuk yang Terlalu Pintar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.384565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Jam-Dinding.md",
+      "title": "Persekongkolan Nyamuk dan Jam Dinding",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.384565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Jendela.md",
+      "title": "Misteri Nyamuk di Balik Jendela",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.385567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Jeruk.md",
+      "title": "Jeruk, Nyamuk, dan Konspirasi Aroma",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.385567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kacang.md",
+      "title": "Konspirasi Nyamuk dan Kacang di Warung Kopi Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.386397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kalkulator.md",
+      "title": "Nyamuk Nyentrik dan Kalkulator Kualitatif",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.386397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kambing.md",
+      "title": "Nyamuk Filosofis dan Kambing yang Bingung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.386397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kasur.md",
+      "title": "Kasur Tempur dan Nyamuk Strategis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.387781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kebun-binatang.md",
+      "title": "Safari Nyamuk di Kebun Binatang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.387781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Keju.md",
+      "title": "Strategi Ajaib Keju Anti-Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.388806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kendi-Tanah-Liat.md",
+      "title": "Operasi Rahasia Nyamuk dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.389134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kentang-Goreng.md",
+      "title": "Konspirasi Nyamuk dan Kentang Goreng di Warung Pak Darto",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.389613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kerajinan-tangan.md",
+      "title": "Klub Nyamuk dan Seni Menjahit Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.389613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Keranjang.md",
+      "title": "Misteri Keranjang Nyamuk dan Klub Penggemar Aroma Kaki",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.390500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kereta-Api.md",
+      "title": "Konduktor Nyamuk dan Misteri Jalur 7",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.390500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kertas.md",
+      "title": "Nyamuk di Balik Misteri Kertas Lipat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.390500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kipas-Angin.md",
+      "title": "Nyamuk Nyasar dan Kipasan yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.391747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kopi-Bubuk.md",
+      "title": "Nyamuk Pencinta Kopi dan Dilema Aromatik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.391747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Korek-Api.md",
+      "title": "Misteri Nyamuk dan Korek Api di Desa Lalat Merah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.391747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Kue-lebaran.md",
+      "title": "Nyamuk Lebaran dan Strategi Diplomasi Kue Nastar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.392809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Kunci-Gembok.md",
+      "title": "Operasi Nyamuk dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.392809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Lampu-Minyak.md",
+      "title": "Nyamuk Nyentrik dan Lampu Minyak Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.393881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Lem-Uhu.md",
+      "title": "Strategi Nyamuk dan Perang Lem yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.393881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Lilin.md",
+      "title": "Nyamuk Nyasar dan Lilin Ajaib (Tapi Tidak Ajaib)",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.393881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Lonceng.md",
+      "title": "Simfoni Malam dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.395218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Madu-Murni.md",
+      "title": "Konspirasi Nyamuk di Balik Ladang Madu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.395218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Mainan-Anak-anak.md",
+      "title": "Gigitan Nyamuk dan Misteri Mainan yang Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.395218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Mangga.md",
+      "title": "Koloni Nyamuk dan Misteri Mangga Tak Bergoyang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.396597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Meja.md",
+      "title": "Nyamuk Nyasar dan Meja Tanpa Ampun",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.396597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Invasi Nyamuk Berpendidikan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.396597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Mie-Instan.md",
+      "title": "Skandal Nyamuk dan Mie Instan di Warung Sebelah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.397599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Nanas-Kaleng.md",
+      "title": "Nyamuk Nanas dan Intrik Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.397599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Obeng.md",
+      "title": "Nyamuk dan Obeng di Tangan Sang Ahli Reparasi yang Diragukan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.398886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Oreo.md",
+      "title": "Misteri Rasa Oreo di Tengah Gerombolan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.398886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Pakan-Ternak.md",
+      "title": "Misi Rahasia Nyamuk dan Pakan Ternak",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.399888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Paku.md",
+      "title": "Misteri Nyamuk dan Paku di Desa Tanjung Berduri",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.399888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Panci.md",
+      "title": "Misteri Nyamuk dan Panci yang Tidak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.399888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Patung.md",
+      "title": "Kompetisi Nyamuk dan Patung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.401120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Pelelangan.md",
+      "title": "Lelang Nyamuk Termahal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.401705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Permen-Karet.md",
+      "title": "Nyamuk dan Permen Karet dalam Misi Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.401705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Piring.md",
+      "title": "Nyamuk Dan Piring Yang Merubah Dunia Kuliner",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.401705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Pisang.md",
+      "title": "Konspirasi Nyamuk dan Pisang: Sebuah Kisah Penyelamatan Dunia yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.402889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Pohon-kelapa.md",
+      "title": "Nyamuk dan Pohon Kelapa: Sebuah Konspirasi Tropis yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.402889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Roti-Bakar.md",
+      "title": "Nyamuk Roti Bakar dan Keadaan yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.404144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Roti-Tawar.md",
+      "title": "Revolusi Nyamuk dan Roti Tawar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.404144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sabun.md",
+      "title": "Konspirasi Sabun Antinyamuk di Desa Lembah Kecil",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.405472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sandal-Jepit.md",
+      "title": "Konspirasi Nyamuk dan Sandal Jepit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.405472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Sapi.md",
+      "title": "Kisah Nyamuk Dan Sapi yang Melawan Sistem",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.406474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sapu-Lidi.md",
+      "title": "Misteri Nyamuk dan Sapu Lidi yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.406474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Selai-Kacang.md",
+      "title": "Selai Kacang dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.407557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Selang-Air.md",
+      "title": "Operasi Khusus Nyamuk dan Selang Air",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.407557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Semangka.md",
+      "title": "Strategi Nyamuk dan Semangka di Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.408775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sendok-garpu.md",
+      "title": "Pertempuran Sendok Garpu dan Nyamuk di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.408775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sepatu.md",
+      "title": "Konspirasi Nyamuk dan Sepatu di Malam Gelisah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.409995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sepeda.md",
+      "title": "Serangan Nyamuk dan Sepeda yang Terlalu Canggih",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.409995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Setrika.md",
+      "title": "Strategi Nyamuk Melawan Setrika",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.409995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sikat-Gigi.md",
+      "title": "Petualangan Nyamuk dan Sikat Gigi dalam Safari Kamar Mandi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.411466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sisir.md",
+      "title": "Operasi Rahasia Nyamuk dan Sisir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.411466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sofa.md",
+      "title": "Sofa Tidak Pernah Bersalah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.411466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sosis.md",
+      "title": "Sosis, Nyamuk, dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.412791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Sprei.md",
+      "title": "Malam Panjang Nyamuk dan Sprei",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.412791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Susu-Kaleng.md",
+      "title": "Konspirasi Nyamuk dan Susu Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.412791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Tanaman-hias.md",
+      "title": "Strategi Nyamuk untuk Menaklukkan Tanaman Hias",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.414230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Tas-Sekolah.md",
+      "title": "Kasus Nyamuk dan Tas Sekolah yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.414649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Teh-Hijau.md",
+      "title": "Nyamuk dan Teh Hijau Sebagai Solusi Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.414649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Telur-Asin.md",
+      "title": "Operasi Telur Asin dan Nyamuk Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.415650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Tempe-Bacem.md",
+      "title": "Kasus Nyamuk dan Tempe Bacem yang Mengguncang Desa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.415650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Terompet.md",
+      "title": "Nyamuk Terompet dan Kompetisi Internasional yang Mustahil",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.415650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Topi-Jerami.md",
+      "title": "Petualangan Nyamuk dan Topi Jerami di Desa Tepi Rawa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.417075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Uang-receh.md",
+      "title": "Keanehan Nyamuk dan Uang Receh di Taman Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.417075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Udang-Goreng.md",
+      "title": "Nyamuk Terpesona Udang Goreng",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.417075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Wortel.md",
+      "title": "Perang Dingin di Ladang Wortel",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.417075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-Yoghurt.md",
+      "title": "Perang Yoghurt dan Nyamuk di Musim Panas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.418818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-action-figure.md",
+      "title": "Liga Super Nyamuk dan Pensiunan Kolektor",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.418818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-akrobat.md",
+      "title": "Kompetisi Akrobatik Nyamuk dan Manusia Terbaik Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.419703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-akuarium.md",
+      "title": "Episode Nyamuk dan Akuarium di Perpustakaan Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.419703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-album-foto.md",
+      "title": "Nyamuk dan Album Foto yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.420584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-alien-miskroskopis.md",
+      "title": "Konspirasi Nyamuk dan Alien Mikroskopis di Balik Malam yang Gelisah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.421052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-alternatif-dari-internet.md",
+      "title": "Ketika Nyamuk Menjadi Startup Teknologi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.421052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-alun-alun.md",
+      "title": "Revolusi Nyamuk di Alun-Alun Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.422054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-alur-cerita.md",
+      "title": "Nyamuk dan Rahasia Besar di Balik Buzzer Elektrik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.422054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-anggota-DPR.md",
+      "title": "Revolusi Nyamuk dan Legislasi Darurat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.422054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-angin-ribut.md",
+      "title": "Konspirasi Nyamuk dan Angin Ribut di Desa Kapuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.423553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-angin.md",
+      "title": "Nyamuk Angin dan Teori Konspirasi di Desa Semilir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.423553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-anjing-laut.md",
+      "title": "Keajaiban Nyamuk dan Anjing Laut di Pantai Kebut-kebutan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.423553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-arsip-digital.md",
+      "title": "Arsip Digital dan Tugas Mulia Nyamuk Penyelidik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.424719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-arsip-rahasia.md",
+      "title": "Konspirasi Nyamuk dan Arsip Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.424719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-asam-cuka.md",
+      "title": "Strategi Revolusioner Mengelola Populasi Nyamuk dengan Asam Cuka",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.425581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-asuransi-yang-tidak-umum.md",
+      "title": "Polis Nyamuk Luar Biasa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.425581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-audisi-superhero.md",
+      "title": "Audisi Pahlawan Super dan Revolusi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.426490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-awan-mendung.md",
+      "title": "Nyamuk, Awan Mendung, dan Pesanan Pizza yang Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.426490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-ayam-goreng.md",
+      "title": "Nyamuk dan Ayam Goreng: Sebuah Kasus yang Hampir Logis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.426490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-badai-salju.md",
+      "title": "Operasi Nyamuk Salju",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.427557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bajak-laut.md",
+      "title": "Kapten Gigit dan Armada Penghisap",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.427557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-baju-baru.md",
+      "title": "Operasi Rahasia Nyamuk dan Baju Baru",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.428764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-baju-bekas.md",
+      "title": "Persekutuan Nyamuk dan Baju Bekas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.429138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-baju-hazmat.md",
+      "title": "Operasi Nyamuk dan Balada Baju Hazmat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.429659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bakso.md",
+      "title": "Ketika Nyamuk Menjadi Pakar Bakso",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.430218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-balsem-gosok.md",
+      "title": "Fenomena Nyamuk dan Perang Dunia Balsem Gosok",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.431795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-banjir.md",
+      "title": "Nyamuk dan Banjir yang Mengubah Hidup",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.431795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Nyamuk, Jasa Pemanggil, dan Barang yang Tidak Berguna",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.431795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-barang-retro.md",
+      "title": "Nyamuk dan Mesin Tik Kuno",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.433541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-barang-teraneh-yang-dijual-online.md",
+      "title": "Konspirasi Nyamuk dan Hiasan Kepala Kaktus",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.434265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bayangan.md",
+      "title": "Misteri Bayangan yang Dikejar Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.434265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Nyamuk yang Gemar Berdiskusi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.436749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bekal-makanan.md",
+      "title": "Nyamuk dan Bekal Makanan di Tengah Keabsurdan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.436749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bekal-piknik.md",
+      "title": "Piknik Nyamuk dan Sandwich Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.437788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-belalang.md",
+      "title": "Perang Dingin di Taman Belakang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.437788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-belanja-bulanan.md",
+      "title": "Perburuan Nyamuk di Lorong Supermarket",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.437788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Terbesar di Alam Semesta Dimulai dengan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.438822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-berenang.md",
+      "title": "Serangan Nyamuk di Kolam Renang Umum",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.438822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-berita-dunia.md",
+      "title": "Nyamuk yang Menjadi Kepala Dinas Informasi Global",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.439849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-berjalan-mundur.md",
+      "title": "Nyamuk dan Seni Melangkah Mundur",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.439849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-berkedip.md",
+      "title": "Nyamuk Nyeleneh dan Misteri Kedipan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.440861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-berkemah.md",
+      "title": "Kemah Antara Nyamuk dan Keputusasaan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.440861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-berkeringat.md",
+      "title": "Petualangan Keringat dan Konferensi Nyamuk Internasional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.440861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-berlari.md",
+      "title": "Lari-Lari Demi Kisah Nyamuk yang Takkan Pernah Dipahami",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.441885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bernyanyi.md",
+      "title": "Opera Malam Nyamuk Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.441885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bersih-bersih-mingguan.md",
+      "title": "Perang Mingguan Melawan Nyamuk Terorganisir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.442918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bersin.md",
+      "title": "Epidemi Bersin dan Nyamuk Konspiratif",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.442918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-beruang.md",
+      "title": "Persekutuan Nyamuk dan Beruang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.443945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bicara-cepat.md",
+      "title": "Nyamuk dan Konferensi Internasional tentang Gigitan yang Bertanggung Jawab",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.443945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-bintang-jatuh.md",
+      "title": "Nyamuk yang Menunggu Bintang Jatuh",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.444971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bintang-laut.md",
+      "title": "Ketika Nyamuk dan Bintang Laut Berkonspirasi di Pantai Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.444971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-biografi.md",
+      "title": "Nyamuk yang Menulis Biografi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.445997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bioluminescence.md",
+      "title": "Malam Nyamuk Berpendar di Desa Glowing Lumens",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.445997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-biskuit.md",
+      "title": "Nyamuk dan Biskuit di Tengah Kekacauan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.445997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bisnis-kripto-abal-abal.md",
+      "title": "Nyamuk, Kripto, dan Seseorang yang Kehilangan Akal Sehatnya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.447051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bola-plastik.md",
+      "title": "Operasi Rahasia Klub Nyamuk dan Bola Plastik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.447051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bonus-pembelian.md",
+      "title": "Misteri Bonus Nyamuk di Toko Serba Ada",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.448079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-buah-ara.md",
+      "title": "Nyamuk yang Menyesali Sumpahnya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.448079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-buah-labu.md",
+      "title": "Ketika Labu Menjadi Kunci Evolusi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.448079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-buah-segar.md",
+      "title": "Nyamuk, Buah Segar, dan Rencana Revolusi Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.449106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-budaya-amerika-americana.md",
+      "title": "Konspirasi Nyamuk Dan Festival Barbekyu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.449106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-budaya-jepang.md",
+      "title": "Klub Nyamuk dan Samurai Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.450234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-budaya-mesir-kuno.md",
+      "title": "Nyamuk Firaun dan Misteri Obelisk yang Gatal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.450234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-budaya-mesopotamia-kuno.md",
+      "title": "Konspirasi Nyamuk di Babilon",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.451260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-budaya-mseopotamia-kuno.md",
+      "title": "Nyamuk dan Kejayaan Mesopotamia yang Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.451260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-budaya-viking.md",
+      "title": "Petualangan Nyamuk dan Helm Bertanduk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.451260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Praktis Menyebalkan Untuk Menangkap Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.452283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-bulan-purnama.md",
+      "title": "Malam Purnama dan Revolusi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.452283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-burung-bangau.md",
+      "title": "Ketika Nyamuk Ingin Menjadi Bintang dan Burung Bangau Menjadi Manajernya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.453298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-burung-merak.md",
+      "title": "Nyamuk dan Burung Merak dalam Perang Diplomasi yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.453298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-burung-merpati-pos.md",
+      "title": "Konspirasi Nyamuk dan Burung Merpati Pos di Kota Hening",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.454309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-burung-pemakan-bangkai.md",
+      "title": "Persekutuan Nyamuk dan Burung Pemakan Bangkai di Balik Misteri Hilangnya Pisang Goreng",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.454309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-burung-unta.md",
+      "title": "Sebuah Konferensi Nyamuk dan Burung Unta",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.455328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-cabai.md",
+      "title": "Nyamuk yang Terjebak dalam Diplomasi Cabai",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.455328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-catatan-kecil.md",
+      "title": "Catatan Kecil di Balik Revolusi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.456352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-cegukan.md",
+      "title": "Nyamuk yang Punya Sertifikasi dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.456352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-cerita-The-Lord-of-the-Rings.md",
+      "title": "Nyamuk dan Cincin yang Terlupakan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.457379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-cerita-pendek.md",
+      "title": "Klub Nyamuk dan Misteri Enam Detik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.457379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-cerobong-asap.md",
+      "title": "Strategi Nyamuk dan Cerobong Asap",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.458405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-daging-sapi-wagyu-termahal.md",
+      "title": "Ketika Nyamuk dan Wagyu Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.458405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-danau.md",
+      "title": "Danau yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.458405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-daur-ulang.md",
+      "title": "Proyek Luar Biasa: Nyamuk dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.459439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-desain-font.md",
+      "title": "Nyamuk dan Keajaiban Desain Tipografi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.459439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-desain-logo.md",
+      "title": "Konferensi Nyamuk dan Desain Logo Terbesar Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.460466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-dinding-tembok.md",
+      "title": "Ketika Nyamuk dan Tembok Menjadi Alasan Diskusi Filsafat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.460466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-donasisumbangan.md",
+      "title": "Nyamuk dan Misi Amal yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.461514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-dosen-filsafat.md",
+      "title": "Seminar Nyamuk dan Nilai Hidup",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.461514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-drama-berseri.md",
+      "title": "Nyamuk yang Menuntut Hak Siar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.462540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-drama-sekolah.md",
+      "title": "Persekutuan Nyamuk dan Klub Drama",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.462540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-drum-alat-musik.md",
+      "title": "Festival Bunyi-Bunyian Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.463574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ekonomi-global.md",
+      "title": "Nyamuk Nyamuk Kapitalisme",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.463574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-ensiklopedia.md",
+      "title": "Ensiklopedia Nyamuk dan Misteri Gigitan Itu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.463574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-es-krim.md",
+      "title": "Persekutuan Nyamuk dan Es Krim",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.464601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-es-teh.md",
+      "title": "Teori Konspirasi Nyamuk dan Es Teh",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.466051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-etalase-toko.md",
+      "title": "Konspirasi Nyamuk di Etalase Toko",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.466051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-fairytaledongeng.md",
+      "title": "Kerajaan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.467066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-fans-club.md",
+      "title": "Klub Penggemar Nyamuk dan Misteri Gigitan yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.467645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-fenomena-pasang-surut.md",
+      "title": "Nyamuk Pasang Surut dan Rahasia Kota Pesisir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.468193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-film-berbiaya-murah.md",
+      "title": "Nyamuk Nyentrik dan Film Horor Berbiaya Nol",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.468733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-film-kartun.md",
+      "title": "Nyamuk dan Proyek Kartun yang Tidak Dapat Dihindari",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.469219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-firaun-mesir.md",
+      "title": "Kutukan Dengung Nyamuk di Piramida Ketiga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.469730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-fosil.md",
+      "title": "Nyamuk dan Temuan Fosil Yang Membingungkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.469730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-funitur-jenis-baru.md",
+      "title": "Inovasi Nyamuk dan Kursi Keseimbangan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.469730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-galaksi-bintang.md",
+      "title": "Nyamuk yang Mengganggu Konstelasi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.471069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-game-komputer.md",
+      "title": "Pengembang Game dan Nyamuk yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.471801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gang-kecil.md",
+      "title": "Gang Kecil dan Konspirasi Nyamuk Berteknologi Tinggi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.471801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-garam-himalaya.md",
+      "title": "Operasi Rahasia Nyamuk Himalaya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.472765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gas-mulia.md",
+      "title": "Kacau Balau di Laboratorium Anti-Gatal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.472765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-gaun-malam.md",
+      "title": "Gaun Malam dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.472765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gaya-hidup-alternatif.md",
+      "title": "Klub Malam Nyamuk dan Revolusi Vegan Anti-Darah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.473768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gaya-potongan-rambut.md",
+      "title": "Salon dan Konspirasi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.473768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gedung-bertingkat.md",
+      "title": "Strategi Nyamuk Menaklukkan Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.475071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-gelembung-sabun.md",
+      "title": "Nyamuk dan Gelembung Sabun Sebagai Senjata Revolusi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.475071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-geografi.md",
+      "title": "Nyamuk yang Menguasai Peta Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.475071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gerakan-lambat.md",
+      "title": "Perang Nyamuk dan Kecepatan yang Tak Terbendung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.476567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gerhana-bulan.md",
+      "title": "Nyamuk yang Terobsesi dengan Astronomi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.477072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-gerimis.md",
+      "title": "Kejutan di Tengah Gerimis Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.477624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-gitar.md",
+      "title": "Konser Nyamuk dan Krisis Kepercayaan di Desa Kentang Hijau",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.478179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-golf-atau-olahraga-mahal-lain.md",
+      "title": "Nyamuk dan Klub Golf yang Menyeramkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.478725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gosip-selebriti.md",
+      "title": "Nyamuk Paparazzi dan Skandal yang Menggigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.479261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-gunung-berapi.md",
+      "title": "Nyamuk yang Mencari Pekerjaan di Gunung Berapi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.479261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-halilintar.md",
+      "title": "Nyamuk Nyaris Kiamat dan Halilintar yang Terlalu Antusias",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.480595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-halte-bus.md",
+      "title": "Teori Nyamuk dan Halte Bus",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.480595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-hantu.md",
+      "title": "Nyamuk Nyentrik dan Misteri Hantu Vila Lengit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.481577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-harapan.md",
+      "title": "Nyamuk dan Harapan di Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.482073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-harmonika.md",
+      "title": "Konser Nyamuk di Tengah Hutan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.482562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-harta-karun.md",
+      "title": "Perburuan Harta Karun di Tengah Koloni Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.482562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-helm.md",
+      "title": "Helm Nyamuk dan Seminar Keselamatan yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.483452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-hewan-purba.md",
+      "title": "Nyamuk Purba dan Dinosaurus yang Terjebak dalam Kehidupan Modern",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.483452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-hujan-es.md",
+      "title": "Kompetisi Payung Nyamuk di Tengah Hujan Es",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.483452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-hukum-fisika.md",
+      "title": "Nyamuk Nyentrik dan Dilema Gravitasi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.484598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-huruf-huruf-baru-di-alfabet.md",
+      "title": "Seminar Nyamuk dan Penemuan Huruf Baru",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.484598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-hutan-lebat.md",
+      "title": "Nyamuk Yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.486051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-hutan-yang-lebat.md",
+      "title": "Strategi Nyamuk dan Kekacauan di Hutan Lebat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.486597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ikan-asin.md",
+      "title": "Revolusi Nyamuk dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.487133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-ikan-hias.md",
+      "title": "Persekutuan Rahasia Antara Nyamuk dan Ikan Hias",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.487635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ikan-hiu.md",
+      "title": "Ekspedisi Nyamuk Dan Hiu Dalam Ekosistem Lautan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.488986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ikan-mas.md",
+      "title": "Kompetisi Nyamuk dan Ikan Mas di Kolam Keabadian",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.488986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-isi-dompet.md",
+      "title": "Nyamuk Dan Dompet yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.488986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-isi-kulkas.md",
+      "title": "Operasi Nyamuk dan Kulkas yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.490362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-isyarat-tangan.md",
+      "title": "Kompetisi Nyamuk dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.490870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-iuran-warga.md",
+      "title": "Nyamuk dan Iuran Warga: Sebuah Misteri yang Menggigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.491352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-jalan-buntu.md",
+      "title": "Petualangan Nyamuk di Simpang Takdir Jalan Buntu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.491856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-jasa-pencucian.md",
+      "title": "Nyamuk dan Bisnis Cuci Kilat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.492347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-jejak-kaki.md",
+      "title": "Nyamuk yang Menyelesaikan Kasus Jejak Kaki Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.492833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-joged-dangdut.md",
+      "title": "Malam Panas dan Nyamuk Bergoyang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.492833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-junk-food.md",
+      "title": "Restoran Nyamuk dan Kode Etik Gorengan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.494111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kabut-tebal.md",
+      "title": "Nyamuk Nyentrik dan Misteri Kabut Konyol",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.494111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.544251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kacamata.md",
+      "title": "Rahasia di Balik Kacamata Anti-Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.545221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kaligrafi.md",
+      "title": "Nyamuk Terlatih dan Seni Tinta Lentur",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.545803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kamus.md",
+      "title": "Perdebatan Nyamuk dan Kamus di Kampung Bahasa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.545803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kantin-sekolah.md",
+      "title": "Nyamuk Kantin dan Strategi Menghadapi Hidangan Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.546804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kantong-baju.md",
+      "title": "Nyamuk Dalam Kantong Baju dan Misteri yang Menggigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.547130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kapal-karam.md",
+      "title": "Strategi Nyamuk dan Kapal Karam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.547130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kapal-pesiar.md",
+      "title": "Nyamuk Kapal Pesiar dan Konspirasi Losion Anti-Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.548164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kapal-selam.md",
+      "title": "Operasi Tersembunyi Nyamuk dan Kapal Selam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.548164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-karakter-NPC.md",
+      "title": "Nyamuk, NPC, dan Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.548164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kaset-pita.md",
+      "title": "Musibah Nyamuk Penggemar Lagu Lawas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.549822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-keadaan-distopia.md",
+      "title": "Koloni Nyamuk dan Revolusi Semprotan Anti Serangga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.550428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-keadaan-utopia.md",
+      "title": "Komite Nyamuk dan Utopia Tanpa Gatal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.550428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kebahagiaan.md",
+      "title": "Kebahagiaan di Antara Dengung Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.551429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kebijakan-pajak-baru.md",
+      "title": "Keajaiban Pajak Nyamuk dan Revolusi Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.551429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kebingungan.md",
+      "title": "Operasi Rahasia Nyamuk 07",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.551429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kebosanan.md",
+      "title": "Klub Nyamuk dan Seni Mengisi Kebosanan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.553223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kebun-sayur.md",
+      "title": "Perang Nyamuk dan Sayuran: Sebuah Drama Kebun",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.553695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kecambah.md",
+      "title": "Petualangan Nyamuk dan Kecambah dalam Rapat Dewan Pengelola Taman",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.553695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kedinginan.md",
+      "title": "Operasi Penyelamatan Nyawa di Tengah Malam Dingin",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.554578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kegalauan.md",
+      "title": "Nyamuk dan Kegalauan di Tengah Malam yang Tenang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.554578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kegiatan-merambah-pantai.md",
+      "title": "Strategi Nyamuk di Tengah Misi Pantai",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.555580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kehabisan-persediaan.md",
+      "title": "Perburuan Nyamuk Terakhir di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.555580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kehausan.md",
+      "title": "Penemuan Revolusioner Danau Nyamuk Kering",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.555580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kehidupan-santai.md",
+      "title": "Perjuangan Filosofis di Tengah Nyamuk Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.556988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kekenyangan.md",
+      "title": "Malam Panjang di Bawah Lampu Tidur",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.556988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kelaparan.md",
+      "title": "Strategi Nyamuk dan Keajaiban Kelaparan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.558188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kelelawar.md",
+      "title": "Konferensi Rahasia di Tengah Malam Nyamuk dan Kelelawar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.558704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kelomanghermit-crab.md",
+      "title": "Persekutuan Nyamuk dan Kelomang di Pesisir Tanpa Ampun",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.559230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Nyamuk Komunal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.559721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kepanasan.md",
+      "title": "Nyamuk Dalam Konferensi Udara Panas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.559721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kepiting.md",
+      "title": "Strategi Kepiting dan Nyamuk Melawan Kolesterol",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.560722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Nyamuk yang Terobsesi dengan Kerang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.560722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-keripik.md",
+      "title": "Invasi Nyamuk dan Krisis Keripik Nasional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.560722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kerupuk.md",
+      "title": "Kerupuk Nyamuk dan Konferensi Tidak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.562101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kesepian.md",
+      "title": "Perjuangan Nyamuk Kesepian di Kota",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.562476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kisah-petualangan.md",
+      "title": "Petualangan Nyamuk di Tengah Konspirasi Pengusir Serangga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.562960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kliping-berita.md",
+      "title": "Nyamuk Nyinyir dan Kliping Berita",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.562960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-koboi.md",
+      "title": "Nyamuk Koboi dan Teori Evolusi yang Salah Kaprah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.563852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-koleksi-perangko.md",
+      "title": "Klub Filateli dan Nyamuk yang Licik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.563852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kombinasi-warna.md",
+      "title": "Pernikahan Nyamuk di Pusat Pelangi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.564739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-komputer-kuantum.md",
+      "title": "Nyamuk dan Komputer Kuantum",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.564739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kopi-instan.md",
+      "title": "Nyamuk dan Kopi Instan dalam Konspirasi Kafe Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.564739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kosmetik.md",
+      "title": "Nyamuk dan Wajah Glowing yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.566105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kota-bawah-tanah.md",
+      "title": "Nyamuk dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.566105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Nyamuk Berlian",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.567107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kuda-terbang.md",
+      "title": "Persekutuan Nyamuk dan Revolusi Udara",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.567502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kuliner-ekstrim.md",
+      "title": "Festival Nyamuk dan Sup Terselubung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.567990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kunang-kunang.md",
+      "title": "Perang Nyamuk dan Kunang-Kunang: Sebuah Drama di Kebun Belakang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.568518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-kura-kura.md",
+      "title": "Persahabatan Nyamuk dan Kura-Kura yang Sulit Dipercaya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.569050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-kursi-yg-nyaman.md",
+      "title": "Kursi Luar Biasa dan Nyamuk yang Terlalu Pintar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.569554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-lagu-pengantar-tidur.md",
+      "title": "Dilema Nyamuk dan Simfoni Tidur Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.570040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lampu-hemat-energi.md",
+      "title": "Strategi Nyamuk Melawan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.570040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lapangan-kosong.md",
+      "title": "Lapangan Kosong Tempat Musyawarah Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.571043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-lauk-pauk.md",
+      "title": "Sekolah Memahami Bahasa Nyamuk dan Keajaiban Lauk Pauk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.571043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-laut-dalam.md",
+      "title": "Konferensi Pertama Nyamuk dan Ikan Laut Dalam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.572078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lelucon.md",
+      "title": "Nyamuk dan Kekacauan di Balik Seminar Motivasi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.572078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lemari-besi.md",
+      "title": "Operasi Nyamuk dan Lemari Besi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.573078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-libur-panjang.md",
+      "title": "Liburan Panjang dan Konspirasi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.573078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-lorong-bawah-tanah.md",
+      "title": "Operasi Nyamuk di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.573078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lukisan-abstrak.md",
+      "title": "Galeri Nyamuk dan Satu Gigitan Inspirasi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.574426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-lukisan-gua.md",
+      "title": "Nyamuk yang Terlalu Pintar untuk Kebaikannya Sendiri",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.574945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Nyamuk di Tengah Diplomasi Laut Dangkal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.574945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-lupa.md",
+      "title": "Nyamuk yang Menjadi Alasan Segalanya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.574945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-makan.md",
+      "title": "Restoran Nyamuk dan Filosofi Makan Tanpa Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.576082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-makanan-fermentasi.md",
+      "title": "Perang Dingin: Nyamuk vs Tempe Busuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.576082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-mandi.md",
+      "title": "Masalah Besar di Kamar Mandi Kecil",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.577217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-manusia-masa-depan.md",
+      "title": "Revolusi Nyamuk dan Manusia di Era Pemurnian Udara",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.577217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-manusia-purba.md",
+      "title": "Evolusi Nyamuk yang Salah Paham",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.578099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-marketing.md",
+      "title": "Nyamuk dan Kampanye Pemasaran Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.578665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-martabak.md",
+      "title": "Nyamuk Konferensi dan Martabak Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.579668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-mata-uang-kuno.md",
+      "title": "Misteri Nyamuk Kolektor dan Koin yang Kehilangan Relevansi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.580051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-matahari-terbenam.md",
+      "title": "Nyamuk yang Tersinggung oleh Matahari Terbenam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.580051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-matahari-terbit.md",
+      "title": "Nyamuk dan Matahari Terbit yang Salah Paham",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.581053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-matematika.md",
+      "title": "Perhitungan Nyamuk yang Memusingkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.581053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-memasak.md",
+      "title": "Revolusi Kuliner Nyamuk Super Renyah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.581053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-membaca-terbalik.md",
+      "title": "Klub Nyamuk dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.582432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-membaca.md",
+      "title": "Perpustakaan Malam dan Nyamuk yang Gelisah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.583239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-mengantuk.md",
+      "title": "Nyamuk dan Seni Tidur yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.584163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-mengetik.md",
+      "title": "Nyamuk yang Menyelamatkan Deadline",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.584669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-menguap-ngantuk.md",
+      "title": "Klub Nyamuk Mengantuk dan Misteri Hutan Lelah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.585149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-mental-baja.md",
+      "title": "Nyamuk Reinkarnasi dan Keberanian Baja",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.585149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-mikroskop.md",
+      "title": "Keajaiban Nyamuk dan Mikroskop: Sebuah Studi yang (Tidak) Masuk Akal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.586151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-mimpi-buruk.md",
+      "title": "Klub Nyamuk dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.586151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-mimpi.md",
+      "title": "Mimpi Nyamuk dan Konspirasi Tidur",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.586151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Nyamuk dan Miniatur Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.587530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-minuman-non-alkohol.md",
+      "title": "Klub Nyamuk dan Kompetisi Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.587530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-minuman-soda.md",
+      "title": "Strategi Soda dan Nyamuk yang Gagal Total",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.587530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-minyak-angin.md",
+      "title": "Nyamuk Nyentrik dan Minyak Angin Ajaib",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.588829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-monitor-CRT-hitam-putih.md",
+      "title": "Nyamuk dan Monitor CRT dalam Dunia Analitik yang Absurd",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.588829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-msg-monosodium-glutamat.md",
+      "title": "Revolusi Nyamuk dan Bumbu Penyedap Rasa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.589830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-mumi-mesir.md",
+      "title": "Petualangan Nyamuk Arkeolog dan Mumi yang Sensitif",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.590212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-musik-instrumental.md",
+      "title": "Konser Nyamuk dan Orkestra Cahaya Bulan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.590212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-musim-gugur.md",
+      "title": "Musim Gugur dan Nyamuk yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.591214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-nada-musik.md",
+      "title": "Orkestra Nyamuk dan Simfoni Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.591214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-nafsu-makan.md",
+      "title": "Restoran Nyamuk dan Menu Rasa Darah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.591214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-nasi.md",
+      "title": "Nyamuk yang Hampir Menjadi Raja Nasi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.592601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-naskah-kuno.md",
+      "title": "Nyamuk Nyamuk dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.593026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-nelayan.md",
+      "title": "Kisah Nelayan dan Nyamuk yang Menguji Kesabaran Alam Semesta",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.593498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-nostalgia.md",
+      "title": "Nyamuk dan Kenangan di Balik Layar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.593498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-novel-klasik.md",
+      "title": "Pesta Nyamuk di Tengah Kisah Klasik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.594500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-obat-batuk-sirup.md",
+      "title": "Nyamuk yang Tersedak Obat Batuk Sirup",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.594965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-obat-nyamuk.md",
+      "title": "Revolusi Nyamuk dan Konspirasi Obat Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.594965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-olahraga-tinju.md",
+      "title": "Duel Tanpa Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.595967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-otak-yang-cerdas.md",
+      "title": "Nyamuk yang Berkonspirasi di Laboratorium",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.595967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Nyamuk dan Keledai Laut Terbang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.597253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-papan-reklame.md",
+      "title": "Revolusi Nyamuk dan Papan Reklame",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.597253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-paracetamol.md",
+      "title": "Strategi Aneh Melawan Nyamuk: Kisah Paracetamol yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.598253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pasar-tradisional.md",
+      "title": "Operasi Strategis Anti-Nyamuk di Pasar Tradisional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.598665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-pedang-plastik.md",
+      "title": "Festival Pedang Plastik dan Perang Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.599211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pejalan-kaki.md",
+      "title": "Nyamuk Malam Jumat dan Strategi Pejalan Kaki",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.599747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pelangi-sore.md",
+      "title": "Strategi Besar Nyamuk untuk Menguasai Dunia (Dan Pelangi Sore yang Tak Sengaja Terlibat)",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.600278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pembaca-berita.md",
+      "title": "Serangan Tengah Malam di Studio Berita",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.600278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-penemuan-bersejarah.md",
+      "title": "Rahasia Nyamuk dan Batu Bertulisan Kuno",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.600278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-pengetahuan-trivia.md",
+      "title": "Nyamuk Entomolog dan Kompetisi Pengetahuan Trivia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.601668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-penggemukan-ternak.md",
+      "title": "Petualangan Nyamuk dan Lembaga Penggemukan Sapi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.601668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-penghuni-apartemen.md",
+      "title": "Apartemen Nyamuk dan Misteri Gigitan Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.602538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-penghuni-gua.md",
+      "title": "Perang Nyamuk dan Penghuni Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.602538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-penjual-kaki-lima.md",
+      "title": "Revolusi Nyamuk dan Penjual Es Teh",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.603671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-penyakit-karangan.md",
+      "title": "Revolusi Nyamuk Nasional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.604470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-penyu.md",
+      "title": "Strategi Nyamuk di Bahu Penyu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.604470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perang-makanan.md",
+      "title": "Balada Nyamuk dan Pertempuran Nasi Goreng",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.604470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Persekongkolan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.605672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Nyamuk yang Lapar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.605672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Dan Nyamuk Dengan Tujuan Terselubung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.606947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Nyamuk dan Misteri Jalan yang Tidak Pernah Jelas",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.607553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perikanan.md",
+      "title": "Perikanan Nyamuk dan Misteri Umpan Berjalan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.607553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-perisa-makanan-buatan.md",
+      "title": "Nyamuk Gourmet dan Revolusi Perisa Buatan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.608458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perjalaman-antariksa.md",
+      "title": "Penemuan Besar dan Nyamuk yang Tidak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.608458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-perjalanan-darat.md",
+      "title": "Perjalanan Panjang Menuju Kepunahan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.609458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-perjalanan-laut.md",
+      "title": "Nyamuk Nyamuk di Laut Tengah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.609458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-perjalanan-udara.md",
+      "title": "Nyamuk yang Terobsesi dengan Maskapai",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.609458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-permainan-kartu.md",
+      "title": "Klub Kartu dan Nyamuk yang Tidak Bisa Dipercaya",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.610951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-permainan-sulap.md",
+      "title": "Nyamuk dan Pesulap yang Terperangkap dalam Debat Filosofis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.611629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-permainan-ular-tangga.md",
+      "title": "Strategi Nyamuk di Papan Ular Tangga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.612140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-permen-coklat.md",
+      "title": "Strategi Nyamuk dan Coklat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.612691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru yang Menjebak Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.613245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-persaingan-antar-kementrian.md",
+      "title": "Perang Nyamuk dan Diplomasi Kementerian",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.613791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Nyamuk dan Kebun Binatang Frankenstein",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.613791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Laboratorium Nyamuk dan Mimpi Botani yang Melenceng",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.613791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-pesawat-antik.md",
+      "title": "Konspirasi Nyamuk dan Pesawat Antik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.614954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pesta-tidak-jelas.md",
+      "title": "Pesta Nyamuk dan Misteri Sumber Suara Berisik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.614954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-peta-dunia.md",
+      "title": "Nyamuk Birokrat dan Peta Dunia Terlalu Besar",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.616160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-petir-menyambar.md",
+      "title": "Strategi Nyamuk untuk Menghindari Petir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.616160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-piano.md",
+      "title": "Sonata untuk Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.616160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-pikiran.md",
+      "title": "Pikiran Brilian Sang Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.617172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pintu-gerbang.md",
+      "title": "Nyamuk dan Pintu Gerbang yang Mengatur Lalu Lintas Desa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.617172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-piring-terbang.md",
+      "title": "Nyamuk Nyamuk dan Piring Terbang yang Salah Alamat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.618194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pisau.md",
+      "title": "Pisau, Nyamuk, dan Misteri di Balik Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.618194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pistol-air.md",
+      "title": "Operasi Rahasia Nyamuk dan Pistol Air",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.619218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pizza.md",
+      "title": "Nyamuk dan Pizza yang Memulai Revolusi Kecil",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.619218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-plester-luka.md",
+      "title": "Komedi Serangan Nyamuk dalam Seminar Teknologi Medis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.620424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pohon-tertinggi.md",
+      "title": "Nyamuk yang Menggugat Pohon",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.620424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-politik-nasional.md",
+      "title": "Nyamuk dan Konspirasi Kabinet Anti-Gigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.621425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pomade.md",
+      "title": "Perang Nyamuk dan Revolusi Pomade",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.621846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-poster-pengumuman.md",
+      "title": "Operasi Nyamuk Poster Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.621846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-printer-makanan-3D.md",
+      "title": "Teknologi Nyamuk dan Printer Makanan 3D: Revolusi Kuliner yang Menggigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.622748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-procrastination.md",
+      "title": "Serangan Nyamuk dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.623242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-protein-shake.md",
+      "title": "Protein Shake Rahasia Nyamuk Super",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.623242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-pupuk-kandang.md",
+      "title": "Misteri Nyamuk dan Pupuk Kandang yang Mengguncang Desa Nyamplung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.624244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-putri-duyung.md",
+      "title": "Nyamuk Nyentrik dan Putri Duyung yang Alergi Air",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.624244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-rakit.md",
+      "title": "Nyamuk Rakit dan Konspirasi Sungai Penuh Rahasia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.625410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rambu-lalu-lintas-baru.md",
+      "title": "Nyamuk di Balik Rambu Baru",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.625410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rambut-palsu.md",
+      "title": "Persekutuan Rahasia Nyamuk dan Rambut Palsu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.626373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ramuan-minuman.md",
+      "title": "Klub Ramuan dan Nyamuk yang Tersesat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.626864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ransum-makanan.md",
+      "title": "Rapat Darurat Nyamuk dan Keajaiban Ransum di Hutan Tropis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.626864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rasa-malas.md",
+      "title": "Perang Nyamuk dan Klub Malas Nasional",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.627805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rasa-penasaran.md",
+      "title": "Misteri Nyamuk yang Menggigit Tapi Tidak Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.628378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-rasi-bintang.md",
+      "title": "Nyamuk dan Konspirasi Kosmik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.628378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rawa-yang-seram.md",
+      "title": "Rawa Misterius dan Kebijakan Nyamuk yang Sulit Dipahami",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.629413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rejeki-nomplok.md",
+      "title": "Nyamuk Dalam Bisnis Lintah Darat",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.630227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Nyamuk yang Berlagak Konsultan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.630730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rempah-rempah.md",
+      "title": "Aroma Rempah dan Konspirasi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.631207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-rental-kendaraan-aneh.md",
+      "title": "Toko Rental Kendaraan dan Nyamuk yang Memakai Helm",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.631676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-resep-nenek.md",
+      "title": "Nyamuk, Resep Rahasia Nenek, dan Misi Kuliner yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.631676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-restoran.md",
+      "title": "Restoran Nyamuk-Pedia dan Filosofi Gigitan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.631676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ribuan-akun-gmail.md",
+      "title": "Nyamuk, Gmail, dan Kekacauan Digital yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.633055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-robot.md",
+      "title": "Nyamuk Nyasar dan Robot Peneliti Darah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.633055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-rumah-kosong.md",
+      "title": "Rumah Kosong dan Persekutuan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.633055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-rusa.md",
+      "title": "Strategi Rumput yang Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.634463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sambal-pedas.md",
+      "title": "Nyamuk yang Terjebak dalam Teori Sambal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.634463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Nyamuk: Perang yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.635504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sarung-tangan.md",
+      "title": "Konspirasi Nyamuk dan Sarung Tangan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.635504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-science-fiction.md",
+      "title": "Nyamuk Nyamuk Nakal dan Proyek Koloni Mars",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.636505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sejarah.md",
+      "title": "Sejarah Dunia Nyamuk yang Tak Pernah Ditulis",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.637363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Revolusi Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.637363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-selfie.md",
+      "title": "Inovasi Nyamuk Influencer dan Selfie Kesialan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.638469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-semak-belukar.md",
+      "title": "Konspirasi Besar di Balik Hutan Belukar Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.639050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-semboyan-perusahaan.md",
+      "title": "Revolusi Nyamuk dan Filosofi Semboyan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.639565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-senapan-mainan.md",
+      "title": "Operasi Anti-Nyamuk dan Konspirasi Senapan Mainan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.640132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-seniman-jalanan.md",
+      "title": "Nyamuk dan Mural Misteri di Jalan Buntu",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.640718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sepatu-berhak-tinggi.md",
+      "title": "Nyamuk, Sepatu Berhak Tinggi, dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.641309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sepatu-roda.md",
+      "title": "Nyamuk di Atas Roda",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.641309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sepeda-onthel.md",
+      "title": "Nyamuk yang Punya Lisensi Sepeda Onthel",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.642471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-serangan-hama.md",
+      "title": "Operasi Nyamuk Malam Hari",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.642471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-serangga.md",
+      "title": "Revolusi Nyamuk dan Serangga di Balik Jendela",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.642471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-siaran-radio.md",
+      "title": "Stasiun Radio FM Nyamuk dan Misteri Frekuensi Hilang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.643882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sinar-laser.md",
+      "title": "Duel Nyamuk dan Sinar Laser",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.644511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-singkongubi.md",
+      "title": "Misteri Nyamuk dan Revolusi Singkong",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.645085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sinyal-asap.md",
+      "title": "Strategi Revolusioner Nyamuk dan Sinyal Asap",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.645575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sirkus.md",
+      "title": "Sirkus Nyamuk Terhebat dalam Sejarah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.646065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sistem-operasi-DOS.md",
+      "title": "Operasi Nyamuk dan Krisis Kompatibilitas DOS",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.646557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sketsa-wajah.md",
+      "title": "Nyamuk yang Menguak Misteri Wajah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.646557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-skripsi-mahasiswa.md",
+      "title": "Nyamuk dan Skripsi Mahasiswa yang Menghisap Harapan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.647561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-soto-jenis-baru.md",
+      "title": "Nyamuk dan Revolusi Soto di Dunia Kuliner",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.647561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sound-effects.md",
+      "title": "Konser Nyamuk dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.647561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-spidol-warna.md",
+      "title": "Nyamuk Nyentrik dan Spidol yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.649052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-studi-tur-murid-murid-SD.md",
+      "title": "Nyamuk dan Studi Tur yang Berakhir dengan Drama",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.649052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-suara-atau-jejak-hewan.md",
+      "title": "Nyamuk Nyinyir dan Perburuan Suara Misterius",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.649052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-suara-bising.md",
+      "title": "Kejadian di Kampung Suara Telinga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.650502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-suara-jangkrik.md",
+      "title": "Konferensi Dunia Tentang Nyamuk dan Jangkrik",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.651846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-sumber-energi.md",
+      "title": "Nyamuk dan Revolusi Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.652853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sumpit.md",
+      "title": "Ketika Nyamuk dan Sumpit Mengubah Dunia",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.652853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sungai.md",
+      "title": "Konspirasi Sungai dan Nyamuk yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.654179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sunyi-senyap.md",
+      "title": "Nyamuk dan Konser Sunyi di Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.654179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-supermarket.md",
+      "title": "Promosi Supermarket dan Nyamuk yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.655284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-supernova-bintang.md",
+      "title": "Perang Nyamuk di Tengah Ledakan Bintang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.655284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-surat-dalam-botol.md",
+      "title": "Nyamuk dan Surat dalam Botol: Sebuah Kisah Tak Terduga di Pinggir Danau",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.656249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-surplus-panen.md",
+      "title": "Festival Nyamuk dan Panen Berlebih",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.656752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-suvenir-wisata.md",
+      "title": "Nyamuk dan Suvenir: Perjalanan yang Menggigit Hati",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.656752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-taman-bunga-liar.md",
+      "title": "Nyamuk dan Konspirasi Taman yang Terlupakan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.657941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tambak-ikan.md",
+      "title": "Perang Nyamuk dan Tambak Ikan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.657941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tanaman-karnivora.md",
+      "title": "Klub Nyamuk dan Konspirasi Karnivora",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.658794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tanaman-langka.md",
+      "title": "Tanaman Langka, Nyamuk, dan Konspirasi di Balik Saringan Jendela",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.659285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Nyamuk dan Tanaman Super",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.659784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tanda-baca-tambahan.md",
+      "title": "Nyamuk yang Mengoreksi Tanda Baca",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.660326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tanda-tangan.md",
+      "title": "Kontrak Nyamuk dan Dilema Tinta Basah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.660326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tarian-hujan.md",
+      "title": "Festival Nyamuk dan Lagu Hujan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.661328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tas-belanja.md",
+      "title": "Strategi Rekayasa Tas Belanja untuk Melawan Nyamuk",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.661328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tata-bahasa.md",
+      "title": "Koloni Nyamuk dan Seminar Tata Bahasa",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.661328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-teka-teki.md",
+      "title": "Nyamuk dan Kode Rahasia di Desa Nyamukara",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.662742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-telegram.md",
+      "title": "Nyamuk dan Telegram Sirkus yang Menghebohkan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.663284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-telepati.md",
+      "title": "Telepati Nyamuk dan Persoalan yang Tak Terduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.663774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-telur-mata-sapi.md",
+      "title": "Nyamuk Telur dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.664273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tenaga-nuklir.md",
+      "title": "Ketika Nyamuk Menjadi Pahlawan Nuklir",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.664273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-teropong.md",
+      "title": "Operasi Nyamuk dan Teropong",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.665280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tersandung.md",
+      "title": "Nyamuk Filosofis dan Petaka Sandungan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.665280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-tidur.md",
+      "title": "Nyamuk yang Masuk dalam Perjanjian Damai",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.665280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-toko-buku-loak.md",
+      "title": "Nyamuk Nyentrik di Balik Rak Buku Loak",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.666706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tokoh-figuran.md",
+      "title": "Nyamuk, Figuran, dan Konspirasi di Tengah Malam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.666706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Nyamuk-Nyamuk dan Persetujuan Digital",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.667969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-traktiran.md",
+      "title": "Traktiran Epik dan Nyamuk yang Tidak Diundang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.668602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-traktor.md",
+      "title": "Traktor, Nyamuk, dan Konspirasi Lapangan Jagung",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.668602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-trenggiling.md",
+      "title": "Akademi Nyamuk dan Trenggiling yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.669604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-tulisan-sandi.md",
+      "title": "Konspirasi Aneh di Balik Nyamuk dan Tulisan Sandi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.669604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Nyamuk yang Tak Pernah Kalah",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.670349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-udara-pegunungan.md",
+      "title": "Petualangan Nyamuk dan Udara Pegunungan",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.670349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-ukiran-tangan.md",
+      "title": "Nyamuk Dan Ukiran Tangan Di Tengah Persidangan Paling Kacau",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.670349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-vampir.md",
+      "title": "Kesalahpahaman Genetik di Malam Gelap",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.671747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-vitamin-C.md",
+      "title": "Konspirasi Nyamuk dan Vitamin C yang Menggigit",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.671747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-waktu.md",
+      "title": "Revolusi Nyamuk dan Anomali Jam Dinding",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.672934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-warung-pojok.md",
+      "title": "Operasi Nyamuk dan Segelas Teh",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.672934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Nyamuk Nyinyir dan Masalah Werewolf yang Tak Diduga",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.673925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-wisata-alam.md",
+      "title": "Petualangan Nyamuk di Tengah Liburan Alam",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.674483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-wisata-kota.md",
+      "title": "Wisata Kota dan Nyamuk Berkerah Biru",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.674971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-zebra.md",
+      "title": "Zebra yang Tersakiti dan Nyamuk yang Penuh Ambisi",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.674971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-zombie.md",
+      "title": "Nyamuk Nyentrik dan Dilema Zombi yang Tak Diundang",
+      "path": "chatgpt/benda/Nyamuk/Nyamuk-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.675880+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1709,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1709,
+  "lastUpdated": "2025-05-09T03:22:57.556329+00:00"
+}

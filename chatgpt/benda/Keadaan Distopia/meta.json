@@ -1,0 +1,3512 @@
+{
+  "name": "Keadaan Distopia",
+  "path": "chatgpt/benda/Keadaan Distopia",
+  "files": [
+    {
+      "name": "keadaan-distopia-Ayam.md",
+      "title": "Ayam Revolusi dan Distopia Bubur Jagung",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.489453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Balon-Udara.md",
+      "title": "Perjalanan Balon Udara di Kota Tanpa Suara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.489453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas di Negeri Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.490454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.490454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Batu-Bata.md",
+      "title": "Batu Bata Penghabisan: Sebuah Revolusi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.490454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Bawang-Putih.md",
+      "title": "Republik Bawang Putih dan Revolusi Sisa Rempah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.491901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Bebek.md",
+      "title": "Bebek yang Mengatur Jam Malam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.491901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Beras.md",
+      "title": "Republik Nasi Tidak Pernah Basah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.491901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Botol-Kaca.md",
+      "title": "Kota yang Bergantung pada Botol",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.493278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Buku-Catatan.md",
+      "title": "Revolusi Buku Catatan dan Sistem Poin Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.493278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Bunga-Mawar.md",
+      "title": "Revolusi Mawar di Kota Tanpa Aroma",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.493278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Cendol.md",
+      "title": "Cendol Revolusi dan Kehancuran Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.494409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Cermin.md",
+      "title": "Bayangan Yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.494409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Cokelat-Batangan.md",
+      "title": "Kiamat Cokelat dan Revolusi Kaum Karamel",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.495706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Daftar-belanja.md",
+      "title": "Diskon Dunia yang Hilang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.495706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Dasi-Kupu-kupu.md",
+      "title": "Sekte Dasi Kupu-Kupu dan Revolusi Tanpa Kerah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.495706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Donat.md",
+      "title": "Donat, Diktator, dan Dystopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.497368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Drama-Radio.md",
+      "title": "Radio Harapan di Negeri Tanpa Suara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.497368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Ember-air.md",
+      "title": "Ember Air di Dunia Tanpa Hujan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.498502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Gamelan.md",
+      "title": "Harmoni Terakhir di Kota Gamelan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.498502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Gelas.md",
+      "title": "Revolusi Gelas di Kota Tanpa Air",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.498502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Gudang.md",
+      "title": "Revolusi Gudang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.499504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Halaman-rumah.md",
+      "title": "Revolusi di Halaman Belakang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.499504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Ikan-tuna.md",
+      "title": "Kehidupan Tuna dalam Negara yang Melarang Segala Jenis Keju",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.500689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kebebasan yang Tidak Bermakna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.500689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Jam-Dinding.md",
+      "title": "Jam Dinding yang Mengatur Hidup",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.500689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Jendela.md",
+      "title": "Jendela Terakhir di Kota Tanpa Pemandangan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.501958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Jeruk.md",
+      "title": "Jeruk di Bawah Langit Kelabu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.501958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kacang.md",
+      "title": "Revolusi Kacang dan Negara yang Lupa Cara Memasak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.501958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kalkulator.md",
+      "title": "Revolusi Kalkulator di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.502959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kambing.md",
+      "title": "Revolusi Kambing dan Kejatuhan Peradaban Kopi Instan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.503714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Kasur.md",
+      "title": "Kasur Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.503714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kebun-binatang.md",
+      "title": "Kebun Binatang Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.503714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Keju.md",
+      "title": "Keju dan Distopia: Perjuangan Hidup di Dunia yang Meleleh",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.504716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Revolusi Tertawa di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.504716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kentang-Goreng.md",
+      "title": "Revolusi Kentang Goreng di Negeri Tanpa Minyak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.505878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Kerajinan-tangan.md",
+      "title": "Revolusi Rajutan di Tanah Tumbuh Kawat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.506325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Keranjang.md",
+      "title": "Keranjang Pengadil di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.507149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Kereta-Api.md",
+      "title": "Konduktor Kereta yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.507149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kertas.md",
+      "title": "Perang Kertas yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.508137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.508137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Kopi-Bubuk.md",
+      "title": "Aroma Depresi dalam Kopi Bubuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.508137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Korek-Api.md",
+      "title": "Korek Api dalam Kekacauan yang Teratur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.509140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Kue-lebaran.md",
+      "title": "Kue Lebaran Terakhir di Dunia yang Lupa Cara Tersenyum",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.509140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Kunci-Gembok.md",
+      "title": "Revolusi Kunci Gembok dan Klub Anti-Kunci",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.510430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Lampu-Minyak.md",
+      "title": "Lelah Menyalakan Dunia dengan Lampu Minyak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.510430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Lem-Uhu.md",
+      "title": "Perang Lem Uhu dan Kartu Anggota Klub Perekat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.511431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Lilin.md",
+      "title": "Lilin dan Kekaisaran Cahaya Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.511879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Lonceng.md",
+      "title": "Ketika Lonceng Menentukan Takdir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.512402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Madu-Murni.md",
+      "title": "Revolusi Lebah: Petualangan Madu di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.512885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Mainan-Anak-anak.md",
+      "title": "Dunia Penuh Lego dan Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.512885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Mangga.md",
+      "title": "Mangga dan Revolusi di Kota Tanpa Warna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.513887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Meja.md",
+      "title": "Meja Akhir Zaman",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.513887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Menu-sarapan.md",
+      "title": "Revolusi Roti Bakar dan Telur Dadar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.513887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Mie-Instan.md",
+      "title": "Era Makaroni yang Terlupakan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.515185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Nanas-Kaleng.md",
+      "title": "Insiden Nanas Kaleng di Kota Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.515621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Nyamuk.md",
+      "title": "Kota Tanpa Decit: Revolusi Nyamuk dan Kemanusiaan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.515621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Obeng.md",
+      "title": "Revolusi Obeng di Kota Tertutup",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.516516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Oreo.md",
+      "title": "Revolusi Oreo di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.516516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Pakan-Ternak.md",
+      "title": "Revolusi Pakan di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.517392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Paku.md",
+      "title": "Revolusi Paku Kecil",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.517392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Panci.md",
+      "title": "Republik Panci Besar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.518341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Patung.md",
+      "title": "Kota Patung dan Revolusi Terbalik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.518341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Pelelangan.md",
+      "title": "Lelang Terakhir di Kota Tanpa Senyuman",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.519679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Permen-Karet.md",
+      "title": "Revolusi Permen Karet di Kota Tanpa Mulut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.519679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Piring.md",
+      "title": "Piring Last Hope dan Kejayaan Katering di Masa Depan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.520654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Pisang.md",
+      "title": "Sebuah Pisang dan Kota yang Lupa Bahagia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.520654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Pohon-kelapa.md",
+      "title": "Revolusi Kelapa di Kota Kekurangan Air",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.521559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Roti-Bakar.md",
+      "title": "Sebuah Revolusi di Atas Pemanggang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.521559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.521559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sabun.md",
+      "title": "Hari Ketika Sabun Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.522562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.522562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Sapi.md",
+      "title": "Revolusi Susu dan Akhir dari Teknologi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.523900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dan Kota yang Kena Kutuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.523900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Selai-Kacang.md",
+      "title": "Kekacauan Dunia Tanpa Kacang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.523900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Selang-Air.md",
+      "title": "Revolusi Selang Air dalam Distopia Hujan Abadi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.524900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Semangka.md",
+      "title": "Republik Semangka dan Kebijakan Anti-Juice",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.524900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sendok-garpu.md",
+      "title": "Perjamuan Akhir di Kota Garpu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.526181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sepatu.md",
+      "title": "Revolusi Sepatu dan Dunia Tanpa Alas Kaki",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.526181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Setrika.md",
+      "title": "Setrika Revolusioner dan Hari-Hari yang Berkerut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.526181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi di Kota Paradontia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.527182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sisir.md",
+      "title": "Republik Sisir dan Rahasia Rambut Rontok",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.527182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Sofa.md",
+      "title": "Revolusi Sofa di Tengah Kekacauan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.528478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Sosis.md",
+      "title": "Revolusi Sosis di Kota Tanpa Daging",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.528478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Sprei.md",
+      "title": "Sprei yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.528478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Susu-Kaleng.md",
+      "title": "Hari-Hari Terakhir di Republik Susu Kaleng",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.529478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Tanaman-hias.md",
+      "title": "Kebun Rahasia di Bawah Dominasi Teknokrasi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.530128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Dystopia yang Mengejutkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.530128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Teh-Hijau.md",
+      "title": "Teh Hijau dan Revolusi Kaum Sisa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.531296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Telur-Asin.md",
+      "title": "Restoran Telur Asin Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.531296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Tempe-Bacem.md",
+      "title": "Revolusi Tempe Bacem di Kota Tanpa Rasa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.532481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Terompet.md",
+      "title": "Terompet Perlawanan di Kota Bayang-Bayang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.532481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Topi-Jerami.md",
+      "title": "Kerajaan Bayangan dan Revolusi Topi Jerami",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.533809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Uang-receh.md",
+      "title": "Revolusi Receh di Kota Logam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.534489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.534489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-Wortel.md",
+      "title": "Revolusi Wortel di Negeri Kekurangan Logika",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.535375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-Yoghurt.md",
+      "title": "Revolusi Yoghurt di Zaman Kelam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.535375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-action-figure.md",
+      "title": "Revolusi Plastik di Kota Beton",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.536319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-akrobat.md",
+      "title": "Sirkus di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.536319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-akuarium.md",
+      "title": "Hari Ketika Akuarium Dianggap Solusi untuk Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.536319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-album-foto.md",
+      "title": "Album Foto dan Kekacauan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.536319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-alien-miskroskopis.md",
+      "title": "Planet Mikroba di Bawah Kuku Kiri",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.537812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-alternatif-dari-internet.md",
+      "title": "Komunitas Offline dan Revolusi Mesin Ketik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.538590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-alun-alun.md",
+      "title": "Alun-Alun dan Kekuasaan Pekerja Bersepatu Roda",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.539086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-alur-cerita.md",
+      "title": "Sebuah Distopia di Balik Layanan Antar Pizza",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.539086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-anggota-DPR.md",
+      "title": "Pemilu Ulang di Tengah Krisis Kacang Polong Nasional",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.539086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-angin-ribut.md",
+      "title": "Angin Ribut dan Toko Kelontong Anti Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.540393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-angin.md",
+      "title": "Dunia Angin yang Selalu Lupa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.540393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-anjing-laut.md",
+      "title": "Republik Anjing Laut dan Kesedihan Tanpa Ikan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.541394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-arsip-digital.md",
+      "title": "Revolusi File PDF di Negeri Dystopiana",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.541394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Negeri Tanpa Kertas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.541394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-asam-cuka.md",
+      "title": "Republik Cuka dan Revolusi Salad",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.542797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-asuransi-yang-tidak-umum.md",
+      "title": "Polis Kehancuran yang Tidak Dapat Dikembalikan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.542797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-audisi-superhero.md",
+      "title": "Audisi Superhero di Tengah Kekacauan Kota Lelah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.543797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-awan-mendung.md",
+      "title": "Kota yang Selalu Mendung",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.544263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ayam-goreng.md",
+      "title": "Republik Ayam Goreng dan Rencana Revolusi Anti-Minyak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.544263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-badai-salju.md",
+      "title": "Hari Ketika Kelinci Salju Menjadi Mata Uang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.545171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bajak-laut.md",
+      "title": "Bajak Laut di Negeri yang Melarang Laut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.545171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-baju-baru.md",
+      "title": "Tren Busana Distopia dan Harga Sebuah Keselamatan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.545171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-baju-bekas.md",
+      "title": "Republik Seratus Kancing",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.546587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-baju-hazmat.md",
+      "title": "Panduan Menghindari Kekacauan di Dunia Hazmat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.546587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bakso.md",
+      "title": "Bakso Revolusioner di Era Kekuasaan Kubikel",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.546587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-balsem-gosok.md",
+      "title": "Dunia Aneh Balsem Gosok di Masa Depan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.547891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-banjir.md",
+      "title": "Kota Pelampung dan Lomba Mendayung Nasional",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.547891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pandemi Panci Antibising dan Kejatuhan Ekonomi Global",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.548893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-barang-retro.md",
+      "title": "Diskon Vinyl di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.548893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Gelap Kucing Palsu di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.549668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bayangan.md",
+      "title": "Kota Bayangan dan Jamur yang Tak Berambisi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.549668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.550587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bekal-makanan.md",
+      "title": "Bekal Makanan dan Revolusi Plastik di Kota Sumber Karbon",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.550587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bekal-piknik.md",
+      "title": "Piknik di Tengah Kota Tanpa Rumput",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.550587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-belalang.md",
+      "title": "Koloni Belalang dan Perburuan Wi-Fi Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.551895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-belanja-bulanan.md",
+      "title": "Diskon Besar-Besaran di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.551895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-benda-luar-angkasa-supermassive.md",
+      "title": "Ekspedisi Kopral Jeb dan Planet yang Terlalu Besar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.552898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-berenang.md",
+      "title": "Kolam Renang Terakhir di Kota Tanpa Air",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.553262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-berita-dunia.md",
+      "title": "Kota Para Pengantri yang Kehilangan Tujuan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.553262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-berjalan-mundur.md",
+      "title": "Kota Retrospektif",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.554264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-berkedip.md",
+      "title": "Kota Tanpa Kedip",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.554599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-berkemah.md",
+      "title": "Liburan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.554599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-berkeringat.md",
+      "title": "Kehidupan Berkeringat di Republik Dehidrasi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.555600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-berlari.md",
+      "title": "Pelari dan Revolusi Sepatu Pintar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.555600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bernyanyi.md",
+      "title": "Opera Kiamat di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.555600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bersih-bersih-mingguan.md",
+      "title": "Hari Bersih-Bersih di Kota Paling Tertib di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.556600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bersin.md",
+      "title": "Kota Tanpa Tisu dan Krisis Bersin",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.556600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-beruang.md",
+      "title": "Lomba Memasak Beruang di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.557878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bicara-cepat.md",
+      "title": "Kota Tanpa Sepatu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.557878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bintang-jatuh.md",
+      "title": "Kota yang Menyalahkan Bintang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.557878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bintang-laut.md",
+      "title": "Bintang Laut dan Revolusi di Kota Gelisah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.559291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-biografi.md",
+      "title": "Memoar Seorang Penjual Udara Kalengan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.559291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bioluminescence.md",
+      "title": "Cahaya Hijau dan Kota yang Salah Paham",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.559291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-biskuit.md",
+      "title": "Negara Biskuit: Distopia Tepung dan Ragi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.560710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-bisnis-kripto-abal-abal.md",
+      "title": "Uang Digital dan Revolusi Beras Plastik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.560710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bola-plastik.md",
+      "title": "Revolusi Bola Plastik di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.560710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bonus-pembelian.md",
+      "title": "Kota Diskon Abadi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.562097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-buah-ara.md",
+      "title": "Ara dan Revolusi Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.562097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-buah-labu.md",
+      "title": "Revolusi Labu di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.563044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-buah-segar.md",
+      "title": "Festival Buah Segar di Dunia yang Tidak Lagi Butuh Buah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.563044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-budaya-amerika-americana.md",
+      "title": "Republik Kafein dan Revolusi Donat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.564046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-budaya-jepang.md",
+      "title": "Sushi AI dan Revolusi Kimono Minimalis",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.564046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-budaya-mesir-kuno.md",
+      "title": "Piramida Beton di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.564791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-budaya-mesopotamia-kuno.md",
+      "title": "Kebijakan Pemerintahan yang Ditulis pada Batu Bata",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.564791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-budaya-viking.md",
+      "title": "Dunia Viking Distopia dan Revolusi Lutut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.564791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Buku Manual untuk Bertahan Hidup di Kota Tanpa Arah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.566268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-bulan-purnama.md",
+      "title": "Malam Purnama dan Klub Rahasia Pengukur Kesedihan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.566879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-burung-bangau.md",
+      "title": "Bangau, Revolusi, dan Sepatu Karet",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.566879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-burung-merak.md",
+      "title": "Burung Merak dan Kartu Identitas di Ujung Peradaban",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.568250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-burung-merpati-pos.md",
+      "title": "Pos Merpati di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.568250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-burung-pemakan-bangkai.md",
+      "title": "Perburuan Lisensi Burung Pemakan Bangkai di Kota Tanpa Langit",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.569195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-burung-unta.md",
+      "title": "Burung Unta di Tengah Kekacauan Teknokratik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.569195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-cabai.md",
+      "title": "Cabai Merah dan Revolusi Monarki Pedas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.570271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-catatan-kecil.md",
+      "title": "Catatan Kecil di Dunia yang Lupa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.570642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-cegukan.md",
+      "title": "Pemerintahan yang Terhenti oleh Cegukan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.570642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-cerita-The-Lord-of-the-Rings.md",
+      "title": "Cincin Pengendali dan Para Pencetak Paspor",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.571643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-cerita-pendek.md",
+      "title": "Hari Terakhir di Kantor Pengendalian Kode Pos",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.571643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-cerobong-asap.md",
+      "title": "Asap dan Distopia: Kisah Cerobong yang Terlupakan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.571643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Revolusi Kentang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.573080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-danau.md",
+      "title": "Danau Tempat Semua Janji Berakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.573080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-daur-ulang.md",
+      "title": "Revolusi Sampah dalam Kota Bubur Plastik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.574275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-desain-font.md",
+      "title": "Revolusi Tipografi di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.574275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-desain-logo.md",
+      "title": "Kompetisi Logo Terakhir di Dunia yang Hancur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.575292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-dinding-tembok.md",
+      "title": "Tembok Yang Terlalu Serius",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.575893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-donasisumbangan.md",
+      "title": "Donasi untuk Kesejahteraan yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.576405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-dosen-filsafat.md",
+      "title": "Dunia Tanpa Pemikiran Bebas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.576405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-drama-berseri.md",
+      "title": "Kampung Kecil yang Selalu Kebanjiran",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.577335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-drama-sekolah.md",
+      "title": "Akademi Kebijakan di Negeri Sekarat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.577816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-drum-alat-musik.md",
+      "title": "Distopia, Drum, dan Kebijakan Anti-Bising",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.577816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-ekonomi-global.md",
+      "title": "Hari Ketika Uang Menjadi Tidak Relevan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.578818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ensiklopedia.md",
+      "title": "Ensiklopedia Terakhir di Dunia yang Tidak Tahu Apa-apa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.578818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-es-krim.md",
+      "title": "Di Dunia tanpa Sendok Es Krim",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.578818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-es-teh.md",
+      "title": "Revolusi Es Teh di Bawah Matahari Tirani",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.580060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-etalase-toko.md",
+      "title": "Toko Serba Ada Di Ujung Kehancuran",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.580060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-fairytaledongeng.md",
+      "title": "Kerajaan Cermin dan Proklamasi Raja Tiga Kali Lipat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.581061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-fans-club.md",
+      "title": "Klub Penggemar Kompor Gas di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.581061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-fenomena-pasang-surut.md",
+      "title": "Pasang Surut yang Membuat Pemerintah Kebingungan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.581846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-film-berbiaya-murah.md",
+      "title": "Festival Film Tak Berguna Tahun 2072",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.582349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-film-kartun.md",
+      "title": "Kota Kartun Tanpa Warna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.582349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-firaun-mesir.md",
+      "title": "Firaun yang Mengatur Pajak Udara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.583405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-fosil.md",
+      "title": "Penemuan Fosil dan Revolusi Sandwich",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.583405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-funitur-jenis-baru.md",
+      "title": "Komedi Gelap di Tengah Revolusi Kursi Pintar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.584407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-galaksi-bintang.md",
+      "title": "Konspirasi Kacang Mete di Planet Zorblax",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.584767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-game-komputer.md",
+      "title": "Revolusi Pixel di Kota Tanpa Reset",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.585248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gang-kecil.md",
+      "title": "Gang Kecil di Tengah Distopia yang Terlalu Sibuk untuk Menyadari Mereka Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.585732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-garam-himalaya.md",
+      "title": "Era Garam yang Tak Tertahankan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.585732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gas-mulia.md",
+      "title": "Kota Tanpa Nitrogen",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.586734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gaun-malam.md",
+      "title": "Gaun Malam dan Kekacauan Dunia Baru",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.586734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gaya-hidup-alternatif.md",
+      "title": "Kehidupan Alternatif di Negara Pencatat Kebahagiaan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.587750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gaya-potongan-rambut.md",
+      "title": "Republik Rambut dan Revolusi Sisir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.587750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gedung-bertingkat.md",
+      "title": "Tawa di Puncak Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.587750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gelembung-sabun.md",
+      "title": "Kota Sabun yang Meletus di Ujung Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.590162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-geografi.md",
+      "title": "Kota yang Dulu Berdiri di Tengah Laut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.590162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gerakan-lambat.md",
+      "title": "Revolusi Kecepatan Lambat di Kota Sangat Cepat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.591177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gerhana-bulan.md",
+      "title": "Malam Bulan yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.591605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-gerimis.md",
+      "title": "Hujan Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.591605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gitar.md",
+      "title": "Republik Senar Tunggal",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.592618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf di Tengah Kekacauan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.592618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gosip-selebriti.md",
+      "title": "Skandal di Balik Masker Oksigen",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.592618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-gunung-berapi.md",
+      "title": "Pemimpin Hebat dan Strategi Gunung Berapi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.593641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-halilintar.md",
+      "title": "Distopia Tanpa Payung dan Revolusi Halilintar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.593641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-halte-bus.md",
+      "title": "Halte Bus Paling Membosankan di Dunia yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.594675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-hantu.md",
+      "title": "Kota Hantu dengan Rasa Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.594675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-harapan.md",
+      "title": "Koperasi Harapan dalam Dunia yang Tak Lagi Punya Harapan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.595702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-harmonika.md",
+      "title": "Harmonika Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.595702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-harta-karun.md",
+      "title": "Petualangan di Kota Limbah Penuh Rahasia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.596733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-helm.md",
+      "title": "Helm Penolong yang Terlalu Serius",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.596733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-hewan-purba.md",
+      "title": "Kota Velociraptor di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.596733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-hujan-es.md",
+      "title": "Dunia yang Membeku dan Kebijakan yang Membingungkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.597757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-hukum-fisika.md",
+      "title": "Kota Tanpa Jatuh: Sebuah Distopia yang Terjebak di Atas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.597757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabetik di Kota Tanpa Harapan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.598991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-hutan-lebat.md",
+      "title": "Persekutuan Cangkul dan Kalajengking",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.598991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-hutan-yang-lebat.md",
+      "title": "Perburuan Sandal di Hutan Terlarang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.599993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-ikan-asin.md",
+      "title": "Insiden Ikan Asin di Negeri Tanpa Garam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.600564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ikan-hias.md",
+      "title": "Akhir Dunia dan Akuarium Wajib Nasional",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.600564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-ikan-hiu.md",
+      "title": "Hiu-Hiu dan Revolusi Krustasea",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.600564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ikan-mas.md",
+      "title": "Negeri Tanpa Sosis dan Ikan Mas Revolusioner",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.601761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-isi-dompet.md",
+      "title": "Distopia Isi Dompet dan Misteri Lembaran Seribu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.602403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-isi-kulkas.md",
+      "title": "Revolusi Kulkas Berbasis Keju",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.602403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-isyarat-tangan.md",
+      "title": "Revolusi Jempol dalam Dunia Tanpa Suara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.602403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-iuran-warga.md",
+      "title": "Sistem Iuran Warga yang Mengguncang Dunia Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.603856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-jalan-buntu.md",
+      "title": "Kota Tanpa Pintu Keluar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.603856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-jasa-pencucian.md",
+      "title": "Revolusi Deterjen di Kota Tanpa Noda",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.603856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-jejak-kaki.md",
+      "title": "Sepatu yang Membuat Revolusi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.605302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-joged-dangdut.md",
+      "title": "Joget Dangdut di Tengah Kota Asap",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.606484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-junk-food.md",
+      "title": "Kota Tanpa Sayuran dan Kekuasaan Kentang Goreng",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.606484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kabut-tebal.md",
+      "title": "Kota Kabut dan Proyek Patriotik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.607490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kacamata-baca.md",
+      "title": "Kacamata dan Distopia yang Tak Terlihat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.608494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kacamata.md",
+      "title": "Kacamata dan Distopia: Panduan Hidup di Kota yang Kabur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.609494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kaligrafi.md",
+      "title": "Republik Tinta yang Hampir Kehilangan Hurufnya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.610552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kamus.md",
+      "title": "Kamus Kelam di Kota Kosakata",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.610552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kantin-sekolah.md",
+      "title": "Menu Spesial: Kiamat Rasa Pisang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.611352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kantong-baju.md",
+      "title": "Revolusi Kantong Baju di Kota Tanpa Saku",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.611850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kapal-karam.md",
+      "title": "Pulau Kesialan dan Revolusi Kulkas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.612341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kapal-pesiar.md",
+      "title": "Kapal Pesiar di Tengah Lautan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.612341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kapal-selam.md",
+      "title": "Hari Ketika Semua Orang Dipaksa Menjadi Tukang Kapal Selam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.613343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-karakter-NPC.md",
+      "title": "Petualangan Absurd Para NPC di Dunia Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.613343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kaset-pita.md",
+      "title": "Kaset Pita dan Revolusi Sunyi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.614585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-keadaan-utopia.md",
+      "title": "Dunia yang Membingungkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.614585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kebahagiaan.md",
+      "title": "Kota Bahagia di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.615392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kebijakan-pajak-baru.md",
+      "title": "Pajak Udara dan Revolusi Boneka Kain",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.615894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kebingungan.md",
+      "title": "Kekacauan yang Terorganisir Secara Ironis",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.615894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kebosanan.md",
+      "title": "Kota Tanpa Henti dan Pertandingan Menghitung Cat yang Mengering",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.616838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kebun-sayur.md",
+      "title": "Kebun Sayur di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.616838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kecambah.md",
+      "title": "Revolusi Kecambah dan Kartu Identitas Brokoli",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.616838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kedinginan.md",
+      "title": "Es Krim di Tengah Kiamat Beku",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.618268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kegalauan.md",
+      "title": "Kota Tanpa Hari Minggu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.618268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kegiatan-merambah-pantai.md",
+      "title": "Merambah Pantai di Tengah Distopia yang Menyedihkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.619308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kehabisan-persediaan.md",
+      "title": "Konspirasi Kacang Polong Terakhir di Bumi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.619308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kehausan.md",
+      "title": "Kehausan yang Menyegarkan di Negeri Birokrasi Kering",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.620390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kehidupan-santai.md",
+      "title": "Komunitas Santai di Tengah Kekacauan Total",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.620390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kekenyangan.md",
+      "title": "Daging Gratis di Kota Tanpa Kelaparan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.620390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kelaparan.md",
+      "title": "Festival Kambing Gembira di Tengah Kota Tanpa Roti",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.620390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kelelawar.md",
+      "title": "Kota Lampu Tanpa Bayangan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.622293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang di Kota Pasir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.622293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kendang-alat-musik.md",
+      "title": "Kendang Terakhir di Dunia Baru",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.623311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kepanasan.md",
+      "title": "Dunia Di Mana AC Menjadi Mata Uang Global",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.623311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kepiting.md",
+      "title": "Kepiting-Kepiting Revolusioner dan Kota Pemanggang Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.623311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang dan Bisnis Kecil-Kecilan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.624645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-keripik.md",
+      "title": "Keripik dan Revolusi Terlarang di Negeri Tanpa Rasa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.625147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kerupuk.md",
+      "title": "Kerupuk di Tengah Kekacauan: Panduan Bertahan Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.625147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kesepian.md",
+      "title": "Ketika Dunia Berbicara Lewat Formulir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.626419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kisah-petualangan.md",
+      "title": "Klub Sepeda yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.627392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kliping-berita.md",
+      "title": "Klub Berita Buruk dan Revolusi Tisu Toilet",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.627392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-koboi.md",
+      "title": "Koboi Pemberantas Kantong Plastik di Kota Debu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.627392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-koleksi-perangko.md",
+      "title": "Perangko Terakhir dan Kekaisaran yang Terlalu Serius",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.628649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kombinasi-warna.md",
+      "title": "Kota Monokrom dan Revolusi Para Tukang Cat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.629300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-komputer-kuantum.md",
+      "title": "Revolusi Sandwich Kuantum",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.629300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kopi-instan.md",
+      "title": "Sebuah Dystopia yang Kopinya Tak Pernah Sesuai Harapan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.630270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kosmetik.md",
+      "title": "Kecantikan di Era Distopia: Ketika Lipstik Menentukan Nasibmu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.630270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Teori Sepatu Tunggal",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.631273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kriteria-barang-mewah.md",
+      "title": "Kemewahan yang Tersisa di Negeri Polusi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.631273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kuda-terbang.md",
+      "title": "Kuda Terbang dan Pemerintah yang Melarang Senyuman",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.631273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kuliner-ekstrim.md",
+      "title": "Restoran Distopia yang Menghidangkan Hidangan Paling Ekstrim di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.632657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kunang-kunang.md",
+      "title": "Cahaya yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.632657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-kura-kura.md",
+      "title": "Utopian Kura-Kura dan Distopia Manusia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.632657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman Sebagai Simbol Revolusi yang Salah Kaprah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.634013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lagu-pengantar-tidur.md",
+      "title": "Melodi Akhir Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.634481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lampu-hemat-energi.md",
+      "title": "Revolusi Cahaya di Era Gelap",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.634986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lapangan-kosong.md",
+      "title": "Lembaga Pemantauan Lapangan Kosong Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.635479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lauk-pauk.md",
+      "title": "Perut Lapar di Tanah Tanpa Bumbu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.635994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-laut-dalam.md",
+      "title": "Kota Hantu di Dasar Laut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.636490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lelucon.md",
+      "title": "Panduan Bertahan Hidup di Dunia yang Sungguh Tidak Masuk Akal",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.636490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-lemari-besi.md",
+      "title": "Lemari Besi dan Pemilu Absurditas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.637491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-libur-panjang.md",
+      "title": "Libur Panjang di Bumi yang Tak Lagi Berputar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.637491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lorong-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Konspirasi Lampu Neon",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.638612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Kekacauan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.639251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-lukisan-gua.md",
+      "title": "Peradaban yang Bangkit dari Spidol Permanen",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.639765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Kebijakan Aneh Kota Karam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.640542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-lupa.md",
+      "title": "Kota Lupa yang Terlalu Ingat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.641102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-makan.md",
+      "title": "Restoran Terakhir di Dunia yang Sudah Lupa Rasanya Makanan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.641102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-makanan-fermentasi.md",
+      "title": "Republik Kubis Asam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.641102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mandi.md",
+      "title": "Hari Mandian Nasional di Zaman Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.642523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-manusia-masa-depan.md",
+      "title": "Tawa sebagai Mata Uang Masa Depan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.642523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-manusia-purba.md",
+      "title": "Evolusi dalam Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.643810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-marketing.md",
+      "title": "Diskon Abadi di Dunia Tanpa Harapan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.643810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-martabak.md",
+      "title": "Revolusi Martabak di Republik Lapis-Lapis",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.644854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mata-uang-kuno.md",
+      "title": "Usang Dalam Kekacauan Baru",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.645415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-matahari-terbenam.md",
+      "title": "Kejadian Aneh di Kota Senja",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.645958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-matahari-terbit.md",
+      "title": "Fajar yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.646486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-matematika.md",
+      "title": "Utopia Matematika yang Menghitung Mundur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.646486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-memasak.md",
+      "title": "Sup Rasa Optimisme di Kota Tanpa Harapan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.646486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-membaca-terbalik.md",
+      "title": "Sekolah Membaca Terbalik di Zaman Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.648192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-membaca.md",
+      "title": "Membaca Buku di Dunia dengan Satu Huruf",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.648708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mengantuk.md",
+      "title": "Kota Paling Lelah di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.648708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mengetik.md",
+      "title": "Revolusi Mengetik di Era Keabadian Kertas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.649696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-menguap-ngantuk.md",
+      "title": "Hari-Hari Ngantuk di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.649696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-mental-baja.md",
+      "title": "Dunia Aneh di Mana Akal Sehat Jadi Barang Mewah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.650635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mikroskop.md",
+      "title": "Hari-Hari di Republik Mikroskopis",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.650635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mimpi-buruk.md",
+      "title": "Kehidupan di Bawah Undang-Undang Pasal 33 Huruf K, Ayat 17",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.651817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-mimpi.md",
+      "title": "Dunia Tempurung dan Mimpi Revolusi Kentang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.651817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-miniatur-hewan-plastik.md",
+      "title": "Miniatur Revolusi di Dunia Plastik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.651817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-minuman-non-alkohol.md",
+      "title": "Kopi Biru dan Hari Selasa yang Abadi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.653345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-minuman-soda.md",
+      "title": "Revolusi Soda dalam Kota Larangan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.654089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-minyak-angin.md",
+      "title": "Aroma Rezim dan Revolusi Minyak Angin",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.654600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Hitam Putih di Era Pixel Monokromik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.655182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-msg-monosodium-glutamat.md",
+      "title": "Revolusi MSG di Dunia Tanpa Garam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.655737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-mumi-mesir.md",
+      "title": "Kafe Gelap di Tengah Distopia dan Kebangkitan Mumi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.656236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-musik-instrumental.md",
+      "title": "Orkestra Terakhir di Kota Tanpa Suara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.656236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-musim-gugur.md",
+      "title": "Menunggu Daun Terakhir Jatuh",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.657238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-nada-musik.md",
+      "title": "Simfoni Akhir Zaman",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.657238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-nafsu-makan.md",
+      "title": "Kota Tanpa Nasi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.658293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-nasi.md",
+      "title": "Republik Nasi dan Kecemasan yang Terselip di Antara Butiran",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.658877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-naskah-kuno.md",
+      "title": "Naskah Kuno yang Membuat Semua Orang Berjalan Mundur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.659379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-nelayan.md",
+      "title": "Nelayan di Kota Anti-Air",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.659877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-nostalgia.md",
+      "title": "Kehidupan di Kota Nostalgika yang Mencemaskan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.660447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-novel-klasik.md",
+      "title": "Klub Buku dan Kacang Kalengan Revolusi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.660976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-obat-batuk-sirup.md",
+      "title": "Dunia Baru di Bawah Bayang-Bayang Obat Batuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.660976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-obat-nyamuk.md",
+      "title": "Perburuan Obat Nyamuk di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.660976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-olahraga-tinju.md",
+      "title": "Tinju dan Distopia dalam Sepatu Karet",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.662296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-otak-yang-cerdas.md",
+      "title": "Otak Cerdas di Antara Lemari Pendingin",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.662296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lumba-lumba Berlari dan Kelinci yang Menyelam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.663740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-papan-reklame.md",
+      "title": "Kota yang Diiklankan, tapi Tidak untuk Dijual",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.664317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-paracetamol.md",
+      "title": "Kota Tanpa Rasa Nyeri",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.664853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pasar-tradisional.md",
+      "title": "Pasar Tradisional Terakhir di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.665447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pedang-plastik.md",
+      "title": "Kuil Plastik di Tengah Kota Kering",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.665955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pejalan-kaki.md",
+      "title": "Kota Tanpa Trotoar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.666542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pelangi-sore.md",
+      "title": "Klub Pelangi Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.666542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pembaca-berita.md",
+      "title": "Ketika Pembaca Berita Menjadi Profesi Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.667621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-penemuan-bersejarah.md",
+      "title": "Penemuan yang Tidak Sengaja Mengubah Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.667621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Keputusasaan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.668672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-penggemukan-ternak.md",
+      "title": "Peternakan Modern Terakhir dan Dilema Ubiquitus",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.669361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-penghuni-apartemen.md",
+      "title": "Tetangga dan Tugas Negara yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.669361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-penghuni-gua.md",
+      "title": "Rahasia Besar di Balik Ketiadaan Wi-Fi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.669361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-penjual-kaki-lima.md",
+      "title": "Revolusi Soto di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.670363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-penyakit-karangan.md",
+      "title": "Klinik Penyakit Karangan dan Masalah Serius yang Tidak Serius",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.670363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-penyu.md",
+      "title": "Penyu, Revolusi, dan Hukum yang Aneh",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.671723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perang-makanan.md",
+      "title": "Perang Saus Tomat di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.672127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Bawah Kubah Plastik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.672649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-perbaikan-jalan.md",
+      "title": "Revitalisasi Jalan di Kota yang Tidak Butuh Jalan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.673199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perbaikan-rumah.md",
+      "title": "Renovasi Dystopia yang Hampir Sempurna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.673715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kota Tanpa Nama dan Jalan yang Selalu Salah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.674241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perikanan.md",
+      "title": "Hari Ketika Ikan Menjadi Mata Uang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.674241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perisa-makanan-buatan.md",
+      "title": "Kota Serbuk Gurih",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.674241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perjalaman-antariksa.md",
+      "title": "Tiket Pulang ke Bumi yang Salah Alamat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.675743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-perjalanan-darat.md",
+      "title": "Sebuah Panduan Jalan Raya di Negeri yang Tak Pernah Terbangun",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.675743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-perjalanan-laut.md",
+      "title": "Kapal Pengungsi yang Tidak Sengaja Mengelilingi Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.676744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-perjalanan-udara.md",
+      "title": "Penumpang Tunda dan Kode Keamanan Omega-3",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.676744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-permainan-kartu.md",
+      "title": "Masyarakat yang Memperdebatkan Kartu Raja",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.677606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-permainan-sulap.md",
+      "title": "Penyihir di Kota Tanpa Bayangan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.677606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Kebijakan Diktator",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.678608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-permen-coklat.md",
+      "title": "Permen Coklat dan Konspirasi Besar di Kota Karat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.678608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.679428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-persaingan-antar-kementrian.md",
+      "title": "Kementerian Gigi dan Kisah Sepatu Tak Berjejak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.679428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-persilangan-hewan-antar-spesies.md",
+      "title": "Kelinci Berjaket dan Kota Tanpa Senyum",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.680748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kale Tumbuh di Tempat yang Salah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.681248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pesawat-antik.md",
+      "title": "Konferensi Terbang Bersama di Zaman yang Terlalu Modern",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.681757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pesta-tidak-jelas.md",
+      "title": "Malam Pesta di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.682270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-peta-dunia.md",
+      "title": "Peta Dunia yang Menentukan Takdir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.682825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-petir-menyambar.md",
+      "title": "Kota Tanpa Payung dan Institusi Petir Nasional",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.682825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-piano.md",
+      "title": "Sonata di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.682825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pikiran.md",
+      "title": "Dunia yang Diatur oleh Pemikiran Orang Tua",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.684273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pintu-gerbang.md",
+      "title": "Gerbang Pengangguran Total dan Restorasi Keseimbangan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.684273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-piring-terbang.md",
+      "title": "Kota Kubus dan Rahasia Piring Terbang Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.685355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pisau.md",
+      "title": "Pisau dan Para Pengamat Kucing di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.685965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pistol-air.md",
+      "title": "Revolusi Basah di Kota Kering",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.685965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pizza.md",
+      "title": "Revolusi Pizza di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.686912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-plester-luka.md",
+      "title": "Plester Luka Revolusioner di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.687472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-pohon-tertinggi.md",
+      "title": "Kampanye Pemilu di Bawah Bayang Pohon Raksasa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.687989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-politik-nasional.md",
+      "title": "Republik Kopi Tanpa Gula",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.687989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pomade.md",
+      "title": "Pomade dan Revolusi di Kota Tanpa Rambut",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.687989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-poster-pengumuman.md",
+      "title": "Poster Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.689548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-printer-makanan-3D.md",
+      "title": "Perseteruan Besar di Antara Printer dan Bubur Digital",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.690116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-procrastination.md",
+      "title": "Kota Tunda: Sebuah Panduan Bertahan Hidup",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.690644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-protein-shake.md",
+      "title": "Ketika Dunia Hanya Minum Protein Shake",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.690644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-pupuk-kandang.md",
+      "title": "Kota Pupuk dan Harapan yang Membusuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.691561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-putri-duyung.md",
+      "title": "Kehidupan Sepi di Kota Tepi Laut yang Bau",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.692127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rakit.md",
+      "title": "Sebuah Rakit di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.692127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rambu-lalu-lintas-baru.md",
+      "title": "Panduan Lalu Lintas Baru Di Kota Yang Berakhir Dengan Kepanikan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.692127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rambut-palsu.md",
+      "title": "Rambut Palsu dan Revolusi di Negeri Botak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.694072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-ramuan-minuman.md",
+      "title": "Koktail Kehidupan di Kota Dregs",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.694609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ransum-makanan.md",
+      "title": "Panduan Ransum di Dunia yang Terlalu Efisien",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.695166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rasa-malas.md",
+      "title": "Republik Rebahan dan Revolusi yang Tertunda",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.695750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rasa-penasaran.md",
+      "title": "Konspirasi Teh Herbal dalam Kota Tanpa Cangkir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.695750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rasi-bintang.md",
+      "title": "Rasi Bintang dan Konferensi Pekerja Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.696675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rawa-yang-seram.md",
+      "title": "Rawa Berbisik dan Sisa-Sisa Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.696675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rejeki-nomplok.md",
+      "title": "Lotre Ajaib di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.696675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-reklamasi-pantai.md",
+      "title": "Pantai Pasir Plastik dan Revolusi Tukik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.697749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rempah-rempah.md",
+      "title": "Ketika Merica Menjadi Mata Uang Dunia Baru",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.697749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rental-kendaraan-aneh.md",
+      "title": "Mobil yang Hanya Bisa Belok Kiri",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.698923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-resep-nenek.md",
+      "title": "Sup Ayam Nenek di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.698923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-restoran.md",
+      "title": "Restoran Terakhir di Dunia yang Menyajikan Udara",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.698923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ribuan-akun-gmail.md",
+      "title": "Kota yang Kehilangan Password",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.700286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-robot.md",
+      "title": "Robot yang Belajar Menjadi Manusia di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.700286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-rumah-kosong.md",
+      "title": "Rumah Kosong di Dunia yang Lupa Apa Itu Pintu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.701703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-rusa.md",
+      "title": "Rusa, Revolusi, dan Rahasia Negara Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.701703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sambal-pedas.md",
+      "title": "Republik Sambal dan Revolusi Air Mata",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.702708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Kode Pos yang Hilang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.702708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sarung-tangan.md",
+      "title": "Kota Sarung Tangan dan Kegilaan Sistemik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.703867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-science-fiction.md",
+      "title": "Kehidupan Normal di Kota yang Tidak Pernah Tidur Tapi Selalu Lelah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.703867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sejarah.md",
+      "title": "Kekacauan Kartu Pos di Negeri Tanpa Surat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.704824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penjahat Super dan Seni Berbuat Jahat yang Elegan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.704824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-selfie.md",
+      "title": "Republik Selfie dan Revolusi Senyuman",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.704824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-semak-belukar.md",
+      "title": "Republik Semak yang Menakutkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.706254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-semboyan-perusahaan.md",
+      "title": "Selamat Datang di Masa Depan yang Menyala",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.706254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-senapan-mainan.md",
+      "title": "Revolusi Plastik di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.707283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-seniman-jalanan.md",
+      "title": "Lukisan di Atas Beton Bergetar",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.708028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Hak Tinggi di Kota Kelewat Rata",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.708957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda di Zaman Kiamat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.709468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Revolusi Kecil-Kecilan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.709968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-serangan-hama.md",
+      "title": "Perang Tikus di Masa Depan yang Salah Perhitungan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.709968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-serangga.md",
+      "title": "Revolusi Serangga dan Pabrik Terakhir Sereal Rasa Stroberi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.710970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-siaran-radio.md",
+      "title": "Radio Kiamat FM dan Klub Pendengar yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.710970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sinar-laser.md",
+      "title": "Kota Laser dan Revolusi Sendok",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.710970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-singkongubi.md",
+      "title": "Revolusi Singkong di Negeri Tanpa Kentang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.712389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sinyal-asap.md",
+      "title": "Festival Asap Terakhir di Kota Tanpa Langit",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.712389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sirkus.md",
+      "title": "Lelucon Terakhir di Kota Tanpa Warna",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.712389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sistem-operasi-DOS.md",
+      "title": "Keajaiban DOS di Zaman Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.713811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sketsa-wajah.md",
+      "title": "Keajaiban Sketsa Wajah di Kota Tanpa Cermin",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.714254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-skripsi-mahasiswa.md",
+      "title": "Ketika Skripsi Menentukan Hidup dan Mati",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.714254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-soto-jenis-baru.md",
+      "title": "Soto Restorasi di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.715256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sound-effects.md",
+      "title": "Orkestra Suara di Negeri Tanpa Sunyi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.715256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-spidol-warna.md",
+      "title": "Warna di Dunia Kelabu",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.716279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Tak Terlupakan ke Pabrik Oksigen Terakhir",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.716279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-suara-atau-jejak-hewan.md",
+      "title": "Suara Misterius di Dunia Tanpa Kucing",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.717264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-suara-bising.md",
+      "title": "Distopia dan Keributan di Kota Mesin Kopi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.717264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-suara-jangkrik.md",
+      "title": "Jangkrik Jangkrik di Tengah Kekacauan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.717264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sumber-energi.md",
+      "title": "Revolusi Teh Manusiawi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.718594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sumpit.md",
+      "title": "Restoran Terakhir di Tengah Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.718594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-sungai.md",
+      "title": "Sungai yang Selalu Berbisik di Sisi Salah",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.719595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-sunyi-senyap.md",
+      "title": "Kota Sepi yang Mengeluh dalam Hening",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.719595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-supermarket.md",
+      "title": "Promosi Diskon untuk Dunia yang Telah Usai",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.719595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-supernova-bintang.md",
+      "title": "Bintang Terakhir di Langit yang Sibuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.721609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-surat-dalam-botol.md",
+      "title": "Botol-Botol Harapan di Kota Kering",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.722109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-surplus-panen.md",
+      "title": "Ladang Kubis dan Buruh yang Tak Pernah Kelaparan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.722635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-suvenir-wisata.md",
+      "title": "Toko Suvenir Hari Kiamat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.723139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar dan Inspektur Kebijakan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.723718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tambak-ikan.md",
+      "title": "Tambak Ikan dan Revolusi Kaum Ikan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.723718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tanaman-karnivora.md",
+      "title": "Pesta Daun Berujung Malapetaka",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.723718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tanaman-langka.md",
+      "title": "Kebun Rahasia Pak Kardo di Dunia Tanpa Daun",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.724932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Hasil Panen yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.724932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tanda-baca-tambahan.md",
+      "title": "Tanda Baca, Polisi, dan Kekacauan Distopia yang Membingungkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.726417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tanda-tangan.md",
+      "title": "Tanda Tangan Terakhir di Dunia yang Nyaris Tanpa Kertas",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.726417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tarian-hujan.md",
+      "title": "Revolusi Tarian Hujan di Kota tanpa Air",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.727423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tas-belanja.md",
+      "title": "Revolusi Tas Belanja di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.728012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tata-bahasa.md",
+      "title": "Republik Kebahasaan dan Koma yang Hilang",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.728012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-teka-teki.md",
+      "title": "Kota Tanpa Bunyi dan Misteri Kunci Tersesat",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.729002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-telegram.md",
+      "title": "Kekacauan Telegram di Era Distopia Pos Elektrik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.729002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-telepati.md",
+      "title": "Kompetisi Telepati Nasional di Era Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.730204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Revolusi yang Tak Sengaja",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.730733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tenaga-nuklir.md",
+      "title": "Kota di Mana Jam Digital Memutuskan Segalanya",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.730733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-teropong.md",
+      "title": "Kehancuran Dunia dan Klub Teropong Jumat Malam",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.730733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tersandung.md",
+      "title": "Kacaukan Langkahmu dengan Rencana Pemerintah yang Luar Biasa",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.732176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tidur.md",
+      "title": "Kota Terjaga yang Dilarang Tidur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.732975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-toko-buku-loak.md",
+      "title": "Buku Loak dan Kehancuran Dunia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.732975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tokoh-figuran.md",
+      "title": "Kota Tanpa Nama dan Para Figuran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.733911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Negeri Tanpa Pilihan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.733911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-traktiran.md",
+      "title": "Makan Siang Gratis di Dunia Tanpa Gratisan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.735224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-traktor.md",
+      "title": "Traktor dan Revolusi Gulma",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.735787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-trenggiling.md",
+      "title": "Trenggiling yang Mencalonkan Diri",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.736424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-tulisan-sandi.md",
+      "title": "Negeri dengan Kode yang Membingungkan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.736972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Tiket Parkir di Keadaan Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.736972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-udara-pegunungan.md",
+      "title": "Penguasa Kabut dan Revolusi Masker",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.737978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Diktator Laser",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.737978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-vampir.md",
+      "title": "Kota Gelap dan Manusia Sapi",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.737978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-vitamin-C.md",
+      "title": "Era Jeruk yang Suram",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.739461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-waktu.md",
+      "title": "Hari di Mana Waktu Dijual Kiloan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.739461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-warung-pojok.md",
+      "title": "Warung Pojok dan Revolusi Sendok Plastik",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.740550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kota yang Tak Pernah Kehabisan Cukur",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.740550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-wisata-alam.md",
+      "title": "Tur Dinosaurus di Taman Nasional Distopia",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.741516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keadaan-distopia-wisata-kota.md",
+      "title": "Panduan Wisata Kota dalam Distopia yang Tak Terduga",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.742083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-zebra.md",
+      "title": "Zebra di Tengah Kota yang Lupa Cara Berjalan",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.742083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keadaan-distopia-zombie.md",
+      "title": "Panduan Bertahan Hidup di Kota yang Tidak Lagi Percaya pada Otak",
+      "path": "chatgpt/benda/Keadaan Distopia/keadaan-distopia-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.742083+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1794,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1794,
+  "lastUpdated": "2025-05-09T03:21:58.926279+00:00"
+}

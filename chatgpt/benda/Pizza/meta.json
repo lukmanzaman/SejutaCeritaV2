@@ -1,0 +1,3512 @@
+{
+  "name": "Pizza",
+  "path": "chatgpt/benda/Pizza",
+  "files": [
+    {
+      "name": "pizza-Ayam.md",
+      "title": "Pizza Ayam dan Rahasia Kompetisi Kuliner Tersembunyi",
+      "path": "chatgpt/benda/Pizza/pizza-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.048113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Balon-Udara.md",
+      "title": "Pizza dan Balon Udara Sebagai Solusi Logistik yang (Tidak) Masuk Akal",
+      "path": "chatgpt/benda/Pizza/pizza-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.048633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Ban-Bekas.md",
+      "title": "Pizzaroti dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Pizza/pizza-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.048633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Bantal-Guling.md",
+      "title": "Kompetisi Pizza Tidur Terbaik di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.050232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Batu-Bata.md",
+      "title": "Resep Rahasia Pizzeria Batu Bata",
+      "path": "chatgpt/benda/Pizza/pizza-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.050232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Bawang-Putih.md",
+      "title": "Konspirasi Pizza Versus Bawang Putih",
+      "path": "chatgpt/benda/Pizza/pizza-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.051260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Bebek.md",
+      "title": "Misteri Bebek dan Keju Mozzarella yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.051742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Beras.md",
+      "title": "Revolusi Pizza Berbasis Beras",
+      "path": "chatgpt/benda/Pizza/pizza-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.052293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Botol-Kaca.md",
+      "title": "Pizza dan Botol Kaca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.052293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Buku-Catatan.md",
+      "title": "Pizza dan Buku Catatan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.052293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Bunga-Mawar.md",
+      "title": "Mawar dan Pizza: Sebuah Petualangan Gastronomi yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.053839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Cendol.md",
+      "title": "Pizza Cendol dan Misteri Kompetisi Kuliner Terbesar",
+      "path": "chatgpt/benda/Pizza/pizza-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.053839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Cermin.md",
+      "title": "Rahasia Pizza Terlezat yang Hanya Terlihat di Cermin",
+      "path": "chatgpt/benda/Pizza/pizza-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.054841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Cokelat-Batangan.md",
+      "title": "Pizza dan Cokelat Batangan dalam Konspirasi Keju",
+      "path": "chatgpt/benda/Pizza/pizza-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.054841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Daftar-belanja.md",
+      "title": "Pizza Terakhir di Dunia dan Daftar Belanja yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.054841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Pizza Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Pizza/pizza-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.056075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Donat.md",
+      "title": "Perang Pizza dan Donat di Kota Tanpa Tengah",
+      "path": "chatgpt/benda/Pizza/pizza-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.056075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Drama-Radio.md",
+      "title": "Siaran Pizza Terakhir",
+      "path": "chatgpt/benda/Pizza/pizza-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.056075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Ember-air.md",
+      "title": "Pizza dan Ember Air di Tengah Kekacauan Kompetisi Masak",
+      "path": "chatgpt/benda/Pizza/pizza-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.057455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Gamelan.md",
+      "title": "Pizza Sonata dalam Skala Pelog",
+      "path": "chatgpt/benda/Pizza/pizza-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.057455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Gelas.md",
+      "title": "Misteri Pizza dan Gelas Tertukar",
+      "path": "chatgpt/benda/Pizza/pizza-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.058530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Gudang.md",
+      "title": "Gudang Pizza dan Rahasia Keju Menghilang",
+      "path": "chatgpt/benda/Pizza/pizza-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.058530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Halaman-rumah.md",
+      "title": "Misteri Pizza yang Tumbuh di Halaman Rumah",
+      "path": "chatgpt/benda/Pizza/pizza-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.059534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Ikan-tuna.md",
+      "title": "Misteri Pizza Ikan Tuna dan Klub Rahasia Toko Kelontong",
+      "path": "chatgpt/benda/Pizza/pizza-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.059534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Jalan-Setapak.md",
+      "title": "Pizza Misterius di Ujung Jalan Setapak",
+      "path": "chatgpt/benda/Pizza/pizza-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.060367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Jam-Dinding.md",
+      "title": "Pizza, Jam Dinding, dan Konspirasi Restoran 24 Jam",
+      "path": "chatgpt/benda/Pizza/pizza-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.060367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Jendela.md",
+      "title": "Pengantar Pizza Melalui Jendela",
+      "path": "chatgpt/benda/Pizza/pizza-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.061242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Jeruk.md",
+      "title": "Keju Bercampur Jeruk dan Keajaiban Lantai Empat",
+      "path": "chatgpt/benda/Pizza/pizza-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.061996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kacang.md",
+      "title": "Pizza Tersesat dan Kacang yang Menghilang",
+      "path": "chatgpt/benda/Pizza/pizza-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.061996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kalkulator.md",
+      "title": "Akademi Perhitungan Keju yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.061996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kambing.md",
+      "title": "Misteri Kambing dan Pizza yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Pizza/pizza-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.063346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kasur.md",
+      "title": "Kasur Paling Nyaman untuk Pizza Terbaik",
+      "path": "chatgpt/benda/Pizza/pizza-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.063346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kebun-binatang.md",
+      "title": "Petualangan Rahasia Pizza di Kebun Binatang",
+      "path": "chatgpt/benda/Pizza/pizza-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.063346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Keju.md",
+      "title": "Klub Pizza Toping Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.064693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Kendi-Tanah-Liat.md",
+      "title": "Pizza Terlalu Panas dan Konspirasi Kendi Tanah Liat",
+      "path": "chatgpt/benda/Pizza/pizza-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.065182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kentang-Goreng.md",
+      "title": "Pizza dan Kentang Goreng dalam Misi Paling Tidak Mungkin di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.065692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Kerajinan-tangan.md",
+      "title": "Misteri Toko Pizza dan Klub Kerajinan Tangan Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.066261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Keranjang.md",
+      "title": "Pizza Basket dan Konspirasi di Toko Roti",
+      "path": "chatgpt/benda/Pizza/pizza-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.066752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Kereta-Api.md",
+      "title": "Pizza Ekspres dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Pizza/pizza-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.066752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kertas.md",
+      "title": "Konspirasi Pizza dan Kertas yang Menggemparkan",
+      "path": "chatgpt/benda/Pizza/pizza-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.067754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kipas-Angin.md",
+      "title": "Pizza yang Terbang dan Kipas Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.067754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kopi-Bubuk.md",
+      "title": "Rahasia di Balik Pizza dan Kopi Bubuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pizza/pizza-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.067754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Korek-Api.md",
+      "title": "Pizza di Balik Korek Api yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.069016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kue-lebaran.md",
+      "title": "Perang Pizza dan Kue Lebaran: Sebuah Epos Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.069515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Kunci-Gembok.md",
+      "title": "Misteri Pizza Gembok yang Mengunci Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.069515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Lampu-Minyak.md",
+      "title": "Pizza Lampu dan Rahasia Hidup Sederhana",
+      "path": "chatgpt/benda/Pizza/pizza-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.069515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Lem-Uhu.md",
+      "title": "Lem Uhu dan Rahasia Pizza Terkutuk",
+      "path": "chatgpt/benda/Pizza/pizza-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.070853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Lilin.md",
+      "title": "Konspirasi Pizza dan Lilin di Malam Listrik Padam",
+      "path": "chatgpt/benda/Pizza/pizza-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.071348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Lonceng.md",
+      "title": "Lonceng Pizza dan Konspirasi Roti Tipis",
+      "path": "chatgpt/benda/Pizza/pizza-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.071827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Madu-Murni.md",
+      "title": "Madu Murni dan Konspirasi Pizza Terlarang",
+      "path": "chatgpt/benda/Pizza/pizza-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.071827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Mainan-Anak-anak.md",
+      "title": "Pizza dan Pemberontakan Balok Bangunan",
+      "path": "chatgpt/benda/Pizza/pizza-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.072829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Mangga.md",
+      "title": "Kejutan Pizza Mangga di Tengah Malam",
+      "path": "chatgpt/benda/Pizza/pizza-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.072829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Meja.md",
+      "title": "Konspirasi Meja Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.073958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Menu-sarapan.md",
+      "title": "Pizza Sarapan yang Mengubah Takdir Restoran di Tepi Kota",
+      "path": "chatgpt/benda/Pizza/pizza-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.074564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Mie-Instan.md",
+      "title": "Perdebatan Filosofis di Warung Pizza dan Mie",
+      "path": "chatgpt/benda/Pizza/pizza-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.075244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Nanas-Kaleng.md",
+      "title": "Misteri Pizza dengan Sepotong Nanas yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Pizza/pizza-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.075729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Nyamuk.md",
+      "title": "Pizza Nyamuk dan Dilema Restoran Tengah Malam",
+      "path": "chatgpt/benda/Pizza/pizza-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.076217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Obeng.md",
+      "title": "Pizza dan Obeng di Tengah Kekacauan Perbaikan Oven",
+      "path": "chatgpt/benda/Pizza/pizza-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.076768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Oreo.md",
+      "title": "Misteri Besar Pizza Oreo di Pinggir Kota",
+      "path": "chatgpt/benda/Pizza/pizza-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.076768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Pakan-Ternak.md",
+      "title": "Pizza untuk Sapi: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.076768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Paku.md",
+      "title": "Pizza dan Paku: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.078127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Panci.md",
+      "title": "Panci Misterius dan Keajaiban Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.078628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Patung.md",
+      "title": "Rahasia Pizza dan Patung di Balik Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Pizza/pizza-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.078628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Pelelangan.md",
+      "title": "Lelang Pizza Terkacau Abad Ini",
+      "path": "chatgpt/benda/Pizza/pizza-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.078628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Permen-Karet.md",
+      "title": "Keajaiban Pizza Rasa Permen Karet",
+      "path": "chatgpt/benda/Pizza/pizza-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.079962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Piring.md",
+      "title": "Misteri Piring Kosong dan Pizza yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Pizza/pizza-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.079962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Pisang.md",
+      "title": "Konspirasi Pisang Pizza dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Pizza/pizza-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.079962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Pohon-kelapa.md",
+      "title": "Konflik Absurditas antara Pizza Tropis dan Pohon Kelapa",
+      "path": "chatgpt/benda/Pizza/pizza-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.080964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Roti-Bakar.md",
+      "title": "Revolusi Kuliner di Balik Pizza dan Roti Bakar",
+      "path": "chatgpt/benda/Pizza/pizza-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.082335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Roti-Tawar.md",
+      "title": "Perang Dingin Pizza dan Roti Tawar di Kantin Kantor",
+      "path": "chatgpt/benda/Pizza/pizza-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.082887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sabun.md",
+      "title": "Kompetisi Pizza Sabun Tahunan dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Pizza/pizza-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.083463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Pizza yang Dilarang",
+      "path": "chatgpt/benda/Pizza/pizza-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.083960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sapi.md",
+      "title": "Pizza dan Sapi Sebagai Solusi Keseimbangan Dunia Modern",
+      "path": "chatgpt/benda/Pizza/pizza-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.084482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Sapu-Lidi.md",
+      "title": "Pizza, Sapu Lidi, dan Kompetisi Terheboh di Kota Kecil",
+      "path": "chatgpt/benda/Pizza/pizza-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.085042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Selai-Kacang.md",
+      "title": "Restoran Pizza Terburuk di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.085042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Selang-Air.md",
+      "title": "Kejadian Aneh di Kompetisi Memasak Paling Basah",
+      "path": "chatgpt/benda/Pizza/pizza-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.085042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Semangka.md",
+      "title": "Pizza Semangka dan Misteri Koki Gila",
+      "path": "chatgpt/benda/Pizza/pizza-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.086339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sendok-garpu.md",
+      "title": "Revolusi Pizza dan Sendok Garpu di Kota Gerigi",
+      "path": "chatgpt/benda/Pizza/pizza-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.086339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sepatu.md",
+      "title": "Ketika Sepatu Menentukan Rasa Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.087340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Setrika.md",
+      "title": "Kompetisi Pizza Setrika Pertama di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.087340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Sikat-Gigi.md",
+      "title": "Pizza dan Sikat Gigi di Tengah Konspirasi Gigi Putih",
+      "path": "chatgpt/benda/Pizza/pizza-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.087340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Sisir.md",
+      "title": "Rahasia Sisir di Balik Kesuksesan Pizzeria Terkenal",
+      "path": "chatgpt/benda/Pizza/pizza-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.088548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Sofa.md",
+      "title": "Misteri di Antara Sofa dan Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.089382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sosis.md",
+      "title": "Kompetisi Pizza Sosis Teraneh di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.089382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Sprei.md",
+      "title": "Sprei Pizza dan Revolusi Kuliner di Kamar Tidur",
+      "path": "chatgpt/benda/Pizza/pizza-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.089382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Susu-Kaleng.md",
+      "title": "Pesanan Pizza Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Pizza/pizza-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.090385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Tanaman-hias.md",
+      "title": "Pizza dan Tanaman Hias dalam Konspirasi Katering Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.090385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah dan Pizza Terakhir",
+      "path": "chatgpt/benda/Pizza/pizza-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.091927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Teh-Hijau.md",
+      "title": "Keju di Puncak Himalaya",
+      "path": "chatgpt/benda/Pizza/pizza-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.092584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Telur-Asin.md",
+      "title": "Pizza Telur Asin dan Konspirasi Restoran Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.092584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.093553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Terompet.md",
+      "title": "Kompetisi Kejuaraan Terompet dan Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.093553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Pizza yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.094470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Uang-receh.md",
+      "title": "Pizza Uang Receh dan Misteri Meja Kasir",
+      "path": "chatgpt/benda/Pizza/pizza-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.094470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Udang-Goreng.md",
+      "title": "Persaingan Kuliner Terhebat yang Pernah Tak Terjadi",
+      "path": "chatgpt/benda/Pizza/pizza-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.094470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Wortel.md",
+      "title": "Kompetisi Pizza-Wortel Terbesar di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.095770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-Yoghurt.md",
+      "title": "Restoran Pizza Yoghurt dan Teori Konspirasi Saus Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.096222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-action-figure.md",
+      "title": "Kompetisi Pizza dan Rahasia Action Figure yang Terlalu Serius",
+      "path": "chatgpt/benda/Pizza/pizza-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.096222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-akrobat.md",
+      "title": "Sirkus Pizza: Keju Meleleh dan Lompatan Maut",
+      "path": "chatgpt/benda/Pizza/pizza-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.096222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-akuarium.md",
+      "title": "Kejadian Aneh di Pizzeria Akuatik",
+      "path": "chatgpt/benda/Pizza/pizza-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.097580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-album-foto.md",
+      "title": "Misteri Pizza Keluarga dan Album Foto yang Mengandung Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.097580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-alien-miskroskopis.md",
+      "title": "Pizza dan Alien Mikroskopis dalam Kekacauan Dapur Epik",
+      "path": "chatgpt/benda/Pizza/pizza-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.097580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-alternatif-dari-internet.md",
+      "title": "Pizza dengan Koneksi Kecepatan Tinggi",
+      "path": "chatgpt/benda/Pizza/pizza-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.098583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-alun-alun.md",
+      "title": "Pizza dan Alun-Alun: Sebuah Revolusi yang Tidak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.098583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-alur-cerita.md",
+      "title": "Misteri Pizza dengan Topping Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.099791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-anggota-DPR.md",
+      "title": "Sidang Pizza dan Anggaran Paling Ajaib di Nusantara",
+      "path": "chatgpt/benda/Pizza/pizza-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.099791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-angin-ribut.md",
+      "title": "Badai Pizza dan Paradoks Parmesan",
+      "path": "chatgpt/benda/Pizza/pizza-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.100671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-angin.md",
+      "title": "Misteri Angin yang Selalu Memakan Pinggiran Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.101314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-anjing-laut.md",
+      "title": "Konspirasi Keju dan Anjing Laut di Tepi Pantai",
+      "path": "chatgpt/benda/Pizza/pizza-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.101314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-arsip-digital.md",
+      "title": "Misteri Pizza Berlapis Arsip",
+      "path": "chatgpt/benda/Pizza/pizza-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.101314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-arsip-rahasia.md",
+      "title": "Pizza Rahasia dan Arsip yang Menggelikan",
+      "path": "chatgpt/benda/Pizza/pizza-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.102316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-asam-cuka.md",
+      "title": "Misteri Asam Cuka pada Kompetisi Pizza Nasional",
+      "path": "chatgpt/benda/Pizza/pizza-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.102316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-asuransi-yang-tidak-umum.md",
+      "title": "Polis Pizza Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.103527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-audisi-superhero.md",
+      "title": "Kompetisi Pizza dan Pahlawan Super Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.103527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-awan-mendung.md",
+      "title": "Pizza dan Awan Mendung: Sebuah Kebetulan yang Terlalu Nyata",
+      "path": "chatgpt/benda/Pizza/pizza-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.104531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ayam-goreng.md",
+      "title": "Ayam Goreng Pizza dan Revolusi Kuliner di Desa Sompring",
+      "path": "chatgpt/benda/Pizza/pizza-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.104531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-badai-salju.md",
+      "title": "Badai Salju dan Misteri Pizza Terakhir",
+      "path": "chatgpt/benda/Pizza/pizza-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.105950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bajak-laut.md",
+      "title": "Bajak Laut dan Rahasia Pizza Terbaik",
+      "path": "chatgpt/benda/Pizza/pizza-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.106887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-baju-baru.md",
+      "title": "Konspirasi Pizza dan Jas Biru Tua",
+      "path": "chatgpt/benda/Pizza/pizza-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.107417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-baju-bekas.md",
+      "title": "Petualangan Filosofis Pizza dan Baju Bekas",
+      "path": "chatgpt/benda/Pizza/pizza-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.107417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-baju-hazmat.md",
+      "title": "Pizza dalam Baju Hazmat",
+      "path": "chatgpt/benda/Pizza/pizza-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.107417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bakso.md",
+      "title": "Pizza Bakso dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.108419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-balsem-gosok.md",
+      "title": "Pizza dan Misteri Aroma Balsem Gosok",
+      "path": "chatgpt/benda/Pizza/pizza-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.108419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-banjir.md",
+      "title": "Banjir Keju di Kota Tepi Sungai",
+      "path": "chatgpt/benda/Pizza/pizza-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.109605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Pizza dan Perlengkapan Pemotong Angin Bertemu di Dunia Nyata",
+      "path": "chatgpt/benda/Pizza/pizza-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.109605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-barang-retro.md",
+      "title": "Festival Pizza dan Mesin Ketik Kuno",
+      "path": "chatgpt/benda/Pizza/pizza-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.110552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Pizza Bertemu Sepatu Ikan Elektrik",
+      "path": "chatgpt/benda/Pizza/pizza-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.110552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bayangan.md",
+      "title": "Bayangan yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Pizza/pizza-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.110552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bedak-talkum.md",
+      "title": "Rahasia Taburan Putih Pizza Napoli",
+      "path": "chatgpt/benda/Pizza/pizza-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.111850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bekal-makanan.md",
+      "title": "Misteri Pizza Bekal yang Tidak Pernah Sampai di Kantor",
+      "path": "chatgpt/benda/Pizza/pizza-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.111850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bekal-piknik.md",
+      "title": "Misteri Pizza yang Tidak Pernah Sampai ke Piknik",
+      "path": "chatgpt/benda/Pizza/pizza-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.111850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-belalang.md",
+      "title": "Ketika Pizza dan Belalang Menjadi Solusi",
+      "path": "chatgpt/benda/Pizza/pizza-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.112852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-belanja-bulanan.md",
+      "title": "Dilema Keju dan Kupon Diskon",
+      "path": "chatgpt/benda/Pizza/pizza-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.112852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Pizza Supermassive dan Koki yang Kehilangan Akal",
+      "path": "chatgpt/benda/Pizza/pizza-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.114259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-berenang.md",
+      "title": "Pizza Kolam Renang dan Rahasia Keju yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.114259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-berita-dunia.md",
+      "title": "Pizza Diplomasi Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.115188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-berjalan-mundur.md",
+      "title": "Pizza Mundur: Fenomena Kuliner yang Mengubah Logika Jalan",
+      "path": "chatgpt/benda/Pizza/pizza-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.115188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-berkedip.md",
+      "title": "Misteri Pizza Berkedip dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.116112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-berkemah.md",
+      "title": "Malam Berbintang dan Misteri Pizza Kesebelas",
+      "path": "chatgpt/benda/Pizza/pizza-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.116662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-berkeringat.md",
+      "title": "Konspirasi Pizza dan Misteri Keringat",
+      "path": "chatgpt/benda/Pizza/pizza-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.116662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-berlari.md",
+      "title": "Lomba Maraton Pizza Tercepat Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.116662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bernyanyi.md",
+      "title": "Kompetisi Pizza Karaoke Nasional",
+      "path": "chatgpt/benda/Pizza/pizza-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.118036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bersih-bersih-mingguan.md",
+      "title": "Pizza, Debu, dan Rencana Mingguan yang Berantakan",
+      "path": "chatgpt/benda/Pizza/pizza-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.118036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bersin.md",
+      "title": "Pizza dan Bersin di Tengah Konspirasi Keju",
+      "path": "chatgpt/benda/Pizza/pizza-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.118036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-beruang.md",
+      "title": "Pizza dan Beruang di Tengah Hutan Misterius",
+      "path": "chatgpt/benda/Pizza/pizza-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.119039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bicara-cepat.md",
+      "title": "Pizza Cepat, Bicara Lebih Cepat",
+      "path": "chatgpt/benda/Pizza/pizza-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.119039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bintang-jatuh.md",
+      "title": "Malam Ketika Pizza Menyelamatkan Langit",
+      "path": "chatgpt/benda/Pizza/pizza-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.119039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bintang-laut.md",
+      "title": "Pizza Bintang Laut dan Misteri Keju yang Menghilang",
+      "path": "chatgpt/benda/Pizza/pizza-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.120298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-biografi.md",
+      "title": "Biografi Seorang Maestro Pizza dan Rahasia Keju yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.120298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bioluminescence.md",
+      "title": "Pizza Bersinar dan Konspirasi Penerangan Kota",
+      "path": "chatgpt/benda/Pizza/pizza-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.121640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-biskuit.md",
+      "title": "Perjamuan Pizza dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.121640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bisnis-kripto-abal-abal.md",
+      "title": "Konspirasi Pizza dan Kripto Abal-Abal",
+      "path": "chatgpt/benda/Pizza/pizza-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.121640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bola-plastik.md",
+      "title": "Pizza dan Bola Plastik",
+      "path": "chatgpt/benda/Pizza/pizza-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.122909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-bonus-pembelian.md",
+      "title": "Misteri Pizza dengan Bonus yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.122909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-buah-ara.md",
+      "title": "Pizza Buah Ara dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.122909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-buah-labu.md",
+      "title": "Kompetisi Pizza Buah Labu Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.122909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-buah-segar.md",
+      "title": "Pizza Tropikal dan Konspirasi Buah Segar",
+      "path": "chatgpt/benda/Pizza/pizza-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.124694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-budaya-amerika-americana.md",
+      "title": "Misteri Kompetisi Pizza Terbesar di Amerika",
+      "path": "chatgpt/benda/Pizza/pizza-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.124694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-budaya-jepang.md",
+      "title": "Samurai Pizza dan The Way of Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.125568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-budaya-mesir-kuno.md",
+      "title": "Firaun dan Rahasia Pizza Keju Abadi",
+      "path": "chatgpt/benda/Pizza/pizza-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.125568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pizza Sumeria yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.126628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-budaya-viking.md",
+      "title": "Rahasia Keju Meleleh dari Viking Beserker",
+      "path": "chatgpt/benda/Pizza/pizza-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.126628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rahasia Pizza yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Pizza/pizza-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.127631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-bulan-purnama.md",
+      "title": "Rahasia Keju di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Pizza/pizza-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.127631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-burung-bangau.md",
+      "title": "Burung Bangau dan Keju Mozzarella yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.127631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-burung-merak.md",
+      "title": "Misteri Burung Merak dan Pizza Termahal di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.128901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-burung-merpati-pos.md",
+      "title": "Pizza dan Konspirasi Burung Merpati Pos",
+      "path": "chatgpt/benda/Pizza/pizza-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.128901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-burung-pemakan-bangkai.md",
+      "title": "Restoran Pizza Terbaik di Tengah Gurun Pasir",
+      "path": "chatgpt/benda/Pizza/pizza-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.129903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-burung-unta.md",
+      "title": "Pizza Burung Unta dan Rahasia Restoran Terlarang",
+      "path": "chatgpt/benda/Pizza/pizza-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.130339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-cabai.md",
+      "title": "Misteri Pizza Pedas Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pizza/pizza-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.130339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-catatan-kecil.md",
+      "title": "Misteri Besar Pizza Tanpa Toping",
+      "path": "chatgpt/benda/Pizza/pizza-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.130339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-cegukan.md",
+      "title": "Kegagalan Besar di Pizza Pojok: Sebuah Epos Cegukan",
+      "path": "chatgpt/benda/Pizza/pizza-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.131341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pengantar Pizzeria Tengah Malam di Shire",
+      "path": "chatgpt/benda/Pizza/pizza-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.131341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-cerita-pendek.md",
+      "title": "Pizza dan Misteri yang Tak Terlihat: Sebuah Malam di Restoran Ilusi",
+      "path": "chatgpt/benda/Pizza/pizza-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.132547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-cerobong-asap.md",
+      "title": "Misteri Pizza yang Selalu Asap",
+      "path": "chatgpt/benda/Pizza/pizza-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.132547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Pizza dan Misteri Keju yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Pizza/pizza-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.132547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-danau.md",
+      "title": "Danau Pizza dan Konspirasi Kuliner Paling Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.133958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-daur-ulang.md",
+      "title": "Pizza dan Misteri Kotak Kardus Hijau",
+      "path": "chatgpt/benda/Pizza/pizza-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.134368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-desain-font.md",
+      "title": "Font Pizza Revolusi Tipografi Rasa",
+      "path": "chatgpt/benda/Pizza/pizza-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.134368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-desain-logo.md",
+      "title": "Pizza dan Logo yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pizza/pizza-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.134368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-dinding-tembok.md",
+      "title": "Rahasia Di Balik Tembok Pizzeria",
+      "path": "chatgpt/benda/Pizza/pizza-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.135370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-donasisumbangan.md",
+      "title": "Pizza Amal Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.135370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-dosen-filsafat.md",
+      "title": "Seminar Pizza dan Kebebasan Berkehendak",
+      "path": "chatgpt/benda/Pizza/pizza-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.136717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-drama-berseri.md",
+      "title": "Keju, Rahasia, dan Drama yang Meleleh",
+      "path": "chatgpt/benda/Pizza/pizza-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.136717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-drama-sekolah.md",
+      "title": "Pizza dan Kegagalan Audisi Teater",
+      "path": "chatgpt/benda/Pizza/pizza-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.138180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-drum-alat-musik.md",
+      "title": "Konser Pizza dan Konspirasi Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.138180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ekonomi-global.md",
+      "title": "Domino Efek Pepperoni",
+      "path": "chatgpt/benda/Pizza/pizza-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.138180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ensiklopedia.md",
+      "title": "Perjalanan Pizza Tersulit di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.139183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-es-krim.md",
+      "title": "Dilema Kompetisi Kuliner Pizza vs Es Krim",
+      "path": "chatgpt/benda/Pizza/pizza-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.139183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-es-teh.md",
+      "title": "Pizza Es Teh dan Konspirasi Meja Bundar",
+      "path": "chatgpt/benda/Pizza/pizza-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.140350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-etalase-toko.md",
+      "title": "Toko Pizza yang Melarang Orang Melihat Etalase",
+      "path": "chatgpt/benda/Pizza/pizza-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.140350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-fairytaledongeng.md",
+      "title": "Raja Pizza dan Kerajaan Keju Cair",
+      "path": "chatgpt/benda/Pizza/pizza-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.140350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-fans-club.md",
+      "title": "Klub Penggemar Pizza dan Misteri Rasa yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.141841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-fenomena-pasang-surut.md",
+      "title": "Misteri Pizza Pasang Surut",
+      "path": "chatgpt/benda/Pizza/pizza-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.141841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-film-berbiaya-murah.md",
+      "title": "Kisah Epik dari Pizza dan Film Berbiaya Murah",
+      "path": "chatgpt/benda/Pizza/pizza-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.142867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-film-kartun.md",
+      "title": "Pizza dan Kartun dalam Operasi Rahasia Konyol",
+      "path": "chatgpt/benda/Pizza/pizza-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.142867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-firaun-mesir.md",
+      "title": "Pizza Rahasia Firaun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.142867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-fosil.md",
+      "title": "Ketika Pizza Bertemu Trilobit",
+      "path": "chatgpt/benda/Pizza/pizza-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.144201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-funitur-jenis-baru.md",
+      "title": "Revolusi Pizza dan Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Pizza/pizza-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.144201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-galaksi-bintang.md",
+      "title": "Pizza Kosmik dan Kompetisi Antar Galaksi",
+      "path": "chatgpt/benda/Pizza/pizza-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.144201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-game-komputer.md",
+      "title": "Strategi Pizza dan Game Level 42",
+      "path": "chatgpt/benda/Pizza/pizza-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.145203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gang-kecil.md",
+      "title": "Konspirasi Keju Mozzarella dan Gang Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.145203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-garam-himalaya.md",
+      "title": "Misteri Pizza Termahal Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.146508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-gas-mulia.md",
+      "title": "Misteri Pizza dan Gas Mulia di Toko Pinggiran Kota",
+      "path": "chatgpt/benda/Pizza/pizza-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.146508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gaun-malam.md",
+      "title": "Malam Gala dan Pizza yang Terlalu Serius",
+      "path": "chatgpt/benda/Pizza/pizza-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.146508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-gaya-hidup-alternatif.md",
+      "title": "Kerajaan Pizza dan Revolusi Diet Radikal",
+      "path": "chatgpt/benda/Pizza/pizza-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.147769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gaya-potongan-rambut.md",
+      "title": "Rahasia Pizza dan Pangkas Rambut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.147769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gedung-bertingkat.md",
+      "title": "Misteri Pizza di Gedung Bertingkat",
+      "path": "chatgpt/benda/Pizza/pizza-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.147769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gelembung-sabun.md",
+      "title": "Pizza dan Gelembung Sabun di Tengah Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Pizza/pizza-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.148771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-geografi.md",
+      "title": "Peta Rahasia Pizzarchelon",
+      "path": "chatgpt/benda/Pizza/pizza-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.148771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-gerakan-lambat.md",
+      "title": "Keju yang Melawan Waktu",
+      "path": "chatgpt/benda/Pizza/pizza-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.150007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gerhana-bulan.md",
+      "title": "Malam Pizza dan Misteri Gerhana",
+      "path": "chatgpt/benda/Pizza/pizza-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.150007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gerimis.md",
+      "title": "Pizza di Tengah Gerimis dan Ketidakpastian",
+      "path": "chatgpt/benda/Pizza/pizza-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.151011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gitar.md",
+      "title": "Pizza Sonata dalam Kunci Minor",
+      "path": "chatgpt/benda/Pizza/pizza-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.151011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-golf-atau-olahraga-mahal-lain.md",
+      "title": "Keju dan Pukulan: Hari di Lapangan Golf yang Nyaris Memakan Korban",
+      "path": "chatgpt/benda/Pizza/pizza-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.152106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gosip-selebriti.md",
+      "title": "Rahasia Pizza Terbaik di Dunia dan Skandal Selebriti yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.152106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gunung-berapi.md",
+      "title": "Misteri Lava Mozzarella Gunung Panas",
+      "path": "chatgpt/benda/Pizza/pizza-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.153161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-halilintar.md",
+      "title": "Keju, Petir, dan Konspirasi Paling Renyah di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.153161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-halte-bus.md",
+      "title": "Misteri Pizza di Halte Bus",
+      "path": "chatgpt/benda/Pizza/pizza-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.154168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-hantu.md",
+      "title": "Pizza dan Misteri Hantu di Malam Jumat",
+      "path": "chatgpt/benda/Pizza/pizza-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.154168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-harapan.md",
+      "title": "Penantian Panjang Pizza Harapan",
+      "path": "chatgpt/benda/Pizza/pizza-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.155209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-harmonika.md",
+      "title": "Konser Pizza di Balik Tirai Keju",
+      "path": "chatgpt/benda/Pizza/pizza-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.155209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-harta-karun.md",
+      "title": "Peta Saus Tomat dan Misteri Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.155209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-helm.md",
+      "title": "Helm Pizzanika dan Misteri Topping yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.156569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-hewan-purba.md",
+      "title": "Pizza dan Dinosaurus dalam Kejayaan Kehidupan Modern",
+      "path": "chatgpt/benda/Pizza/pizza-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.156569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-hujan-es.md",
+      "title": "Pizza dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pizza/pizza-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.156569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-hukum-fisika.md",
+      "title": "Misteri Pizza yang Tidak Pernah Mendingin",
+      "path": "chatgpt/benda/Pizza/pizza-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.157572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Pizza dan Alfabet Baru",
+      "path": "chatgpt/benda/Pizza/pizza-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.157572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-hutan-lebat.md",
+      "title": "Misteri Pizza Terbesar di Tengah Hutan Kaldu",
+      "path": "chatgpt/benda/Pizza/pizza-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.158855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-hutan-yang-lebat.md",
+      "title": "Misteri Piza Hutan Lestari",
+      "path": "chatgpt/benda/Pizza/pizza-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.158855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ikan-asin.md",
+      "title": "Kejadian di Malam Pizza Ikan Asin",
+      "path": "chatgpt/benda/Pizza/pizza-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.158855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ikan-hias.md",
+      "title": "Pizza dan Ikan Hias: Misteri Restoran Akuarium",
+      "path": "chatgpt/benda/Pizza/pizza-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.160234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-ikan-hiu.md",
+      "title": "Restoran Pizza di Tengah Lautan Hiu",
+      "path": "chatgpt/benda/Pizza/pizza-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.160234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ikan-mas.md",
+      "title": "Sekolah Memasak Pizza untuk Ikan Mas",
+      "path": "chatgpt/benda/Pizza/pizza-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.160234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-isi-dompet.md",
+      "title": "Misteri Pizza Tak Terbayar",
+      "path": "chatgpt/benda/Pizza/pizza-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.161288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-isi-kulkas.md",
+      "title": "Strategi Pizza Terakhir di Kulkas yang Bersekongkol",
+      "path": "chatgpt/benda/Pizza/pizza-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.161288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-isyarat-tangan.md",
+      "title": "Misteri Pizza Rahasia dan Tarian Jemari",
+      "path": "chatgpt/benda/Pizza/pizza-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.162594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-iuran-warga.md",
+      "title": "Pizza dan Iuran Warga",
+      "path": "chatgpt/benda/Pizza/pizza-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.162594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-jalan-buntu.md",
+      "title": "Misteri Pizza Jalan Buntu",
+      "path": "chatgpt/benda/Pizza/pizza-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.163594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-jasa-pencucian.md",
+      "title": "Pizza Bersih Sekali",
+      "path": "chatgpt/benda/Pizza/pizza-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.163594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Toko Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.163594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-joged-dangdut.md",
+      "title": "Sekolah Rahasia Pizza Dangdut",
+      "path": "chatgpt/benda/Pizza/pizza-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.164676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-junk-food.md",
+      "title": "Warisan Sang Raja Keju Mozarella",
+      "path": "chatgpt/benda/Pizza/pizza-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.164676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kabut-tebal.md",
+      "title": "Kabut Tipis, Pizza Tebal, dan Konspirasi Lezat",
+      "path": "chatgpt/benda/Pizza/pizza-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.165929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kacamata-baca.md",
+      "title": "Misteri Pizza yang Tak Terbaca",
+      "path": "chatgpt/benda/Pizza/pizza-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.165929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kacamata.md",
+      "title": "Kacamata Pizza dan Misteri Pelanggan yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.165929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kaligrafi.md",
+      "title": "Seminar Kebangkitan Seni Kaligrafi Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.166932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kamus.md",
+      "title": "Kamus Pizza dan Misteri Keju yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.166932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kantin-sekolah.md",
+      "title": "Pizza yang Mengubah Segalanya di Kantin Sekolah",
+      "path": "chatgpt/benda/Pizza/pizza-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.168217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kantong-baju.md",
+      "title": "Rahasia Kantong Baju dan Pizza yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.168217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kapal-karam.md",
+      "title": "Pizza Terakhir di Lautan Dalam",
+      "path": "chatgpt/benda/Pizza/pizza-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.168217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kapal-pesiar.md",
+      "title": "Pizza dan Kapal Pesiar dalam Petualangan Absurd",
+      "path": "chatgpt/benda/Pizza/pizza-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.169629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kapal-selam.md",
+      "title": "Restoran Pizza Bawah Laut Pertama di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.169629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-karakter-NPC.md",
+      "title": "Pizza dan NPC dalam Konspirasi Dapur Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.169629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kaset-pita.md",
+      "title": "Misteri Topping yang Hilang di Balik Lagu Kaset Pita",
+      "path": "chatgpt/benda/Pizza/pizza-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.170631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-keadaan-distopia.md",
+      "title": "Dunia Pizza dan Kiamat Keju",
+      "path": "chatgpt/benda/Pizza/pizza-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.170631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-keadaan-utopia.md",
+      "title": "Pizza di Negeri Tanpa Konflik",
+      "path": "chatgpt/benda/Pizza/pizza-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.171888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kebahagiaan.md",
+      "title": "Rahasia Keju Meleleh dan Kebahagiaan Sejati",
+      "path": "chatgpt/benda/Pizza/pizza-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.171888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak Pizza dan Keju Tak Terlihat",
+      "path": "chatgpt/benda/Pizza/pizza-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.171888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kebingungan.md",
+      "title": "Keju yang Menghilang dan Misteri Besar Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.173244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kebosanan.md",
+      "title": "Pizza dengan Keju Bosan",
+      "path": "chatgpt/benda/Pizza/pizza-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.173244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kebun-sayur.md",
+      "title": "Misteri Pizza Terbaik di Kebun Sayur",
+      "path": "chatgpt/benda/Pizza/pizza-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.173244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kecambah.md",
+      "title": "Perang Dingin Pizza dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Pizza/pizza-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.174574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kedinginan.md",
+      "title": "Misteri Dingin di Toko Pizza Tepi Kutub",
+      "path": "chatgpt/benda/Pizza/pizza-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.174574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kegalauan.md",
+      "title": "Filosofi Pizza dan Misteri Keju yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.175579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Pizza dan Pasir: Sebuah Cerita yang Menggulingkan Logika",
+      "path": "chatgpt/benda/Pizza/pizza-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.175579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kehabisan-persediaan.md",
+      "title": "Pizza Terakhir di Kota Tanpa Roti",
+      "path": "chatgpt/benda/Pizza/pizza-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.176696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kehausan.md",
+      "title": "Pizza dan Perburuan Kehausan yang Absur",
+      "path": "chatgpt/benda/Pizza/pizza-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.176696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kehidupan-santai.md",
+      "title": "Filosofi Keju dan Kenyamanan di Tepi Pantai",
+      "path": "chatgpt/benda/Pizza/pizza-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.176696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kekenyangan.md",
+      "title": "Pizza Besar dan Perut yang Lebih Besar Lagi",
+      "path": "chatgpt/benda/Pizza/pizza-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.178015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kelaparan.md",
+      "title": "Misteri Pizza yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Pizza/pizza-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.178015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kelelawar.md",
+      "title": "Pizza Kelelawar dan Konspirasi Malam",
+      "path": "chatgpt/benda/Pizza/pizza-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.178015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kelomanghermit-crab.md",
+      "title": "Petualangan Kelomang dan Pizza Paling Nyeleneh",
+      "path": "chatgpt/benda/Pizza/pizza-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.179371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kendang-alat-musik.md",
+      "title": "Kompetisi Pizza-Kendang Terhebat di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.179371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kepanasan.md",
+      "title": "Pizza Terpanas di Dunia dan Rahasia Kipas Angin yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.180374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kepiting.md",
+      "title": "Kepiting, Pizza, dan Konferensi Kuliner yang Nyaris Membunuh Semua Orang",
+      "path": "chatgpt/benda/Pizza/pizza-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.180374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Pizza dan Kerang di Tepi Pantai",
+      "path": "chatgpt/benda/Pizza/pizza-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.181530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-keripik.md",
+      "title": "Kompetisi Kuliner Teraneh Tahun Ini",
+      "path": "chatgpt/benda/Pizza/pizza-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.181530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kerupuk.md",
+      "title": "Misteri Pizza dan Kerupuk di Konferensi Kuliner Nasional",
+      "path": "chatgpt/benda/Pizza/pizza-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.182723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kesepian.md",
+      "title": "Pizza dan Rasa Sepi yang Berbumbu",
+      "path": "chatgpt/benda/Pizza/pizza-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.182723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kisah-petualangan.md",
+      "title": "Petualangan di Balik Pizza yang Tak Terlihat",
+      "path": "chatgpt/benda/Pizza/pizza-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.184031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kliping-berita.md",
+      "title": "Pizza Misteri dan Kliping Berita",
+      "path": "chatgpt/benda/Pizza/pizza-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.185077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-koboi.md",
+      "title": "Pizza di Padang Pasir Koboi",
+      "path": "chatgpt/benda/Pizza/pizza-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.185077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-koleksi-perangko.md",
+      "title": "Misteri Pizza dengan Perangko Langka",
+      "path": "chatgpt/benda/Pizza/pizza-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.186086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kombinasi-warna.md",
+      "title": "Keajaiban Pizza Warna-Warni yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.186086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-komputer-kuantum.md",
+      "title": "Pizza Kuantum dan Algoritma Keju",
+      "path": "chatgpt/benda/Pizza/pizza-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.187091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kopi-instan.md",
+      "title": "Konspirasi Pizza dan Kopi Instan di Balik Layar Kantin Kantor",
+      "path": "chatgpt/benda/Pizza/pizza-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.187091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kosmetik.md",
+      "title": "Pizza Krim dan Parfum Kejutan",
+      "path": "chatgpt/benda/Pizza/pizza-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.188219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kota-bawah-tanah.md",
+      "title": "Pizza dan Rahasia Kota Bawah Tanah",
+      "path": "chatgpt/benda/Pizza/pizza-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.188219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kriteria-barang-mewah.md",
+      "title": "Keju Emas dan Saus Truffle: Perjuangan Seorang Tukang Pizza Menjadi Mewah",
+      "path": "chatgpt/benda/Pizza/pizza-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.189522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kuda-terbang.md",
+      "title": "Pizza Terbang dan Kuda yang Memesan",
+      "path": "chatgpt/benda/Pizza/pizza-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.189522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kuliner-ekstrim.md",
+      "title": "Pizza Terakhir di Gunung Lava",
+      "path": "chatgpt/benda/Pizza/pizza-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.189522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kunang-kunang.md",
+      "title": "Malam di Warung Pizza dan Perburuan Cahaya Kecil",
+      "path": "chatgpt/benda/Pizza/pizza-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.190524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-kura-kura.md",
+      "title": "Misteri Pizza yang Tak Pernah Hangat",
+      "path": "chatgpt/benda/Pizza/pizza-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.190524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-kursi-yg-nyaman.md",
+      "title": "Konspirasi Kursi Nyaman di Toko Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.191736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-lagu-pengantar-tidur.md",
+      "title": "Pizza Lullaby Conundrum di Warung Tony",
+      "path": "chatgpt/benda/Pizza/pizza-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.191736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-lampu-hemat-energi.md",
+      "title": "Petualangan Pizza di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Pizza/pizza-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.192814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lapangan-kosong.md",
+      "title": "Kompetisi Pizza di Lapangan Kosong",
+      "path": "chatgpt/benda/Pizza/pizza-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.192814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lauk-pauk.md",
+      "title": "Rahasia Pizza Daging Rendang yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.192814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-laut-dalam.md",
+      "title": "Operasi Marinara di Laut Dalam",
+      "path": "chatgpt/benda/Pizza/pizza-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.194292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lelucon.md",
+      "title": "Pizza Filosofis Dan Misteri Taburan Tak Terungkap",
+      "path": "chatgpt/benda/Pizza/pizza-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.194292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lemari-besi.md",
+      "title": "Misteri Pizza di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Pizza/pizza-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.194292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-libur-panjang.md",
+      "title": "Misteri Besar Pizza yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Pizza/pizza-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.195683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-lorong-bawah-tanah.md",
+      "title": "Misteri Pizza Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Pizza/pizza-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.195683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lukisan-abstrak.md",
+      "title": "Pizza dan Misteri Seni yang Mengenyangkan",
+      "path": "chatgpt/benda/Pizza/pizza-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.195683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-lukisan-gua.md",
+      "title": "Pizza dan Lukisan Gua yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pizza/pizza-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.197118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-lumba-lumba.md",
+      "title": "Pizza Lumba-Lumba dan Rahasia Saus Marinara",
+      "path": "chatgpt/benda/Pizza/pizza-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.197118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-lupa.md",
+      "title": "Misteri Lupa di Restoran Pizza Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.198120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-makan.md",
+      "title": "Konspirasi Pizza Terbaik di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.198120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-makanan-fermentasi.md",
+      "title": "Revolusi Pizza Masam: Ketika Keju Bukan Lagi Jawaban",
+      "path": "chatgpt/benda/Pizza/pizza-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.198120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-mandi.md",
+      "title": "Pizza Mandi dan Keajaiban Sabun Hijau",
+      "path": "chatgpt/benda/Pizza/pizza-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.199488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-manusia-masa-depan.md",
+      "title": "Pizza Terakhir di Dunia Masa Depan",
+      "path": "chatgpt/benda/Pizza/pizza-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.199488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-manusia-purba.md",
+      "title": "Evolusi Pizza dan Misteri Ragi Batu",
+      "path": "chatgpt/benda/Pizza/pizza-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.200491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-marketing.md",
+      "title": "Revolusi Pizza dan Kejayaan Marketing Rasa-Duga",
+      "path": "chatgpt/benda/Pizza/pizza-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.200491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-martabak.md",
+      "title": "Misteri Pizza-Martabak dan Persekutuan Rahasia Tukang Adonan",
+      "path": "chatgpt/benda/Pizza/pizza-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.201802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-mata-uang-kuno.md",
+      "title": "Misteri Pizza dan Koin Romawi di Tengah Kota",
+      "path": "chatgpt/benda/Pizza/pizza-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.201802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-matahari-terbenam.md",
+      "title": "Pesta Pizza di Ambang Senja",
+      "path": "chatgpt/benda/Pizza/pizza-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.203102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-matahari-terbit.md",
+      "title": "Pizza dan Matahari Terbit di Bukit Pasta",
+      "path": "chatgpt/benda/Pizza/pizza-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.203102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-matematika.md",
+      "title": "Teorema Pizza di Kota Tiga Sudut",
+      "path": "chatgpt/benda/Pizza/pizza-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.204115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-memasak.md",
+      "title": "Pizza Paling Sulit di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.204115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-membaca-terbalik.md",
+      "title": "Revolusi Pizza Pustaka",
+      "path": "chatgpt/benda/Pizza/pizza-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.205183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-membaca.md",
+      "title": "Klub Buku Pizza: Petualangan Literasi dan Keju Lumer",
+      "path": "chatgpt/benda/Pizza/pizza-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.205183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-mengantuk.md",
+      "title": "Pizza Tengah Malam dan Teori Mengantuk Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.206293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-mengetik.md",
+      "title": "Seminar Pizza dan Seni Mengetik Tanpa Kesalahan",
+      "path": "chatgpt/benda/Pizza/pizza-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.206293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-menguap-ngantuk.md",
+      "title": "Misteri Pizza Midnighter dan Kompetisi Menguap Terpanjang",
+      "path": "chatgpt/benda/Pizza/pizza-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.207388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-mental-baja.md",
+      "title": "Pizza Baja dan Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Pizza/pizza-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.207388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-mikroskop.md",
+      "title": "Pizza dan Mikroskop Rahasia Pabrik Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.208473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-mimpi-buruk.md",
+      "title": "Pizza dan Mimpi Buruk di Tengah Malam",
+      "path": "chatgpt/benda/Pizza/pizza-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.208473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-mimpi.md",
+      "title": "Pizza yang Muncul dalam Mimpi",
+      "path": "chatgpt/benda/Pizza/pizza-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.209682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-miniatur-hewan-plastik.md",
+      "title": "Misteri Pizza dan Miniatur Hewan Plastik di Restoran Tepi Kota",
+      "path": "chatgpt/benda/Pizza/pizza-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.209682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-minuman-non-alkohol.md",
+      "title": "Konspirasi Pizza dan Teh Lemon di Balik Meja Kasir",
+      "path": "chatgpt/benda/Pizza/pizza-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.210755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-minuman-soda.md",
+      "title": "Kompetisi Pizza dan Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.212246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-minyak-angin.md",
+      "title": "Pizza Minyak Angin dan Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pizza/pizza-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.212246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-monitor-CRT-hitam-putih.md",
+      "title": "Pizza Hitam Putih dan Teori Konspirasi CRT",
+      "path": "chatgpt/benda/Pizza/pizza-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.213304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-msg-monosodium-glutamat.md",
+      "title": "Misteri Pizza dengan Taburan Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.214337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-mumi-mesir.md",
+      "title": "Rahasia Saus Pizza dan Mumi Firaun",
+      "path": "chatgpt/benda/Pizza/pizza-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.214337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-musik-instrumental.md",
+      "title": "Pizza Sonata di Kafe Allegro",
+      "path": "chatgpt/benda/Pizza/pizza-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.215339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Pizza Labu yang Menginspirasi Revolusi Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.216832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-nada-musik.md",
+      "title": "Konser Pizza dan Sonata Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.217839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-nafsu-makan.md",
+      "title": "Misteri Gigitan Pizza yang Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.219088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-nasi.md",
+      "title": "Pertarungan Epik di Restoran Pizza Nasi",
+      "path": "chatgpt/benda/Pizza/pizza-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.220145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-naskah-kuno.md",
+      "title": "Misteri Pizza yang Hilang di Abad Pertengahan",
+      "path": "chatgpt/benda/Pizza/pizza-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.220916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-nelayan.md",
+      "title": "Pizza Rahasia di Lautan Misteri",
+      "path": "chatgpt/benda/Pizza/pizza-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.221844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-nostalgia.md",
+      "title": "Petualangan Pizza dan Kenangan di Tepi Kota",
+      "path": "chatgpt/benda/Pizza/pizza-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.222890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-novel-klasik.md",
+      "title": "Pizza yang Membaca Shakespeare",
+      "path": "chatgpt/benda/Pizza/pizza-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.223909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-obat-batuk-sirup.md",
+      "title": "Pizza Sirup dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Pizza/pizza-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.225109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-obat-nyamuk.md",
+      "title": "Pizza dalam Kabut Obat Nyamuk",
+      "path": "chatgpt/benda/Pizza/pizza-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.226111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-olahraga-tinju.md",
+      "title": "Pizza Tinju: Sebuah Kompetisi yang Memusingkan",
+      "path": "chatgpt/benda/Pizza/pizza-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.227154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-otak-yang-cerdas.md",
+      "title": "Misteri Pizza yang Tak Pernah Dingin",
+      "path": "chatgpt/benda/Pizza/pizza-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.227787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pizza dan Pacuan Bekicot Tercepat di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.228359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-papan-reklame.md",
+      "title": "Misteri Pizza Termahal di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.228929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-paracetamol.md",
+      "title": "Pizza Paracetamol dan Para Penderita Flu",
+      "path": "chatgpt/benda/Pizza/pizza-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.229478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pasar-tradisional.md",
+      "title": "Pizza Pasar dan Konspirasi Rahasia Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.229478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pedang-plastik.md",
+      "title": "Duel Epik di Restoran Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.229478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pejalan-kaki.md",
+      "title": "Pizza Misterius dan Dilema Pejalan Kaki",
+      "path": "chatgpt/benda/Pizza/pizza-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.230932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pelangi-sore.md",
+      "title": "Misi Rahasia di Balik Pizza dan Pelangi Sore",
+      "path": "chatgpt/benda/Pizza/pizza-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.230932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pembaca-berita.md",
+      "title": "Pembaca Berita dan Pizza yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.232129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-penemuan-bersejarah.md",
+      "title": "Misteri Keju Meleleh Leonardo",
+      "path": "chatgpt/benda/Pizza/pizza-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.232663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pengetahuan-trivia.md",
+      "title": "Misteri Keju Pizza yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Pizza/pizza-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.233210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-penggemukan-ternak.md",
+      "title": "Pizza dan Proyek Sapi Super Gemuk",
+      "path": "chatgpt/benda/Pizza/pizza-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.233210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-penghuni-apartemen.md",
+      "title": "Kehebohan Pizza Tengah Malam di Apartemen Margarita",
+      "path": "chatgpt/benda/Pizza/pizza-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.233210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-penghuni-gua.md",
+      "title": "Pizza, Gua, dan Keajaiban Ragi yang Tidak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.234538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-penjual-kaki-lima.md",
+      "title": "Misteri Topping yang Hilang di Tepi Trotoar",
+      "path": "chatgpt/benda/Pizza/pizza-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.234538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-penyakit-karangan.md",
+      "title": "Konspirasi Keju dan Epidemi Tersembunyi",
+      "path": "chatgpt/benda/Pizza/pizza-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.234538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-penyu.md",
+      "title": "Penyu Pizza dan Kompetisi Kuliner Teraneh di Pantai Selatan",
+      "path": "chatgpt/benda/Pizza/pizza-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.235540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perang-makanan.md",
+      "title": "Revolusi Pizza di Ladang Tomat",
+      "path": "chatgpt/benda/Pizza/pizza-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.235540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Pizza Termahal di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.236740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perbaikan-jalan.md",
+      "title": "Pizza Jalanan: Sebuah Revolusi",
+      "path": "chatgpt/benda/Pizza/pizza-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.237425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Misteri Pizza Tak Berkesudahan",
+      "path": "chatgpt/benda/Pizza/pizza-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.237997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Pizza di Labirin Jalan Kota",
+      "path": "chatgpt/benda/Pizza/pizza-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.237997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perikanan.md",
+      "title": "Pizza Pengguling Dunia Perikanan",
+      "path": "chatgpt/benda/Pizza/pizza-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.238928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perisa-makanan-buatan.md",
+      "title": "Pizza Rasa Masa Depan",
+      "path": "chatgpt/benda/Pizza/pizza-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.238928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perjalaman-antariksa.md",
+      "title": "Pizza Terakhir Sebelum Galaksi Berakhir",
+      "path": "chatgpt/benda/Pizza/pizza-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.238928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-perjalanan-darat.md",
+      "title": "Petualangan Pizza dan Kejujuran Roti",
+      "path": "chatgpt/benda/Pizza/pizza-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.240318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-perjalanan-laut.md",
+      "title": "Kapal Selam dan Misi Pizza Empat Keju yang Nyaris Mematikan",
+      "path": "chatgpt/benda/Pizza/pizza-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.240318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-perjalanan-udara.md",
+      "title": "Pizza di Langit dan Kursi 23B",
+      "path": "chatgpt/benda/Pizza/pizza-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.240318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-permainan-kartu.md",
+      "title": "Strategi Pizza dan Kartu di Tengah Kekacauan",
+      "path": "chatgpt/benda/Pizza/pizza-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.241847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-permainan-sulap.md",
+      "title": "Rahasia Keju Meleleh dan Tangan Cepat Sang Pesulap",
+      "path": "chatgpt/benda/Pizza/pizza-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.242353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-permainan-ular-tangga.md",
+      "title": "Pizza Ular Tangga dan Komedi Terselubung",
+      "path": "chatgpt/benda/Pizza/pizza-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.242353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-permen-coklat.md",
+      "title": "Ketika Pizza dan Permen Coklat Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Pizza/pizza-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.242353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-permen-rasa-baru.md",
+      "title": "Perang Pizza dan Permen di Toko Serba Ada Bu Tuti",
+      "path": "chatgpt/benda/Pizza/pizza-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.243672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-persaingan-antar-kementrian.md",
+      "title": "Pizza dan Intrik di Balik Layar Kementerian",
+      "path": "chatgpt/benda/Pizza/pizza-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.244210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-persilangan-hewan-antar-spesies.md",
+      "title": "Pizza dengan Kode Genetik",
+      "path": "chatgpt/benda/Pizza/pizza-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.244210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pizza Revolusi Botani",
+      "path": "chatgpt/benda/Pizza/pizza-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.244210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pesawat-antik.md",
+      "title": "Pizza dan Pesawat Antik di Tengah Keanehan yang Terencana",
+      "path": "chatgpt/benda/Pizza/pizza-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.245604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pesta-tidak-jelas.md",
+      "title": "Konspirasi Pizza di Pesta Tersamar",
+      "path": "chatgpt/benda/Pizza/pizza-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.245604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-peta-dunia.md",
+      "title": "Persaingan Peta Pizza Terbesar di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.245604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-petir-menyambar.md",
+      "title": "Petir, Pizza, dan Misteri Malam Jumat",
+      "path": "chatgpt/benda/Pizza/pizza-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.246998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-piano.md",
+      "title": "Simfoni Mozzarella di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.246998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-pikiran.md",
+      "title": "Pikiran, Pizza, dan Sebuah Rahasia Berbasis Keju",
+      "path": "chatgpt/benda/Pizza/pizza-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.248018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-pintu-gerbang.md",
+      "title": "Gerbang Pizza yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.248531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-piring-terbang.md",
+      "title": "Piring Terbang di Atas Pizzeria",
+      "path": "chatgpt/benda/Pizza/pizza-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.248531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-pisau.md",
+      "title": "Rahasia Pisau yang Tak Pernah Tumpul",
+      "path": "chatgpt/benda/Pizza/pizza-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.249533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-pistol-air.md",
+      "title": "Kompetisi Pizza dan Pistol Air Terhebat di Kota",
+      "path": "chatgpt/benda/Pizza/pizza-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.249533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-plester-luka.md",
+      "title": "Kompetisi Pizza dan Plester Luka Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.250523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pohon-tertinggi.md",
+      "title": "Misteri Pizza di Puncak Pohon",
+      "path": "chatgpt/benda/Pizza/pizza-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.250523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-politik-nasional.md",
+      "title": "Konspirasi Pizza di Balik Pemilu Nasional",
+      "path": "chatgpt/benda/Pizza/pizza-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.250523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pomade.md",
+      "title": "Misteri Dapur Pizza dan Salon Pomade Terbaik di Kota",
+      "path": "chatgpt/benda/Pizza/pizza-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.251525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-poster-pengumuman.md",
+      "title": "Misteri Pizza Terlarang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Pizza/pizza-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.251525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-printer-makanan-3D.md",
+      "title": "Revolusi Pizza di Tangan Teknologi 3D",
+      "path": "chatgpt/benda/Pizza/pizza-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.252764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-procrastination.md",
+      "title": "Pizza yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Pizza/pizza-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.252764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-protein-shake.md",
+      "title": "Pizza Shake dan Revolusi Fitness",
+      "path": "chatgpt/benda/Pizza/pizza-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.253681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-pupuk-kandang.md",
+      "title": "Misteri Pizza Pupus Aroma Pupuk",
+      "path": "chatgpt/benda/Pizza/pizza-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.254246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-putri-duyung.md",
+      "title": "Pizza Putri Duyung dan Perjanjian dengan Koki Bawah Laut",
+      "path": "chatgpt/benda/Pizza/pizza-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.254246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rakit.md",
+      "title": "Rakit Pizza dan Rahasia Resep Terlarang",
+      "path": "chatgpt/benda/Pizza/pizza-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.254246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Rambu Pizza Satu Arah",
+      "path": "chatgpt/benda/Pizza/pizza-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.255528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rambut-palsu.md",
+      "title": "Konspirasi Kuliner di Balik Pizza dan Rambut Palsu",
+      "path": "chatgpt/benda/Pizza/pizza-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.256185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-ramuan-minuman.md",
+      "title": "Konspirasi Pizza dan Eliksir Rasa",
+      "path": "chatgpt/benda/Pizza/pizza-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.256185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ransum-makanan.md",
+      "title": "Pizza dan Ransum di Hari Minggu yang Aneh",
+      "path": "chatgpt/benda/Pizza/pizza-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.257129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rasa-malas.md",
+      "title": "Pizza di Puncak Kemalasan",
+      "path": "chatgpt/benda/Pizza/pizza-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.257129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rasa-penasaran.md",
+      "title": "Misteri Pizza dengan Keju yang Selalu Hilang",
+      "path": "chatgpt/benda/Pizza/pizza-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.258117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-rasi-bintang.md",
+      "title": "Rahasia Paling Gelap dari Pembuat Pizza dan Ramalan Bintang",
+      "path": "chatgpt/benda/Pizza/pizza-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.258117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rawa-yang-seram.md",
+      "title": "Misteri Rawa Pepperoni",
+      "path": "chatgpt/benda/Pizza/pizza-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.258117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Pizza Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.259531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-reklamasi-pantai.md",
+      "title": "Pizza Reklamasi dan Keajaiban Pasir Pantai",
+      "path": "chatgpt/benda/Pizza/pizza-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.259531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rempah-rempah.md",
+      "title": "Restoran Pizza dengan Bumbu Rahasia yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Pizza/pizza-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.259531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-rental-kendaraan-aneh.md",
+      "title": "Pizza dan Misteri di Balik Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Pizza/pizza-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.260831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-resep-nenek.md",
+      "title": "Pizza dengan Resep Rahasia Nenek yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.260831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-restoran.md",
+      "title": "Misteri Pizza Tak Terlihat di Restoran Paling Eksklusif",
+      "path": "chatgpt/benda/Pizza/pizza-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.260831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ribuan-akun-gmail.md",
+      "title": "Perang Epik Pizza dan Ribuan Gmail",
+      "path": "chatgpt/benda/Pizza/pizza-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.262181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-robot.md",
+      "title": "Robot dan Pizza Hutang Dendam",
+      "path": "chatgpt/benda/Pizza/pizza-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.263259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Pesanan Pizza Abadi",
+      "path": "chatgpt/benda/Pizza/pizza-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.264267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-rusa.md",
+      "title": "Pizza Terakhir di Hutan Pinus",
+      "path": "chatgpt/benda/Pizza/pizza-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.264267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sambal-pedas.md",
+      "title": "Sambal Pedas dan Pizza yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.265821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pizza dan Samurai di Malam Penuh Keju",
+      "path": "chatgpt/benda/Pizza/pizza-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.265821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan Pizza",
+      "path": "chatgpt/benda/Pizza/pizza-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.266826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-science-fiction.md",
+      "title": "Pizzeria Luar Angkasa dan Misteri Keju yang Menghilang",
+      "path": "chatgpt/benda/Pizza/pizza-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.267344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-sejarah.md",
+      "title": "Konspirasi Keju Mozzarella Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Pizza/pizza-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.267894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Pizza yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.267894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-selfie.md",
+      "title": "Misteri Selfie Pizza yang Membingungkan",
+      "path": "chatgpt/benda/Pizza/pizza-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.269314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Pizza yang Menghilang",
+      "path": "chatgpt/benda/Pizza/pizza-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.269314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-semboyan-perusahaan.md",
+      "title": "Pizza Tanpa Pinggir dan Slogan Ajaib",
+      "path": "chatgpt/benda/Pizza/pizza-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.269314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-senapan-mainan.md",
+      "title": "Pizza dan Senapan Mainan di Tengah Kekacauan Malam Jumat",
+      "path": "chatgpt/benda/Pizza/pizza-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.270706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-seniman-jalanan.md",
+      "title": "Pertunjukan Pizza dan Revolusi Seni Trotoar",
+      "path": "chatgpt/benda/Pizza/pizza-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.270706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-sepatu-berhak-tinggi.md",
+      "title": "Festival Pizza Berhak Tinggi",
+      "path": "chatgpt/benda/Pizza/pizza-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.270706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sepatu-roda.md",
+      "title": "Pizza dan Sepatu Roda dalam Kompetisi yang Menggelindingkan Logika",
+      "path": "chatgpt/benda/Pizza/pizza-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.272120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sepeda-onthel.md",
+      "title": "Petualangan Pizza dan Sepeda Onthel di Tengah Kompetisi Aneh",
+      "path": "chatgpt/benda/Pizza/pizza-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.272120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-serangan-hama.md",
+      "title": "Invasi Tikus di Restoran Pizza La Fontanella",
+      "path": "chatgpt/benda/Pizza/pizza-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.272120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-serangga.md",
+      "title": "Pizza Spesial dengan Taburan Kegilaan",
+      "path": "chatgpt/benda/Pizza/pizza-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.273577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-siaran-radio.md",
+      "title": "Pizza Radio FM 108.5",
+      "path": "chatgpt/benda/Pizza/pizza-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.273577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sinar-laser.md",
+      "title": "Misteri Roti Bundar dan Cahaya Menyilaukan",
+      "path": "chatgpt/benda/Pizza/pizza-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.274709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-singkongubi.md",
+      "title": "Revolusi Pizza Ubi di Desa Petak Ubi",
+      "path": "chatgpt/benda/Pizza/pizza-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.274709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-sinyal-asap.md",
+      "title": "Pizza dan Rahasia Sinyal Asap di Bukit Terselimut Mistis",
+      "path": "chatgpt/benda/Pizza/pizza-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.274709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sirkus.md",
+      "title": "Sirkus Pizza dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.276063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sistem-operasi-DOS.md",
+      "title": "Pizza DOS dan Konspirasi Keju Ganda",
+      "path": "chatgpt/benda/Pizza/pizza-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.276063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sketsa-wajah.md",
+      "title": "Misteri Wajah Pizza yang Tak Terlupakan",
+      "path": "chatgpt/benda/Pizza/pizza-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.276063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-skripsi-mahasiswa.md",
+      "title": "Pizza, Skripsi, dan Rahasia Keju yang Terlupakan",
+      "path": "chatgpt/benda/Pizza/pizza-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.277783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-soto-jenis-baru.md",
+      "title": "Perseteruan Kuliner di Warung Bu Endang",
+      "path": "chatgpt/benda/Pizza/pizza-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.277783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sound-effects.md",
+      "title": "Pizza Sonata dalam Nada Rendah",
+      "path": "chatgpt/benda/Pizza/pizza-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.278880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-spidol-warna.md",
+      "title": "Spidol Warna di Balik Pizza Paling Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Pizza/pizza-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.278880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pizza Abadi di Pabrik Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.279882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-suara-atau-jejak-hewan.md",
+      "title": "Misteri Pizza dan Jejak Tapak Misterius",
+      "path": "chatgpt/benda/Pizza/pizza-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.279882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-suara-bising.md",
+      "title": "Pizza dalam Simfoni Kekacauan",
+      "path": "chatgpt/benda/Pizza/pizza-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.279882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-suara-jangkrik.md",
+      "title": "Misteri di Balik Pizza dan Orkestra Jangkrik",
+      "path": "chatgpt/benda/Pizza/pizza-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.281310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sumber-energi.md",
+      "title": "Revolusi Energi dari Pizza yang Tak Pernah Gosong",
+      "path": "chatgpt/benda/Pizza/pizza-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.281763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sumpit.md",
+      "title": "Misteri Sumpit di Restoran Italia",
+      "path": "chatgpt/benda/Pizza/pizza-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.281763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-sungai.md",
+      "title": "Sungai Keju Mozzarella dan Misteri Pizza Terapung",
+      "path": "chatgpt/benda/Pizza/pizza-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.282728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-sunyi-senyap.md",
+      "title": "Malam yang Sunyi di Pizzeria Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.283226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-supermarket.md",
+      "title": "Pizza dengan Harga Rahasia di Lorong 8",
+      "path": "chatgpt/benda/Pizza/pizza-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.283740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-supernova-bintang.md",
+      "title": "Kafe Kosmis dan Supernova yang Terlalu Matang",
+      "path": "chatgpt/benda/Pizza/pizza-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.283740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-surat-dalam-botol.md",
+      "title": "Pizza Surat Rahasia di Pantai Amalfi",
+      "path": "chatgpt/benda/Pizza/pizza-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.283740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-surplus-panen.md",
+      "title": "Festival Pizza Terbesar yang Nyaris Menghancurkan Kota",
+      "path": "chatgpt/benda/Pizza/pizza-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.285115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-suvenir-wisata.md",
+      "title": "Pizza Suvenir Dan Misteri Rasa Yang Menggigit",
+      "path": "chatgpt/benda/Pizza/pizza-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.285115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-taman-bunga-liar.md",
+      "title": "Kehidupan Rahasia Pizza dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Pizza/pizza-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.285115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tambak-ikan.md",
+      "title": "Pizza dan Tambak Ikan dalam Sebuah Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.286486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Misteri Pizza Marginal",
+      "path": "chatgpt/benda/Pizza/pizza-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.287004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tanaman-langka.md",
+      "title": "Pizza, Tanaman Langka, dan Konspirasi di Balik Oven Panas",
+      "path": "chatgpt/benda/Pizza/pizza-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.287004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pizza dan Revolusi Genetik di Ladang Tomat",
+      "path": "chatgpt/benda/Pizza/pizza-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.287947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-tanda-baca-tambahan.md",
+      "title": "Pizza dengan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Pizza/pizza-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.287947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tanda-tangan.md",
+      "title": "Misteri Pizza Tanda Tangan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Pizza/pizza-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.287947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tarian-hujan.md",
+      "title": "Pizza, Hujan, dan Konspirasi Lainnya",
+      "path": "chatgpt/benda/Pizza/pizza-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.289266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tas-belanja.md",
+      "title": "Pizza dan Tas Belanja dalam Kegilaan Supermarket",
+      "path": "chatgpt/benda/Pizza/pizza-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.289266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-tata-bahasa.md",
+      "title": "Pizza dan Tata Bahasa dalam Drama Epik Restoran",
+      "path": "chatgpt/benda/Pizza/pizza-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.290270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-teka-teki.md",
+      "title": "Misteri Pizza Empat Rasa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pizza/pizza-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.290270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-telegram.md",
+      "title": "Pizza Telegram yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.291407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-telepati.md",
+      "title": "Pikiran Pizza Sang Pionir",
+      "path": "chatgpt/benda/Pizza/pizza-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.291407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-telur-mata-sapi.md",
+      "title": "Pizza dan Telur Mata Sapi Membawa Petaka",
+      "path": "chatgpt/benda/Pizza/pizza-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.292409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tenaga-nuklir.md",
+      "title": "Pizza dan Dilema Nuklir di Dapur Bawah Tanah",
+      "path": "chatgpt/benda/Pizza/pizza-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.292409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-teropong.md",
+      "title": "Memburu Misteri di Balik Pizza Supernova",
+      "path": "chatgpt/benda/Pizza/pizza-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.292409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tersandung.md",
+      "title": "Misteri Pizza dan Kaki yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Pizza/pizza-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.293956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-tidur.md",
+      "title": "Pizza Tidur dan Konspirasi Malam Hari",
+      "path": "chatgpt/benda/Pizza/pizza-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.294293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-toko-buku-loak.md",
+      "title": "Misteri Pizza Paling Dicari di Kota",
+      "path": "chatgpt/benda/Pizza/pizza-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.295301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tokoh-figuran.md",
+      "title": "Pizza yang Hanya Bisa Dimakan oleh Tokoh Figuran",
+      "path": "chatgpt/benda/Pizza/pizza-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.295301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Perjuangan Pizza yang Tak Terduga",
+      "path": "chatgpt/benda/Pizza/pizza-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.296312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-traktiran.md",
+      "title": "Misteri Pizza Tiga Dimensi",
+      "path": "chatgpt/benda/Pizza/pizza-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.296312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-traktor.md",
+      "title": "Traktor Pizza dan Kompetisi Kuliner Antar Desa",
+      "path": "chatgpt/benda/Pizza/pizza-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.297325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-trenggiling.md",
+      "title": "Trenggiling Pizza dan Revolusi Keju Lava",
+      "path": "chatgpt/benda/Pizza/pizza-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.297325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-tulisan-sandi.md",
+      "title": "Rahasia Pizza dan Sandi Keju Mozzarella",
+      "path": "chatgpt/benda/Pizza/pizza-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.297325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-turis-dari-planet-lain.md",
+      "title": "Pizza yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Pizza/pizza-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.298327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-udara-pegunungan.md",
+      "title": "Pizza di Puncak Misteri",
+      "path": "chatgpt/benda/Pizza/pizza-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.298327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-ukiran-tangan.md",
+      "title": "Pizza dan Seni Ukiran Tangan yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Pizza/pizza-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.299330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-vampir.md",
+      "title": "Malam di Pizzeria Keju Berdarah",
+      "path": "chatgpt/benda/Pizza/pizza-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.299330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pizza-vitamin-C.md",
+      "title": "Misteri Pizza Oranye di Kota Tersipu",
+      "path": "chatgpt/benda/Pizza/pizza-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.300333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-waktu.md",
+      "title": "Pizza Jam Antara Jam",
+      "path": "chatgpt/benda/Pizza/pizza-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.300333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-warung-pojok.md",
+      "title": "Dilema Pizza dan Warung Pojok",
+      "path": "chatgpt/benda/Pizza/pizza-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.301353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Pizza Malam Purnama",
+      "path": "chatgpt/benda/Pizza/pizza-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.301353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-wisata-alam.md",
+      "title": "Petualangan Pizza di Gunung Kejutan",
+      "path": "chatgpt/benda/Pizza/pizza-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.302356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-wisata-kota.md",
+      "title": "Tur Kota dan Pizza Rahasia",
+      "path": "chatgpt/benda/Pizza/pizza-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.302356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-zebra.md",
+      "title": "Zebra dan Kejadian Aneh di Pizza Tirto Lestari",
+      "path": "chatgpt/benda/Pizza/pizza-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.303359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-zombie.md",
+      "title": "Pizza Terakhir di Tengah Kiamat Zombie",
+      "path": "chatgpt/benda/Pizza/pizza-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:36.303359+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1649,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1649,
+  "lastUpdated": "2025-05-09T03:23:27.679138+00:00"
+}

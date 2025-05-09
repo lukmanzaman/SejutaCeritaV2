@@ -1,0 +1,3512 @@
+{
+  "name": "Lemari Besi",
+  "path": "chatgpt/benda/Lemari Besi",
+  "files": [
+    {
+      "name": "lemari-besi-Ayam.md",
+      "title": "Operasi Lemari Besi dan Ayam di Balik Misteri Dapur",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.536532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Balon-Udara.md",
+      "title": "Strategi Lemari Besi dan Balon Udara yang Tidak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.537091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Ban-Bekas.md",
+      "title": "Misteri Lemari Besi di Toko Ban Bekas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.537595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Bantal-Guling.md",
+      "title": "Misteri Lemari Besi dan Bantal Guling di Kantor Notaris",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.537595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Batu-Bata.md",
+      "title": "Misteri Lemari Besi dan Batu Bata Pembohong",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.538549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Bawang-Putih.md",
+      "title": "Rahasia Bawang Putih di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.538549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Bebek.md",
+      "title": "Lemari Besi dan Bebek dalam Operasi Kriminal yang Salah Sasaran",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.539449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Beras.md",
+      "title": "Operasi Lemari Besi dan Beras",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.539449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Lemari Besi di Kantor Pajak",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.539449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.540775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Bunga-Mawar.md",
+      "title": "Misteri Mawar dan Lemari Besi yang Tak Tertembus",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.540775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Cendol.md",
+      "title": "Misteri Cendol dan Lemari Besi yang Tak Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.540775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Cermin.md",
+      "title": "Operasi Rahasia di Balik Lemari Besi dan Refleksi yang Salah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.542069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Cokelat-Batangan.md",
+      "title": "Lemari Besi yang Mengalahkan Industri Cokelat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.542069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.543071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Dasi-Kupu-kupu.md",
+      "title": "Operasi Lemari Besi dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.543071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Donat.md",
+      "title": "Lemari Besi dan Misteri Donat yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.543071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Drama-Radio.md",
+      "title": "Lemari Besi di Studio Radio dan Kasus Skrip yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.544547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Ember-air.md",
+      "title": "Misteri Ember yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.544547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Gamelan.md",
+      "title": "Rahasia Penting dalam Nada Pelog",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.544547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Gelas.md",
+      "title": "Misteri Gelas yang Terperangkap di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.545947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Gudang.md",
+      "title": "Konspirasi Gudang Nomor 17",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.545947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Halaman-rumah.md",
+      "title": "Misteri Halaman Rumah dan Lemari Besi yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.545947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Ikan-tuna.md",
+      "title": "Konspirasi Tuna dan Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.547267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tak Pernah Menuju Kemana-Mana",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.547267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Lemari Besi yang Selalu Berbisik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.547267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Jendela.md",
+      "title": "Strategi Brilian di Balik Lemari Besi dan Jendela",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.548269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Jeruk.md",
+      "title": "Misteri Jeruk dan Lemari Besi di Kantor Notaris",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.548269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kacang.md",
+      "title": "Operasi Kacang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.549453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kalkulator.md",
+      "title": "Lemari Besi, Kalkulator, dan Misteri Penggaris yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.549453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kambing.md",
+      "title": "Kambing dan Lemari Besi yang Jadi Masalah di Bank Desa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.549453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Kasur.md",
+      "title": "Konspirasi Kasur dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.550681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kebun-binatang.md",
+      "title": "Sebuah Lemari Besi di Kebun Binatang yang Tidak Punya Kunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.551194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Keju.md",
+      "title": "Operasi Pencurian Keju Terbesar Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.551194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Lemari Besi yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.551194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.552552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Kerajinan-tangan.md",
+      "title": "Lemari Besi dan Pengrajin yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.553067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Keranjang.md",
+      "title": "Lemari Besi, Keranjang, dan Misteri Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.553067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kereta-Api.md",
+      "title": "Kereta Api, Lemari Besi, dan Misteri yang Tidak Sengaja Terjadi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.554070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Kertas.md",
+      "title": "Lemari Besi yang Tidak Pernah Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.554070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kipas-Angin.md",
+      "title": "Misteri Angin dan Besi yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.554070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.555398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Korek-Api.md",
+      "title": "Konspirasi Korek Api dan Lemari Besi yang Terlalu Berat untuk Alasannya Sendiri",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.555398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.556471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Kunci-Gembok.md",
+      "title": "Rahasia di Balik Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.556471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Lampu-Minyak.md",
+      "title": "Misteri Lemari Besi dan Lampu Minyak di Balik Aula Komunitas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.557474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Lem-Uhu.md",
+      "title": "Misteri Lemari Besi dan Lem Uhu yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.557474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Lilin.md",
+      "title": "Misteri Lilin dan Lemari Besi yang Tidak Tergoyahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.558361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Lonceng.md",
+      "title": "Misteri Lonceng Bank Kecil di Tepi Kota",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.558361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Madu-Murni.md",
+      "title": "Persekutuan Rahasia Pemecah Lemari Besi dan Kasus Licin Madu Murni",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.558361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Mainan-Anak-anak.md",
+      "title": "Operasi Balita dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.559402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Mangga.md",
+      "title": "Misteri Mangga di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.559402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Meja.md",
+      "title": "Intrik di Balik Lemari Besi dan Meja",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.560592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Menu-sarapan.md",
+      "title": "Misteri Omelet Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.560592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Mie-Instan.md",
+      "title": "Misteri Lemari Besi dan Sekotak Mie Instan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.561440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Nanas-Kaleng.md",
+      "title": "Rahasia Di Balik Lemari Besi dan Nanas Kaleng",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.561440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Nyamuk.md",
+      "title": "Operasi Nyamuk dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.562339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Obeng.md",
+      "title": "Obeng, Lemari Besi, dan Konspirasi di Balik Rak Toko Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.562339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Oreo.md",
+      "title": "Misteri Lemari Besi dan Oreo yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.562339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Pakan-Ternak.md",
+      "title": "Misteri Lemari Besi dan Pakan Ternak Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.563341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Paku.md",
+      "title": "Operasi Lemari Besi dan Paku yang Menantang Akal Sehat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.563341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Panci.md",
+      "title": "Rahasia di Balik Lemari Besi dan Panci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.564655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Patung.md",
+      "title": "Patung, Lemari Besi, dan Rahasia yang Tidak Begitu Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.564655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Pelelangan.md",
+      "title": "Misteri Lemari Besi dan Pelelangan yang Tidak Biasa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.564655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Permen-Karet.md",
+      "title": "Lemari Besi yang Membuat Tukang Reparasi Bingung",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.565920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Piring.md",
+      "title": "Misteri Lemari Besi dan Piring yang Menolak Dicuci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.565920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Pisang.md",
+      "title": "Lemari Besi dan Pisang dalam Sekoci Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.566837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Pohon-kelapa.md",
+      "title": "Misteri Lemari Besi di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.567315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Roti-Bakar.md",
+      "title": "Rahasia Roti Bakar dan Lemari Besi Sang Profesor",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.568046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Roti-Tawar.md",
+      "title": "Operasi Sandwich yang Dikunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.568046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sabun.md",
+      "title": "Sabun, Lemari Besi, dan Sebuah Kasus yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.568046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sandal-Jepit.md",
+      "title": "Misteri Lemari Besi dan Sandal Jepit yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.569049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sapi.md",
+      "title": "Lemari Besi Misterius dan Sapi yang Punya Agenda",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.569049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sapu-Lidi.md",
+      "title": "Misteri Lemari Besi yang Tak Bisa Dibuka dan Sapu Lidi yang Selalu Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.569049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Selai-Kacang.md",
+      "title": "Misteri Lemari Besi dan Selai Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.570695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Selang-Air.md",
+      "title": "Instruksi Rahasia dan Kejadian Lemari Besi yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.570695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Semangka.md",
+      "title": "Operasi Lemari Besi dan Semangka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.571697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sendok-garpu.md",
+      "title": "Keamanan Kuliner dan Sendok Garpu Berlapis Emas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.571697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Sepatu.md",
+      "title": "Sepatu dengan Kombinasi Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.572905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Setrika.md",
+      "title": "Perkara Lemari Besi dan Setrika yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.572905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Sikat-Gigi.md",
+      "title": "Misteri Di Balik Lemari Besi dan Sikat Gigi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.573907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Sisir.md",
+      "title": "Misteri Hilangnya Sisir Emas di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.573907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sofa.md",
+      "title": "Misteri Sofa yang Hilang di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.574911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sosis.md",
+      "title": "Sosis di Balik Kode Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.574911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Sprei.md",
+      "title": "Misteri Lemari Besi dan Sprei yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.574911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Susu-Kaleng.md",
+      "title": "Lemari Besi, Susu Kaleng, dan Misteri yang Mengguncang Desa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.575917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Tanaman-hias.md",
+      "title": "Operasi Bonsai dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.576554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Tas-Sekolah.md",
+      "title": "Operasi Rahasia di Balik Lemari Besi Sekolah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.576554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Teh-Hijau.md",
+      "title": "Rahasia Teh Hijau di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.577556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Telur-Asin.md",
+      "title": "Operasi Telur Asin Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.577881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Tempe-Bacem.md",
+      "title": "Misteri Lemari Besi dan Tempe Bacem Termahal di Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.578361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Terompet.md",
+      "title": "Konser Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.578361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Topi-Jerami.md",
+      "title": "Strategi Topi Jerami di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.578361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Uang-receh.md",
+      "title": "Operasi Rahasia Uang Receh",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.579364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.580526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Wortel.md",
+      "title": "Misteri Lemari Besi dan Wortel Bermasalah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.580526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-Yoghurt.md",
+      "title": "Lemari Besi dan Yoghurt yang Membentuk Persekutuan Tidak Mungkin",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.581523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-action-figure.md",
+      "title": "Operasi Rahasia Lemari Besi Berlapis Action Figure",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.581523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-akrobat.md",
+      "title": "Akrobat di Atas Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.582407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-akuarium.md",
+      "title": "Operasi Penyelamatan Ikan dengan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.582407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-album-foto.md",
+      "title": "Misteri Lemari Besi yang Menolak Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.582407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-alien-miskroskopis.md",
+      "title": "Perdebatan Lemari Besi dan Alien Mikroskopis di Bank Kota",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.583408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-alternatif-dari-internet.md",
+      "title": "Lemari Besi dan Pencarian Alternatif Internet yang Tidak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.583408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-alun-alun.md",
+      "title": "Misteri Lemari Besi di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.584719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-alur-cerita.md",
+      "title": "Misteri Lemari Besi yang Tidak Pernah Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.584719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-anggota-DPR.md",
+      "title": "Kejadian Aneh di Ruang Rapat Bawah Tanah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.585547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-angin-ribut.md",
+      "title": "Angin Ribut, Lemari Besi, dan Rahasia yang Terbongkar",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.585547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-angin.md",
+      "title": "Lemari Besi yang Tidak Bisa Dipecahkan dan Angin yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.585547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-anjing-laut.md",
+      "title": "Operasi Laut di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.586549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Lemari Besi yang Tersesat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.587318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Lemari Besi yang Menolak Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.587318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-asam-cuka.md",
+      "title": "Lemari Besi Asam Cuka dan Misteri Klub Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.587318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-asuransi-yang-tidak-umum.md",
+      "title": "Pencurian Asuransi Lemari Besi yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.588777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-audisi-superhero.md",
+      "title": "Lemari Besi dan Seleksi Superhero Paling Absurd Sepanjang Masa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.588777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-awan-mendung.md",
+      "title": "Kunci Rahasia dan Ramalan Cuaca Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.589779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-ayam-goreng.md",
+      "title": "Misteri Lemari Besi dan Sekarung Ayam Goreng",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.589779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-badai-salju.md",
+      "title": "Misi Rahasia Lemari Besi di Tengah Badai Salju",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.589779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bajak-laut.md",
+      "title": "Bajak Laut, Lemari Besi, dan Misteri Tersembunyi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.590780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-baju-baru.md",
+      "title": "Lemari Besi dan Tragedi Jas Polos",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.590780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-baju-bekas.md",
+      "title": "Operasi Baju Bekas dan Lemari Besi Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.591977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-baju-hazmat.md",
+      "title": "Operasi Lemari Besi dan Baju Hazmat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.593036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bakso.md",
+      "title": "Misteri Bank Bakso dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.594040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-balsem-gosok.md",
+      "title": "Misteri Lemari Besi dan Balsem Gosok yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.594040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-banjir.md",
+      "title": "Lemari Besi yang Takut Basah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.595041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lemari Besi dan Kebodohan Kolektif di Dunia E-Commerce",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.595041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-barang-retro.md",
+      "title": "Misteri Lemari Besi dan Jukebox yang Menghantui",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.596205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-barang-teraneh-yang-dijual-online.md",
+      "title": "Lemari Besi dan Bisnis Online Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.596205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bayangan.md",
+      "title": "Bayangan Misterius dan Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.596205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bedak-talkum.md",
+      "title": "Rahasia Lemari Besi dan Bedak Talkum",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.597592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bekal-makanan.md",
+      "title": "Bekal Misterius di Lemari Besi Kantor",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.597592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bekal-piknik.md",
+      "title": "Piknik di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.598592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-belalang.md",
+      "title": "Kejadian Aneh di Balik Lemari Besi Bank",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.598592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-belanja-bulanan.md",
+      "title": "Lemari Besi dan Tragedi Belanja Bulanan di Tengah Kota",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.598592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-benda-luar-angkasa-supermassive.md",
+      "title": "Lemari Besi Dan Lubang Hitam Pinjaman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.600034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-berenang.md",
+      "title": "Rahasia Kolam Renang dan Lemari Besi Keluarga Meringue",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.600034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-berita-dunia.md",
+      "title": "Lemari Besi, Berita Dunia, dan Konspirasi Sarung Tangan Kiri",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.600034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-berjalan-mundur.md",
+      "title": "Rahasia di Balik Langkah Mundur",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.601440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-berkedip.md",
+      "title": "Rahasia di Balik Kedipan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.601440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-berkemah.md",
+      "title": "Petualangan Camping dengan Lemari Besi sebagai Tokoh Utama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.601440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-berkeringat.md",
+      "title": "Misteri Lemari Besi dan Keringat yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.602882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-berlari.md",
+      "title": "Kejar-kejaran di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.602882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bernyanyi.md",
+      "title": "Lemari Besi Bernyanyi di Tengah Kompetisi Keamanan Nasional",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.602882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bersih-bersih-mingguan.md",
+      "title": "Lemari Besi dan Drama Debu Mingguan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.604227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bersin.md",
+      "title": "Misteri Lemari Besi dan Bersin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.604227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-beruang.md",
+      "title": "Perampokan Lemari Besi dan Dilema Seekor Beruang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.604227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bicara-cepat.md",
+      "title": "Operasi Lemari Besi dan Kegagalan Diksi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.605638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bintang-jatuh.md",
+      "title": "Operasi Bintang Jatuh dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.605638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bintang-laut.md",
+      "title": "Operasi Rahasia Lemari Besi dan Bintang Laut",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.605638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-biografi.md",
+      "title": "Biografi Misterius di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.606904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bioluminescence.md",
+      "title": "Misteri Lemari Besi dan Cacing Bioluminescent di Kantor Notaris",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.606904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-biskuit.md",
+      "title": "Misteri Lemari Besi dan Biskuit yang Diburu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.608147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bisnis-kripto-abal-abal.md",
+      "title": "Operasi Lemari Besi dan Koin Kripto Laba-Laba",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.608147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bola-plastik.md",
+      "title": "Operasi Lemari Besi dan Bola Plastik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.609266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.609266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-buah-ara.md",
+      "title": "Misteri Buah Ara dan Lemari Besi di Balik Pintu Bank",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.609266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-buah-labu.md",
+      "title": "Rahasia Labu dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.610672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-buah-segar.md",
+      "title": "Misteri Lemari Besi dan Lelang Jeruk Bali",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.610672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-budaya-amerika-americana.md",
+      "title": "Misteri Lemari Besi dan Rahasia Festival Pai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.610672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-budaya-jepang.md",
+      "title": "Misteri Lemari Besi dan Samurai Penggila Diskon",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.612074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-budaya-mesir-kuno.md",
+      "title": "Misteri Lemari Besi Pharaoh yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.612074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Lemari Besi di Kuil Mesopotamia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.612074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-budaya-viking.md",
+      "title": "Rahasia Lemari Besi dan Klub Rekonstruksi Sejarah Viking",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.613501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Lemari Besi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.613501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-bulan-purnama.md",
+      "title": "Misteri Lemari Besi di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.613501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-burung-bangau.md",
+      "title": "Strategi Burung Bangau dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.614928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-burung-merak.md",
+      "title": "Operasi Merak dan Lemari Besi yang Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.614928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-burung-merpati-pos.md",
+      "title": "Operasi Merpati dan Lemari Besi yang Kebal Logika",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.615932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-burung-pemakan-bangkai.md",
+      "title": "Misteri Burung Pemakan Bangkai dan Lemari Besi yang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.615932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-burung-unta.md",
+      "title": "Burung Unta dan Lemari Besi di Tengah Konspirasi Bank Lokal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.615932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-cabai.md",
+      "title": "Rahasia Pedas di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.617353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-catatan-kecil.md",
+      "title": "Misteri Lemari Besi dan Catatan Kecil yang Mencurigakan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.617353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-cegukan.md",
+      "title": "Misteri Lemari Besi dan Cegukan yang Tidak Terkendali",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.617353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kunci Rahasia di Balik Lemari Besi Gandalf",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.618784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-cerita-pendek.md",
+      "title": "Misteri Lemari Besi yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.618784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-cerobong-asap.md",
+      "title": "Konspirasi Lemari Besi dan Cerobong Asap",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.619895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Lemari Besi dan Daging Wagyu yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.619895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-danau.md",
+      "title": "Misteri Lemari Besi di Dasar Danau",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.619895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-daur-ulang.md",
+      "title": "Operasi Plastik Sampah dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.621258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-desain-font.md",
+      "title": "Misteri Font Helvetica di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.621258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-desain-logo.md",
+      "title": "Rahasia Lemari Besi dan Mimpi Desain Logo yang Terlalu Serius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.621258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-dinding-tembok.md",
+      "title": "Konspirasi di Balik Lemari Besi yang Tidak Penting",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.622663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-donasisumbangan.md",
+      "title": "Lemari Besi Amal dan Misteri Sumbangan yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.623672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-dosen-filsafat.md",
+      "title": "Misteri Lemari Besi dan Dosen Filsafat di Fakultas yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.623672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-drama-berseri.md",
+      "title": "Kasus Lemari Besi yang Selalu Kosong",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.624674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-drama-sekolah.md",
+      "title": "Lemari Besi yang Mengubah Nasib Klub Drama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.625842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-drum-alat-musik.md",
+      "title": "Konser Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.626846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-ekonomi-global.md",
+      "title": "Lemari Besi dan Perang Dagang Baja Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.627854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ensiklopedia.md",
+      "title": "Misteri Besi Tua dan Ensiklopedia yang Terlupakan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.627854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-es-krim.md",
+      "title": "Operasi Lemari Besi dan Es Krim: Sebuah Kekacauan yang Tidak Dapat Dibekukan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.628854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-es-teh.md",
+      "title": "Misteri Sejuta Kombinasi dan Es Teh yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.629585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-etalase-toko.md",
+      "title": "Kejadian Aneh di Toko Perhiasan Sudut Jalan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.629585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-fairytaledongeng.md",
+      "title": "Misteri Lemari Besi di Kerajaan Dongeng",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.629585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-fans-club.md",
+      "title": "Klub Malam Rahasia dan Lemari Besi Berlapis Fans",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.630848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-fenomena-pasang-surut.md",
+      "title": "Lemari Besi yang Tenggelam Setiap Purnama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.631433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-film-berbiaya-murah.md",
+      "title": "Lemari Besi dan Keajaiban Film 35 Ribu Rupiah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.631433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-film-kartun.md",
+      "title": "Operasi Lemari Besi dan Film Kartun",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.632436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-firaun-mesir.md",
+      "title": "Rahasia Firaun dan Lemari Besi yang Aneh Tapi Nyata",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.632801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-fosil.md",
+      "title": "Misteri Fosil di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.632801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-funitur-jenis-baru.md",
+      "title": "Lemari Besi dan Sofa dengan USB: Inovasi yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.632801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-galaksi-bintang.md",
+      "title": "Lemari Besi yang Menyimpan Rahasia Langit",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.633803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-game-komputer.md",
+      "title": "Misteri Lemari Besi Level 99",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.633803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gang-kecil.md",
+      "title": "Ketika Lemari Besi Bertemu Gang Sempit",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.635055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Lemari Besi Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.635055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gas-mulia.md",
+      "title": "Operasi Rahasia Gas Mulia dan Lemari Besi di Balik Toko Donat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.635055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Lemari Besi yang Terlalu Sempit",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.636338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gaya-hidup-alternatif.md",
+      "title": "Rahasia di Balik Lemari Besi dan Klub Yoga Tanpa Gravitasi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.636338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-gaya-potongan-rambut.md",
+      "title": "Rahasia di Balik Potongan Rambut dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.637340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gedung-bertingkat.md",
+      "title": "Misteri Lemari Besi yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.637340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gelembung-sabun.md",
+      "title": "Misi Mustahil Mencuri Gelembung Sabun",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.637340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-geografi.md",
+      "title": "Misteri Lemari Besi Berpindah di Titik Nol",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.638621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-gerakan-lambat.md",
+      "title": "Lemari Besi yang Bergerak Lambat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.638621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-gerhana-bulan.md",
+      "title": "Konspirasi di Balik Lemari Besi dan Gerhana Bulan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.639624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-gerimis.md",
+      "title": "Misteri Lemari Besi dan Hujan yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.639624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gitar.md",
+      "title": "Konser Rahasia di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.641080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Operasi Rahasia Lemari Besi Klub Golf",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.642083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-gosip-selebriti.md",
+      "title": "Operasi Lemari Besi dan Skandal Rambut Selebriti",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.643110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-gunung-berapi.md",
+      "title": "Lemari Besi yang Tak Pernah Terbakar",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.644111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-halilintar.md",
+      "title": "Pemilik Lemari Besi yang Tersambar Halilintar",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.645234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-halte-bus.md",
+      "title": "Halte Bus dan Lemari Besi yang Tidak Berbahaya",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.645234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-hantu.md",
+      "title": "Hantu di Lemari Besi yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.646424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-harapan.md",
+      "title": "Lemari Besi Penuh Harapan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.647427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-harmonika.md",
+      "title": "Harmoni di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.648452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-harta-karun.md",
+      "title": "Perburuan Harta Karun di Dalam Lemari Besi Terbesar di Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.648452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-helm.md",
+      "title": "Operasi Pengamanan Helm dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.649462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-hewan-purba.md",
+      "title": "Proyek Lemari Besi dan Raptor yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.650090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-hujan-es.md",
+      "title": "Misteri Lemari Besi dan Hujan Es",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.650090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-hukum-fisika.md",
+      "title": "Misteri Lemari Besi yang Tidak Mau Membuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.651105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Lemari Besi dan Misteri Huruf Alfabet Baru",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.651105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-hutan-lebat.md",
+      "title": "Misteri Lemari Besi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.652387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-hutan-yang-lebat.md",
+      "title": "Rahasia Lemari Besi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.653498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ikan-asin.md",
+      "title": "Misteri Ikan Asin dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.653498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ikan-hias.md",
+      "title": "Misteri Lemari Besi dan Ikan Hias yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.654531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ikan-hiu.md",
+      "title": "Lomba Lemari Besi Tercepat di Akuarium Kota",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.655599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ikan-mas.md",
+      "title": "Lemari Besi Misterius dan Strategi Ikan Mas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.655599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-isi-dompet.md",
+      "title": "Teka-Teki Lemari Besi dan Dompet yang Tak Bisa Dipercaya",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.656630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-isi-kulkas.md",
+      "title": "Misteri Lemari Besi dan Kulkas yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.657638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-isyarat-tangan.md",
+      "title": "Sekolah Rahasia untuk Tukang Buka Lemari Besi dengan Isyarat Tangan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.658714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-iuran-warga.md",
+      "title": "Misteri Lemari Besi Desa dan Iuran yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.658714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-jalan-buntu.md",
+      "title": "Misteri Lemari Besi di Jalan Buntu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.659721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-jasa-pencucian.md",
+      "title": "Operasi Lemari Besi dan Baju Kotor",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.660736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Atas Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.661774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-joged-dangdut.md",
+      "title": "Misteri Lemari Besi dan Joged Dangdut di Balik Pasar Malam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.662821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-junk-food.md",
+      "title": "Lemari Besi Penuh Keripik: Sebuah Misteri Camilan yang Terlalu Serius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.662821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kabut-tebal.md",
+      "title": "Misteri Lemari Besi dalam Kabut Tebal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.663844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kacamata-baca.md",
+      "title": "Misteri Lemari Besi dan Kacamata Baca di Kantor Pengacara",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.664968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kacamata.md",
+      "title": "Misteri Kacamata yang Membuka Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.665996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kaligrafi.md",
+      "title": "Seni Kaligrafi dan Lemari Besi yang Mustahil",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.665996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kamus.md",
+      "title": "Konspirasi Kamus dan Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.667037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kantin-sekolah.md",
+      "title": "Misteri Lemari Besi Kantin Sekolah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.668099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kantong-baju.md",
+      "title": "Misteri Lemari Besi dan Kantong Baju yang Terlalu Banyak",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.669108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kapal-karam.md",
+      "title": "Misteri Lemari Besi yang Tenggelam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.670147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kapal-pesiar.md",
+      "title": "Lemari Besi yang Menolak Liburan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.670147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kapal-selam.md",
+      "title": "Operasi Rahasia Lemari Besi Kapal Selam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.672291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-karakter-NPC.md",
+      "title": "Lemari Besi dan NPC yang Terjebak dalam Logika",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.673299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kaset-pita.md",
+      "title": "Rahasia Kaset Pita di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.674308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-keadaan-distopia.md",
+      "title": "Sehari di Lemari Besi Kota Hujan Asam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.675321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-keadaan-utopia.md",
+      "title": "Lemari Besi yang Menyimpan Kebahagiaan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.675321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kebahagiaan.md",
+      "title": "Kebahagiaan yang Terkunci dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.676345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kebijakan-pajak-baru.md",
+      "title": "Lemari Besi Dan Pajak: Sebuah Drama Fiskal Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.677351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kebingungan.md",
+      "title": "Misteri Besar Lemari Besi yang Selalu Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.678407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kebosanan.md",
+      "title": "Sebuah Lemari Besi dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.679423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kebun-sayur.md",
+      "title": "Misteri Keamanan Kubis dan Wortel yang Menggemparkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.679423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kecambah.md",
+      "title": "Misteri Besi dan Kecambah yang Mengguncang Dunia Sayur",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.680427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kedinginan.md",
+      "title": "Misteri Lemari Besi di Ruang Beku",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.681487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kegalauan.md",
+      "title": "Lemari Besi yang Membuat Orang Berpikir Dua Kali",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.682496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kegiatan-merambah-pantai.md",
+      "title": "Misteri Lemari Besi dan Rombongan Perambah Pantai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.683508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kehabisan-persediaan.md",
+      "title": "Misteri Lemari Besi dan Masalah Persediaan Krusial",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.684508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kehausan.md",
+      "title": "Kehausan di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.684508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kehidupan-santai.md",
+      "title": "Lemari Besi, Teh Hangat, dan Sebuah Kehidupan yang Nyaman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.686569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kekenyangan.md",
+      "title": "Lemari Besi yang Tidak Bisa Dibuka dan Kasus Kekenyangan Fatal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.686569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kelaparan.md",
+      "title": "Misteri Lemari Besi dan Diet Tanpa Akhir",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.687722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kelelawar.md",
+      "title": "Operasi Penyelamatan Kelelawar di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.688746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kelomanghermit-crab.md",
+      "title": "Misteri Besar Kelomang dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.689753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kendang-alat-musik.md",
+      "title": "Simfoni Rahasia di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.690813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kepanasan.md",
+      "title": "Konspirasi Kunci yang Meleleh",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.690813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kepiting.md",
+      "title": "Misteri Kepiting dan Lemari Besi yang Menantang Logika",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.691848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Lemari Besi dan Konspirasi Kerang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.692854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-keripik.md",
+      "title": "Rahasia Keripik di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.693862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kerupuk.md",
+      "title": "Strategi Lemari Besi dan Kerupuk yang Dirancang Untuk Kekacauan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.694869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kesepian.md",
+      "title": "Lemari Besi dan Kesepian Berlapis Tiga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.695905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kisah-petualangan.md",
+      "title": "Rahasia Terbesar di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.697031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kliping-berita.md",
+      "title": "Lemari Besi dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.698033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-koboi.md",
+      "title": "Koboi, Lemari Besi, dan Misteri Uang yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.699036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-koleksi-perangko.md",
+      "title": "Misteri Lemari Besi dan Perangko Termahal Sedunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.699036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kombinasi-warna.md",
+      "title": "Misteri Lemari Besi dan Palet Warna yang Memusingkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.700136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-komputer-kuantum.md",
+      "title": "Lemari Besi dan Misteri Komputer Kuantum",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.700136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kopi-instan.md",
+      "title": "Kopi Instan yang Mengunci Rahasia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.701140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kosmetik.md",
+      "title": "Rahasia Kecantikan di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.701140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kota-bawah-tanah.md",
+      "title": "Kota Tersembunyi dan Lemari Besi yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.702144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kriteria-barang-mewah.md",
+      "title": "Lemari Besi dan Keanehan Dunia Barang Mewah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.703324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kuda-terbang.md",
+      "title": "Petualangan di Antara Besi dan Sayap",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.703903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kuliner-ekstrim.md",
+      "title": "Rahasia Lemari Besi Sang Chef Mafia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.704440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kunang-kunang.md",
+      "title": "Misteri Lemari Besi dan Konferensi Kunang-Kunang Malam Hari",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.704947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-kura-kura.md",
+      "title": "Misteri Lemari Besi dan Kura-Kura yang Luar Biasa Aneh",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.704947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman, Lemari Besi, dan Konferensi Anti-Gravitasi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.705886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-lagu-pengantar-tidur.md",
+      "title": "Operasi Lullaby: Misteri di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.705886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lampu-hemat-energi.md",
+      "title": "Operasi Rahasia di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.705886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lapangan-kosong.md",
+      "title": "Misteri Lemari Besi di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.707492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lauk-pauk.md",
+      "title": "Strategi Revolusioner dalam Dunia Lemari Besi dan Lauk Pauk",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.707492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-laut-dalam.md",
+      "title": "Misteri Lemari Besi di Palung Terlupakan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.708425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-lelucon.md",
+      "title": "Lemari Besi yang Mengubah Dunia Stand-up",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.708425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-libur-panjang.md",
+      "title": "Lemari Besi Terakhir di Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.709427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lorong-bawah-tanah.md",
+      "title": "Lemari Besi Rahasia dan Kekacauan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.709427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lukisan-abstrak.md",
+      "title": "Misteri Lemari Besi dan Lukisan yang Tak Dimengerti",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.710178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lukisan-gua.md",
+      "title": "Misteri Lemari Besi dan Warisan Prasejarah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.710178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-lumba-lumba.md",
+      "title": "Operasi Lumba-Lumba dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.710178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-lupa.md",
+      "title": "Misteri Lemari Besi dan Ingatan yang Tercecer",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.711331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-makan.md",
+      "title": "Kejadian Aneh di Restoran Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.711331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-makanan-fermentasi.md",
+      "title": "Strategi Menyelamatkan Dunia dengan Lemari Besi dan Makanan Fermentasi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.712543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-mandi.md",
+      "title": "Operasi Rahasia Lemari Besi dan Keajaiban Sabun Lavender",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.712957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-manusia-masa-depan.md",
+      "title": "Rapat Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.713447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-manusia-purba.md",
+      "title": "Lemari Besi Yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.713447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-marketing.md",
+      "title": "Perjuangan Seorang Marketer Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.714386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-martabak.md",
+      "title": "Lemari Besi Misterius dan Martabak yang Mengubah Takdir",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.714386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mata-uang-kuno.md",
+      "title": "Misteri Lemari Besi dan Koin yang Tidak Mau Dikembalikan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.715287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-matahari-terbenam.md",
+      "title": "Misteri Lemari Besi dan Klub Pengagum Matahari Terbenam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.715287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-matahari-terbit.md",
+      "title": "Lemari Besi di Tengah Ladang Padi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.715287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-matematika.md",
+      "title": "Misteri Lemari Besi yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.716546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-memasak.md",
+      "title": "Resep Rahasia di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.716546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-membaca-terbalik.md",
+      "title": "Rahasia Lemari Besi Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.717773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-membaca.md",
+      "title": "Misteri Lemari Besi dan Hobi Membaca",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.717773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mengantuk.md",
+      "title": "Rahasia di Balik Kantor Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.718821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mengetik.md",
+      "title": "Lemari Besi yang Menyimpan Rahasia Pengetikan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.718821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-menguap-ngantuk.md",
+      "title": "Lemari Besi dan Pekerja Kantor yang Amnesia Ngantuk",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.720181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mental-baja.md",
+      "title": "Lemari Besi dan Tuan dengan Mental Baja",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.720181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-mikroskop.md",
+      "title": "Misteri Lemari Besi yang Tak Tertembus dan Mikroskop yang Terlalu Tajam",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.721182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-mimpi-buruk.md",
+      "title": "Misteri Lemari Besi dan Klub Tidur Malam Selasa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.721182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mimpi.md",
+      "title": "Rahasia Terhebat dalam Lemari Besi Kantor Kecil",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.721182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-miniatur-hewan-plastik.md",
+      "title": "Misteri Lemari Besi dan Koleksi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.722547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-minuman-non-alkohol.md",
+      "title": "Rahasia Koktail Tanpa Alkohol di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.722547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-minuman-soda.md",
+      "title": "Misteri Soda dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.722547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-minyak-angin.md",
+      "title": "Misteri Lemari Besi dan Aroma Penyembuh",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.723870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-monitor-CRT-hitam-putih.md",
+      "title": "Lemari Besi dan Monitor CRT Hitam Putih dalam Misi Tanpa Logika yang Sempurna",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.724374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-msg-monosodium-glutamat.md",
+      "title": "Konspirasi MSG dan Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.724886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-mumi-mesir.md",
+      "title": "Konspirasi Peninggalan Firaun yang Tidak Mau Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.724886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-musik-instrumental.md",
+      "title": "Orkestra di Depan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.724886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-musim-gugur.md",
+      "title": "Misteri Daun Gugur dan Lemari Besi yang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.726297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-nada-musik.md",
+      "title": "Konser Simfoni di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.726297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-nafsu-makan.md",
+      "title": "Rahasia Diet Ketat di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.726297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-nasi.md",
+      "title": "Misteri Nasi yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.727693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-naskah-kuno.md",
+      "title": "Misteri Lemari Besi dan Naskah yang Tak Terbaca",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.727693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-nelayan.md",
+      "title": "Misteri Lemari Besi di Tengah Danau",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.727693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-nostalgia.md",
+      "title": "Misteri Lemari Besi dan Aroma Nostalgia yang Menjebak",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.728950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-novel-klasik.md",
+      "title": "Misteri di Balik Lemari Besi dan Novel Klasik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.729442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-obat-batuk-sirup.md",
+      "title": "Lemari Besi dan Sirup Batuk: Misteri yang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.729925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-obat-nyamuk.md",
+      "title": "Misteri Lemari Besi dan Obat Nyamuk yang Menggugah Pikiran",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.729925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-olahraga-tinju.md",
+      "title": "Petinju, Lemari Besi, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.730926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-otak-yang-cerdas.md",
+      "title": "Misteri Besar di Balik Lemari Besi Sangat Cerdas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.730926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kuda Laut dan Lemari Besi di Balapan Terakbar",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.730926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-papan-reklame.md",
+      "title": "Konspirasi di Balik Lemari Besi dan Papan Reklame",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.732262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-paracetamol.md",
+      "title": "Misteri Lemari Besi dan Paracetamol yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.732262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pasar-tradisional.md",
+      "title": "Misteri Lemari Besi di Tengah Pasar Sayur",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.732262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pedang-plastik.md",
+      "title": "Konspirasi Lemari Besi dan Keajaiban Pedang Plastik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.733549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pejalan-kaki.md",
+      "title": "Misteri Lemari Besi yang Tumbuh di Trotoar",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.733549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore di Depan Bank Tua",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.734481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pembaca-berita.md",
+      "title": "Kejadian di Studio Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.734959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-penemuan-bersejarah.md",
+      "title": "Misteri Lemari Besi dan Gulungan Resep Pizza Abadi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.734959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pengetahuan-trivia.md",
+      "title": "Misteri Lemari Besi di Perpustakaan Trivia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.735961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-penggemukan-ternak.md",
+      "title": "Peternakan Lemari Besi: Revolusi Agraria yang Tak Direncanakan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.735961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-penghuni-apartemen.md",
+      "title": "Misteri Lemari Besi di Apartemen 7B",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.737145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-penghuni-gua.md",
+      "title": "Misteri Gua dan Keamanan Tingkat Tinggi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.737589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-penjual-kaki-lima.md",
+      "title": "Misteri Lemari Besi dan Sate Tahu Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.737589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-penyakit-karangan.md",
+      "title": "Sandi Rahasia dan Sindrom Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.738550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-penyu.md",
+      "title": "Operasi Rahasia Penyu dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.738550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perang-makanan.md",
+      "title": "Lemari Besi dan Perang Makanan Terbesar di Kantin Kota Kadipuro",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.739552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Lemari Besi Rahasia Klub Poker",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.739901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-perbaikan-jalan.md",
+      "title": "Konspirasi Aspal dan Lemari Besi Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.739901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perbaikan-rumah.md",
+      "title": "Renovasi Lemari Besi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.740902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Lemari Besi dan Jalan yang Tak Pernah Pulang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.740902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perikanan.md",
+      "title": "Misteri Ikan dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.740902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perisa-makanan-buatan.md",
+      "title": "Rahasia di Dalam Lemari Besi Rasa Ayam Panggang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.742242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-perjalaman-antariksa.md",
+      "title": "Kunci Lemari Besi yang Mengorbit Jupiter",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.742242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Brankas yang Salah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.742242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perjalanan-laut.md",
+      "title": "Misteri Lemari Besi di Kapal Pesiar Ikan Sarden",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.743532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-perjalanan-udara.md",
+      "title": "Lemari Besi Misterius di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.744025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-permainan-kartu.md",
+      "title": "Misteri Lemari Besi dan Jokers yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.744025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-permainan-sulap.md",
+      "title": "Trik Sulap yang Terjebak di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.744989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-permainan-ular-tangga.md",
+      "title": "Lemari Besi dan Ular Tangga di Balai Lelang Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.744989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-permen-coklat.md",
+      "title": "Operasi Cokelat yang Hampir Sukses",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.744989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-permen-rasa-baru.md",
+      "title": "Rahasia Lemari Besi dan Permen Rasa Es Krim Sarden",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.746245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-persaingan-antar-kementrian.md",
+      "title": "Lemari Besi Rahasia dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.746948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-persilangan-hewan-antar-spesies.md",
+      "title": "Keamanan Lemari Besi dan Misteri Genetik Kambing-Bebek",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.747451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia di Balik Lemari Besi Tropikal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.747451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pesawat-antik.md",
+      "title": "Misteri Besar Lemari Besi dan Pesawat Antik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.747451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pesta-tidak-jelas.md",
+      "title": "Lemari Besi dan Rahasia Pesta yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.749128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-peta-dunia.md",
+      "title": "Peta Dunia dalam Lemari Besi yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.749128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-petir-menyambar.md",
+      "title": "Petir yang Menyambar dan Lemari Besi Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.749128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-piano.md",
+      "title": "Konser Lemari Besi: Misteri yang Berirama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.750248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pikiran.md",
+      "title": "Lemari Besi yang Mengerti Privasi Pikiran",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.750248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Lemari Besi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.751534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-piring-terbang.md",
+      "title": "Operasi Piring Terbang dan Lemari Besi yang Hampir Sukses",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.751534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pisau.md",
+      "title": "Perampokan Lemari Besi yang Penuh Drama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.751534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pistol-air.md",
+      "title": "Operasi Lemari Besi Berwawasan Basah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.752997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pizza.md",
+      "title": "Konspirasi Pizza di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.752997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-plester-luka.md",
+      "title": "Misteri Lemari Besi dan Plester Luka yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.752997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pohon-tertinggi.md",
+      "title": "Persekongkolan Lemari Besi dan Pohon Kayu Raksasa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.754404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-politik-nasional.md",
+      "title": "Strategi Lemari Besi untuk Menyelamatkan Demokrasi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.754404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-pomade.md",
+      "title": "Rahasia Pomade yang Terkunci di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.754404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-poster-pengumuman.md",
+      "title": "Misteri Lemari Besi dan Poster Pengumuman yang Terpasang Miring",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.755823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-printer-makanan-3D.md",
+      "title": "Petualangan Pencuri dan Spaghetti yang Terkunci",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.755823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-procrastination.md",
+      "title": "Misteri Lemari Besi dan Filosofi Menunda",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.755823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-protein-shake.md",
+      "title": "Lemari Besi dan Protein Shake yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.757236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-pupuk-kandang.md",
+      "title": "Misteri Besar Pupuk Kandang di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.757236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-putri-duyung.md",
+      "title": "Misteri Putri Duyung dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.757236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-rakit.md",
+      "title": "Rakit Misterius dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.758696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Lemari Besi di Persimpangan Jalan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.758696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rambut-palsu.md",
+      "title": "Operasi Rambut Palsu di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.759701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ramuan-minuman.md",
+      "title": "Lemari Besi Berisi Rahasia Koktail Terlarang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.759701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-ransum-makanan.md",
+      "title": "Misteri Lemari Besi dan Ransum Makanan yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.760720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-rasa-malas.md",
+      "title": "Strategi Anti-Malas Nasional dan Lemari Besi Luar Biasa",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.760720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rasa-penasaran.md",
+      "title": "Misteri Lemari Besi yang Selalu Berisi Sesuatu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.761844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-rasi-bintang.md",
+      "title": "Rasi Bintang dan Lemari Besi yang Memberontak Secara Logis",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.761844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-rawa-yang-seram.md",
+      "title": "Misteri Lemari Besi di Rawa Seram",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.761844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rejeki-nomplok.md",
+      "title": "Misteri Lemari Besi dan Rejeki Nomplok yang Menumpuk di Ruang Tamu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.763180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-reklamasi-pantai.md",
+      "title": "Operasi Lemari Besi di Tengah Reklamasi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.763180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rempah-rempah.md",
+      "title": "Misteri Lemari Besi dan Mafia Jinten",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.763180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-rental-kendaraan-aneh.md",
+      "title": "Kejahatan Sempurna dan Mobil Rental dengan Kolam Renang di Atap",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.764537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Lemari Besi Bank Nasional",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.764537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-restoran.md",
+      "title": "Lemari Besi dan Masakan Rahasia di Restoran Tertutup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.765626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-ribuan-akun-gmail.md",
+      "title": "Operasi Lemari Besi dan Misteri Ribuan Gmail",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.765626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-robot.md",
+      "title": "Operasi Lemari Besi 9.000",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.766560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rumah-kosong.md",
+      "title": "Misteri Lemari Besi yang Tidak Pernah Mau Pergi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.766560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-rusa.md",
+      "title": "Misteri Rusa yang Menabung di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.767563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sambal-pedas.md",
+      "title": "Sambal Pedas dan Lemari Besi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.767563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kejadian Konyol di Akademi Ninja dan Lemari Besi Legendaris",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.768563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan yang Membuka Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.768563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-science-fiction.md",
+      "title": "Misteri Protokol Emas dan Lemari Besi Anti-Waktu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.769811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sejarah.md",
+      "title": "Misteri Lemari Besi dan Simposium Sejarah Abad Gelap",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.770312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Lemari Besi yang Terlalu Aman",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.770312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-selfie.md",
+      "title": "Operasi Selfie dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.771314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-semak-belukar.md",
+      "title": "Konspirasi Semak dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.771882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-semboyan-perusahaan.md",
+      "title": "Lemari Besi dan Filosofi Hidup yang Dikunci Rapat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.771882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-senapan-mainan.md",
+      "title": "Operasi Rahasia Lemari Besi dan Senapan Mainan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.772884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-seniman-jalanan.md",
+      "title": "Drama Lemari Besi dan Lukisan Asap",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.772884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Misteri Lemari Besi yang Terlalu Sempit",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.774329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sepatu-roda.md",
+      "title": "Operasi Sepatu Roda dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.774821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Lemari Besi yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.774821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-serangan-hama.md",
+      "title": "Operasi Lemari Besi dan Invasi Tikus Berotak Cerdas",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.775823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-serangga.md",
+      "title": "Operasi Rahasia: Serangga dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.776175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-siaran-radio.md",
+      "title": "Lemari Besi yang Mengudara",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.776175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sinar-laser.md",
+      "title": "Operasi Lemari Besi dan Laser yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.777177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-singkongubi.md",
+      "title": "Misi Rahasia di Balik Lemari Besi dan Ubi Cilembu",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.777177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sinyal-asap.md",
+      "title": "Operasi Asap dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.777177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sirkus.md",
+      "title": "Misteri Lemari Besi dan Badut yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.778551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sistem-operasi-DOS.md",
+      "title": "Lemari Besi 16-Bit dan Misteri Sistem Operasi DOS",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.778551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sketsa-wajah.md",
+      "title": "Misteri Lemari Besi dan Sketsa Wajah yang Terlalu Akurat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.778551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-skripsi-mahasiswa.md",
+      "title": "Konspirasi Lemari Besi dan Skripsi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.779937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-soto-jenis-baru.md",
+      "title": "Misteri Soto Tersembunyi dan Rahasia Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.779937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sound-effects.md",
+      "title": "Rahasia Besar di Balik Pintu Besi yang Berdentum",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.780937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Lemari Besi Tertutup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.781384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Lemari Besi dan Kecerdasan Kolektif Anak-Anak SD",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.781384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Hewan di Ruang Aman Bank",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.782387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-suara-bising.md",
+      "title": "Operasi Lemari Besi yang Tidak Terkendali",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.782387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-suara-jangkrik.md",
+      "title": "Lemari Besi dan Orkestra Jangkrik di Malam yang Sunyi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.782387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-sumber-energi.md",
+      "title": "Konspirasi Lemari Besi di Tengah Ladang Angin",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.783825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sumpit.md",
+      "title": "Strategi Memanfaatkan Lemari Besi dan Sumpit",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.783825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sungai.md",
+      "title": "Misteri Lemari Besi yang Tiba-tiba Menikahi Sungai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.783825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-sunyi-senyap.md",
+      "title": "Keheningan di Balik Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.785135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-supermarket.md",
+      "title": "Misteri Diskon di Lorong 7",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.785135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-supernova-bintang.md",
+      "title": "Lemari Besi dan Supernova yang Hampir Menghancurkan Perusahaan Asuransi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.786078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-surat-dalam-botol.md",
+      "title": "Misteri Lemari Besi dan Botol di Tepi Pantai",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.786827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-surplus-panen.md",
+      "title": "Misteri Surplus Panen dan Lemari Besi Desa Gempal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.786827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-suvenir-wisata.md",
+      "title": "Misteri Lemari Besi dan Suvenir Kaktus Plastik",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.786827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.788257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Lemari Besi yang Dikunci Ganda",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.788257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tanaman-karnivora.md",
+      "title": "Kebun yang Dijaga oleh Keamanan Tingkat Tinggi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.789356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tanaman-langka.md",
+      "title": "Misteri Lemari Besi dan Pohon Bonsai yang Mengguncang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.789356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rahasia di Balik Lemari Besi dan Tomat Super yang Menggemparkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.790294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tanda-baca-tambahan.md",
+      "title": "Misteri Komedi di Balik Lemari Besi Tanda Baca",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.790294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tanda-tangan.md",
+      "title": "Lemari Besi yang Menyimpan Tanda Tangan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.791228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tarian-hujan.md",
+      "title": "Lemari Besi dan Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.791228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tas-belanja.md",
+      "title": "Operasi Tas Belanja dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.791228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tata-bahasa.md",
+      "title": "Lembaga Kebahasaan dan Lemari Besi yang Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.792260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-teka-teki.md",
+      "title": "Misteri Lemari Besi dan Teka-Teki Dua Puluh Ribu Botol Saus",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.792260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-telegram.md",
+      "title": "Misteri Lemari Besi dan Telegram yang Membingungkan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.793503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-telepati.md",
+      "title": "Lemari Besi di Kepala Anda",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.793503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-telur-mata-sapi.md",
+      "title": "Kode Rahasia Telur Mata Sapi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.794505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tenaga-nuklir.md",
+      "title": "Keajaiban Nuklir di Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.794505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-teropong.md",
+      "title": "Lemari Besi yang Terlalu Jujur dengan Teropong yang Tak Mau Mengalah",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.795523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tersandung.md",
+      "title": "Misteri Lemari Besi dan Sepatu Sialan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.795523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tidur.md",
+      "title": "Lemari Besi yang Menghitung Domba",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.796588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-toko-buku-loak.md",
+      "title": "Misteri Lemari Besi di Toko Buku Loak",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.796588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tokoh-figuran.md",
+      "title": "Sandi Rahasia di dalam Lemari Besi yang Tidak Perlu Dibuka",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.796588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Lemari Besi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.797871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-traktiran.md",
+      "title": "Lemari Besi, Traktiran, dan Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.797871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-traktor.md",
+      "title": "Operasi Lemari Besi di Ladang Kentang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.798873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-trenggiling.md",
+      "title": "Konspirasi Trenggiling dan Lemari Besi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.799516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-tulisan-sandi.md",
+      "title": "Misteri Lemari Besi dan Sandi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.799516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-turis-dari-planet-lain.md",
+      "title": "Turis Antargalaksi dan Lemari Besi yang Tersangkut Pajak Bumi",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.800592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-udara-pegunungan.md",
+      "title": "Misteri Lemari Besi di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.800975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-ukiran-tangan.md",
+      "title": "Misteri Lemari Besi dan Ukiran Tangan yang Terlalu Eksklusif",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.800975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-vampir.md",
+      "title": "Lemari Besi dan Masalah Keamanan Seorang Vampir",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.801977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-vitamin-C.md",
+      "title": "Lemari Besi, Vitamin C, dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.802347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-waktu.md",
+      "title": "Lemari Besi dan Teori Waktu yang Tersesat",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.802347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-warung-pojok.md",
+      "title": "Misteri Lemari Besi di Warung Pojok",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.803349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Lemari Besi dan Dilema Malam Purnama",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.803349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-wisata-alam.md",
+      "title": "Misteri Terkunci di Tengah Hutan",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.803349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-wisata-kota.md",
+      "title": "Wisata Kota Termewah dan Lemari Besi Misterius",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.804745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemari-besi-zebra.md",
+      "title": "Zebra dan Misteri Lemari Besi di Tengah Ladang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.805205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lemari-besi-zombie.md",
+      "title": "Lemari Besi, Zombie, dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Lemari Besi/lemari-besi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.805205+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1782,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1782,
+  "lastUpdated": "2025-05-09T03:22:30.077163+00:00"
+}

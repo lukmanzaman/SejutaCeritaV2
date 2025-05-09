@@ -1,0 +1,3512 @@
+{
+  "name": "Serangan Hama",
+  "path": "chatgpt/benda/Serangan Hama",
+  "files": [
+    {
+      "name": "serangan-hama-Ayam.md",
+      "title": "Ayam-Ayam yang Membenci Serangga dan Revolusi Kebun Tropikal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.606344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Balon-Udara.md",
+      "title": "Operasi Balon Udara Melawan Serangan Belalang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.607789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Ban-Bekas.md",
+      "title": "Invasi Hama dan Revolusi Ban Bekas di Kota Terlupakan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.608865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Bantal-Guling.md",
+      "title": "Operasi Bantal Guling dan Serangan Hama Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.608865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Batu-Bata.md",
+      "title": "Serangan Hama dan Batu Bata yang Mengubah Desa Menjadi Kacau Balau",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.610008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Bawang-Putih.md",
+      "title": "Serangan Hama dan Misteri Bawang Putih yang Hilang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.610008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Bebek.md",
+      "title": "Invasi Misterius Bebek dan Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.610899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Beras.md",
+      "title": "Ketika Hama Menyerang dan Beras Mempertahankan Diri",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.610899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Botol-Kaca.md",
+      "title": "Invasi Lalat dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.611817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Buku-Catatan.md",
+      "title": "Buku Catatan dan Misteri Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.611817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Bunga-Mawar.md",
+      "title": "Mawar, Hama, dan Pria yang Sangat Menyukai Kalender",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.612748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Cendol.md",
+      "title": "Perang Cendol dan Kecoak Berbulu di Kampung Warna-warni",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.612748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Cermin.md",
+      "title": "Refleksi yang Ditinggalkan oleh Kecoak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.612748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Cokelat-Batangan.md",
+      "title": "Invasi Tikus dan Konspirasi Cokelat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.613800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Daftar-belanja.md",
+      "title": "Invasi Tawon dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.613800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Dasi-Kupu-kupu.md",
+      "title": "Persekutuan Rahasia di Balik Serangan Ngengat dan Industri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.615019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Donat.md",
+      "title": "Invasi Semut Gula dan Donat Penyelamat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.615556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Drama-Radio.md",
+      "title": "Kumbang, Mikrofon, dan Kekacauan Siaran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.615556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Ember-air.md",
+      "title": "Hari Ember dan Perang Melawan Kecoak Superorganisasi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.616461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Gamelan.md",
+      "title": "Laron dan Orkestra Gamelan yang Membingungkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.616461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Gelas.md",
+      "title": "Invasi Kecoak dan Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.617373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Gudang.md",
+      "title": "Gudang, Hama, dan Revolusi Kacang Polong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.617922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Halaman-rumah.md",
+      "title": "Misteri Serangan Hama di Halaman Pak Guntur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.617922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Ikan-tuna.md",
+      "title": "Badai Hama Dan Konspirasi Ikan Tuna",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.619022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Jalan-Setapak.md",
+      "title": "Misteri Besar di Jalan Setapak Berliku",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.619022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Jam-Dinding.md",
+      "title": "Operasi Jam Dinding dan Invasi Kecoak Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.619022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Jendela.md",
+      "title": "Jendela, Kecoak, dan Konferensi Darurat di Ruang Tamu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.620609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Jeruk.md",
+      "title": "Jeruk, Hama, dan Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.621160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kacang.md",
+      "title": "Invasi Kacang yang Mencurigakan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.621716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Kalkulator.md",
+      "title": "Penyerbuan Rayap dan Asal-usul Kalkulator Paling Ajaib di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.622250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kambing.md",
+      "title": "Serangan Lalat dan Kambing dengan Ego Tinggi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.622250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kasur.md",
+      "title": "Perang Epik di Antara Pegas dan Gigitan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.622250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kebun-binatang.md",
+      "title": "Kekacauan di Kebun Binatang Tropikal: Ketika Semut Bertingkah Seperti CEO",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.623720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Keju.md",
+      "title": "Skandal Keju dan Hama yang Mengguncang Desa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.624761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Kendi-Tanah-Liat.md",
+      "title": "Perang Tikus dan Seni Kendi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.624761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Invasi Belalang Malam",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.625625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kerajinan-tangan.md",
+      "title": "Sekoci Kacau dalam Festival Kerajinan Tangan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.626179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Keranjang.md",
+      "title": "Hama Misterius dan Keranjang Serba Salah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.626179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kereta-Api.md",
+      "title": "Kereta Api dan Koloni Tikus yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.627056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Kertas.md",
+      "title": "Invasi Rayap dan Misteri Kertas yang Hilang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.627557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kipas-Angin.md",
+      "title": "Hama, Kipas Angin, dan Kebijakan Lokal yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.627557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Kopi-Bubuk.md",
+      "title": "Serangan Hama Kopi dan Rahasia Bubuk Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.627557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Korek-Api.md",
+      "title": "Korek Api dan Invasi Semut: Strategi Terburuk Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.628765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kue-lebaran.md",
+      "title": "Kue Nastar dan Invasi Laron: Sebuah Drama Lebaran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.629536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Kehebohan Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.630023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Lampu-Minyak.md",
+      "title": "Peristiwa Aneh di Desa Minyak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.630518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Lem-Uhu.md",
+      "title": "Invasi Kecoa dan Lem Ajaib Paripurna",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.631012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Lilin.md",
+      "title": "Lilin Anti-Hama dan Konspirasi Kegelapan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.631667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Lonceng.md",
+      "title": "Lonceng yang Berbunyi Setiap Kali Serangga Keluar dari Lubang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.631667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Madu-Murni.md",
+      "title": "Propolis Perangkap dan Koloni Kacau",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.631667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Mainan-Anak-anak.md",
+      "title": "Invasi Tikus dan Konspirasi Pasar Mainan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.633094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Mangga.md",
+      "title": "Operasi Mangga Melawan Invasi Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.633601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Meja.md",
+      "title": "Operasi Penyelamatan Meja dari Invasi Kecoak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.634141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Menu-sarapan.md",
+      "title": "Omelet, Kecoak, dan Konspirasi Dapur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.634141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Mie-Instan.md",
+      "title": "Serangan Semut dan Krisis Mie Instan di Warung Pak Tohir",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.635078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Nanas-Kaleng.md",
+      "title": "Invasi Lalat Buah dan Konspirasi Nanas Kaleng",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.635078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Nyamuk.md",
+      "title": "Operasi Nyamuk Nasional",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.636081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Obeng.md",
+      "title": "Ketika Hama dan Obeng Menjadi Pusat Krisis Kota",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.636081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Oreo.md",
+      "title": "Koloni Semut dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.636081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Pakan-Ternak.md",
+      "title": "Serangan Tikus dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.637560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Paku.md",
+      "title": "Perang Gigitan dan Karat di Toko Perangkat Keras",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.637560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Panci.md",
+      "title": "Hama, Panci, dan Kebijakan Lokal yang Kacau",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.638561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Patung.md",
+      "title": "Kepanikan Seputar Patung dan Invasi Serangga dengan Sandal Plastik yang Terlalu Tertib",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.638561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Pelelangan.md",
+      "title": "Lelang Tikus dan Keajaiban Kecoak yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.638561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Permen-Karet.md",
+      "title": "Invasi Tikus Madu dan Permen Karet Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.641149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Piring.md",
+      "title": "Invasi Kecoak dan Revolusi Piring Keramik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.642187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Pisang.md",
+      "title": "Misi Pisang Anti-Hama dan Kebun yang Menolak Menyerah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.642187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Pohon-kelapa.md",
+      "title": "Serangan Hama Besar-besaran dan Pohon Kelapa yang (Hampir) Tidak Berdosa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.643356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Roti-Bakar.md",
+      "title": "Invasi Kecoak dan Konspirasi Roti Bakar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.644056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Roti-Tawar.md",
+      "title": "Roti Tawar di Balik Kekacauan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.644594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Sabun.md",
+      "title": "Sabun, Serangan Hama, dan Ibu-Ibu Reformis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.645152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Sandal-Jepit.md",
+      "title": "Invasi Hama dan Sandal Jepit Penyelamat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.645152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sapi.md",
+      "title": "Invasi Serangga dan Sapi yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.646191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Sapu-Lidi.md",
+      "title": "Operasi Penyapu Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.647106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Selai-Kacang.md",
+      "title": "Operasi Selai Kacang dan Invasi Semut Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.647106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Selang-Air.md",
+      "title": "Strategi Brilian dan Selang Air",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.648127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Semangka.md",
+      "title": "Perang Semangka di Kebun Seribu Gigitan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.648661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sendok-garpu.md",
+      "title": "Kerajaan Rahasia Sendok Garpu dan Invasi Kecoa Berencana",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.649154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Sepatu.md",
+      "title": "Ketika Sepatu Menjadi Senjata Rahasia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.649154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Setrika.md",
+      "title": "Invasi Semut dan Setrika yang Membingungkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.650156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sikat-Gigi.md",
+      "title": "Invasi Kecoa dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.650156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sisir.md",
+      "title": "Perang Sisir di Tengah Invasi Kutu Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.651235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Sofa.md",
+      "title": "Sofa Penghancur dan Invasi Serangga Berencana",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.651235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sosis.md",
+      "title": "Serangan Hama dan Misteri Sosis yang Menggoyahkan Akal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.652152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Sprei.md",
+      "title": "Kepanikan Sprei dan Invasi Kutu Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.652683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Susu-Kaleng.md",
+      "title": "Strategi Bertahan Hidup di Tengah Invasi Tikus dan Misteri Susu Kaleng",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.653308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Tanaman-hias.md",
+      "title": "Perang Epik di Balkon Apartemen",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.654010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Tas-Sekolah.md",
+      "title": "Invasi Serangga dan Tas Sekolah Paling Buruk di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.654010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Teh-Hijau.md",
+      "title": "Hama-Hama yang Bergabung Menjadi Pecinta Teh Hijau",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.654010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Telur-Asin.md",
+      "title": "Telur Asin dan Invasi Koloni Kecoa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.655746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Konspirasi Hama Nasional",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.656271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Terompet.md",
+      "title": "Terompet Kiai Tamborin dan Hama Misterius Desa Kalinting",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.656820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Topi-Jerami.md",
+      "title": "Topi Jerami dan Invasi Kumbang Resor Tropis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.657664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Uang-receh.md",
+      "title": "Invasi Tikus Koin dan Konspirasi Toko Kelontong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.658269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Udang-Goreng.md",
+      "title": "Serangan Hama di Restoran Udang Goreng",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.658269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-Wortel.md",
+      "title": "Invasi Tikus dan Misteri Wortel Hilang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.659260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-Yoghurt.md",
+      "title": "Invasi Lalat Buah dan Konspirasi Yoghurt",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.659260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-action-figure.md",
+      "title": "Invasi Semut dan Pahlawan Plastik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.659260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-akrobat.md",
+      "title": "Sirkus Terbangun Karena Seekor Kecoak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.660619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-akuarium.md",
+      "title": "Invasi Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.660619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-album-foto.md",
+      "title": "Album Foto dan Invasi Hama yang Terlalu Tertata",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.661573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-alien-miskroskopis.md",
+      "title": "Bencana Hama dan Alien Mikroskopis yang Tak Terlupakan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.662137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-alternatif-dari-internet.md",
+      "title": "Invasi Nyamuk Wi-Fi dan Inovasi Desa Tanpa Internet",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.662137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-alun-alun.md",
+      "title": "Fenomena Kecoak di Tengah Festival Patung Es",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.663087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-alur-cerita.md",
+      "title": "Perang Kecoak dan Strategi Catur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.663087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-anggota-DPR.md",
+      "title": "Pengusir Tikus dan Sidang Terpenting Abad Ini",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.663087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-angin-ribut.md",
+      "title": "Badai dan Kerumunan Belalang yang Hobi Mengganggu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.664636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-angin.md",
+      "title": "Angin dan Hama yang Membawa Pening",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.665194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-anjing-laut.md",
+      "title": "Hama Misterius dan Anjing Laut Pasifis di Kota Nelayan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.665194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-arsip-digital.md",
+      "title": "Invasi Tikus Digital di Arsip Nasional",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.666103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-arsip-rahasia.md",
+      "title": "Dusta Kecoak dan Arsip yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.666660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-asam-cuka.md",
+      "title": "Pertempuran Epik di Gudang Dapur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.667207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Gigitan Hama yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.667207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-audisi-superhero.md",
+      "title": "Superhero dan Hama yang Berbakat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.667207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-awan-mendung.md",
+      "title": "Invasi Tikus dan Misteri Awan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.668300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ayam-goreng.md",
+      "title": "Ayam Goreng, Hama, dan Teori Konspirasi Kipas Angin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.668300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-badai-salju.md",
+      "title": "Ketika Kumbang Kentang Menyerbu Kota Salju",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.669627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bajak-laut.md",
+      "title": "Bajak Laut, Hama, dan Peternak yang Putus Asa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.669627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-baju-baru.md",
+      "title": "Hama, Baju Baru, dan Kebingungan yang Mendidih",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.669627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-baju-bekas.md",
+      "title": "Perang Bisu di Toko Barang Bekas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.670960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-baju-hazmat.md",
+      "title": "Bencana Kumbang Super dan Baju Hazmat yang Licin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.671481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bakso.md",
+      "title": "Bakso dan Invasi Serangga yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.672032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-balsem-gosok.md",
+      "title": "Balsem Gosok vs Invasi Tikus Super Cerdas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.672032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-banjir.md",
+      "title": "Kekacauan di Desa Nambak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.672032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Invasi Kecoak dan Keajaiban Penjualan Online",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.673425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-barang-retro.md",
+      "title": "Perang Tikus dan Mesin Ketik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.673425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-barang-teraneh-yang-dijual-online.md",
+      "title": "Invasi Semut dan Bisnis Paling Aneh di Dunia Maya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.674485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bayangan.md",
+      "title": "Misteri Serangan Hama dan Bayangan yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.674978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bedak-talkum.md",
+      "title": "Operasi Talkum: Perang Melawan Koloni Kecoak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.675473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bekal-makanan.md",
+      "title": "Serangan Semut Filosofis dan Sandwich Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.676070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bekal-piknik.md",
+      "title": "Piknik yang Hampir Memicu Perang Dunia Serangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.676559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-belalang.md",
+      "title": "Belalang-Belalang Dan Konspirasi Perusahaan Pestisida",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.676559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-belanja-bulanan.md",
+      "title": "Ketika Hama dan Diskon Berkolaborasi Melawan Kemanusiaan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.677501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-benda-luar-angkasa-supermassive.md",
+      "title": "Hama Kecil dan Kiamat Besar di Langit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.677501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-berenang.md",
+      "title": "Kolam Renang dan Kudeta Kumbang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.678590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-berita-dunia.md",
+      "title": "Invasi Serangga dan Konferensi Pers yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.678590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-berjalan-mundur.md",
+      "title": "Invasi Semut dan Orang-Orang yang Berjalan Mundur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.679564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-berkedip.md",
+      "title": "Invasi Kecoa Berkedip di Kantor Pelayanan Pajak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.680066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-berkemah.md",
+      "title": "Kemah Damai Kacau oleh Pasukan Semut",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.680568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-berkeringat.md",
+      "title": "Kompetisi Berkeringat Nasional dan Invasi Semut Tergila",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.681115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-berlari.md",
+      "title": "Lari untuk Hidup, Tapi Bukan dari Zombi Melainkan dari Kumpulan Semut Sangat Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.681115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bernyanyi.md",
+      "title": "Opera Tikus di Tengah Lumbung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.681115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bersih-bersih-mingguan.md",
+      "title": "Strategi Terbaik Menghadapi Invasi Kecoak di Tengah Jadwal Bersih-Bersih",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.682594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bersin.md",
+      "title": "Kekacauan di Balik Kebun Kubis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.683237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-beruang.md",
+      "title": "Invasi Hama dan Asosiasi Beruang yang Tidak Disangka",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.683826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bicara-cepat.md",
+      "title": "Perang Koloni Rayap di Balik Konferensi Besar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.683826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bintang-jatuh.md",
+      "title": "Invasi Kecoak dan Misteri Batu Langit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.684761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bintang-laut.md",
+      "title": "Invasi Bintang Laut di Desa Cangkang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.684761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-biografi.md",
+      "title": "Biografi Seorang Penulis yang Dikalahkan Oleh Laron",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.684761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bioluminescence.md",
+      "title": "Lampu Malam di Kota Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.686179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-biskuit.md",
+      "title": "Invasi Semut dan Konspirasi Biskuit Lapisan Kedelapan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.686179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bisnis-kripto-abal-abal.md",
+      "title": "Serangan Hama dan Pesantren Kripto Palsu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.687242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bola-plastik.md",
+      "title": "Persekutuan Hama dan Sebuah Invasi Bola Plastik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.687242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-bonus-pembelian.md",
+      "title": "Diskon Tikus dan Bonus Lalat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.688354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-buah-ara.md",
+      "title": "Invasi Hama yang Mengancam Diplomasi Buah Ara",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.688871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-buah-labu.md",
+      "title": "Invasi Tikus dan Konspirasi Labu Raksasa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.689525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-buah-segar.md",
+      "title": "Panik di Kebun Jeruk: Kecerdasan Hama dan Strategi Buah Segar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.690086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-budaya-amerika-americana.md",
+      "title": "Koloni Tikus Patriotik dan Festival Tartan Kentucky",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.690086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-budaya-jepang.md",
+      "title": "Ketika Serangan Hama Membawa Revolusi Sushi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.691245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-budaya-mesir-kuno.md",
+      "title": "Invasi Belalang dan Kutukan Sphinx yang Salah Sasaran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.691245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-budaya-mesopotamia-kuno.md",
+      "title": "Kehebohan Hama Tikus dan Gulungan Tanah Liat di Kota Mesopotamia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.692106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-budaya-viking.md",
+      "title": "Masalah Hama Viking",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.692668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ajaib Membasmi Hama dengan Kebingungan Maksimal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.693245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-bulan-purnama.md",
+      "title": "Malam Purnama dan Invasi Tikus Tegak Berdasi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.694081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-burung-bangau.md",
+      "title": "Bangau Birokrasi dan Hama yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.694081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-burung-merak.md",
+      "title": "Kekacauan di Balik Kebun Raya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.695248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-burung-merpati-pos.md",
+      "title": "Strategi Anti-Hama dan Burung Merpati Pos yang Meletihkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.695248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-burung-pemakan-bangkai.md",
+      "title": "Perang Besar di Lapangan Kentang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.696466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-burung-unta.md",
+      "title": "Perang Tikus dan Burung Unta di Desa Karang Tersembunyi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.697063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-cabai.md",
+      "title": "Cabai, Hama, dan Konspirasi Satu Petak Ladang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.697063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-catatan-kecil.md",
+      "title": "Invasi Semut Super dan Misteri Catatan Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.698560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-cegukan.md",
+      "title": "Perang Tikus dan Konspirasi Cegukan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.699562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Invasi Kecoak di Rohan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.699562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-cerita-pendek.md",
+      "title": "Invasi Semut Revolusioner di Kantor Administrasi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.700662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-cerobong-asap.md",
+      "title": "Misteri Lebah Pembakar dan Komunitas Cerobong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.700662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Serangan Hama Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.701815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-danau.md",
+      "title": "Danau Misterius dan Invasi Nyamuk yang Menolak Kerja Lembur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.702429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-daur-ulang.md",
+      "title": "Operasi Kecoak dan Plastik Bekas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.702429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-desain-font.md",
+      "title": "Serangan Hama dan Rahasia Font Helvetica",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.703334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-desain-logo.md",
+      "title": "Logo Baru dan Invasi Tikus",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.703334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-dinding-tembok.md",
+      "title": "Perang Tikus dan Tembok",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.703334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-donasisumbangan.md",
+      "title": "Sumbangan untuk Kecoak Bersepatu Roda",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.704712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Dilema Semut-semut Revolusioner",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.704712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-drama-berseri.md",
+      "title": "Koloni Belalang dan Serial TV yang Sial",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.705609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-drama-sekolah.md",
+      "title": "Sekolah Terakhir yang Dimakan Jangkrik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.705609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-drum-alat-musik.md",
+      "title": "Konser Hama dan Simfoni Kacau",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.706611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-ekonomi-global.md",
+      "title": "Ketika Belalang Menjadi Penguasa Pasar Saham",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.706611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ensiklopedia.md",
+      "title": "Serangan Hama dan Ensiklopedia yang Membingungkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.707382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-es-krim.md",
+      "title": "Invasi Hama dan Es Krim yang Terlalu Baik untuk Dunia Ini",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.707382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-es-teh.md",
+      "title": "Kecoa, Es Teh, dan Konspirasi Sejuta Serangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.707382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-etalase-toko.md",
+      "title": "Fenomena Belalang dan Manekin yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.708766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-fairytaledongeng.md",
+      "title": "Kerajaan Kacau oleh Invasi Tikus Bersepatu Kaca",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.708766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-fans-club.md",
+      "title": "Klub Penggemar dan Tikus yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.709660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-fenomena-pasang-surut.md",
+      "title": "Misteri Kerang-Kerang Pencari Keadilan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.709660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-film-berbiaya-murah.md",
+      "title": "Hama Besar di Film Kecil",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.710662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-film-kartun.md",
+      "title": "Serangan Lalat dan Balas Dendam Maskot Sereal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.711032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-firaun-mesir.md",
+      "title": "Firaun, Tikus, dan Operasi Rahasia di Piramida",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.711819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-fosil.md",
+      "title": "Fosil Katak dan Invasi Kecoak Raksasa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.711819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-funitur-jenis-baru.md",
+      "title": "Sofa yang Mengundang Semut dan Revolusi Kursi Santai",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.712768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-galaksi-bintang.md",
+      "title": "Ketika Kumbang Menyerang dan Galaksi Tersentak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.714104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-game-komputer.md",
+      "title": "Invasi Tikus Pixel dan Turnamen Strategi Paling Absurd",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.714104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gang-kecil.md",
+      "title": "Strategi Revolusi Anti-Hama di Gang Sempit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.714998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-garam-himalaya.md",
+      "title": "Invasi Tikus Himalaya dan Revolusi Garam Gourmet",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.714998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gas-mulia.md",
+      "title": "Kacau Balau di Ladang Labu: Gas Mulia dan Kecoa yang Membangkang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.714998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gaun-malam.md",
+      "title": "Ketika Hama dan Gaun Malam Bertemu di Gala Amal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.716000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gaya-hidup-alternatif.md",
+      "title": "Koloni Kecoak dan Perang Vegan di Apartemen 3B",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.716000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut yang Membasmi Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.717306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-gedung-bertingkat.md",
+      "title": "Ketika Rayap Menjadi Manajer Proyek",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.717306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-gelembung-sabun.md",
+      "title": "Invasi Kecoak dan Revolusi Gelembung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.717306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-geografi.md",
+      "title": "Koloni Rayap dan Peta Dunia yang Salah Cetak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.718658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gerakan-lambat.md",
+      "title": "Strategi Inovatif Menangani Serangan Hama dengan Gerakan Lambat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.718658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Invasi Pasukan Serangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.719456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-gerimis.md",
+      "title": "Operasi Payung dan Kecoak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.719456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gitar.md",
+      "title": "Konser Gitar dan Revolusi Laron",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.720376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-golf-atau-olahraga-mahal-lain.md",
+      "title": "Ketika Hama Menginvasi Lapangan Golf Elit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.720887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-gosip-selebriti.md",
+      "title": "Skandal Rayap dan Rahasia Selebriti",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.721420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-gunung-berapi.md",
+      "title": "Gunung Berapi yang Tersinggung dan Serangan Belalang Birokratis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.721420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-halilintar.md",
+      "title": "Badai Petir, Hama, dan Pria Bernama Budi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.721420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-halte-bus.md",
+      "title": "Halte Bus dan Serangan Hama yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.722661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-hantu.md",
+      "title": "Hama, Hantu, dan Konspirasi di Balik Lantai Kayu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.723190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-harapan.md",
+      "title": "Kampanye Anti-Kecoa Tersukses di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.723674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-harmonika.md",
+      "title": "Bencana Hama dan Harmonika di Desa Tumpil",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.723674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-harta-karun.md",
+      "title": "Misteri Serangan Tikus dan Harta Karun yang Tersembunyi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.724676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-helm.md",
+      "title": "Helm Helm dan Para Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.725016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-hewan-purba.md",
+      "title": "Invasi Tikus dan Dinosaurus di Toko Kelontong Pak Timo",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.725501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-hujan-es.md",
+      "title": "Hari Dimana Hama dan Es Menjadi Sekutu Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.725501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-hukum-fisika.md",
+      "title": "Inovasi Kecoak dan Hukum Gravitasi yang Ditantang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.725501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-huruf-huruf-baru-di-alfabet.md",
+      "title": "Invasi Lalat Konsonan dan Kekacauan Linguistik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.726854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-hutan-lebat.md",
+      "title": "Serangan Hama dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.726854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-hutan-yang-lebat.md",
+      "title": "Misteri Kacau di Hutan dan Pasukan Kumbang Penasaran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.727855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-ikan-asin.md",
+      "title": "Invasi Rahasia di Balik Aroma Ikan Asin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.728307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-ikan-hias.md",
+      "title": "Kolam Kacau dan Invasi Kutu yang Luar Biasa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.728792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ikan-hiu.md",
+      "title": "Ketika Hama dan Hiu Memutuskan Bersatu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.729275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ikan-mas.md",
+      "title": "Misteri Ikan Mas dan Invasi Belalang Terencana",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.729275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-isi-dompet.md",
+      "title": "Dompet dan Hama yang Mengubah Hidup",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.730175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-isi-kulkas.md",
+      "title": "Revolusi Tikus Dan Kejatuhan Yogurt Vanilla",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.730655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-isyarat-tangan.md",
+      "title": "Strategi Tangan dan Kecoa yang Salah Paham",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.730655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-iuran-warga.md",
+      "title": "Invasi Kecoak dan Dana Solidaritas Warga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.731657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-jalan-buntu.md",
+      "title": "Invasi Tikus Berseni di Kota Tertib",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.731657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-jasa-pencucian.md",
+      "title": "Perang Tikus dan Mesin Cuci Terbesar di Kota Kecil",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.731657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Antara Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.733034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-joged-dangdut.md",
+      "title": "Perang Semut dan Joged Dangdut di Balai Desa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.733034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-junk-food.md",
+      "title": "Invasi Keripik dari Pasar Malam",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.733989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kabut-tebal.md",
+      "title": "Kabut dan Pasukan Nyamuk Pembangkang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.734486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kacamata-baca.md",
+      "title": "Invasi Lalat dan Teori Konspirasi Optik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.734970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kacamata.md",
+      "title": "Invasi Rayap dan Kacamata Canggih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.735450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kaligrafi.md",
+      "title": "Serangan Hama Kaligrafi di Desa Tarikan Pena",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.735450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kamus.md",
+      "title": "Kamus dan Serangan Kecoak Berpola",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.736452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kantin-sekolah.md",
+      "title": "Insiden Kantin dan Koloni Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.736452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kantong-baju.md",
+      "title": "Invasi Epik Serangga dan Misteri Kantong Baju",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.736452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kapal-karam.md",
+      "title": "Kapal Karam dan Kudeta Koloni Kecoak Merah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.737831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kapal-pesiar.md",
+      "title": "Kapten, Tikus, dan Kapal Pesiar yang Hampir Tenggelam Karena Keju",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.738395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kapal-selam.md",
+      "title": "Operasi Rahasia Melawan Serangga Amfibi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.738881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-karakter-NPC.md",
+      "title": "Serangan Rayap dan Revolusi NPC",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.739399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kaset-pita.md",
+      "title": "Serangan Hama dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.739940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-keadaan-distopia.md",
+      "title": "Kota Tikus dan Kecoa: Kisah Distopia yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.740421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-keadaan-utopia.md",
+      "title": "Utopia yang Hancur oleh Jangkrik Cerdas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.740421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kebahagiaan.md",
+      "title": "Serangan Hama dan Kebahagiaan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.741423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak dan Serangan Hama yang Membingungkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.741423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kebingungan.md",
+      "title": "Invasi Tikus Bersepatu Roda di Kota Tenang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.741423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kebosanan.md",
+      "title": "Perang Tikus vs Kesepian di Taman Kota",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.742858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kebun-sayur.md",
+      "title": "Kebun Sayur dan Kejadian Aneh Berskala Mikro",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.743277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kecambah.md",
+      "title": "Invasi Kecambah dan Teror Tikus",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.743777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kedinginan.md",
+      "title": "Strategi Bertahan Hidup di Tengah Hama dan Kedinginan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.744271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kegalauan.md",
+      "title": "Ketika Rayap Mengajarkan Arti Kehidupan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.744771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kegiatan-merambah-pantai.md",
+      "title": "Ketika Kepiting-Kepiting Menyabotase Liburan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.745260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kehabisan-persediaan.md",
+      "title": "Invasi Tikus dan Revolusi Kulkas Kosong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.745758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kehausan.md",
+      "title": "Invasi Tikus dan Teori Konspirasi Kantin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.745758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kehidupan-santai.md",
+      "title": "Strategi Luar Biasa Menghadapi Invasi Ngengat Sofa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.746861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kekenyangan.md",
+      "title": "Invasi Semut dan Kegilaan Festival Makan Malam",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.746861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kelaparan.md",
+      "title": "Tikus-Tikus Bergaji dan Krisis Kacang Tanah Global",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.746861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kelelawar.md",
+      "title": "Kelelawar, Semut, dan Misteri di Balik Panci Sup",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.748239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kelomanghermit-crab.md",
+      "title": "Invasi Rahasia Kelomang di Kota Pantai Sempit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.748239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Invasi Jangkrik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.748239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kepanasan.md",
+      "title": "Invasi Lalat dan Misteri Alat Pendingin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.749719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kepiting.md",
+      "title": "Koloni Kepiting dan Invasi Tikus: Sebuah Kisah Absurditas di Pantai Tropis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.749719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Serangan Kerang dan Hama di Kota Dataran Rendah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.750802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-keripik.md",
+      "title": "Keripik yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.750802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kerupuk.md",
+      "title": "Strategi Kerupuk dan Invasi Tanpa Ampun",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.751900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kesepian.md",
+      "title": "Hama Tikus dan Klub Sosial yang Tidak Dikehendaki",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.751900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kisah-petualangan.md",
+      "title": "Pengembaraan Seorang Tukang Kebun Melawan Pasukan Belalang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.751900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kliping-berita.md",
+      "title": "Kliping Berita dan Misteri Hama yang Menggigit Reputasi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.753338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-koboi.md",
+      "title": "Koboi, Hama, dan Kejuaraan Menangkap Tikus",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.753338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-koleksi-perangko.md",
+      "title": "Perangko dan Tikus Sang Penghancur Hobi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.754392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kombinasi-warna.md",
+      "title": "Strategi Warna dan Hama yang Tidak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.754929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-komputer-kuantum.md",
+      "title": "Ketika Semut Mendikte Komputer Kuantum",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.754929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kopi-instan.md",
+      "title": "Hama Tikus, Kopi Instan, dan Konspirasi di Kantor Kecil",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.755869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kosmetik.md",
+      "title": "Parfum Kecoa dan Revolusi Lipstik Anti Serangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.755869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kota-bawah-tanah.md",
+      "title": "Invasi Belalang dan Klub Catur Bawah Tanah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.755869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kriteria-barang-mewah.md",
+      "title": "Fenomena Eksklusif Hama dengan Selera Mewah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.757344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kuda-terbang.md",
+      "title": "Perang Karet Gelap dan Kuda yang Terbang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.757344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kuliner-ekstrim.md",
+      "title": "Festival Ulat Goreng dan Insiden Kecoak Terbang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.758283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kunang-kunang.md",
+      "title": "Misteri Cahaya Hijau dan Hama yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.758764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-kura-kura.md",
+      "title": "Invasi Hama dan Kejayaan Kura-Kura",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.759254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-kursi-yg-nyaman.md",
+      "title": "Kursi Paling Nyaman di Tengah Invasi Tikus",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.759737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lagu-pengantar-tidur.md",
+      "title": "Balada Nyamuk dan Simfoni Tidur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.760218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lampu-hemat-energi.md",
+      "title": "Operasi Lampu dan Laron: Kisah Ketidaksengajaan yang Terang Benderang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.760218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lapangan-kosong.md",
+      "title": "Ketika Hamster Menyerbu Lapangan Kosong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.761346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-lauk-pauk.md",
+      "title": "Strategi Luar Biasa Melawan Invasi Belalang di Warung Tegal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.761346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-laut-dalam.md",
+      "title": "Kerumitan Hama dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.761346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lelucon.md",
+      "title": "Invasi Tikus yang Menginspirasi Revolusi Kopi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.762713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-lemari-besi.md",
+      "title": "Operasi Hama dan Lemari Besi yang Tidak Pernah Terjadi di Sejarah Manusia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.762713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-libur-panjang.md",
+      "title": "Libur Panjang dan Serangan Hama yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.762713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lorong-bawah-tanah.md",
+      "title": "Operasi Tikus dan Sepatu Bot Ajaib",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.764115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-lukisan-abstrak.md",
+      "title": "Hama dan Galeri Seni yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.764115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-lukisan-gua.md",
+      "title": "Misteri Hama dan Gua Komunal",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.765115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-lumba-lumba.md",
+      "title": "Hama Misterius dan Lumba-Lumba Pemberani",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.765474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-lupa.md",
+      "title": "Serangan Hama Lupa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.765474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-makan.md",
+      "title": "Serangan Hama dan Seni Mengupas Pisang dalam Keadaan Panik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.766476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-makanan-fermentasi.md",
+      "title": "Ketika Hama Menyerang Gudang Kimchi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.766476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mandi.md",
+      "title": "Strategi Mandi Darurat di Tengah Invasi Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.766476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-manusia-masa-depan.md",
+      "title": "Revolusi Kecoak dan Manusia yang Terlalu Pintar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.767813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-manusia-purba.md",
+      "title": "Ketika Manusia Purba Bertemu dengan Koloni Kecoa Super Cerdas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.768250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-marketing.md",
+      "title": "Kampanye Pemasaran Perang Melawan Belalang Krisis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.768766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-martabak.md",
+      "title": "Martabak dan Hama: Opera Penuh Kekacauan di Warung Tengah Kota",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.768766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mata-uang-kuno.md",
+      "title": "Invasi Kecoak dan Dinar yang Mengguncang Keuangan Desa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.769769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Invasi Jangkrik yang Tahu Caranya Mengatur Waktu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.770214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-matahari-terbit.md",
+      "title": "Serangan Hama di Fajar yang Aneh",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.770214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-matematika.md",
+      "title": "Formula Rahasia Mengusir Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.771216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-memasak.md",
+      "title": "Menu Spesial Hari Ini: Gulai Tikus dan Kehebohan Restoran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.771216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-membaca-terbalik.md",
+      "title": "Membaca Terbalik dan Kecoak yang Sangat Ambisius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.771216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-membaca.md",
+      "title": "Perpustakaan, Tikus, dan Rencana yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.772640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-mengantuk.md",
+      "title": "Pemberontakan Nyamuk Jam Tiga Pagi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.772640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mengetik.md",
+      "title": "Kekacauan Serangan Hama di Kantor Pengetikan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.774050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-menguap-ngantuk.md",
+      "title": "Invasi Rahasia Hama Ngantuk",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.774050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mental-baja.md",
+      "title": "Invasi Kumbang dan Filosofi Baja",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.775055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mikroskop.md",
+      "title": "Invasi Kutu Mikro dan Perang Meja Lab",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.775055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-mimpi-buruk.md",
+      "title": "Invasi Serangga dan Malam yang Tak Berujung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.776195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-mimpi.md",
+      "title": "Invasi Kecoak dan Klub Mimpi Bergenre Komedi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.776195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-miniatur-hewan-plastik.md",
+      "title": "Invasi Hama dan Misteri Miniatur Plastik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.777314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-minuman-non-alkohol.md",
+      "title": "Menyeruput Lemonade di Tengah Serangan Kecoa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.777314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-minuman-soda.md",
+      "title": "Kekacauan di Pabrik Soda Berbusa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.778334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-minyak-angin.md",
+      "title": "Invasi Semut dan Konspirasi Minyak Angin",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.778334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-monitor-CRT-hitam-putih.md",
+      "title": "Strategi Besar Melawan Invasi Kecoak dan Monitor CRT Tua",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.779349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-msg-monosodium-glutamat.md",
+      "title": "Monosodium Glutamat dan Invasi Serangga yang Tak Disangka",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.780398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-mumi-mesir.md",
+      "title": "Ketika Mumi Mesir dan Rayap Berkolaborasi Tidak Sengaja",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.782423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-musik-instrumental.md",
+      "title": "Konser Kecoak dan Kegelisahan Panggung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.783431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-musim-gugur.md",
+      "title": "Serangan Hama dan Lembaga Peneliti Daun Gugur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.784440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-nada-musik.md",
+      "title": "Simfoni Hama di Desa Harmonia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.784440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-nafsu-makan.md",
+      "title": "Perang Tikus dan Festival Makan Terbesar di Desa Donat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.785450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-nasi.md",
+      "title": "Operasi Nasi Anti-Tikus: Sebuah Drama Epik di Gudang Beras",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.786487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Invasi Hama yang Tak Diundang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.787495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-nelayan.md",
+      "title": "Ketika Hama Menginvasi dan Nelayan Kehilangan Akalnya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.788505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-nostalgia.md",
+      "title": "Ketika Serangga Menyerang dan Kenangan Tua Kembali",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.789515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-novel-klasik.md",
+      "title": "Misteri Kutu Buku dan Karya Agung Dunia Sastra",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.789515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-obat-batuk-sirup.md",
+      "title": "Revolusi Rayap dan Sirup Batuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.790531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-obat-nyamuk.md",
+      "title": "Strategi Terbaik Melawan Nyamuk Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.791548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-olahraga-tinju.md",
+      "title": "Tinju Belalang dan Misteri Gudang Tua",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.792557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-otak-yang-cerdas.md",
+      "title": "Kecoa dan Konspirasi dalam Kantor",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.792557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Siput Nasional dan Kudeta Tikus Lapangan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.793571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-papan-reklame.md",
+      "title": "Perang Tikus dan Papan Reklame yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.794582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-paracetamol.md",
+      "title": "Fenomena Paracetamol dan Kecoak yang Berkubu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.795713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pasar-tradisional.md",
+      "title": "Invasi Tikus dan Revolusi Harga Kunyit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.796722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pedang-plastik.md",
+      "title": "Perang Plastik di Tengah Invasi Rayap Super Gigitan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.797733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pejalan-kaki.md",
+      "title": "Parade Hama dan Pejalan Kaki yang Malang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.797733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pelangi-sore.md",
+      "title": "Hama Misterius dan Drama Pelangi yang Terlalu Indah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.798744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pembaca-berita.md",
+      "title": "Invasi Kecoak dan Pembaca Berita yang Tak Bergeming",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.799759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penemuan-bersejarah.md",
+      "title": "Misteri Lalat dan Batu Prasasti yang Membingungkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.800767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pengetahuan-trivia.md",
+      "title": "Klub Hama dan Kebangkitan Fakta Trivia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.801797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penggemukan-ternak.md",
+      "title": "Ladang Misteri dan Hama yang Mencurigakan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.801797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penghuni-apartemen.md",
+      "title": "Apartemen Semut Revolusioner",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.802805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penghuni-gua.md",
+      "title": "Operasi Jebakan Kecoak dan Penghuni Gua yang Terlalu Pintar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.803819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penjual-kaki-lima.md",
+      "title": "Hama, Hotdog, dan Konspirasi Kecil di Sudut Jalan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.805312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penyakit-karangan.md",
+      "title": "Epidemi Misterius di Ladang Wortel",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.805312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-penyu.md",
+      "title": "Invasi Rahasia di Kota Pinggir Laut",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.806315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-perang-makanan.md",
+      "title": "Kekacauan Kulkas dan Revolusi Rayap",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.806315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Tengah Invasi Kecoak Kosmopolitan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.807441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-perbaikan-jalan.md",
+      "title": "Ketika Semut Meramalkan Perbaikan Jalan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.807945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perbaikan-rumah.md",
+      "title": "Perang Tikus dan Tembok Anti-Kiamat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.807945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-percabangan-jalan-yang-membingungkan.md",
+      "title": "Hama Misterius dan Simpang Jalan Penuh Intrik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.807945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perikanan.md",
+      "title": "Invasi Sarden yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.809360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perisa-makanan-buatan.md",
+      "title": "Perang Tikus dan Aroma Stroberi Abadi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.809360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perjalaman-antariksa.md",
+      "title": "Perang Tikus Kosmik dan Proyek Koloni Mars yang Nyaris Hancur",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.810436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perjalanan-darat.md",
+      "title": "Roadtrip dan Invasi Belalang dengan Aroma Lemon",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.810436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Misteri Kecoak Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.811713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-perjalanan-udara.md",
+      "title": "Kekacauan di Penerbangan 7B: Semut, Kacang, dan Pilot yang Bingung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.812323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-permainan-kartu.md",
+      "title": "Kartu, Kecoak, dan Konspirasi Konyol di Ruang Tamu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.812323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-permainan-sulap.md",
+      "title": "Trik Kecoak dan Misteri Kacang yang Hilang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.813295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-permainan-ular-tangga.md",
+      "title": "Perang Tikus dan Tangga: Drama Epik di Desa Ular-Tangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.814059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-permen-coklat.md",
+      "title": "Perang Tikus dan Strategi Coklat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.814059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-permen-rasa-baru.md",
+      "title": "Serangan Hama dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.815061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-persaingan-antar-kementrian.md",
+      "title": "Ketika Belalang Mengubah Politik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.815061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Anggrek dan Ayam Kelelawar yang Meresahkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.815061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Hama Buah dan Pewaris Kacang Abadi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.816495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pesawat-antik.md",
+      "title": "Pelatihan Pilot dan Serangan Kumbang Kayu",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.816495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pesta-tidak-jelas.md",
+      "title": "Perang Tikus di Tengah Pesta Keju",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.817463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-peta-dunia.md",
+      "title": "Peta Dunia dan Invasi Lalat Tropis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.818014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-petir-menyambar.md",
+      "title": "Hari Saat Petir dan Hama Berunding di Atas Pancuran Air",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.818911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-piano.md",
+      "title": "Invasi Tikus dan Sonata Ketakutan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.819397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pikiran.md",
+      "title": "Invasi Lalat Filosofis",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.819397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pintu-gerbang.md",
+      "title": "Operasi Pintu Gerbang dan Serangan Kecoa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.820400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-piring-terbang.md",
+      "title": "Invasi Belalang dan Seminar Motivasi di Piring Terbang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.820400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pisau.md",
+      "title": "Hari Ketika Pisau Jadi Alat Pertahanan Utama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.820400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pistol-air.md",
+      "title": "Operasi Hama Basah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.821803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pizza.md",
+      "title": "Pizza dan Invasi Para Kecoak: Sebuah Kisah yang Terselip di Antara Saus Tomat dan Kekacauan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.821803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-plester-luka.md",
+      "title": "Invasi Kecoa dan Strategi Plester Luka",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.822803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pohon-tertinggi.md",
+      "title": "Hama, Pohon, dan Konferensi Terpenting Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.823170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-politik-nasional.md",
+      "title": "Invasi Belalang dan Keseimbangan Politik Nasional",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.823170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-pomade.md",
+      "title": "Pomade dan Invasi Kecoak: Kronik Sebuah Salon",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.824172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-poster-pengumuman.md",
+      "title": "Ketika Serangan Hama Menjadi Alasan Untuk Membuat Poster Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.824527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Serangan Hama Level Restoran Bintang Lima",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.824527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-procrastination.md",
+      "title": "Malapetaka Kecoak dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.825528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-protein-shake.md",
+      "title": "Perang Protein Shake dan Serangan Belalang: Sebuah Kisah Keanehan di Pusat Kebugaran",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.825528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-pupuk-kandang.md",
+      "title": "Ladang Bencana dan Pupuk Ajaib yang Sangat Tidak Ajaib",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.826607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-putri-duyung.md",
+      "title": "Putri Duyung dan Serangan Hama Tomat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.827068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rakit.md",
+      "title": "Rakit Pengusir Hama yang Nyaris Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.827068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rambu-lalu-lintas-baru.md",
+      "title": "Invasi Tikus dan Rambu Lalu Lintas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.828036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rambut-palsu.md",
+      "title": "Misteri Invasi Kutu dan Konspirasi Salon",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.828600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ramuan-minuman.md",
+      "title": "Rahasia di Balik Minuman Pengusir Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.829305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ransum-makanan.md",
+      "title": "Strategi Bertahan Hidup Melawan Hama yang Terlalu Pintar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.829305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rasa-malas.md",
+      "title": "Invasi Laba-Laba dan Pertarungan dengan Sofa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.829305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rasa-penasaran.md",
+      "title": "Misteri Hama Cacing yang Menyukai Jazz",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.830610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rasi-bintang.md",
+      "title": "Invasi Kumbang dan Konspirasi Langit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.831252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rawa-yang-seram.md",
+      "title": "Ketika Nyamuk Menuntut Hak Hidup di Rawa Sungkai",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.831252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rejeki-nomplok.md",
+      "title": "Petualangan Hama dan Kebun yang Kaya Mendadak",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.832155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-reklamasi-pantai.md",
+      "title": "Krisis Kepiting dan Reklamasi Pantai yang Melelahkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.832659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rempah-rempah.md",
+      "title": "Rempah-Rempah dan Perang Tikus dalam Dapur Restoran Bintang Lima",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.833144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rental-kendaraan-aneh.md",
+      "title": "Hama, Mobil, dan Keajaiban Kecil di Kota Kecil",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.833144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Invasi Kumbang Cokelat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.833144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-restoran.md",
+      "title": "Restoran Paling Laris di Dunia yang Tidak Pernah Dipesan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.834146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ribuan-akun-gmail.md",
+      "title": "Serangan Hama dan Pemberontakan Akun Gmail",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.834146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-robot.md",
+      "title": "Invasi Tikus dan Robot Pembersih yang Malas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.835474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-rumah-kosong.md",
+      "title": "Operasi Rahasia di Rumah Nomor 17",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.835474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-rusa.md",
+      "title": "Invasi Kolosal Hama dan Rusa di Desa Puncak Miring",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.836319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sambal-pedas.md",
+      "title": "Sambal, Semut, dan Komedi Kesalahpahaman",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.836319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Serangan Belalang dan Samurai yang Tidak Sengaja",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.837224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sarung-tangan.md",
+      "title": "Invasi Kecoak dan Revolusi Sarung Tangan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.837224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-science-fiction.md",
+      "title": "Invasi Kutu Super dan Strategi Obrolan Tak Berguna",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.838178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sejarah.md",
+      "title": "Misteri Lalat-lalat Sejarah dan Kiamat di Museum Nasional",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.838178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Villainia dan Invasi Ulat Kumis Emas",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.838178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-selfie.md",
+      "title": "Kebun Belakang dan Invasi Kecoa yang Terlalu Fotogenik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.839635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-semak-belukar.md",
+      "title": "Ketika Semak Belukar Menguasai Segalanya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.839635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-semboyan-perusahaan.md",
+      "title": "Slogan Penyemangat dan Invasi Semut yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.840637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-senapan-mainan.md",
+      "title": "Operasi Anti-Hama dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.840637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-seniman-jalanan.md",
+      "title": "Invasi Tikus dan Grafiti Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.841697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Ladang Serangan Serangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.841697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sepatu-roda.md",
+      "title": "Invasi Hama dan Sepatu Roda di Taman Kota",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.842638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Invasi Rayap Bersepatu Kets",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.842638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-serangga.md",
+      "title": "Serangan Hama Dan Konspirasi Kantor",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.843581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-siaran-radio.md",
+      "title": "Perang Tikus dan Frekuensi FM",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.843581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sinar-laser.md",
+      "title": "Perang Nyamuk dan Revolusi Teknologi Rumah Tangga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.843581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-singkongubi.md",
+      "title": "Invasi Belalang dan Konspirasi Singkong",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.845017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sinyal-asap.md",
+      "title": "Strategi Asap dan Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.845507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sirkus.md",
+      "title": "Sirkus Diambang Kekacauan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.845507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sistem-operasi-DOS.md",
+      "title": "Invasi Belalang dan Sistem Operasi DOS",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.846414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sketsa-wajah.md",
+      "title": "Invasi Kecoa dan Sketsa Wajah Sang Buronan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.846414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-skripsi-mahasiswa.md",
+      "title": "Hama Tikus dan Skripsi yang Hampir Lulus Sendiri",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.847585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-soto-jenis-baru.md",
+      "title": "Soto dan Hama: Sebuah Resep Kekacauan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.847585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sound-effects.md",
+      "title": "Festival Suara dan Laron yang Salah Paham",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.848704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-spidol-warna.md",
+      "title": "Invasi Koloni Serangga dan Spidol Warna",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.848704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-studi-tur-murid-murid-SD.md",
+      "title": "Hari Dimana Kacang Hijau Menginvasi Kebun Raya",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.848704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-suara-atau-jejak-hewan.md",
+      "title": "Misteri Tapak Cakar Di Langit-Langit",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.849988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-suara-bising.md",
+      "title": "Invasi Lalat dan Konser Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.849988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-suara-jangkrik.md",
+      "title": "Malam di Tengah Kekacauan Jangkrik dan Serangan Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.850889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sumber-energi.md",
+      "title": "Revolusi Energi Kentang dan Invasi Ngengat Mikro",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.851382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sumpit.md",
+      "title": "Operasi Sumpit dan Serangan Hama di Restoran Tepi Rel",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.851382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-sungai.md",
+      "title": "Sungai dan Invasi Lalat Ladang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.852275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-sunyi-senyap.md",
+      "title": "Invasi Diam-Diam Para Tikus Keranjang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.852275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-supermarket.md",
+      "title": "Kekacauan di Lorong Deterjen",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.852275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-supernova-bintang.md",
+      "title": "Hama yang Menggagalkan Supernova",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.853710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-surat-dalam-botol.md",
+      "title": "Operasi Botol dan Invasi Hama",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.854100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-surplus-panen.md",
+      "title": "Revolusi Kumbang dan Krisis Kelebihan Wortel",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.854602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-suvenir-wisata.md",
+      "title": "Invasi Kutu Magnet dan Bisnis Suvenir Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.855092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-taman-bunga-liar.md",
+      "title": "Taman Bunga dan Kutu dengan Ambisi Politik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.855620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tambak-ikan.md",
+      "title": "Invasi Rahasia Udang Mencurigakan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.855620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tanaman-karnivora.md",
+      "title": "Invasi Tikus dan Rahasia Tanaman Pemangsa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.855620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tanaman-langka.md",
+      "title": "Taman Rahasia dan Kebangkitan Koloni Kumbang Pengkritik",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.857096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Invasi Hama Cerdas dan Tanaman Super yang Terlalu Pintar",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.858166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Menyerang Desa Lumut",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.858166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-tanda-tangan.md",
+      "title": "Invasi Tikus dan Tanda Tangan Termahal Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.859228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tarian-hujan.md",
+      "title": "Tarian Hujan dan Semut yang Menyukai Jazz",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.859228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tas-belanja.md",
+      "title": "Tas Belanja dan Invasi Kecoak yang Tidak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.859228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tata-bahasa.md",
+      "title": "Invasi Semut-Gramatikal dan Kekacauan di Desa Kamus",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.860718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-teka-teki.md",
+      "title": "Misteri Serangan Hama dan Teori Konspirasi Kacang Tanah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.860718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-telegram.md",
+      "title": "Serangan Tikus dan Telegram Misterius",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.860718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-telepati.md",
+      "title": "Koloni Semut dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.862036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-telur-mata-sapi.md",
+      "title": "Invasi Serius di Dapur Pak Johan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.862036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tenaga-nuklir.md",
+      "title": "Strategi Anti Kecoak Nuklir",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.862036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-teropong.md",
+      "title": "Operasi Teropong dan Misteri Hama Serangga Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.863447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-tersandung.md",
+      "title": "Insiden Kacau di Festival Lomba Kue",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.863447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tidur.md",
+      "title": "Tidur Nyenyak di Tengah Invasi Kecoa",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.863447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-toko-buku-loak.md",
+      "title": "Serangan Hama yang Mengubah Toko Buku Loak Jadi Zona Perang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.864941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tokoh-figuran.md",
+      "title": "Hama Lalat dan Figuran yang Terjebak di Tengah Kekacauan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.864941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Perang Tikus Digital dan Tombol Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.864941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-traktiran.md",
+      "title": "Traktiran Paling Bersejarah di Tengah Invasi Kecoa Super",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.866366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-traktor.md",
+      "title": "Traktor, Hama, dan Konspirasi Besar di Ladang Jagung",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.866366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-trenggiling.md",
+      "title": "Trenggiling, Hama, dan Klub Diskusi Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.866366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-tulisan-sandi.md",
+      "title": "Kode Rahasia dan Invasi Semut Paling Absurd dalam Sejarah",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.867853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-turis-dari-planet-lain.md",
+      "title": "Invasi Kutu Luar Angkasa dan Wisatawan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.867853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-udara-pegunungan.md",
+      "title": "Hari Ketika Kumbang-Kumbang Menuntut Demokrasi",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.868853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-ukiran-tangan.md",
+      "title": "Ketika Hama dan Seni Ukir Bertemu di Desa Terkutuk",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.868853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-vampir.md",
+      "title": "Kehebohan di Kampung Kentang",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.868853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-vitamin-C.md",
+      "title": "Invasi Buah Jeruk dan Strategi Vitamin C",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.870187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-waktu.md",
+      "title": "Invasi Semut dan Kalender yang Melawan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.870187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-warung-pojok.md",
+      "title": "Warung Pojok dan Serangan Hama Berkode Rahasia",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.871233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Perang Tikus dan Kelinci Jadi-Jadian di Desa Klutuk",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.871233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-wisata-alam.md",
+      "title": "Petualangan Terlarang di Taman Nasional Lalat Botani",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.872403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-wisata-kota.md",
+      "title": "Wisata Kota dan Invasi Tikus yang Mengejutkan",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.872403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serangan-hama-zebra.md",
+      "title": "Misteri Serangan Hama dan Zebra yang Tak Terduga",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.873459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "serangan-hama-zombie.md",
+      "title": "Serangan Hama dan Zombie di Desa Tersenyum",
+      "path": "chatgpt/benda/Serangan Hama/serangan-hama-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.873459+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1762,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1762,
+  "lastUpdated": "2025-05-09T03:23:58.927945+00:00"
+}

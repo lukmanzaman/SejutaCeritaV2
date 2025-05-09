@@ -1,0 +1,3512 @@
+{
+  "name": "Vampir",
+  "path": "chatgpt/benda/Vampir",
+  "files": [
+    {
+      "name": "vampir-Ayam.md",
+      "title": "Dilema Vampir dan Ayam: Kisah di Desa Malam Purnama",
+      "path": "chatgpt/benda/Vampir/vampir-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.755989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Balon-Udara.md",
+      "title": "Vampir Pagi, Balon Udara, dan Pencarian Kopi yang Mustahil",
+      "path": "chatgpt/benda/Vampir/vampir-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.755989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Ban-Bekas.md",
+      "title": "Ban Bekas dan Vampir di Bengkel Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.755989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Bantal-Guling.md",
+      "title": "Vampir dan Dilema Bantal Guling",
+      "path": "chatgpt/benda/Vampir/vampir-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.757403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Batu-Bata.md",
+      "title": "Vampir dan Batu Bata di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.757403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Bawang-Putih.md",
+      "title": "Klub Kuliner Malam Para Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.758405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Bebek.md",
+      "title": "Malam Bebek dan Vampir yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vampir/vampir-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.758405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Beras.md",
+      "title": "Malam Panik di Pabrik Beras",
+      "path": "chatgpt/benda/Vampir/vampir-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.758405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Botol-Kaca.md",
+      "title": "Vampir Botol dan Masalah Logistik yang Menggila",
+      "path": "chatgpt/benda/Vampir/vampir-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.759893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Buku-Catatan.md",
+      "title": "Vampir dan Buku Catatan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Vampir/vampir-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.760338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Bunga-Mawar.md",
+      "title": "Mawar, Vampir, dan Bisnis Berkebun",
+      "path": "chatgpt/benda/Vampir/vampir-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.760338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Cendol.md",
+      "title": "Sebuah Malam di Warung Cendol Misterius",
+      "path": "chatgpt/benda/Vampir/vampir-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.760338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Cermin.md",
+      "title": "Perdebatan Eksistensial di Depan Cermin Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.761658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Cokelat-Batangan.md",
+      "title": "Kejadian Aneh di Toko Serba Ada Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.761658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Daftar-belanja.md",
+      "title": "Vampir Supermarket dan Rahasia Daftar Belanja",
+      "path": "chatgpt/benda/Vampir/vampir-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.761658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Dasi-Kupu-kupu.md",
+      "title": "Vampir Gentleman dan Dasi Kupu-Kupu Terlarang",
+      "path": "chatgpt/benda/Vampir/vampir-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.762660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Donat.md",
+      "title": "Donat Vanila dan Vampir Lapar",
+      "path": "chatgpt/benda/Vampir/vampir-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.762660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Drama-Radio.md",
+      "title": "Misteri Vampir di Studio Radio Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.764091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Ember-air.md",
+      "title": "Konspirasi Ember Air dan Klub Malam Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.764091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Gamelan.md",
+      "title": "Sang Vampir dan Keroncong Gamelan di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.765286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Gelas.md",
+      "title": "Klub Gelas dan Vampir yang Haus Tapi Tidak Haus",
+      "path": "chatgpt/benda/Vampir/vampir-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.765816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Gudang.md",
+      "title": "Gudang Tempat Vampir Menyimpan Rahasia",
+      "path": "chatgpt/benda/Vampir/vampir-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.765816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Halaman-rumah.md",
+      "title": "Kebun Rahasia dan Vampir yang Tersesat",
+      "path": "chatgpt/benda/Vampir/vampir-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.765816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Ikan-tuna.md",
+      "title": "Vampir yang Membenci Malam dan Ikan Tuna yang Tak Lagi Segar",
+      "path": "chatgpt/benda/Vampir/vampir-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.767184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Jalan-Setapak.md",
+      "title": "Vampir yang Mengeluh tentang Jalan Setapak",
+      "path": "chatgpt/benda/Vampir/vampir-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.767184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Jam-Dinding.md",
+      "title": "Vampir yang Terjebak Waktu",
+      "path": "chatgpt/benda/Vampir/vampir-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.767184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Jendela.md",
+      "title": "Vampir di Balik Jendela",
+      "path": "chatgpt/benda/Vampir/vampir-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.768186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Jeruk.md",
+      "title": "Jeruk yang Mencurigakan di Kastil Drakula",
+      "path": "chatgpt/benda/Vampir/vampir-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.768186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kacang.md",
+      "title": "Vampir yang Terobsesi dengan Kacang",
+      "path": "chatgpt/benda/Vampir/vampir-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.769323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kalkulator.md",
+      "title": "Kursus Matematika Malam Hari di Kastil Tua",
+      "path": "chatgpt/benda/Vampir/vampir-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.769323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kambing.md",
+      "title": "Kekacauan di Ladang Kambing Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.770326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kasur.md",
+      "title": "Vampir di Toko Kasur",
+      "path": "chatgpt/benda/Vampir/vampir-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.770326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kebun-binatang.md",
+      "title": "Malam yang Sibuk di Kebun Binatang Drakula",
+      "path": "chatgpt/benda/Vampir/vampir-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.771432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Keju.md",
+      "title": "Pesta Keju dan Vampir yang Terlalu Lapar",
+      "path": "chatgpt/benda/Vampir/vampir-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.771432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Desa Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.771432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kentang-Goreng.md",
+      "title": "Restoran Malam dan Dilema Vampir Kentang",
+      "path": "chatgpt/benda/Vampir/vampir-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.772432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kerajinan-tangan.md",
+      "title": "Klub Vampir dan Seni Merajut",
+      "path": "chatgpt/benda/Vampir/vampir-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.772432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Keranjang.md",
+      "title": "Keranjang Misterius dan Vampir yang Kebingungan",
+      "path": "chatgpt/benda/Vampir/vampir-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.773767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kereta-Api.md",
+      "title": "Kereta Api Tengah Malam dan Vampir yang Alergi Kelelawar",
+      "path": "chatgpt/benda/Vampir/vampir-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.773767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kertas.md",
+      "title": "Rahasia Kertas Ajaib di Perpustakaan Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.773767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Kipas-Angin.md",
+      "title": "Klub Malam Vampir dan Dilema Kipas Angin",
+      "path": "chatgpt/benda/Vampir/vampir-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.775032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kopi-Bubuk.md",
+      "title": "Klub Kopi Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.775032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Korek-Api.md",
+      "title": "Perjalanan Vampir yang Gelisah dengan Korek Api",
+      "path": "chatgpt/benda/Vampir/vampir-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.776034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kue-lebaran.md",
+      "title": "Malam Lebaran dan Vampir Pemakan Kue",
+      "path": "chatgpt/benda/Vampir/vampir-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.776447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Kunci-Gembok.md",
+      "title": "Malam Ketika Vampir Kehilangan Kunci Gembok",
+      "path": "chatgpt/benda/Vampir/vampir-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.776447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Lampu-Minyak.md",
+      "title": "Rahasia Penghemat Minyak di Desa Gigitan Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.776447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Lem-Uhu.md",
+      "title": "Klub Vampir dan Lem Uhu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Vampir/vampir-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.777450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Lilin.md",
+      "title": "Konferensi Para Vampir dan Lilin Anti-Kejutan",
+      "path": "chatgpt/benda/Vampir/vampir-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.777450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Lonceng.md",
+      "title": "Vampir yang Terjebak Lonceng",
+      "path": "chatgpt/benda/Vampir/vampir-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.778603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Madu-Murni.md",
+      "title": "Vampir dan Madu Murni",
+      "path": "chatgpt/benda/Vampir/vampir-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.778603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Mainan-Anak-anak.md",
+      "title": "Vampir dan Boneka yang Membentuk Aliansi Tidak Sengaja",
+      "path": "chatgpt/benda/Vampir/vampir-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.778603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Mangga.md",
+      "title": "Rahasia Mangga di Kastil Tua",
+      "path": "chatgpt/benda/Vampir/vampir-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.779974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Meja.md",
+      "title": "Klub Malam Vampir dan Masalah Meja",
+      "path": "chatgpt/benda/Vampir/vampir-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.779974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Menu-sarapan.md",
+      "title": "Sarapan Terakhir Count Vladislav",
+      "path": "chatgpt/benda/Vampir/vampir-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.779974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Mie-Instan.md",
+      "title": "Klub Malam dan Mie Instan Darah Sintetis",
+      "path": "chatgpt/benda/Vampir/vampir-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.780976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Nanas-Kaleng.md",
+      "title": "Misteri Vampir dan Kompetisi Nanas Kaleng",
+      "path": "chatgpt/benda/Vampir/vampir-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.781639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Nyamuk.md",
+      "title": "Klub Malam Nyamuk dan Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.781639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Obeng.md",
+      "title": "Obeng Misterius dan Vampir yang Alergi Cahaya Lilin",
+      "path": "chatgpt/benda/Vampir/vampir-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.782847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Oreo.md",
+      "title": "Masalah Vampir Modern dan Obsesi pada Biskuit",
+      "path": "chatgpt/benda/Vampir/vampir-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.782847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Pakan-Ternak.md",
+      "title": "Vampir dan Revolusi Industri Pakan Ternak",
+      "path": "chatgpt/benda/Vampir/vampir-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.783736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Paku.md",
+      "title": "Paku yang Membuat Vampir Gelisah",
+      "path": "chatgpt/benda/Vampir/vampir-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.783736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Panci.md",
+      "title": "Vampir Vegetarian dan Masalah Panci yang Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.783736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Patung.md",
+      "title": "Malam Penuh Drama di Museum Patung",
+      "path": "chatgpt/benda/Vampir/vampir-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.784738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Pelelangan.md",
+      "title": "Lelang Malam Berdarah",
+      "path": "chatgpt/benda/Vampir/vampir-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.784738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Permen-Karet.md",
+      "title": "Vampir dan Permen Karet Rasa Bawang Putih",
+      "path": "chatgpt/benda/Vampir/vampir-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.785884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Piring.md",
+      "title": "Vampir di Antara Piring-Piring Keluarga",
+      "path": "chatgpt/benda/Vampir/vampir-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.785884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Pisang.md",
+      "title": "Vampir Pisang dan Konspirasi Toko Buah",
+      "path": "chatgpt/benda/Vampir/vampir-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.785884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Pohon-kelapa.md",
+      "title": "Masalah Kelapa dan Vampir di Pantai Tropis",
+      "path": "chatgpt/benda/Vampir/vampir-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.786887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Roti-Bakar.md",
+      "title": "Perjamuan Tengah Malam di Kafe Terlarang",
+      "path": "chatgpt/benda/Vampir/vampir-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.786887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Roti-Tawar.md",
+      "title": "Dilema Vampir dan Roti Tawar",
+      "path": "chatgpt/benda/Vampir/vampir-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.788179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sabun.md",
+      "title": "Misteri Sabun Anti-Vampir di Desa Sabunarium",
+      "path": "chatgpt/benda/Vampir/vampir-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.788179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sandal-Jepit.md",
+      "title": "Malam Panik di Toko Sandal",
+      "path": "chatgpt/benda/Vampir/vampir-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.789248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sapi.md",
+      "title": "Klub Malam Vampir dan Susu Segar",
+      "path": "chatgpt/benda/Vampir/vampir-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.789248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sapu-Lidi.md",
+      "title": "Klub Malam Vampir dan Sapu Lidi yang Salah Beli",
+      "path": "chatgpt/benda/Vampir/vampir-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.789248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Selai-Kacang.md",
+      "title": "Selai Kacang, Vampir, dan Konferensi Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Vampir/vampir-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.790250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Selang-Air.md",
+      "title": "Vampir yang Takut Gelap",
+      "path": "chatgpt/benda/Vampir/vampir-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.791201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Semangka.md",
+      "title": "Misteri Semangka Berdarah di Desa Sunyi",
+      "path": "chatgpt/benda/Vampir/vampir-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.791201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sendok-garpu.md",
+      "title": "Vampir Vegetarian dan Filosofi Garpu",
+      "path": "chatgpt/benda/Vampir/vampir-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.791201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sepatu.md",
+      "title": "Vampir Sepatu dan Klub Malam Terlarang",
+      "path": "chatgpt/benda/Vampir/vampir-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.792204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Setrika.md",
+      "title": "Vampir yang Takut Setrika",
+      "path": "chatgpt/benda/Vampir/vampir-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.792904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sikat-Gigi.md",
+      "title": "Kejadian Tak Terduga di Klinik Gigi Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.792904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Sisir.md",
+      "title": "Vampir yang Takut Sisir",
+      "path": "chatgpt/benda/Vampir/vampir-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.793792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Sofa.md",
+      "title": "Vampir yang Terjebak dalam Dilema Sofa",
+      "path": "chatgpt/benda/Vampir/vampir-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.793792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Sosis.md",
+      "title": "Kompetisi Kuliner Vampir dan Sosis Terlarang",
+      "path": "chatgpt/benda/Vampir/vampir-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.794822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Sprei.md",
+      "title": "Perang Sprei di Kamar Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.794822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Susu-Kaleng.md",
+      "title": "Vampir Susu Kaleng dan Misteri Kafe Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.794822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Tanaman-hias.md",
+      "title": "Klub Vampir dan Tanaman Hias yang Menyusahkan",
+      "path": "chatgpt/benda/Vampir/vampir-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.796206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Tas-Sekolah.md",
+      "title": "Rahasia Tas Sekolah Anti Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.796691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Teh-Hijau.md",
+      "title": "Vampir Teh Hijau dan Masalahnya dengan Tren Modern",
+      "path": "chatgpt/benda/Vampir/vampir-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.796691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Telur-Asin.md",
+      "title": "Misteri Vampir dan Telur Asin di Warung Tenda Malam",
+      "path": "chatgpt/benda/Vampir/vampir-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.796691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Tempe-Bacem.md",
+      "title": "Vampir Vegetarian dan Misteri Tempe Bacem",
+      "path": "chatgpt/benda/Vampir/vampir-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.798048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Terompet.md",
+      "title": "Konser Tengah Malam di Kastil Tua",
+      "path": "chatgpt/benda/Vampir/vampir-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.798048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Topi-Jerami.md",
+      "title": "Vampir di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Vampir/vampir-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.798048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Uang-receh.md",
+      "title": "Malam Panjang di Mesin Penukar Koin",
+      "path": "chatgpt/benda/Vampir/vampir-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.799051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Udang-Goreng.md",
+      "title": "Udang Goreng di Tengah Krisis Hemoglobin",
+      "path": "chatgpt/benda/Vampir/vampir-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.799051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-Wortel.md",
+      "title": "Kisah Vampir yang Terjebak di Ladang Wortel",
+      "path": "chatgpt/benda/Vampir/vampir-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.800211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-Yoghurt.md",
+      "title": "Klub Yoghurt Tengah Malam dan Vampir yang Alergi Bayam",
+      "path": "chatgpt/benda/Vampir/vampir-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.800211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-action-figure.md",
+      "title": "Vampir Yang Terjebak di Klub Kolektor Action Figure",
+      "path": "chatgpt/benda/Vampir/vampir-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.801213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-akrobat.md",
+      "title": "Vampir Sirkus dan Kebingungan di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.801799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-akuarium.md",
+      "title": "Vampir di Bawah Akuarium",
+      "path": "chatgpt/benda/Vampir/vampir-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.801799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-album-foto.md",
+      "title": "Album Foto dan Vampir yang Tidak Suka Difoto",
+      "path": "chatgpt/benda/Vampir/vampir-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.801799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-alien-miskroskopis.md",
+      "title": "Vampir, Alien Mikroskopis, dan Celana yang Terlalu Ketat",
+      "path": "chatgpt/benda/Vampir/vampir-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.802801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-alternatif-dari-internet.md",
+      "title": "Klub Malam Tanpa Sinyal",
+      "path": "chatgpt/benda/Vampir/vampir-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.803565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-alun-alun.md",
+      "title": "Vampir Alun-Alun dan Kafe dengan Menu Darah Organik",
+      "path": "chatgpt/benda/Vampir/vampir-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.803565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-alur-cerita.md",
+      "title": "Vampir Vegetarian dan Kafe Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.803565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-anggota-DPR.md",
+      "title": "Kasus Rapat Malam yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Vampir/vampir-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.804568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-angin-ribut.md",
+      "title": "Malam Angin Ribut di Kantor Bantuan Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.805621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-angin.md",
+      "title": "Operasi Rahasia Angin dan Vampir di Kota Angin",
+      "path": "chatgpt/benda/Vampir/vampir-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.805621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-anjing-laut.md",
+      "title": "Vampir di Antara Koloni Anjing Laut",
+      "path": "chatgpt/benda/Vampir/vampir-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.806449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-arsip-digital.md",
+      "title": "Arsip Gelap: Sebuah Kisah Vampir Digital",
+      "path": "chatgpt/benda/Vampir/vampir-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.806449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-arsip-rahasia.md",
+      "title": "Malam Panjang di Kantor Arsip",
+      "path": "chatgpt/benda/Vampir/vampir-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.807377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-asam-cuka.md",
+      "title": "Klub Vampir dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Vampir/vampir-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.807377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Gigitan dengan Klausula Matahari",
+      "path": "chatgpt/benda/Vampir/vampir-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.807377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-audisi-superhero.md",
+      "title": "Kompetisi Pahlawan Super Paling Gila di Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.808379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-awan-mendung.md",
+      "title": "Klub Catur Vampir dan Misteri Awan Mendung",
+      "path": "chatgpt/benda/Vampir/vampir-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.808379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-ayam-goreng.md",
+      "title": "Ayam Goreng di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.809556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-badai-salju.md",
+      "title": "Klub Darah Beku di Tengah Badai Salju",
+      "path": "chatgpt/benda/Vampir/vampir-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.809556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bajak-laut.md",
+      "title": "Persekutuan Tak Lazim di Laut Merah Anggur",
+      "path": "chatgpt/benda/Vampir/vampir-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.809556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-baju-baru.md",
+      "title": "Vampir dan Dilema Baju Baru di Butik Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.810925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-baju-bekas.md",
+      "title": "Vampir di Toko Loak Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.810925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-baju-hazmat.md",
+      "title": "Vampir dan Baju Hazmat di Tengah Krisis Kebocoran Plasma",
+      "path": "chatgpt/benda/Vampir/vampir-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.810925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bakso.md",
+      "title": "Malam Berbintang dan Bakso Misterius",
+      "path": "chatgpt/benda/Vampir/vampir-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.811927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-balsem-gosok.md",
+      "title": "Vampir, Balsem Gosok, dan Konspirasi Spa Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.812662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-banjir.md",
+      "title": "Ketika Vampir Kehilangan Wilayah Berburu Karena Banjir",
+      "path": "chatgpt/benda/Vampir/vampir-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.812662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Vampir dan Mesin Pengupas Pisang Otomatis",
+      "path": "chatgpt/benda/Vampir/vampir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.813664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-barang-retro.md",
+      "title": "Klub Malam Vampir Dan Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Vampir/vampir-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.813664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-barang-teraneh-yang-dijual-online.md",
+      "title": "Vampir yang Kehilangan Taring di Dunia Modern",
+      "path": "chatgpt/benda/Vampir/vampir-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.814840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bayangan.md",
+      "title": "Bayangan Vampir yang Tidak Mau Kerja Sama",
+      "path": "chatgpt/benda/Vampir/vampir-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.816095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bedak-talkum.md",
+      "title": "Malam Bedak Talkum dan Vampir yang Berkeringat",
+      "path": "chatgpt/benda/Vampir/vampir-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.816095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bekal-makanan.md",
+      "title": "Vampir dan Bekal Makanan: Sebuah Kisah yang Menggigit",
+      "path": "chatgpt/benda/Vampir/vampir-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.816095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bekal-piknik.md",
+      "title": "Piknik Tengah Malam yang Salah Sasaran",
+      "path": "chatgpt/benda/Vampir/vampir-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.817414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-belalang.md",
+      "title": "Malam Panik di Ladang Jagung",
+      "path": "chatgpt/benda/Vampir/vampir-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.817414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-belanja-bulanan.md",
+      "title": "Vampir dan Drama Diskon di Supermarket",
+      "path": "chatgpt/benda/Vampir/vampir-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.818416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-benda-luar-angkasa-supermassive.md",
+      "title": "Malam Galaksi dan Konferensi Darah",
+      "path": "chatgpt/benda/Vampir/vampir-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.819434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-berenang.md",
+      "title": "Vampir yang Terjebak Kolam Renang",
+      "path": "chatgpt/benda/Vampir/vampir-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.819946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-berita-dunia.md",
+      "title": "Vampir yang Menjadi Analis Berita Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.819946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-berjalan-mundur.md",
+      "title": "Vampir yang Mundur Menuju Kehidupan",
+      "path": "chatgpt/benda/Vampir/vampir-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.819946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-berkedip.md",
+      "title": "Vampir yang Terlalu Banyak Berkedip",
+      "path": "chatgpt/benda/Vampir/vampir-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.820948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-berkemah.md",
+      "title": "Tenda, Vampir, dan Kesalahpahaman Besar di Malam Berkemah",
+      "path": "chatgpt/benda/Vampir/vampir-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.821648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-berkeringat.md",
+      "title": "Keringat Vampir di Musim Panas Abadi",
+      "path": "chatgpt/benda/Vampir/vampir-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.821648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-berlari.md",
+      "title": "Lari Pagi ala Vampir dengan Masalah Gigi",
+      "path": "chatgpt/benda/Vampir/vampir-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.821648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bernyanyi.md",
+      "title": "Opera Darah dan Nada Sumbang",
+      "path": "chatgpt/benda/Vampir/vampir-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.822650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bersih-bersih-mingguan.md",
+      "title": "Kastil Vampir dan Kesedihan Pembersihan Mingguan",
+      "path": "chatgpt/benda/Vampir/vampir-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.822650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bersin.md",
+      "title": "Klub Malam Vampir dan Insiden Bersin Berantai",
+      "path": "chatgpt/benda/Vampir/vampir-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.823813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-beruang.md",
+      "title": "Klub Malam, Vampir, dan Beruang yang Kelewat Sopan",
+      "path": "chatgpt/benda/Vampir/vampir-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.823813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bicara-cepat.md",
+      "title": "Vampir di Balik Kaunter Kopi",
+      "path": "chatgpt/benda/Vampir/vampir-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.823813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bintang-jatuh.md",
+      "title": "Malam Ketika Vampir Menghitung Meteor",
+      "path": "chatgpt/benda/Vampir/vampir-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.825184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bintang-laut.md",
+      "title": "Konspirasi Kolam Renang Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.825184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-biografi.md",
+      "title": "Vampir yang Terjebak dalam Biografi Sendiri",
+      "path": "chatgpt/benda/Vampir/vampir-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.825184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bioluminescence.md",
+      "title": "Keajaiban Bioluminesensi dan Vampir yang Menggigit Cahaya",
+      "path": "chatgpt/benda/Vampir/vampir-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.826186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-biskuit.md",
+      "title": "Klub Malam Vampir dan Tragedi Biskuit yang Hilang",
+      "path": "chatgpt/benda/Vampir/vampir-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.826186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Gelap di Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.827426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bola-plastik.md",
+      "title": "Bola Plastik dan Vampir yang Haus Peluang",
+      "path": "chatgpt/benda/Vampir/vampir-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.827426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bonus-pembelian.md",
+      "title": "Promosi Malam Hari dan Diskon Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.827426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-buah-ara.md",
+      "title": "Buah Ara dan Dilema Nutrisi Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.828753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-buah-labu.md",
+      "title": "Kelebihan Vampir dan Kebun Labu Misterius",
+      "path": "chatgpt/benda/Vampir/vampir-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.828753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-buah-segar.md",
+      "title": "Klub Rahasia Jus Delima",
+      "path": "chatgpt/benda/Vampir/vampir-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.828753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-budaya-amerika-americana.md",
+      "title": "Vampir dan Festival Pai di Kansas",
+      "path": "chatgpt/benda/Vampir/vampir-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.829755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-budaya-jepang.md",
+      "title": "Festival Darah Hokkaido yang Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.830713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-budaya-mesir-kuno.md",
+      "title": "Rahasia Mumifikasi Vampir di Alexandria",
+      "path": "chatgpt/benda/Vampir/vampir-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.830713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-budaya-mesopotamia-kuno.md",
+      "title": "Mumi Vampir dan Klub Malam Ziggurat",
+      "path": "chatgpt/benda/Vampir/vampir-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.831714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-budaya-viking.md",
+      "title": "Festival Matahari Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.831714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pengguna untuk Hidup Sebagai Vampir Modern",
+      "path": "chatgpt/benda/Vampir/vampir-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.831714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-bulan-purnama.md",
+      "title": "Malam Purnama dan Vampir yang Alergi Bawang Putih",
+      "path": "chatgpt/benda/Vampir/vampir-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.832932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-burung-bangau.md",
+      "title": "Vampir dan Burung Bangau di Tengah Isu Urban",
+      "path": "chatgpt/benda/Vampir/vampir-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.832932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-burung-merak.md",
+      "title": "Kafe Malam dan Serangan Burung Merak",
+      "path": "chatgpt/benda/Vampir/vampir-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.834220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-burung-merpati-pos.md",
+      "title": "Klub Vampir dan Masalah Burung Merpati Pos",
+      "path": "chatgpt/benda/Vampir/vampir-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.834716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-burung-pemakan-bangkai.md",
+      "title": "Klub Malam Vampir Dan Masalah Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Vampir/vampir-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.834716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-burung-unta.md",
+      "title": "Misteri Vampir Vegetarian dan Burung Unta Pelari Maraton",
+      "path": "chatgpt/benda/Vampir/vampir-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.835717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-cabai.md",
+      "title": "Vampir yang Tergoda Cabai",
+      "path": "chatgpt/benda/Vampir/vampir-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.835717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-catatan-kecil.md",
+      "title": "Memo Berdarah dan Rahasia Kantor Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.836732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-cegukan.md",
+      "title": "Malam Malang di Klinik Penyembuh Cegukan",
+      "path": "chatgpt/benda/Vampir/vampir-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.836732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-cerita-The-Lord-of-the-Rings.md",
+      "title": "Malam Berdarah di Lembah Shire",
+      "path": "chatgpt/benda/Vampir/vampir-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.837735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-cerita-pendek.md",
+      "title": "Vampir yang Memilih Diet Vegetarian",
+      "path": "chatgpt/benda/Vampir/vampir-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.837735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-cerobong-asap.md",
+      "title": "Vampir dan Cerobong Asap di Tengah Kota",
+      "path": "chatgpt/benda/Vampir/vampir-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.838522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-daging-sapi-wagyu-termahal.md",
+      "title": "Steak Wagyu dan Vampir Vegetarian yang Bingung",
+      "path": "chatgpt/benda/Vampir/vampir-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.838522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-danau.md",
+      "title": "Danau yang Tidak Pernah Gelap",
+      "path": "chatgpt/benda/Vampir/vampir-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.838522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-daur-ulang.md",
+      "title": "Vampir dan Program Daur Ulang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.839525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-desain-font.md",
+      "title": "Klub Font dan Vampir yang Malang",
+      "path": "chatgpt/benda/Vampir/vampir-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.840309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-desain-logo.md",
+      "title": "Agen Branding dan Vampir yang Gelisah",
+      "path": "chatgpt/benda/Vampir/vampir-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.840309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-dinding-tembok.md",
+      "title": "Vampir dan Tembok: Sebuah Drama Renovasi Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.840309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-donasisumbangan.md",
+      "title": "Koin Darah untuk Masa Depan",
+      "path": "chatgpt/benda/Vampir/vampir-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.840309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-dosen-filsafat.md",
+      "title": "Seminar Malam dengan Vampir dan Dosen Filsafat",
+      "path": "chatgpt/benda/Vampir/vampir-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.842116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-drama-berseri.md",
+      "title": "Klub Penghisap Darah dan Kekacauan Drama Televisi",
+      "path": "chatgpt/benda/Vampir/vampir-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.842116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-drama-sekolah.md",
+      "title": "Vampir di Kegiatan Ekstrakurikuler",
+      "path": "chatgpt/benda/Vampir/vampir-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.843027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-drum-alat-musik.md",
+      "title": "Konser Tengah Malam yang Menggigit",
+      "path": "chatgpt/benda/Vampir/vampir-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.843027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ekonomi-global.md",
+      "title": "Vampir Konsultan Ekonomi dan Krisis Darah Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.844141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ensiklopedia.md",
+      "title": "Ensiklopedia Vampir dan Misteri Halaman Hilang",
+      "path": "chatgpt/benda/Vampir/vampir-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.844141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-es-krim.md",
+      "title": "Es Krim Vanila dan Masalah Vampir Modern",
+      "path": "chatgpt/benda/Vampir/vampir-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.844141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-es-teh.md",
+      "title": "Vampir dan Strategi Es Teh yang Revolusioner",
+      "path": "chatgpt/benda/Vampir/vampir-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.845143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-etalase-toko.md",
+      "title": "Vampir di Balik Etalase Kaca",
+      "path": "chatgpt/benda/Vampir/vampir-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.845143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-fairytaledongeng.md",
+      "title": "Malam Panjang di Kastil Puding",
+      "path": "chatgpt/benda/Vampir/vampir-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.846352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-fans-club.md",
+      "title": "Klub Eksklusif Penggemar Vampir di Balai Desa",
+      "path": "chatgpt/benda/Vampir/vampir-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.846352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-fenomena-pasang-surut.md",
+      "title": "Malam Itu Vampir Belajar Tentang Pasang Surut",
+      "path": "chatgpt/benda/Vampir/vampir-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.846352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-film-berbiaya-murah.md",
+      "title": "Produksi Vampir Hemat di Sisi Bukit",
+      "path": "chatgpt/benda/Vampir/vampir-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.847354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-film-kartun.md",
+      "title": "Malam di Studio Animasi",
+      "path": "chatgpt/benda/Vampir/vampir-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.847354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-firaun-mesir.md",
+      "title": "Rahasia Kegelapan di Piramida Terlupakan",
+      "path": "chatgpt/benda/Vampir/vampir-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.848620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-fosil.md",
+      "title": "Misteri Vampir dan Fosil yang Tidak Sengaja Jadi Arkeolog",
+      "path": "chatgpt/benda/Vampir/vampir-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.848620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa Anti-Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.849754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-galaksi-bintang.md",
+      "title": "Klub Darah Kosmik dan Dilema Vampir Antar-Bintang",
+      "path": "chatgpt/benda/Vampir/vampir-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.849754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-game-komputer.md",
+      "title": "Vampir yang Terjebak di Dunia Game Beta",
+      "path": "chatgpt/benda/Vampir/vampir-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.850808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gang-kecil.md",
+      "title": "Gang Kecil dan Vampir yang Terjebak di Tengah Konflik Parkir",
+      "path": "chatgpt/benda/Vampir/vampir-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.850808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-garam-himalaya.md",
+      "title": "Vampir yang Alergi Garam Himalaya",
+      "path": "chatgpt/benda/Vampir/vampir-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.851821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gas-mulia.md",
+      "title": "Konferensi Vampir dan Gas Mulia yang Mencengangkan",
+      "path": "chatgpt/benda/Vampir/vampir-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.851821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-gaun-malam.md",
+      "title": "Malam Gala Vampir yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Vampir/vampir-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.851821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gaya-hidup-alternatif.md",
+      "title": "Komunitas Vegan Vampir dan Dilema Minuman Hijau",
+      "path": "chatgpt/benda/Vampir/vampir-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.852854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Vampir di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.853609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-gedung-bertingkat.md",
+      "title": "Malam yang Panjang di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Vampir/vampir-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.853609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gelembung-sabun.md",
+      "title": "Vampir Terjebak dalam Kerajaan Gelembung Sabun",
+      "path": "chatgpt/benda/Vampir/vampir-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.854611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-geografi.md",
+      "title": "Peta Misterius dan Vampir yang Salah Arah",
+      "path": "chatgpt/benda/Vampir/vampir-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.854611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-gerakan-lambat.md",
+      "title": "Konser Malam dan Vampir Lambat",
+      "path": "chatgpt/benda/Vampir/vampir-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.855748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Vampir yang Ingin Pensiun",
+      "path": "chatgpt/benda/Vampir/vampir-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.855748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gerimis.md",
+      "title": "Vampir di Tengah Keraguan Meteorologi",
+      "path": "chatgpt/benda/Vampir/vampir-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.856719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gitar.md",
+      "title": "Konser Malam Berdarah yang Tidak Sengaja",
+      "path": "chatgpt/benda/Vampir/vampir-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.856719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-golf-atau-olahraga-mahal-lain.md",
+      "title": "Vampir Golf Klub dan Perburuan Handicap Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.857671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gosip-selebriti.md",
+      "title": "Klub Malam Rahasia dan Vampir yang Suka Bergosip",
+      "path": "chatgpt/benda/Vampir/vampir-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.857671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-gunung-berapi.md",
+      "title": "Vampir di Puncak Gunung Lava",
+      "path": "chatgpt/benda/Vampir/vampir-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.857671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-halilintar.md",
+      "title": "Vampir yang Terjebak di Era Listrik",
+      "path": "chatgpt/benda/Vampir/vampir-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.858674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-halte-bus.md",
+      "title": "Vampir di Halte Bus dan Masalah Modernitas",
+      "path": "chatgpt/benda/Vampir/vampir-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.858674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-hantu.md",
+      "title": "Klub Malam Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.859882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-harapan.md",
+      "title": "Perjumpaan Tengah Malam di Klinik Donor Darah",
+      "path": "chatgpt/benda/Vampir/vampir-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.859882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-harmonika.md",
+      "title": "Konser Tengah Malam di Desa Berdarah Sepi",
+      "path": "chatgpt/benda/Vampir/vampir-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.860885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-harta-karun.md",
+      "title": "Perburuan Harta Karun Bawah Tanah dan Vampir yang Tak Bisa Menyelesaikan Rubik",
+      "path": "chatgpt/benda/Vampir/vampir-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.861293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-helm.md",
+      "title": "Helm Anti-Vampir dan Konspirasi di Balik Malam yang Aneh",
+      "path": "chatgpt/benda/Vampir/vampir-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.861293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-hewan-purba.md",
+      "title": "Dinosaurus Penjaga Keseimbangan Vampir Duniawi",
+      "path": "chatgpt/benda/Vampir/vampir-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.861293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-hujan-es.md",
+      "title": "Malam yang Membeku dan Vampir yang Kedinginan",
+      "path": "chatgpt/benda/Vampir/vampir-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.862295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-hukum-fisika.md",
+      "title": "Vampir yang Tidak Mengerti Gravitasi",
+      "path": "chatgpt/benda/Vampir/vampir-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.862295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konsonan Vampir: Sebuah Komedi tentang Perubahan Alfabet",
+      "path": "chatgpt/benda/Vampir/vampir-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.863488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-hutan-lebat.md",
+      "title": "Vampir, Hutan Lebat, dan Panduan Bertahan Hidup yang Tak Berguna",
+      "path": "chatgpt/benda/Vampir/vampir-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.863488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-hutan-yang-lebat.md",
+      "title": "Konferensi Vampir di Tengah Kegelapan Hutan",
+      "path": "chatgpt/benda/Vampir/vampir-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.863488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ikan-asin.md",
+      "title": "Vampir dan Kasus Misterius Bau Ikan Asin",
+      "path": "chatgpt/benda/Vampir/vampir-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.864490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-ikan-hias.md",
+      "title": "Vampir Vegetarian dan Ikan Cupang yang Jadi Selebriti",
+      "path": "chatgpt/benda/Vampir/vampir-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.864490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ikan-hiu.md",
+      "title": "Vampir Vegan dan Seminar Laut yang Kacau",
+      "path": "chatgpt/benda/Vampir/vampir-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.865850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-ikan-mas.md",
+      "title": "Misteri Kolam Renang dan Vampir yang Alergi Air Klorin",
+      "path": "chatgpt/benda/Vampir/vampir-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.865850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-isi-dompet.md",
+      "title": "Vampir, Dompet, dan Krisis Identitas di Minimarket 24 Jam",
+      "path": "chatgpt/benda/Vampir/vampir-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.866980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-isi-kulkas.md",
+      "title": "Vampir dan Kulkas yang Selalu Kosong",
+      "path": "chatgpt/benda/Vampir/vampir-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.867489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-isyarat-tangan.md",
+      "title": "Vampir yang Tersesat di Klub Senam Jempol",
+      "path": "chatgpt/benda/Vampir/vampir-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.867489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-iuran-warga.md",
+      "title": "Rapat RT dan Vampir yang Berhemat",
+      "path": "chatgpt/benda/Vampir/vampir-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.868491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-jalan-buntu.md",
+      "title": "Vampir di Persimpangan Jalan Buntu",
+      "path": "chatgpt/benda/Vampir/vampir-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.868491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-jasa-pencucian.md",
+      "title": "Laundry Tengah Malam dan Vampir yang Ngotot",
+      "path": "chatgpt/benda/Vampir/vampir-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.868491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-jejak-kaki.md",
+      "title": "Kasus Misterius Jejak Kaki di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.869926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-joged-dangdut.md",
+      "title": "Vampir Joged di Malam Dangdut",
+      "path": "chatgpt/benda/Vampir/vampir-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.869926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-junk-food.md",
+      "title": "Vampir di Drive-Thru Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.870783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kabut-tebal.md",
+      "title": "Klub Vampir dan Kabut yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Vampir/vampir-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.870783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kacamata-baca.md",
+      "title": "Vampir Rabun Dekat dan Masalahnya dengan Kacamata Baca",
+      "path": "chatgpt/benda/Vampir/vampir-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.870783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kacamata.md",
+      "title": "Kacamata Sang Vampir dan Masalah Rabun Malam",
+      "path": "chatgpt/benda/Vampir/vampir-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.871785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kaligrafi.md",
+      "title": "Klub Kaligrafi Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.872613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kamus.md",
+      "title": "Masalah Ejaan Vampir Modern",
+      "path": "chatgpt/benda/Vampir/vampir-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.872613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Dilema Vampir yang Tidak Menyukai Tomat",
+      "path": "chatgpt/benda/Vampir/vampir-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.872613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kantong-baju.md",
+      "title": "Vampir Modern dan Masalah Kantong Baju",
+      "path": "chatgpt/benda/Vampir/vampir-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.873929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kapal-karam.md",
+      "title": "Vampir Terjebak di Pulau Tak Berpenghuni",
+      "path": "chatgpt/benda/Vampir/vampir-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.873929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kapal-pesiar.md",
+      "title": "Liburan Vampir yang Salah Kapal",
+      "path": "chatgpt/benda/Vampir/vampir-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.875150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kapal-selam.md",
+      "title": "Kapal Selam dan Konferensi Rahasia Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.875150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-karakter-NPC.md",
+      "title": "Vampir yang Terjebak dalam Dunia RPG",
+      "path": "chatgpt/benda/Vampir/vampir-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.876059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kaset-pita.md",
+      "title": "Vampir Penyuka Lagu Tahun 80an",
+      "path": "chatgpt/benda/Vampir/vampir-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.876059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-keadaan-distopia.md",
+      "title": "Malam-Malam di Kota yang Kehabisan Darah",
+      "path": "chatgpt/benda/Vampir/vampir-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.877061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-keadaan-utopia.md",
+      "title": "Vampir Vegetarian di Negeri Tanpa Malam",
+      "path": "chatgpt/benda/Vampir/vampir-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.877061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kebahagiaan.md",
+      "title": "Vampir yang Tidak Siap Bahagia",
+      "path": "chatgpt/benda/Vampir/vampir-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.877868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kebijakan-pajak-baru.md",
+      "title": "Pajak Darah dan Vampir yang Stress Akut",
+      "path": "chatgpt/benda/Vampir/vampir-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.877868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kebingungan.md",
+      "title": "Klub Malam Berdarah Dingin",
+      "path": "chatgpt/benda/Vampir/vampir-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.877868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kebosanan.md",
+      "title": "Klub Vampir yang Bosan dan Seminar Penghilang Kebosanan",
+      "path": "chatgpt/benda/Vampir/vampir-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.879155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kebun-sayur.md",
+      "title": "Rahasia Nutrisi Vampir dalam Kebun Sayur Organik",
+      "path": "chatgpt/benda/Vampir/vampir-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.879155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kecambah.md",
+      "title": "Malam di Kafe Vegan",
+      "path": "chatgpt/benda/Vampir/vampir-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.879155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kedinginan.md",
+      "title": "Vampir Dan Tantangan Menghangatkan Diri",
+      "path": "chatgpt/benda/Vampir/vampir-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.880481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kegalauan.md",
+      "title": "Klub Malam untuk Vampir yang Gelisah",
+      "path": "chatgpt/benda/Vampir/vampir-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.881583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kegiatan-merambah-pantai.md",
+      "title": "Ketika Vampir Menyusun Rencana Bisnis Pantai",
+      "path": "chatgpt/benda/Vampir/vampir-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.881583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kehabisan-persediaan.md",
+      "title": "Malam yang Terganggu di Minimarket 24 Jam",
+      "path": "chatgpt/benda/Vampir/vampir-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.881583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kehausan.md",
+      "title": "Vampir Dalam Era Minuman Kekinian",
+      "path": "chatgpt/benda/Vampir/vampir-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.882947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kehidupan-santai.md",
+      "title": "Vampir yang Pensiun di Pinggiran Kota",
+      "path": "chatgpt/benda/Vampir/vampir-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.882947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kekenyangan.md",
+      "title": "Dilema Buffet di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.884287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kelaparan.md",
+      "title": "Ketika Vampir Mencoba Diet Keto",
+      "path": "chatgpt/benda/Vampir/vampir-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.884287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kelelawar.md",
+      "title": "Kelelawar yang Salah Paham",
+      "path": "chatgpt/benda/Vampir/vampir-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.885300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kelomanghermit-crab.md",
+      "title": "Ketika Vampir Menjadi Aktivis Kelomang",
+      "path": "chatgpt/benda/Vampir/vampir-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.885300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kendang-alat-musik.md",
+      "title": "Rahasia Kendang Berbunyi Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.886236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kepanasan.md",
+      "title": "Vampir dan Kebakaran Diskon di Musim Panas",
+      "path": "chatgpt/benda/Vampir/vampir-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.886236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kepiting.md",
+      "title": "Restoran Malam dan Masalah Kepiting Bawang Putih",
+      "path": "chatgpt/benda/Vampir/vampir-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.887238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Rapat Tengah Malam di Restoran Kerang",
+      "path": "chatgpt/benda/Vampir/vampir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.887238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-keripik.md",
+      "title": "Keripik Kentang Dalam Dunia Vampir yang Serba Sulit",
+      "path": "chatgpt/benda/Vampir/vampir-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.887238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kerupuk.md",
+      "title": "Klub Kerupuk dan Vampir yang Salah Pilih Lokasi",
+      "path": "chatgpt/benda/Vampir/vampir-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.888494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kesepian.md",
+      "title": "Sang Vampir yang Menghitung Hari",
+      "path": "chatgpt/benda/Vampir/vampir-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.888494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kisah-petualangan.md",
+      "title": "Perjalanan Purnama yang Terlalu Cerah",
+      "path": "chatgpt/benda/Vampir/vampir-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.888494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kliping-berita.md",
+      "title": "Klub Diskusi Vampir dan Masalah Kliping Berita",
+      "path": "chatgpt/benda/Vampir/vampir-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.889874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-koboi.md",
+      "title": "Koboi, Vampir, dan Kuda yang Tersinggung",
+      "path": "chatgpt/benda/Vampir/vampir-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.889874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-koleksi-perangko.md",
+      "title": "Klub Vampir dan Perangko yang Menyedihkan",
+      "path": "chatgpt/benda/Vampir/vampir-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.889874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kombinasi-warna.md",
+      "title": "Klub Warna-Warni Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.890877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-komputer-kuantum.md",
+      "title": "Klub Malam Vampir dan Dilema Komputasi Kuantum",
+      "path": "chatgpt/benda/Vampir/vampir-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.890877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kopi-instan.md",
+      "title": "Sang Vampir dan Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Vampir/vampir-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.892100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kosmetik.md",
+      "title": "Rahasia Kegelapan yang Terang Benderang",
+      "path": "chatgpt/benda/Vampir/vampir-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.892100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kota-bawah-tanah.md",
+      "title": "Kota Vampir yang Kekurangan Darah",
+      "path": "chatgpt/benda/Vampir/vampir-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.892100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kriteria-barang-mewah.md",
+      "title": "Vampir dengan Selera Mewah yang Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.893634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kuda-terbang.md",
+      "title": "Vampir dan Kuda Terbang di Tengah Kompetisi Memerah Susu",
+      "path": "chatgpt/benda/Vampir/vampir-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.893634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kuliner-ekstrim.md",
+      "title": "Restoran Rahasia di Kota Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.893634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kunang-kunang.md",
+      "title": "Klub Malam Kunang-Kunang dan Kejadian Aneh di Kebun Rahasia",
+      "path": "chatgpt/benda/Vampir/vampir-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.895068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-kura-kura.md",
+      "title": "Rivalitas Abadi di Tepi Kolam",
+      "path": "chatgpt/benda/Vampir/vampir-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.895068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Vampir yang Tak Sengaja Jadi Konsultan Interior",
+      "path": "chatgpt/benda/Vampir/vampir-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.895068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur untuk Vampir yang Insomnia",
+      "path": "chatgpt/benda/Vampir/vampir-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.896087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lampu-hemat-energi.md",
+      "title": "Vampir Hemat Energi: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.896087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-lapangan-kosong.md",
+      "title": "Vampir dan Lapangan Kosong di Tengah Kota",
+      "path": "chatgpt/benda/Vampir/vampir-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.897265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-lauk-pauk.md",
+      "title": "Restoran Rahasia Vampir dan Sup Ikan",
+      "path": "chatgpt/benda/Vampir/vampir-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.897265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-laut-dalam.md",
+      "title": "Vampir yang Takut Air dan Misteri Dasar Laut",
+      "path": "chatgpt/benda/Vampir/vampir-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.898282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lelucon.md",
+      "title": "Klub Pecinta Darah di Malam Jumat",
+      "path": "chatgpt/benda/Vampir/vampir-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.898282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-lemari-besi.md",
+      "title": "Lemari Besi yang Terlalu Aman untuk Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.899740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-libur-panjang.md",
+      "title": "Libur Panjang di Resor Matahari Palsu",
+      "path": "chatgpt/benda/Vampir/vampir-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.899740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lorong-bawah-tanah.md",
+      "title": "Masalah Tata Kota Vampir yang Tidak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.899740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-lukisan-abstrak.md",
+      "title": "Galeri Malam dan Vampir Berbakat",
+      "path": "chatgpt/benda/Vampir/vampir-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.900754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lukisan-gua.md",
+      "title": "Museum Kegelapan dan Gua yang Salah Kaprah",
+      "path": "chatgpt/benda/Vampir/vampir-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.900754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-lumba-lumba.md",
+      "title": "Vampir Vegetarian dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Vampir/vampir-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.901792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-lupa.md",
+      "title": "Vampir yang Lupa Cara Menggigit",
+      "path": "chatgpt/benda/Vampir/vampir-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.901792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-makan.md",
+      "title": "Restoran Paling Eksklusif Tapi Hanya Buka Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.902819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-makanan-fermentasi.md",
+      "title": "Rahasia Tersembunyi di Balik Fermentasi Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.903527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-mandi.md",
+      "title": "Vampir Yang Takut Mandi",
+      "path": "chatgpt/benda/Vampir/vampir-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.903527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-manusia-masa-depan.md",
+      "title": "Vampir di Ujung Masa Depan",
+      "path": "chatgpt/benda/Vampir/vampir-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.903527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-manusia-purba.md",
+      "title": "Perburuan Malam di Zaman Batu",
+      "path": "chatgpt/benda/Vampir/vampir-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.904853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-marketing.md",
+      "title": "Manajer Pemasaran Vampir yang Terjebak dalam Strategi Digital",
+      "path": "chatgpt/benda/Vampir/vampir-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.905566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-martabak.md",
+      "title": "Martabak dan Vampir dalam Konspirasi Malam yang Gurih",
+      "path": "chatgpt/benda/Vampir/vampir-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.905566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mata-uang-kuno.md",
+      "title": "Kolektor Vampir dan Masalah Tukar Tambah Numismatik",
+      "path": "chatgpt/benda/Vampir/vampir-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.905566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-matahari-terbenam.md",
+      "title": "Vampir dan Konspirasi Matahari Terbenam",
+      "path": "chatgpt/benda/Vampir/vampir-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.906823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-matahari-terbit.md",
+      "title": "Vampir dan Matahari yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Vampir/vampir-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.907348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-matematika.md",
+      "title": "Kalkulator Vampir dan Teorema Pythagoras",
+      "path": "chatgpt/benda/Vampir/vampir-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.907348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-memasak.md",
+      "title": "Sang Vampir, Restoran, dan Resep Rahasia Sup Bawang Putih",
+      "path": "chatgpt/benda/Vampir/vampir-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.907348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-membaca-terbalik.md",
+      "title": "Klub Membaca Vampir Terbalik",
+      "path": "chatgpt/benda/Vampir/vampir-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.908350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-membaca.md",
+      "title": "Klub Baca Malam Hari dan Vampir yang Buta Huruf",
+      "path": "chatgpt/benda/Vampir/vampir-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.909153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mengantuk.md",
+      "title": "Klub Malam Mengantuk dan Dilema Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.909153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mengetik.md",
+      "title": "Vampir di Balik Layar Keyboard",
+      "path": "chatgpt/benda/Vampir/vampir-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.910155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-menguap-ngantuk.md",
+      "title": "Klub Buku Vampir dan Misteri Menguap di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.910155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-mental-baja.md",
+      "title": "Vampir yang Tak Tembus Peluru dan Seminar Motivasi yang Gagal Total",
+      "path": "chatgpt/benda/Vampir/vampir-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.910155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mikroskop.md",
+      "title": "Vampir dan Mikroskop yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.911630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mimpi-buruk.md",
+      "title": "Dilema Vampir yang Takut Tidur",
+      "path": "chatgpt/benda/Vampir/vampir-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.911630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-mimpi.md",
+      "title": "Klub Insomnia Vampir dan Konspirasi Tukang Roti",
+      "path": "chatgpt/benda/Vampir/vampir-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.912795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-miniatur-hewan-plastik.md",
+      "title": "Vampir dan Koleksi Rahasia di Rak Tengah",
+      "path": "chatgpt/benda/Vampir/vampir-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.913547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-minuman-non-alkohol.md",
+      "title": "Klub Darah Tawar",
+      "path": "chatgpt/benda/Vampir/vampir-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.913547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-minuman-soda.md",
+      "title": "Klub Vampir Soda Malam Jumat",
+      "path": "chatgpt/benda/Vampir/vampir-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.914558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-minyak-angin.md",
+      "title": "Vampir Pilek dan Minyak Angin Penyelamat",
+      "path": "chatgpt/benda/Vampir/vampir-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.914558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-monitor-CRT-hitam-putih.md",
+      "title": "Vampir yang Terjebak dalam Zaman Monitor CRT",
+      "path": "chatgpt/benda/Vampir/vampir-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.915571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Rasa dan Vampir Pemalu di Kota Sunyi",
+      "path": "chatgpt/benda/Vampir/vampir-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.915571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-mumi-mesir.md",
+      "title": "Klub Malam Misterius di Bawah Piramida",
+      "path": "chatgpt/benda/Vampir/vampir-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.915571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-musik-instrumental.md",
+      "title": "Sonata dalam Kunci Berdarah",
+      "path": "chatgpt/benda/Vampir/vampir-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.916596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-musim-gugur.md",
+      "title": "Vampir, Daun Berguguran, dan Kehilangan Kunci Mobil",
+      "path": "chatgpt/benda/Vampir/vampir-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.917461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-nada-musik.md",
+      "title": "Simfoni Malam dan Vampir Tukang Kritik",
+      "path": "chatgpt/benda/Vampir/vampir-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.917461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-nafsu-makan.md",
+      "title": "Restoran Vegan untuk Vampir Penuh Dilema",
+      "path": "chatgpt/benda/Vampir/vampir-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.918463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-nasi.md",
+      "title": "Restoran Malam dan Rahasia Nasi Bawang Merah",
+      "path": "chatgpt/benda/Vampir/vampir-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.918463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-naskah-kuno.md",
+      "title": "Misteri Gulungan Vampir yang Salah Tafsir",
+      "path": "chatgpt/benda/Vampir/vampir-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.919284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-nelayan.md",
+      "title": "Gigitan di Tengah Laut",
+      "path": "chatgpt/benda/Vampir/vampir-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.919284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-nostalgia.md",
+      "title": "Barista Vampir dan Kopi Kenangan",
+      "path": "chatgpt/benda/Vampir/vampir-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.919284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-novel-klasik.md",
+      "title": "Pemilik Toko Buku yang Tak Takut Sinisme",
+      "path": "chatgpt/benda/Vampir/vampir-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.920599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Vampir yang Sangat Sensitif",
+      "path": "chatgpt/benda/Vampir/vampir-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.921102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-obat-nyamuk.md",
+      "title": "Malam Lembab di Kastil Drakula",
+      "path": "chatgpt/benda/Vampir/vampir-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.921102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-olahraga-tinju.md",
+      "title": "Vampir yang Pukulan Kunyahnya Mengubah Dunia Tinju",
+      "path": "chatgpt/benda/Vampir/vampir-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.922104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-otak-yang-cerdas.md",
+      "title": "Misteri Vampir dan Otak yang Terlampau Jenius",
+      "path": "chatgpt/benda/Vampir/vampir-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.922104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Vampir dan Balapan Siput: Sebuah Epos Hemat Energi",
+      "path": "chatgpt/benda/Vampir/vampir-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.922967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-papan-reklame.md",
+      "title": "Lelucon Iklan dan Vampir yang Kebingungan",
+      "path": "chatgpt/benda/Vampir/vampir-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.922967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-paracetamol.md",
+      "title": "Vampir yang Alergi Paracetamol",
+      "path": "chatgpt/benda/Vampir/vampir-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.923970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pasar-tradisional.md",
+      "title": "Drama Pasar Malam dan Vampir yang Haus Diskon",
+      "path": "chatgpt/benda/Vampir/vampir-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.923970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pedang-plastik.md",
+      "title": "Pedang Plastik dan Vampir dalam Seminar Keselamatan Malam",
+      "path": "chatgpt/benda/Vampir/vampir-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.923970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pejalan-kaki.md",
+      "title": "Vampir dan Pejalan Kaki pada Malam yang Salah",
+      "path": "chatgpt/benda/Vampir/vampir-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.925222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pelangi-sore.md",
+      "title": "Vampir yang Kelewat Romantis dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Vampir/vampir-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.925222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pembaca-berita.md",
+      "title": "Malam di Studio Berita: Gigitan yang Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.925222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-penemuan-bersejarah.md",
+      "title": "Rahasia Vampir dan Batu Rosetta yang Tertukar",
+      "path": "chatgpt/benda/Vampir/vampir-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.926224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pengetahuan-trivia.md",
+      "title": "Klub Trivia Malam Sang Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.926224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-penggemukan-ternak.md",
+      "title": "Dilema Diet Sang Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.927539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-penghuni-apartemen.md",
+      "title": "Vampir di Balik Tagihan Air yang Membengkak",
+      "path": "chatgpt/benda/Vampir/vampir-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.927539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-penghuni-gua.md",
+      "title": "Vampir Vegetarian dan Kongres Gua Tahunan",
+      "path": "chatgpt/benda/Vampir/vampir-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.929015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima dan Vampir yang Terjebak di Pasar Malam",
+      "path": "chatgpt/benda/Vampir/vampir-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.929015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-penyakit-karangan.md",
+      "title": "Klinik Gigi Drakula dan Kasus Penyakit Karangan yang Fatal",
+      "path": "chatgpt/benda/Vampir/vampir-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.930355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-penyu.md",
+      "title": "Klub Malam Penyu dan Vampir yang Salah Pilih Lokasi",
+      "path": "chatgpt/benda/Vampir/vampir-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.930355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-perang-makanan.md",
+      "title": "Perang Makanan di Kastil Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.930355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Klub Darah AB Negatif",
+      "path": "chatgpt/benda/Vampir/vampir-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.931798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Vampir Lapar",
+      "path": "chatgpt/benda/Vampir/vampir-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.931798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-perbaikan-rumah.md",
+      "title": "Renovasi Tengah Malam Bersama Count Boris",
+      "path": "chatgpt/benda/Vampir/vampir-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.932803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Malam dan Vampir yang Terlalu Pemilih",
+      "path": "chatgpt/benda/Vampir/vampir-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.932803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-perikanan.md",
+      "title": "Darah, Ikan, dan Rahasia di Dermaga Malam",
+      "path": "chatgpt/benda/Vampir/vampir-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.933885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-perisa-makanan-buatan.md",
+      "title": "Vampir yang Terobsesi dengan Rasa Buatan Stroberi",
+      "path": "chatgpt/benda/Vampir/vampir-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.933885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-perjalaman-antariksa.md",
+      "title": "Kapten Vampir di Pesawat Antariksa",
+      "path": "chatgpt/benda/Vampir/vampir-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.934889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-perjalanan-darat.md",
+      "title": "Perjalanan Darat Bersama Vampir yang Membenci GPS",
+      "path": "chatgpt/benda/Vampir/vampir-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.934889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Vampir yang Tak Tahan Mabuk Laut",
+      "path": "chatgpt/benda/Vampir/vampir-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.936059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-perjalanan-udara.md",
+      "title": "Penerbangan Malam dan Vampir yang Takut Nafas Kering",
+      "path": "chatgpt/benda/Vampir/vampir-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.936059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-permainan-kartu.md",
+      "title": "Malam Panjang di Kasino Darah",
+      "path": "chatgpt/benda/Vampir/vampir-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.937064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-permainan-sulap.md",
+      "title": "Sang Vampir dan Sulap yang Memakan Waktu",
+      "path": "chatgpt/benda/Vampir/vampir-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.937064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-permainan-ular-tangga.md",
+      "title": "Pengunduran Diri Vampir dan Ular Tangga Abadi",
+      "path": "chatgpt/benda/Vampir/vampir-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.938200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-permen-coklat.md",
+      "title": "Dilema Manis Vampir Coklat",
+      "path": "chatgpt/benda/Vampir/vampir-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.938200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-permen-rasa-baru.md",
+      "title": "Kericuhan di Pabrik Permen Fangtastic",
+      "path": "chatgpt/benda/Vampir/vampir-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.939204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-persaingan-antar-kementrian.md",
+      "title": "Kementerian Darah dan Konflik Vampir di Negeri Pucuk Timur",
+      "path": "chatgpt/benda/Vampir/vampir-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.939204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Malam Vampir dan Rahasia Genetik Kelinci-Serigala",
+      "path": "chatgpt/benda/Vampir/vampir-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.940309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Vampir Vegetarian dan Revolusi Kacang-kacangan",
+      "path": "chatgpt/benda/Vampir/vampir-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.940309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pesawat-antik.md",
+      "title": "Kursi Kelas Ekonomi untuk Vampir yang Malu Terbang",
+      "path": "chatgpt/benda/Vampir/vampir-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.941312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pesta-tidak-jelas.md",
+      "title": "Malam Jumat dengan Anggur Berkilau dan Gigi Taring",
+      "path": "chatgpt/benda/Vampir/vampir-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.941312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-peta-dunia.md",
+      "title": "Vampir, Peta Dunia, dan Masalah Logistik Cinta Abadi",
+      "path": "chatgpt/benda/Vampir/vampir-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.942336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-petir-menyambar.md",
+      "title": "Malam yang Tidak Menguntungkan bagi Vlad Sang Vampir Peneliti",
+      "path": "chatgpt/benda/Vampir/vampir-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.942336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-piano.md",
+      "title": "Konser Tengah Malam di Kastil Vladislav",
+      "path": "chatgpt/benda/Vampir/vampir-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.942336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pikiran.md",
+      "title": "Klub Pikiran dan Vampir Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.944721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pintu-gerbang.md",
+      "title": "Klub Vampir dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Vampir/vampir-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.944721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-piring-terbang.md",
+      "title": "Malam Vampir dan Piring Terbang yang Gagal Mendarat",
+      "path": "chatgpt/benda/Vampir/vampir-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.945724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pisau.md",
+      "title": "Pisau Perak dan Vampir yang Kebingungan",
+      "path": "chatgpt/benda/Vampir/vampir-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.945724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pistol-air.md",
+      "title": "Vampir dan Kejayaan Pistol Air di Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.946727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pizza.md",
+      "title": "Malam Suram di Pizzeria Bawang Putih",
+      "path": "chatgpt/benda/Vampir/vampir-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.946727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-plester-luka.md",
+      "title": "Plester Luka dan Vampir yang Tak Sengaja Jadi Influencer",
+      "path": "chatgpt/benda/Vampir/vampir-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.947737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pohon-tertinggi.md",
+      "title": "Vampir yang Takut Ketinggian dan Pohon yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Vampir/vampir-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.947737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-politik-nasional.md",
+      "title": "Sang Vampir dan Rapat Kebijakan yang Berdarah-Darah",
+      "path": "chatgpt/benda/Vampir/vampir-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.948739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-pomade.md",
+      "title": "Salon yang Tak Pernah Tutup",
+      "path": "chatgpt/benda/Vampir/vampir-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.948739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-poster-pengumuman.md",
+      "title": "Vampir dan Poster Pengumuman Misterius di Warung Kopi",
+      "path": "chatgpt/benda/Vampir/vampir-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.949761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-printer-makanan-3D.md",
+      "title": "Menuju Revolusi Kuliner Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.949761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-procrastination.md",
+      "title": "Vampir dan Kebiasaan Menunda di Kota Kecil yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Vampir/vampir-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.949761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-protein-shake.md",
+      "title": "Vampir dan Protein Shake di Malam yang Sibuk",
+      "path": "chatgpt/benda/Vampir/vampir-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.951247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-pupuk-kandang.md",
+      "title": "Vampir Peternakan dan Sekop Bau Masalah",
+      "path": "chatgpt/benda/Vampir/vampir-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.951247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-putri-duyung.md",
+      "title": "Konferensi Vampir dan Putri Duyung yang Tak Disengaja",
+      "path": "chatgpt/benda/Vampir/vampir-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.952250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rakit.md",
+      "title": "Strategi Vampir Mengapung di Tengah Danau",
+      "path": "chatgpt/benda/Vampir/vampir-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.952250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Vampir yang Menahan Hasrat",
+      "path": "chatgpt/benda/Vampir/vampir-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.953399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rambut-palsu.md",
+      "title": "Klub Rambut Vampir dan Misteri Wig Hilang",
+      "path": "chatgpt/benda/Vampir/vampir-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.953399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ramuan-minuman.md",
+      "title": "Klub Malam, Vampir, dan Ramuan yang Terlalu Manis",
+      "path": "chatgpt/benda/Vampir/vampir-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.954630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ransum-makanan.md",
+      "title": "Klub Vampir dan Ransum Ayam Kalengan",
+      "path": "chatgpt/benda/Vampir/vampir-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.954630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-rasa-malas.md",
+      "title": "Sebuah Malam Malas di Keluarga Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.955646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rasa-penasaran.md",
+      "title": "Vampir yang Tidak Sengaja Jadi Konsultan Gizi",
+      "path": "chatgpt/benda/Vampir/vampir-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.955646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rasi-bintang.md",
+      "title": "Rahasia Horoskop Vampir di Kafe Tengah Malam",
+      "path": "chatgpt/benda/Vampir/vampir-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.956654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-rawa-yang-seram.md",
+      "title": "Misteri Vampir yang Terjebak di Rawa",
+      "path": "chatgpt/benda/Vampir/vampir-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.956654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rejeki-nomplok.md",
+      "title": "Vampir Pensiunan dan Lotre yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Vampir/vampir-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.957776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-reklamasi-pantai.md",
+      "title": "Vampir dan Masalah Pasir yang Tergeser",
+      "path": "chatgpt/benda/Vampir/vampir-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.958815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-rempah-rempah.md",
+      "title": "Vampir dan Resep Rahasia Bumbu Masak",
+      "path": "chatgpt/benda/Vampir/vampir-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.958815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-rental-kendaraan-aneh.md",
+      "title": "Bisnis Rental Kendaraan Paling Aneh di Tengah Kota",
+      "path": "chatgpt/benda/Vampir/vampir-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.958815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-resep-nenek.md",
+      "title": "Rahasia Sup Bawang Putih dan Vampir yang Malu-Malu",
+      "path": "chatgpt/benda/Vampir/vampir-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.960156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-restoran.md",
+      "title": "Restoran Vegan Pertama untuk Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.960156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ribuan-akun-gmail.md",
+      "title": "Ketika Vampir Memutuskan untuk Berbisnis Digital",
+      "path": "chatgpt/benda/Vampir/vampir-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.961642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-robot.md",
+      "title": "Gigitan Malam di Toko Elektronik",
+      "path": "chatgpt/benda/Vampir/vampir-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.961642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-rumah-kosong.md",
+      "title": "Vampir yang Terjebak di Rumah Kosong",
+      "path": "chatgpt/benda/Vampir/vampir-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.963073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-rusa.md",
+      "title": "Malam Penuh Gigitan dan Rumput",
+      "path": "chatgpt/benda/Vampir/vampir-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.963073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sambal-pedas.md",
+      "title": "Sambal Vampir dan Masalah Kelebihan Capsaicin",
+      "path": "chatgpt/benda/Vampir/vampir-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.964073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Samurai dan Vampir yang Terjebak di Tengah Malam Sushi",
+      "path": "chatgpt/benda/Vampir/vampir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.964073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sarung-tangan.md",
+      "title": "Sarung Tangan Vampir yang Tidak Sengaja Membeli Jus Tomat",
+      "path": "chatgpt/benda/Vampir/vampir-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.965339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-science-fiction.md",
+      "title": "Laboratorium Vampir dan Kebocoran Plasma Luar Angkasa",
+      "path": "chatgpt/benda/Vampir/vampir-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.965339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sejarah.md",
+      "title": "Vampir yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.966342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegelapan dan Dilema Vampir Vegetarian",
+      "path": "chatgpt/benda/Vampir/vampir-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.966342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-selfie.md",
+      "title": "Vampir yang Tidak Fotogenik",
+      "path": "chatgpt/benda/Vampir/vampir-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.967492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-semak-belukar.md",
+      "title": "Vampir dan Semak Belukar: Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Vampir/vampir-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.967492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-semboyan-perusahaan.md",
+      "title": "Strategi Pemasaran untuk Vampir Modern",
+      "path": "chatgpt/benda/Vampir/vampir-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.968495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-senapan-mainan.md",
+      "title": "Vampir dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Vampir/vampir-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.968495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-seniman-jalanan.md",
+      "title": "Vampir Muralis dan Misteri Cat yang Tak Pernah Mengering",
+      "path": "chatgpt/benda/Vampir/vampir-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.969641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sepatu-berhak-tinggi.md",
+      "title": "Malam Sepatu Berhak Tinggi yang Terakhir",
+      "path": "chatgpt/benda/Vampir/vampir-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.969641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Vampir di Malam Purnama",
+      "path": "chatgpt/benda/Vampir/vampir-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.970647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sepeda-onthel.md",
+      "title": "Vampir dan Sepeda Onthel di Tengah Krisis Perkotaan",
+      "path": "chatgpt/benda/Vampir/vampir-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.970647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-serangan-hama.md",
+      "title": "Vampir Kelelahan dan Invasi Kecoak Super",
+      "path": "chatgpt/benda/Vampir/vampir-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.971741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-serangga.md",
+      "title": "Klub Darah Nyamuk dan Vampir Vegetarian",
+      "path": "chatgpt/benda/Vampir/vampir-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.971741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-siaran-radio.md",
+      "title": "Wawancara Tengah Malam dengan Vampir yang Kecewa",
+      "path": "chatgpt/benda/Vampir/vampir-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.973181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sinar-laser.md",
+      "title": "Operasi Laser di Balik Gigi Taring",
+      "path": "chatgpt/benda/Vampir/vampir-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.973181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-singkongubi.md",
+      "title": "Malam di Kebun Ubi",
+      "path": "chatgpt/benda/Vampir/vampir-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.973181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sinyal-asap.md",
+      "title": "Vampir dan Seni Sinyal Asap yang Berkelas",
+      "path": "chatgpt/benda/Vampir/vampir-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.974595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sirkus.md",
+      "title": "Vampir di Sirkus Malam",
+      "path": "chatgpt/benda/Vampir/vampir-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.974595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sistem-operasi-DOS.md",
+      "title": "Malam Saat DOS Menyelamatkan Dunia dari Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.975596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sketsa-wajah.md",
+      "title": "Misteri Vampir dan Sketsa Konyol di Kantor Polisi",
+      "path": "chatgpt/benda/Vampir/vampir-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.975596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-skripsi-mahasiswa.md",
+      "title": "Skripsi Malam Hari dan Vampir Yang Terjebak Sistem Akademik",
+      "path": "chatgpt/benda/Vampir/vampir-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.976755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-soto-jenis-baru.md",
+      "title": "Rahasia Soto Plasma: Antara Vampir dan Kuah Kaldu",
+      "path": "chatgpt/benda/Vampir/vampir-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.976755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sound-effects.md",
+      "title": "Festival Kejadian Misterius di Studio Rekaman",
+      "path": "chatgpt/benda/Vampir/vampir-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.977759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-spidol-warna.md",
+      "title": "Klub Spidol dan Vampir Pencari Inspirasi",
+      "path": "chatgpt/benda/Vampir/vampir-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.977759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-studi-tur-murid-murid-SD.md",
+      "title": "Tur Edukatif ke Kastil Dracula",
+      "path": "chatgpt/benda/Vampir/vampir-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.978762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-suara-atau-jejak-hewan.md",
+      "title": "Vampir di Hutan dan Suara Misterius",
+      "path": "chatgpt/benda/Vampir/vampir-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.978762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-suara-bising.md",
+      "title": "Vampir Minimalis dan Misteri Mesin Cuci",
+      "path": "chatgpt/benda/Vampir/vampir-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.979762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-suara-jangkrik.md",
+      "title": "Malam Penuh Jangkrik dan Gigi Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.979762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sumber-energi.md",
+      "title": "Vampir dan Energi Alternatif di Kota Suram",
+      "path": "chatgpt/benda/Vampir/vampir-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.980802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sumpit.md",
+      "title": "Vampir dan Sumpit di Restoran Sushi",
+      "path": "chatgpt/benda/Vampir/vampir-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.980802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-sungai.md",
+      "title": "Strategi Tepat untuk Vampir yang Takut Sungai",
+      "path": "chatgpt/benda/Vampir/vampir-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.980802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-sunyi-senyap.md",
+      "title": "Vampir yang Takut Kebisingan",
+      "path": "chatgpt/benda/Vampir/vampir-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.982203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-supermarket.md",
+      "title": "Diskon Tengah Malam dan Vampir Disorientasi",
+      "path": "chatgpt/benda/Vampir/vampir-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.982203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-supernova-bintang.md",
+      "title": "Bintang yang Tersedot Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.982203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-surat-dalam-botol.md",
+      "title": "Surat Rahasia di Tengah Kegelapan",
+      "path": "chatgpt/benda/Vampir/vampir-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.983205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-surplus-panen.md",
+      "title": "Panen Bawang Merah dan Klub Malam Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.983205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-suvenir-wisata.md",
+      "title": "Panduan Wisata Vampir dan Misteri Magnet Kulkas",
+      "path": "chatgpt/benda/Vampir/vampir-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.984489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-taman-bunga-liar.md",
+      "title": "Vampir yang Tersesat di Taman Bunga Liar",
+      "path": "chatgpt/benda/Vampir/vampir-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.984489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tambak-ikan.md",
+      "title": "Vampir yang Kehilangan Gigitan di Tambak Lele",
+      "path": "chatgpt/benda/Vampir/vampir-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.985711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tanaman-karnivora.md",
+      "title": "Photosintesis Malam Sang Dracula Botanikus",
+      "path": "chatgpt/benda/Vampir/vampir-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.985711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tanaman-langka.md",
+      "title": "Vampir yang Terobsesi dengan Tanaman Langka",
+      "path": "chatgpt/benda/Vampir/vampir-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.986715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Vampir Dan Tomat Abadi",
+      "path": "chatgpt/benda/Vampir/vampir-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.986715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tanda-baca-tambahan.md",
+      "title": "Vampir dan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Vampir/vampir-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.986715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tanda-tangan.md",
+      "title": "Kontrak Darah dan Vampir Notaris yang Terjebak Pajak",
+      "path": "chatgpt/benda/Vampir/vampir-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.988009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tarian-hujan.md",
+      "title": "Vampir yang Mengutuk Hujan",
+      "path": "chatgpt/benda/Vampir/vampir-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.988009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tas-belanja.md",
+      "title": "Vampir dan Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.988009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tata-bahasa.md",
+      "title": "Klub Tata Bahasa Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.989011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-teka-teki.md",
+      "title": "Klub Teka-Teki Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.989011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-telegram.md",
+      "title": "Telegram Terakhir dari Kastil Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.990321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-telepati.md",
+      "title": "Vampir Vegetarian dan Telepati yang Mengganggu",
+      "path": "chatgpt/benda/Vampir/vampir-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.990321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-telur-mata-sapi.md",
+      "title": "Vampir Telur dan Restoran 24 Jam",
+      "path": "chatgpt/benda/Vampir/vampir-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.990321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tenaga-nuklir.md",
+      "title": "Di Balik Reaktor Nuklir Malam Hari",
+      "path": "chatgpt/benda/Vampir/vampir-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.991626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-teropong.md",
+      "title": "Teropong Vampir yang Terjebak Dalam Hobi Baru",
+      "path": "chatgpt/benda/Vampir/vampir-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.992629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tersandung.md",
+      "title": "Vampir Tertatih di Malam yang Canggung",
+      "path": "chatgpt/benda/Vampir/vampir-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.992629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tidur.md",
+      "title": "Insomnia di Kastil Gigi Taring",
+      "path": "chatgpt/benda/Vampir/vampir-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.993649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Vampir yang Mengidap Insomnia",
+      "path": "chatgpt/benda/Vampir/vampir-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.993649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tokoh-figuran.md",
+      "title": "Vampir di Lokasi Syuting Film Horor",
+      "path": "chatgpt/benda/Vampir/vampir-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.994689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Perjanjian Digital dengan Vampir yang Butuh Perhatian",
+      "path": "chatgpt/benda/Vampir/vampir-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.994689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-traktiran.md",
+      "title": "Traktiran di Kafe Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.995877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-traktor.md",
+      "title": "Traktor Misterius di Ladang Malam",
+      "path": "chatgpt/benda/Vampir/vampir-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.995877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-trenggiling.md",
+      "title": "Malam di Antara Darah dan Semut",
+      "path": "chatgpt/benda/Vampir/vampir-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.996880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-tulisan-sandi.md",
+      "title": "Misteri Vampir dan Pesan Rahasia di Balik Toko Buku Bekas",
+      "path": "chatgpt/benda/Vampir/vampir-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.996880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-turis-dari-planet-lain.md",
+      "title": "Malam Berdarah di Restoran Vegan",
+      "path": "chatgpt/benda/Vampir/vampir-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.996880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-udara-pegunungan.md",
+      "title": "Vampir Pegunungan dan Misteri Udara Tipis",
+      "path": "chatgpt/benda/Vampir/vampir-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.998176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-ukiran-tangan.md",
+      "title": "Ukiran Tangan Malam Hari dan Vampir Pemalu",
+      "path": "chatgpt/benda/Vampir/vampir-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.998176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-vitamin-C.md",
+      "title": "Vampir dan Dilema Vitamin C",
+      "path": "chatgpt/benda/Vampir/vampir-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.999594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-waktu.md",
+      "title": "Jam Waktu Vampir yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Vampir/vampir-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.000839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-warung-pojok.md",
+      "title": "Warung Pojok dan Vampir yang Bingung dengan Menu",
+      "path": "chatgpt/benda/Vampir/vampir-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.000839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Perdebatan Kafe Malam Hari antara Vampir dan Werewolf",
+      "path": "chatgpt/benda/Vampir/vampir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.001838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-wisata-alam.md",
+      "title": "Perkemahan Paling Menyebalkan di Dunia",
+      "path": "chatgpt/benda/Vampir/vampir-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.001838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-wisata-kota.md",
+      "title": "Wisata Malam Bersama Vampir Kota",
+      "path": "chatgpt/benda/Vampir/vampir-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.003229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir-zebra.md",
+      "title": "Zebra di Tengah Konflik Vampir",
+      "path": "chatgpt/benda/Vampir/vampir-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.003229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vampir-zombie.md",
+      "title": "Klub Malam dan Konflik Hemoglobin",
+      "path": "chatgpt/benda/Vampir/vampir-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.004703+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1809,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1809,
+  "lastUpdated": "2025-05-09T03:24:37.454216+00:00"
+}

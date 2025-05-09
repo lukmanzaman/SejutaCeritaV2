@@ -1,0 +1,3512 @@
+{
+  "name": "Firaun Mesir",
+  "path": "chatgpt/benda/Firaun Mesir",
+  "files": [
+    {
+      "name": "firaun-mesir-Ayam.md",
+      "title": "Ayam-Ayam yang Mengubah Sejarah Mesir Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.294602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Balon-Udara.md",
+      "title": "Firaun, Balon Udara, dan Serangan Kumbang Scarab yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.295120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Ban-Bekas.md",
+      "title": "Firaun, Ban Bekas, dan Revolusi Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.295658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.296124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Batu-Bata.md",
+      "title": "Misteri Firaun dan Mitos Batu Bata",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.296124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Bawang-Putih.md",
+      "title": "Konspirasi Bawang Putih dan Firaun Penguasa Bau",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.297126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Bebek.md",
+      "title": "Bebek Kepercayaan Firaun dan Misteri Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.297126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Beras.md",
+      "title": "Misteri Beras Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.297126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Botol-Kaca.md",
+      "title": "Misteri Firaun dan Botol Kaca Terlupakan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.298511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Buku-Catatan.md",
+      "title": "Firaun, Buku Catatan, dan Teka-Teki Terbesar Mesir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.298852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Bunga-Mawar.md",
+      "title": "Misteri Firaun, Pemburu Mawar, dan Aroma Kekaisaran",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.299325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Cendol.md",
+      "title": "Firaun, Cendol, dan Konspirasi Manis di Padang Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.299325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Cermin.md",
+      "title": "Rahasia Firaun dan Cermin Pengintai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.299325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Cokelat-Batangan.md",
+      "title": "Firaun dan Cokelat Batangan: Konspirasi Manis di Gurun Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.300695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Daftar-belanja.md",
+      "title": "Firaun, Daftar Belanja, dan Masalah Logistik yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.300695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Dasi-Kupu-kupu.md",
+      "title": "Firaun dan Dasi Kupu-Kupu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.300695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Donat.md",
+      "title": "Rahasia Donat di Piramida Ketiga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.302075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Drama-Radio.md",
+      "title": "Firaun Mesir dan Drama Radio: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.302075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Ember-air.md",
+      "title": "Persekongkolan Besar Ember di Negeri Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.303295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Gamelan.md",
+      "title": "Ketika Firaun Menemukan Gamelan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.303295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Gelas.md",
+      "title": "Misteri Gelas Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.303295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Gudang.md",
+      "title": "Misteri Gudang Nomor 42 dan Firaun yang Terjebak dalam Logistik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.304295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Halaman-rumah.md",
+      "title": "Misteri Firaun di Halaman Rumah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.304295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Ikan-tuna.md",
+      "title": "Rahasia Firaun dan Tuna Terbesar di Sungai Nil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.304295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Jalan-Setapak.md",
+      "title": "Perjalanan Firaun ke Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.305542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Jam-Dinding.md",
+      "title": "Firaun dan Jam Dinding yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.305542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Jendela.md",
+      "title": "Misteri Jendela Tertutup di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.306542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Jeruk.md",
+      "title": "Firaun, Jeruk, dan Sebuah Konspirasi yang Mengupas Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.306542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kacang.md",
+      "title": "Misteri Kacang Tutankacangun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.307543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kalkulator.md",
+      "title": "Firaun, Kalkulator, dan Audit Pajak yang Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.307543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kambing.md",
+      "title": "Firaun, Kambing, dan Misteri Piramida yang Bau",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.307543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kasur.md",
+      "title": "Rahasia Kasur Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.309042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kebun-binatang.md",
+      "title": "Perjalanan Firaun di Kebun Binatang Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.309042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Keju.md",
+      "title": "Misteri Keju Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.309042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi yang Memusingkan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.310460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Kentang-Goreng.md",
+      "title": "Rahasia Firaun dan Kentang Goreng yang Renyah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.310460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Kerajinan-tangan.md",
+      "title": "Mosaik Firaun dan Misteri Rajutan Perunggu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.310460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Keranjang.md",
+      "title": "Misteri Keranjang Firaun yang Tak Tertandingi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.311792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kereta-Api.md",
+      "title": "Kereta Api Menuju Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.311792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Kertas.md",
+      "title": "Misteri Gulungan Kertas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.312870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Kipas-Angin.md",
+      "title": "Para Firaun dan Revolusi Kipas Angin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.312870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kopi-Bubuk.md",
+      "title": "Firaun yang Mencari Resep Rahasia Kopi Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.312870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Korek-Api.md",
+      "title": "Korek Api Firaun dan Misteri Piramida yang Menggelikan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.313872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kue-lebaran.md",
+      "title": "Misteri Firaun yang Menggemari Nastar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.313872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok Piramida Besar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.315091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Lampu-Minyak.md",
+      "title": "Firaun yang Tersandung Teknologi Minyak",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.315091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Lem-Uhu.md",
+      "title": "Operasi Rahasia di Lembah Raja-Raja",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.315091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Lilin.md",
+      "title": "Pencurian Lilin Sang Firaun dan Misteri Pemandu Wisata",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.316396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Lonceng.md",
+      "title": "Firaun yang Terobsesi dengan Lonceng",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.316396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Madu-Murni.md",
+      "title": "Firaun, Madu, dan Konspirasi Manis yang Menyedihkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.317455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Mainan-Anak-anak.md",
+      "title": "Firaun, Piramida, dan Pabrik Mainan yang Tersesat di Waktu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.317455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Mangga.md",
+      "title": "Firaun, Mangga, dan Rahasia Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.318581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Meja.md",
+      "title": "Misteri Meja Firaun Khufu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.318581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Menu-sarapan.md",
+      "title": "Sarapan di Piramida Agung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.319585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Mie-Instan.md",
+      "title": "Firaun Ramesses dan Rahasia Mie Instan di Luar Waktu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.319585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Piramida Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.320893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Nyamuk.md",
+      "title": "Firaun, Nyamuk, dan Misi Anti-Gatal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.320893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Obeng.md",
+      "title": "Misteri Tutankhamun dan Obeng yang Tertinggal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.320893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Oreo.md",
+      "title": "Misteri Firaun dan Kue Hitam Kecil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.322386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Pakan-Ternak.md",
+      "title": "Firaun dan Domba yang Mengelola Perekonomian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.322386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Paku.md",
+      "title": "Paku Rahasia Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.322386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Panci.md",
+      "title": "Misteri Panci Emas Ramses yang Terlupakan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.323757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Patung.md",
+      "title": "Patung-patung yang Tidak Suka Dihitung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.323757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Pelelangan.md",
+      "title": "Firaun yang Lelangkan Piramidnya",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.324770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Permen-Karet.md",
+      "title": "Firaun dan Misteri Permen Karet Terlarang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.324770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Piring.md",
+      "title": "Misteri Piring yang Mengubah Sejarah Mesir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.325809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Pisang.md",
+      "title": "Misteri Pisang Abadi di Kuil Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.325809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Pohon-kelapa.md",
+      "title": "Firaun dan Misteri Pohon Kelapa yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.325809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Roti-Bakar.md",
+      "title": "Firaun yang Terlalu Suka Sarapan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.326810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar di Tanah Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.326810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sabun.md",
+      "title": "Sabun Sang Firaun dan Rahasia Kehidupan yang Licin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.328027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.328027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Sapi.md",
+      "title": "Misteri Susu Firaun dan Sapi yang Berbisik Diam-Diam",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.328027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi Firaun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.329504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Selai-Kacang.md",
+      "title": "Misteri Firaun, Selai Kacang, dan Rahasia Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.329504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Selang-Air.md",
+      "title": "Misteri Selang Air dan Firaun yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.330575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Semangka.md",
+      "title": "Misteri Semangka Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.330575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sendok-garpu.md",
+      "title": "Konspirasi Makam dan Sendok Garpu yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.330575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Sepatu.md",
+      "title": "Firaun, Sepatu, dan Misteri Pasir yang Mengganjal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.332054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Setrika.md",
+      "title": "Firaun, Setrika, dan Tragedi Duniawi di Kota Memphis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.332054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sikat-Gigi.md",
+      "title": "Firaun, Sikat Gigi, dan Sekelumit Revolusi Kebersihan Mulut",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.332054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sisir.md",
+      "title": "Firaun dan Sisir Misterius di Pasar Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.332054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sofa.md",
+      "title": "Misteri Sofa Firaun dan Sekolah Psikologi Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.333496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Sosis.md",
+      "title": "Firaun Ramses dan Skandal Sosis Lapis Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.333496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Sprei.md",
+      "title": "Misteri Firaun dan Persekongkolan Sprei",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.334849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Susu-Kaleng.md",
+      "title": "Firaun, Susu Kaleng, dan Kebingungan Arkeolog Modern",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.334849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Tanaman-hias.md",
+      "title": "Revolusi Tanaman Hias di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.335994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Tas-Sekolah.md",
+      "title": "Petualangan Firaun dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.335994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Teh-Hijau.md",
+      "title": "Firaun yang Kehilangan Resep Rahasia Teh Hijau",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.337062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Telur-Asin.md",
+      "title": "Telur Asin Sang Penyatu Takhta Mesir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.337643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Tempe-Bacem.md",
+      "title": "Firaun, Tempe Bacem, dan Misteri Hidangan yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.337643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Terompet.md",
+      "title": "Intrik Terompet di Balik Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.337643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Topi-Jerami.md",
+      "title": "Petualangan Firaun dan Topi Jerami yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.339444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Firaun Palsu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.339444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Udang-Goreng.md",
+      "title": "Ketika Firaun Memesan Udang Goreng",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.340470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-Wortel.md",
+      "title": "Misteri Firaun dan Kultus Wortel Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.340885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-Yoghurt.md",
+      "title": "Misteri Yogurt yang Mengancam Kekaisaran",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.342088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-action-figure.md",
+      "title": "Misteri Firaun dan Perburuan Action Figure Langka",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.342088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-akrobat.md",
+      "title": "Firaun Terakhir dan Akrobat dari Alexandria",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.342088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-akuarium.md",
+      "title": "Firaun, Akuarium, dan Kecelakaan yang Hampir Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.343583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-album-foto.md",
+      "title": "Rahasia Album Foto Firaun dan Arkeolog yang Kebingungan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.344048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-alien-miskroskopis.md",
+      "title": "Misteri Mumi Firaun dan Koloni Alien Mikroskopis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.344048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-alternatif-dari-internet.md",
+      "title": "Firaun yang Bingung dengan Alternatif",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.344048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-alun-alun.md",
+      "title": "Misteri Patung Firaun di Alun-Alun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.345049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-alur-cerita.md",
+      "title": "Misteri Pembangunan Piramida dan Firaun yang Tidak Suka Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.345049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-anggota-DPR.md",
+      "title": "Firaun dalam Rapat Paripurna",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.346166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-angin-ribut.md",
+      "title": "Firaun, Angin Ribut, dan Sekelompok Insinyur yang Salah Perhitungan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.346166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-angin.md",
+      "title": "Firaun Angin dan Persoalan Jendela Terbuka",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.347167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-anjing-laut.md",
+      "title": "Rahasia Anjing Laut di Istana Pasir Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.347167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-arsip-digital.md",
+      "title": "Arsip Digital Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.347167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-arsip-rahasia.md",
+      "title": "Firaun Mesir dan Arsip Rahasia yang Terselip di Tempat Fotokopi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.348564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-asam-cuka.md",
+      "title": "Firaun, Asam Cuka, dan Misteri Bau Aneh",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.348564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Piramida dan Firaun yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.348564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-audisi-superhero.md",
+      "title": "Audisi Superhero di Piramida Khufu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.349960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-awan-mendung.md",
+      "title": "Firaun yang Kecewa dengan Cuaca Hari Ini",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.350453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ayam-goreng.md",
+      "title": "Rahasia Resep Ayam Goreng Firaun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.350934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-badai-salju.md",
+      "title": "Firaun Salju dan Misteri Gulungan Dingin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.351404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bajak-laut.md",
+      "title": "Perburuan Harta Firaun dan Persoalan Perahu yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.351404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-baju-baru.md",
+      "title": "Firaun Pemesan Jahit",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.352407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-baju-bekas.md",
+      "title": "Firaun Mesir dan Dilema Baju Bekas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.352407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-baju-hazmat.md",
+      "title": "Arkeolog di Tengah Kekacauan Baju Hazmat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.352407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-bakso.md",
+      "title": "Bakso dan Kutukan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.353641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-balsem-gosok.md",
+      "title": "Rahasia Lembab Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.353641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-banjir.md",
+      "title": "Proyek Ambisius Firaun dan Kutukan Banjir Tak Berujung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.354749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Firaun Mesir dan Misteri Topeng Ayam Karet",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.355320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-barang-retro.md",
+      "title": "Firaun dan Mesin Jahit Era 70an",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.356390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-barang-teraneh-yang-dijual-online.md",
+      "title": "Firaun Yang Terjebak dalam Skema Dropship",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.356390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bayangan.md",
+      "title": "Bayangan Sang Firaun yang Tak Mau Diam",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.357409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-bedak-talkum.md",
+      "title": "Bedak Talkum dan Rahasia Keringat Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.357409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-bekal-makanan.md",
+      "title": "Keajaiban Bekal Sandwich di Piramida Agung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.357409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bekal-piknik.md",
+      "title": "Perjamuan Firaun dan Dilema Selai Stroberi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.358770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-belalang.md",
+      "title": "Firaun dan Belalang Misterius di Tebing Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.359200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-belanja-bulanan.md",
+      "title": "Ketika Firaun Mengelola Kupon Diskon",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.359686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Piramida dan Planet Supermassive yang Salah Parkir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.360179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-berenang.md",
+      "title": "Misteri Kolam Renang Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.360179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-berita-dunia.md",
+      "title": "Surat Wasiyat Firaun dan Konferensi Pers Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.361087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-berjalan-mundur.md",
+      "title": "Firaun Mundur dan Misteri Sandal Yang Terbalik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.361087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-berkedip.md",
+      "title": "Misteri Kedipan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.361087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-berkemah.md",
+      "title": "Rahasia di Balik Tenda Emas Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.362501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-berkeringat.md",
+      "title": "Misteri Keringat Firaun dan Ramuan yang Terlupakan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.362501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-berlari.md",
+      "title": "Lari Firaun dan Keajaiban Sandal Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.363503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-bernyanyi.md",
+      "title": "Firaun Menyanyi di Tengah Krisis Penyimpangan Nada",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.363934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bersih-bersih-mingguan.md",
+      "title": "Firaun, Debu, dan Sapu Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.363934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bersin.md",
+      "title": "Firaun yang Bersin di Tengah Ritual Rahasia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.364935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-beruang.md",
+      "title": "Firaun, Beruang, dan Masalah Serius di Gudang Gandum",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.364935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bicara-cepat.md",
+      "title": "Firaun yang Bicara Seperti Lelang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.364935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bintang-jatuh.md",
+      "title": "Konspirasi Firaun dan Bintang Jatuh",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.366432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-bintang-laut.md",
+      "title": "Firaun, Bintang Laut, dan Misteri Garam yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.366432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-biografi.md",
+      "title": "Biografi Rahasia Firaun yang Tidak Suka Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.367525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bioluminescence.md",
+      "title": "Cahaya Rahasia Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.367525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-biskuit.md",
+      "title": "Misteri Firaun dan Biskuit yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.368404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bisnis-kripto-abal-abal.md",
+      "title": "Firaun Baru di Tengah Gurun Kripto",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.368895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bola-plastik.md",
+      "title": "Firaun dan Revolusi Olahraga Plastik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.368895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bonus-pembelian.md",
+      "title": "Diskon Piramida dan Bonus Sebuah Sphinx",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.369810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Firaun Penggemar Diet Ketat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.370301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-buah-labu.md",
+      "title": "Labu yang Memecahkan Misteri Sphinx",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.370301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-buah-segar.md",
+      "title": "Firaun, Buah Segar, dan Rahasia Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.371302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-budaya-amerika-americana.md",
+      "title": "Firaun Mesir di Kota Kecil Amerika: Misteri Musik Jazz dan Mumi Nyasar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.371302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-budaya-jepang.md",
+      "title": "Ketika Firaun Belajar Membuat Sushi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.371302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-budaya-mesir-kuno.md",
+      "title": "Konspirasi Kubus Pasir Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.372712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-budaya-mesopotamia-kuno.md",
+      "title": "Firaun yang Terjebak Perjanjian Dagang Paling Absurd dalam Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.372712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-budaya-viking.md",
+      "title": "Roti Firaun dan Helm Viking",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.373574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Firaun untuk Menjadi Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.373574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-bulan-purnama.md",
+      "title": "Firaun yang Tersandung Bulan Purnama",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.373574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-burung-bangau.md",
+      "title": "Bangau di Balik Takdir Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.374926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-burung-merak.md",
+      "title": "Misteri di Balik Parade Burung Merak Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.375416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-burung-merpati-pos.md",
+      "title": "Merpati Pos Firaun dan Revolusi Surat Lintas Gurun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.375416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-burung-pemakan-bangkai.md",
+      "title": "Konferensi Rahasia Firaun dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.375416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-burung-unta.md",
+      "title": "Burung Unta, Firaun, dan Konspirasi Pasir yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.376716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-cabai.md",
+      "title": "Misteri Cabai Kerajaan di Mesir Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.376716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Balik Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.377908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-cegukan.md",
+      "title": "Firaun yang Cegukan Sepanjang Dinasti",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.378366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cincin Emas di Piramida Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.378366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-cerita-pendek.md",
+      "title": "Misteri Sandal Firaun dan Klub Sastra Rahasia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.379368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap Raja Tutankhamun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.379714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Wagyu Firaun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.379714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-danau.md",
+      "title": "Rahasia Danau yang Tidak Pernah Mengering",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.380715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-daur-ulang.md",
+      "title": "Daur Ulang ala Firaun yang Hebat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.380715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-desain-font.md",
+      "title": "Firaun dan Font Hieroglif yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.380715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-desain-logo.md",
+      "title": "Logo Firaun dan Kontroversi Desain Ulang Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.382160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-dinding-tembok.md",
+      "title": "Misteri Tembok Firaun dan Tukang Batu yang Melawan Takdir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.382628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-donasisumbangan.md",
+      "title": "Rahasia Patung Firaun dan Kampanye Amal Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.382628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-dosen-filsafat.md",
+      "title": "Perdebatan di Piramida: Firaun dan Dosen Filsafat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.383535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-drama-berseri.md",
+      "title": "Firaun yang Terjebak dalam Produksi Drama Berseri",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.384023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-drama-sekolah.md",
+      "title": "Firaun di Tengah Kompetisi Seni Sekolah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.384537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-drum-alat-musik.md",
+      "title": "Firaun dan Misteri Drum Kosong",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.384537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ekonomi-global.md",
+      "title": "Firaun Mesir dan Seminar Ekonomi Global yang Tidak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.384537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ensiklopedia.md",
+      "title": "Ensiklopedia Firaun dan Misteri Catatan Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.385953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-es-krim.md",
+      "title": "Kutukan Firaun dan Misteri Mesin Pendingin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.385953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-es-teh.md",
+      "title": "Es Teh Firaun dan Konspirasi Terbesar di Lembah Nil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.385953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-etalase-toko.md",
+      "title": "Firaun dan Etalase Toko: Kisah Peradaban yang Salah Tempat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.387420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-fairytaledongeng.md",
+      "title": "Pangeran Firaun dan Sepatu Kaca yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.387420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-fans-club.md",
+      "title": "Klub Penggemar Firaun dan Kompetisi Kostum Terheboh",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.388251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Politik di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.388853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-film-berbiaya-murah.md",
+      "title": "Ketika Firaun Bertemu Film Berbiaya Rendah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.388853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-film-kartun.md",
+      "title": "Saat Firaun Menjadi Konsultan Film Kartun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.388853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-fosil.md",
+      "title": "Rahasia Firaun dan Fosil yang Mengganggu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.390177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-funitur-jenis-baru.md",
+      "title": "Ketika Firaun Menciptakan Sofa Revolusioner",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.390177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-galaksi-bintang.md",
+      "title": "Langit Malam di Atas Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.391179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-game-komputer.md",
+      "title": "Ketika Firaun Menjadi Pro Player",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.391179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gang-kecil.md",
+      "title": "Gang Kecil dan Misteri Firaun yang Sangat, Sangat Tertunda",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.391179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Makam Raja",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.393371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gas-mulia.md",
+      "title": "Firaun, Gas Mulia, dan Kompetisi Nafas Terakhir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.393371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gaun-malam.md",
+      "title": "Gaun Malam Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.394272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gaya-hidup-alternatif.md",
+      "title": "Firaun Vegan dan Sekte Penyembah Kale",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.394761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gaya-potongan-rambut.md",
+      "title": "Klub Rambut Firaun dan Misteri Segitiga Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.395242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gedung-bertingkat.md",
+      "title": "Firaun yang Ingin Membangun Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.395242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gelembung-sabun.md",
+      "title": "Rahasia Gelembung Sabun Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.395242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-geografi.md",
+      "title": "Peta Harta Pharaoh dan Sandal yang Tertukar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.396513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gerakan-lambat.md",
+      "title": "Misteri Tari Lamban di Balik Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.396513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gerhana-bulan.md",
+      "title": "Konspirasi Firaun dan Gerhana Bulan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.397715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gerimis.md",
+      "title": "Petualangan Gerimis di Tengah Gurun Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.398299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gitar.md",
+      "title": "Rahasia Firaun dan Solo Gitar yang Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.398299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Kutukan Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.399228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-gosip-selebriti.md",
+      "title": "Rahasia Tabloid Pasir: Firaun, Hollywood, dan Sandal Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.399228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-gunung-berapi.md",
+      "title": "Firaun, Gunung Api, dan Konspirasi yang Melelehkan Logika",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.399228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-halilintar.md",
+      "title": "Raja Guruh dan Kode Rahasia Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.400518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-halte-bus.md",
+      "title": "Firaun Menunggu Bus",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.401253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-hantu.md",
+      "title": "Hantu Firaun dan Kontrak Renovasi Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.401759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-harapan.md",
+      "title": "Firaun di Tengah Dilema Kubah Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.402277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-harmonika.md",
+      "title": "Misteri Harmonika Firaun dan Kompetisi Akbar Seruling Gurun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.402277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-harta-karun.md",
+      "title": "Misteri Sandal Firaun dan Harta Karun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.403279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-helm.md",
+      "title": "Firaun Mesir dan Helm Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.403279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-hewan-purba.md",
+      "title": "Firaun yang Menemukan Dinosaurus",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.403279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-hujan-es.md",
+      "title": "Firaun, Hujan Es, dan Revolusi Payung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.404610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-hukum-fisika.md",
+      "title": "Firaun, Piramida, dan Kecepatan Cahaya yang Mengejutkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.404610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-huruf-huruf-baru-di-alfabet.md",
+      "title": "Keberadaan Firaun dan Alfabet yang Hilang di Pasir Waktu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.405624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-hutan-lebat.md",
+      "title": "Misteri Hutan Lebat dan Firaun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.406627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-hutan-yang-lebat.md",
+      "title": "Rahasia Firaun dan Hutan yang Salah Lokasi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.406627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-ikan-asin.md",
+      "title": "Misteri Ikan Asin di Piramida Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.406627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ikan-hias.md",
+      "title": "Misteri Akuarium Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.407628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-ikan-hiu.md",
+      "title": "Rahasia Firaun dan Klub Renang Hiu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.407628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-ikan-mas.md",
+      "title": "Rahasia Raja Mesir dan Ikan Mas Terakhir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.408947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-isi-dompet.md",
+      "title": "Misteri Dompet yang Mengubah Sejarah Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.410966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-isi-kulkas.md",
+      "title": "Misteri Roti Tawar dalam Makam Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.410966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-isyarat-tangan.md",
+      "title": "Konferensi Bahasa Isyarat di Piramida Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.410966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-iuran-warga.md",
+      "title": "Firaun, Iuran Warga, dan Masalah Koin Terkutuk",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.412352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-jalan-buntu.md",
+      "title": "Labirin Firaun dan Dilema Tukang Kebun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.412352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-jasa-pencucian.md",
+      "title": "Rahasia Mesir Kuno dan Laundry Profesional",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.413590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-jejak-kaki.md",
+      "title": "Jejak Kaki di Gurun Pasir Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.414133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-joged-dangdut.md",
+      "title": "Firaun Mesir dan Joged Dangdut dalam Sekelumit Kesalahpahaman Arkeologis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.414648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-junk-food.md",
+      "title": "Ketika Firaun Menemukan Kentang Goreng",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.415192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kabut-tebal.md",
+      "title": "Kabut Tebal di Lembah Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.415192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kacamata-baca.md",
+      "title": "Firaun yang Kehilangan Kacamata",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.416117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kacamata.md",
+      "title": "Firaun, Kacamata, dan Kebenaran yang Kabur",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.416117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kaligrafi.md",
+      "title": "Misteri Firaun dan Spidol Ajaib",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.416117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kamus.md",
+      "title": "Misteri Kamus yang Tertinggal di Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.417594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kantin-sekolah.md",
+      "title": "Firaun yang Tersesat di Kantin Sekolah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.417594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kantong-baju.md",
+      "title": "Firaun, Kantong Baju, dan Misteri Jahitan Bersejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.418497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kapal-karam.md",
+      "title": "Kapal Karam dan Firaun yang Salah Era",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.418497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kapal-pesiar.md",
+      "title": "Rahasia Firaun dan Klub Eksklusif Kapal Pesiar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.419513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kapal-selam.md",
+      "title": "Kapal Selam dan Dilema Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.420085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-karakter-NPC.md",
+      "title": "Firaun yang Terjebak dalam Simulasi Game",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.420559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Piramida Keempat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.421561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-keadaan-distopia.md",
+      "title": "Piramida Khayal dan Kantin Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.421561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-keadaan-utopia.md",
+      "title": "Firaun yang Terjebak dalam Utopia yang Membosankan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.421561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kebahagiaan.md",
+      "title": "Firaun dan Kebahagiaan dalam Proyek Piramida Absurd",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.422824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kebijakan-pajak-baru.md",
+      "title": "Firaun, Pajak, dan Revolusi Sandal di Sungai Nil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.423355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kebingungan.md",
+      "title": "Firaun, Kalender, dan Keajaiban Administrasi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.423355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kebosanan.md",
+      "title": "Firaun yang Bosan dan Kompetisi Pengecat Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.424357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kebun-sayur.md",
+      "title": "Kebun Sayur Firaun dan Misteri Kubis Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.424702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kecambah.md",
+      "title": "Kecambah yang Membawa Kutuk Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.424702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kedinginan.md",
+      "title": "Firaun Beku dan Keajaiban Teknologi Tutankhamen",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.425704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kegalauan.md",
+      "title": "Firaun, Kegalauan, dan Dilema Piramida yang Terlalu Besar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.425704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kegiatan-merambah-pantai.md",
+      "title": "Firaun dan Misteri Pasir Pantai yang Tidak Bisa Dibersihkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.425704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kehabisan-persediaan.md",
+      "title": "Krisis Granit di Kerajaan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.427664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kehausan.md",
+      "title": "Keajaiban Kehausan Firaun: Sebuah Kisah Kacau tentang Air dan Kekuasaan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.427664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kehidupan-santai.md",
+      "title": "Liburan Santai Firaun dan Misteri Menu Mewah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.427664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kekenyangan.md",
+      "title": "Kekenyangan Sang Firaun: Sebuah Misteri di Balik Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.429105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kelaparan.md",
+      "title": "Roti Firaun dan Konspirasi Keju Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.429531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kelelawar.md",
+      "title": "Konspirasi Malam di Piramida Ketiga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.430036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kelomanghermit-crab.md",
+      "title": "Firaun, Kelomang, dan Misteri Pasir yang Bergerak",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.430036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kendang-alat-musik.md",
+      "title": "Ketika Firaun Merasa Kehilangan Ritme",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.430036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kepanasan.md",
+      "title": "Firaun dan Dilema Matahari Tak Bersahabat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.431554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kepiting.md",
+      "title": "Rahasia Kepiting Firaun dan Peradaban Penuh Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.431554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.432556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-keripik.md",
+      "title": "Penemuan Besar Sang Firaun dan Misteri Keripik Renyah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.432556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kerupuk.md",
+      "title": "Konspirasi Kerupuk di Piramida Agung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.433321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kesepian.md",
+      "title": "Firaun dan Klub Rahasia Para Tukang Gali",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.434201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kisah-petualangan.md",
+      "title": "Misteri Sandal Emas Firaun dan Keledai Paling Cerdas di Mesir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.434201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kliping-berita.md",
+      "title": "Misteri Firaun dan Kliping Berita",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.435204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-koboi.md",
+      "title": "Firaun yang Tertukar dalam Duel Tengah Padang Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.435204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-koleksi-perangko.md",
+      "title": "Firaun, Prangko, dan Rahasia Besar Kantor Pos Mesir Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.435204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kombinasi-warna.md",
+      "title": "Misteri Warna-Warna Firaun dan Kodifikasi Gaun Tak Tertandingi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.436665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-komputer-kuantum.md",
+      "title": "Firaun, Komputer Kuantum, dan Kemelut Penanggalan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.437093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kopi-instan.md",
+      "title": "Firaun, Kopi Instan, dan Misteri Pagi yang Aneh",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.437586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kosmetik.md",
+      "title": "Rahasia Kecantikan Firaun dan Bubuk Misterius dari Tebing Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.437586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kota-bawah-tanah.md",
+      "title": "Firaun yang Kehilangan Tangga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.438525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kriteria-barang-mewah.md",
+      "title": "Firaun dan Barang Mewah di Lelang Nil Abad Ketiga Puluh",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.438525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kuda-terbang.md",
+      "title": "Kuda Terbang dan Firaun yang Tidak Suka Ketinggian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.439431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kuliner-ekstrim.md",
+      "title": "Firaun, Mumi, dan Sup Kalajengking Berbintang Lima",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.439431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kunang-kunang.md",
+      "title": "Rahasia Malam di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.439431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-kura-kura.md",
+      "title": "Misteri Firaun dan Kura-Kura Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.440669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-kursi-yg-nyaman.md",
+      "title": "Ketika Firaun Mencari Kursi yang Sempurna",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.440669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-lagu-pengantar-tidur.md",
+      "title": "Firaun yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.441811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lampu-hemat-energi.md",
+      "title": "Firaun, Lampu Hemat Energi, dan Misteri Cahaya Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.442304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lapangan-kosong.md",
+      "title": "Firaun yang Tersesat di Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.442304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lauk-pauk.md",
+      "title": "Firaun dan Kebab Rahasia Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.443313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-laut-dalam.md",
+      "title": "Konspirasi Firaun dan Monster Laut Dalam",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.443313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lelucon.md",
+      "title": "Firaun dan Misteri Papirus yang Tidak Sengaja Terbalik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.444307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-lemari-besi.md",
+      "title": "Misteri Firaun dan Lemari Besi yang Dilupakan Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.444307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-libur-panjang.md",
+      "title": "Firaun dan Masalah Kalender Liburan Nasional",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.444307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lorong-bawah-tanah.md",
+      "title": "Konspirasi Firaun dan Lorong yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.445372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-lukisan-abstrak.md",
+      "title": "Misteri Firaun dan Kuas Ajaib",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.445372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-lukisan-gua.md",
+      "title": "Konspirasi Lukisan yang Tertinggal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.447304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-lumba-lumba.md",
+      "title": "Misteri Kolam Renang Para Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.447977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-lupa.md",
+      "title": "Firaun Yang Lupa Apa Itu Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.448469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-makan.md",
+      "title": "Saat Firaun Mengatur Diet Rendah Karbohidrat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.448959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-makanan-fermentasi.md",
+      "title": "Kejatuhan Firaun Akibat Sebuah Kubis Asam",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.448959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mandi.md",
+      "title": "Rahasia Sabun Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.448959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-manusia-masa-depan.md",
+      "title": "Ketika Firaun dan Teknologi Masa Depan Bertemu di Gurun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.450365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-manusia-purba.md",
+      "title": "Piramida dan Teka-Teki Zaman Batu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.450365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-marketing.md",
+      "title": "Firaun dan Strategi Marketing Piramida Sempurna",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.450365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-martabak.md",
+      "title": "Rahasia Resep Kuno di Balik Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.450365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mata-uang-kuno.md",
+      "title": "Rahasia Firaun dan Krisis Ekonomi Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.452077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-matahari-terbenam.md",
+      "title": "Konferensi Strategi Firaun dan Matahari Terbenam",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.452575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-matahari-terbit.md",
+      "title": "Matahari Terbit dan Kontrak Kerajaan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.453058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-matematika.md",
+      "title": "Firaun yang Menghitung Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.453566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-memasak.md",
+      "title": "Resep Rahasia Firaun dan Kejadian Dapur yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.453566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-membaca-terbalik.md",
+      "title": "Dekrit Terbalik dan Misteri Sandwich Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.454465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-membaca.md",
+      "title": "Perpustakaan Rahasia Firaun dan Misteri Buku yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.454465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-mengantuk.md",
+      "title": "Sang Firaun yang Mengantuk Terjebak dalam Perdagangan Selimut",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.454465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mengetik.md",
+      "title": "Firaun yang Kehilangan Password",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.455766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-menguap-ngantuk.md",
+      "title": "Misteri Firaun Menguap dan Revolusi Pekerja Pyramid",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.455766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mental-baja.md",
+      "title": "Firaun, Mental Baja, dan Misteri Peninggalan Gym Mesir Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.457098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mikroskop.md",
+      "title": "Rahasia Mikroskop Firaun yang Mengubah Dunia Arkeologi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.457510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mimpi-buruk.md",
+      "title": "Malaikat Firaun dan Mimpi Buruk Paling Tidak Profesional di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.457510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-mimpi.md",
+      "title": "Firaun yang Terjebak dalam Mimpi Seseorang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.457510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-miniatur-hewan-plastik.md",
+      "title": "Misteri Miniatur Hewan di Makam Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.458512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-minuman-non-alkohol.md",
+      "title": "Teh Hibiscus Firaun dan Keajaiban yang Tidak Sengaja",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.458512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-minuman-soda.md",
+      "title": "Rahasia Soda Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.459732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-minyak-angin.md",
+      "title": "Rahasia Wanginya Ramses II",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.459732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-monitor-CRT-hitam-putih.md",
+      "title": "Firaun, Monitor CRT, dan Rahasia Kantor Arsip Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.461114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-msg-monosodium-glutamat.md",
+      "title": "Misteri Resep Rahasia Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.461463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-mumi-mesir.md",
+      "title": "Firaun yang Tidak Suka Jadi Mumi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.461463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-musik-instrumental.md",
+      "title": "Firaun yang Tergila-gila pada Oboe",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.462372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-musim-gugur.md",
+      "title": "Misteri Daun Gugur di Padang Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.462877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-nada-musik.md",
+      "title": "Simfoni Sembilan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.462877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-nafsu-makan.md",
+      "title": "Piramida, Sandal, dan Restoran Pertama di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.463880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-nasi.md",
+      "title": "Misteri Nasi di Piramida Agung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.463880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-naskah-kuno.md",
+      "title": "Naskah Rahasia Kucing Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.463880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-nelayan.md",
+      "title": "Nelayan dan Rencana Rahasia Firaun untuk Memancing",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.464880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-nostalgia.md",
+      "title": "Mesin Waktu Nostalgia untuk Firaun yang Lupa Wajahnya",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.464880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-novel-klasik.md",
+      "title": "Misteri Naskah yang Menggulingkan Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.466003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Firaun yang Bersin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.466527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-obat-nyamuk.md",
+      "title": "Firaun, Obat Nyamuk, dan Masalah Serius di Lembah Sungai Nil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.467006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-olahraga-tinju.md",
+      "title": "Firaun Tinju dan Misteri Sarung Tangan Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.467491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-otak-yang-cerdas.md",
+      "title": "Rahasia Terlarang di Piramida Firaun dan Otak Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.467976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Balap Kura-Kura di Era Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.468466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-papan-reklame.md",
+      "title": "Firaun dan Strategi Pemasaran Modern",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.468466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-paracetamol.md",
+      "title": "Paracetamol untuk Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.469552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pasar-tradisional.md",
+      "title": "Firaun dan Kompetisi Bawang Pasar Tradisional",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.469552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pedang-plastik.md",
+      "title": "Firaun, Pedang Plastik, dan Kompetisi Tahunan Penggali Kuburan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.469552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pejalan-kaki.md",
+      "title": "Firaun Mesir dan Misteri Zebra Penyeberangan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.470957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pelangi-sore.md",
+      "title": "Ketika Firaun Khufu Menemukan Pelangi Sore",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.471429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pembaca-berita.md",
+      "title": "Siaran Berita dan Firaun yang Tertukar Identitas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.471921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-penemuan-bersejarah.md",
+      "title": "Kutukan Sandwich Keju Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.471921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pengetahuan-trivia.md",
+      "title": "Kuis Tengah Malam di Piramida: Firaun dan Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.472818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-penggemukan-ternak.md",
+      "title": "Rencana Firaun dan Program Penggemukan Ternak yang Tidak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.473447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-penghuni-apartemen.md",
+      "title": "Misteri Kucing Firaun di Lantai Tiga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.473447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-penghuni-gua.md",
+      "title": "Firaun dan Beban Penghuni Gua",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.474449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-penjual-kaki-lima.md",
+      "title": "Firaun dan Rahasia Nasi Goreng Jalanan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.474449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-penyakit-karangan.md",
+      "title": "Kanker Piramida dan Firaun yang Bersin",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.474449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-penyu.md",
+      "title": "Misteri Firaun dan Penyu Besar di Istana Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.475786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-perang-makanan.md",
+      "title": "Firaun dan Perang Makanan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.475786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.476922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-perbaikan-jalan.md",
+      "title": "Firaun Ramses dan Proyek Jalan Aspiratif",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.476922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-perbaikan-rumah.md",
+      "title": "Renovasi Piramida dan Pusingnya Kontraktor Zaman Kuno",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.477832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Rahasia Firaun dan Keputusan Tak Masuk Akal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.477832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-perikanan.md",
+      "title": "Firaun, Misteri Ikan, dan Dewa yang Tidak Sengaja",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.478835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-perisa-makanan-buatan.md",
+      "title": "Rahasia Aroma Keabadian Firaun Rameses",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.478835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-perjalaman-antariksa.md",
+      "title": "Misi Paling Membingungkan di Antariksa dan Sebuah Firaun yang Keras Kepala",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.478835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-perjalanan-darat.md",
+      "title": "Perjalanan Darat Firaun dan Kereta yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.480176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-perjalanan-laut.md",
+      "title": "Firaun dan Kapal Selam yang Tertukar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.480572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-perjalanan-udara.md",
+      "title": "Firaun, Pesawat, dan Misteri Boarding Pass",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.481065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-permainan-kartu.md",
+      "title": "Kartu Terakhir Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.481065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-permainan-sulap.md",
+      "title": "Firaun dan Pesulap dengan Jubah Warna Neon",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.482067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-permainan-ular-tangga.md",
+      "title": "Kuil Ular Tangga dan Rahasia Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.482424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-permen-coklat.md",
+      "title": "Misteri Pabrik Coklat di Lembah Para Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.482424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-permen-rasa-baru.md",
+      "title": "Firaun, Permen, dan Revolusi Rasa",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.483426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-persaingan-antar-kementrian.md",
+      "title": "Intrik Piramida dan Kompetisi Kementerian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.483426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-persilangan-hewan-antar-spesies.md",
+      "title": "Rahasia Firaun dan Laboratorium Bayangan di Bawah Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.483426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Firaun dan Kubis yang Membuat Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.484733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pesawat-antik.md",
+      "title": "Kode Rahasia di Balik Kursi Pesawat Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.484733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pesta-tidak-jelas.md",
+      "title": "Rencana Pesta Firaun dan Misteri Katering yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.485785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-peta-dunia.md",
+      "title": "Peta Dunia Firaun dan Rahasia Tanah yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.486489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-petir-menyambar.md",
+      "title": "Firaun, Petir, dan Sandal Kehidupan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.486489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-piano.md",
+      "title": "Firaun, Piano, dan Kompetisi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.487382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pikiran.md",
+      "title": "Pikiran Sang Firaun dan Dilema Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.487382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pintu-gerbang.md",
+      "title": "Firaun dan Pintu Gerbang yang Membingungkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.487382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-piring-terbang.md",
+      "title": "Persekongkolan Firaun dan Piring Terbang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.488736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pisau.md",
+      "title": "Pisau, Firaun, dan Seminar Memasak Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.489184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pistol-air.md",
+      "title": "Firaun, Pistol Air, dan Misteri Ruang Lembap",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.489184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pizza.md",
+      "title": "Ketika Firaun Memesan Pizza dan Sejarah Berubah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.490186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-plester-luka.md",
+      "title": "Firaun, Plester Luka, dan Misteri Piramida yang Tidak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.490186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pohon-tertinggi.md",
+      "title": "Misteri Pohon Firaun yang Menolak Tumbang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.490186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-politik-nasional.md",
+      "title": "Firaun di Tengah Sidang Paripurna",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.491590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-pomade.md",
+      "title": "Rahasia Rambut Licin Firaun Ramses dan Konspirasi Pomade",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.491590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-poster-pengumuman.md",
+      "title": "Rahasia Poster Pengumuman yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.491590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-printer-makanan-3D.md",
+      "title": "Firaun dan Printer Makanan Tercanggih di Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.492970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-procrastination.md",
+      "title": "Firaun yang Menunda-Nunda Pembangunan Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.493424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-protein-shake.md",
+      "title": "Firaun, Pyramid Gym, dan Badai Protein Shake",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.493424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-pupuk-kandang.md",
+      "title": "Misteri Pupuk Kandang di Piramida Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.494409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-putri-duyung.md",
+      "title": "Sekelumit Drama Perundingan Firaun dan Putri Duyung",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.494903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-rakit.md",
+      "title": "Rakit Firaun dan Rahasia Sungai Lepas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.495394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Firaun Menemukan Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.495886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu Firaun yang Raib",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.495886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ramuan-minuman.md",
+      "title": "Rahasia Minuman Firaun dan Konferensi Tingkat Tinggi di Kairo",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.496888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-ransum-makanan.md",
+      "title": "Firaun dan Ransum yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.496888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rasa-malas.md",
+      "title": "Firaun yang Terjebak di Kursi Santai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.496888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-rasa-penasaran.md",
+      "title": "Misteri Catur Firaun dan Pasir yang Selalu Menang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.498413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rasi-bintang.md",
+      "title": "Misteri Horoskop Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.498413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-rawa-yang-seram.md",
+      "title": "Firaun di Rawa Misterius",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.499329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rejeki-nomplok.md",
+      "title": "Keajaiban Firaun dan Lotre Paling Absurd di Abad Ini",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.499815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-reklamasi-pantai.md",
+      "title": "Proyek Reklamasi Pantai Firaun Khufu",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.500302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rempah-rempah.md",
+      "title": "Perjalanan Mustahil Sang Firaun dan Masalah Rempah-Rempah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.500786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rental-kendaraan-aneh.md",
+      "title": "Misteri Mobil Tiga Roda di Gurun Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.500786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-resep-nenek.md",
+      "title": "Rahasia Sup Firaun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.501788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-restoran.md",
+      "title": "Firaun dan Restoran yang Menghidangkan Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.501788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-ribuan-akun-gmail.md",
+      "title": "Misteri Firaun, Piramida, dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.501788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-robot.md",
+      "title": "Firaun dan Robot yang Terjebak Masalah Administrasi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.503268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-rumah-kosong.md",
+      "title": "Firaun, Rumah Kosong, dan Misteri Tukang Kunci",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.503772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-rusa.md",
+      "title": "Rusa Yang Menyimpan Rahasia Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.504257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sambal-pedas.md",
+      "title": "Firaun, Sambal Pedas, dan Misteri yang Membara",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.504742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Firaun dan Samurai yang Terjebak dalam Diplomasi yang Mustahil",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.505270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sarung-tangan.md",
+      "title": "Firaun, Sarung Tangan, dan Konspirasi Pasir Zaman",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.505270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-science-fiction.md",
+      "title": "Misteri Piramida dan Teknologi Peninggalan Luar Angkasa",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.505270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sejarah.md",
+      "title": "Misteri Tertinggalnya Sandal Firaun di Bazaar Memphis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.506746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sekolah-bagi-calon-supervillain.md",
+      "title": "Rahasia Besar di Balik Akademi Mistik Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.506746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-selfie.md",
+      "title": "Firaun, Selfie, dan Rahasia yang Tersimpan di Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.507863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-semak-belukar.md",
+      "title": "Firaun dan Semak Belukar yang Selalu Ada di Tempat yang Salah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.508357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-semboyan-perusahaan.md",
+      "title": "Semboyan Perusahaan di Piramida Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.508842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-senapan-mainan.md",
+      "title": "Senapan Mainan dan Firaun yang Terlalu Suka Kompetisi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.508842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-seniman-jalanan.md",
+      "title": "Firaun dan Graffiti di Pasar Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.509776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sepatu-berhak-tinggi.md",
+      "title": "Firaun, Sandal Emas, dan Sepatu Hak Tinggi yang Salah Tempat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.509776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sepatu-roda.md",
+      "title": "Firaun Sepatu Roda dan Kompetisi Terbesar di Lembah Para Raja",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.510690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kutukan Firaun yang Gagal Total",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.510690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-serangan-hama.md",
+      "title": "Ketika Firaun dan Tikus Bertempur dalam Drama Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.511889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-serangga.md",
+      "title": "Misteri Padang Pasir dan Serangan Belalang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.512391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-siaran-radio.md",
+      "title": "Firaun FM Suara Gurun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.512391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sinar-laser.md",
+      "title": "Firaun Laser yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.513343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-singkongubi.md",
+      "title": "Misteri Ubi Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.513834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sinyal-asap.md",
+      "title": "Ketika Firaun Memutuskan Berkomunikasi dengan Sinyal Asap",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.514357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sirkus.md",
+      "title": "Firaun dan Sirkus: Sandal Emas Sang Penghibur",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.514841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sistem-operasi-DOS.md",
+      "title": "Ketika Firaun Menemukan DOS di Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.514841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sketsa-wajah.md",
+      "title": "Misteri Firaun dan Sketsa Wajah yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.515843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-skripsi-mahasiswa.md",
+      "title": "Rahasia Firaun di Balik Tesis yang Gagal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.515843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-soto-jenis-baru.md",
+      "title": "Firaun, Soto, dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.515843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sound-effects.md",
+      "title": "Firaun, Efek Suara, dan Misteri Amplop Emas",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.517207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-spidol-warna.md",
+      "title": "Firaun, Spidol, dan Seni yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.517207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Stempel Terakhir Firaun dan Kebingungan SD Cahaya Cemerlang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.518209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-suara-atau-jejak-hewan.md",
+      "title": "Misteri Firaun dan Suara Misterius dari Padang Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.518209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-suara-bising.md",
+      "title": "Firaun dan Kehebohan Mesin Pengganggu Keabadian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.518992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-suara-jangkrik.md",
+      "title": "Firaun yang Kehilangan Suara Jangkriknya",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.519581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sumber-energi.md",
+      "title": "Rahasia Firaun dan Panel Surya yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.520079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sumpit.md",
+      "title": "Misteri Sumpit Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.520079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-sungai.md",
+      "title": "Firaun, Sungai, dan Kontrak yang Tidak Boleh Basah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.521080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-sunyi-senyap.md",
+      "title": "Firaun yang Menemukan Kesunyian",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.521080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-supermarket.md",
+      "title": "Diskon Abadi di Lorong Piramida",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.521080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-supernova-bintang.md",
+      "title": "Firaun yang Nyaris Meluncurkan Supernova",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.522483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-surat-dalam-botol.md",
+      "title": "Firaun, Botol, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.522483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-surplus-panen.md",
+      "title": "Lumbung Gandum Firaun dan Konspirasi Kumbang Suci",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.523695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-suvenir-wisata.md",
+      "title": "Firaun, Suvenir, dan Dilema Wisatawan Modern",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.524285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-taman-bunga-liar.md",
+      "title": "Firaun yang Terobsesi dengan Botani",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.525284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tambak-ikan.md",
+      "title": "Firaun, Tambak Ikan, dan Sebuah Rencana yang Nyaris Epik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.525284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tanaman-karnivora.md",
+      "title": "Kebun Rahasia Firaun dan Komplotan Karnivora",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.525284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tanaman-langka.md",
+      "title": "Misteri Firaun dan Tanaman Hiperaktif",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.526486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Firaun dan Tomat Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.526486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tanda-baca-tambahan.md",
+      "title": "Firaun dan Masalah Tanda Baca yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.527689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tanda-tangan.md",
+      "title": "Konspirasi Firaun dan Tanda Tangan Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.528172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tarian-hujan.md",
+      "title": "Firaun yang Menari dengan Hujan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.528656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tas-belanja.md",
+      "title": "Perjalanan Tas Belanja Firaun ke Pasar Modern",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.528656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tata-bahasa.md",
+      "title": "Firaun, Kata Kerja, dan Kekacauan Gramatikal",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.529554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-teka-teki.md",
+      "title": "Misteri Sandal Emas Firaun Senutep",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.530073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-telegram.md",
+      "title": "Misteri Telegram Firaun dan Kemacetan Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.530073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-telepati.md",
+      "title": "Pengacau Pikiran Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.530073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-telur-mata-sapi.md",
+      "title": "Firaun, Telur Mata Sapi, dan Revolusi Sarapan Kerajaan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.531518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tenaga-nuklir.md",
+      "title": "Firaun, Nuklir, dan Konferensi Energi Paling Kacau Sepanjang Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.531518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-teropong.md",
+      "title": "Firaun yang Menemukan Sebuah Teropong",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.532569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tersandung.md",
+      "title": "Kisah Firaun dan Sandungan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.532569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tidur.md",
+      "title": "Firaun yang Lelah dengan Kekuasaan",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.533571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-toko-buku-loak.md",
+      "title": "Misteri Kitab Firaun dan Toko Buku Loak",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.533571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tokoh-figuran.md",
+      "title": "Misteri Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.533571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju di Era Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.534755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-traktiran.md",
+      "title": "Traktiran Epik di Istana Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.535275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-traktor.md",
+      "title": "Traktor Firaun dan Misteri Ladang Pasir",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.535275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-trenggiling.md",
+      "title": "Firaun dan Trenggiling yang Menyusun Rencana Besar",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.535275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-tulisan-sandi.md",
+      "title": "Firaun yang Terlalu Pintar untuk Sandi Sendiri",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.536711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Misteri Piramida yang Salah Kaprah",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.536711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-udara-pegunungan.md",
+      "title": "Firaun di Puncak Gunung dan Dilema Udara Tipis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.538072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan Sang Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.538687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-vampir.md",
+      "title": "Malam Panjang di Piramida Ketiga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.539251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-vitamin-C.md",
+      "title": "Jeruk, Piramida, dan Misteri Kekuasaan Firaun",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.539251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-waktu.md",
+      "title": "Jam Pasir yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.539251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-warung-pojok.md",
+      "title": "Firaun dan Warung Pojok: Mitos Pecel Lele Abadi",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.540854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Firaun dan Werehyena yang Terungkap di Dataran Giza",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.540854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-wisata-alam.md",
+      "title": "Firaun, Wisata Alam, dan Misteri Panduan Paling Nyentrik",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.541856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "firaun-mesir-wisata-kota.md",
+      "title": "Tur Kota Bersama Firaun Khufu: Panduan Wisata yang Tak Terduga",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.542446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-zebra.md",
+      "title": "Firaun, Zebra, dan Sekelompok Penggali yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.542446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-zombie.md",
+      "title": "Peradaban yang Terbangun dari Tidur Panjang",
+      "path": "chatgpt/benda/Firaun Mesir/firaun-mesir-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.543356+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1720,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1720,
+  "lastUpdated": "2025-05-09T03:21:21.597186+00:00"
+}

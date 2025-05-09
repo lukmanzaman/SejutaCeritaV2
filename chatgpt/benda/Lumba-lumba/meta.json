@@ -1,0 +1,3512 @@
+{
+  "name": "Lumba-lumba",
+  "path": "chatgpt/benda/Lumba-lumba",
+  "files": [
+    {
+      "name": "lumba-lumba-Ayam.md",
+      "title": "Konferensi Perdamaian di Kolam Renang Komunitas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.336686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Balon-Udara.md",
+      "title": "Sekolah Lumba-Lumba dan Rahasia Balon Udara",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.338046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Ban-Bekas.md",
+      "title": "Persekongkolan Lumba-Lumba dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.338046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Bantal-Guling.md",
+      "title": "Konspirasi Lumba-Lumba dan Bantal Guling di Tepi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.339328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Batu-Bata.md",
+      "title": "Lomba Lumba-Lumba dan Batu Bata",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.339328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Bawang-Putih.md",
+      "title": "Lumba-Lumba dan Bawang Putih dalam Sebuah Konferensi Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.340416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Bebek.md",
+      "title": "Konspirasi Akbar di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.340416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Beras.md",
+      "title": "Konspirasi Rahasia Lumba-Lumba dan Beras",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.341419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca yang Mengubah Nasib Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.341419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Hilang di Koloni Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.341419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Bunga-Mawar.md",
+      "title": "Festival Mawar dan Lumba-Lumba yang Penuh Misteri",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.341419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Cendol.md",
+      "title": "Kompetisi Cendol Bawah Laut dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.342749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Cermin.md",
+      "title": "Lumba-Lumba, Cermin, dan Konferensi Pecinta Keanehan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.342749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Cokelat-Batangan.md",
+      "title": "Lumba-Lumba dan Konspirasi Cokelat Batangan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.342749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Daftar-belanja.md",
+      "title": "Ketika Lumba-Lumba Membantu Anda Berbelanja",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.343993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Dasi-Kupu-kupu.md",
+      "title": "Konferensi Dasi Kupu-Kupu dan Lumba-Lumba yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.343993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Donat.md",
+      "title": "Lumba-Lumba, Donat, dan Konspirasi Sarapan Pagi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.345151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Drama-Radio.md",
+      "title": "Drama Radio yang Ditulis oleh Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.345151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Ember-air.md",
+      "title": "Operasi Rahasia Lumba-Lumba Ember",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.346173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Gamelan.md",
+      "title": "Rahasia Lumba-Lumba dan Orkestra Gamelan Bawah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.346173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Gelas.md",
+      "title": "Lumba-Lumba, Gelas, dan Kompetisi Minum Tercepat di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.347427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Gudang.md",
+      "title": "Gudang Penuh Rahasia dan Lumba-Lumba yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.347427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Halaman-rumah.md",
+      "title": "Lumba-Lumba di Tengah Halaman: Sebuah Petualangan Ekstra-Aneh",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.347427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Ikan-tuna.md",
+      "title": "Perjamuan Rahasia di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.347427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Jalan-Setapak.md",
+      "title": "Misteri Lumba-Lumba di Jalan Setapak Pinggir Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.350052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Jam-Dinding.md",
+      "title": "Lumba-Lumba yang Tertidur di Tengah Waktu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.350052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Jendela.md",
+      "title": "Strategi Jendela dan Lumba-Lumba yang Tidak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.351058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Jeruk.md",
+      "title": "Lumba-lumba dan Jeruk Konspirasi Jeruk Tropicana",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.351385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kacang.md",
+      "title": "Lumba-Lumba dan Kacang: Sebuah Investigasi yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.351385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kalkulator.md",
+      "title": "Seminar Rahasia Matematika Bawah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.352399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kambing.md",
+      "title": "Konspirasi di Balik Suara Lumba-Lumba dan Kambing yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.352399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kasur.md",
+      "title": "Lumba-Lumba, Kasur, dan Misteri Tidur Nyenyak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.352399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kebun-binatang.md",
+      "title": "Komedi Lumba-Lumba dan Kebun Binatang Paling Gila Tahun Ini",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.353421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Keju.md",
+      "title": "Keju yang Menyelamatkan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.354444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kendi-Tanah-Liat.md",
+      "title": "Lumba-Lumba dan Kendi Tanah Liat: Petualangan di Laut yang Tidak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.354444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kentang-Goreng.md",
+      "title": "Sebuah Kafe Pinggir Pantai dan Konspirasi Kentang Goreng",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.355465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kerajinan-tangan.md",
+      "title": "Klub Lumba-Lumba dan Seni Origami Terhebat di Pantai Selatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.355465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Keranjang.md",
+      "title": "Lumba-lumba dan Keranjang di Tengah Konspirasi Toko Roti",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.356498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kereta-Api.md",
+      "title": "Kereta Api, Lumba-Lumba, dan Misteri Jalur Pantai yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.356498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kertas.md",
+      "title": "Strategi Lumba-Lumba dan Kertas dalam Kekacauan Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.356498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin dan Seekor Lumba-Lumba yang Terjebak di Apartemen",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.357522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kopi-Bubuk.md",
+      "title": "Konspirasi Aroma Laut dan Kopi Bubuk",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.357522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Korek-Api.md",
+      "title": "Pengajaran Menyelam Lumba-Lumba dan Korek Api",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.358558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Kue-lebaran.md",
+      "title": "Lumba-Lumba dan Keajaiban Kue Lebaran",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.358558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Kunci-Gembok.md",
+      "title": "Misteri Lumba-Lumba dan Kunci Gembok yang Tidak Lazim",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.358558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Lampu-Minyak.md",
+      "title": "Lumba-Lumba, Lampu Minyak, dan Rahasia Pemandu Wisata Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.359586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Lem-Uhu.md",
+      "title": "Masalah Perekat Hati di Laut Biru",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.359586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Lilin.md",
+      "title": "Lumba-Lumba, Lilin, dan Konferensi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.360614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Lonceng.md",
+      "title": "Lumba-Lumba dan Rahasia Lonceng Pantai Norwood",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.361640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Madu-Murni.md",
+      "title": "Petualangan Rahasia Madu dan Lumba-Lumba di Teluk Penuh Intrik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.362073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Mainan-Anak-anak.md",
+      "title": "Lumba-Lumba yang Terjebak di Toko Mainan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.362073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Mangga.md",
+      "title": "Lumba-Lumba dan Konferensi Mangga Internasional",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.362982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Meja.md",
+      "title": "Konferensi Lumba-Lumba dan Meja: Sebuah Kegagalan Diplomasi yang Elegan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.362982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Laut Bersama Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.364077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Mie-Instan.md",
+      "title": "Lumba-Lumba dan Mie Instan di Tengah Konspirasi Lautan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.364077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Nanas-Kaleng.md",
+      "title": "Lumba-Lumba dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.364077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Nyamuk.md",
+      "title": "Ketika Lumba-Lumba dan Nyamuk Bertemu di Sebuah Konferensi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.365473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Obeng.md",
+      "title": "Sebuah Obeng, Seekor Lumba-lumba, dan Misteri di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.365473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Oreo.md",
+      "title": "Rapat Rahasia Lumba-Lumba dan Revolusi Oreo",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.365473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Pakan-Ternak.md",
+      "title": "Lumba-Lumba dan Pakan Ternak dalam Misi Penyelamatan yang Terselubung",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.366687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Paku.md",
+      "title": "Lumba-lumba dan Paku di Balik Layar Kompetisi Renang Sinkronisasi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.367170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Panci.md",
+      "title": "Rahasia Lumba-Lumba dan Panci Besi di Balik Kebun Botani",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.367170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Patung.md",
+      "title": "Festival Patung dan Lumba-Lumba yang Berakhir dengan Kehilangan Sepatu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.367170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Pelelangan.md",
+      "title": "Lumba-Lumba yang Mencuri Perhatian di Pelelangan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.368491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Permen-Karet.md",
+      "title": "Lumba-Lumba dan Permen Karet dalam Perburuan Rahasia Lautan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.368969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Piring.md",
+      "title": "Lumba-Lumba dan Piring dalam Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.368969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Pisang.md",
+      "title": "Konspirasi Pisang Tropikal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.369971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Pohon-kelapa.md",
+      "title": "Konferensi Rahasia di Tepi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.369971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Roti-Bakar.md",
+      "title": "Misteri Lumba-Lumba yang Memuja Roti Bakar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.369971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Roti-Tawar.md",
+      "title": "Operasi Rahasia di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.371309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sabun.md",
+      "title": "Sabun, Lumba-Lumba, dan Konspirasi di Laut Biru",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.371891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sandal-Jepit.md",
+      "title": "Lumba-Lumba, Sandal Jepit, dan Konvensi Rahasia di Teluk Tropis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.371891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sapi.md",
+      "title": "Persekongkolan Lumba-lumba dan Sapi dalam Misi Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.371891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Sapu-Lidi.md",
+      "title": "Lumba-Lumba di Kolam Renang dan Misteri Sapu Lidi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.373258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Selai-Kacang.md",
+      "title": "Konspirasi Lumba-Lumba dan Selai Kacang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.373258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Selang-Air.md",
+      "title": "Lumba-Lumba yang Terjebak dalam Seminar Plumbing",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.374153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Semangka.md",
+      "title": "Lumba-Lumba, Semangka, dan Misteri Laut Tropis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.374153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Sendok-garpu.md",
+      "title": "Lumba-Lumba dan Sendok Garpu dalam Kompetisi Kuliner Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.374153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sepatu.md",
+      "title": "Lumba-Lumba dan Sepatu di Pusat Pelatihan Renang Terkocak Se-Planet",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.376342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Setrika.md",
+      "title": "Lumba-Lumba dan Setrika di Balik Misteri Laundry Modern",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.376342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sikat-Gigi.md",
+      "title": "Konspirasi Lumba-Lumba dan Revolusi Kebersihan Gigi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.376342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sisir.md",
+      "title": "Kejutan Sisir di Konferensi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.377342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Sofa.md",
+      "title": "Penyelamatan Sofa di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.378139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Sosis.md",
+      "title": "Misteri Lumba-Lumba dan Sosis yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.378139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Sprei.md",
+      "title": "Lumba-Lumba Sprei dan Kasus Laundry yang Menghebohkan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.378139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Susu-Kaleng.md",
+      "title": "Lumba-Lumba dan Susu Kaleng di Tengah Konferensi Internasional",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.379346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Tanaman-hias.md",
+      "title": "Konferensi Rahasia Lumba-Lumba dan Tanaman Hias",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.379346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Lumba-Lumba yang Hampir Jadi Kepala Sekolah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.380494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Teh-Hijau.md",
+      "title": "Lumba-Lumba yang Menyukai Teh Hijau",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.380494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Telur-Asin.md",
+      "title": "Lumba-Lumba dan Konspirasi Telur Asin",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.380494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Tempe-Bacem.md",
+      "title": "Lumba-Lumba, Tempe Bacem, dan Konferensi Perdamaian Laut Jawa",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.381748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Terompet.md",
+      "title": "Lumba-Lumba, Terompet, dan Misi Rahasia di Kolam Renang Publik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.381748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Topi-Jerami.md",
+      "title": "Lumba-lumba di Balik Topi Jerami",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.382684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Uang-receh.md",
+      "title": "Lumba-Lumba, Uang Receh, dan Masalah Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.382684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Udang-Goreng.md",
+      "title": "Menu Rahasia di Kolam Lumba-lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.382684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-Wortel.md",
+      "title": "Lumba-Lumba dan Wortel di Balik Konspirasi Laut Tropis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.384147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-Yoghurt.md",
+      "title": "Misteri Luar Biasa di Balik Yoghurt dan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.384147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-action-figure.md",
+      "title": "Aksi Rahasia di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.384147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-akrobat.md",
+      "title": "Kompetisi Akrobat Lumba-Lumba Paling Dramatis di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.385480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-akuarium.md",
+      "title": "Konspirasi Lumba-Lumba dan Akuarium yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.385967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-album-foto.md",
+      "title": "Lumba-lumba dan Album Foto yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.385967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-alien-miskroskopis.md",
+      "title": "Lumba-Lumba dan Alkohol Alien Mikroskopis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.385967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-alternatif-dari-internet.md",
+      "title": "Konspirasi Lumba-Lumba dan Alternatif Internet",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.387251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-alun-alun.md",
+      "title": "Lumba-Lumba di Alun-Alun Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.387251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-alur-cerita.md",
+      "title": "Misteri Kursus Renang Lumba-lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.388253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-anggota-DPR.md",
+      "title": "Ketika Lumba-Lumba Menjadi Konsultan Legislasi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.388253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-angin-ribut.md",
+      "title": "Festival Lumba-Lumba dan Angin Ribut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.388253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-angin.md",
+      "title": "Lumba-Lumba dan Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.389472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-anjing-laut.md",
+      "title": "Misteri Kompetisi Renang Lumba-Lumba dan Anjing Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.390191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-arsip-digital.md",
+      "title": "Kehebohan Arsip Digital dan Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.390191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Senyum Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.390191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-asam-cuka.md",
+      "title": "Lumba-lumba dan Asam Cuka: Revolusi Kuliner Bawah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.391510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-asuransi-yang-tidak-umum.md",
+      "title": "Lumba-Lumba yang Mengasuransikan Hidupnya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.391510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-audisi-superhero.md",
+      "title": "Kompetisi Selam Lumba-Lumba dan Superhero Kelewat Serius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.391510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-awan-mendung.md",
+      "title": "Lumba-Lumba Yang Takut Dengan Awan Mendung",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.392511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-ayam-goreng.md",
+      "title": "Lumba-Lumba dan Misteri Ayam Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.392511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-badai-salju.md",
+      "title": "Lumba-Lumba Yang Terjebak di Kota Bersalju",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.392511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bajak-laut.md",
+      "title": "Bajak Laut dan Lumba-Lumba dalam Misi Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.393824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-baju-baru.md",
+      "title": "Lumba-lumba dan Baju Baru di Tengah Konferensi Kelautan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.393824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-baju-bekas.md",
+      "title": "Lumba-Lumba dan Revolusi Mode Bekas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.395505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-baju-hazmat.md",
+      "title": "Misi Rahasia di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.395505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bakso.md",
+      "title": "Lumba-Lumba, Bakso, dan Kompetisi yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.395505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-balsem-gosok.md",
+      "title": "Rencana Rahasia Klub Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.396508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-banjir.md",
+      "title": "Lumba-Lumba, Banjir, dan Proyek Rekayasa Hidrologi yang Gagal Total",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.396508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Lumba-lumba dan Penemuan Barang yang Tidak Berguna",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.397734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-barang-retro.md",
+      "title": "Festival Lumba-Lumba dan Kaset Walkman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.397734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-barang-teraneh-yang-dijual-online.md",
+      "title": "Lumba-Lumba dan Masalah Kursi Toilet Berbulu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.397734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bayangan.md",
+      "title": "Bayangan yang Takut Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.399049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bedak-talkum.md",
+      "title": "Konspirasi Talkum dan Lumba-Lumba yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.399049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bekal-makanan.md",
+      "title": "Lumba-Lumba yang Mengerti Etika Piknik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.399049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bekal-piknik.md",
+      "title": "Piknik yang Menjadi Perundingan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.400437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-belalang.md",
+      "title": "Seminar Rahasia Lumba-Lumba dan Belalang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.400437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-belanja-bulanan.md",
+      "title": "Lumba-Lumba yang Menginginkan Diskon",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.401349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-benda-luar-angkasa-supermassive.md",
+      "title": "Lumba-Lumba yang Menyusun Strategi Kosmik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.401349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-berenang.md",
+      "title": "Lumba-Lumba yang Mengelola Kelas Renang untuk Manusia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.402739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-berita-dunia.md",
+      "title": "Konferensi Internasional Lumba-Lumba dan Krisis Berita Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.402739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-berjalan-mundur.md",
+      "title": "Keajaiban Lumba-Lumba dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.402739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-berkedip.md",
+      "title": "Rahasia Lumba-Lumba dan Kedipan Misterius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.404133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-berkemah.md",
+      "title": "Perkemahan Lumba-Lumba di Teluk yang Suka Mengeluh",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.404133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-berkeringat.md",
+      "title": "Keringat Lumba-Lumba dan Misteri Sauna Laut Dalam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.405137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-berlari.md",
+      "title": "Kejadian Lumba-Lumba dan Pelari yang Terjebak di Kebingungan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.405137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bernyanyi.md",
+      "title": "Paduan Suara Bawah Laut yang Tanpa Sengaja Mengubah Pasar Saham",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.405137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bersih-bersih-mingguan.md",
+      "title": "Lumba-Lumba dan Persatuan Kebersihan Mingguan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.406559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bersin.md",
+      "title": "Lumba-Lumba dan Bersin: Sebuah Kisah yang Menggelitik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.406559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-beruang.md",
+      "title": "Restoran Hidangan Lumba-Lumba dan Beruang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.406559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bicara-cepat.md",
+      "title": "Strategi Lumba-Lumba dan Keributan Cepat di Tengah Kompetisi Memancing",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.407558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bintang-jatuh.md",
+      "title": "Lumba-Lumba dan Konspirasi Bintang Jatuh",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.407558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bintang-laut.md",
+      "title": "Perundingan Diplomasi Lumba-Lumba dan Bintang Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.408718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-biografi.md",
+      "title": "Memoar Lumba-Lumba yang Tak Pernah Tercatat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.408718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bioluminescence.md",
+      "title": "Misteri Lumba-Lumba yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.410720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-biskuit.md",
+      "title": "Rahasia Lumba-Lumba dan Biskuit Keramat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.411721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bisnis-kripto-abal-abal.md",
+      "title": "Strategi Lumba-Lumba dan Kripto Abal-Abal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.411721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bola-plastik.md",
+      "title": "Strategi Rahasia Lumba-Lumba dan Bola Plastik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.412932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-bonus-pembelian.md",
+      "title": "Lumba-Lumba dan Bonus Pembelian yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.413387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-buah-ara.md",
+      "title": "Konspirasi Lumba-Lumba dan Klub Buah Ara Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.413387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-buah-labu.md",
+      "title": "Lumba-Lumba dan Misteri Festival Labu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.414391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-buah-segar.md",
+      "title": "Lumba-Lumba dan Kode Rahasia Mangga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.414391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-budaya-amerika-americana.md",
+      "title": "Lumba-Lumba dan Rahasia Festival Jagung",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.415394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-budaya-jepang.md",
+      "title": "Sekolah Lumba-Lumba untuk Upacara Teh Samurai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.415394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-budaya-mesir-kuno.md",
+      "title": "Ketika Lumba-Lumba Merancang Piramida",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.416502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-budaya-mesopotamia-kuno.md",
+      "title": "Penemuan Tulisan Kuno yang Mengejutkan di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.416502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-budaya-viking.md",
+      "title": "Konspirasi Lumba-Lumba dan Helm Bertanduk",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.417579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Keselamatan Tak Terduga di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.417579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-bulan-purnama.md",
+      "title": "Lumba-Lumba dan Konspirasi Cahaya Bulan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.417579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-burung-bangau.md",
+      "title": "Ketika Lumba-Lumba dan Burung Bangau Membahas Kemacetan di Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.418787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-burung-merak.md",
+      "title": "Lumba-Lumba yang Terobsesi dengan Keindahan Burung Merak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.418787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Lumba-lumba dan Merpati Pos",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.419685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-burung-pemakan-bangkai.md",
+      "title": "Sekolah Diplomasi Burung Pemakan Bangkai dan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.419685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-burung-unta.md",
+      "title": "Konferensi Rahasia Lumba-lumba dan Burung Unta",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.419685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-cabai.md",
+      "title": "Rahasia Lumba-Lumba dan Cabai Superpedas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.421101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-catatan-kecil.md",
+      "title": "Misteri Lumba-Lumba dan Catatan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.421101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-cegukan.md",
+      "title": "Ketika Lumba-Lumba Menjadi Pakar Cegukan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.421101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konspirasi Lumba-Lumba di Tengah Destinasi Cincin",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.422418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-cerita-pendek.md",
+      "title": "Lumba-Lumba dan Konspirasi Kursi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.422842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-cerobong-asap.md",
+      "title": "Cerobong Asap dan Proyek Lumba-Lumba Terbang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.422842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-daging-sapi-wagyu-termahal.md",
+      "title": "Lumba-Lumba yang Terobsesi dengan Wagyu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.422842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-danau.md",
+      "title": "Danau Rahasia dan Lumba-Lumba yang Terjebak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.424153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-daur-ulang.md",
+      "title": "Konspirasi Lumba-Lumba dan Plastik yang Tak Tertolak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.424153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-desain-font.md",
+      "title": "Revolusi Tipografi di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.425154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-desain-logo.md",
+      "title": "Revolusi Logo di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.425154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-dinding-tembok.md",
+      "title": "Lumba-Lumba yang Menabrak Tembok Secara Filosofis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.425154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-donasisumbangan.md",
+      "title": "Lumba-Lumba, Donasi, dan Sebuah Ide yang Terlalu Cemerlang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.426482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-dosen-filsafat.md",
+      "title": "Teori Lumba-Lumba dan Keseimbangan Kehidupan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.426482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-drama-berseri.md",
+      "title": "Misteri Lumba-Lumba dan Drama Sabun Cuci Piring",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.427769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-drama-sekolah.md",
+      "title": "Di Balik Panggung dan Kolam: Drama Sekolah yang Berbuih",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.427769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-drum-alat-musik.md",
+      "title": "Konser Raksasa Lumba-Lumba di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.428615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ekonomi-global.md",
+      "title": "Ketika Lumba-Lumba Memutuskan Mengendalikan Ekonomi Global",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.428615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ensiklopedia.md",
+      "title": "Lumba-Lumba yang Membuka Perpustakaan Lautan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.428615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-es-krim.md",
+      "title": "Lumba-Lumba yang Mencari Vanilla",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.429937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-es-teh.md",
+      "title": "Konspirasi Lumba-Lumba dan Es Teh",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.429937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-etalase-toko.md",
+      "title": "Lumba-Lumba di Etalase Impian",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.430939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-fairytaledongeng.md",
+      "title": "Pangeran Lumba-Lumba dan Sepatu Kaca",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.430939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-fans-club.md",
+      "title": "Klub Rahasia Lumba-Lumba dan Misteri Hidung Basah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.430939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-fenomena-pasang-surut.md",
+      "title": "Konspirasi Lumba-Lumba dan Pasang Surut yang Lebih Rumit dari Catur 4 Dimensi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.431939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-film-berbiaya-murah.md",
+      "title": "Lumba-Lumba dan Rahasia Film Berbiaya Murah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.432649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-film-kartun.md",
+      "title": "Lumba-Lumba di Balik Layar Kartun",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.432649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-firaun-mesir.md",
+      "title": "Lumba-Lumba dan Firaun yang Kecewa",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.433651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-fosil.md",
+      "title": "Misteri Fosil Lumba-Lumba di Gunung Berapi Purba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.433651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-funitur-jenis-baru.md",
+      "title": "Lumba-Lumba dan Funitur Revolusioner di Pusat Kebingungan Global",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.434406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-galaksi-bintang.md",
+      "title": "Lumba-Lumba yang Bosan dengan Lautan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.434940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-game-komputer.md",
+      "title": "Lumba-Lumba dan Game Komputer: Sebuah Kisah Perdebatan yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.434940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gang-kecil.md",
+      "title": "Lumba-Lumba dan Konspirasi di Gang Buntu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.434940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-garam-himalaya.md",
+      "title": "Lumba-Lumba, Garam Himalaya, dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.436342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gas-mulia.md",
+      "title": "Lumba-Lumba yang Mengerti Helium",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.436342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gaun-malam.md",
+      "title": "Malam Gaun dan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.437345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gaya-hidup-alternatif.md",
+      "title": "Komunitas Lumba-Lumba Vegan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.437685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gaya-potongan-rambut.md",
+      "title": "Salon Lumba-Lumba dan Rahasia Potongan Rambut Terbaik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.437685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gedung-bertingkat.md",
+      "title": "Ketika Lumba-Lumba Memutuskan Berkarier di Real Estate",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.437685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gelembung-sabun.md",
+      "title": "Lumba-Lumba dan Gelembung Sabun dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.439266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-geografi.md",
+      "title": "Lumba-Lumba dan Misteri Garis Bujur yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.439266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gerakan-lambat.md",
+      "title": "Kejadian Mengherankan di Kolam Renang Kota Tranquilla",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.439266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gerhana-bulan.md",
+      "title": "Konspirasi Lumba-Lumba dan Gerhana Bulan yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.440345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gerimis.md",
+      "title": "Lumba-Lumba dan Gerimis di Tengah Keanehan Kota Pinggir Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.440345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gitar.md",
+      "title": "Konser Rahasia di Teluk Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.440345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Eksklusif di Teluk Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.441638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-gosip-selebriti.md",
+      "title": "Klub Eksklusif Lumba-Lumba dan Gosip Hollywood",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.442440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-gunung-berapi.md",
+      "title": "Sekolah Lumba-lumba di Lereng Gunung Berapi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.442440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-halilintar.md",
+      "title": "Lumba-Lumba yang Mengerti Rahasia Halilintar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.443442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-halte-bus.md",
+      "title": "Kisah Lumba-Lumba di Halte Bus",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.443804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-hantu.md",
+      "title": "Hantu di Kolam Renang Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.444290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-harapan.md",
+      "title": "Lumba-Lumba dan Sebuah Harapan yang Terlalu Besar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.444290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-harmonika.md",
+      "title": "Konser Lumba-Lumba dan Harmonika di Tengah Kekacauan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.444290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-harta-karun.md",
+      "title": "Petualangan Tak Terduga di Balik Lumba-Lumba dan Peta Butut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.445782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-helm.md",
+      "title": "Lumba-Lumba Helm dan Misteri di Balik Laut Dangkal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.445782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-hewan-purba.md",
+      "title": "Konspirasi Fosil Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.446784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-hujan-es.md",
+      "title": "Lumba-Lumba di Kolam Renang Kota dan Hujan Es yang Tak Pantas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.447165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-hukum-fisika.md",
+      "title": "Ketika Lumba-Lumba Memutuskan untuk Menantang Gravitasi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.447165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-huruf-huruf-baru-di-alfabet.md",
+      "title": "Lumba-Lumba dan Proklamasi Alfabet Baru",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.447165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-hutan-lebat.md",
+      "title": "Lumba-Lumba Yang Salah Tempat di Tengah Hutan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.448167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-hutan-yang-lebat.md",
+      "title": "Lumba-Lumba, Hutan, dan Sebuah Komite yang Mencurigakan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.448167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ikan-asin.md",
+      "title": "Lumba-Lumba Pemogok dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.449389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ikan-hias.md",
+      "title": "Konferensi Rahasia di Kolam Tropis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.449389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-ikan-hiu.md",
+      "title": "Konferensi Perdamaian Hiu dan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.449389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ikan-mas.md",
+      "title": "Festival Lumba-Lumba dan Ikan Mas yang Penuh Intrik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.450783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-isi-dompet.md",
+      "title": "Misteri Dompet di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.451275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-isi-kulkas.md",
+      "title": "Misi Rahasia Lumba-Lumba dan Kulkas Misterius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.451275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Lumba-Lumba dan Bahasa Tangan Universal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.452435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-iuran-warga.md",
+      "title": "Lumba-Lumba, Iuran Warga, dan Misteri Kolam Renang Publik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.452435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-jalan-buntu.md",
+      "title": "Strategi Brilian Lumba-Lumba di Jalan Buntu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.453438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-jasa-pencucian.md",
+      "title": "Lumba-Lumba Dalam Drama Jasa Cuci Profesional",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.453438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-jejak-kaki.md",
+      "title": "Kasus Jejak Misterius di Pantai Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.453438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-joged-dangdut.md",
+      "title": "Lumba-Lumba, Joged Dangdut, dan Konspirasi di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.454677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-junk-food.md",
+      "title": "Lumba-Lumba Vegetarian dan Perseteruan dengan Junk Food",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.454677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kabut-tebal.md",
+      "title": "Lumba-Lumba yang Tersesat dalam Kabut Sosial",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.455847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kacamata-baca.md",
+      "title": "Misteri Lensa Kehidupan di Teluk Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.455847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kacamata.md",
+      "title": "Misteri Kacamata Bawah Laut dan Kebijaksanaan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.455847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kaligrafi.md",
+      "title": "Mencari Huruf yang Hilang di Tengah Samudera",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.457256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kamus.md",
+      "title": "Lumba-Lumba yang Menguasai Bahasa Manusia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.457256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kantin-sekolah.md",
+      "title": "Misteri Lumba-Lumba di Kantin Sekolah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.457256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kantong-baju.md",
+      "title": "Operasi Rahasia di Akuarium Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.458652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kapal-karam.md",
+      "title": "Kapal Karam dan Kediktatoran Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.458652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kapal-pesiar.md",
+      "title": "Kapten Kapal dan Lumba-Lumba yang Jenius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.458652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kapal-selam.md",
+      "title": "Operasi Rahasia Lumba-Lumba dan Kapal Selam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.460022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-karakter-NPC.md",
+      "title": "Lumba-Lumba dan NPC di Taman Laut Virtual",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.460022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kaset-pita.md",
+      "title": "Konspirasi Lumba-Lumba dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.460022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-keadaan-distopia.md",
+      "title": "Lumba-Lumba dan Revolusi di Kota Bawah Air yang Kacau",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.461400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-keadaan-utopia.md",
+      "title": "Lumba-Lumba dan Impian Utopis yang Terlalu Serius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.461400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kebahagiaan.md",
+      "title": "Lumba-Lumba, Bahagia, dan Sebuah Konferensi yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.462286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kebijakan-pajak-baru.md",
+      "title": "Lumba-Lumba, Pajak, dan Revolusi di Balik Sirip",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.462785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kebingungan.md",
+      "title": "Lumba-Lumba dan Kebingungan di Tengah Konferensi Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.462785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kebosanan.md",
+      "title": "Hari Ketika Lumba-Lumba Menjadi Karyawan Magang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.462785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kebun-sayur.md",
+      "title": "Lumba-Lumba yang Mengelola Toko Kebun Sayur",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.464119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kecambah.md",
+      "title": "Strategi Rahasia Lumba-Lumba dan Kecambah Revolusioner",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.464119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kedinginan.md",
+      "title": "Lumba-Lumba yang Membenci Es Batu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.465121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kegalauan.md",
+      "title": "Lumba-Lumba dan Survei Nasional tentang Kegalauan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.465121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kegiatan-merambah-pantai.md",
+      "title": "Lumba-Lumba yang Terlalu Pintar dan Insiden Pasir Pantai yang Mengkhawatirkan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.466176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kehabisan-persediaan.md",
+      "title": "Kisah Lumba-Lumba yang Terjebak di Supermarket",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.466176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kehausan.md",
+      "title": "Teori Konspirasi Lumba-Lumba dan Botol Minum yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.467099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kehidupan-santai.md",
+      "title": "Lumba-Lumba yang Tersesat di Klub Yoga Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.467099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kekenyangan.md",
+      "title": "Lumba-lumba, Buffet, dan Kejahatan Kekenyangan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.467099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kelaparan.md",
+      "title": "Lumba-Lumba yang Menggebrak Dunia Gastronomi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.468419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kelelawar.md",
+      "title": "Perang Dingin Antara Lumba-Lumba dan Kelelawar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.468419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kelomanghermit-crab.md",
+      "title": "Kode Rahasia di Balik Pasir Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.469421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kendang-alat-musik.md",
+      "title": "Konser Lumba-Lumba dan Kendang yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.469421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kepanasan.md",
+      "title": "Lumba-Lumba yang Kepanasan dan Konspirasi Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.469421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kepiting.md",
+      "title": "Konferensi Tak Terduga di Pantai Pasir Kecil",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.470763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Persekutuan Rahasia Lumba-Lumba dan Kerang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.471221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-keripik.md",
+      "title": "Rahasia Lumba-Lumba dan Keripik di Balik Kompetisi Masak Terbesar Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.471221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kerupuk.md",
+      "title": "Pelatihan Kerupuk Lumba-Lumba yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.472223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kesepian.md",
+      "title": "Lumba-Lumba dan Kesepian di Tengah Lautan Kesalahpahaman",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.472223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kisah-petualangan.md",
+      "title": "Lumba-lumba dan Misteri Lintasan Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.472223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kliping-berita.md",
+      "title": "Lumba-Lumba dan Misteri Kliping Berita yang Mencurigakan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.473626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-koboi.md",
+      "title": "Legenda Koboi dan Lumba-Lumba Berdasi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.473626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-koleksi-perangko.md",
+      "title": "Lumba-Lumba, Perangko, dan Rahasia di Balik Kolam Renang Hotel",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.474628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kombinasi-warna.md",
+      "title": "Festival Warna-Warni Dan Lumba-Lumba Pemberontak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.474628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-komputer-kuantum.md",
+      "title": "Lumba-lumba, Komputer Kuantum, dan Rahasia dalam Sebotol Air",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.475791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kopi-instan.md",
+      "title": "Konspirasi Lumba-Lumba Kopi Instan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.476297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kosmetik.md",
+      "title": "Sekolah Kecantikan Lumba-Lumba dan Lipstik Anti-Air yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.477091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.478036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kriteria-barang-mewah.md",
+      "title": "Lumba-Lumba dan Standar Barang Mewah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.478528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-kuda-terbang.md",
+      "title": "Konspirasi Lumba-Lumba dan Kuda Terbang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.478528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kuliner-ekstrim.md",
+      "title": "Petualangan di Restoran Bawah Laut Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.479532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kunang-kunang.md",
+      "title": "Operasi Rahasia Cahaya Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.479532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kura-kura.md",
+      "title": "Alasan Lumba-Lumba Tidak Pernah Liburan ke Darat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.479532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.480951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-lagu-pengantar-tidur.md",
+      "title": "Lumba-Lumba dan Simfoni Tidur yang Menghilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.480951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-lampu-hemat-energi.md",
+      "title": "Lumba-lumba dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.481876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-lapangan-kosong.md",
+      "title": "Lumba-Lumba di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.482408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-lauk-pauk.md",
+      "title": "Rahasia Lumba-Lumba dan Toko Lauk Pauk di Ujung Gang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.482965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-laut-dalam.md",
+      "title": "Perusahaan Konsultasi Lumba-Lumba dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.482965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-lelucon.md",
+      "title": "Strategi Cerdas Lumba-lumba dan Lelucon di Pantai Rumit",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.483946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-lemari-besi.md",
+      "title": "Lumba-Lumba, Lemari Besi, dan Kompetisi Tak Masuk Akal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.483946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-libur-panjang.md",
+      "title": "Libur Panjang, Lumba-Lumba, dan Seminar Motivasi yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.484954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-lorong-bawah-tanah.md",
+      "title": "Operasi Lumba-Lumba Lorong",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.484954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-lukisan-abstrak.md",
+      "title": "Konspirasi Lumba-Lumba dan Warna yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.486097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-lukisan-gua.md",
+      "title": "Misteri Lumba-Lumba dan Lukisan Gua yang Salah Kaprah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.486590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-lupa.md",
+      "title": "Kebingungan di Tengah Konferensi Lumba-Lumba Sedunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.487169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-makan.md",
+      "title": "Restoran Bawah Laut Dengan Pelayan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.487679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-makanan-fermentasi.md",
+      "title": "Lumba-Lumba, Tempe, dan Konferensi Antarspesies yang Berakhir Kacau",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.488267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-mandi.md",
+      "title": "Lumba-lumba dan Misteri Sabun Mandi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.488267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-manusia-masa-depan.md",
+      "title": "Evolusi Lumba-Lumba dan Manusia Masa Depan: Sebuah Dialog yang Tak Terlupakan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.489287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-manusia-purba.md",
+      "title": "Rahasia Kerajaan Lumba-Lumba dan Masalah Pisang Batu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.489287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-marketing.md",
+      "title": "Lumba-Lumba dan Revolusi Marketing yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.490606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-martabak.md",
+      "title": "Martabak Lumba-Lumba dan Misteri Rasa yang Menggelegak",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.491103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mata-uang-kuno.md",
+      "title": "Misteri Lumba-Lumba yang Mengerti Ekonomi Kuno",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.491103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-matahari-terbenam.md",
+      "title": "Lumba-Lumba dan Matahari Terbenam yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.492105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-matahari-terbit.md",
+      "title": "Fajar yang Dicintai Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.492715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-matematika.md",
+      "title": "Lumba-Lumba, Matematika, dan Misteri Pi yang Hilang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.493280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-memasak.md",
+      "title": "Lumba-Lumba dan Rahasia Resep Sup Air Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.493280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-membaca-terbalik.md",
+      "title": "Misteri Lumba-Lumba dan Kode Terbalik di Teluk Buntelan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.494410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-membaca.md",
+      "title": "Klub Membaca Lumba-Lumba dan Kebenaran di Balik Dasar Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.494960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-mengantuk.md",
+      "title": "Lumba-Lumba yang Mengantuk dan Seminar Kepemimpinan di Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.495458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mengetik.md",
+      "title": "Operasi Lumba-lumba dan Keyboard yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.496036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-menguap-ngantuk.md",
+      "title": "Lumba-Lumba yang Mengantuk di Tengah Krisis Ekologis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.496593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mental-baja.md",
+      "title": "Lumba-Lumba dan Seminar Mental Baja di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.497095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-mikroskop.md",
+      "title": "Operasi Rahasia Lumba-Lumba dan Mikroskop Paling Penting di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.497095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mimpi-buruk.md",
+      "title": "Lumba-lumba dan Mimpi Buruk di Kolam Renang Komunitas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.497095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mimpi.md",
+      "title": "Lumba-Lumba, Mimpi, dan Misteri di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.498670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-miniatur-hewan-plastik.md",
+      "title": "Misteri Plastik di Pantai Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.498670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-minuman-non-alkohol.md",
+      "title": "Festival Jus Tropis dan Diplomasi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.499690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-minuman-soda.md",
+      "title": "Lumba-Lumba di Soda Lautan dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.499690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-minyak-angin.md",
+      "title": "Operasi Rahasia Minyak Angin di Laut Selatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.500715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-monitor-CRT-hitam-putih.md",
+      "title": "Lumba-Lumba dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.501250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-msg-monosodium-glutamat.md",
+      "title": "Lumba-Lumba dan Revolusi Kuliner MSG di Laut Lepas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.501250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-mumi-mesir.md",
+      "title": "Misteri Lumba-Lumba di Balik Piramida",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.501250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-musik-instrumental.md",
+      "title": "Symphony di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.502938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-musim-gugur.md",
+      "title": "Lumba-Lumba yang Tidak Paham Daun Gugur",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.502938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-nada-musik.md",
+      "title": "Konspirasi Sonata Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.503940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-nafsu-makan.md",
+      "title": "Lumba-Lumba dan Lapar yang Tak Tertahankan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.503940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-nasi.md",
+      "title": "Menu Rahasia Lumba-Lumba Cerdas di Restoran Tepi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.504964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-naskah-kuno.md",
+      "title": "Misteri Lumba-Lumba dan Naskah Kuno yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.505716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-nelayan.md",
+      "title": "Ketika Lumba-Lumba Menjadi Ahli Strategi Perikanan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.505716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-nostalgia.md",
+      "title": "Bayangan Biru di Kolam Renang Tua",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.506935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-novel-klasik.md",
+      "title": "Kisah Lumba-Lumba yang Mengkritik Sastra Klasik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.506935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-obat-batuk-sirup.md",
+      "title": "Obat Batuk dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.506935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-obat-nyamuk.md",
+      "title": "Lumba-Lumba dan Obat Nyamuk: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.507955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-olahraga-tinju.md",
+      "title": "Rahasia Lumba-Lumba Gym",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.508811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-otak-yang-cerdas.md",
+      "title": "Konferensi Lumba-Lumba dan Kejeniusannya yang Terlalu Serius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.509390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lumba-Lumba dan Kejuaraan Pacuan Keong Supersonik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.509906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-papan-reklame.md",
+      "title": "Lumba-Lumba dan Papan Reklame yang Membingungkan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.509906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-paracetamol.md",
+      "title": "Paracetamol untuk Lumba-Lumba yang Memiliki Migren",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.509906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pasar-tradisional.md",
+      "title": "Lumba-Lumba dan Pasar Tradisional yang Penuh Keabsurdan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.511247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pedang-plastik.md",
+      "title": "Duel di Kolam Renang Kota Santa Gelato",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.512311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pejalan-kaki.md",
+      "title": "Lumba-Lumba yang Menyebrang Jalan Raya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.512795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pelangi-sore.md",
+      "title": "Lumba-Lumba Dan Misteri Pelangi yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.512795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pembaca-berita.md",
+      "title": "Lumba-Lumba yang Bosan dengan Air Garam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.513743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penemuan-bersejarah.md",
+      "title": "Misteri Lumba-Lumba dan Tablet Peninggalan Tertua",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.513743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pengetahuan-trivia.md",
+      "title": "Hiu yang Iri pada Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.513743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penggemukan-ternak.md",
+      "title": "Konspirasi Rahasia Lumba-Lumba dan Peternak Sapi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.514944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-penghuni-apartemen.md",
+      "title": "Apartemen Lumba-Lumba dan Kehebohan Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.515488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penghuni-gua.md",
+      "title": "Konferensi Rahasia di Gua Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.515488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penjual-kaki-lima.md",
+      "title": "Lumba-Lumba dan Sate Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.516390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penyakit-karangan.md",
+      "title": "Lumba-Lumba dan Masalah Penyakit Karangan Terbesar di Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.516891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-penyu.md",
+      "title": "Konferensi Rahasia di Pantai Pasir Kecil",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.516891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perang-makanan.md",
+      "title": "Lumba-Lumba dan Insiden Perang Makanan di Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.517840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.517840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Parade Lumba-Lumba yang Mencurigakan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.518947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Lumba-Lumba yang Tersesat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.518947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Lumba-Lumba Yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.520048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-perikanan.md",
+      "title": "Lumba-Lumba yang Terlalu Pintar untuk Industri Perikanan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.520715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perisa-makanan-buatan.md",
+      "title": "Lumba-Lumba dan Revolusi Perisa Buatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.521209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-perjalaman-antariksa.md",
+      "title": "Lumba-Lumba, Roket, dan Kesalahpahaman Kosmik yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.521209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-perjalanan-darat.md",
+      "title": "Perjalanan Panjang Lumba-Lumba yang Tidak Pernah Meninggalkan Air",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.522162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-perjalanan-laut.md",
+      "title": "Lumba-Lumba yang Mengajarkan Etika Pelayaran",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.522162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-perjalanan-udara.md",
+      "title": "Lumba-Lumba yang Terjebak di Kelas Ekonomi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.522162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-permainan-kartu.md",
+      "title": "Kartu, Lumba-Lumba, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.523579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-permainan-sulap.md",
+      "title": "Rahasia Lumba-Lumba Ajaib dan Pesulap yang Lupa Skrip",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.523579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-permainan-ular-tangga.md",
+      "title": "Pertemuan Akbar Lumba-Lumba dan Ular Tangga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.523579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-permen-coklat.md",
+      "title": "Lumba-Lumba dan Konspirasi Coklat di Teluk Gula",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.524892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-permen-rasa-baru.md",
+      "title": "Rasa Baru yang Mengejutkan di Teluk Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.525403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-persaingan-antar-kementrian.md",
+      "title": "Lumba-Lumba, Kementerian, dan Kompetisi Paling Absurd di Selat Sumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.525966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-persilangan-hewan-antar-spesies.md",
+      "title": "Operasi Lumba-Lumba dan Kaki Ayam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.525966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perangkap Kacang Lumba-lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.527081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pesawat-antik.md",
+      "title": "Lumba-Lumba dan Pesawat Antik di Balik Misteri Bandara Terapung",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.527081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pesta-tidak-jelas.md",
+      "title": "Lumba-Lumba dan Misteri Pesta Piring Plastik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.528083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-peta-dunia.md",
+      "title": "Lumba-Lumba dan Peta Dunia yang Hampir Membuat Kiamat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.528083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-petir-menyambar.md",
+      "title": "Misteri Lumba-Lumba dan Petir di Tengah Lapangan Golf",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.528083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-piano.md",
+      "title": "Konser Akbar di Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.529464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pikiran.md",
+      "title": "Rahasia Lumba-Lumba dan Pikiran Manusia yang Rumit",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.529895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pintu-gerbang.md",
+      "title": "Misteri Gerbang dengan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.530380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-piring-terbang.md",
+      "title": "Konspirasi di Teluk Dari",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.530871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pisau.md",
+      "title": "Lumba-Lumba, Pisau, dan Kasus Saus Tumpah yang Menghebohkan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.530871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pistol-air.md",
+      "title": "Konspirasi Basah di Akuarium Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.531786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pizza.md",
+      "title": "Misteri Lumba-Lumba dan Pizza Tersembunyi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.532278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-plester-luka.md",
+      "title": "Lumba-Lumba di Klinik Darurat Tepi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.533282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-pohon-tertinggi.md",
+      "title": "Lumba-Lumba dan Kompetisi Pohon Tertinggi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.533282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-politik-nasional.md",
+      "title": "Konferensi Lumba-Lumba dan Kejatuhan Kabinet",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.534287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pomade.md",
+      "title": "Misteri Pomade Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.534287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-poster-pengumuman.md",
+      "title": "Lumba-Lumba yang Mengurus Poster Pengumuman di Pancur Utara",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.535387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-printer-makanan-3D.md",
+      "title": "Pertemuan Rahasia Lumba-lumba dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.536624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-procrastination.md",
+      "title": "Konferensi Lumba-Lumba dan Keajaiban Penundaan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.536624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-protein-shake.md",
+      "title": "Lumba-Lumba Dan Protein Shake: Sebuah Kisah Eksperimen yang Menggelikan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.537636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-pupuk-kandang.md",
+      "title": "Lumba-Lumba yang Cocok untuk Bisnis Pupuk",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.537636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-putri-duyung.md",
+      "title": "Kehebohan Konferensi Laut yang Tak Terencana",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.538649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rakit.md",
+      "title": "Rakit yang Dijanjikan dan Lumba-Lumba yang Bersumpah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.538649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Lumba-Lumba Berwajah Serius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.539675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rambut-palsu.md",
+      "title": "Rahasia Usaha Salon Rambut Palsu di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.539675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Lumba-Lumba yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.539675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ransum-makanan.md",
+      "title": "Lumba-Lumba dan Ransum Makanan di Tengah Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.540700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-rasa-malas.md",
+      "title": "Hari Ketika Lumba-Lumba Mengadakan Mogok Nasional",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.540700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-rasa-penasaran.md",
+      "title": "Misteri Lumba-Lumba yang Sangat Tahu Segalanya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.541725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rasi-bintang.md",
+      "title": "Konspirasi Lumba-Lumba dan Misteri Langit Malam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.541725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-rawa-yang-seram.md",
+      "title": "Ketika Lumba-Lumba Menemukan Rawa",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.542749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rejeki-nomplok.md",
+      "title": "Sebuah Lumba-Lumba dan Tumpukan Uang di Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.542749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-reklamasi-pantai.md",
+      "title": "Konspirasi Pasir dan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.543780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rempah-rempah.md",
+      "title": "Misteri Lumba-Lumba dan Rahasia Rempah-Rempah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.543780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-rental-kendaraan-aneh.md",
+      "title": "Lumba-Lumba, Tukang Rental, dan Misteri Kendaraan Amfibi",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.544805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-resep-nenek.md",
+      "title": "Resep Rahasia Sup Lumba-Lumba (Tenang, Ini Bukan Apa yang Anda Pikirkan)",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.544805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-restoran.md",
+      "title": "Restoran Lumba-Lumba dan Seni Memesan Tanpa Basah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.545844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ribuan-akun-gmail.md",
+      "title": "Lumba-Lumba, Gmail, dan Konspirasi Besar di Laut Selatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.545844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-robot.md",
+      "title": "Persekongkolan Lumba-Lumba dan Robot di Balik Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.546871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rumah-kosong.md",
+      "title": "Lumba-Lumba dan Rumah Kosong yang Terlalu Banyak Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.546871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-rusa.md",
+      "title": "Rahasia Kolam Renang dan Hutan Pinus",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.547901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sambal-pedas.md",
+      "title": "Lumba-Lumba, Sambal Pedas, dan Kompetisi Terpanas di Laut Selatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.547901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Bingung di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.548927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sarung-tangan.md",
+      "title": "Operasi Rahasia Lumba-Lumba Ber-Sarung Tangan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.548927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-science-fiction.md",
+      "title": "Rahasia Gelombang Cerdas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.549952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sejarah.md",
+      "title": "Misteri Lumba-Lumba yang Memecahkan Rahasia Sejarah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.549952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.550977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-selfie.md",
+      "title": "Selfie Lumba-Lumba dan Misteri Filter Bibir Ikan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.550977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-semak-belukar.md",
+      "title": "Lumba-Lumba yang Tersesat di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.550977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-semboyan-perusahaan.md",
+      "title": "Lumba-Lumba yang Merasa Terjebak dalam Semboyan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.552101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-senapan-mainan.md",
+      "title": "Operasi Lumba-Lumba dan Senapan Plastik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.552101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-seniman-jalanan.md",
+      "title": "Seorang Seniman Jalanan dan Lumba-Lumba yang Nyentrik",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.553118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sepatu-berhak-tinggi.md",
+      "title": "Lumba-Lumba dan Sepatu Berhak Tinggi di Tengah Misteri Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.553118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sepatu-roda.md",
+      "title": "Lumba-Lumba Berguling di Jalur Kecepatan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.554138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sepeda-onthel.md",
+      "title": "Petualangan Lumba-Lumba dan Sepeda Onthel di Parade Tahunan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.554138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-serangan-hama.md",
+      "title": "Lumba-Lumba Pembasmi Hama",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.555163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-serangga.md",
+      "title": "Konferensi Rahasia di Kolam Renang Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.555163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-siaran-radio.md",
+      "title": "Lumba-Lumba FM dan Frekuensi Misterius",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.556193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sinar-laser.md",
+      "title": "Strategi Lumba-Lumba dan Misteri Sinar Laser",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.556193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-singkongubi.md",
+      "title": "Lumba-Lumba dan Rahasia Ubi Super Pintar",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.557217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sinyal-asap.md",
+      "title": "Lumba-Lumba dan Sinyal Asap dalam Misi Penyelamatan Absurditas",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.557217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sirkus.md",
+      "title": "Lumba-Lumba yang Mengelola Sirkus",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.558241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sistem-operasi-DOS.md",
+      "title": "Lumba-lumba, DOS, dan Konspirasi Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.558241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sketsa-wajah.md",
+      "title": "Lumba-Lumba dan Misteri Kompetisi Sketsa Tercepat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.559266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-skripsi-mahasiswa.md",
+      "title": "Skripsi Lumba-Lumba yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.560054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-soto-jenis-baru.md",
+      "title": "Rahasia Besar di Balik Soto Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.560556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sound-effects.md",
+      "title": "Lumba-Lumba di Balik Mixer Suara",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.561052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-spidol-warna.md",
+      "title": "Laboratorium Rahasia Para Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.561544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-studi-tur-murid-murid-SD.md",
+      "title": "Lumba-Lumba yang Tersinggung dan Perjalanan Studi Tur yang Membingungkan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.562074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kaki di Pulau Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.562074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-suara-bising.md",
+      "title": "Lumba-Lumba dan Orkestra Suara Bising",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.562074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-suara-jangkrik.md",
+      "title": "Suara Jangkrik dan Konferensi Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.563270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sumber-energi.md",
+      "title": "Revolusi Energi Berbasis Klik Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.564057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sumpit.md",
+      "title": "Konferensi Rahasia Lumba-Lumba dan Sumpit",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.564057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-sungai.md",
+      "title": "Lumba-Lumba Sungai dan Konferensi Kegagalan Ekologis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.564978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-sunyi-senyap.md",
+      "title": "Keheningan yang Tak Terduga di Teluk Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.564978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-supermarket.md",
+      "title": "Rahasia Lumba-Lumba di Lorong Diskon",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.564978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-supernova-bintang.md",
+      "title": "Ketika Lumba-lumba Mengajarkan Ilmu Astrofisika",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.566393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-surat-dalam-botol.md",
+      "title": "Operasi Rahasia Lumba-lumba dan Surat Botol",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.566393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-surplus-panen.md",
+      "title": "Lumba-Lumba, Panen Berlebih, dan Konvensi Petani yang Berakhir di Kolam Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.567481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-suvenir-wisata.md",
+      "title": "Pusat Oleh-Oleh Lumba-Lumba dan Misteri Ikan Kaleng",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.567481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-taman-bunga-liar.md",
+      "title": "Misteri Lumba-Lumba di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.568385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tambak-ikan.md",
+      "title": "Lomba Lumba-Lumba di Tambak Ikan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.568876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tanaman-karnivora.md",
+      "title": "Lumba-Lumba, Tanaman Karnivora, dan Konferensi Ekologi yang Berantakan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.569356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tanaman-langka.md",
+      "title": "Operasi Rahasia Lumba-Lumba dan Anggrek Berbulu",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.569849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Lumba-Lumba, Tomat Besar, dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.570350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tanda-baca-tambahan.md",
+      "title": "Lumba-Lumba dan Tanda Baca yang Bertanggung Jawab",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.570350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tanda-tangan.md",
+      "title": "Tanda Tangan di Sirip Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.571485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tarian-hujan.md",
+      "title": "Lumba-Lumba Dan Dilema Tarian Hujan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.571485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tas-belanja.md",
+      "title": "Lumba-Lumba dan Tas Belanja yang Mengubah Nasib Pasar Ikan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.571485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tata-bahasa.md",
+      "title": "Lumba-Lumba, Tata Bahasa, dan Pemberontakan Laut yang Penuh Tanda Tanya",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.573014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-teka-teki.md",
+      "title": "Lumba-Lumba dan Misteri Kode Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.573014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-telegram.md",
+      "title": "Lumba-Lumba dan Telegram yang Mengubah Takdir Kota",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.573946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-telepati.md",
+      "title": "Konspirasi Lumba-Lumba dan Dialog Pikiran",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.574436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-telur-mata-sapi.md",
+      "title": "Misteri Lumba-lumba dan Telur Mata Sapi di Tengah Laut",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.574436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tenaga-nuklir.md",
+      "title": "Konspirasi Lumba-Lumba dan Reaktor Nuklir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.575439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-teropong.md",
+      "title": "Lumba-Lumba dan Teropong dalam Misi Rahasia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.575439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tersandung.md",
+      "title": "Konspirasi Lumba-Lumba dan Sandal Licin di Tepi Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.576458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tidur.md",
+      "title": "Lumba-Lumba yang Membenci Kelelahan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.576857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-toko-buku-loak.md",
+      "title": "Lumba-Lumba dan Misteri Buku yang Terlalu Murah",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.577355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-tokoh-figuran.md",
+      "title": "Konspirasi Lumba-Lumba dan Tukang Parkir yang Tersisih",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.577950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Lumba-Lumba, Tombol Setuju, dan Aplikasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.577950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-traktiran.md",
+      "title": "Lumba-Lumba dan Traktiran di Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.578926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-traktor.md",
+      "title": "Traktor yang Belajar Menyelam",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.579481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-trenggiling.md",
+      "title": "Lumba-Lumba, Trenggiling dan Kursus Menyelam yang Keliru",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.579481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-tulisan-sandi.md",
+      "title": "Misteri Sandi Laut dan Lumba-Lumba yang Tak Bersahabat",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.579481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-turis-dari-planet-lain.md",
+      "title": "Wisata Lumba-Lumba dan Misteri Celana Renang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.580962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-udara-pegunungan.md",
+      "title": "Lumba-Lumba dan Seminar Pernafasan Pegunungan",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.580962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-ukiran-tangan.md",
+      "title": "Lumba-Lumba yang Menjadi Kurator Seni di Perairan Dangkal",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.582333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-vampir.md",
+      "title": "Malam Berdarah di Akuarium Laut Tenang",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.583024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-vitamin-C.md",
+      "title": "Lumba-Lumba yang Terobsesi Vitamin C",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.583024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-waktu.md",
+      "title": "Konspirasi Jam Tangan Lumba-Lumba",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.583966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-warung-pojok.md",
+      "title": "Lumba-Lumba dan Es Teh Manis Warung Pojok",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.583966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Ketika Lumba-Lumba Membuka Klinik Konseling",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.583966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-wisata-alam.md",
+      "title": "Paket Wisata Lumba-Lumba dan Rahasia Pemandu Berkumis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.585624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-wisata-kota.md",
+      "title": "Tur Kota, Lumba-Lumba, dan Keanehan yang Terlalu Nyata",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.586149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba-zebra.md",
+      "title": "Konferensi Rahasia di Kolam Renang Hotel Safari",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.586149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lumba-lumba-zombie.md",
+      "title": "Lumba-Lumba dan Zombie di Tengah Kekacauan Pantai Tropis",
+      "path": "chatgpt/benda/Lumba-lumba/lumba-lumba-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.587053+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1768,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1768,
+  "lastUpdated": "2025-05-09T03:22:33.675568+00:00"
+}

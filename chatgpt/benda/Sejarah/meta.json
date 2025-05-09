@@ -1,0 +1,3512 @@
+{
+  "name": "Sejarah",
+  "path": "chatgpt/benda/Sejarah",
+  "files": [
+    {
+      "name": "sejarah-Ayam.md",
+      "title": "Ayam di Balik Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.532154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Balon-Udara.md",
+      "title": "Sejarah yang Terangkat oleh Balon Udara",
+      "path": "chatgpt/benda/Sejarah/sejarah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.532154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas Dalam Revolusi yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.532154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Bantal-Guling.md",
+      "title": "Bantal Guling Napoleon dan Misteri Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.533542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Batu-Bata.md",
+      "title": "Misteri Batu Bata yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.533542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih Tertua di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.534673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Bebek.md",
+      "title": "Konspirasi Bebek di Balik Penemuan Batu Rosetta",
+      "path": "chatgpt/benda/Sejarah/sejarah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.534673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Beras.md",
+      "title": "Persekutuan Rahasia Beras dan Sejarah yang Lupa",
+      "path": "chatgpt/benda/Sejarah/sejarah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.535721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Botol-Kaca.md",
+      "title": "Perjalanan Botol-Botol yang Hampir Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.535721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Menyelamatkan Revolusi",
+      "path": "chatgpt/benda/Sejarah/sejarah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.536963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Bunga-Mawar.md",
+      "title": "Misteri Botani dan Revolusi yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.536963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Cendol.md",
+      "title": "Ketika Sejarah Bertemu Cendol dan Menyebabkan Kekacauan di Kongres Besar",
+      "path": "chatgpt/benda/Sejarah/sejarah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.536963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Cermin.md",
+      "title": "Rahasia Tersembunyi di Balik Cermin Raja Kacamat IX",
+      "path": "chatgpt/benda/Sejarah/sejarah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.538297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Cokelat-Batangan.md",
+      "title": "Misteri Besar Cokelat Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.538669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Daftar-belanja.md",
+      "title": "Ketika Napoleon Membutuhkan Jahe Segar",
+      "path": "chatgpt/benda/Sejarah/sejarah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.539144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu Napoleon yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.539688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Donat.md",
+      "title": "Misteri Donat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.540168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Drama-Radio.md",
+      "title": "Drama Radio yang Hilang dari Masa Lalu",
+      "path": "chatgpt/benda/Sejarah/sejarah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.541039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Ember-air.md",
+      "title": "Misteri Ember Air yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.541039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Gamelan.md",
+      "title": "Konspirasi Nada-Nada yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.542049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Gelas.md",
+      "title": "Misteri Gelas yang Menyelamatkan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.542049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Gudang.md",
+      "title": "Misteri Pergudangan dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.543071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Halaman-rumah.md",
+      "title": "Misteri Guci Bersejarah di Halaman Belakang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.543500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Ikan-tuna.md",
+      "title": "Misteri Tuna yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.543500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Sejarah/sejarah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.543500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Jam-Dinding.md",
+      "title": "Rahasia Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Sejarah/sejarah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.544502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Jendela.md",
+      "title": "Jendela Rahasia di Balik Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.545183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Jeruk.md",
+      "title": "Jeruk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.545715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kacang.md",
+      "title": "Misteri Kacang yang Mengguncang Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.545715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kalkulator.md",
+      "title": "Persekongkolan Sejarah dan Kalkulator Purba",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.545715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kambing.md",
+      "title": "Misteri Kambing Megah dalam Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.547074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kasur.md",
+      "title": "Sejarah Kasur yang Melompati Akal Sehat",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.547446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kebun-binatang.md",
+      "title": "Misteri Kekhilafan Sejarah di Kebun Binatang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.547981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Keju.md",
+      "title": "Rahasia Keju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.547981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat Abad Ke-14 yang Tidak Pernah Diminum",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.548992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kentang-Goreng.md",
+      "title": "Sejarah Kentang Goreng dan Klub Rahasia di Balik Kejayaannya",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.548992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kerajinan-tangan.md",
+      "title": "Kain Bordir Napoleon dan Misteri Kursi Goyang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.548992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Keranjang.md",
+      "title": "Misteri Keranjang Warisan Kakek",
+      "path": "chatgpt/benda/Sejarah/sejarah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.550467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kereta-Api.md",
+      "title": "Kereta Api yang Hilang Secara Historis dan Secara Harfiah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.550467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kertas.md",
+      "title": "Misteri Kertas yang Melawan Waktu",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.551585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kipas-Angin.md",
+      "title": "Kipas Angin Sang Penentu Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.551585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Rahasia Perjanjian Sejarah yang Tak Pernah Dibuat",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.552764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Korek-Api.md",
+      "title": "Korek Api yang Menyulut Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.552764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kue-lebaran.md",
+      "title": "Misteri Kue Nastar Hilang di Perpustakaan Sejarah Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.552764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok Zaman Renaisans",
+      "path": "chatgpt/benda/Sejarah/sejarah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.553765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Lampu-Minyak.md",
+      "title": "Misteri Historis yang Terang Kendur",
+      "path": "chatgpt/benda/Sejarah/sejarah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.553765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Lem-Uhu.md",
+      "title": "Misteri Besar Lem Uhu dan Napoleon yang Lupa Tempel",
+      "path": "chatgpt/benda/Sejarah/sejarah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.554814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Lilin.md",
+      "title": "Lilin Kerajaan dan Misteri Sejarah yang Terbakar",
+      "path": "chatgpt/benda/Sejarah/sejarah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.554814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berdentang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.555863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Madu-Murni.md",
+      "title": "Kronik Manis dan Sejarah yang Menyengat",
+      "path": "chatgpt/benda/Sejarah/sejarah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.555863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Mainan-Anak-anak.md",
+      "title": "Misteri Kotak Mainan dan Rahasia Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.555863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Mangga.md",
+      "title": "Misteri Mangga Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.557192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Meja.md",
+      "title": "Meja dan Misteri Sejarah Sang Raja yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.557192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Menu-sarapan.md",
+      "title": "Misteri Sejarah dan Sarapan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.557192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Mie-Instan.md",
+      "title": "Misteri Sejarah dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.557192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Nanas-Kaleng.md",
+      "title": "Misteri Besar Nanas Kaleng yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.558590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Nyamuk.md",
+      "title": "Konspirasi Nyamuk dan Napoleon yang (Hampir) Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.558590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Obeng.md",
+      "title": "Misteri Obeng Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.559736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Oreo.md",
+      "title": "Misteri Biskuit Legendaris yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.559736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Pakan-Ternak.md",
+      "title": "Misteri Pakan Ternak yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.559736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Paku.md",
+      "title": "Paku yang Mengguncang Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.561011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Panci.md",
+      "title": "Pengungkapan Misteri Panci Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.561011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Patung.md",
+      "title": "Misteri Patung dengan Hidung yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.561925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Pelelangan.md",
+      "title": "Misteri Sumpit Napoleon dan Pelelangan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.561925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Permen-Karet.md",
+      "title": "Sejarah Manis dan Lengket",
+      "path": "chatgpt/benda/Sejarah/sejarah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.562815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Piring.md",
+      "title": "Misteri Piring Terbang dan Raja yang Lapar",
+      "path": "chatgpt/benda/Sejarah/sejarah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.562815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Pisang.md",
+      "title": "Misteri Pisang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.563685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Pohon-kelapa.md",
+      "title": "Misteri Sejarah dan Pohon Kelapa yang Mengubah Takdir Peradaban",
+      "path": "chatgpt/benda/Sejarah/sejarah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.563685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Roti-Bakar.md",
+      "title": "Roti Bakar yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.563685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Roti-Tawar.md",
+      "title": "Misteri Sejarah Keberadaan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.565015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sabun.md",
+      "title": "Konspirasi Sabun dan Sejarah yang Menguap",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.565015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.566041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sapi.md",
+      "title": "Misteri Sapi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.566634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Sejarah yang Terabaikan",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.567106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Selai-Kacang.md",
+      "title": "Pengaruh Selai Kacang terhadap Revolusi Prancis yang Tidak Pernah Dibahas Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.567560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Selang-Air.md",
+      "title": "Misteri Selang Air Abad ke-19",
+      "path": "chatgpt/benda/Sejarah/sejarah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.567560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Semangka.md",
+      "title": "Rahasia Semangka Hilang Penyebab Revolusi",
+      "path": "chatgpt/benda/Sejarah/sejarah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.567560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Dokumen Rahasia Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.569019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sepatu.md",
+      "title": "Sepatu yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.569019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Setrika.md",
+      "title": "Misteri Setrika Napoleon dan Perjalanan Sejarah yang Licin",
+      "path": "chatgpt/benda/Sejarah/sejarah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.569019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Sikat-Gigi.md",
+      "title": "Rahasia Sikat Gigi Kerajaan Yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.570318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sisir.md",
+      "title": "Perburuan Sisir Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.570982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Sofa.md",
+      "title": "Misteri Kursi Empuk yang Mencetak Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.571476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Sosis.md",
+      "title": "Misteri Sosis yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.572714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Sprei.md",
+      "title": "Misteri Besar Sprei Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.572714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Susu-Kaleng.md",
+      "title": "Misteri Sejarah dan Susu Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.573744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.574766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah yang Menampar Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.574766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau",
+      "path": "chatgpt/benda/Sejarah/sejarah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.575797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Rahasia Sejarah yang Tak Terduga",
+      "path": "chatgpt/benda/Sejarah/sejarah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.576244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Misteri Sejarah yang Tidak Pernah Diajarkan di Sekolah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.576793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Terompet.md",
+      "title": "Rahasia Terompet Kerajaan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.577337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.577337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Sejarah yang Tak Terduga",
+      "path": "chatgpt/benda/Sejarah/sejarah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.577337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng dan Sejarah yang Tersembunyi",
+      "path": "chatgpt/benda/Sejarah/sejarah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.578908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Wortel.md",
+      "title": "Misteri Wortel yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.579420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-Yoghurt.md",
+      "title": "Rasa Sejarah di Balik Sebungkus Yoghurt",
+      "path": "chatgpt/benda/Sejarah/sejarah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.579901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-action-figure.md",
+      "title": "Konspirasi Patung Miniatur Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.579901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-akrobat.md",
+      "title": "Sirkus Sejarah dan Lompatan Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.580903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-akuarium.md",
+      "title": "Misteri Tangki Ikan dan Rahasia Kerajaan Atlantis",
+      "path": "chatgpt/benda/Sejarah/sejarah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.580903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-album-foto.md",
+      "title": "Foto Keluarga dan Misteri Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.581994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-alien-miskroskopis.md",
+      "title": "Misteri Cacing Sejarah dan Koloni Alien Mikro",
+      "path": "chatgpt/benda/Sejarah/sejarah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.583307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-alternatif-dari-internet.md",
+      "title": "Internet yang Hampir Lahir di Zaman Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.583916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-alun-alun.md",
+      "title": "Misteri Tugu Jam yang Mengalahkan Einstein",
+      "path": "chatgpt/benda/Sejarah/sejarah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.584467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-alur-cerita.md",
+      "title": "Misteri Kaus Kaki Hilang di Zaman Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.584996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-anggota-DPR.md",
+      "title": "Strategi Cerdik di Balik Monumen Kaki Kiri",
+      "path": "chatgpt/benda/Sejarah/sejarah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.585490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-angin-ribut.md",
+      "title": "Angin Ribut yang Mengungkap Rahasia Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.585968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-angin.md",
+      "title": "Sejarah Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.585968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-anjing-laut.md",
+      "title": "Misteri Konyol di Balik Museum Sejarah Anjing Laut",
+      "path": "chatgpt/benda/Sejarah/sejarah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.587042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-arsip-digital.md",
+      "title": "Arsip Digital Rahasia yang Tidak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.587476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia Koin Kekaisaran yang Nyaris Tidak Penting",
+      "path": "chatgpt/benda/Sejarah/sejarah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.588022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-asam-cuka.md",
+      "title": "Akademi Sejarah Asam Cuka dan Kekuatan Lupa",
+      "path": "chatgpt/benda/Sejarah/sejarah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.588022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.588925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-audisi-superhero.md",
+      "title": "Kontes Superhero dan Misteri Patung Raja yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.589479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-awan-mendung.md",
+      "title": "Misteri Sejarah di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Sejarah/sejarah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.589479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ayam-goreng.md",
+      "title": "Perang Dunia Ayam Goreng",
+      "path": "chatgpt/benda/Sejarah/sejarah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.589479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-badai-salju.md",
+      "title": "Misteri Salju dan Napoleon yang Hampir Membeku",
+      "path": "chatgpt/benda/Sejarah/sejarah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.590851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bajak-laut.md",
+      "title": "Kapten Kunyit dan Misteri Keris Sultan",
+      "path": "chatgpt/benda/Sejarah/sejarah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.590851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-baju-baru.md",
+      "title": "Misteri Jahitan Abad ke-17",
+      "path": "chatgpt/benda/Sejarah/sejarah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.591888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-baju-bekas.md",
+      "title": "Misteri Jaket Napoleon yang Dijual di Pasar Loak",
+      "path": "chatgpt/benda/Sejarah/sejarah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.592344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-baju-hazmat.md",
+      "title": "Misteri Topeng Gas Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.592917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bakso.md",
+      "title": "Bakso dan Rahasia Besar Majapahit",
+      "path": "chatgpt/benda/Sejarah/sejarah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.593484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Pengkhianatan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.594037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-banjir.md",
+      "title": "Konspirasi Banjir dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.594599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Batu Guling Julius Caesar dan Kacamata Lubang Jarak Pandang 0,01 mm",
+      "path": "chatgpt/benda/Sejarah/sejarah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.594599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-barang-retro.md",
+      "title": "Misteri Mesin Ketik Abad Ke-20 dan Kebohongan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.594599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-barang-teraneh-yang-dijual-online.md",
+      "title": "Prasasti Misterius di Toko Online",
+      "path": "chatgpt/benda/Sejarah/sejarah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.595893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bayangan.md",
+      "title": "Misteri Jendela Kaca Patri yang Hilang di Tengah Malam",
+      "path": "chatgpt/benda/Sejarah/sejarah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.595893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Sejarah yang Terselip",
+      "path": "chatgpt/benda/Sejarah/sejarah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.597111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bekal-makanan.md",
+      "title": "Sandwich Misterius yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.597111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bekal-piknik.md",
+      "title": "Misteri Sandwich Napoleon di Taman Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.598660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-belalang.md",
+      "title": "Belalang-Belalang dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.599254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-belanja-bulanan.md",
+      "title": "Daftar Belanja yang Mengungkap Rahasia Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.599805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Luar Angkasa dan Rahasia Batu Rosetta",
+      "path": "chatgpt/benda/Sejarah/sejarah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.599805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-berenang.md",
+      "title": "Penemuan Kolam Renang Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.599805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-berita-dunia.md",
+      "title": "Konspirasi Sandwich Napoleon dan Perjanjian Internasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.601115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-berjalan-mundur.md",
+      "title": "Detektif Langkah Mundur dan Misteri Sejarah yang Terbalik",
+      "path": "chatgpt/benda/Sejarah/sejarah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.601646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-berkedip.md",
+      "title": "Klub Sejarah Berkedip dan Misteri Absurditas",
+      "path": "chatgpt/benda/Sejarah/sejarah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.601646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-berkemah.md",
+      "title": "Perkemahan Napoleon dan Misteri Panci Perunggu yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.602541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-berkeringat.md",
+      "title": "Misteri Keringat Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.603193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-berlari.md",
+      "title": "Maraton Waktu yang Salah Alamat",
+      "path": "chatgpt/benda/Sejarah/sejarah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.603778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bernyanyi.md",
+      "title": "Opera Sejarah dan Misteri Paduan Suara yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.603778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bersih-bersih-mingguan.md",
+      "title": "Misteri Lapisan Debu dan Kekaisaran yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.603778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bersin.md",
+      "title": "Bersin di Balik Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.605118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-beruang.md",
+      "title": "Komplotan Beruang dan Sejarah yang Tak Tertulis",
+      "path": "chatgpt/benda/Sejarah/sejarah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.605118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bicara-cepat.md",
+      "title": "Dialog Cepat di Balik Rahasia Monumen Batu Bata Tertinggi",
+      "path": "chatgpt/benda/Sejarah/sejarah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.606275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bintang-jatuh.md",
+      "title": "Bintang Jatuh Napoleon dan Misteri Tanggal 18 Juni",
+      "path": "chatgpt/benda/Sejarah/sejarah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.606275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bintang-laut.md",
+      "title": "Misteri Fosil Cumi-Cumi Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.607281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-biografi.md",
+      "title": "Sejarah yang Tertukar di Tangan Penulis Biografi",
+      "path": "chatgpt/benda/Sejarah/sejarah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.607281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bioluminescence.md",
+      "title": "Misteri Cahaya di Balik Gua Raja Ampat",
+      "path": "chatgpt/benda/Sejarah/sejarah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.608305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-biskuit.md",
+      "title": "Misteri Biskuit yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.608871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bisnis-kripto-abal-abal.md",
+      "title": "Konspirasi Kripto Kolonial: Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.608871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bola-plastik.md",
+      "title": "Bola Plastik dan Rahasia Tersembunyi di Museum Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.608871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-bonus-pembelian.md",
+      "title": "Penawaran Bonus yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.610347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-buah-ara.md",
+      "title": "Rahasia Kerajaan Buah Ara",
+      "path": "chatgpt/benda/Sejarah/sejarah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.610854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-buah-labu.md",
+      "title": "Misteri Labu Besar dan Sejarah yang Tak Pernah Tercatat",
+      "path": "chatgpt/benda/Sejarah/sejarah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.611403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-buah-segar.md",
+      "title": "Misteri Jeruk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.611403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-budaya-amerika-americana.md",
+      "title": "Misteri Besar di Festival Pai Labu Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.612327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-budaya-jepang.md",
+      "title": "Samurai, Sushi, dan Misteri Tatami yang Licin",
+      "path": "chatgpt/benda/Sejarah/sejarah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.612869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-budaya-mesir-kuno.md",
+      "title": "Misteri Sphinx yang Tidak Cocok untuk Cuaca Tropis",
+      "path": "chatgpt/benda/Sejarah/sejarah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.612869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kalender Babilonia yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.612869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-budaya-viking.md",
+      "title": "Pertempuran Serius di Antara Dua Desa yang Sama-Sama Tidak Tahu Cara Membuat Perahu",
+      "path": "chatgpt/benda/Sejarah/sejarah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.614510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengoperasikan Mesin Waktu yang Tidak Pernah Ada di Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.615109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-bulan-purnama.md",
+      "title": "Persekutuan Rahasia Purnama dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.615716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-burung-bangau.md",
+      "title": "Rahasia Sejarah Burung Bangau yang Tak Pernah Dibahas",
+      "path": "chatgpt/benda/Sejarah/sejarah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.616268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-burung-merak.md",
+      "title": "Penemuan Agung yang Terlupakan di Museum Merak Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.616765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-burung-merpati-pos.md",
+      "title": "Merpati Yang Menulis Ulang Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.616765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-burung-pemakan-bangkai.md",
+      "title": "Mengurai Misteri Sejarah Melalui Paruh Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sejarah/sejarah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.617767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-burung-unta.md",
+      "title": "Konspirasi Burung Unta dan Penemuan Tertua Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.617767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-cabai.md",
+      "title": "Misteri Sejarah Kerajaan Cabai yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.617767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-catatan-kecil.md",
+      "title": "Misteri Kalender Raja yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sejarah/sejarah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.619277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-cegukan.md",
+      "title": "Sejarah Cegukan dan Konspirasi Kacang Polong",
+      "path": "chatgpt/benda/Sejarah/sejarah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.619277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekongkolan Cincin di Balik Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.620216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-cerita-pendek.md",
+      "title": "Misteri Sendok Perak Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.620956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-cerobong-asap.md",
+      "title": "Cerobong Asap Pembawa Rahasia Masa Lalu",
+      "path": "chatgpt/benda/Sejarah/sejarah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.620956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Histori Wagyu dan Rahasia di Balik Daging Termahal Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.622047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-danau.md",
+      "title": "Misteri Danau yang Ditinggalkan Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.622047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-daur-ulang.md",
+      "title": "Museum Limbah dan Rahasia Sejarah yang Terkoyak",
+      "path": "chatgpt/benda/Sejarah/sejarah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.623049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-desain-font.md",
+      "title": "Tipografi dan Konspirasi di Balik Sejarah Abjad",
+      "path": "chatgpt/benda/Sejarah/sejarah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.623049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-desain-logo.md",
+      "title": "Perburuan Logo Hilang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.624273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-dinding-tembok.md",
+      "title": "Misteri Sejarah di Balik Tembok yang Terlalu Jujur",
+      "path": "chatgpt/benda/Sejarah/sejarah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.624773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-donasisumbangan.md",
+      "title": "Museum Donasi dan Misteri Sejarah yang Tidak Penting",
+      "path": "chatgpt/benda/Sejarah/sejarah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.625312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-dosen-filsafat.md",
+      "title": "Seminar Sejarah yang Berakhir dengan Kehebohan Kopi",
+      "path": "chatgpt/benda/Sejarah/sejarah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.625803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-drama-berseri.md",
+      "title": "Konspirasi Kalender Revolusi Kentang",
+      "path": "chatgpt/benda/Sejarah/sejarah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.626353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-drama-sekolah.md",
+      "title": "Misteri Buku Absen Abad ke-17",
+      "path": "chatgpt/benda/Sejarah/sejarah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.626846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-drum-alat-musik.md",
+      "title": "Konspirasi Drum yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.626846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ekonomi-global.md",
+      "title": "Konferensi Rahasia Para Raja Keju",
+      "path": "chatgpt/benda/Sejarah/sejarah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.627848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ensiklopedia.md",
+      "title": "Misteri Besar Ensiklopedia yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.627848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-es-krim.md",
+      "title": "Konspirasi Sejarah di Balik Es Krim Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.628923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-es-teh.md",
+      "title": "Konspirasi Es Teh dan Sejarah yang Membeku",
+      "path": "chatgpt/benda/Sejarah/sejarah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.628923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-etalase-toko.md",
+      "title": "Misteri Etalase Toko yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.628923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-fairytaledongeng.md",
+      "title": "Raja Kentang dan Perjanjian dengan Bubur Ajaib",
+      "path": "chatgpt/benda/Sejarah/sejarah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.630402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-fans-club.md",
+      "title": "Klub Sejarah yang Penuh Keanehan",
+      "path": "chatgpt/benda/Sejarah/sejarah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.631111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Batu Catur Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.631618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-film-berbiaya-murah.md",
+      "title": "Kebohongan Terbesar di Balik Film Perang Dunia II Paling Murah Sepanjang Masa",
+      "path": "chatgpt/benda/Sejarah/sejarah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.631618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-film-kartun.md",
+      "title": "Pahlawan Sejarah yang Menggemari Film Kartun",
+      "path": "chatgpt/benda/Sejarah/sejarah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.632926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-firaun-mesir.md",
+      "title": "Misteri Kucing Firaun dan Konspirasi Para Ahli Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.632926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-fosil.md",
+      "title": "Kehebohan Fosil yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.632926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-funitur-jenis-baru.md",
+      "title": "Kursi Takhta yang Membuat Anda Tidak Kepengen Duduk",
+      "path": "chatgpt/benda/Sejarah/sejarah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.634466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-galaksi-bintang.md",
+      "title": "Misteri Bintang Bernama Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.635014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-game-komputer.md",
+      "title": "Perburuan Relik Digital yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.635529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gang-kecil.md",
+      "title": "Rahasia Gang Semprong dan Kode Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.636019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-garam-himalaya.md",
+      "title": "Rahasia Kerajaan Garam yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.636019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gas-mulia.md",
+      "title": "Misteri Napoleon dan Gas Mulia yang Menghilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.636932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Napoleon yang Tertukar",
+      "path": "chatgpt/benda/Sejarah/sejarah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.636932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gaya-hidup-alternatif.md",
+      "title": "Klub Sejarah Palsu dan Revolusi Sandwich",
+      "path": "chatgpt/benda/Sejarah/sejarah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.638245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gaya-potongan-rambut.md",
+      "title": "Rahasia Tukang Cukur dan Perang yang Tak Pernah Tercatat",
+      "path": "chatgpt/benda/Sejarah/sejarah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.639264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gedung-bertingkat.md",
+      "title": "Misteri Lift yang Tak Pernah Sampai ke Lantai 13",
+      "path": "chatgpt/benda/Sejarah/sejarah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.639690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gelembung-sabun.md",
+      "title": "Gelembung Sabun yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.639690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-geografi.md",
+      "title": "Peta Rahasia Dan Konspirasi Sandwich Abad Pertengahan",
+      "path": "chatgpt/benda/Sejarah/sejarah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.640607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gerakan-lambat.md",
+      "title": "Misteri Lambat di Balik Sejarah Kertas Kosong",
+      "path": "chatgpt/benda/Sejarah/sejarah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.641151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gerhana-bulan.md",
+      "title": "Misteri Panci Bubur Kerajaan dan Gerhana Bulan yang Salah Jadwal",
+      "path": "chatgpt/benda/Sejarah/sejarah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.641717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gerimis.md",
+      "title": "Misteri Gerimis di Balik Sejarah yang Tertinggal",
+      "path": "chatgpt/benda/Sejarah/sejarah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.642265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-gitar.md",
+      "title": "Konspirasi Gitar Napoleon dan Kode Rahasia di Senar Ketiga",
+      "path": "chatgpt/benda/Sejarah/sejarah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.642265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Raja Charles yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.643268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gosip-selebriti.md",
+      "title": "Rahasia Napoleon dan Influencer Zaman Modern",
+      "path": "chatgpt/benda/Sejarah/sejarah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.643832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-gunung-berapi.md",
+      "title": "Misteri Lava dan Rahasia Penemuan yang Terlupa",
+      "path": "chatgpt/benda/Sejarah/sejarah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.644381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-halilintar.md",
+      "title": "Jejak Halilintar di Buku Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.644381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-halte-bus.md",
+      "title": "Misteri Prasasti Halte Bus dan Raja yang Lupa Naik",
+      "path": "chatgpt/benda/Sejarah/sejarah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.644381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-hantu.md",
+      "title": "Hantu Spesialis Revolusi yang Salah Alamat",
+      "path": "chatgpt/benda/Sejarah/sejarah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.645835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-harapan.md",
+      "title": "Kronik Sejarah Dinosaurus yang Menginspirasi",
+      "path": "chatgpt/benda/Sejarah/sejarah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.646914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-harmonika.md",
+      "title": "Misteri Nada Hilang di Perpustakaan Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.647930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-harta-karun.md",
+      "title": "Perburuan Harta Karun Yang Tidak Sengaja Dimulai dari Kue Kering",
+      "path": "chatgpt/benda/Sejarah/sejarah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.647930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-helm.md",
+      "title": "Helm Kuno dan Misteri Sejarah yang Memusingkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.647930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-hewan-purba.md",
+      "title": "Fosil yang Tidak Sengaja Menciptakan Perang Dingin Baru",
+      "path": "chatgpt/benda/Sejarah/sejarah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.649323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-hujan-es.md",
+      "title": "Misteri Hujan Es dan Penemuan Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.650450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-hukum-fisika.md",
+      "title": "Mesin Waktu yang Tidak Sengaja Ditemukan di Dalam Celana",
+      "path": "chatgpt/benda/Sejarah/sejarah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.650450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf yang Hilang dari Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.651463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-hutan-lebat.md",
+      "title": "Misteri Patung Raja Hutan yang Salah Fokus",
+      "path": "chatgpt/benda/Sejarah/sejarah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.651463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-hutan-yang-lebat.md",
+      "title": "Misteri Peta Kuno dan Rombongan Pemandu yang Lupa Jalan",
+      "path": "chatgpt/benda/Sejarah/sejarah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.652487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ikan-asin.md",
+      "title": "Misteri Besar di Balik Perjanjian Ikan Asin",
+      "path": "chatgpt/benda/Sejarah/sejarah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.653073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-ikan-hias.md",
+      "title": "Rahasia Sejarah di Balik Akuarium Kerajaan",
+      "path": "chatgpt/benda/Sejarah/sejarah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.653633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-ikan-hiu.md",
+      "title": "Rahasia Kerajaan Atlantis yang Tidak Sengaja Dimakan Hiu",
+      "path": "chatgpt/benda/Sejarah/sejarah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.654128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-ikan-mas.md",
+      "title": "Misteri Kolam Emas dan Rahasia Sejarah yang Konyol",
+      "path": "chatgpt/benda/Sejarah/sejarah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.654128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-isi-dompet.md",
+      "title": "Misteri Uang Receh Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.655097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-isi-kulkas.md",
+      "title": "Misteri Sejarah yang Tertimbun di Kulkas",
+      "path": "chatgpt/benda/Sejarah/sejarah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.655097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-isyarat-tangan.md",
+      "title": "Persekongkolan Rahasia Bahasa Jempol Abad ke-16",
+      "path": "chatgpt/benda/Sejarah/sejarah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.655097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-iuran-warga.md",
+      "title": "Petualangan Iuran Sejarah Kampung Kuno",
+      "path": "chatgpt/benda/Sejarah/sejarah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.656490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-jalan-buntu.md",
+      "title": "Dilema Sejarah di Sebuah Kafe Tua",
+      "path": "chatgpt/benda/Sejarah/sejarah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.657154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-jasa-pencucian.md",
+      "title": "Misteri Mesin Cuci Napoleon Bonaparte",
+      "path": "chatgpt/benda/Sejarah/sejarah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.658222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Napoleon di Pinggir Pantai Anyer",
+      "path": "chatgpt/benda/Sejarah/sejarah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.658702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-joged-dangdut.md",
+      "title": "Joget Dangdut dan Rahasia Tulisan Kuno Peninggalan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.659186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-junk-food.md",
+      "title": "Kebab Napoleon dan Misteri Diet Revolusioner",
+      "path": "chatgpt/benda/Sejarah/sejarah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.659186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kabut-tebal.md",
+      "title": "Misteri Sejarah dan Kabut Tebal",
+      "path": "chatgpt/benda/Sejarah/sejarah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.659186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kacamata-baca.md",
+      "title": "Misteri Kacamata Napoleon yang Hilang di Perpustakaan Desa",
+      "path": "chatgpt/benda/Sejarah/sejarah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.660493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kacamata.md",
+      "title": "Kacamata Bersejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.660493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kaligrafi.md",
+      "title": "Misteri Pena Emas dan Kode Rahasia Sultan 1594",
+      "path": "chatgpt/benda/Sejarah/sejarah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.661684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kamus.md",
+      "title": "Persekongkolan Besar Kamus Pertama Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.662188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kantin-sekolah.md",
+      "title": "Revolusi Nasi Goreng Sejarah di Kantin Sekolah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.662681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.663173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Laporan Arkeolog yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Sejarah/sejarah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.663173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Rahasia Pesta Teh Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.663173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kapal-selam.md",
+      "title": "Konspirasi Kapal Selam dan Misteri Sejarah yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sejarah/sejarah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.664497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-karakter-NPC.md",
+      "title": "Misteri Buku Harian yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.664497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.665520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-keadaan-distopia.md",
+      "title": "Perang Biji Ketumbar di Era Distopia",
+      "path": "chatgpt/benda/Sejarah/sejarah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.665997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-keadaan-utopia.md",
+      "title": "Kronik Utopia yang Tidak Sengaja diciptakan oleh Kelompok Sejarah Amatir",
+      "path": "chatgpt/benda/Sejarah/sejarah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.666541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kebahagiaan.md",
+      "title": "Rahasia Bahagia Raja Coklat dan Klub Sejarah Tersesat",
+      "path": "chatgpt/benda/Sejarah/sejarah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.667137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Penemuan Misterius Buku Catatan Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.667690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kebingungan.md",
+      "title": "Seminar Sejarah yang Menyesatkan Secara Kronologis",
+      "path": "chatgpt/benda/Sejarah/sejarah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.668185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kebosanan.md",
+      "title": "Perpustakaan Sejarah dan Kursi Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.668185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kebun-sayur.md",
+      "title": "Misteri Kubis Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.669187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kecambah.md",
+      "title": "Misteri Kecambah Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.669187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kedinginan.md",
+      "title": "Misteri Lantai Es Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.670338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kegalauan.md",
+      "title": "Napoleon dan Malam yang Salah Kaprah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.670844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kegiatan-merambah-pantai.md",
+      "title": "Misteri Fosil yang Menggoda di Pantai Bersejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.671357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kehabisan-persediaan.md",
+      "title": "Kekacauan di Gudang Sejarah Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.671849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kehausan.md",
+      "title": "Misteri Sumur Napoleon dan Kehausan Tak Terpecahkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.671849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kehidupan-santai.md",
+      "title": "Misteri Tersembunyi di Balik Taman dan Sisa-Sisa Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.672748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kekenyangan.md",
+      "title": "Makan Malam yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.672748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kelaparan.md",
+      "title": "Perjamuan Napoleon dan Misteri Sup yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sejarah/sejarah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.673750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kelelawar.md",
+      "title": "Kelelawar Sejarah dan Legenda yang Tertukar di Perpustakaan Tua",
+      "path": "chatgpt/benda/Sejarah/sejarah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.673750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kelomanghermit-crab.md",
+      "title": "Kelomang Napoleon dan Misteri Topi Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.673750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.674994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kepanasan.md",
+      "title": "Perburuan Harta Karun di Prasasti Panas",
+      "path": "chatgpt/benda/Sejarah/sejarah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.674994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kepiting.md",
+      "title": "Persekutuan Rahasia Kepiting Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.674994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Rahasia Kerang dalam Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.675996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-keripik.md",
+      "title": "Rahasia Keripik Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.675996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kerupuk.md",
+      "title": "Misteri Kerupuk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.675996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kesepian.md",
+      "title": "Sang Ahli Sejarah yang Kesepian dan Peta Rahasia Sandwich",
+      "path": "chatgpt/benda/Sejarah/sejarah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.677286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kisah-petualangan.md",
+      "title": "Misteri Sendok Perunggu Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.677286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kliping-berita.md",
+      "title": "Upaya Bocah Pemakan Kliping Berita untuk Memecahkan Rahasia Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.678554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-koboi.md",
+      "title": "Penipuan Besar di Barat yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.678554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-koleksi-perangko.md",
+      "title": "Misteri Perangko Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.678554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kombinasi-warna.md",
+      "title": "Misteri Biru Kuno dan Hijau Modern",
+      "path": "chatgpt/benda/Sejarah/sejarah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.680029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-komputer-kuantum.md",
+      "title": "Misteri Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sejarah/sejarah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.680525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kopi-instan.md",
+      "title": "Revolusi Sejarah dan Kopi Instan",
+      "path": "chatgpt/benda/Sejarah/sejarah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.681077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kosmetik.md",
+      "title": "Rahasia Diorama Wajah Cleopatra",
+      "path": "chatgpt/benda/Sejarah/sejarah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.681567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kota-bawah-tanah.md",
+      "title": "Rahasia Tanah di Bawah Sepatu",
+      "path": "chatgpt/benda/Sejarah/sejarah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.682068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kriteria-barang-mewah.md",
+      "title": "Harta Karun Mewah Tanpa Harga",
+      "path": "chatgpt/benda/Sejarah/sejarah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.682575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kuda-terbang.md",
+      "title": "Kudeta Kuda Terbang di Perpustakaan Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.682575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kuliner-ekstrim.md",
+      "title": "Misteri Rendang Abadi dan Chef yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Sejarah/sejarah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.682575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kunang-kunang.md",
+      "title": "Konspirasi Kunang-Kunang dan Misteri Sejarawan yang Lapar",
+      "path": "chatgpt/benda/Sejarah/sejarah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.684035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-kura-kura.md",
+      "title": "Misteri Kura-Kura Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.684613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Empuk dan Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.684613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lagu-pengantar-tidur.md",
+      "title": "Lembaga Penyelamat Sejarah Lewat Lagu Nina Bobo",
+      "path": "chatgpt/benda/Sejarah/sejarah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.685615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lampu-hemat-energi.md",
+      "title": "Operasi Rahasia Lampu Hemat Energi di Balik Revolusi Industri",
+      "path": "chatgpt/benda/Sejarah/sejarah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.685615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Peta yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sejarah/sejarah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.686443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-lauk-pauk.md",
+      "title": "Resep Rahasia Napoleon dan Kiamat di Dapur",
+      "path": "chatgpt/benda/Sejarah/sejarah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.686443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-laut-dalam.md",
+      "title": "Misteri Topi Bajak Laut dan Sarden Penjaga Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.686443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lelucon.md",
+      "title": "Kegilaan Sejarah di Ruang Arsip",
+      "path": "chatgpt/benda/Sejarah/sejarah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.687445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lemari-besi.md",
+      "title": "Misteri Kunci yang Salah dan Raja Tua yang Pelupa",
+      "path": "chatgpt/benda/Sejarah/sejarah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.687445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-libur-panjang.md",
+      "title": "Ketika Sejarah dan Libur Panjang Bertabrakan di Museum Janggal",
+      "path": "chatgpt/benda/Sejarah/sejarah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.688746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Raja yang Kehilangan Sepatu",
+      "path": "chatgpt/benda/Sejarah/sejarah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.689155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-lukisan-abstrak.md",
+      "title": "Misi Rahasia Napoleon dan Cat Minyak yang Melengkungkan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.689155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Teori Evolusi yang Tersandung",
+      "path": "chatgpt/benda/Sejarah/sejarah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.690157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Sejarah/sejarah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.690492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-lupa.md",
+      "title": "Konferensi Rahasia Tentang Penemuan yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.690492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-makan.md",
+      "title": "Kue Bolu Napoleon yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.690492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-makanan-fermentasi.md",
+      "title": "Rahasia Tape Singosari dan Konspirasi Kuno yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.691494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mandi.md",
+      "title": "Misteri Sabun Raja dan Sejarah yang Licin",
+      "path": "chatgpt/benda/Sejarah/sejarah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.691494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-manusia-masa-depan.md",
+      "title": "Mesin Waktu yang Sebenarnya Hanya Kalender Elektronik",
+      "path": "chatgpt/benda/Sejarah/sejarah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.692822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-manusia-purba.md",
+      "title": "Peradaban Tertua yang Tertukar",
+      "path": "chatgpt/benda/Sejarah/sejarah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.692822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-marketing.md",
+      "title": "Rahasia Kejayaan Marketing Raja Paku VIII",
+      "path": "chatgpt/benda/Sejarah/sejarah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.694195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-martabak.md",
+      "title": "Rahasia Martabak yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.694978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mata-uang-kuno.md",
+      "title": "Misteri Koin Paling Tidak Berharga di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.695476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-matahari-terbenam.md",
+      "title": "Konspirasi Matahari Terbenam di Tepi Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.695976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-matahari-terbit.md",
+      "title": "Konspirasi Jam Matahari yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Sejarah/sejarah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.696520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-matematika.md",
+      "title": "Teorema Rahasia Napoleon dan Pesta Teh yang Mematikan",
+      "path": "chatgpt/benda/Sejarah/sejarah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.697082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-memasak.md",
+      "title": "Akademi Sejarah Kuliner dan Drama Tabung Reaksi",
+      "path": "chatgpt/benda/Sejarah/sejarah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.697082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-membaca-terbalik.md",
+      "title": "Klub Sejarah Terbalik dan Rahasia Kebalikan Abad Pertengahan",
+      "path": "chatgpt/benda/Sejarah/sejarah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.697082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-membaca.md",
+      "title": "Perpustakaan Rahasia dan Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Sejarah/sejarah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.698701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-mengantuk.md",
+      "title": "Penggalian Sejarah yang Mengantuk",
+      "path": "chatgpt/benda/Sejarah/sejarah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.699197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mengetik.md",
+      "title": "Mesin Ketik dan Konspirasi Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.699695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-menguap-ngantuk.md",
+      "title": "Misteri Ngantuk di Balik Penemuan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.699695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-mental-baja.md",
+      "title": "Perang Sendok dan Kekuatan Mental Baja",
+      "path": "chatgpt/benda/Sejarah/sejarah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.700637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mikroskop.md",
+      "title": "Misteri Mikroskopik Raja yang Kehilangan Sepatu",
+      "path": "chatgpt/benda/Sejarah/sejarah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.701160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mimpi-buruk.md",
+      "title": "Konspirasi Jamuan Tengah Malam Raja",
+      "path": "chatgpt/benda/Sejarah/sejarah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.701160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-mimpi.md",
+      "title": "Misteri Jejak Napoleon dan Mimpi yang Menggila",
+      "path": "chatgpt/benda/Sejarah/sejarah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.702162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Miniatur Hewan Plastik dan Misteri Batu Rosetta",
+      "path": "chatgpt/benda/Sejarah/sejarah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.702162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-minuman-non-alkohol.md",
+      "title": "Strategi Lemonade Napoleon yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.703391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-minuman-soda.md",
+      "title": "Tragedi Soda di Balik Penemuan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.703887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-minyak-angin.md",
+      "title": "Rahasia Minyak Angin dalam Perebutan Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.704375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-monitor-CRT-hitam-putih.md",
+      "title": "Kasus Monitor CRT Hitam Putih dan Konspirasi Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.704922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-msg-monosodium-glutamat.md",
+      "title": "Rahasia Sejarah, MSG, dan Perang yang Tak Pernah Dicatat",
+      "path": "chatgpt/benda/Sejarah/sejarah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.705482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-mumi-mesir.md",
+      "title": "Misteri Mumi yang Kehilangan Identitasnya",
+      "path": "chatgpt/benda/Sejarah/sejarah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.705976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-musik-instrumental.md",
+      "title": "Simfoni Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.705976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-musim-gugur.md",
+      "title": "Konspirasi Daun Maple yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.706978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-nada-musik.md",
+      "title": "Sonata Rahasia Napoleon: Misteri Nada yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.706978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-nafsu-makan.md",
+      "title": "Rahasia Sup Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.708834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-nasi.md",
+      "title": "Rahasia Nasi Tak Pernah Berbohong",
+      "path": "chatgpt/benda/Sejarah/sejarah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.709473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-naskah-kuno.md",
+      "title": "Misteri Resep Rahasia dari Abad ke-12",
+      "path": "chatgpt/benda/Sejarah/sejarah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.709473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-nelayan.md",
+      "title": "Misteri Besar Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sejarah/sejarah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.710616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-nostalgia.md",
+      "title": "Nostalgia Sepiring Tempe Goreng dan Kejayaan Kerajaan Lama",
+      "path": "chatgpt/benda/Sejarah/sejarah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.710616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-novel-klasik.md",
+      "title": "Kronik Keseleo Sejarah dan Sastra",
+      "path": "chatgpt/benda/Sejarah/sejarah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.710616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi Revolusi",
+      "path": "chatgpt/benda/Sejarah/sejarah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.711618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-obat-nyamuk.md",
+      "title": "Misteri Nyamuk Napoleon dan Perang yang Tertunda",
+      "path": "chatgpt/benda/Sejarah/sejarah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.711618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-olahraga-tinju.md",
+      "title": "Tinju Sejarah: Kasus Napoleon dan Sarung Tinju yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.712923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-otak-yang-cerdas.md",
+      "title": "Rahasia Kerajaan yang Tertinggal di Laci Meja",
+      "path": "chatgpt/benda/Sejarah/sejarah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.712923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Kura-Kura Abad Pertengahan yang Membentuk Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.713849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-papan-reklame.md",
+      "title": "Misteri Papan Reklame yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.714359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-paracetamol.md",
+      "title": "Pil Misterius dan Sejarah yang Tak Sengaja Terungkap",
+      "path": "chatgpt/benda/Sejarah/sejarah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.714998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pasar-tradisional.md",
+      "title": "Sejarah Kacang Hijau dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Sejarah/sejarah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.714998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pedang-plastik.md",
+      "title": "Misteri Pedang Plastik di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Sejarah/sejarah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.715905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pejalan-kaki.md",
+      "title": "Kehilangan Jejak Napoleon di Trotoar Modern",
+      "path": "chatgpt/benda/Sejarah/sejarah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.715905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore yang Dapat Menyeret Napoleon ke Lembah Duka",
+      "path": "chatgpt/benda/Sejarah/sejarah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.717002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pembaca-berita.md",
+      "title": "Breaking News: Sejarah yang Absurd",
+      "path": "chatgpt/benda/Sejarah/sejarah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.717525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-penemuan-bersejarah.md",
+      "title": "Rahasia Sendok Kuno dan Klub Riset Paling Aneh",
+      "path": "chatgpt/benda/Sejarah/sejarah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.718043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pengetahuan-trivia.md",
+      "title": "Misteri Gajah Perak dan Klub Trivia Paling Absurd",
+      "path": "chatgpt/benda/Sejarah/sejarah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.718587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-penggemukan-ternak.md",
+      "title": "Misteri Sapi Gemuk dari Zaman Renaisans",
+      "path": "chatgpt/benda/Sejarah/sejarah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.719137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-penghuni-apartemen.md",
+      "title": "Misteri Kalender Kuno di Apartemen 57",
+      "path": "chatgpt/benda/Sejarah/sejarah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.719629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-penghuni-gua.md",
+      "title": "Saat Penghuni Gua Menemukan Formulir Administrasi",
+      "path": "chatgpt/benda/Sejarah/sejarah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.719629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-penjual-kaki-lima.md",
+      "title": "Ketika Penjual Kaki Lima Menemukan Manuskrip Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.720631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-penyakit-karangan.md",
+      "title": "Epidemik Jamur dan Konspirasi Para Sejarawan",
+      "path": "chatgpt/benda/Sejarah/sejarah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.720631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-penyu.md",
+      "title": "Penyu yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.720631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perang-makanan.md",
+      "title": "Perang Tukang Masak dan Rahasia Sup Tak Tertaklukkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.722325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Hampir Menghapus Julius Caesar",
+      "path": "chatgpt/benda/Sejarah/sejarah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.722325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perbaikan-jalan.md",
+      "title": "Rekonstruksi Jalan Kerajaan dan Misteri Tertutup Beton",
+      "path": "chatgpt/benda/Sejarah/sejarah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.723695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perbaikan-rumah.md",
+      "title": "Renovasi Absurditas di Rumah Bersejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.724269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Kalender yang Terpotong",
+      "path": "chatgpt/benda/Sejarah/sejarah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.724837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perikanan.md",
+      "title": "Misteri Ikan yang Membuat Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.724837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perisa-makanan-buatan.md",
+      "title": "Misteri Rasa Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.724837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-perjalaman-antariksa.md",
+      "title": "Sejarah yang Terjebak di Orbit",
+      "path": "chatgpt/benda/Sejarah/sejarah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.726336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perjalanan-darat.md",
+      "title": "Ekspedisi Jalan Raya Paling Aneh Menuju Masa Lalu",
+      "path": "chatgpt/benda/Sejarah/sejarah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.726832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perjalanan-laut.md",
+      "title": "Misteri Kaus Kaki Hilang di Kapal Penjelajah",
+      "path": "chatgpt/benda/Sejarah/sejarah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.727378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-perjalanan-udara.md",
+      "title": "Pramugara yang Mengungkap Rahasia Sejarah Dunia di Udara",
+      "path": "chatgpt/benda/Sejarah/sejarah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.727946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-permainan-kartu.md",
+      "title": "Kartu Remi dan Konspirasi Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.728454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-permainan-sulap.md",
+      "title": "Rahasia Tangan Kiri Napoleon dan Kartu As yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.728971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-permainan-ular-tangga.md",
+      "title": "Lintasan Sejarah yang Licin dan Anak Tangga yang Curam",
+      "path": "chatgpt/benda/Sejarah/sejarah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.728971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-permen-coklat.md",
+      "title": "Rahasia Gelap di Balik Coklat Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.730030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-permen-rasa-baru.md",
+      "title": "Misteri Sejarah dan Permen dengan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Sejarah/sejarah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.730030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-persaingan-antar-kementrian.md",
+      "title": "Konspirasi Kalender Nasional yang Hampir Melumpuhkan Kementerian",
+      "path": "chatgpt/benda/Sejarah/sejarah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.731033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-persilangan-hewan-antar-spesies.md",
+      "title": "Konspirasi Janggal di Balik Kelinci Harimau Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.731597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Pepaya Victoriana dan Kenari Napoleonik",
+      "path": "chatgpt/benda/Sejarah/sejarah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.732094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pesawat-antik.md",
+      "title": "Misteri Mesin Terbang dan Pekerjaan Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.732636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pesta-tidak-jelas.md",
+      "title": "Misteri Teh Earl Grey dan Tari Poco-Poco",
+      "path": "chatgpt/benda/Sejarah/sejarah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.732636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-peta-dunia.md",
+      "title": "Ketika Peta Dunia Membawa Masalah",
+      "path": "chatgpt/benda/Sejarah/sejarah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.733548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-petir-menyambar.md",
+      "title": "Rahasia Petir dan Kode Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.734036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-piano.md",
+      "title": "Sonata Rahasia Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.734036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pikiran.md",
+      "title": "Rahasia Catatan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.735038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pintu-gerbang.md",
+      "title": "Misteri Sejarah dan Pintu Gerbang Terkutuk",
+      "path": "chatgpt/benda/Sejarah/sejarah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.735591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-piring-terbang.md",
+      "title": "Rahasia di Balik Revolusi dan Piring Terbang",
+      "path": "chatgpt/benda/Sejarah/sejarah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.736331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pisau.md",
+      "title": "Insiden Pisau Sejarah yang Tidak Terduga",
+      "path": "chatgpt/benda/Sejarah/sejarah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.736825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pistol-air.md",
+      "title": "Pistol Air Napoleon dan Fakta yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.737361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pizza.md",
+      "title": "Sepiring Sejarah di Tangan Tukang Pizza",
+      "path": "chatgpt/benda/Sejarah/sejarah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.737852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-plester-luka.md",
+      "title": "Misteri Sejarah di Balik Penemuan Plester Luka Tertua",
+      "path": "chatgpt/benda/Sejarah/sejarah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.737852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pohon-tertinggi.md",
+      "title": "Konspirasi Pohon Tertinggi dan Sejarah yang Lupa Ditulis",
+      "path": "chatgpt/benda/Sejarah/sejarah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.738856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-politik-nasional.md",
+      "title": "Konspirasi Tertawa Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.738856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-pomade.md",
+      "title": "Misteri Pomade Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.739885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman dan Rahasia Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.740439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-printer-makanan-3D.md",
+      "title": "Penemuan Resep Rahasia dari Masa Lalu",
+      "path": "chatgpt/benda/Sejarah/sejarah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.741015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-procrastination.md",
+      "title": "Sejarah yang Tertunda dan Dinosaurus yang Menunggu",
+      "path": "chatgpt/benda/Sejarah/sejarah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.741594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-protein-shake.md",
+      "title": "Misteri Protein Shake Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.742085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-pupuk-kandang.md",
+      "title": "Rahasia Pupuk Kandang yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.742085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-putri-duyung.md",
+      "title": "Misteri Kuno di Dasar Laut",
+      "path": "chatgpt/benda/Sejarah/sejarah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.743086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rakit.md",
+      "title": "Misteri Pelaut dan Rakit Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.743086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rambu-lalu-lintas-baru.md",
+      "title": "Petualangan di Simpang Jalan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.743086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rambut-palsu.md",
+      "title": "Konspirasi Revolusi dan Rambut Palsu",
+      "path": "chatgpt/benda/Sejarah/sejarah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.744520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ramuan-minuman.md",
+      "title": "Sekolah Rahasia Alkimia Minuman dan Misteri Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.744962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ransum-makanan.md",
+      "title": "Revolusi Ransum Napoleon yang Tersandung Biskuit",
+      "path": "chatgpt/benda/Sejarah/sejarah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.745566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rasa-malas.md",
+      "title": "Museum Malas dan Misteri Mumi yang Tersesat",
+      "path": "chatgpt/benda/Sejarah/sejarah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.746021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rasa-penasaran.md",
+      "title": "Misteri Kalender yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Sejarah/sejarah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.746588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rasi-bintang.md",
+      "title": "Klub Rahasia Astronomi Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.747189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Sekolah Sejarah yang Tak Sengaja Berdiri di Sana",
+      "path": "chatgpt/benda/Sejarah/sejarah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.747189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rejeki-nomplok.md",
+      "title": "Harta Karun yang Tak Sengaja Terkubur Bersama Kucing",
+      "path": "chatgpt/benda/Sejarah/sejarah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.748523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-reklamasi-pantai.md",
+      "title": "Misteri Pantai dan Sekop Emas yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.748523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rempah-rempah.md",
+      "title": "Misteri Pahit dari Kapulaga Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.748523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rental-kendaraan-aneh.md",
+      "title": "Misteri Rental Kereta Kuda Zaman Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.750231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-resep-nenek.md",
+      "title": "Kue Bolu yang Menyelamatkan Perang Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.750730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-restoran.md",
+      "title": "Restoran Rasa Zaman yang Hampir Membingungkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.751289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-ribuan-akun-gmail.md",
+      "title": "Rahasia Kolonialisme dan Ribuan Akun Gmail yang Tertukar",
+      "path": "chatgpt/benda/Sejarah/sejarah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.751829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-robot.md",
+      "title": "Perpustakaan Rahasia Robot dan Misteri Sejarah yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.751829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-rumah-kosong.md",
+      "title": "Rahasia Sejarah di Balik Rumah Tua Jalan Delima",
+      "path": "chatgpt/benda/Sejarah/sejarah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.751829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-rusa.md",
+      "title": "Ketika Sejarah dan Seekor Rusa Mengubah Jalannya Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.753227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.753227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Memperjuangkan Hak Cuti Tahunan",
+      "path": "chatgpt/benda/Sejarah/sejarah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.754272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.754272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-science-fiction.md",
+      "title": "Misteri Mandi Romawi yang Membingungkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.755414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia untuk Calon Supervillain",
+      "path": "chatgpt/benda/Sejarah/sejarah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.756210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-selfie.md",
+      "title": "Pria dengan Kamera dan Rahasia Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.756695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-semak-belukar.md",
+      "title": "Misteri Daun Semak yang Hilang di Tengah Perang Besar",
+      "path": "chatgpt/benda/Sejarah/sejarah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.757273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-semboyan-perusahaan.md",
+      "title": "Dekrit Majemuk dari Warung Kopi ke Konglomerasi",
+      "path": "chatgpt/benda/Sejarah/sejarah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.757273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-senapan-mainan.md",
+      "title": "Perang Saudara yang Tertunda karena Senapan Mainan",
+      "path": "chatgpt/benda/Sejarah/sejarah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.758578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-seniman-jalanan.md",
+      "title": "Kisah Heboh di Simposium Rahasia dan Grafiti Para Leluhur",
+      "path": "chatgpt/benda/Sejarah/sejarah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.758578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Berhak Tinggi di Balik Revolusi Besar",
+      "path": "chatgpt/benda/Sejarah/sejarah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.758578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sepatu-roda.md",
+      "title": "Sepatu Roda Napoleon dan Misteri Kuno di Balik Kemenangan",
+      "path": "chatgpt/benda/Sejarah/sejarah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.759872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Rahasia Sejarah yang Terkayuh",
+      "path": "chatgpt/benda/Sejarah/sejarah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.760376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-serangan-hama.md",
+      "title": "Misteri Kumbang Kentang Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.760858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-serangga.md",
+      "title": "Misteri Serangga yang Menulis Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.761341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-siaran-radio.md",
+      "title": "Misteri Sejarah dan Siaran Radio di Balik Layar",
+      "path": "chatgpt/benda/Sejarah/sejarah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.761341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sinar-laser.md",
+      "title": "Rahasia Luar Biasa di Balik Tulisan Batu Kuno",
+      "path": "chatgpt/benda/Sejarah/sejarah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.761341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-singkongubi.md",
+      "title": "Misteri Sejarah dan Revolusi Ubi Nasional",
+      "path": "chatgpt/benda/Sejarah/sejarah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.762581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sinyal-asap.md",
+      "title": "Sinyal Asap dan Sekolah Kesalahan",
+      "path": "chatgpt/benda/Sejarah/sejarah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.763333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-sirkus.md",
+      "title": "Misteri Sirkus dan Sejarah yang Salah Kaprah",
+      "path": "chatgpt/benda/Sejarah/sejarah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.763857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-sistem-operasi-DOS.md",
+      "title": "Petualangan Sejarah yang Tak Terduga Bersama DOS",
+      "path": "chatgpt/benda/Sejarah/sejarah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.764539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.765275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-skripsi-mahasiswa.md",
+      "title": "Skripsi Tentang Koin Sejarah yang Mengubah Nasib",
+      "path": "chatgpt/benda/Sejarah/sejarah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.765275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-soto-jenis-baru.md",
+      "title": "Rahasia Soto Abadi dan Kesalahan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.765275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sound-effects.md",
+      "title": "Konser Sejarah di Aula Efek Suara",
+      "path": "chatgpt/benda/Sejarah/sejarah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.766653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Sejarah yang Lupa",
+      "path": "chatgpt/benda/Sejarah/sejarah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.767155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Murid-Murid SD Menguak Misteri Gado-Gado Perdamaian",
+      "path": "chatgpt/benda/Sejarah/sejarah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.767155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-suara-atau-jejak-hewan.md",
+      "title": "Misteri Tapak Kaki di Ladang Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.768064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-suara-bising.md",
+      "title": "Simfoni Kekacauan di Balik Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.768541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-suara-jangkrik.md",
+      "title": "Jangkrik dan Misteri Konferensi Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.768541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sumber-energi.md",
+      "title": "Rahasia Dibalik Penemuan Baterai Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.769543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sumpit.md",
+      "title": "Misteri Sumpit Tertua di Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.769543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-sungai.md",
+      "title": "Misteri Sungai yang Tidak Mau Berbelok",
+      "path": "chatgpt/benda/Sejarah/sejarah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.769543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-sunyi-senyap.md",
+      "title": "Misteri Kucing yang Menghilang di Ruang Arsip",
+      "path": "chatgpt/benda/Sejarah/sejarah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.770997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-supermarket.md",
+      "title": "Sejarah Luar Biasa di Lorong Diskon",
+      "path": "chatgpt/benda/Sejarah/sejarah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.770997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-supernova-bintang.md",
+      "title": "Revolusi Kopi dan Supernova Bintang",
+      "path": "chatgpt/benda/Sejarah/sejarah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.770997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Kejayaan Kerajaan yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.772485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-surplus-panen.md",
+      "title": "Misteri Sejarah Surplus Panen di Desa Kentang Raya",
+      "path": "chatgpt/benda/Sejarah/sejarah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.772485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-suvenir-wisata.md",
+      "title": "Misteri Suvenir Perjalanan Sejarah yang Nyaris Membuat Pemandu Wisata Gila",
+      "path": "chatgpt/benda/Sejarah/sejarah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.773614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar dan Kerajaan yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.773614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tambak-ikan.md",
+      "title": "Rahasia Kerajaan Air Tawar yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.774785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tanaman-karnivora.md",
+      "title": "Misteri Daun yang Memakan Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.774785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tanaman-langka.md",
+      "title": "Misteri Daun Tertawa dan Penjelasan Sejarah yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Sejarah/sejarah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.774785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kronik Tanaman Ajaib: Sebuah Misteri Genetik",
+      "path": "chatgpt/benda/Sejarah/sejarah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.776269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tanda-baca-tambahan.md",
+      "title": "Konspirasi Tanda Tanya di Balik Penulisan Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.776269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan Napoleon yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.777220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tarian-hujan.md",
+      "title": "Tari Hujan dan Sejarah yang Terperosok dalam Lumpur",
+      "path": "chatgpt/benda/Sejarah/sejarah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.777939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tas-belanja.md",
+      "title": "Misteri Besar Tas Belanja dan Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Sejarah/sejarah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.778660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tata-bahasa.md",
+      "title": "Misteri Tata Bahasa dalam Kode Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.779162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-teka-teki.md",
+      "title": "Misteri Tinta yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Sejarah/sejarah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.779162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-telegram.md",
+      "title": "Telegram Rahasia Napoleon dan Kasus Kode Morse yang Salah Kaprah",
+      "path": "chatgpt/benda/Sejarah/sejarah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.780272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-telepati.md",
+      "title": "Telepati Napoleon dan Misteri Teh di Meja Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.780272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-telur-mata-sapi.md",
+      "title": "Misteri Sejarah Revolusi dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Sejarah/sejarah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.780272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tenaga-nuklir.md",
+      "title": "Asal Usul Klub Pecinta Reaktor Nuklir dan Kebab",
+      "path": "chatgpt/benda/Sejarah/sejarah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.781625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-teropong.md",
+      "title": "Teropong Napoleon dan Misteri Puncak Bukit Kembar",
+      "path": "chatgpt/benda/Sejarah/sejarah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.782087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tersandung.md",
+      "title": "Misteri Sepatu Jelek yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.782087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tidur.md",
+      "title": "Mimpi Sang Pustakawan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.782984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-toko-buku-loak.md",
+      "title": "Misteri Sejarah dan Buku Loak yang Membingungkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.783488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-tokoh-figuran.md",
+      "title": "Misteri Kerajaan Pisang dan Tukang Kebun yang Lupa Nama",
+      "path": "chatgpt/benda/Sejarah/sejarah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.783488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Membawa Sejarah ke Meja Makan",
+      "path": "chatgpt/benda/Sejarah/sejarah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.783488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-traktiran.md",
+      "title": "Traktiran Termahal di Dunia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.784989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-traktor.md",
+      "title": "Traktor Tua di Ladang Misteri",
+      "path": "chatgpt/benda/Sejarah/sejarah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.784989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-trenggiling.md",
+      "title": "Trenggiling yang Hampir Membalikkan Sejarah Dunia",
+      "path": "chatgpt/benda/Sejarah/sejarah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.786097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-tulisan-sandi.md",
+      "title": "Misteri Tafsir Codex Kucing Persia",
+      "path": "chatgpt/benda/Sejarah/sejarah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.786097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-turis-dari-planet-lain.md",
+      "title": "Wisata Sejarah dan Kembaran Alien yang Membingungkan",
+      "path": "chatgpt/benda/Sejarah/sejarah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.786993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-udara-pegunungan.md",
+      "title": "Warisan Misterius di Puncak Gunung Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.786993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-ukiran-tangan.md",
+      "title": "Misteri Ukiran yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.787995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-vampir.md",
+      "title": "Don Periuk dan Vampir Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.788315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-vitamin-C.md",
+      "title": "Misteri Jeruk Purba yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.788315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-waktu.md",
+      "title": "Konspirasi Kalender yang Hilang",
+      "path": "chatgpt/benda/Sejarah/sejarah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.789316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-warung-pojok.md",
+      "title": "Warung Pojok yang Menyelesaikan Misteri Sejarah",
+      "path": "chatgpt/benda/Sejarah/sejarah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.789316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Pemandu Wisata dan Penyakit Bulu Malam Hari",
+      "path": "chatgpt/benda/Sejarah/sejarah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.790524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-wisata-alam.md",
+      "title": "Misteri Jalur Pendakian dan Rahasia Kerajaan Terakhir",
+      "path": "chatgpt/benda/Sejarah/sejarah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.791300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sejarah-wisata-kota.md",
+      "title": "Misteri Panduan Wisata yang Selalu Tersesat",
+      "path": "chatgpt/benda/Sejarah/sejarah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.791787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-zebra.md",
+      "title": "Ketika Sejarah dan Zebra Bersatu di Taman Arkeologi",
+      "path": "chatgpt/benda/Sejarah/sejarah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.791787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sejarah-zombie.md",
+      "title": "Bangkitnya Pasukan Tulang Belulang Napoleon",
+      "path": "chatgpt/benda/Sejarah/sejarah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.792680+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1766,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1766,
+  "lastUpdated": "2025-05-09T03:23:49.467697+00:00"
+}

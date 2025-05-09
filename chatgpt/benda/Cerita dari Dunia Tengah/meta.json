@@ -1,0 +1,3512 @@
+{
+  "name": "Cerita dari Dunia Tengah",
+  "path": "chatgpt/benda/Cerita dari Dunia Tengah",
+  "files": [
+    {
+      "name": "dunia-tengah-Ayam.md",
+      "title": "Ayam Berkokok di Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.182863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Balon-Udara.md",
+      "title": "Petualangan Tak Terduga di Ketinggian",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.182863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Ban-Bekas.md",
+      "title": "Perjalanan Heroik Ban Bekas ke Toko Oleh-Oleh Khas Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.183742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Bantal-Guling.md",
+      "title": "Konspirasi Bantal Guling dan Cincin di Toko Kasur",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.184290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Batu-Bata.md",
+      "title": "Quest Legendaris di Tengah Tumpukan Bata",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.184290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Bawang-Putih.md",
+      "title": "Persekutuan Cincin dan Rahasia Bawang Putih",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.185222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Bebek.md",
+      "title": "Bebek di Tengah Takdir Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.185780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Beras.md",
+      "title": "Gandum Tengah dan Persekutuan Nasi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.185780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Dalam Gunung Doom",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.186868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Buku-Catatan.md",
+      "title": "Catatan Rahasia dari Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.186868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Bunga-Mawar.md",
+      "title": "Mawar Mekar di Tengah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.186868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Cendol.md",
+      "title": "Perjalanan Kejayaan Cincin Suci Cendol",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.188195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Cermin.md",
+      "title": "Petualangan Aneh di Dunia Fantasi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.188195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Cokelat-Batangan.md",
+      "title": "Perjalanan Epik Mencari Cokelat Batangan Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.189532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Daftar-belanja.md",
+      "title": "Misi Epik Gandalf dan Daftar Belanja",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.189532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Dasi-Kupu-kupu.md",
+      "title": "Misi Rahasia Dasi Kupu-Kupu di Negeri Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.190501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Donat.md",
+      "title": "Donat Keabadian dan Pencarian yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.191067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Drama-Radio.md",
+      "title": "Panggung Gandalf dan Siaran Radio Rahasia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.191067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Ember-air.md",
+      "title": "Ember Air dan Cincin yang Terlalu Banyak Drama",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.192202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Gamelan.md",
+      "title": "Nafiri Cincin dan Gamelan di Lembah Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.192202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Gelas.md",
+      "title": "Persekongkolan Gelas di Tengah Perjalanan Menuju Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.193206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Gudang.md",
+      "title": "Si Sauron dan Gudang yang Lupa Inventaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.193716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Halaman-rumah.md",
+      "title": "Lingkaran Gandalf di Halaman Belakang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.193716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Ikan-tuna.md",
+      "title": "Tuna dan Sebuah Cincin yang Terlalu Besar",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.194650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Jalan-Setapak.md",
+      "title": "Petualangan Cincin dan Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.194650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Jam-Dinding.md",
+      "title": "Jam Dinding dan Lingkaran Takdir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.194650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Jendela.md",
+      "title": "Misteri Jendela Gondor yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.196052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Jeruk.md",
+      "title": "Jeruk, Gandalf, dan Konferensi Tidak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.196052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kacang.md",
+      "title": "Petualangan Gandalf Mencari Kacang Terbaik di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.197214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kalkulator.md",
+      "title": "Kecemasan Seorang Hobbit Akibat Kalkulasi yang Salah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.197798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kambing.md",
+      "title": "Kambing Paling Berharga di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.198298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kasur.md",
+      "title": "Persekutuan Kasur di Lembah Tidur",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.198298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kebun-binatang.md",
+      "title": "Gandalf dan Kebun Binatang dengan Masalah Logistik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.199950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Keju.md",
+      "title": "Kembaran Gandalf yang Pecinta Keju",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.200609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kendi-Tanah-Liat.md",
+      "title": "Persekutuan Kendi Tanah Liat di Tengah Desa Tepian Hutan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.200609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kentang-Goreng.md",
+      "title": "Petualangan Palsu dan Kentang Goreng yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.200609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kerajinan-tangan.md",
+      "title": "Persekutuan Cincin dan Klub Merajut Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.202549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Keranjang.md",
+      "title": "Keranjang Misterius di Tengah Perjalanan ke Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.203127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kereta-Api.md",
+      "title": "Rel Kereta Menuju Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.203127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kertas.md",
+      "title": "Petualangan Kertas dan Cincin di Toko Fotokopi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.203127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kipas-Angin.md",
+      "title": "Kipasan Angin dan Kekuatan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.204552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Kopi-Bubuk.md",
+      "title": "Gandalf dan Rahasia Kopi Bubuk di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.204552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Korek-Api.md",
+      "title": "Persekutuan Korek Api yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.205758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kue-lebaran.md",
+      "title": "Perjalanan Menuju Kue Lebaran yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.205758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Kunci-Gembok.md",
+      "title": "Petualangan Gandalf dan Kunci Gembok yang Terkunci Sendiri",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.206848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Lampu-Minyak.md",
+      "title": "Persekutuan Lampu Minyak dan Cincin yang Berkilau",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.206848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Lem-Uhu.md",
+      "title": "Lem dan Cincin: Petualangan Berlem Lem",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.207784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Lilin.md",
+      "title": "Konspirasi Lilin dan Petualangan Gelap",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.208371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Lonceng.md",
+      "title": "Persekutuan Cincin yang Berbunyi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.208371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Madu-Murni.md",
+      "title": "Petualangan Manis di Lembah Lebah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.209462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Mainan-Anak-anak.md",
+      "title": "Gelang Mainan di Tangan Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.209462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Mangga.md",
+      "title": "Persekutuan Mangga dan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.209462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Meja.md",
+      "title": "Meja Bulat dan Cincin yang Salah Sasaran",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.210967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Menu-sarapan.md",
+      "title": "Sarapan di Meja Para Penjaga Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.210967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Mie-Instan.md",
+      "title": "Gandalf dan Strategi Mie Instan di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.211954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Nanas-Kaleng.md",
+      "title": "Petualangan Gandalf dan Misteri Cincin Nanas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.212526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Nyamuk.md",
+      "title": "Perang Cincin dan Nyamuk Berpesta",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.212526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Obeng.md",
+      "title": "Petualangan Obeng di Tengah Hutan Fangorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.213453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Oreo.md",
+      "title": "Misteri Biskuit Hitam di Tengah Perjalanan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.213453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Pakan-Ternak.md",
+      "title": "Gandalf dan Traktor yang Terlalu Canggih",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.214456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Paku.md",
+      "title": "Kontraktor Gondor dan Paku Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.214456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Panci.md",
+      "title": "Persekutuan Panci Besi dan Kesalahan Dapur yang Tak Terelakkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.214456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Patung.md",
+      "title": "Misteri Patung yang Terlalu Mirip Aragorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.216231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Pelelangan.md",
+      "title": "Cincin, Gandalf, dan Pelelangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.216231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Permen-Karet.md",
+      "title": "Gandalf dan Misteri Permen Karet yang Melekat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.217225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Piring.md",
+      "title": "Gandalf dan Sekte Piring yang Menyesatkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.217780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Pisang.md",
+      "title": "Pisang Terakhir di Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.217780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa dan Cincin yang Tersesat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.217780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Roti-Bakar.md",
+      "title": "Sarapan Pagi di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.219169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Roti-Tawar.md",
+      "title": "Gandalf dan Rahasia Roti Tawar Lembah Lothlórien",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.219169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sabun.md",
+      "title": "Gandalf dan Sabun yang Terlalu Bersih",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.219169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sandal-Jepit.md",
+      "title": "Petualangan Sandal Jepit di Era Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.220604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sapi.md",
+      "title": "Persekutuan Cincin dan Sekawanan Sapi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.221195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sapu-Lidi.md",
+      "title": "Persekutuan Lidi di Antara Dua Gunung",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.221736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Selai-Kacang.md",
+      "title": "Perang Cincin dan Persekongkolan Selai Kacang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.222260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Selang-Air.md",
+      "title": "Persekutuan Selang Air dan Misteri Pipa Bocor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.222260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Semangka.md",
+      "title": "Persekutuan Lord of the Rings dan Misteri Semangka",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.223231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Sendok-garpu.md",
+      "title": "Persekutuan Sendok Garpu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.223231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sepatu.md",
+      "title": "Sepatu, Cincin, dan Kegilaan di Lembah Tenggelam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.223231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Setrika.md",
+      "title": "Misteri Setrika di Lembah Gandalf",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.224874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sikat-Gigi.md",
+      "title": "Gondor dan Insiden Pasta Gigi yang Fatal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.225425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Sisir.md",
+      "title": "Konspirasi Sisir di Tanah Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.226000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sofa.md",
+      "title": "Sofa di Tengah Petualangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.226000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Sosis.md",
+      "title": "Sosis Suci dari Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.226907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Sprei.md",
+      "title": "Perang Besar di Dunia Laundry",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.226907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Susu-Kaleng.md",
+      "title": "Gandalf, Susu Kaleng, dan Rapat Terpenting di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.227886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Cincin yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.227886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Tas-Sekolah.md",
+      "title": "Perjalanan Epik Mencari Tas Sekolah yang Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.227886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Teh-Hijau.md",
+      "title": "Gandalf dan Misteri Teh Hijau yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.229427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Telur-Asin.md",
+      "title": "Gandalf dan Misteri Telur Asin Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.230292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Tempe-Bacem.md",
+      "title": "Persekutuan Tempe Bacem dan Cincin Warisan Keluarga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.230292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Terompet.md",
+      "title": "Pencarian Terompet Suci di Lembah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.231294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-Topi-Jerami.md",
+      "title": "Dilema Cincin dan Topi Jerami di Desa Tersesat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.231764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Uang-receh.md",
+      "title": "Pencarian Legendaris Cincin Receh",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.231764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Udang-Goreng.md",
+      "title": "Rahasia Udang Goreng dan Cincin yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.232766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Wortel.md",
+      "title": "Aliansi Cincin dan Konspirasi Wortel di Lembah Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.232766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-Yoghurt.md",
+      "title": "Petualangan Gandalf dalam Bisnis Produk Susu Fermentasi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.232766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-action-figure.md",
+      "title": "Ketika Gandalf Menemukan Hobi Baru",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.234350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-akrobat.md",
+      "title": "Akrobat di Tanah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.234350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-akuarium.md",
+      "title": "Misi Rahasia Akuarium dan Cincin Keramat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.235352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-album-foto.md",
+      "title": "Pertemuan Rahasia di Studio Foto Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.235352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-alien-miskroskopis.md",
+      "title": "Ketika Cincin Itu Memiliki Pandangan Mikroskopis",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.236491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-alternatif-dari-internet.md",
+      "title": "Gandalf dan Startup Penemuan Baru",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.236491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-alun-alun.md",
+      "title": "Alun-Alun dan Cincin yang Tidak Pernah Dihilang-Hilangkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.236491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-alur-cerita.md",
+      "title": "Sebuah Rencana yang Hampir Brilian",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.237993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-anggota-DPR.md",
+      "title": "Kapan Gandalf Mengajukan Rancangan Undang-Undang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.237993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-angin-ribut.md",
+      "title": "Angin Ribut yang Mengguncang Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.239138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-angin.md",
+      "title": "Angin di Lembah Fangorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.239138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-anjing-laut.md",
+      "title": "Misi Rahasia Cincin dan Anjing Laut yang Kebingungan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.240149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-arsip-digital.md",
+      "title": "Arsip Digital Rasa Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.240149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-arsip-rahasia.md",
+      "title": "Gandalf dan Kehebohan Arsip Rahasia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.241162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-asam-cuka.md",
+      "title": "Kecelakaan Asam Cuka di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.241162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi untuk Cincin yang Mustahil Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.242183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-audisi-superhero.md",
+      "title": "Audisi Superhero dan Cincin yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.242183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-awan-mendung.md",
+      "title": "Petualangan Gandalf dan Awan yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.243359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-ayam-goreng.md",
+      "title": "Persekutuan Cincin dan Rahasia Ayam Goreng Lembah Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.244240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-badai-salju.md",
+      "title": "Petualangan Cincin di Puncak Himalaya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.244240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bajak-laut.md",
+      "title": "Kapal Bajak Laut dan Cincin yang Terlalu Banyak Drama",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.245198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-baju-baru.md",
+      "title": "Misi Menyelamatkan Baju Baru Raja Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.245198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-baju-bekas.md",
+      "title": "Misteri Baju Bekas dan Cincin yang Tersesat di Laundry",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.246122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-baju-hazmat.md",
+      "title": "Persekutuan Hazmat di Lembah Imajiner",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.246122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bakso.md",
+      "title": "Persekutuan Bakso: Petualangan di Dunia yang Tersesat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.247212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-balsem-gosok.md",
+      "title": "Balsem Gosok dan Persekutuan yang Berkeringat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.247212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-banjir.md",
+      "title": "Banjir di Pelataran Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.248130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Cincin Sauron dan Penyaring Debu Kusut",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.248659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-barang-retro.md",
+      "title": "Cincin Sauron dan Mesin Tik di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.249226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-barang-teraneh-yang-dijual-online.md",
+      "title": "Cincin Berkilau dan Kursi Pijat yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.249226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bayangan.md",
+      "title": "Bayangan yang Mengusik Gandalf",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.250215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bedak-talkum.md",
+      "title": "Persekutuan Talkum: Kisah Tak Terduga dari Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.250215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bekal-makanan.md",
+      "title": "Gandalf dan Misteri Bekal Lembas yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.250215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bekal-piknik.md",
+      "title": "Piknik Terburuk di Tengah Persekutuan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.251707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-belalang.md",
+      "title": "Belalang dan Cincin yang Menggiring Kehancuran",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.251707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-belanja-bulanan.md",
+      "title": "Gandalf dan Keranjang Belanja yang Terlalu Penuh",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.252728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Cincin dan Lubang Hitam di Angkasa Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.253316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-berenang.md",
+      "title": "Ketika Para Hobbit Membuka Klub Renang di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.253316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-berita-dunia.md",
+      "title": "Konferensi Pers Gandalf dan Masalah Dunia Modern",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.254286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-berjalan-mundur.md",
+      "title": "Perjalanan Mundur Menuju Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.254286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-berkedip.md",
+      "title": "Konspirasi Kedipan di Negeri Para Hobbit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.254286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-berkemah.md",
+      "title": "Ketika Frodo, Gandalf, dan Sauron Pergi Berkemah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.255837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-berkeringat.md",
+      "title": "Kompetisi Berkeringat di Middle-Earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.256462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-berlari.md",
+      "title": "Maraton Tanpa Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.256462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bernyanyi.md",
+      "title": "Operasi Paduan Suara Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.257622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bersih-bersih-mingguan.md",
+      "title": "Persekutuan Sapu dan Debu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.258191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bersin.md",
+      "title": "Persekutuan Bersin di Hutan Fangorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.258191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-beruang.md",
+      "title": "Gandalf dan Konspirasi Madu di Mirkwood",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.258191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bicara-cepat.md",
+      "title": "Petualangan Cincin yang Disalahpahami",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.259663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Cincin yang Lupa Dimana Rumahnya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.259663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bintang-laut.md",
+      "title": "Rahasia Cincin Ketujuh yang Tenggelam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.260721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-biografi.md",
+      "title": "Kisah Penulis Biografi yang Terjebak Dalam Seminar Tolkienisme",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.261300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bioluminescence.md",
+      "title": "Kilauan Misterius di Tengah Petualangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.261300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-biskuit.md",
+      "title": "Perjalanan Epik untuk Sebuah Biskuit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.262255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bisnis-kripto-abal-abal.md",
+      "title": "Gandalf dan Strategi Pemasaran Kripto Abal-Abal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.262255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bola-plastik.md",
+      "title": "Bola Plastik dan Kode Rahasia Kerajaan Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.263192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-bonus-pembelian.md",
+      "title": "Bonus Misterius di Toko Peralatan Petualang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.263192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-buah-ara.md",
+      "title": "Perjalanan Epik Buah Ara dan Sauron yang Tidak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.263192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-buah-labu.md",
+      "title": "Misteri Labu yang Membesar di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.264627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-buah-segar.md",
+      "title": "Petualangan Buah Segar di Tanah Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.264627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-budaya-amerika-americana.md",
+      "title": "Perjalanan Epik Sang Cincin di Negeri Kebebasan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.264627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-budaya-jepang.md",
+      "title": "Samurai dan Cincin Satu-Satunya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.266066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-budaya-mesir-kuno.md",
+      "title": "Misteri Cincin Pasir di Lembah Firaun",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.266066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-budaya-mesopotamia-kuno.md",
+      "title": "Cincin, Ziggurat, dan Keledai yang Tidak Menurut",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.267106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-budaya-viking.md",
+      "title": "Pertempuran Terakhir di Festival Sup Daging Utara",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.267106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Epik Menaklukkan Gunung Doom",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.268121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-bulan-purnama.md",
+      "title": "Malam Purnama dan Pesta Tak Terduga di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.268121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-burung-bangau.md",
+      "title": "Bangau dan Cincin yang Tidak Sengaja Terlibat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.268121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-burung-merak.md",
+      "title": "Misteri Burung Merak di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.269574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-burung-merpati-pos.md",
+      "title": "Cincin Sauron dan Serikat Pos Merpati",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.269574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Peta Misterius",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.270584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-burung-unta.md",
+      "title": "Burung Unta dan Cincin yang Tak Terlihat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.270584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-cabai.md",
+      "title": "Misi Rahasia Gandalf dan Cabai Api Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.272281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-catatan-kecil.md",
+      "title": "Pengembaraan di Pusat Arsip Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.272955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-cegukan.md",
+      "title": "Petualangan Cegukan di Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.272955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-cerita-pendek.md",
+      "title": "Satu Cincin dan Rahasia Klub Sastra",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.273957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-cerobong-asap.md",
+      "title": "Persekutuan Cincin dan Cerobong Asap yang Lupa Direnovasi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.273957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Sapi Wagyu Paling Berharga di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.273957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-danau.md",
+      "title": "Misteri Danau Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.275338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-daur-ulang.md",
+      "title": "Ketika Sauron Menjadi Aktivis Lingkungan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.275879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-desain-font.md",
+      "title": "Tipografi dan Cincin Satu-satunya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.275879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-desain-logo.md",
+      "title": "Logo Agung dan Klien yang Tidak Pernah Puas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.276823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-dinding-tembok.md",
+      "title": "Legenda Tembok yang Suka Melebar",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.276823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-donasisumbangan.md",
+      "title": "Kisah Sumbangan Misterius di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.277888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-dosen-filsafat.md",
+      "title": "Cincin, Filsafat, dan Kopi yang Tak Pernah Cukup",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.277888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-drama-berseri.md",
+      "title": "Cincin Tanpa Manfaat dan Drama Dua Desa",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.278890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-drama-sekolah.md",
+      "title": "Sekolah Tinggi Gondor dan Klub Debat Cincin Satu-satunya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.278890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-drum-alat-musik.md",
+      "title": "Persekutuan Drum yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.280021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ekonomi-global.md",
+      "title": "Perebutan Cincin dan Krisis Ekonomi Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.280684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-ensiklopedia.md",
+      "title": "Ensiklopedia yang Menjadi Petualangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.280684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-es-krim.md",
+      "title": "Gondor Membutuhkan Es Krim",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.281779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-es-teh.md",
+      "title": "Pertemuan Rahasia di Kedai Es Teh Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.281779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-etalase-toko.md",
+      "title": "Etalase Toko yang Disangka Peri Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.282823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-fairytaledongeng.md",
+      "title": "Ketika Gandalf Bertemu Ratu Peri di Hutan yang Salah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.282823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-fans-club.md",
+      "title": "Klub Cincin dan Keajaiban Tidak Sengaja di Balik Warung Soto",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.284112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-fenomena-pasang-surut.md",
+      "title": "Pasang Surut atau Kehancuran Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.284112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-film-berbiaya-murah.md",
+      "title": "Produksi Film yang Tidak Sengaja Menjadi Quest Epik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.285235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-film-kartun.md",
+      "title": "Petualangan Cincin yang Berakhir di Dunia Warna-Warni",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.286242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-firaun-mesir.md",
+      "title": "Cincin, Piramida, dan Kode Rahasia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.286242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-fosil.md",
+      "title": "Petualangan Gondor yang Fosil dan Tidak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.286242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.287609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-galaksi-bintang.md",
+      "title": "Para Hobbit dan Konspirasi Galaksi Bintang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.287609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-game-komputer.md",
+      "title": "Gandalf dan Patch Game yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.288651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gang-kecil.md",
+      "title": "Perburuan Cincin di Gang Sempit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.288651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-garam-himalaya.md",
+      "title": "Misi Rahasia Garam Himalaya di Tanah Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.289657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gas-mulia.md",
+      "title": "Kegemparan di Mordor Ketika Gas Mulia Tiba-Tiba Menjadi Penting",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.289657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gaun-malam.md",
+      "title": "Gaun Malam Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.290665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gaya-hidup-alternatif.md",
+      "title": "Pesta Kebun di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.290665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gaya-potongan-rambut.md",
+      "title": "Perang Barbershop di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.290665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gedung-bertingkat.md",
+      "title": "Gandalf dan Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.292162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gelembung-sabun.md",
+      "title": "Strategi Cuci Tangan Terhebat di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.292162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-geografi.md",
+      "title": "Peta Misterius dan Gandalf yang Salah Membaca Kompas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.292162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gerakan-lambat.md",
+      "title": "Tiga Hobit dan Masalah Gerakan Lambat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.293525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gerhana-bulan.md",
+      "title": "Gandalf dan Komite Gerhana Bulan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.293525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gerimis.md",
+      "title": "Rahasia Gerimis dan Sepatu Gandalf",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.293525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-gitar.md",
+      "title": "Persekutuan Gitar dan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.294986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Cincin yang Bertuan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.294986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gosip-selebriti.md",
+      "title": "Pesta Cincin dan Rahasia Hollywood",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.296011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-gunung-berapi.md",
+      "title": "Gunung Berapi, Cincin, dan Perkumpulan Pecinta Lava",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.296011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-halilintar.md",
+      "title": "Petualangan Cincin dan Halilintar di Kota Tumpas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.297094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-halte-bus.md",
+      "title": "Gandalf dan Misteri Halte Bus yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.297094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-hantu.md",
+      "title": "Hantu di Tengah Perjalanan Menuju Gunung Doom",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.298242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-harapan.md",
+      "title": "Gandalf dan Keajaiban Sereal Gandum",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.298242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-harmonika.md",
+      "title": "Sekutu Harmonik dan Cincin yang Terselip di Celah Sofa",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.299903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-harta-karun.md",
+      "title": "Petualangan Cincin Bukan Biasa",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.300516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-helm.md",
+      "title": "Helm yang Mengubah Nasib Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.301520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-hewan-purba.md",
+      "title": "Petualangan Fosil yang Gagal Total",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.302274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-hujan-es.md",
+      "title": "Ketika Gandalf Memesan Payung dan Semua Jadi Rumit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.302274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-hukum-fisika.md",
+      "title": "Hobbit, Cincin, dan Kekacauan Gravitasi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.302274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Gandalf Memperjuangkan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.303412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-hutan-lebat.md",
+      "title": "Petualangan Pemandu Wisata yang Keliru di Hutan Fangorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.304219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-hutan-yang-lebat.md",
+      "title": "Persekutuan Cincin yang Kehilangan Arah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.304219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-ikan-asin.md",
+      "title": "Petualangan Besar di Pasar Ikan Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.305281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ikan-hias.md",
+      "title": "Misteri Akbar Akuarium Lothlórien",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.306286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-ikan-hiu.md",
+      "title": "Gandalf dan Rahasia Kolam Sharkfin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.306286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ikan-mas.md",
+      "title": "Persekutuan Cincin dan Misteri Kolam Ikan Mas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.307727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-isi-dompet.md",
+      "title": "Dompet Saruman dan Cincin yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.308747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-isi-kulkas.md",
+      "title": "Perjalanan Epik Gandalf dan Misteri Kulkas Kosong",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.309254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-isyarat-tangan.md",
+      "title": "Pertemuan Rahasia di Lembah Isyarat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.309254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-iuran-warga.md",
+      "title": "Rapat Desa dan Perang Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.310256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-jalan-buntu.md",
+      "title": "Memecahkan Misteri Jalan Buntu di Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.310256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-jasa-pencucian.md",
+      "title": "Sang Pahlawan, Cincin, dan Laundry Express",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.311387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lembah Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.312400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-joged-dangdut.md",
+      "title": "Ketika Cincin Sauron Bertemu Irama Dangdut",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.313399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-junk-food.md",
+      "title": "Perjalanan Epik Sebungkus Keripik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.314472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kabut-tebal.md",
+      "title": "Kabut Terkutuk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.314472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kacamata-baca.md",
+      "title": "Kacamata Baca dan Misteri Tinta Tak Terlihat di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.315431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kacamata.md",
+      "title": "Misteri Kacamata di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.315431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kaligrafi.md",
+      "title": "Seni Kaligrafi dan Konspirasi Gondor yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.316447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kamus.md",
+      "title": "Petualangan Kamus ke Desa Hobbit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.317241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kantin-sekolah.md",
+      "title": "Perang Cincin dan Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.317802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kantong-baju.md",
+      "title": "Perjalanan Epik Kantong Baju dan Misteri Hilangnya Gandalf",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.318334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kapal-karam.md",
+      "title": "Cincin Sauron dan Kapal Pesiar Berujung Malang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.318334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kapal-pesiar.md",
+      "title": "Kapal Pesiar Terakhir Menuju Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.319363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kapal-selam.md",
+      "title": "Misi Penyusupan Kapal Selam di Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.319363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-karakter-NPC.md",
+      "title": "Ketika Penjaga Gerbang Memutuskan Mogok Kerja",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.320450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kaset-pita.md",
+      "title": "Kaset Pita Misterius dan Balada Kaki Berbulu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.320450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-keadaan-distopia.md",
+      "title": "Gandalf dan Revolusi Kacang Polong",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.320450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-keadaan-utopia.md",
+      "title": "Gandalf dan Gandum Emas di Negeri Utopia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.321842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kebahagiaan.md",
+      "title": "Kebahagiaan Adalah Sebuah Cincin, Tapi Tidak yang Itu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.322553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kebijakan-pajak-baru.md",
+      "title": "Pergumulan Pajak di Lembah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.322553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kebingungan.md",
+      "title": "Sepuluh Cincin dan Satu Kontraktor yang Tersesat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.323503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kebosanan.md",
+      "title": "Sauron Memulai Klub Hobi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.323503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kebun-sayur.md",
+      "title": "Gandum, Lobak, dan Cincin yang Salah Tanam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.324481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kecambah.md",
+      "title": "Gandalf dan Misteri Kecambah Ajaib",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.324481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kedinginan.md",
+      "title": "Perjalanan Membekukan Cincin yang Tidak Sengaja Tertukar dengan Tutup Panci",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.324481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kegalauan.md",
+      "title": "Lingkaran Emosi dan Masalah Cincin yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.325846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kegiatan-merambah-pantai.md",
+      "title": "Dari Mordor ke Pantai: Sebuah Petualangan dengan Sandal Jepit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.325846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kehabisan-persediaan.md",
+      "title": "Gandalf dan Krisis Bekal Lembas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.327262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kehausan.md",
+      "title": "Cincin, Kehausan, dan Dilema Sepele yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.327262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kehidupan-santai.md",
+      "title": "Gandalf di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.328268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kekenyangan.md",
+      "title": "Petualangan Penuh Kalori di Tengah Middle-Earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.328268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kelaparan.md",
+      "title": "Kekacauan Gandum Lembah Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.328268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kelelawar.md",
+      "title": "Konspirasi Sarang Kelelawar di Lembah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.330012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kelomanghermit-crab.md",
+      "title": "Misi Rahasia Cangkang Terlarang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.331016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kendang-alat-musik.md",
+      "title": "Persekutuan Cincin dan Kendang yang Tidak Sengaja",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.331016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kepanasan.md",
+      "title": "Gandalf dan Misteri Pendingin Udara",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.332523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kepiting.md",
+      "title": "Persekutuan Cincin dan Konspirasi Kepiting",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.332523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misi Rahasia Gandalf dan Kerang Mistis",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.333559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-keripik.md",
+      "title": "Perjalanan Keripik Terakhir di Lembah Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.333559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kerupuk.md",
+      "title": "Kerupuk Suci di Tengah Perjalanan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.334508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kesepian.md",
+      "title": "Cincin Kesepian dan Klub Eksklusif Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.334508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kisah-petualangan.md",
+      "title": "Petualangan Lingkar Cincin dan Rahasia Panekuk Gandum Ajaib",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.334508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kliping-berita.md",
+      "title": "Konspirasi Cincin Emas dan Artikel Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.335982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-koboi.md",
+      "title": "Cincin Koboi dan Sapi yang Hilang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.335982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-koleksi-perangko.md",
+      "title": "Perangko Misteri dan Cincin yang Salah Alamat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.335982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kombinasi-warna.md",
+      "title": "Gandalf dan Seni Mengatur Palet Warna",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.337425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-komputer-kuantum.md",
+      "title": "Kode Rahasia di Balik Cincin Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.338126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kopi-instan.md",
+      "title": "Gandalf dan Misteri Kopi Instan di Tengah Petualangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.338126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kosmetik.md",
+      "title": "Rahasia Kecantikan di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.339078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kota-bawah-tanah.md",
+      "title": "Rahasia Cincin dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.339078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kriteria-barang-mewah.md",
+      "title": "Gelang Emas dan Gaun Dior di Tengah Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.340142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kuda-terbang.md",
+      "title": "Gandalf dan Kuda yang Melewatkan Pelajaran Fisika",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.340142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kuliner-ekstrim.md",
+      "title": "Gandalf dan Rahasia Sup Lava Gunung Doom",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.340142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kunang-kunang.md",
+      "title": "Petualangan Sederhana yang Secara Ajaib Melibatkan Kunang-Kunang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.341429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-kura-kura.md",
+      "title": "Keajaiban Cincin dan Kura-Kura yang Terlalu Sabar",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.341429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Perjalanan Tanpa Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.342601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-lagu-pengantar-tidur.md",
+      "title": "Lullaby untuk Sauron: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.342601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lampu-hemat-energi.md",
+      "title": "Persekutuan Lampu Hemat Energi dan Cincin yang Melelahkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.343585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Terlupakan oleh Frodo",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.343585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lauk-pauk.md",
+      "title": "Petualangan Katering di Middle-Earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.343585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-laut-dalam.md",
+      "title": "Rahasia Cincin yang Tenggelam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.345143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lelucon.md",
+      "title": "Gandalf dan Konferensi Lelucon Duniawi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.346181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-lemari-besi.md",
+      "title": "Misteri Lemari Besi di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.346181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-libur-panjang.md",
+      "title": "Gandalf dan Rahasia Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.346181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lorong-bawah-tanah.md",
+      "title": "Konspirasi Cincin di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.347505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Cincin yang Tertukar",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.348107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lukisan-gua.md",
+      "title": "Misteri Sebuah Lukisan Gua dan Cincin di Tangan Tukang Kebun",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.348635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lumba-lumba.md",
+      "title": "Peta Rahasia di Sirip Lumba-Lumba",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.348635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-lupa.md",
+      "title": "Pria Bersandal dan Sekumpulan Hobbit yang Salah Alamat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.349634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-makan.md",
+      "title": "Pesta Besar di Shire dan Misteri Roti Lembap yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.349634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-makanan-fermentasi.md",
+      "title": "Fermentasi Gondor dan Misteri Toples Rahasia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.350637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-mandi.md",
+      "title": "Legenda Cincin Sabun yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.350637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-manusia-masa-depan.md",
+      "title": "Ketika Cincin Itu Menjadi Kartu Anggota Gym",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.351691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-manusia-purba.md",
+      "title": "Kebingungan Batu dan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.351691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-marketing.md",
+      "title": "Gandalf dan Strategi Konten Viral di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.352655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-martabak.md",
+      "title": "Kisah Cincin Sauron dan Martabak Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.352655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-mata-uang-kuno.md",
+      "title": "Koin Kuno yang Mengubah Nasib Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.353684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-matahari-terbenam.md",
+      "title": "Petualangan Cincin Penghangat Teh yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.353684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-matahari-terbit.md",
+      "title": "Pertempuran Sarapan Sauron di Lembah Matahari",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.354669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-matematika.md",
+      "title": "Hobbit, Algebra, dan Satu Rumus untuk Menguasai Semua",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.354669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-memasak.md",
+      "title": "Tiga Hidangan dan Satu Panci, Kisah Kuliner di Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.355695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-membaca-terbalik.md",
+      "title": "Kisah Buku Terbalik dan Kunci Rahasia di Perpustakaan Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.355695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-membaca.md",
+      "title": "Perpustakaan Tengah Bumi dan Tugas Membaca Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.356644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-mengantuk.md",
+      "title": "Perjalanan Cincin yang Tertunda Karena Menguap",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.357224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-mengetik.md",
+      "title": "Petualangan Tertawa di Tanah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.357779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-menguap-ngantuk.md",
+      "title": "Rapat Para Cincin yang Mengantuk",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.358383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-mental-baja.md",
+      "title": "Ketika Gandalf Menyewa Pelatih Mental Baja di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.358383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-mikroskop.md",
+      "title": "Misteri Mikroskop yang Menyelamatkan Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.359698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-mimpi-buruk.md",
+      "title": "Ketika Cincin Itu Terjebak di Lamunan Tukang Roti",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.359698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-mimpi.md",
+      "title": "Gandalf di Kelas Yoga dan Cincin yang Ketinggalan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.359698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-miniatur-hewan-plastik.md",
+      "title": "Perjalanan Epik Tim Miniatur Plastik ke Toko Barang Bekas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.361123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-minuman-non-alkohol.md",
+      "title": "Perjanjian Lemonade di Bukit Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.361123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-minuman-soda.md",
+      "title": "Persekutuan Cincin dan Kompetisi Soda Keramat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.362269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-minyak-angin.md",
+      "title": "Petualangan Minyak Angin di Negeri Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.362269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-monitor-CRT-hitam-putih.md",
+      "title": "Perang Pixel di Middle Earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.363300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-msg-monosodium-glutamat.md",
+      "title": "Gandalf dan Rahasia Penyedap Sihir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.363300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-mumi-mesir.md",
+      "title": "Kunci Rahasia di Balik Piramida dan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.363300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-musik-instrumental.md",
+      "title": "Simfoni Terakhir di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.364798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-musim-gugur.md",
+      "title": "Dedaunan Gugur dan Tugas Mulia Sauron yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.364798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-nada-musik.md",
+      "title": "Symphony of the Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.364798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-nafsu-makan.md",
+      "title": "Perjalanan Menuju Cincin dan Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.366304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-nasi.md",
+      "title": "Perjalanan Epik Gandum Kecil di Tengah Konflik Besar",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.366304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-naskah-kuno.md",
+      "title": "Naskah Kuno yang Memusingkan Para Hobbit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.367266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-nelayan.md",
+      "title": "Kebenaran yang Tersembunyi di Balik Cincin dan Jala Ikan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.367266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-nostalgia.md",
+      "title": "Gandalf dan Festival Karaoke di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.368207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-novel-klasik.md",
+      "title": "Gandalf dan Klub Buku yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.368207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Cincin yang Membingungkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.369326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-obat-nyamuk.md",
+      "title": "Persekutuan Obat Nyamuk dan Masalah Besar di Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.369326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-olahraga-tinju.md",
+      "title": "Cincin, Tinju, dan Kesalahan yang Terlalu Mahal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.369326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-otak-yang-cerdas.md",
+      "title": "Petualangan Cincin yang Kehilangan Tujuan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.370831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Unik di Shire yang Mengubah Takdir Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.371377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-papan-reklame.md",
+      "title": "Ketika Gandalf Memasang Iklan di Bree",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.372000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-paracetamol.md",
+      "title": "Gandalf dan Misteri Tablet Ajaib",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.372505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pasar-tradisional.md",
+      "title": "Gandalf dan Hari Pasar yang Melelahkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.373133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pedang-plastik.md",
+      "title": "Pertempuran Epik di Taman Bermain",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.373840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pejalan-kaki.md",
+      "title": "Sepatu Bot, Gandalf, dan Zebra Penyeberangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.373840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pelangi-sore.md",
+      "title": "Gandalf dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.373840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pembaca-berita.md",
+      "title": "Penyiar Berita dan Cincin yang Terlalu Banyak Dramanya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.375262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-penemuan-bersejarah.md",
+      "title": "Cincin, Mesin Jahit, dan Kesalahan Arkeologi Era Modern",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.375262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pengetahuan-trivia.md",
+      "title": "Perpustakaan Gandalf dan Misteri Trivia Tentang Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.376323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-penggemukan-ternak.md",
+      "title": "Peternak Domba di Tengah Misi Epik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.376897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-penghuni-apartemen.md",
+      "title": "Apartemen Cincin Satu untuk Mengatur Segalanya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.376897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-penghuni-gua.md",
+      "title": "Batu Misterius dan Penghuni Gua yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.377831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-penjual-kaki-lima.md",
+      "title": "Pedagang Cincin dan Gondor Gagal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.377831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-penyakit-karangan.md",
+      "title": "Kegemparan di Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.377831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-penyu.md",
+      "title": "Penyu yang Mengklaim Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.379265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-perang-makanan.md",
+      "title": "Pesta Lembah Lothlórien yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.379265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Shire yang Penuh Drama",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.379265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-perbaikan-jalan.md",
+      "title": "Jalan Raya, Gandalf, dan Kontraktor Bernama Budi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.380752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Bag End yang Epik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.380752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan-jalan Alternatif Menuju Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.381771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perikanan.md",
+      "title": "Cincin, Ikan, dan Sekolah Memancing Hobbit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.381771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-perisa-makanan-buatan.md",
+      "title": "Rahasia Penyedap Rasa Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.382786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perjalaman-antariksa.md",
+      "title": "Petualangan Cincin Kosmik di Galaksi Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.382786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perjalanan-darat.md",
+      "title": "Road Trip ke Mordor yang Tersesat di Rest Area",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.383799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perjalanan-laut.md",
+      "title": "Petualangan Filosofis Kapal Laut dan Sebentuk Cincin yang Tidak Tahan Air",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.383799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-perjalanan-udara.md",
+      "title": "Perjalanan Gandalf dengan Maskapai Bujet Rendah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.384775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Cincin yang Tak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.384775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-permainan-sulap.md",
+      "title": "Sulap dan Cincin di Antara Dua Bukit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.385865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-permainan-ular-tangga.md",
+      "title": "Papan Takdir dan Kemenangan Gandalf",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.386348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-permen-coklat.md",
+      "title": "Gandalf dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.387081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-permen-rasa-baru.md",
+      "title": "Gandum, Gula, dan Satu Rasa untuk Mengikat Semuanya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.387081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-persaingan-antar-kementrian.md",
+      "title": "Pertempuran Cincin Anggaran: Kementerian dan Kegilaan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.387081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-persilangan-hewan-antar-spesies.md",
+      "title": "Persekutuan Cincin dan Skandal Kuda-Kucing Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.388530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Gandalf dan Kacang Polong Terlarang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.388530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pesawat-antik.md",
+      "title": "Gandalf dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.389539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pesta-tidak-jelas.md",
+      "title": "Pesta Perak Gandalf dan Kue Mistik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.389539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-peta-dunia.md",
+      "title": "Peta Dunia yang Tidak Pernah Diminta oleh Frodo",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.390588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-petir-menyambar.md",
+      "title": "Gandalf dan Dilema Petir di Lembah Nebeng",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.390588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-piano.md",
+      "title": "Konser Piano Misterius di Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.391935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pikiran.md",
+      "title": "Ketika Gandalf Mengunjungi Klinik Psikologi Modern",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.392545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pintu-gerbang.md",
+      "title": "Gerbang Terakhir di Desa Tukang Kunci",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.392545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-piring-terbang.md",
+      "title": "Misi Rahasia Gandalf dan Piring Terbang yang Salah Parkir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.394390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pisau.md",
+      "title": "Kisah Pisau yang Sangat Tidak Heroik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.395405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pistol-air.md",
+      "title": "Petualangan Konyol di Lembah Pistol Air",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.396260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-pizza.md",
+      "title": "Gandalf dan Misteri Pizza yang Tak Terduga",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.396260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-plester-luka.md",
+      "title": "Ketika Plester Menyelamatkan Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.398483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pohon-tertinggi.md",
+      "title": "Misteri Pohon Tertinggi dan Cincin Palsu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.411889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-politik-nasional.md",
+      "title": "Koalisi Cincin Satu untuk Semua",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.413090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pomade.md",
+      "title": "Misteri Rambut Kilap di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.413090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-poster-pengumuman.md",
+      "title": "Poster Pengumuman Misterius di Desa Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.414381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-printer-makanan-3D.md",
+      "title": "Frodo dan Cincin Satu-Satunya yang Bisa Mencetak Pizza",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.414381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-procrastination.md",
+      "title": "Lingkaran Tertunda: Trilogi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.415382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-protein-shake.md",
+      "title": "Gandalf dan Rahasia Protein Shake di Tengah Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.416412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-pupuk-kandang.md",
+      "title": "Gandalf dan Misteri Pupuk Kandang Ajaib di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.416971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-putri-duyung.md",
+      "title": "Konspirasi Cincin dan Putri Duyung di Danau Rohan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.417617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rakit.md",
+      "title": "Petualangan Absurd Gandalf dan Rakit Keputusan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.418527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-rambu-lalu-lintas-baru.md",
+      "title": "Perjalanan ke Mordor Ditunda Karena Rambu Baru",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.418527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.419528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ramuan-minuman.md",
+      "title": "Perdebatan Hebat di Kedai Teh Lembah Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.420549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ransum-makanan.md",
+      "title": "Petualangan Ransum di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.421565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-rasa-malas.md",
+      "title": "Cincin Ketek Melawan Kerajaan Laundry",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.421565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-rasa-penasaran.md",
+      "title": "Cincin di Dalam Sup Ayam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.423051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rasi-bintang.md",
+      "title": "Konspirasi Rasi Bintang dan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.423051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rawa-yang-seram.md",
+      "title": "Konspirasi Konyol di Rawa Berkabut",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.424053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rejeki-nomplok.md",
+      "title": "Cincin, Pajak, dan Sebuah Warung Kopi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.425079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-reklamasi-pantai.md",
+      "title": "Ketika Gandalf Menjadi Konsultan Reklamasi Pantai",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.426602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rempah-rempah.md",
+      "title": "Gandalf dan Masalah Ketumbar di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.428607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rental-kendaraan-aneh.md",
+      "title": "Sauron dan Rental Sepeda Gunung di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.429631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-resep-nenek.md",
+      "title": "Persekutuan Cincin dan Pai Labu Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.429631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-restoran.md",
+      "title": "Restoran di Tengah Perjalanan Menuju Gunung Doom",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.430654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-ribuan-akun-gmail.md",
+      "title": "Sauron dan Kekacauan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.430654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-robot.md",
+      "title": "Persekutuan Cincin dan Robot Pembuat Sandwich",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.432018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rumah-kosong.md",
+      "title": "Persekutuan Cincin dan Rumah Kosong di Jalan Merpati",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.432018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-rusa.md",
+      "title": "Rusa yang Terjebak di Tengah Perdebatan Epik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.433019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sambal-pedas.md",
+      "title": "Sambal Pedas di Tengah Petualangan Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.434026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai di Lembah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.434602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sarung-tangan.md",
+      "title": "Sarung Tangan dan Kebingungan di Middle-earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.434602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-science-fiction.md",
+      "title": "Sekelompok Hobit Berusaha Memprogram Kecerdasan Buatan di Tambang Moria",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.435879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sejarah.md",
+      "title": "Konspirasi Cincin Sembilan dan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.435879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Sauron untuk Calon Penakluk Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.436882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-selfie.md",
+      "title": "Selfie Terakhir di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.436882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-semak-belukar.md",
+      "title": "Semak Belukar dan Cincin yang Sangat Tidak Berguna",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.437963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-semboyan-perusahaan.md",
+      "title": "Gandalf dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.439073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-senapan-mainan.md",
+      "title": "Perang Plastik di Lembah Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.439634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-seniman-jalanan.md",
+      "title": "Gandalf dan Grafiti yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.439634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi untuk Menyelamatkan Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.440983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sepatu-roda.md",
+      "title": "Perjalanan Berbahaya di Atas Sepatu Roda",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.440983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sepeda-onthel.md",
+      "title": "Petualangan Gandalf dan Sepeda Onthel Tercepat di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.441984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-serangan-hama.md",
+      "title": "Gandalf dan Invasi Belalang Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.442993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-serangga.md",
+      "title": "Kisah Para Serangga dan Cincin yang Terlupakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.442993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-siaran-radio.md",
+      "title": "Gandalf dan Frekuensi FM 99.9",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.444361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sinar-laser.md",
+      "title": "Gandalf, Sinar Laser, dan Lomba Memahat Iblis Gunung",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.444361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-singkongubi.md",
+      "title": "Perjalanan Singkong ke Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.445716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sinyal-asap.md",
+      "title": "Strategi Asap dan Kebingungan di Pelataran Middle-Earth",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.445716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sirkus.md",
+      "title": "Sirkus Pekik Cincin dan Masalah Kesetimbangan Gajah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.446923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sistem-operasi-DOS.md",
+      "title": "Gandalf dan Keajaiban Command Prompt",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.446923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sketsa-wajah.md",
+      "title": "Detektif Sketsa Wajah dan Kasus Cincin Terburuk Dunia",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.448023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-skripsi-mahasiswa.md",
+      "title": "Ketika Cincin Sauron Menjadi Topik Skripsi",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.449104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-soto-jenis-baru.md",
+      "title": "Perjalanan Soto Cincang Gandalf yang Legendaris",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.449862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sound-effects.md",
+      "title": "Konser Epik di Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.449862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-spidol-warna.md",
+      "title": "Warna-Warni Pelangi Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.450864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Cincin di Luar Kota",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.451874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-suara-atau-jejak-hewan.md",
+      "title": "Petualangan Jejak Misterius di Hutan Fangorn",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.451874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-suara-bising.md",
+      "title": "Persekutuan Telinga Berdenging",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.452893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-suara-jangkrik.md",
+      "title": "Musyawarah Akhir di Kedai Kecil Lembah Jangkrik",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.453954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sumber-energi.md",
+      "title": "Gandalf dan Dilema Energi Terbarukan di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.454996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-sumpit.md",
+      "title": "Sumpit Misterius dan Rahasia Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.454996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sungai.md",
+      "title": "Perjalanan Tragis Menyeberangi Sungai Enteng",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.456331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-sunyi-senyap.md",
+      "title": "Misi Senyap untuk Sebuah Cincin",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.456331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-supermarket.md",
+      "title": "Gandalf dan Perburuan Diskon Gandum",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.457332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-supernova-bintang.md",
+      "title": "Supernova di Tanah Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.457332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-surat-dalam-botol.md",
+      "title": "Botol Misteri Gandalf dan Perburuan Tanpa Akhir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.458735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-surplus-panen.md",
+      "title": "Gandalf dan Masalah Gandum Gondor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.458735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-suvenir-wisata.md",
+      "title": "Gandalf dan Cincin Magnet Kulkas: Petualangan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.459976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-taman-bunga-liar.md",
+      "title": "Misteri Pupuk Ajaib di Kebun Lothlórien",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.459976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tambak-ikan.md",
+      "title": "Persekutuan Tambak dan Rahasia Ikan Mas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.460977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tanaman-karnivora.md",
+      "title": "Gandalf dan Tanaman yang Mengunyah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.460977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tanaman-langka.md",
+      "title": "Petualangan Bibit Entish dan Tanaman Fenomenal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.462030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Gandalf dan Persekutuan Kacang Polong",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.463049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tanda-baca-tambahan.md",
+      "title": "Persekutuan Tanda Baca",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.463049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tanda-tangan.md",
+      "title": "Kontrak Kecil di Antara Cincin dan Pena",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.464077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tarian-hujan.md",
+      "title": "Ketika Frodo Menemukan Rahasia Tarian Hujan",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.464841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tas-belanja.md",
+      "title": "Perjalanan Keajaiban Tas Belanja di Tanah Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.465883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tata-bahasa.md",
+      "title": "Persekutuan Cincin dan Krisis Subjek-Objek",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.466885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-teka-teki.md",
+      "title": "Misteri Cincin dan Teka-Teki Kopi Hitam di Hobbiton",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.466885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-telegram.md",
+      "title": "Gandalf dan Telegram Pengubah Takdir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.468023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-telepati.md",
+      "title": "Sauron, Telepati, dan Masalah Lintah Darah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.468023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-telur-mata-sapi.md",
+      "title": "Petualangan Telur Mata Sapi di Lembah Teflon",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.469053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tenaga-nuklir.md",
+      "title": "Gandalf dan Reaktor Nuklir yang Aneh",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.469053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-teropong.md",
+      "title": "Petualangan Teropong yang Terlalu Jelas",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.470478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tersandung.md",
+      "title": "Petualangan Tersandung Cincin yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.470478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tidur.md",
+      "title": "Insomnia di Negeri Hobbit",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.471479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-toko-buku-loak.md",
+      "title": "Petualangan Cincin di Toko Buku Loak",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.472503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tokoh-figuran.md",
+      "title": "Tukang Roti Gondor dan Masalah Pengiriman Lembaga Antar-Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.473230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konferensi Tombol Setuju dan Cincin Satu",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.473230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-traktiran.md",
+      "title": "Traktiran yang Menjadi Takdir",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.474591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-traktor.md",
+      "title": "Gandalf dan Traktor yang Hilang di Ladang Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.474591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-trenggiling.md",
+      "title": "Petualangan Sederhana di Lembah Trenggiling",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.475592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-tulisan-sandi.md",
+      "title": "Misteri Sandi Lembah Mordor",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.476630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-turis-dari-planet-lain.md",
+      "title": "Gandalf dan Wisatawan Antarplanet yang Bingung",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.477183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Gandalf yang Kesal",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.477183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan di Shire",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.478483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-vampir.md",
+      "title": "Pertemuan Rahasia di Lembah Aneh",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.478483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-vitamin-C.md",
+      "title": "Persekutuan Asam Askorbat",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.479485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-waktu.md",
+      "title": "Pengembaraan Satu Cincin Melawan Jam",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.480495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-warung-pojok.md",
+      "title": "Warung Nasi Bungkus dan Kembalinya Sambal Terlarang",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.480495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Gugatan Hukum Gandalf terhadap Klub Werewolf Lembah Rivendell",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.481774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-wisata-alam.md",
+      "title": "Trek Wisata Alam Bersama Pemandu Bernama Frodo dan Sauron",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.482776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-wisata-kota.md",
+      "title": "Tur Kota Bersama Cincin Satu-Satunya",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.482776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dunia-tengah-zebra.md",
+      "title": "Kuda Bergaris di Dunia Tengah",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.483990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dunia-tengah-zombie.md",
+      "title": "Pengembaraan Terakhir ke Mordor dan Lembah Mayat Hidup",
+      "path": "chatgpt/benda/Cerita dari Dunia Tengah/dunia-tengah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.483990+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1758,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1758,
+  "lastUpdated": "2025-05-09T03:21:06.043442+00:00"
+}

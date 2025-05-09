@@ -1,0 +1,3519 @@
+{
+  "name": "Ayam",
+  "path": "chatgpt/benda/Ayam",
+  "files": [
+    {
+      "name": "Ayam-Balon-Udara.md",
+      "title": "Ayam Ayam dan Balon Udara yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam/Ayam-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.880102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Ban-Bekas.md",
+      "title": "Ayam Ayam yang Berlari di Atas Ban",
+      "path": "chatgpt/benda/Ayam/Ayam-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.881104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Bantal-Guling.md",
+      "title": "Ayam, Bantal Guling, dan Misteri Kursi Kosong di Desa Goblokan",
+      "path": "chatgpt/benda/Ayam/Ayam-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.881104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Ayam yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.882104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Bawang-Putih.md",
+      "title": "Ayam, Bawang Putih, dan Konferensi Pertanian Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Ayam/Ayam-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.882104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Bebek.md",
+      "title": "Konspirasi Ayam dan Bebek di Balik Lomba Masak Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.883166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Beras.md",
+      "title": "Ayam yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Ayam/Ayam-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.883883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Botol-Kaca.md",
+      "title": "Botol Kaca dan Ayam dalam Konspirasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.884442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Buku-Catatan.md",
+      "title": "Ayam dan Buku Catatan Rahasia Klub Literasi",
+      "path": "chatgpt/benda/Ayam/Ayam-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.884442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Bunga-Mawar.md",
+      "title": "Misteri Ayam Mawar di Festival Peternakan",
+      "path": "chatgpt/benda/Ayam/Ayam-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.885445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Cendol.md",
+      "title": "Misteri Ayam Goreng yang Membenci Cendol",
+      "path": "chatgpt/benda/Ayam/Ayam-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.885445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Cermin.md",
+      "title": "Si Ayam di Balik Cermin",
+      "path": "chatgpt/benda/Ayam/Ayam-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.885445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Cokelat-Batangan.md",
+      "title": "Kompetisi Ayam Cokelat Terbesar di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.886445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Daftar-belanja.md",
+      "title": "Ayam, Daftar Belanja, dan Misteri di Supermarket",
+      "path": "chatgpt/benda/Ayam/Ayam-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.886445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Dasi-Kupu-kupu.md",
+      "title": "Ayam yang Hampir Menjadi Duta Besar",
+      "path": "chatgpt/benda/Ayam/Ayam-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.887605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Donat.md",
+      "title": "Misteri Ayam Berlari dan Donat Berlubang",
+      "path": "chatgpt/benda/Ayam/Ayam-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.887605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Drama-Radio.md",
+      "title": "Ayam Ayam Memanggil Anda",
+      "path": "chatgpt/benda/Ayam/Ayam-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.888661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Ember-air.md",
+      "title": "Ayam, Ember, dan Rekayasa Sosial di Desa Pinggir Bakung",
+      "path": "chatgpt/benda/Ayam/Ayam-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.889533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Gamelan.md",
+      "title": "Ayam-Ayam yang Belajar Gamelan dan Konser Terbesar Se-Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.889533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Gelas.md",
+      "title": "Kompetisi Ayam dan Gelas yang Mengguncang Desa Kecil",
+      "path": "chatgpt/benda/Ayam/Ayam-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.889533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Gudang.md",
+      "title": "Misteri Gudang dan Ayam Tersesat",
+      "path": "chatgpt/benda/Ayam/Ayam-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.890535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Halaman-rumah.md",
+      "title": "Ayam Ayam di Halaman yang Mengaku Pemimpin Revolusi",
+      "path": "chatgpt/benda/Ayam/Ayam-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.890535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Ikan-tuna.md",
+      "title": "Kafe Ayam dengan Menu Rahasia Tuna",
+      "path": "chatgpt/benda/Ayam/Ayam-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.891549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Jalan-Setapak.md",
+      "title": "Ayam dan Jalan Setapak Menuju Kehancuran yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.891549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Jam-Dinding.md",
+      "title": "Ayam yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Ayam/Ayam-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.891549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Jendela.md",
+      "title": "Petualangan Ayam yang Tidak Sengaja Menjadi Ahli Teori Jendela",
+      "path": "chatgpt/benda/Ayam/Ayam-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.892552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Jeruk.md",
+      "title": "Kejadian Luar Biasa di Kompetisi Jeruk dan Ayam Desa Sundari",
+      "path": "chatgpt/benda/Ayam/Ayam-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.892552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kacang.md",
+      "title": "Ayam dan Kacang serta Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.893772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kalkulator.md",
+      "title": "Kalkulator Ayam dan Konspirasi Angka Ternak",
+      "path": "chatgpt/benda/Ayam/Ayam-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.893772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kambing.md",
+      "title": "Konspirasi Ayam dan Kambing di Balik Ladang Jagung",
+      "path": "chatgpt/benda/Ayam/Ayam-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.893772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kasur.md",
+      "title": "Ayam Ayam Kasur",
+      "path": "chatgpt/benda/Ayam/Ayam-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.894773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kebun-binatang.md",
+      "title": "Konspirasi Ayam di Kebun Binatang",
+      "path": "chatgpt/benda/Ayam/Ayam-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.894773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Keju.md",
+      "title": "Ayam dan Keju serta Kompetisi Absurditas Nasional",
+      "path": "chatgpt/benda/Ayam/Ayam-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.895879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kendi-Tanah-Liat.md",
+      "title": "Misteri Ayam dan Kendi Tanah Liat yang Membingungkan",
+      "path": "chatgpt/benda/Ayam/Ayam-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.895879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kentang-Goreng.md",
+      "title": "Konspirasi di Balik Ayam dan Kentang Goreng",
+      "path": "chatgpt/benda/Ayam/Ayam-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.895879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kerajinan-tangan.md",
+      "title": "Ayam Rajutan dan Misteri Kompetisi Nasional",
+      "path": "chatgpt/benda/Ayam/Ayam-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.897171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Keranjang.md",
+      "title": "Ayam yang Selalu Menghindari Keranjang",
+      "path": "chatgpt/benda/Ayam/Ayam-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.897171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kereta-Api.md",
+      "title": "Ayam Ayam dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Ayam/Ayam-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.897171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kertas.md",
+      "title": "Pertemuan Rahasia Ayam dan Kertas di Balik Tirai Kandang",
+      "path": "chatgpt/benda/Ayam/Ayam-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.898801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kipas-Angin.md",
+      "title": "Ayam dan Revolusi Pendinginan Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.898801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kopi-Bubuk.md",
+      "title": "Kampanye Kopi Bubuk Ayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.898801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Korek-Api.md",
+      "title": "Hari Ketika Ayam dan Korek Api Menjadi Pahlawan",
+      "path": "chatgpt/benda/Ayam/Ayam-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.899802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Kue-lebaran.md",
+      "title": "Ayam dan Kue Lebaran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.900805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Kunci-Gembok.md",
+      "title": "Misteri Ayam dan Kunci Gembok Terhebat Sepanjang Masa",
+      "path": "chatgpt/benda/Ayam/Ayam-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.900805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Lampu-Minyak.md",
+      "title": "Chickenomics dan Lampu Minyak Abad Ke-21",
+      "path": "chatgpt/benda/Ayam/Ayam-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.900805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Lem-Uhu.md",
+      "title": "Ayam, Lem Uhu, dan Revolusi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam/Ayam-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.901808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Lilin.md",
+      "title": "Ayam dan Lilin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.902499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Lonceng.md",
+      "title": "Ayam yang Terjebak dalam Kompetisi Lonceng",
+      "path": "chatgpt/benda/Ayam/Ayam-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.902499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Madu-Murni.md",
+      "title": "Festival Ayam dan Keajaiban Madu",
+      "path": "chatgpt/benda/Ayam/Ayam-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.902499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Mainan-Anak-anak.md",
+      "title": "Strategi Ayam dan Revolusi Mainan",
+      "path": "chatgpt/benda/Ayam/Ayam-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.903786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Mangga.md",
+      "title": "Ayam, Mangga, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.903786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Meja.md",
+      "title": "Komedi Sebuah Kompetisi Ayam dan Meja",
+      "path": "chatgpt/benda/Ayam/Ayam-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.904788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Menu-sarapan.md",
+      "title": "Menu Sarapan Ayam yang Membingungkan",
+      "path": "chatgpt/benda/Ayam/Ayam-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.904788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Mie-Instan.md",
+      "title": "Ayam dan Mie Instan dalam Konferensi Kuliner Kekeliruan",
+      "path": "chatgpt/benda/Ayam/Ayam-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.905788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Nanas-Kaleng.md",
+      "title": "Revolusi Ayam Tropis di Desa Kaleng",
+      "path": "chatgpt/benda/Ayam/Ayam-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.905788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Nyamuk.md",
+      "title": "Ketika Ayam dan Nyamuk Memutuskan Berdamai",
+      "path": "chatgpt/benda/Ayam/Ayam-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.905788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Obeng.md",
+      "title": "Ayam Ayunan dan Obeng Misterius",
+      "path": "chatgpt/benda/Ayam/Ayam-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.906789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Oreo.md",
+      "title": "Ayam dan Oreo dalam Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.907363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Pakan-Ternak.md",
+      "title": "Sekolah Ayam dan Masalah Pakan yang Filosofis",
+      "path": "chatgpt/benda/Ayam/Ayam-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.907363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Paku.md",
+      "title": "Ayam Paku dan Restoran dengan Filosofi yang Menyakiti Kepala",
+      "path": "chatgpt/benda/Ayam/Ayam-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.908335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Panci.md",
+      "title": "Ayam yang Terlalu Pintar dan Panci yang Terlalu Besar",
+      "path": "chatgpt/benda/Ayam/Ayam-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.908335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Patung.md",
+      "title": "Kompetisi Ayam dan Patung Teraneh di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.908335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Pelelangan.md",
+      "title": "Lelang Ayam Terbesar di Desa Kremes",
+      "path": "chatgpt/benda/Ayam/Ayam-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.909337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Permen-Karet.md",
+      "title": "Rahasia Ayam yang Mengunyah Permen Karet",
+      "path": "chatgpt/benda/Ayam/Ayam-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.909337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Piring.md",
+      "title": "Ayam di Atas Piring yang Memulai Perdebatan Nasional",
+      "path": "chatgpt/benda/Ayam/Ayam-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.910485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Pisang.md",
+      "title": "Perdebatan Ayam dan Pisang di Festival Kuliner Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.910485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Pohon-kelapa.md",
+      "title": "Ketika Ayam dan Pohon Kelapa Bertemu Dalam Sebuah Kompetisi",
+      "path": "chatgpt/benda/Ayam/Ayam-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.911488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Roti-Bakar.md",
+      "title": "Misteri Ayam dan Roti Bakar di Kafe Sudut Kota",
+      "path": "chatgpt/benda/Ayam/Ayam-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.912288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Roti-Tawar.md",
+      "title": "Ayam dan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.912840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sabun.md",
+      "title": "Persekongkolan Ayam Sabun di Balik Kandang Mewah",
+      "path": "chatgpt/benda/Ayam/Ayam-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.912840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Ayam yang Tidak Pernah Tidur Siang",
+      "path": "chatgpt/benda/Ayam/Ayam-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.913886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sapi.md",
+      "title": "Konferensi Pers Ayam dan Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.913886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sapu-Lidi.md",
+      "title": "Ayam Ayam Lidi dan Revolusi Pagi yang Tidak Sepagi Itu",
+      "path": "chatgpt/benda/Ayam/Ayam-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.913886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Selai-Kacang.md",
+      "title": "Kuis Kuliner Ayam dan Selai Kacang",
+      "path": "chatgpt/benda/Ayam/Ayam-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.914888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Selang-Air.md",
+      "title": "Kompetisi Cerdas Ayam dan Selang",
+      "path": "chatgpt/benda/Ayam/Ayam-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.914888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Semangka.md",
+      "title": "Konferensi Ayam Nasional dan Misteri Semangka yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.916192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Sendok-garpu.md",
+      "title": "Ayam dan Sendok Garpu dalam Kompetisi Kuliner yang Aneh",
+      "path": "chatgpt/benda/Ayam/Ayam-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.916192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Sepatu.md",
+      "title": "Petualangan Ayam dan Sepatu",
+      "path": "chatgpt/benda/Ayam/Ayam-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.916192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sepeda.md",
+      "title": "Kompetisi Balap Sepeda Ayam Paling Absurd di Desa Telaga Jagat",
+      "path": "chatgpt/benda/Ayam/Ayam-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.917191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Setrika.md",
+      "title": "Ketika Ayam dan Setrika Menjadi Solusi",
+      "path": "chatgpt/benda/Ayam/Ayam-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.917191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Sikat-Gigi.md",
+      "title": "Konspirasi Ayam dan Sikat Gigi di Desa Kumbang Tertawa",
+      "path": "chatgpt/benda/Ayam/Ayam-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.917191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sisir.md",
+      "title": "Ayam Sisir dan Perseteruan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Ayam/Ayam-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.918510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sofa.md",
+      "title": "Operasi Ayam dan Sofa",
+      "path": "chatgpt/benda/Ayam/Ayam-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.919019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Sosis.md",
+      "title": "Ayam dan Sosis di Balik Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam/Ayam-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.919019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Sprei.md",
+      "title": "Misteri Ayam dan Sprei yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.919019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Susu-Kaleng.md",
+      "title": "Konspirasi Ayam dan Susu Kaleng di Desa Pinggir Tebu",
+      "path": "chatgpt/benda/Ayam/Ayam-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.920359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Tanaman-hias.md",
+      "title": "Kompetisi Ayam dan Tanaman Hias di Desa Cangkang Hijau",
+      "path": "chatgpt/benda/Ayam/Ayam-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.920359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Tas-Sekolah.md",
+      "title": "Petualangan Ayam di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Ayam/Ayam-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.920359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Teh-Hijau.md",
+      "title": "Ayam dan Teh Hijau Fenomenal di Desa Rempah",
+      "path": "chatgpt/benda/Ayam/Ayam-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.921361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Telur-Asin.md",
+      "title": "Misteri Ayam Yang Selalu Gagal Bertelur Asin",
+      "path": "chatgpt/benda/Ayam/Ayam-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.922021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Tempe-Bacem.md",
+      "title": "Rahasia Resep Ayam dan Tempe Bacem yang Membawa Bencana Seminar Nasional",
+      "path": "chatgpt/benda/Ayam/Ayam-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.922021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Terompet.md",
+      "title": "Konser Ayam Simfoni dan Misteri Terompet yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.923024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami Ayam Agung",
+      "path": "chatgpt/benda/Ayam/Ayam-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.923024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Uang-receh.md",
+      "title": "Persekutuan Rahasia Ayam dan Uang Receh",
+      "path": "chatgpt/benda/Ayam/Ayam-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.923024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Udang-Goreng.md",
+      "title": "Kejadian Aneh di Warung Makan Tepi Jalan",
+      "path": "chatgpt/benda/Ayam/Ayam-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.924253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-Wortel.md",
+      "title": "Konspirasi Wortel dan Ayam: Sebuah Kisah tentang Dunia yang Terbalik",
+      "path": "chatgpt/benda/Ayam/Ayam-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.924253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-Yoghurt.md",
+      "title": "Konspirasi Ayam dan Yoghurt di Desa Tersipu",
+      "path": "chatgpt/benda/Ayam/Ayam-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.924253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-action-figure.md",
+      "title": "Ayam dan Strategi Perang Legendaris",
+      "path": "chatgpt/benda/Ayam/Ayam-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.925499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-akrobat.md",
+      "title": "Sirkus Ayam Gelar Mega Akrobatik",
+      "path": "chatgpt/benda/Ayam/Ayam-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.925499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-akuarium.md",
+      "title": "Ayam Yang Berpikir Ia Ikan",
+      "path": "chatgpt/benda/Ayam/Ayam-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.925499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-album-foto.md",
+      "title": "Ayam yang Terobsesi dengan Album Foto Keluarga",
+      "path": "chatgpt/benda/Ayam/Ayam-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.926959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-alien-miskroskopis.md",
+      "title": "Ayam yang Menyelamatkan Dunia Mikro",
+      "path": "chatgpt/benda/Ayam/Ayam-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.926959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-alternatif-dari-internet.md",
+      "title": "Revolusi Ayam Digital",
+      "path": "chatgpt/benda/Ayam/Ayam-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.927962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-alun-alun.md",
+      "title": "Alun-Alun Ayam dan Misteri Panggilan Kluk-Kluk",
+      "path": "chatgpt/benda/Ayam/Ayam-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.928341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-alur-cerita.md",
+      "title": "Misteri Ayam Filosofis di Desa Ayu Tenang",
+      "path": "chatgpt/benda/Ayam/Ayam-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.928341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-anggota-DPR.md",
+      "title": "Ayam di Balik Sidang Paripurna",
+      "path": "chatgpt/benda/Ayam/Ayam-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.928341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-angin-ribut.md",
+      "title": "Ketika Ayam dan Angin Ribut Bertemu di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Ayam/Ayam-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.929343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-angin.md",
+      "title": "Konspirasi Angin dan Ayam di Desa Watulanda",
+      "path": "chatgpt/benda/Ayam/Ayam-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.929343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-anjing-laut.md",
+      "title": "Konferensi Ayam dan Anjing Laut yang Hampir Membuat Dunia Tertawa Sampai Perut Kram",
+      "path": "chatgpt/benda/Ayam/Ayam-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.930493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-arsip-digital.md",
+      "title": "Arsip Ayam yang Tak Pernah Bertelur",
+      "path": "chatgpt/benda/Ayam/Ayam-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.930493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-arsip-rahasia.md",
+      "title": "Intrik Ayam dan Arsip Rahasia",
+      "path": "chatgpt/benda/Ayam/Ayam-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.930493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-asam-cuka.md",
+      "title": "Ayam Asam Cuka dan Misteri Resep yang Memusingkan",
+      "path": "chatgpt/benda/Ayam/Ayam-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.931708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-asuransi-yang-tidak-umum.md",
+      "title": "Polis Ayam: Jalan Pintas Menuju Ketidakmasukakalan Finansial",
+      "path": "chatgpt/benda/Ayam/Ayam-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.931708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-audisi-superhero.md",
+      "title": "Ayam Superhero dan Seleksi dengan Drama Penuh Aksi",
+      "path": "chatgpt/benda/Ayam/Ayam-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.932711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-awan-mendung.md",
+      "title": "Ayam yang Menyalahkan Cuaca",
+      "path": "chatgpt/benda/Ayam/Ayam-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.932711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng di Desa Cluckington",
+      "path": "chatgpt/benda/Ayam/Ayam-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.932711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-badai-salju.md",
+      "title": "Ayam Ayam yang Menolak Berkembang Biak di Tengah Badai Salju",
+      "path": "chatgpt/benda/Ayam/Ayam-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.933711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bajak-laut.md",
+      "title": "Petualangan Ayam dan Rahasia Bajak Laut",
+      "path": "chatgpt/benda/Ayam/Ayam-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.933711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-baju-baru.md",
+      "title": "Ayam yang Ingin Bergaya di Tengah Pasar",
+      "path": "chatgpt/benda/Ayam/Ayam-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.934838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-baju-bekas.md",
+      "title": "Ayam dan Baju Bekas Dalam Sebuah Kompetisi yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Ayam/Ayam-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.934838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-baju-hazmat.md",
+      "title": "Operasi Rahasia Ayam dan Baju Hazmat",
+      "path": "chatgpt/benda/Ayam/Ayam-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.935862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bakso.md",
+      "title": "Konspirasi Ayam di Balik Bakso",
+      "path": "chatgpt/benda/Ayam/Ayam-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.936351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-balsem-gosok.md",
+      "title": "Ayam yang Menggugah dan Balsem Gosok yang Mencurigakan",
+      "path": "chatgpt/benda/Ayam/Ayam-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.936351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-banjir.md",
+      "title": "Kacau Balau di Desa Ayam Rawa",
+      "path": "chatgpt/benda/Ayam/Ayam-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.937454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perburuan Ayam Online dan Misteri Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Ayam/Ayam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.937454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-barang-retro.md",
+      "title": "Klub Ayam dan Radio Antik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.937454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-barang-teraneh-yang-dijual-online.md",
+      "title": "Seminar Bisnis Ayam dan Senter Ultrasonik Anti Emosi",
+      "path": "chatgpt/benda/Ayam/Ayam-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.938840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bayangan.md",
+      "title": "Bayangan Ayam yang Mengundang Teka-Teki",
+      "path": "chatgpt/benda/Ayam/Ayam-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.938840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bedak-talkum.md",
+      "title": "Seminar Ayam dan Bedak Talkum: Revolusi Kosmetik yang Berbulu",
+      "path": "chatgpt/benda/Ayam/Ayam-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.939929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bekal-makanan.md",
+      "title": "Ayam Bekal Revolusi: Sebuah Petualangan Lunchtime",
+      "path": "chatgpt/benda/Ayam/Ayam-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.939929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bekal-piknik.md",
+      "title": "Piknik Ayam dan Masalah Filosofis Kuning Telur",
+      "path": "chatgpt/benda/Ayam/Ayam-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.939929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-belalang.md",
+      "title": "Ayam, Belalang, dan Rapat Rahasia di Lumbung Tua",
+      "path": "chatgpt/benda/Ayam/Ayam-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.940929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-belanja-bulanan.md",
+      "title": "Ayam yang Tak Pernah Membayar Belanjaan",
+      "path": "chatgpt/benda/Ayam/Ayam-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.940929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-benda-luar-angkasa-supermassive.md",
+      "title": "Ayam yang Memecahkan Rahasia Gravitasi Supermassive",
+      "path": "chatgpt/benda/Ayam/Ayam-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.941930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-berenang.md",
+      "title": "Rahasia Klub Renang Ayam di Desa Tersembunyi",
+      "path": "chatgpt/benda/Ayam/Ayam-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.941930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-berita-dunia.md",
+      "title": "Ayam Ayam Diplomasi dan Konferensi Pers yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.941930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-berjalan-mundur.md",
+      "title": "Ayam-Ayam Filosofis di Desa Mundur",
+      "path": "chatgpt/benda/Ayam/Ayam-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.943415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-berkedip.md",
+      "title": "Ayam Berkedip dan Konspirasi di Balik Ladang Jagung",
+      "path": "chatgpt/benda/Ayam/Ayam-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.943415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-berkemah.md",
+      "title": "Ayam Ayam dan Misteri Tenda Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.944416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-berkeringat.md",
+      "title": "Ayam dan Misteri Berkeringat di Desa Panasberg",
+      "path": "chatgpt/benda/Ayam/Ayam-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.945019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-berlari.md",
+      "title": "Lomba Ayam Berlari dan Filosofi di Baliknya",
+      "path": "chatgpt/benda/Ayam/Ayam-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.945019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bernyanyi.md",
+      "title": "Ayam Ayam Bernyanyi di Festival Pagi Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.946022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bersih-bersih-mingguan.md",
+      "title": "Ayam dan Bersih-Bersih Mingguan di Rumah Kos Kacau",
+      "path": "chatgpt/benda/Ayam/Ayam-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.946022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bersin.md",
+      "title": "Konspirasi Bersin Ayam di Desa Kluk-Kluk",
+      "path": "chatgpt/benda/Ayam/Ayam-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.946022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-beruang.md",
+      "title": "Ayam dan Beruang di Tengah Konferensi Internasional",
+      "path": "chatgpt/benda/Ayam/Ayam-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.947021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bicara-cepat.md",
+      "title": "Ayam yang Selalu Tahu Segalanya",
+      "path": "chatgpt/benda/Ayam/Ayam-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.947021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bintang-jatuh.md",
+      "title": "Ayam yang Terlalu Pemberani dan Bintang Jatuh yang Salah Sasaran",
+      "path": "chatgpt/benda/Ayam/Ayam-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.948088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bintang-laut.md",
+      "title": "Konspirasi Ayam dan Bintang Laut di Pantai Pasir Aneh",
+      "path": "chatgpt/benda/Ayam/Ayam-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.948088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-biografi.md",
+      "title": "Kisah Ayam yang Mengubah Biografi Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.949250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bioluminescence.md",
+      "title": "Ayam Neon dan Misteri Cahaya Malam",
+      "path": "chatgpt/benda/Ayam/Ayam-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.949250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-biskuit.md",
+      "title": "Ayam Biskuit Bekerjasama untuk Revolusi Kecil di Desa Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.949250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bisnis-kripto-abal-abal.md",
+      "title": "Ayam, Blockchain, dan Sedikit Masalah Hukum",
+      "path": "chatgpt/benda/Ayam/Ayam-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.950415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bola-plastik.md",
+      "title": "Kompetisi Ayam dan Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.950415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-bonus-pembelian.md",
+      "title": "Ayam, Bonus Pembelian, dan Misteri Kantong Coklat",
+      "path": "chatgpt/benda/Ayam/Ayam-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.951600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-buah-ara.md",
+      "title": "Konspirasi Ayam dan Buah Ara",
+      "path": "chatgpt/benda/Ayam/Ayam-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.951600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-buah-labu.md",
+      "title": "Ayam dan Labu yang Menantang Nasib di Festival Kuliner",
+      "path": "chatgpt/benda/Ayam/Ayam-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.951600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-buah-segar.md",
+      "title": "Ayam yang Menganggap Buah Segar Sebagai Mata Uang",
+      "path": "chatgpt/benda/Ayam/Ayam-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.952602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-budaya-amerika-americana.md",
+      "title": "Ayam dan Festival Paling Absurd di Midwest",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.953779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-budaya-jepang.md",
+      "title": "Rahasia Ayam Samurai dan Seni Membuat Omurice Terakhir",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.953779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-budaya-mesir-kuno.md",
+      "title": "Ayam Ajaib dan Rahasia Resep Firaun",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.953779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-budaya-mesopotamia-kuno.md",
+      "title": "Ayam, Tablet Tanah Liat, dan Misteri Supra-Rasial",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.954781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-budaya-mseopotamia-kuno.md",
+      "title": "Ayam Ayammu Ayam Kita Semua",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.955449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-budaya-viking.md",
+      "title": "Rahasia Ayam yang Menyelamatkan Viking",
+      "path": "chatgpt/benda/Ayam/Ayam-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.955449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Tak Resmi Ayam yang Membingungkan",
+      "path": "chatgpt/benda/Ayam/Ayam-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.956617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-bulan-purnama.md",
+      "title": "Ayam yang Tak Pernah Tidur di Malam Purnama",
+      "path": "chatgpt/benda/Ayam/Ayam-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.956617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-burung-bangau.md",
+      "title": "Konferensi Burung yang Berdebat Soal Kulkas",
+      "path": "chatgpt/benda/Ayam/Ayam-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.957616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-burung-merak.md",
+      "title": "Konferensi Pers Ayam dan Burung Merak",
+      "path": "chatgpt/benda/Ayam/Ayam-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.957616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-burung-merpati-pos.md",
+      "title": "Ayam-O-Matic dan Revolusi Komunikasi Berbulu",
+      "path": "chatgpt/benda/Ayam/Ayam-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.957616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-burung-pemakan-bangkai.md",
+      "title": "Ayam Ayam dan Burung Pemakan Bangkai: Sebuah Kompetisi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.959791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-burung-unta.md",
+      "title": "Ayam Ayu dan Masalah Burung Unta di Lintasan Lari",
+      "path": "chatgpt/benda/Ayam/Ayam-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.960794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-cabai.md",
+      "title": "Konferensi Ayam dan Cabai yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.961900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-catatan-kecil.md",
+      "title": "Ayam dan Catatan Kecil yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam/Ayam-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.962919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-cegukan.md",
+      "title": "Ayam Cegukan yang Mengacaukan Festival",
+      "path": "chatgpt/benda/Ayam/Ayam-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.963949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Cincin Ayam di Negeri Lumbung",
+      "path": "chatgpt/benda/Ayam/Ayam-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.964957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-cerita-pendek.md",
+      "title": "Ayam yang Hampir Memahami Filsafat",
+      "path": "chatgpt/benda/Ayam/Ayam-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.965683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-cerobong-asap.md",
+      "title": "Ayam di Cerobong Asap",
+      "path": "chatgpt/benda/Ayam/Ayam-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.965683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-daging-sapi-wagyu-termahal.md",
+      "title": "Perdebatan Ayam dan Wagyu di Restoran Bintang Lima",
+      "path": "chatgpt/benda/Ayam/Ayam-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.966684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-danau.md",
+      "title": "Ayam yang Berjalan Menuju Danau dan Keheningan yang Mengikuti",
+      "path": "chatgpt/benda/Ayam/Ayam-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.966684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-daur-ulang.md",
+      "title": "Ayam Ayu dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Ayam/Ayam-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.967731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-desain-font.md",
+      "title": "Ayam Sans dan Revolusi Dunia Tipografi",
+      "path": "chatgpt/benda/Ayam/Ayam-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.967731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-desain-logo.md",
+      "title": "Ayam Sebagai Filosofi Desain Logo Paling Visioner",
+      "path": "chatgpt/benda/Ayam/Ayam-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.968755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-dinding-tembok.md",
+      "title": "Ayam yang Melihat Tembok dan Bertanya Mengapa",
+      "path": "chatgpt/benda/Ayam/Ayam-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.968755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-donasisumbangan.md",
+      "title": "Perjuangan Ayam Amal dan Uang Receh Tak Berujung",
+      "path": "chatgpt/benda/Ayam/Ayam-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.969818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-dosen-filsafat.md",
+      "title": "Ayam dan Dosen Filsafat Bertemu di Titik Absurditas",
+      "path": "chatgpt/benda/Ayam/Ayam-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.969818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-drama-berseri.md",
+      "title": "Ayam-Ayam dan Rahasia di Balik Tirai Merah",
+      "path": "chatgpt/benda/Ayam/Ayam-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.970828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-drama-sekolah.md",
+      "title": "Ayam dan Sekolah Drama: Sebuah Kisah Kehidupan yang Hampir Terlalu Serius",
+      "path": "chatgpt/benda/Ayam/Ayam-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.970828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-drum-alat-musik.md",
+      "title": "Orkestra Ayam dan Misteri Kuliner yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.971845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ekonomi-global.md",
+      "title": "Ayam Terakhir dan Krisis Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.971845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ensiklopedia.md",
+      "title": "Ayam yang Membaca Ensiklopedia",
+      "path": "chatgpt/benda/Ayam/Ayam-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.972857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-es-krim.md",
+      "title": "Revolusi Ayam Gelato",
+      "path": "chatgpt/benda/Ayam/Ayam-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.972857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-es-teh.md",
+      "title": "Ayam, Es Teh, dan Revolusi Kuliner yang Tidak Sengaja",
+      "path": "chatgpt/benda/Ayam/Ayam-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.973889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-etalase-toko.md",
+      "title": "Ayam Ayam yang Tak Pernah Dijual",
+      "path": "chatgpt/benda/Ayam/Ayam-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.973889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-fairytaledongeng.md",
+      "title": "Petualangan Ayam yang Malu-Malu di Kerajaan Telur Emas",
+      "path": "chatgpt/benda/Ayam/Ayam-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.974898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-fans-club.md",
+      "title": "Klub Ayam dan Keajaiban di Balik Kandang",
+      "path": "chatgpt/benda/Ayam/Ayam-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.974898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-fenomena-pasang-surut.md",
+      "title": "Ayam Pantai dan Rahasia Pasang Surut",
+      "path": "chatgpt/benda/Ayam/Ayam-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.975948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-film-berbiaya-murah.md",
+      "title": "Ayam dan Ambisi Film Murah",
+      "path": "chatgpt/benda/Ayam/Ayam-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.975948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-film-kartun.md",
+      "title": "Ayam yang Berperan di Film Kartun",
+      "path": "chatgpt/benda/Ayam/Ayam-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.976961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-firaun-mesir.md",
+      "title": "Rahasia Ayam Firaun dan Kegemparan di Karnak",
+      "path": "chatgpt/benda/Ayam/Ayam-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.976961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-fosil.md",
+      "title": "Penemuan Fosil Ayam yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam/Ayam-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.977984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-funitur-jenis-baru.md",
+      "title": "Revolusi Ayam dan Furnitur Multifungsi",
+      "path": "chatgpt/benda/Ayam/Ayam-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.978599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-galaksi-bintang.md",
+      "title": "Ayam yang Menolak Berkokok untuk Galaksi",
+      "path": "chatgpt/benda/Ayam/Ayam-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.978599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-game-komputer.md",
+      "title": "Ayam Ingin Jadi Gamer Profesional",
+      "path": "chatgpt/benda/Ayam/Ayam-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.979906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gang-kecil.md",
+      "title": "Konspirasi Ayam dan Gang Misterius di Balik Pasar",
+      "path": "chatgpt/benda/Ayam/Ayam-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.979906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-garam-himalaya.md",
+      "title": "Misteri Ayam Himalaya dan Penyedap Garam Terlarang",
+      "path": "chatgpt/benda/Ayam/Ayam-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.980963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-gas-mulia.md",
+      "title": "Ayam yang Menolak Nasib dan Gas Mulia yang Tak Mau Ikut Campur",
+      "path": "chatgpt/benda/Ayam/Ayam-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.980963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gaun-malam.md",
+      "title": "Ayam, Gaun Malam, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.982122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gaya-hidup-alternatif.md",
+      "title": "Ayam Zen dan Komunitas Vegan yang Tidak Mudah Menyerah",
+      "path": "chatgpt/benda/Ayam/Ayam-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.982122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gaya-potongan-rambut.md",
+      "title": "Ayam Ayam Salon dan Misteri Potongan Rambut Simetris",
+      "path": "chatgpt/benda/Ayam/Ayam-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.983279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-gedung-bertingkat.md",
+      "title": "Misteri Ayam di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Ayam/Ayam-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.983884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gelembung-sabun.md",
+      "title": "Kelas Ayam Gelembung dan Seni Menghindar",
+      "path": "chatgpt/benda/Ayam/Ayam-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.983884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-geografi.md",
+      "title": "Ayam yang Mengetahui Letak Greenwich",
+      "path": "chatgpt/benda/Ayam/Ayam-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.984885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gerakan-lambat.md",
+      "title": "Ayam Ayam Lambat dan Masalah Kecepatan Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.984885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gerhana-bulan.md",
+      "title": "Ayam-Ayam yang Terjebak dalam Misteri Gerhana Bulan",
+      "path": "chatgpt/benda/Ayam/Ayam-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.985902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-gerimis.md",
+      "title": "Gerimis di Ladang Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.985902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gitar.md",
+      "title": "Orkestra Ayam dan Misteri Kunci Gitar yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.987231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Ayam dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Ayam/Ayam-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.987231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gosip-selebriti.md",
+      "title": "Ayam, Selebriti, dan Konspirasi di Warung Pecel",
+      "path": "chatgpt/benda/Ayam/Ayam-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.988233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-gunung-berapi.md",
+      "title": "Ayam Ayam di Kaki Gunung Lava",
+      "path": "chatgpt/benda/Ayam/Ayam-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.988883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-halilintar.md",
+      "title": "Ayam yang Menggemparkan Desa Petir",
+      "path": "chatgpt/benda/Ayam/Ayam-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.988883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-halte-bus.md",
+      "title": "Halte Bus Ayam dan Misteri Penumpang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Ayam/Ayam-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.989883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-hantu.md",
+      "title": "Sebuah Malam di Warung Ayam dan Hantu yang Salah Paham",
+      "path": "chatgpt/benda/Ayam/Ayam-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.989883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-harapan.md",
+      "title": "Ayam yang Tidak Pernah Bertelur",
+      "path": "chatgpt/benda/Ayam/Ayam-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.990889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-harmonika.md",
+      "title": "Ayam yang Memainkan Harmonika di Desa Kandang Harmoni",
+      "path": "chatgpt/benda/Ayam/Ayam-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.990889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-harta-karun.md",
+      "title": "Misteri Ayam Berkokok di Pulau Tersembunyi",
+      "path": "chatgpt/benda/Ayam/Ayam-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.991923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-helm.md",
+      "title": "Helm Ayam dan Revolusi Lalu Lintas Kampung",
+      "path": "chatgpt/benda/Ayam/Ayam-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.991923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-hewan-purba.md",
+      "title": "Ayam Ayam dan Dinosaurus yang Salah Jadwal",
+      "path": "chatgpt/benda/Ayam/Ayam-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.992967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-hujan-es.md",
+      "title": "Ayam dan Hujan Es di Tengah Konspirasi Meteorologis",
+      "path": "chatgpt/benda/Ayam/Ayam-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.992967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-hukum-fisika.md",
+      "title": "Ayam yang Mengerti Gravitasi Lebih Baik dari Kita",
+      "path": "chatgpt/benda/Ayam/Ayam-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.993985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ayam dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.994481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-hutan-lebat.md",
+      "title": "Ayam yang Terjebak dalam Konferensi Rahasia di Hutan Lebat",
+      "path": "chatgpt/benda/Ayam/Ayam-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.995484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-hutan-yang-lebat.md",
+      "title": "Ayam yang Tersesat di Hutan Penuh Teka-Teki",
+      "path": "chatgpt/benda/Ayam/Ayam-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.995484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-ikan-asin.md",
+      "title": "Ayam yang Tersinggung dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Ayam/Ayam-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.996647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-ikan-hias.md",
+      "title": "Ayam Berkokok, Ikan Berdansa: Sebuah Hari yang Luar Biasa di Desa Kecil",
+      "path": "chatgpt/benda/Ayam/Ayam-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.996647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-ikan-hiu.md",
+      "title": "Konferensi Ayam dan Hiu di Pusat Konservasi Laut",
+      "path": "chatgpt/benda/Ayam/Ayam-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.996647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ikan-mas.md",
+      "title": "Ayam yang Takut Basah dan Ikan Mas Penasehat",
+      "path": "chatgpt/benda/Ayam/Ayam-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.997950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-isi-dompet.md",
+      "title": "Misteri Ayam yang Mengorbankan Dompet",
+      "path": "chatgpt/benda/Ayam/Ayam-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.997950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-isi-kulkas.md",
+      "title": "Misteri Ayam di Kulkas",
+      "path": "chatgpt/benda/Ayam/Ayam-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.998952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-isyarat-tangan.md",
+      "title": "Ayam, Gerakan Tangan, dan Misteri Restoran Rahasia",
+      "path": "chatgpt/benda/Ayam/Ayam-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.998952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-iuran-warga.md",
+      "title": "Ayam yang Mengubah Sistem Ekonomi Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.998952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-jalan-buntu.md",
+      "title": "Ayam Konferensial dan Dilema Jalan Buntu",
+      "path": "chatgpt/benda/Ayam/Ayam-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.999952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-jasa-pencucian.md",
+      "title": "Bisnis Cuci Ayam dan Para Pelanggan yang Mencurigakan",
+      "path": "chatgpt/benda/Ayam/Ayam-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.999952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-jejak-kaki.md",
+      "title": "Jejak Ayam di Trotoar Kota",
+      "path": "chatgpt/benda/Ayam/Ayam-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.001049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-joged-dangdut.md",
+      "title": "Kompetisi Ayam Dangdut dan Konspirasi Warung Pecel",
+      "path": "chatgpt/benda/Ayam/Ayam-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.001049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-junk-food.md",
+      "title": "Ayam, Kolonel, dan Konspirasi Gorengan",
+      "path": "chatgpt/benda/Ayam/Ayam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.002097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kabut-tebal.md",
+      "title": "Misteri Ayam dalam Kabut Tebal",
+      "path": "chatgpt/benda/Ayam/Ayam-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.002097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kacamata-baca.md",
+      "title": "Misteri Ayam Perpustakaan dan Kacamata Bacanya",
+      "path": "chatgpt/benda/Ayam/Ayam-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.003098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kacamata.md",
+      "title": "Kacamata Ayam dan Konspirasi Lumbung",
+      "path": "chatgpt/benda/Ayam/Ayam-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.003620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kaligrafi.md",
+      "title": "Ayam Kaligrafi dan Kompetisi Terbesar di Desa Ayamjaya",
+      "path": "chatgpt/benda/Ayam/Ayam-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.003620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kamus.md",
+      "title": "Kamus Ayam dan Misteri Bahasa yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.003620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kantin-sekolah.md",
+      "title": "Ayam Misterius di Kantin Sekolah",
+      "path": "chatgpt/benda/Ayam/Ayam-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.003620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kantong-baju.md",
+      "title": "Misteri Seekor Ayam dan Kantong Baju Ajaib",
+      "path": "chatgpt/benda/Ayam/Ayam-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.005053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kapal-karam.md",
+      "title": "Ayam Terakhir di Pulau Kapal Karam",
+      "path": "chatgpt/benda/Ayam/Ayam-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.005053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kapal-pesiar.md",
+      "title": "Ayam Ayam di Lautan Mewah",
+      "path": "chatgpt/benda/Ayam/Ayam-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.006299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kapal-selam.md",
+      "title": "Ayam yang Terjebak di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Ayam/Ayam-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.006299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-karakter-NPC.md",
+      "title": "Ayam, NPC, dan Misteri Supermarket yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.007354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kaset-pita.md",
+      "title": "Kaset Pita yang Membuat Ayam Berkokok di Tengah Malam",
+      "path": "chatgpt/benda/Ayam/Ayam-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.007354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-keadaan-distopia.md",
+      "title": "Dinasti Ayam dan Revolusi Nyaris Tidak Sengaja",
+      "path": "chatgpt/benda/Ayam/Ayam-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.008355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-keadaan-utopia.md",
+      "title": "Ayam Ayumania dan Dunia yang Sempurna",
+      "path": "chatgpt/benda/Ayam/Ayam-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.008355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kebahagiaan.md",
+      "title": "Ayam yang Menemukan Kehidupan Bahagia",
+      "path": "chatgpt/benda/Ayam/Ayam-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.008355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kebijakan-pajak-baru.md",
+      "title": "Ayam, Pajak, dan Revolusi di Desa Teluremas",
+      "path": "chatgpt/benda/Ayam/Ayam-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.009736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kebingungan.md",
+      "title": "Ayam Ayik dan Seminar Nasional Tentang Kebingungan",
+      "path": "chatgpt/benda/Ayam/Ayam-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.009736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kebosanan.md",
+      "title": "Ayam Ayam Bosan Klub",
+      "path": "chatgpt/benda/Ayam/Ayam-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.010511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kebun-sayur.md",
+      "title": "Ayam yang Tidak Pernah Melewati Kebun",
+      "path": "chatgpt/benda/Ayam/Ayam-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.011010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kecambah.md",
+      "title": "Ayam yang Memendam Ambisi dan Kecambah yang Tidak Mau Tumbuh",
+      "path": "chatgpt/benda/Ayam/Ayam-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.011010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kedinginan.md",
+      "title": "Klub Ayam Beku dan Misteri Selimut Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.011010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kegalauan.md",
+      "title": "Ayam yang Menolak Menggoreng Takdirnya",
+      "path": "chatgpt/benda/Ayam/Ayam-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.012013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kegiatan-merambah-pantai.md",
+      "title": "Ayam, Pantai, dan Misteri Kerang Emas",
+      "path": "chatgpt/benda/Ayam/Ayam-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.012013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kehabisan-persediaan.md",
+      "title": "Krisis Ayam di Toko Serba Ada",
+      "path": "chatgpt/benda/Ayam/Ayam-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.012013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kehausan.md",
+      "title": "Ayam di Balik Revolusi Air Minum",
+      "path": "chatgpt/benda/Ayam/Ayam-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.013352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kehidupan-santai.md",
+      "title": "Ayam yang Berpikir Menjadi Konsultan Kehidupan",
+      "path": "chatgpt/benda/Ayam/Ayam-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.013352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kekenyangan.md",
+      "title": "Ayam yang Menyesali Kekenyangannya",
+      "path": "chatgpt/benda/Ayam/Ayam-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.014573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kelaparan.md",
+      "title": "Konspirasi Ayam di Desa Cakrawala",
+      "path": "chatgpt/benda/Ayam/Ayam-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.014573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kelelawar.md",
+      "title": "Konspirasi Malam di Gudang Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.015402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kelomanghermit-crab.md",
+      "title": "Ayam dan Kelomang dalam Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.015402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kendang-alat-musik.md",
+      "title": "Ayam Ayam dan Kendang: Sebuah Konspirasi yang Tidak Berdetak",
+      "path": "chatgpt/benda/Ayam/Ayam-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.016290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kepanasan.md",
+      "title": "Ayam Ayam dan Konspirasi Kepanasan di Tengah Kota",
+      "path": "chatgpt/benda/Ayam/Ayam-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.016767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kepiting.md",
+      "title": "Ayam, Kepiting, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.017273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Ayam vs Kerang dalam Festival Kuliner Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.017273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-keripik.md",
+      "title": "Revolusi Ayam dan Keripik di Desa Palem",
+      "path": "chatgpt/benda/Ayam/Ayam-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.017273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kerupuk.md",
+      "title": "Misteri Kerupuk Ayam yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Ayam/Ayam-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.018575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kesepian.md",
+      "title": "Ayam, Kesepian, dan Misteri Kursi Kosong di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Ayam/Ayam-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.019686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kisah-petualangan.md",
+      "title": "Ayam Penyelamat Desa dengan Kekuatan Berlari",
+      "path": "chatgpt/benda/Ayam/Ayam-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.019686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kliping-berita.md",
+      "title": "Klub Ayam dan Kliping Berita yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.019686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-koboi.md",
+      "title": "Duel Terakhir di Kota Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.021073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-koleksi-perangko.md",
+      "title": "Ayam yang Memilih Perangko",
+      "path": "chatgpt/benda/Ayam/Ayam-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.021568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kombinasi-warna.md",
+      "title": "Ayam-Ayam Pelangi di Festival Warna Tiga Hari",
+      "path": "chatgpt/benda/Ayam/Ayam-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.021568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-komputer-kuantum.md",
+      "title": "Ayam Yang Mengajarkan Komputer Kuantum Berpikir Jernih",
+      "path": "chatgpt/benda/Ayam/Ayam-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.022570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kopi-instan.md",
+      "title": "Kopi Instan dan Ayam yang Menolak Takdirnya",
+      "path": "chatgpt/benda/Ayam/Ayam-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.022570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kosmetik.md",
+      "title": "Revolusi Ayam Berbulu Glamor",
+      "path": "chatgpt/benda/Ayam/Ayam-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.022570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kota-bawah-tanah.md",
+      "title": "Ayam Ayam dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Ayam/Ayam-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.023925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kriteria-barang-mewah.md",
+      "title": "Ayam Mewah dan Revolusi Kuliner Eksklusif",
+      "path": "chatgpt/benda/Ayam/Ayam-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.023925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kuda-terbang.md",
+      "title": "Akademi Berkuda Untuk Ayam yang Bermimpi Terbang",
+      "path": "chatgpt/benda/Ayam/Ayam-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.023925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kuliner-ekstrim.md",
+      "title": "Kursus Kuliner Ekstrim Ayam Tanpa Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.024926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-kunang-kunang.md",
+      "title": "Malam yang Terang di Peternakan Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.025605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kura-kura.md",
+      "title": "Seminar Ayam dan Kura-Kura Tentang Kecepatan Hidup",
+      "path": "chatgpt/benda/Ayam/Ayam-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.025605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-kursi-yg-nyaman.md",
+      "title": "Ayam Ayam dan Kursi Kursi",
+      "path": "chatgpt/benda/Ayam/Ayam-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.026529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lagu-pengantar-tidur.md",
+      "title": "Malam Ayam dan Lullaby yang Membingungkan",
+      "path": "chatgpt/benda/Ayam/Ayam-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.026529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lampu-hemat-energi.md",
+      "title": "Ayam Ayam dan Revolusi Lampu Hemat Energi di Desa Kluthuk",
+      "path": "chatgpt/benda/Ayam/Ayam-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.026529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Ayam yang Menolak Diam",
+      "path": "chatgpt/benda/Ayam/Ayam-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.027928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lauk-pauk.md",
+      "title": "Rahasia Resep Legendaris Ayam Tak Kasatmata",
+      "path": "chatgpt/benda/Ayam/Ayam-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.027928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-laut-dalam.md",
+      "title": "Ayam yang Menyelam ke Palung Mariana",
+      "path": "chatgpt/benda/Ayam/Ayam-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.027928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lelucon.md",
+      "title": "Misteri Ayam yang Selalu Tertawa",
+      "path": "chatgpt/benda/Ayam/Ayam-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.029227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-lemari-besi.md",
+      "title": "Ayam dan Lemari Besi dalam Petualangan Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Ayam/Ayam-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.029227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-libur-panjang.md",
+      "title": "Libur Panjang dan Ayam yang Tidak Pernah Istirahat",
+      "path": "chatgpt/benda/Ayam/Ayam-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.029227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-lorong-bawah-tanah.md",
+      "title": "Ayam Ayam dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Ayam/Ayam-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.030519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-lukisan-abstrak.md",
+      "title": "Ayam Ayam yang Melukis dengan Kaki",
+      "path": "chatgpt/benda/Ayam/Ayam-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.030519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-lukisan-gua.md",
+      "title": "Misteri Ayam dan Lukisan Gua yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Ayam/Ayam-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.031520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lumba-lumba.md",
+      "title": "Konferensi Rahasia Antara Ayam dan Lumba-lumba",
+      "path": "chatgpt/benda/Ayam/Ayam-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.031520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-lupa.md",
+      "title": "Misteri Ayam yang Hilang dari Ingatan",
+      "path": "chatgpt/benda/Ayam/Ayam-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.031520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-makan.md",
+      "title": "Ayam Ayam yang Berpikir tentang Bumbu Rahasia",
+      "path": "chatgpt/benda/Ayam/Ayam-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.032762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-makanan-fermentasi.md",
+      "title": "Ayam Fermentasi dan Konspirasi Klub Kulkas",
+      "path": "chatgpt/benda/Ayam/Ayam-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.032762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mandi.md",
+      "title": "Mandi Ayam dan Konspirasi Sabun yang Licin",
+      "path": "chatgpt/benda/Ayam/Ayam-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.032762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-manusia-masa-depan.md",
+      "title": "Revolusi Ayam dan Manusia Masa Depan",
+      "path": "chatgpt/benda/Ayam/Ayam-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.034045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-manusia-purba.md",
+      "title": "Ayam yang Mengajari Manusia Purba Memasak Tanpa Tahu Apa Itu Api",
+      "path": "chatgpt/benda/Ayam/Ayam-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.034045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-marketing.md",
+      "title": "Ayam, Strategi Pemasaran, dan Revolusi di Dunia Periklanan",
+      "path": "chatgpt/benda/Ayam/Ayam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.034858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-martabak.md",
+      "title": "Ayam Martabak dan Krisis Identitas Kuliner",
+      "path": "chatgpt/benda/Ayam/Ayam-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.034858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mata-uang-kuno.md",
+      "title": "Ayam Emas dan Misteri Empat Koin Karatan",
+      "path": "chatgpt/benda/Ayam/Ayam-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.034858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-matahari-terbenam.md",
+      "title": "Ayam yang Mengejar Matahari Terbenam",
+      "path": "chatgpt/benda/Ayam/Ayam-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.036263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-matahari-terbit.md",
+      "title": "Fajar Ayam dan Misi Terlalu Penting untuk Tidak Gagal",
+      "path": "chatgpt/benda/Ayam/Ayam-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.036738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-matematika.md",
+      "title": "Ayam yang Memecahkan Paradoks Matematika",
+      "path": "chatgpt/benda/Ayam/Ayam-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.036738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-memasak.md",
+      "title": "Akademi Ayam Goreng yang Tak Pernah Menggoreng Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.036738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-membaca-terbalik.md",
+      "title": "Ayam yang Membaca Buku dari Belakang",
+      "path": "chatgpt/benda/Ayam/Ayam-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.038048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-membaca.md",
+      "title": "Klub Buku Rahasia Ayam Literasi",
+      "path": "chatgpt/benda/Ayam/Ayam-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.038048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-mengantuk.md",
+      "title": "Ayam Ayam Mengantuk di Kota yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Ayam/Ayam-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.039102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mengetik.md",
+      "title": "Ayam yang Mengetikkan Nasibnya Sendiri",
+      "path": "chatgpt/benda/Ayam/Ayam-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.039102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-menguap-ngantuk.md",
+      "title": "Konspirasi Ayam Mengantuk di Warung Kopi",
+      "path": "chatgpt/benda/Ayam/Ayam-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.039102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-mental-baja.md",
+      "title": "Ayam Besi dan Kursus Pemberani",
+      "path": "chatgpt/benda/Ayam/Ayam-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.040104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mikroskop.md",
+      "title": "Ayam Ayam Mikroskop dan Penelitian yang Terlalu Serius",
+      "path": "chatgpt/benda/Ayam/Ayam-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.040104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mimpi-buruk.md",
+      "title": "Mimpi Buruk Ayam di Malam Gelap",
+      "path": "chatgpt/benda/Ayam/Ayam-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.041104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mimpi.md",
+      "title": "Mimpi Ayam dan Logika yang Tak Sengaja",
+      "path": "chatgpt/benda/Ayam/Ayam-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.041591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-miniatur-hewan-plastik.md",
+      "title": "Ayam yang Menolak Keheningan",
+      "path": "chatgpt/benda/Ayam/Ayam-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.041591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-minuman-non-alkohol.md",
+      "title": "Ayam Garing dan Teh Hijau yang Aneh di Desa Tepian",
+      "path": "chatgpt/benda/Ayam/Ayam-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.042594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-minuman-soda.md",
+      "title": "Ayam yang Menginginkan Soda",
+      "path": "chatgpt/benda/Ayam/Ayam-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.042594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-minyak-angin.md",
+      "title": "Ayam dan Rahasia Minyak Angin Beraroma Kebebasan",
+      "path": "chatgpt/benda/Ayam/Ayam-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.042594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-monitor-CRT-hitam-putih.md",
+      "title": "Ayam dan Monitor CRT yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.043919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Ayam dan Monosodium Glutamat",
+      "path": "chatgpt/benda/Ayam/Ayam-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.043919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-mumi-mesir.md",
+      "title": "Misteri Ayam di Piramida Kuno",
+      "path": "chatgpt/benda/Ayam/Ayam-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.044787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-musik-instrumental.md",
+      "title": "Konser Simfoni Ayam di Panggung Tertutup",
+      "path": "chatgpt/benda/Ayam/Ayam-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.044787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-musim-gugur.md",
+      "title": "Ayam yang Memutuskan Pensiun di Musim Gugur",
+      "path": "chatgpt/benda/Ayam/Ayam-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.045677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-nada-musik.md",
+      "title": "Konser Ayam Berdada Tunggal",
+      "path": "chatgpt/benda/Ayam/Ayam-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.045677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-nafsu-makan.md",
+      "title": "Persekutuan Rahasia Ayam dan Roti Panggang",
+      "path": "chatgpt/benda/Ayam/Ayam-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.045677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-nasi.md",
+      "title": "Misteri Ayam yang Selalu Kehilangan Nasi",
+      "path": "chatgpt/benda/Ayam/Ayam-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.046679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-naskah-kuno.md",
+      "title": "Misteri Ayam Perpustakaan dan Naskah Kuno",
+      "path": "chatgpt/benda/Ayam/Ayam-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.046679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-nelayan.md",
+      "title": "Ayam yang Mengungkap Rahasia Nelayan Luar Biasa",
+      "path": "chatgpt/benda/Ayam/Ayam-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.047946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-nostalgia.md",
+      "title": "Kenangan Ayam di Tengah Lomba Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.047946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-novel-klasik.md",
+      "title": "Ayam yang Berdiskusi Tentang Masa Depan Klasik",
+      "path": "chatgpt/benda/Ayam/Ayam-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.047946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-obat-batuk-sirup.md",
+      "title": "Ayam yang Bersin dan Kompetisi Obat Batuk Sirup",
+      "path": "chatgpt/benda/Ayam/Ayam-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.049204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-obat-nyamuk.md",
+      "title": "Ayam yang Benci Wangi Lavender",
+      "path": "chatgpt/benda/Ayam/Ayam-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.049204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-olahraga-tinju.md",
+      "title": "Juara Ayam di Ring Tinju",
+      "path": "chatgpt/benda/Ayam/Ayam-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.049204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-otak-yang-cerdas.md",
+      "title": "Ayam dan Otak yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Ayam/Ayam-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.050206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ayam dan Kompetisi Kecepatan yang Tak Pernah Terpikirkan",
+      "path": "chatgpt/benda/Ayam/Ayam-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.050206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-papan-reklame.md",
+      "title": "Ayam Ayam Dalam Kampanye Iklan Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Ayam/Ayam-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.051206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-paracetamol.md",
+      "title": "Ayam, Paracetamol, dan Misteri di Balik Peradaban",
+      "path": "chatgpt/benda/Ayam/Ayam-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.051206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pasar-tradisional.md",
+      "title": "Misteri Ayam yang Tidak Pernah Sampai ke Penggorengan",
+      "path": "chatgpt/benda/Ayam/Ayam-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.052206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pedang-plastik.md",
+      "title": "Duel di Pekarangan Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.052206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pejalan-kaki.md",
+      "title": "Ayam Ayam Pejalan Kaki dan Misteri Zebra Cross",
+      "path": "chatgpt/benda/Ayam/Ayam-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.052206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pelangi-sore.md",
+      "title": "Ayam yang Menolak Berlari di Bawah Pelangi",
+      "path": "chatgpt/benda/Ayam/Ayam-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.053207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pembaca-berita.md",
+      "title": "Ayam yang Jadi Sumber Berita Utama",
+      "path": "chatgpt/benda/Ayam/Ayam-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.053207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-penemuan-bersejarah.md",
+      "title": "Ayam dan Misteri Penemuan Emas Kuning",
+      "path": "chatgpt/benda/Ayam/Ayam-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.054310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pengetahuan-trivia.md",
+      "title": "Ayam yang Menguasai Dunia Trivia",
+      "path": "chatgpt/benda/Ayam/Ayam-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.054310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-penggemukan-ternak.md",
+      "title": "Strategi Ayam untuk Masa Depan",
+      "path": "chatgpt/benda/Ayam/Ayam-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.055312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-penghuni-apartemen.md",
+      "title": "Ayam yang Mengelola Apartemen",
+      "path": "chatgpt/benda/Ayam/Ayam-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.055312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-penghuni-gua.md",
+      "title": "Ayam, Gua, dan Rahasia Dibalik Telur Berduri",
+      "path": "chatgpt/benda/Ayam/Ayam-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.055312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-penjual-kaki-lima.md",
+      "title": "Ayam yang Menolak Tinggal di Piring",
+      "path": "chatgpt/benda/Ayam/Ayam-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.056312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-penyakit-karangan.md",
+      "title": "Petualangan Dokter Ayam dan Sindrom Cluckophobia",
+      "path": "chatgpt/benda/Ayam/Ayam-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.056312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-penyu.md",
+      "title": "Ketika Ayam dan Penyu Bertemu di Festival Kuliner Tropis",
+      "path": "chatgpt/benda/Ayam/Ayam-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.057312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perang-makanan.md",
+      "title": "Konspirasi Ayam dan Perang Saus Tomat",
+      "path": "chatgpt/benda/Ayam/Ayam-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.057801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perayaan-tahun-baru.md",
+      "title": "Ayam dan Tahun Baru di Desa Tanpa Kalender",
+      "path": "chatgpt/benda/Ayam/Ayam-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.057801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-perbaikan-jalan.md",
+      "title": "Ayam-Ayam di Persimpangan dan Proyek Jalan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.058804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Konspirasi Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.058804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Ayam dan Simfoni Jalan Berliku",
+      "path": "chatgpt/benda/Ayam/Ayam-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.058804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-perikanan.md",
+      "title": "Seminar Nasional: Ayam sebagai Solusi Berkelanjutan untuk Krisis Perikanan",
+      "path": "chatgpt/benda/Ayam/Ayam-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.060050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perisa-makanan-buatan.md",
+      "title": "Ayam Ayam Aja dan Misteri Rasa Buatan",
+      "path": "chatgpt/benda/Ayam/Ayam-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.060050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perjalaman-antariksa.md",
+      "title": "Ayam Ayam di Kapal Luar Angkasa",
+      "path": "chatgpt/benda/Ayam/Ayam-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.060050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-perjalanan-darat.md",
+      "title": "Pengembaraan Ayam ke Konferensi Nasional",
+      "path": "chatgpt/benda/Ayam/Ayam-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.061053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-perjalanan-udara.md",
+      "title": "Ayam-Ayam Terbang dalam Kelas Ekonomi",
+      "path": "chatgpt/benda/Ayam/Ayam-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.061053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-permainan-kartu.md",
+      "title": "Klub Ayam dan Perdebatan Strategi Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.061053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-permainan-sulap.md",
+      "title": "Ayam yang Menghilang di Balik Panggung",
+      "path": "chatgpt/benda/Ayam/Ayam-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.062280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-permainan-ular-tangga.md",
+      "title": "Strategi Ayam dalam Ular Tangga",
+      "path": "chatgpt/benda/Ayam/Ayam-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.062968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-permen-coklat.md",
+      "title": "Ayam, Permen Coklat, dan Konspirasi di Desa Sari Manis",
+      "path": "chatgpt/benda/Ayam/Ayam-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.062968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-permen-rasa-baru.md",
+      "title": "Ayam dan Permen Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.062968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-persaingan-antar-kementrian.md",
+      "title": "Perang Ayam dan Kementerian Misterius",
+      "path": "chatgpt/benda/Ayam/Ayam-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.063969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-persilangan-hewan-antar-spesies.md",
+      "title": "Ayam, Kuda, dan Misteri di Laboratorium Peternakan",
+      "path": "chatgpt/benda/Ayam/Ayam-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.063969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ayam dan Revolusi Botani yang Menggelikan",
+      "path": "chatgpt/benda/Ayam/Ayam-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.065201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pesawat-antik.md",
+      "title": "Ayam Ayam dan Mesin Terbang yang Terlalu Serius",
+      "path": "chatgpt/benda/Ayam/Ayam-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.065201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pesta-tidak-jelas.md",
+      "title": "Malam Ayam yang Tidak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Ayam/Ayam-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.065201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-peta-dunia.md",
+      "title": "Kartografi Ayam Internasional",
+      "path": "chatgpt/benda/Ayam/Ayam-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.066204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-petir-menyambar.md",
+      "title": "Si Ayam yang Menuntut Hak Asasi Cuaca",
+      "path": "chatgpt/benda/Ayam/Ayam-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.066204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-piano.md",
+      "title": "Ayam Ayam Maestro dan Kompetisi Piano Terheboh di Desa Kukukluk",
+      "path": "chatgpt/benda/Ayam/Ayam-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.066204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pikiran.md",
+      "title": "Pikiran Ayam dan Dilema Sarapan yang Membingungkan",
+      "path": "chatgpt/benda/Ayam/Ayam-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.067436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pintu-gerbang.md",
+      "title": "Ayam yang Menunggu di Pintu Gerbang",
+      "path": "chatgpt/benda/Ayam/Ayam-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.067436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-piring-terbang.md",
+      "title": "Ayam Ayam dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Ayam/Ayam-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.068701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pisau.md",
+      "title": "Dilema Pisau dan Ayam: Sebuah Seminar Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.068701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pistol-air.md",
+      "title": "Intrik Kompetisi Ayam dan Pistol Air di Desa Kecil",
+      "path": "chatgpt/benda/Ayam/Ayam-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.068701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pizza.md",
+      "title": "Ayam yang Sangat Serius Tentang Pizza",
+      "path": "chatgpt/benda/Ayam/Ayam-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.069703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-plester-luka.md",
+      "title": "Plester Luka dan Ayam di Desa Kacau",
+      "path": "chatgpt/benda/Ayam/Ayam-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.069703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pohon-tertinggi.md",
+      "title": "Ayam yang Mengejar Pohon Tertinggi",
+      "path": "chatgpt/benda/Ayam/Ayam-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.070703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-politik-nasional.md",
+      "title": "Kampanye Pilpres dan Ayam yang Terlalu Pintar",
+      "path": "chatgpt/benda/Ayam/Ayam-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.070703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-pomade.md",
+      "title": "Ayam Dengan Gaya Rambut Terbaik di Desa Dandanan",
+      "path": "chatgpt/benda/Ayam/Ayam-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.071703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-poster-pengumuman.md",
+      "title": "Misteri Ayam yang Hilang dan Poster yang Mengguncang Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.071703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-printer-makanan-3D.md",
+      "title": "Ayam Ayu dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Ayam/Ayam-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.071703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-procrastination.md",
+      "title": "Ayam-Ayam yang Sangat Tidak Tepat Waktu",
+      "path": "chatgpt/benda/Ayam/Ayam-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.072703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-protein-shake.md",
+      "title": "Ayam Pelatih Fitness dan Protein Shake Rahasia",
+      "path": "chatgpt/benda/Ayam/Ayam-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.072703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-pupuk-kandang.md",
+      "title": "Misteri Ayam dan Pupuk Kandang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.073704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-putri-duyung.md",
+      "title": "Seminar Ayam dan Putri Duyung untuk Dunia yang Lebih Baik",
+      "path": "chatgpt/benda/Ayam/Ayam-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.073704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rakit.md",
+      "title": "Ayam yang Berlayar Menuju Ketenaran",
+      "path": "chatgpt/benda/Ayam/Ayam-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.074548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rambu-lalu-lintas-baru.md",
+      "title": "Ayam Ayam di Jalan Raya dan Revolusi Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Ayam/Ayam-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.074548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rambut-palsu.md",
+      "title": "Konspirasi Ayam dan Rambut Palsu di Desa Klukkluk",
+      "path": "chatgpt/benda/Ayam/Ayam-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.075551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Ayam yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Ayam/Ayam-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.075962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ransum-makanan.md",
+      "title": "Ayam dan Ransum Misterius di Kamp Pelatihan Kuliner",
+      "path": "chatgpt/benda/Ayam/Ayam-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.075962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-rasa-malas.md",
+      "title": "Akademi Ayam Malas dan Seni Bertelur Sambil Tiduran",
+      "path": "chatgpt/benda/Ayam/Ayam-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.076963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rasa-penasaran.md",
+      "title": "Ayam yang Bertanya Mengapa",
+      "path": "chatgpt/benda/Ayam/Ayam-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.076963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rasi-bintang.md",
+      "title": "Ayam yang Menjelaskan Kosmos",
+      "path": "chatgpt/benda/Ayam/Ayam-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.076963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rawa-yang-seram.md",
+      "title": "Ayam di Tengah Misteri Rawa Wiwilu",
+      "path": "chatgpt/benda/Ayam/Ayam-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.077964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-rejeki-nomplok.md",
+      "title": "Ayam yang Mewariskan Ladang Emas",
+      "path": "chatgpt/benda/Ayam/Ayam-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.077964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-reklamasi-pantai.md",
+      "title": "Ayam Ayam Reklamasi: Sebuah Epik Pasir dan Bulu",
+      "path": "chatgpt/benda/Ayam/Ayam-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.078964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rempah-rempah.md",
+      "title": "Misteri Ayam Rempah dan Kompetisi Paling Aneh di Desa Rasa",
+      "path": "chatgpt/benda/Ayam/Ayam-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.078964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rental-kendaraan-aneh.md",
+      "title": "Ayam, Rental Kendaraan, dan Konspirasi Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.078964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-resep-nenek.md",
+      "title": "Resep Legendaris Nenek dan Ayam yang Hilang",
+      "path": "chatgpt/benda/Ayam/Ayam-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.079964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-restoran.md",
+      "title": "Ayam yang Terlalu Berbakat untuk Restoran Biasa",
+      "path": "chatgpt/benda/Ayam/Ayam-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.079964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ribuan-akun-gmail.md",
+      "title": "Operasi Ayam Gmail",
+      "path": "chatgpt/benda/Ayam/Ayam-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.080964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-robot.md",
+      "title": "Operasi Ayam Pintar dan Robot Tukang Kebun",
+      "path": "chatgpt/benda/Ayam/Ayam-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.080964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rumah-kosong.md",
+      "title": "Misteri Ayam dan Rumah Kosong: Sebuah Kisah Kegagalan Detektif",
+      "path": "chatgpt/benda/Ayam/Ayam-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.080964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-rusa.md",
+      "title": "Ketika Ayam dan Rusa Bersekutu Demi Kejujuran",
+      "path": "chatgpt/benda/Ayam/Ayam-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.081964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sambal-pedas.md",
+      "title": "Ayam yang Menolak Sambal",
+      "path": "chatgpt/benda/Ayam/Ayam-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.081964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Ayam yang Tak Mau Dimasak",
+      "path": "chatgpt/benda/Ayam/Ayam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.083268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan dan Ayam yang Tak Terselesaikan",
+      "path": "chatgpt/benda/Ayam/Ayam-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.083268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-science-fiction.md",
+      "title": "Ayam Ayam Itu Ternyata Teknologi Terbaik Umat Manusia",
+      "path": "chatgpt/benda/Ayam/Ayam-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.084135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-sejarah.md",
+      "title": "Ayam yang Menulis Sejarah Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.084135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain Ayam: Sebuah Revolusi Jenius dalam Dunia Kejahatan",
+      "path": "chatgpt/benda/Ayam/Ayam-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.084135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-selfie.md",
+      "title": "Ayam Selfie dan Misteri Filter Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.085138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-semak-belukar.md",
+      "title": "Ayam Ayam dalam Semak Semak",
+      "path": "chatgpt/benda/Ayam/Ayam-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.085138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-semboyan-perusahaan.md",
+      "title": "Ayam, Semboyan Perusahaan, dan Rahasia di Balik Kesuksesan Duniawi",
+      "path": "chatgpt/benda/Ayam/Ayam-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.086137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-senapan-mainan.md",
+      "title": "Ayam yang Tersinggung dan Senapan Mainan di Tengah Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.086137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-seniman-jalanan.md",
+      "title": "Ayam Ayam dan Warna Jalanan",
+      "path": "chatgpt/benda/Ayam/Ayam-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.087138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Konspirasi Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.087138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sepatu-roda.md",
+      "title": "Ayam Ayam Cepat Sepatunya",
+      "path": "chatgpt/benda/Ayam/Ayam-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.087138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sepeda-onthel.md",
+      "title": "Ayam, Sepeda Onthel, dan Misteri Kompetisi Balap Paling Aneh di Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.088316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-serangan-hama.md",
+      "title": "Perang Epik Ayam dan Pasukan Belalang",
+      "path": "chatgpt/benda/Ayam/Ayam-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.088316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-serangga.md",
+      "title": "Ayam yang Ingin Menjadi Entomolog",
+      "path": "chatgpt/benda/Ayam/Ayam-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.088316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-siaran-radio.md",
+      "title": "Revolusi Ayam di Gelombang Radio",
+      "path": "chatgpt/benda/Ayam/Ayam-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.089318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sinar-laser.md",
+      "title": "Ayam Laser dan Misteri Kandang Berkode",
+      "path": "chatgpt/benda/Ayam/Ayam-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.089318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-singkongubi.md",
+      "title": "Konspirasi Kuliner Ayam dan Singkong",
+      "path": "chatgpt/benda/Ayam/Ayam-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.089318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sinyal-asap.md",
+      "title": "Ayam, Sinyal Asap, dan Konferensi Darurat Desa Purwokromo",
+      "path": "chatgpt/benda/Ayam/Ayam-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.090642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sirkus.md",
+      "title": "Ayam dan Sirkus Sempurna yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Ayam/Ayam-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.090642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sistem-operasi-DOS.md",
+      "title": "Ayam yang Mengetik Perintah DOS",
+      "path": "chatgpt/benda/Ayam/Ayam-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.091642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sketsa-wajah.md",
+      "title": "Ayam, Sketsa Wajah, dan Misteri di Balik Dapur Poliklinik",
+      "path": "chatgpt/benda/Ayam/Ayam-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.091642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-skripsi-mahasiswa.md",
+      "title": "Ayam Sebagai Variabel Penentu Kelulusan",
+      "path": "chatgpt/benda/Ayam/Ayam-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.092642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-soto-jenis-baru.md",
+      "title": "Rahasia Soto Ayam Transparan dan Kompetisi Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.092642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sound-effects.md",
+      "title": "Klub Ayam dan Simfoni Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.092642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-spidol-warna.md",
+      "title": "Ayam, Spidol, dan Kompetisi Seni Ternak",
+      "path": "chatgpt/benda/Ayam/Ayam-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.093642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Ayam dan Misteri Kebun Belakang",
+      "path": "chatgpt/benda/Ayam/Ayam-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.093642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-suara-atau-jejak-hewan.md",
+      "title": "Ketika Suara Ayam Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.094643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-suara-bising.md",
+      "title": "Persidangan Ayam dan Simfoni Bising",
+      "path": "chatgpt/benda/Ayam/Ayam-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.094643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-suara-jangkrik.md",
+      "title": "Klub Ayam dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Ayam/Ayam-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.094643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-sumber-energi.md",
+      "title": "Ayam Ayam Revolusi Energi",
+      "path": "chatgpt/benda/Ayam/Ayam-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.095643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sumpit.md",
+      "title": "Ayam yang Tidak Pernah Melihat Sumpit",
+      "path": "chatgpt/benda/Ayam/Ayam-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.095643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sungai.md",
+      "title": "Ayam Ayam yang Mencari Sungai",
+      "path": "chatgpt/benda/Ayam/Ayam-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.096643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-sunyi-senyap.md",
+      "title": "Ayam dan Kegagalan Paling Hening di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.096643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-supermarket.md",
+      "title": "Ayam, Harga Diskon, dan Filosofi Rak Daging",
+      "path": "chatgpt/benda/Ayam/Ayam-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.096643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-supernova-bintang.md",
+      "title": "Ayam yang Lolos dari Supernova",
+      "path": "chatgpt/benda/Ayam/Ayam-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.097643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-surat-dalam-botol.md",
+      "title": "Pesan Rahasia di Balik Kandang Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.097643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-surplus-panen.md",
+      "title": "Ayam Ayam Revolusi dan Serangan Surplus Panen",
+      "path": "chatgpt/benda/Ayam/Ayam-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.098643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-suvenir-wisata.md",
+      "title": "Suvenir Ayam yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Ayam/Ayam-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.098643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-taman-bunga-liar.md",
+      "title": "Ketika Ayam Menemukan Filosofi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Ayam/Ayam-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.099644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tambak-ikan.md",
+      "title": "Ayam Ayam Tambak dan Misteri Bakso Ikan yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Ayam/Ayam-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.099644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tanaman-karnivora.md",
+      "title": "Ayam Ayam dan Tanaman yang Menggigit Kembali",
+      "path": "chatgpt/benda/Ayam/Ayam-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.099644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tanaman-langka.md",
+      "title": "Ayam dan Tanaman yang Menolak Bertumbuh",
+      "path": "chatgpt/benda/Ayam/Ayam-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.100718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ayam yang Menolak Menjadi Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.101517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tanda-baca-tambahan.md",
+      "title": "Perundingan Ayam dan Semikolon yang Berakhir di Kantin",
+      "path": "chatgpt/benda/Ayam/Ayam-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.101517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tanda-tangan.md",
+      "title": "Kejadian di Kantor Pengurusan Tanda Tangan Ayam",
+      "path": "chatgpt/benda/Ayam/Ayam-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.102519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tarian-hujan.md",
+      "title": "Ayam Ayu dan Misteri Tarian Hujan",
+      "path": "chatgpt/benda/Ayam/Ayam-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.102519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tas-belanja.md",
+      "title": "Ayam Ayam Tas Belanja dan Sebuah Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Ayam/Ayam-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.103360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tata-bahasa.md",
+      "title": "Klub Ayam dan Tata Bahasa yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Ayam/Ayam-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.103360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-teka-teki.md",
+      "title": "Ayam Ayu dan Misteri di Balik Pagar",
+      "path": "chatgpt/benda/Ayam/Ayam-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.103360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-telegram.md",
+      "title": "Ayam Telegram dan Revolusi Komunikasi Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.104721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-telepati.md",
+      "title": "Ayam-Ayam yang Membaca Pikiran",
+      "path": "chatgpt/benda/Ayam/Ayam-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.104721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-telur-mata-sapi.md",
+      "title": "Konspirasi Sarapan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.104721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-tenaga-nuklir.md",
+      "title": "Ayam-Ayam Supercharged dan Revolusi Reaktor Desa",
+      "path": "chatgpt/benda/Ayam/Ayam-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.105725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-teropong.md",
+      "title": "Misteri Ayam dan Teropong di Desa Kandangan",
+      "path": "chatgpt/benda/Ayam/Ayam-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.106305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tersandung.md",
+      "title": "Ketika Ayam Menjadi Pahlawan Lintas Zebra",
+      "path": "chatgpt/benda/Ayam/Ayam-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.106305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tidur.md",
+      "title": "Insomnia Kolektif dan Ayam yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Ayam/Ayam-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.107186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-toko-buku-loak.md",
+      "title": "Ayam yang Membaca Harga Diskon",
+      "path": "chatgpt/benda/Ayam/Ayam-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.107186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tokoh-figuran.md",
+      "title": "Misteri Ayam yang Lulus Audisi",
+      "path": "chatgpt/benda/Ayam/Ayam-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.107186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Ayam dan Tombol Setuju",
+      "path": "chatgpt/benda/Ayam/Ayam-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.108188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-traktiran.md",
+      "title": "Traktiran Ayam di Tengah Kejayaan Filosofi Kuliner",
+      "path": "chatgpt/benda/Ayam/Ayam-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.108188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-traktor.md",
+      "title": "Ayam Ayam Dan Traktor Yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Ayam/Ayam-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.109378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-trenggiling.md",
+      "title": "Ayam, Trenggiling, dan Kompetisi Paling Tidak Masuk Akal di Desa Tanjung Tumpul",
+      "path": "chatgpt/benda/Ayam/Ayam-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.109378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-tulisan-sandi.md",
+      "title": "Konspirasi Ayam dan Sandi Rahasia di Balik Pagar Rumah Tetangga",
+      "path": "chatgpt/benda/Ayam/Ayam-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.109378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-turis-dari-planet-lain.md",
+      "title": "Kekacauan Ayam di Kafe Planet Bumi",
+      "path": "chatgpt/benda/Ayam/Ayam-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.110380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-udara-pegunungan.md",
+      "title": "Seminar Motivasi Ayam di Pegunungan",
+      "path": "chatgpt/benda/Ayam/Ayam-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.110380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-ukiran-tangan.md",
+      "title": "Ayam Pahat dan Misteri Seni Kuliner",
+      "path": "chatgpt/benda/Ayam/Ayam-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.110380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-vampir.md",
+      "title": "Ayam, Vampir, dan Konspirasi Pagi Hari",
+      "path": "chatgpt/benda/Ayam/Ayam-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.111659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-vitamin-C.md",
+      "title": "Konspirasi Ayam dan Jeruk dalam Sebuah Desa yang Tak Mau Sembuh",
+      "path": "chatgpt/benda/Ayam/Ayam-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.111659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-waktu.md",
+      "title": "Waktu Ayam dan Misteri Jam Pukul Dua Belas",
+      "path": "chatgpt/benda/Ayam/Ayam-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.112659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-warung-pojok.md",
+      "title": "Ayam Pahlawan dan Konspirasi Warung Pojok",
+      "path": "chatgpt/benda/Ayam/Ayam-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.112659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Suara Aneh di Peternakan Paman Suryo",
+      "path": "chatgpt/benda/Ayam/Ayam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.113659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-wisata-alam.md",
+      "title": "Petualangan Ayam dan Wisata Alam yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam/Ayam-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.113659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ayam-wisata-kota.md",
+      "title": "Ayam Ayam Pariwisata: Panduan Wisata Kota yang Tidak Biasa",
+      "path": "chatgpt/benda/Ayam/Ayam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.113659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-zebra.md",
+      "title": "Ayam Zebra dan Kompetisi Lari Tercepat di Dunia",
+      "path": "chatgpt/benda/Ayam/Ayam-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.114660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ayam-zombie.md",
+      "title": "Revolusi Ayam dan Mayat Hidup di Desa Noktak",
+      "path": "chatgpt/benda/Ayam/Ayam-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.114660+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1688,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1688,
+  "lastUpdated": "2025-05-09T03:20:30.704247+00:00"
+}

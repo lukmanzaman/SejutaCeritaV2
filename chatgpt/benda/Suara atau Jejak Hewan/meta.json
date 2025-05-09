@@ -1,0 +1,3512 @@
+{
+  "name": "Suara atau Jejak Hewan",
+  "path": "chatgpt/benda/Suara atau Jejak Hewan",
+  "files": [
+    {
+      "name": "suara-atau-jejak-hewan-Ayam.md",
+      "title": "Operasi Jejak Ayam di Balik Misteri Desa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.391365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Jejak Kaki Tak Berujung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.392370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Ban-Bekas.md",
+      "title": "Jejak Misterius di Taman Ban Bekas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.392781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Bantal-Guling.md",
+      "title": "Jejak Misterius di Balik Bantal Guling",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.393783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Jejak Kucing Berkaki Lima",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.394809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Bawang-Putih.md",
+      "title": "Kasus Misterius Jejak Ayam dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.395908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Bebek.md",
+      "title": "Detektif Bebek dan Misteri Jejak Tumit Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.395908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Beras.md",
+      "title": "Misteri Jejak Kaki Ayam di Gudang Beras",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.396945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Botol-Kaca.md",
+      "title": "Misteri Jejak Kaki di Ladang Botol Kaca",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.396945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Buku-Catatan.md",
+      "title": "Kasus Misterius Jejak Bebek dan Buku Catatan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.396945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Bunga-Mawar.md",
+      "title": "Jejak Misterius di Kebun Mawar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.397968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Cendol.md",
+      "title": "Jejak Misterius di Kebun Cendol",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.397968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Cermin.md",
+      "title": "Cermin Misterius dan Jejak Kucing yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.398995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Cokelat-Batangan.md",
+      "title": "Jejak Misterius di Pabrik Cokelat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.398995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Daftar-belanja.md",
+      "title": "Jejak Misterius dan Daftar Belanja yang Mengguncang Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.398995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-kupu dan Misteri Jejak Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.400660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Donat.md",
+      "title": "Donat di Hutan yang Membingungkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.401219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Drama-Radio.md",
+      "title": "Suara Misterius di Studio Radio",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.401219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Ember-air.md",
+      "title": "Ketika Jejak Kucing dan Ember Air Mengubah Segalanya",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.401219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Gamelan.md",
+      "title": "Kompetisi Jejak Misterius dan Orkestra Gamelan Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.402221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Gelas.md",
+      "title": "Misteri Jejak Hewan di Kedai Kopi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.402221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Gudang.md",
+      "title": "Misteri Gudang Berisik dan Jejak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.402221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Halaman-rumah.md",
+      "title": "Halaman Misterius dan Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.403533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Ikan-tuna.md",
+      "title": "Tuna di Tengah Teka-Teki Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.403533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Jalan-Setapak.md",
+      "title": "Jejak Misterius di Jalan Setapak dan Kelinci Tak Bersalah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.404840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Jam-Dinding.md",
+      "title": "Jejak Misterius dan Jam Dinding yang Selalu Terlambat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.404840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Jendela.md",
+      "title": "Misteri Jejak Tapak Kelinci di Kaca Jendela",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.406015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Jeruk.md",
+      "title": "Misteri Jejak Jeruk dan Suara Aneh di Kebun",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.406015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kacang.md",
+      "title": "Misteri Kacang dan Jejak Misterius di Lapangan Golf",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.407385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kalkulator.md",
+      "title": "Misteri Jejak Ayam dan Kalkulator yang Terlalu Pintar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.407385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kambing.md",
+      "title": "Misteri Jejak Kambing di Lantai Kantor",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.407385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kasur.md",
+      "title": "Misteri Kasur yang Menguap dan Jejak Aneh di Loteng",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.409071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Misteri Jejak yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.409071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Keju.md",
+      "title": "Misteri Suara Keju dan Jejak Tupai di Toko Delicatessen",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.410073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kendi-Tanah-Liat.md",
+      "title": "Detektif dan Misteri Suara Jejak Terbalik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.410458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kentang-Goreng.md",
+      "title": "Misteri Jejak Hewan di Restoran Kentang Goreng",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.410458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kerajinan-tangan.md",
+      "title": "Misteri Jejak Kucing di Pameran Seni Kain Perca",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.411337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Keranjang.md",
+      "title": "Keranjang Misterius dan Jejak Tak Tersangka",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.411830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kereta-Api.md",
+      "title": "Misteri Kereta dan Jejak Tapak yang Mengecoh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.411830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kertas.md",
+      "title": "Misteri Jejak Kertas dan Suara Burung yang Tertukar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.412832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kipas-Angin.md",
+      "title": "Kipas Angin, Jejak Misterius, dan Sebuah Lomba yang Salah Kaprah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.412832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kopi-Bubuk.md",
+      "title": "Misteri Jejak Kucing dan Kopi Bubuk",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.412832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Korek-Api.md",
+      "title": "Korek Api dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.412832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kue-lebaran.md",
+      "title": "Misteri Jejak Kambing dan Nastar yang Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.414548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Kunci-Gembok.md",
+      "title": "Misteri Jejak Tapak Bebek dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.414548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Suara Tapak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.415845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Lem-Uhu.md",
+      "title": "Ketika Jejak Hewan dan Lem Uhu Mengubah Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.415845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Lilin.md",
+      "title": "Misteri Lilin Berkaki dan Jejak yang Menyanyi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.416866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Lonceng.md",
+      "title": "Misteri Lonceng dan Ayam dengan Sepatu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.416866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Madu-Murni.md",
+      "title": "Detektif Jejak Lebah dan Misteri Suara Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.416866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Mainan-Anak-anak.md",
+      "title": "Misteri Jejak Tapak dan Mainan yang Bernyanyi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.418244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Mangga.md",
+      "title": "Misteri Jejak Kaki Sapi dan Mangga yang Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.418244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Meja.md",
+      "title": "Jejak Misterius di Meja Kafe",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.418244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Menu-sarapan.md",
+      "title": "Misteri Jejak Tapir di Pancake Datar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.419247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Mie-Instan.md",
+      "title": "Misteri Jejak Ceker Ayam dan Mie Instan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.420002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Jejak Kaki Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.420002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Nyamuk.md",
+      "title": "Misteri Jejak Cakar dan Nyamuk Terbang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.420002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Obeng.md",
+      "title": "Detektif, Seekor Koala, dan Obeng yang Selalu Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.421250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Oreo.md",
+      "title": "Misteri Jejak Oreo dan Suara Aneh di Kebun Binatang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.422263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Pakan-Ternak.md",
+      "title": "Misteri Suara Aneh di Ladang Pakan Ternak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.422263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Paku.md",
+      "title": "Klub Jejak Misterius dan Konspirasi Paku Berkarat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.423282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Panci.md",
+      "title": "Jejak Misterius dan Orkestra Panci di Dapur Pak Sobar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.424295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Patung.md",
+      "title": "Patung Misterius dan Seekor Kucing yang Terlalu Rajin",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.424295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Pelelangan.md",
+      "title": "Misteri Jejak Tapir di Balik Lelang Sepatu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.425298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Permen-Karet.md",
+      "title": "Jejak Misterius dan Permen Karet Paling Mengganggu di Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.425298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Piring.md",
+      "title": "Petualangan Jejak Misterius di Festival Piring Terbang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.426302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Pisang.md",
+      "title": "Rahasia Pisang yang Menghilang di Tengah Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.426302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Pohon-kelapa.md",
+      "title": "Jejak Misterius dan Konspirasi Kelapa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.426302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar dan Jejak Ayam di Karpet Kantor",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.427305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Roti-Tawar.md",
+      "title": "Misteri Jejak Roti Tawar di Hutan Pagi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.427305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sabun.md",
+      "title": "Misteri Sabun Beraroma Kucing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.428310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sandal-Jepit.md",
+      "title": "Misteri Jejak Sandal Jepit di Tengah Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.428310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sapi.md",
+      "title": "Misteri Jejak Sapi dan Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.429313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sapu-Lidi.md",
+      "title": "Misteri Jejak Tapak Ayam di Museum Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.429313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Selai-Kacang.md",
+      "title": "Jejak Misterius di Atas Roti Panggang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.430316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Selang-Air.md",
+      "title": "Misteri Jejak Hewan dan Selang Air yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.430316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Semangka.md",
+      "title": "Misteri Jejak Semangka di Kebun Pak Hasan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.431334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sendok-garpu.md",
+      "title": "Misteri Jejak Tapak dan Sendok Garpu yang Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.431334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sepatu.md",
+      "title": "Misteri Sepatu Dengan Jejak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.431334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Setrika.md",
+      "title": "Setrika, Suara Misterius, dan Jejak Kucing Raksasa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.432338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sikat-Gigi.md",
+      "title": "Misteri Jejak Kucing dan Konspirasi Sikat Gigi di Malam Hari",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.432338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sisir.md",
+      "title": "Misteri Jejak Hewan dan Sisir yang Tidak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.433341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sofa.md",
+      "title": "Sofa Misterius dan Jejak Tapak yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.433341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sosis.md",
+      "title": "Misteri Jejak Sosis yang Menggemparkan Desa Ternak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.434345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Sprei.md",
+      "title": "Misteri Sprei Hotel dan Jejak Hewan Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.434345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Susu-Kaleng.md",
+      "title": "Misteri Di Balik Kambing Berkaki Empat Tapi Berjejak Lima",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.435348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Tanaman-hias.md",
+      "title": "Klub Detektif Jejak Kaki Daun Sirih",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.435348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Tas-Sekolah.md",
+      "title": "Misteri Jejak Cakar di Sekolah Dasar Jaya Sentosa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.436810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Teh-Hijau.md",
+      "title": "Keajaiban Teh Hijau dan Misteri Jejak Tapir di Pasar Tradisional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.437312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Telur-Asin.md",
+      "title": "Misteri Jejak dan Suara Aneh di Peternakan Telur Asin",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.437312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Tempe-Bacem.md",
+      "title": "Misteri Jejak Tempe Bacem di Hutan Larangan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.438257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Terompet.md",
+      "title": "Konser Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.438257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Konferensi Jejak Hewan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.438257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Uang-receh.md",
+      "title": "Jejak Misterius di Trotoar Berkoin",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.439351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Jejak Misterius di Kebun Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.439351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Wortel.md",
+      "title": "Konspirasi Jejak Wortel dan Misteri Suara Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.440500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-Yoghurt.md",
+      "title": "Jejak Misterius di Balik Yogurt",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.441001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-action-figure.md",
+      "title": "Suara Misterius dan Jejak Aneh di Toko Mainan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.441001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-akrobat.md",
+      "title": "Jejak Misterius Gajah Trapezium",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.442004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-akuarium.md",
+      "title": "Misteri Jejak Kaki Basah di Dekat Akuarium",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.442004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-album-foto.md",
+      "title": "Misteri Album Foto dan Jejak Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.443141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-alien-miskroskopis.md",
+      "title": "Jejak Misterius di Ladang Timun",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.444275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-alternatif-dari-internet.md",
+      "title": "Jejak Misterius dan Internet Alternatif",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.444275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-alun-alun.md",
+      "title": "Misteri Jejak Tapak dan Suara Gaib di Alun-Alun Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.445282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-alur-cerita.md",
+      "title": "Misteri Jejak Ayam di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.446335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-anggota-DPR.md",
+      "title": "Kasus Jejak Misterius di Gedung Parlemen",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.446914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-angin-ribut.md",
+      "title": "Misteri Jejak Ayam di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.446914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-angin.md",
+      "title": "Perburuan Suara Misterius di Tengah Angin Berbisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.446914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-anjing-laut.md",
+      "title": "Jejak Misterius dan Konspirasi Anjing Laut di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.448279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-arsip-digital.md",
+      "title": "Jejak Tupai dan Arsip Digital yang Salah Paham",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.448738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-arsip-rahasia.md",
+      "title": "Arsip Rahasia Suara Tapir yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.448738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-asam-cuka.md",
+      "title": "Misteri Jejak Cuka di Ladang Kambing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.449740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-asuransi-yang-tidak-umum.md",
+      "title": "Jejak Misterius dan Asuransi Tak Masuk Akal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.450098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-audisi-superhero.md",
+      "title": "Superhero dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.450098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-awan-mendung.md",
+      "title": "Hujan yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.451100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ayam-goreng.md",
+      "title": "Kasus Hilangnya Ayam Goreng di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.451100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-badai-salju.md",
+      "title": "Jejak Misterius di Tengah Badai",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.452248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bajak-laut.md",
+      "title": "Misteri Jejak Misterius di Pulau Bajak Laut",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.452248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-baju-baru.md",
+      "title": "Misteri Jejak Harimau di Pesta Mode",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.453121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-baju-bekas.md",
+      "title": "Misteri Baju Bekas dan Jejak Tapak Misterius di Toko Amal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.453121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-baju-hazmat.md",
+      "title": "Misteri Jejak Misterius di Kebun Binatang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.454018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bakso.md",
+      "title": "Misteri Bakso Jejak Kucing yang Membingungkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.454018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-balsem-gosok.md",
+      "title": "Jejak Misterius dan Balsem Gosok Ajaib",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.454018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-banjir.md",
+      "title": "Detektif Jejak Basah dan Misteri Banjir Ajaib",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.455020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Jejak Hewan dan Sepatu Anti-Gravitasi yang Tidak Anti Apa-Apa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.455020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-barang-retro.md",
+      "title": "Rekaman Burung Flamingo dan Kaset Pemutar Retro",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.456244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-barang-teraneh-yang-dijual-online.md",
+      "title": "Jejak Misterius di Jalanan dan Sepatu Berbahan Keju",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.456244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bayangan.md",
+      "title": "Jejak Misterius di Hutan yang Memiliki Jadwal Sendiri",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.456244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Jejak Kucing yang Mengguncang Desa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.457608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bekal-makanan.md",
+      "title": "Kejadian Aneh di Kompetisi Jejak Bekal Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.458037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bekal-piknik.md",
+      "title": "Piknik di Tengah Misteri Jejak Hewan Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.458037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-belalang.md",
+      "title": "Misteri Belalang yang Tidak Pernah Melompat Kembali",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.459038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-belanja-bulanan.md",
+      "title": "Misteri Jejak Tapak Kucing di Toko Grosir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.459371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Jejak Gajah dan Lubang Hitam yang Salah Paham",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.459371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berenang.md",
+      "title": "Misteri Kolam Renang dan Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.460298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berita-dunia.md",
+      "title": "Konspirasi Jejak Kambing dan Kopi Global",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.460298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berjalan-mundur.md",
+      "title": "Misteri Kaki Ayam dan Jalan Mundur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.460298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berkedip.md",
+      "title": "Misteri Jejak Berkedip di Kebun Binatang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.461611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berkemah.md",
+      "title": "Kemah Misterius dan Misteri Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.461611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berkeringat.md",
+      "title": "Misteri Berkeringat di Hutan Perkotaan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.462653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-berlari.md",
+      "title": "Klub Pelacak Jejak Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.462653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bernyanyi.md",
+      "title": "Kompetisi Jejak Suara Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.463655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bersih-bersih-mingguan.md",
+      "title": "Perangkap Jejak Kucing di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.463998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bersin.md",
+      "title": "Misteri Bersin Dan Jejak Misterius Di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.463998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-beruang.md",
+      "title": "Jejak Misterius di Taman Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.464999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bicara-cepat.md",
+      "title": "Misteri Jejak Bebek yang Mengguncang Desa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.464999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bintang-jatuh.md",
+      "title": "Jejak Ajaib di Tengah Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.464999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bintang-laut.md",
+      "title": "Misteri Jejak Berbentuk Tanda Tanya di Pantai Krabuk-Krabuk",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.466427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-biografi.md",
+      "title": "Jejak Misterius di Kebun Belakang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.466427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bioluminescence.md",
+      "title": "Misteri Cahaya di Tapak Belalang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.466427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-biskuit.md",
+      "title": "Misteri Jejak Biskuit di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.467778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bisnis-kripto-abal-abal.md",
+      "title": "Jejak Misterius di Balik Kurs Rupiah yang Anjlok",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.467778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bola-plastik.md",
+      "title": "Misteri Jejak Kambing di Lapangan Bola Plastik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.467778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bonus-pembelian.md",
+      "title": "Misteri Jejak Tapir dan Diskon 50 Persen",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.469268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-buah-ara.md",
+      "title": "Penyelidikan Buah Ara Hilang dan Misteri Jejak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.469268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-buah-labu.md",
+      "title": "Misteri Jejak Hewan di Ladang Labu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.469268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-buah-segar.md",
+      "title": "Buah-Buahan, Jejak Hewan, dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.470635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-budaya-amerika-americana.md",
+      "title": "Misteri Jejak Rusa dan Festival Kentang Goreng Terbesar di Montana",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.471050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-budaya-jepang.md",
+      "title": "Festival Jejak Misterius di Desa Kitsunemura",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.471050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-budaya-mesir-kuno.md",
+      "title": "Misteri Jejak Anubis Palsu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.472051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-budaya-mesopotamia-kuno.md",
+      "title": "Dekripsi Jejak Misterius di Pasar Kuno Babilonia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.472428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-budaya-viking.md",
+      "title": "Misteri Jejak Sapi dalam Kampung Viking",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.472428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Manual Jejak Kucing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.473388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bulan-purnama.md",
+      "title": "Jejak Misteri di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.473388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-burung-bangau.md",
+      "title": "Misteri di Balik Konser Jejak Bangau",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.473388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-burung-merak.md",
+      "title": "Misteri Jejak Berkaki Tiga di Taman Burung Merak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.474639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-burung-merpati-pos.md",
+      "title": "Misteri Jejak Rahasia di Balik Kantor Pos Kota Kecil",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.475841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-burung-pemakan-bangkai.md",
+      "title": "Misteri Jejak Burung Pemakan Bangkai di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.475841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-burung-unta.md",
+      "title": "Misteri Jejak Burung Unta di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.476843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-cabai.md",
+      "title": "Misteri Jejak Cabai dan Suara Harimau di Kebun Botani",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.477294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-catatan-kecil.md",
+      "title": "Misteri Jejak Kaki dan Surat Berisi Resep Kue",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.477294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-cegukan.md",
+      "title": "Jejak Misterius di Tengah Cegukan Tak Berkesudahan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.478296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Jejak Lembut di Lembah Hobbiton",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.478296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-cerita-pendek.md",
+      "title": "Jejak Misterius di Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.478296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-cerobong-asap.md",
+      "title": "Keributan Cerobong dan Jejak Misterius di Atas Genteng",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.479693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Suara dan Jejak Sapi di Steakhouse Mewah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.480146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-danau.md",
+      "title": "Misteri Danau dan Jejak Kaki Bebek yang Terlalu Konsisten",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.480146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-daur-ulang.md",
+      "title": "Jejak Misterius di Tempat Sampah dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.481152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-desain-font.md",
+      "title": "Tipografi yang Mengendus dan Menggonggong",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.481656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-desain-logo.md",
+      "title": "Suara Jejak dan Logo Kambing Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.482241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-dinding-tembok.md",
+      "title": "Jejak Misterius di Dinding Bata",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.482241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-donasisumbangan.md",
+      "title": "Festival Amal Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.482241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-dosen-filsafat.md",
+      "title": "Jejak Kucing dan Paradoks Dosen Filsafat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.483691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-drama-berseri.md",
+      "title": "Misteri Jejak Kuda Zebra di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.484249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-drama-sekolah.md",
+      "title": "Misteri Suara Tapir dan Drama Klub Teater",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.484891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-drum-alat-musik.md",
+      "title": "Jejak Kambing dan Drum Terlarang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.485442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ekonomi-global.md",
+      "title": "Jejak Kaki Gajah yang Membentuk Batas Pasar Saham",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.485980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ensiklopedia.md",
+      "title": "Misteri Jejak Kukang dan Ensiklopedia Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.485980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-es-krim.md",
+      "title": "Misteri Hilangnya Es Krim Dan Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.485980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-es-teh.md",
+      "title": "Misteri Jejak Kaki di Tengah Ladang Teh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.487395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-etalase-toko.md",
+      "title": "Toko Sepatu dan Jejak Misterius di Aspal Basah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.487395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-fairytaledongeng.md",
+      "title": "Pangeran Suara Misterius dan Jejak Kelinci yang Tersesat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.488481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-fans-club.md",
+      "title": "Klub Rahasia Pecinta Jejak Misterius di Tengah Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.488481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Jejak Bebek Terbalik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.489443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-film-berbiaya-murah.md",
+      "title": "Festival Film Jejak Misterius: Kisah di Balik Jejak Ayam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.489971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-film-kartun.md",
+      "title": "Misteri Jejak Bebek di Bioskop Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.489971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-firaun-mesir.md",
+      "title": "Misteri Jejak Kucing di Piramida Khufu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.490974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-fosil.md",
+      "title": "Pesta Fosil dan Jejak Misterius di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.491410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-funitur-jenis-baru.md",
+      "title": "Kursi Detektor Jejak dan Misteri Suara Kambing yang Menggila",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.491410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-galaksi-bintang.md",
+      "title": "Konstelasi Kucing dan Tikus: Sebuah Drama Kosmik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.492415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-game-komputer.md",
+      "title": "Jejak Misterius di Hutan Digital",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.492415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gang-kecil.md",
+      "title": "Misteri Suara Kucing di Gang Sempit",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.493419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-garam-himalaya.md",
+      "title": "Komplotan Penyusup dan Misteri Jejak Garam Himalaya",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.493419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gas-mulia.md",
+      "title": "Misteri Jejak Tapir dan Gas Helium di Hutan Penelitian",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.494445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gaun-malam.md",
+      "title": "Gaun Malam, Jejak Misterius, dan Seekor Keledai yang Berisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.494445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gaya-hidup-alternatif.md",
+      "title": "Jejak Misterius di Desa Vegan Intermiten",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.495393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gaya-potongan-rambut.md",
+      "title": "Salon Misterius dan Jejak Hewan yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.496000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gedung-bertingkat.md",
+      "title": "Pertemuan Tidak Terduga di Lantai 72",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.496000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gelembung-sabun.md",
+      "title": "Detektif Gagal dan Misteri Gelembung Sabun Berjejak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.496000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-geografi.md",
+      "title": "Misteri Jejak Tapir di Pegunungan Purba",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.497422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gerakan-lambat.md",
+      "title": "Jejak Misterius dan Kecepatan Lambat yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.497422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Misteri Jejak Belalang Raksasa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.497422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gerimis.md",
+      "title": "Misteri Jejak Ayam di Tengah Hujan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.498831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gitar.md",
+      "title": "Konser Rahasia di Tengah Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.498831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Jejak Kaki di Lapangan Golf",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.500114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gosip-selebriti.md",
+      "title": "Skandal Suara Tapir dan Karpet Merah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.500114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-gunung-berapi.md",
+      "title": "Misteri Gunung Berapi dan Jejak Kaki Kambing yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.501122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-halilintar.md",
+      "title": "Petualangan Jejak Petir dan Ayam Hutan yang Berisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.501122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-halte-bus.md",
+      "title": "Halte Bus dan Misteri Jejak Kambing Tak Kasatmata",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.502162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hantu.md",
+      "title": "Suara Misterius di Lantai Dua",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.502162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-harapan.md",
+      "title": "Jejak Kucing yang Menentukan Nasib",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.503256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-harmonika.md",
+      "title": "Orkestra Jejak Kaki dan Harmonika",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.503256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-harta-karun.md",
+      "title": "Misteri Jejak Ayam dan Harta Karun yang Tak Terkira",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.504228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-helm.md",
+      "title": "Helm dan Misteri Jejak Kucing di Atap",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.504787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hewan-purba.md",
+      "title": "Misteri Jejak Dinosaurus di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.504787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hujan-es.md",
+      "title": "Hujan Es dan Misteri Jejak Tapir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.504787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hukum-fisika.md",
+      "title": "Misteri Babi yang Bisa Melanggar Hukum Newton",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.506165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Alfabet dan Jejak Misterius di Ladang Jagung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.506867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hutan-lebat.md",
+      "title": "Misteri Jejak Tapir dan Simfoni Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.506867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-hutan-yang-lebat.md",
+      "title": "Misteri Berisik di Hutan Belantara",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.507906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ikan-asin.md",
+      "title": "Misteri Jejak Hewan dan Aroma Ikan Asin yang Mengguncang Desa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.508434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ikan-hias.md",
+      "title": "Misteri Jejak Kaki di Dekat Akuarium",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.509548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ikan-hiu.md",
+      "title": "Misteri Jejak Tapak Hiu di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.509548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ikan-mas.md",
+      "title": "Misteri Jejak di Atas Kolam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.509548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-isi-dompet.md",
+      "title": "Misteri Dompet yang Meong-Meong di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.511145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-isi-kulkas.md",
+      "title": "Misteri Jejak Kaki di Depan Kulkas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.511670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-isyarat-tangan.md",
+      "title": "Misteri Jejak Kucing dan Tarian Tangan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.512242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-iuran-warga.md",
+      "title": "Komite Pemantau Suara Kambing Desa Sukajanggal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.512809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-jalan-buntu.md",
+      "title": "Misteri Jejak Tapir di Jalan Buntu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.512809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-jasa-pencucian.md",
+      "title": "Misteri Jejak Sapi di Laundry Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.513938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Ladang Jagung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.513938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-joged-dangdut.md",
+      "title": "Joged Dangdut dan Misteri Jejak Cakar di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.513938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-junk-food.md",
+      "title": "Misteri Jejak Taco di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.515150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kabut-tebal.md",
+      "title": "Misteri Suara Kucing dan Kabut yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.515150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kacamata-baca.md",
+      "title": "Misteri Jejak Sapi dan Kacamata Baca yang Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.516323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kacamata.md",
+      "title": "Misteri Kacamata dan Jejak Tapak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.516323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kaligrafi.md",
+      "title": "Misteri Jejak Ayam dan Kaligrafi Terindah di Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.517226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kamus.md",
+      "title": "Misteri Jejak Tapir dan Kamus Multibahasa di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.517226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kantin-sekolah.md",
+      "title": "Misteri Jejak Kucing di Kantin Sekolah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.518228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kantong-baju.md",
+      "title": "Misteri Kantong Ajaib dan Jejak Kambing Tak Terlihat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.518624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kapal-karam.md",
+      "title": "Misteri Jejak Tapak Kaki di Kapal Karam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.518624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Jejak Misterius Seekor Kanguru",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.519625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kapal-selam.md",
+      "title": "Misteri Jejak Kaki Gajah di Dasar Laut",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.519625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-karakter-NPC.md",
+      "title": "Misteri Jejak Tapir di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.519625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Jejak Kaki Kucing Raksasa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.521303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-keadaan-distopia.md",
+      "title": "Misteri Tapak Kucing di Kota Tanpa Hewan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.521846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-keadaan-utopia.md",
+      "title": "Jejak Tapir di Kota Utopia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.522430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kebahagiaan.md",
+      "title": "Jejak Misterius di Taman Kebahagiaan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.522955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kebijakan-pajak-baru.md",
+      "title": "Pajak Tapak Misterius dan Kegaduhan Ayam Berkokok",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.523528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kebingungan.md",
+      "title": "Misteri Jejak Tapir di Halaman Belakang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.524175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kebosanan.md",
+      "title": "Ketika Sepatu Milik Pak Delman Mengikuti Jejak Kucing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.524175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kebun-sayur.md",
+      "title": "Misteri Jejak Tapak Kelinci di Ladang Brokoli",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.525308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kecambah.md",
+      "title": "Misteri Jejak Kecambah dan Ayam yang Suaranya Tidak Konsisten",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.525818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kedinginan.md",
+      "title": "Misteri Jejak Kucing dan Suara Misterius di Tengah Salju",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.525818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kegalauan.md",
+      "title": "Misteri Jejak Ayam di Lantai Kantor",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.526775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kegiatan-merambah-pantai.md",
+      "title": "Ekspedisi Jejak Misterius di Pantai Berpasir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.527350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kehabisan-persediaan.md",
+      "title": "Misteri Jejak Kucing dan Krisis Tepung di Hari Penting",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.527350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kehausan.md",
+      "title": "Misteri Kehausan yang Mengikuti Jejak Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.527350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kehidupan-santai.md",
+      "title": "Misteri Jejak Belut di Tengah Halaman",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.528778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kekenyangan.md",
+      "title": "Jejak Misterius di Ladang Stroberi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.528778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kelaparan.md",
+      "title": "Misteri Jejak Kaki Sapi yang Tidak Mau Mengarah ke Padang Rumput",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.530141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kelelawar.md",
+      "title": "Misteri Suara Kelelawar yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.530745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kelomanghermit-crab.md",
+      "title": "Misteri Jejak Hermit Crab di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.530745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kendang-alat-musik.md",
+      "title": "Misteri Jejak Gajah dan Kendang di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.531723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kepanasan.md",
+      "title": "Ketika Jejak Kucing Membakar Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.532237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kepiting.md",
+      "title": "Jejak Kepiting di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.532237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Jejak Kerang di Pantai Tengah Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.533209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-keripik.md",
+      "title": "Misteri Jejak Keripik dan Suara Langka",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.533209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kerupuk.md",
+      "title": "Misteri Kerupuk dan Jejak Ayam di Tengah Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.533209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kesepian.md",
+      "title": "Misteri Suara Tapak Kaki di Taman Ilusi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.534636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kisah-petualangan.md",
+      "title": "Misteri Jejak Kucing yang Mengarah ke Bank",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.534636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kliping-berita.md",
+      "title": "Kasus Jejak Misterius di Lapangan Golf",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.535656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-koboi.md",
+      "title": "Misteri Jejak Kaki Tanpa Pemilik di Padang Savana",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.535656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Tapak Kucing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.536646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kombinasi-warna.md",
+      "title": "Warna-Warni Jejak Misterius di Perbukitan Seribu Suara",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.537232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-komputer-kuantum.md",
+      "title": "Misteri Jejak Kucing dan Komputer Kuantum yang Menyebalkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.537232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kopi-instan.md",
+      "title": "Jejak Misterius di Lantai Dapur",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.537232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kosmetik.md",
+      "title": "Salon Keindahan Misterius dan Suara Tapak Cakar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.538640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kota-bawah-tanah.md",
+      "title": "Suara Misterius di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.538640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kriteria-barang-mewah.md",
+      "title": "Jejak Harimau di Karpet Berpola Emas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.539742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang dan Jejak Suara yang Mengganggu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.540343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kuliner-ekstrim.md",
+      "title": "Jejak Misterius dan Sop Kepala Kuda",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.540915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kunang-kunang.md",
+      "title": "Misteri Jejak Aneh di Padang Kunang-Kunang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.540915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kura-kura.md",
+      "title": "Misteri Jejak Kura-Kura yang Berbunyi seperti Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.541957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Suara Misterius di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.541957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lagu-pengantar-tidur.md",
+      "title": "Konser Tengah Malam di Hutan Durjana",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.542958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lampu-hemat-energi.md",
+      "title": "Misteri Suara Jejak Kucing dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.542958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lapangan-kosong.md",
+      "title": "Misteri Jejak Tapir yang Mengubah Karier",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.542958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lauk-pauk.md",
+      "title": "Misteri Jejak Ayam dan Sup Kaldu Yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.544442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-laut-dalam.md",
+      "title": "Misteri Suara Mencicit di Dasar Palung Laut",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.545057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lelucon.md",
+      "title": "Misteri Jejak Kucing dan Nyanyian Burung Palsu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.545611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lemari-besi.md",
+      "title": "Misteri Suara Hewan dan Lemari Besi di Kantor Pos",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.546171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-libur-panjang.md",
+      "title": "Liburan Panjang dan Misteri Jejak Misterius di Pantai",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.546679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lorong-bawah-tanah.md",
+      "title": "Jejak Misterius di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.547213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lukisan-abstrak.md",
+      "title": "Galeri Jejak: Ketika Seni dan Kucing Membuat Onar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.547213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lukisan-gua.md",
+      "title": "Rahasia Lukisan Gua dan Jejak Kaki Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.548445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba yang Terjebak dalam Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.548906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-lupa.md",
+      "title": "Misteri Jejak Bebek di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.549541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-makan.md",
+      "title": "Restoran Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.550057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-makanan-fermentasi.md",
+      "title": "Misteri Jejak Keju dan Kokok Ajaib",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.550641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mandi.md",
+      "title": "Jejak Misterius di Kamar Mandi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.551193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-manusia-masa-depan.md",
+      "title": "Jejak Misterius di Kota Bising",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.551193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-manusia-purba.md",
+      "title": "Jejak Misterius di Lembah Purbakala",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.551193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-marketing.md",
+      "title": "Jejak Kucing dan Kampanye Pemasaran Revolusioner",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.552449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-martabak.md",
+      "title": "Jejak Martabak dan Misteri Burung Hantu Bernyanyi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.552449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mata-uang-kuno.md",
+      "title": "Misteri Jejak Rusa dan Koin Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.554001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-matahari-terbenam.md",
+      "title": "Senja Terakhir di Perburuan Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.554570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-matahari-terbit.md",
+      "title": "Matahari Terbit dan Misteri Jejak Tapir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.555159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-matematika.md",
+      "title": "Konferensi Matematikawan dan Misteri Jejak Angsa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.555726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-memasak.md",
+      "title": "Resep Rahasia Jejak Tapir di Atas Pasir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.556275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-membaca-terbalik.md",
+      "title": "Misteri Jejak Terbalik di Tengah Hutan Suara",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.556275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-membaca.md",
+      "title": "Perpustakaan Suara Langkah Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.556275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mengantuk.md",
+      "title": "Misteri Suara Jejak Kucing di Malam yang Mengantuk",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.557697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mengetik.md",
+      "title": "Komputer yang Menulis dengan Jejak Kucing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.557697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-menguap-ngantuk.md",
+      "title": "Jejak Misterius dan Simfoni Menguap di Kampung Kucing Tidur",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.558905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mental-baja.md",
+      "title": "Jejak Misterius dan Klub Mental Baja",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.558905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mikroskop.md",
+      "title": "Detektif Mikroskop dan Misteri Jejak Hewan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.560006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mimpi-buruk.md",
+      "title": "Jejak Misterius di Tengah Malam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.560844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mimpi.md",
+      "title": "Ketika Seekor Burung Menjadi Detektif di Dunia Mimpi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.560844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-miniatur-hewan-plastik.md",
+      "title": "Misteri Jejak Gajah dan Miniatur Plastik di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.561846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-minuman-non-alkohol.md",
+      "title": "Misteri Suara Langkah di Kedai Lemonade",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.561846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-minuman-soda.md",
+      "title": "Suara Misterius dan Jejak Gelembung di Hutan Soda",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.563010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-minyak-angin.md",
+      "title": "Aroma Misteri di Tengah Suara Jejak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.563537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Jejak Misterius di Ruang Rongsokan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.564114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-msg-monosodium-glutamat.md",
+      "title": "Misteri Jejak Tapal Kuda dan Aroma MSG",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.564114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-mumi-mesir.md",
+      "title": "Misteri Jejak Tapak Kuda di Makam Firaun",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.565116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-musik-instrumental.md",
+      "title": "Simfoni Jejak Kelinci di Tengah Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.565622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Jejak Sapi Melodius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.565622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-nada-musik.md",
+      "title": "Simfoni Jejak Kaki di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.565622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-nafsu-makan.md",
+      "title": "Jejak Ayam dan Teori Kelezatan Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.567014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-nasi.md",
+      "title": "Misteri Jejak Kaki Ayam di Tempat Nasi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.567738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-naskah-kuno.md",
+      "title": "Jejak Kucing di Naskah Kuno",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.568310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-nelayan.md",
+      "title": "Misteri Jejak Kaki Kucing di Atas Kapal Nelayan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.568310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-nostalgia.md",
+      "title": "Kucing, Jejak Misterius, dan Sepatu yang Mengingatkan Masa Lalu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.569338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-novel-klasik.md",
+      "title": "Misteri Jejak Kelinci dan Suara Sastra yang Menggelegar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.569853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-obat-batuk-sirup.md",
+      "title": "Petualangan Sirup Batuk dan Misteri Jejak Kucing yang Menggonggong",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.569853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-obat-nyamuk.md",
+      "title": "Misteri Jejak Tapir dan Obat Nyamuk di Kampung Jangkrik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.571018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-olahraga-tinju.md",
+      "title": "Petinju dan Jejak Misterius yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.571018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-otak-yang-cerdas.md",
+      "title": "Misteri Jejak Hoofprint yang Mengancam Keamanan Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.571880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Lintah Bertema Simfoni Hutan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.572441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-papan-reklame.md",
+      "title": "Jejak Misterius di Jalan Raya dan Papan Reklame yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.572954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-paracetamol.md",
+      "title": "Paracetamol di Tengah Jejak Misterius dan Suara yang Mengganggu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.573461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pasar-tradisional.md",
+      "title": "Jejak Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.573942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Misteri Jejak Tapak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.573942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pejalan-kaki.md",
+      "title": "Jejak Misterius dan Suara Aneh di Trotoar Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.574945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pelangi-sore.md",
+      "title": "Misteri Suara Aneh dan Fenomena Pelangi Sore di Desa Kicau",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.574945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pembaca-berita.md",
+      "title": "Jejak Cakar di Studio Berita",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.576396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penemuan-bersejarah.md",
+      "title": "Jejak Kaki Misterius di Museum Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.577112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pengetahuan-trivia.md",
+      "title": "Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.577112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penggemukan-ternak.md",
+      "title": "Misteri Suara Langkah di Peternakan Pak Joni",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.578115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penghuni-apartemen.md",
+      "title": "Misteri Jejak Kaki di Balkon",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.578115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penghuni-gua.md",
+      "title": "Misteri Jejak Kaki Sapi di Dalam Gua",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.578997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penjual-kaki-lima.md",
+      "title": "Suara Misterius dan Jejak Misteri di Pasar Kaki Lima",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.578997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penyakit-karangan.md",
+      "title": "Misteri Jejak Kucing yang Menyebabkan Flu Palsu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.578997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-penyu.md",
+      "title": "Penyu yang Mengintai di Tengah Konspirasi Suara Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.580400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perang-makanan.md",
+      "title": "Perang Makanan di Festival Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.580400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perayaan-tahun-baru.md",
+      "title": "Misteri Jejak Kucing di Tengah Kembang Api Tahun Baru",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.581455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perbaikan-jalan.md",
+      "title": "Misteri Jejak Sapi di Proyek Jalan Raya",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.581455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perbaikan-rumah.md",
+      "title": "Renovasi dan Misteri Suara Tapak Aneh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.581455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jejak Bebek di Hutan dengan Jalan yang Tidak Konsisten",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.582796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perikanan.md",
+      "title": "Misteri Jejak Gurita dan Seekor Ikan yang Tertawa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.582796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perisa-makanan-buatan.md",
+      "title": "Aroma Kambing dan Misteri Bubuk Stroberi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.583798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perjalaman-antariksa.md",
+      "title": "Suara Misterius dari Planet Berpasir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.583798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perjalanan-darat.md",
+      "title": "Jejak Misterius di Karpet Mobil",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.583798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perjalanan-laut.md",
+      "title": "Misteri Lautan dan Jejak Bebek di Geladak Kapal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.585109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-perjalanan-udara.md",
+      "title": "Burung Pengeluh dan Misteri Jejak Rusa di Kabin Pesawat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.585109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-permainan-kartu.md",
+      "title": "Misteri Kartu dan Jejak Misterius di Malam Poker",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.586324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-permainan-sulap.md",
+      "title": "Misteri Jejak Tapir dan Sulap yang Tak Tahu Malu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.586911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-permainan-ular-tangga.md",
+      "title": "Misteri Kejanggalan di Papan Ular Tangga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.587420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-permen-coklat.md",
+      "title": "Misteri Jejak Coklat di Hutan Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.587420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-permen-rasa-baru.md",
+      "title": "Pabrik Permen dan Jejak Misterius di Lantai",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.588422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Jejak Misterius di Hutan Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.589037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Jejak dan Suara yang Membingungkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.589037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan Serius di Perkebunan yang Sungguh Tidak Serius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.589037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pesawat-antik.md",
+      "title": "Misteri Jejak Kaki Gajah di Hanggar Pesawat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.590328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pesta-tidak-jelas.md",
+      "title": "Jejak Misterius di Pesta Tapir Internasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.590328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-peta-dunia.md",
+      "title": "Misteri Peta Dunia dan Jejak Celeng yang Nyaris Global",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.591361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-petir-menyambar.md",
+      "title": "Jejak Misterius dan Petir yang Terlalu Tepat Sasaran",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.591361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-piano.md",
+      "title": "Konser Misterius di Hutan Pinus",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.592653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pikiran.md",
+      "title": "Konspirasi Langkah Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.593956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pintu-gerbang.md",
+      "title": "Pintu Misterius di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.594990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-piring-terbang.md",
+      "title": "Misteri Kehilangan Suara Bebek di Desa Plintir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.594990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pisau.md",
+      "title": "Pisau yang Selalu Tertuduh",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.596056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pistol-air.md",
+      "title": "Misteri Jejak Kaki di Lapangan Golf",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.597087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pizza.md",
+      "title": "Misteri Jejak Cakar di Pizza Favorit",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.598128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-plester-luka.md",
+      "title": "Jejak Misterius dan Plester Luka yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.599165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pohon-tertinggi.md",
+      "title": "Misteri Suara Aneh di Hutan Terlarang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.600202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-politik-nasional.md",
+      "title": "Strategi Jejak Tapir dan Kegaduhan Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.600202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pomade.md",
+      "title": "Salon Jejak dan Suara: Inovasi Rambut yang Mengejutkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.601269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-poster-pengumuman.md",
+      "title": "Pengumuman Hilangnya Seekor Kaki Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.602325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-printer-makanan-3D.md",
+      "title": "Jejak Misterius di Atas Piring",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.603630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-procrastination.md",
+      "title": "Jejak Misterius di Karpet Kantor",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.603630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-protein-shake.md",
+      "title": "Misteri Jejak Hewan dan Protein Shake yang Menghebohkan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.604664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-pupuk-kandang.md",
+      "title": "Misteri Pupuk Kandang dan Jejak Misterius di Ladang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.604664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-putri-duyung.md",
+      "title": "Misteri Jejak Aneh di Pantai Bajul Nyemplung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.606083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rakit.md",
+      "title": "Misteri Rakit dan Jejak Sapi di Tengah Danau",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.607362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Zebra Melawan Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.608440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rambut-palsu.md",
+      "title": "Opera Jejak Misterius dan Rambut Palsu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.609481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ramuan-minuman.md",
+      "title": "Aroma Jejak dan Koktail Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.609481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ransum-makanan.md",
+      "title": "Ransum Makanan dan Jejak Misterius di Hutan Palsu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.610516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rasa-malas.md",
+      "title": "Misteri Tapak Kucing di Atas Langit-langit",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.611582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rasa-penasaran.md",
+      "title": "Misteri Jejak Ajaib di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.612618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rasi-bintang.md",
+      "title": "Misteri Jejak Kambing Dan Horoskop yang Salah Kaprah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.612618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rawa-yang-seram.md",
+      "title": "Misteri Suara Sepatu di Rawa Wengker",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.613655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rejeki-nomplok.md",
+      "title": "Harta Karun di Jejak Anjing Pembawa Masalah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.614722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-reklamasi-pantai.md",
+      "title": "Ketika Jejak Kambing Memimpin Proyek Reklamasi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.615731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rempah-rempah.md",
+      "title": "Misteri Jejak Hewan dan Aroma Bumbu Rahasia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.615731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Absurd di Rental Kendaraan Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.617192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-resep-nenek.md",
+      "title": "Misteri Resep Nenek dan Jejak Kucing di Atas Adonan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.618239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-restoran.md",
+      "title": "Restoran Jejak Langkah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.619398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Jejak Hewan dan Spam Gmail",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.620126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-robot.md",
+      "title": "Jejak Misterius di Hutan Teknologi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.620126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rumah-kosong.md",
+      "title": "Misteri Jejak Ayam di Ruang Tamu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.620126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-rusa.md",
+      "title": "Misteri Jejak Rusa dan Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.621401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas dan Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.621401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Jejak Kucing di Tengah Misi Ninja",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.622565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sarung-tangan.md",
+      "title": "Misteri Jejak Sarung Tangan di Tengah Hutan Kenari",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.622565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-science-fiction.md",
+      "title": "Misteri Jejak Kambing di Mars",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.623568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sejarah.md",
+      "title": "Misteri Jejak Tapir di Museum Nasional",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.624097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Jejak Gelap dan Suara Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.624097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-selfie.md",
+      "title": "Petualangan Selfie dan Jejak Misterius Ayam di Ladang Jagung",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.625098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-semak-belukar.md",
+      "title": "Jejak Misterius di Tengah Semak yang Tak Bermaksud Apa-apa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.625582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-semboyan-perusahaan.md",
+      "title": "Jejak Misterius di Pabrik Sereal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.625582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-senapan-mainan.md",
+      "title": "Perburuan Misterius di Kota Pencuri Tertutup",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.626568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-seniman-jalanan.md",
+      "title": "Misteri Jejak Cat dan Konser Anjing Liar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.626568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sepatu-berhak-tinggi.md",
+      "title": "Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.627688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sepatu-roda.md",
+      "title": "Misteri Jejak Tapir dan Sepatu Roda di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.627688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Jejak Tapal Kuda di Jalan Aspal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.628690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-serangan-hama.md",
+      "title": "Jejak Misterius dan Invasi Tikus yang Penuh Drama",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.628690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-serangga.md",
+      "title": "Investigasi Misterius Suara Laba-Laba yang Berbisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.629536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-siaran-radio.md",
+      "title": "Suara Misterius di Radio yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.629536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sinar-laser.md",
+      "title": "Kejar-Kejaran Jejak Kucing dan Laser yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.630538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-singkongubi.md",
+      "title": "Misteri Jejak Tapir dan Singkong yang Hilang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.630538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sinyal-asap.md",
+      "title": "Misteri Jejak Tapir dan Pesan Asap di Desa Malas Gerak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.630538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sirkus.md",
+      "title": "Misteri Suara Tapir dan Sirkus Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.631840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sistem-operasi-DOS.md",
+      "title": "Misteri Suara Gajah di Antara Baris Kode",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.631840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sketsa-wajah.md",
+      "title": "Misteri Jejak Kaki Berbentuk Wajah",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.632842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-skripsi-mahasiswa.md",
+      "title": "Jejak Misterius di Kampus Anggrek",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.633253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-soto-jenis-baru.md",
+      "title": "Misteri Jejak Ayam di Warung Soto",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.633253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sound-effects.md",
+      "title": "Misteri Suara Tapak Kaki Burung di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.634255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-spidol-warna.md",
+      "title": "Spidol Warna dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.634255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-studi-tur-murid-murid-SD.md",
+      "title": "Jejak Misterius dan Rahasia Kambing Berbisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.634255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-suara-bising.md",
+      "title": "Misteri Suara Aneh di Kebun Binatang Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.635575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-suara-jangkrik.md",
+      "title": "Operasi Rahasia: Jangkrik dan Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.635575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sumber-energi.md",
+      "title": "Energi Tak Terduga dari Jejak Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.636577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sumpit.md",
+      "title": "Jejak Misterius di Restoran Wajan Logam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.637197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sungai.md",
+      "title": "Sungai yang Selalu Tahu Segalanya",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.637197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-sunyi-senyap.md",
+      "title": "Misteri Jejak Tapak yang Tidak Bersuara",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.638199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-supermarket.md",
+      "title": "Jejak Misterius di Lorong Deterjen",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.638627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-supernova-bintang.md",
+      "title": "Jejak Gajah di Langit",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.639521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-surat-dalam-botol.md",
+      "title": "Surat Rahasia dan Jejak Misterius di Pantai Sepi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.639521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-surplus-panen.md",
+      "title": "Misteri Suara Mencicit dan Berlimpahnya Labu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.640580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-suvenir-wisata.md",
+      "title": "Misteri Jejak Tapir dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.640580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-taman-bunga-liar.md",
+      "title": "Misteri Jejak Hewan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.640580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tambak-ikan.md",
+      "title": "Skandal Tambak Ikan dan Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.642033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tanaman-karnivora.md",
+      "title": "Misteri Jejak Palsu dan Tanaman Pemangsa di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.642033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tanaman-langka.md",
+      "title": "Misteri Terdamparnya Jejak Harimau di Kebun Anggrek",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.642033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Jejak Aneh di Ladang Kentang Super",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.643361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tanda-baca-tambahan.md",
+      "title": "Misteri Jejak Harimau dan Tanda Baca yang Mengacaukan Dunia",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.643871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tanda-tangan.md",
+      "title": "Misteri Suara Aneh dan Tanda Tangan Berkelas",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.643871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tarian-hujan.md",
+      "title": "Misteri Suara Langkah Ayam di Balik Tarian Hujan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.644857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tas-belanja.md",
+      "title": "Misteri Suara Langkah Sapi di Supermarket",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.644857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tata-bahasa.md",
+      "title": "Detektif Jejak Bebek dan Kegagalan Tata Bahasa",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.644857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-teka-teki.md",
+      "title": "Misteri Jejak Kuda di Ruang Tamu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.646037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-telegram.md",
+      "title": "Misteri Jejak Rusa dan Telegram Terakhir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.646037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-telepati.md",
+      "title": "Jejak Misterius dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.647247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-telur-mata-sapi.md",
+      "title": "Kejadian Aneh di Festival Telur Mata Sapi",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.647834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tenaga-nuklir.md",
+      "title": "Misteri Jejak Kelinci dan Bom Nuklir",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.648415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-teropong.md",
+      "title": "Misteri Jejak Kaki Ayam di Balkon Apartemen Lantai 22",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.648973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tersandung.md",
+      "title": "Jejak Misterius di Tengah Pekan Pasar",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.649532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tidur.md",
+      "title": "Misteri Jejak Tapir di Tengah Insomnia Kolektif",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.650045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-toko-buku-loak.md",
+      "title": "Misteri Jejak Aneh di Toko Buku Loak",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.650045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tokoh-figuran.md",
+      "title": "Misteri Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.650045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Jejak Pawang: Ketika Jejak dan Suara Hewan Menentukan Hidupmu",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.651250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-traktiran.md",
+      "title": "Festival Jejak Misterius dan Traktiran Gratis",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.651250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-traktor.md",
+      "title": "Misteri Jejak Hoof dan Traktor di Ladang Pak Rasyid",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.652795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-trenggiling.md",
+      "title": "Trenggiling Berdasi dan Konvensi Jejak Misterius",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.653315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-tulisan-sandi.md",
+      "title": "Misteri Tapak Kucing dan Sandi Gila",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.654029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-turis-dari-planet-lain.md",
+      "title": "Jejak Misterius di Pantai Pindang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.654029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-udara-pegunungan.md",
+      "title": "Misteri Jejak Kaki Misterius di Lereng Pegunungan",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.655255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-ukiran-tangan.md",
+      "title": "Misteri Jejak Kambing dan Ukiran Tangan Terlarang di Desa Plong",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.655791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-vampir.md",
+      "title": "Misteri Vampir dan Jejak Kaki Ayam",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.656367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-vitamin-C.md",
+      "title": "Jejak Misterius dan Jeruk Keprok yang Menggerogoti Akal Sehat",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.656920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-waktu.md",
+      "title": "Jejak Misterius dan Seekor Kucing yang Tidak Ada",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.657466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-warung-pojok.md",
+      "title": "Misteri Jejak Ayam di Warung Pojok",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.657981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Jejak Kaki dan Seminar Motivasi Werewolf",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.657981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-wisata-alam.md",
+      "title": "Petualangan Jejak Misterius di Gunung Kuku Kambing",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.657981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-wisata-kota.md",
+      "title": "Misteri Tur Wisata dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.659259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-zebra.md",
+      "title": "Zebra yang Menyamar di Tengah Kota",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.659259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-atau-jejak-hewan-zombie.md",
+      "title": "Jejak Misterius di Ladang Kentang",
+      "path": "chatgpt/benda/Suara atau Jejak Hewan/suara-atau-jejak-hewan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.660621+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1695,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1695,
+  "lastUpdated": "2025-05-09T03:24:10.939376+00:00"
+}

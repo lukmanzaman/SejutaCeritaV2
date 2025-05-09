@@ -1,0 +1,3512 @@
+{
+  "name": "Tersandung",
+  "path": "chatgpt/benda/Tersandung",
+  "files": [
+    {
+      "name": "tersandung-Ayam.md",
+      "title": "Ketika Ayam Menjadi Pakar Keselamatan Lalu Lintas",
+      "path": "chatgpt/benda/Tersandung/tersandung-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.431907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Balon-Udara.md",
+      "title": "Kejadian Konyol di Festival Balon Udara",
+      "path": "chatgpt/benda/Tersandung/tersandung-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.432920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Ban-Bekas.md",
+      "title": "Ketika Ban Bekas Menjadi Reinkarnasi Drama Kehidupan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.432920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Bantal-Guling.md",
+      "title": "Bantal Guling dan Insiden Konyol di Hotel Bintang Lima",
+      "path": "chatgpt/benda/Tersandung/tersandung-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.433933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Batu-Bata.md",
+      "title": "Batu Bata dan Langkah yang Keliru",
+      "path": "chatgpt/benda/Tersandung/tersandung-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.433933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Bawang-Putih.md",
+      "title": "Misteri Klub Pecinta Bawang Putih dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.434954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Bebek.md",
+      "title": "Bebek yang Memegang Kunci Rahasia",
+      "path": "chatgpt/benda/Tersandung/tersandung-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.434954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Beras.md",
+      "title": "Konspirasi Beras dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.435986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Botol-Kaca.md",
+      "title": "Botol Kaca dan Misteri Tersandung di Toko Barang Antik",
+      "path": "chatgpt/benda/Tersandung/tersandung-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.435986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Buku-Catatan.md",
+      "title": "Catatan Tersandung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.435986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Bunga-Mawar.md",
+      "title": "Mawar, Tersandung, dan Konspirasi Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.437079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Cendol.md",
+      "title": "Tersandung Cendol dan Konspirasi Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.437079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Cermin.md",
+      "title": "Refleksi yang Terlalu Jujur",
+      "path": "chatgpt/benda/Tersandung/tersandung-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.438104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Cokelat-Batangan.md",
+      "title": "Kejadian Lucu di Festival Cokelat",
+      "path": "chatgpt/benda/Tersandung/tersandung-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.438104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Daftar-belanja.md",
+      "title": "Kekacauan Belanja dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.439129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Dasi-Kupu-kupu.md",
+      "title": "Hari Dasi Kupu-Kupu yang Mematikan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.439129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Donat.md",
+      "title": "Donat, Sepatu Licin, dan Konspirasi Lantai Marmer",
+      "path": "chatgpt/benda/Tersandung/tersandung-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.440260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Drama-Radio.md",
+      "title": "Sebuah Skrip Radio dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.440260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Ember-air.md",
+      "title": "Petualangan Ember di Pasar Tradisional",
+      "path": "chatgpt/benda/Tersandung/tersandung-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.441285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Gamelan.md",
+      "title": "Misteri Suara Gamelan di Lorong Kantor",
+      "path": "chatgpt/benda/Tersandung/tersandung-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.441285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Gelas.md",
+      "title": "Misteri Tersandung Gelas dan Kebetulan yang Menyesakkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.442309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Gudang.md",
+      "title": "Komedi Gudang yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.442309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Halaman-rumah.md",
+      "title": "Insiden Halaman Rumah dan Teori Gravitasi Lokal",
+      "path": "chatgpt/benda/Tersandung/tersandung-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.443334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Ikan-tuna.md",
+      "title": "Tersandung Tuna: Sebuah Komedi di Pasar Ikan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.443334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Jalan-Setapak.md",
+      "title": "Tersandung di Jalan Setapak dan Misteri Sepatu Tak Terlihat",
+      "path": "chatgpt/benda/Tersandung/tersandung-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.444364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Jam-Dinding.md",
+      "title": "Tersandung di Jam Waktu yang Salah",
+      "path": "chatgpt/benda/Tersandung/tersandung-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.444364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Jendela.md",
+      "title": "Tersandung Di Ambang Kebenaran",
+      "path": "chatgpt/benda/Tersandung/tersandung-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.444364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Jeruk.md",
+      "title": "Misteri Jeruk yang Selalu Ada di Tempat Salah",
+      "path": "chatgpt/benda/Tersandung/tersandung-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.445389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kacang.md",
+      "title": "Kacang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.445389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kalkulator.md",
+      "title": "Kalkulator Itu Hanya Kebetulan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.446433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kambing.md",
+      "title": "Kambing yang Nyaris Menjadi Bupati",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.446433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Kasur.md",
+      "title": "Petualangan Kasur Melawan Gravitasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.447457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Misteri Pria yang Selalu Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.448478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Keju.md",
+      "title": "Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.448478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Petaka di Museum Keramik",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.449502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kentang-Goreng.md",
+      "title": "Sebuah Kentang, Sebuah Sandungan, dan Sebuah Konspirasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.449502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Kerajinan-tangan.md",
+      "title": "Klub Sandiwara Meja Kerajinan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.450527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Keranjang.md",
+      "title": "Strategi Hebat Menghindari Keranjang",
+      "path": "chatgpt/benda/Tersandung/tersandung-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.450527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Kereta-Api.md",
+      "title": "Tersandung di Jalur Kehidupan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.451552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kertas.md",
+      "title": "Petualangan Kertas dan Tersandung di Balik Konspirasi Fotokopi",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.451552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Kipas-Angin.md",
+      "title": "Kipas Angin Konspirasi dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.451552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kopi-Bubuk.md",
+      "title": "Warisan Kopi Bubuk dan Sandungan Abadi",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.452690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Korek-Api.md",
+      "title": "Misteri Tersandung di Perpustakaan dan Korek Api yang Terlupakan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.452690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran dan Sandungan Takdir",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.453706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Kunci-Gembok.md",
+      "title": "Misteri Si Kunci Gembok Lari-Lari",
+      "path": "chatgpt/benda/Tersandung/tersandung-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.453706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Lampu-Minyak.md",
+      "title": "Konspirasi Lampu Minyak dan Misteri Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.454719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Lem-Uhu.md",
+      "title": "Perjalanan Epik Lem Uhu dan Pintu Kantor yang Licik",
+      "path": "chatgpt/benda/Tersandung/tersandung-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.454719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Lilin.md",
+      "title": "Lilin, Sepatu Licin, dan Konspirasi Ulang Tahun",
+      "path": "chatgpt/benda/Tersandung/tersandung-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.455732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Lonceng.md",
+      "title": "Lonceng Kematian dan Sandungan yang Terlalu Nyata",
+      "path": "chatgpt/benda/Tersandung/tersandung-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.455732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Madu-Murni.md",
+      "title": "Tersandung Konspirasi Madu",
+      "path": "chatgpt/benda/Tersandung/tersandung-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.456748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Mainan-Anak-anak.md",
+      "title": "Misteri Tersandung di Toko Mainan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.456748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Mangga.md",
+      "title": "Petualangan Mangga yang Terpeleset Logika",
+      "path": "chatgpt/benda/Tersandung/tersandung-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.457761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Meja.md",
+      "title": "Meja Tersandung dan Konspirasi Ketidaksengajaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.457761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Menu-sarapan.md",
+      "title": "Sepiring Telur di Ujung Kaki",
+      "path": "chatgpt/benda/Tersandung/tersandung-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.458782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Mie-Instan.md",
+      "title": "Misteri Filosofis di Lorong Mie Instan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.458782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Nanas-Kaleng.md",
+      "title": "Misteri Klub Nanas Kaleng dan Jebakan Tangga",
+      "path": "chatgpt/benda/Tersandung/tersandung-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.459799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Nyamuk.md",
+      "title": "Hari Dimana Nyamuk Menjadi Alasan Segalanya",
+      "path": "chatgpt/benda/Tersandung/tersandung-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.459799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Obeng.md",
+      "title": "Misteri Obeng yang Mengguncang Klub Petualang Sabtu Sore",
+      "path": "chatgpt/benda/Tersandung/tersandung-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.459799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Oreo.md",
+      "title": "Kronik Tersandung dan Misteri Oreo yang Terlupakan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.460817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Pakan-Ternak.md",
+      "title": "Rahasia Peternakan dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.460817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Paku.md",
+      "title": "Hari Ketika Paku Menjadi Biang Kerok",
+      "path": "chatgpt/benda/Tersandung/tersandung-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.461842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Panci.md",
+      "title": "Panci Penghancur Peluang di Tengah Seminar Motivasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.461842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Patung.md",
+      "title": "Misteri Tersandung di Depan Patung Agung",
+      "path": "chatgpt/benda/Tersandung/tersandung-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.462847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Pelelangan.md",
+      "title": "Lelang Tersandung Klasik di Balai Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.462847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Permen-Karet.md",
+      "title": "Permen Karet dan Misteri Tersandung di Toko Serba Ada",
+      "path": "chatgpt/benda/Tersandung/tersandung-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.463850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Piring.md",
+      "title": "Restoran Refleks dan Kompetisi Piring Melayang",
+      "path": "chatgpt/benda/Tersandung/tersandung-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.463850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Pisang.md",
+      "title": "Komedi Pisang dan Sandungan di Tengah Konspirasi Kecil Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.464857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Pohon-kelapa.md",
+      "title": "Misteri Tersandung dan Pohon Kelapa yang Berbuah Teka-teki",
+      "path": "chatgpt/benda/Tersandung/tersandung-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.464857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Roti-Bakar.md",
+      "title": "Tersandung Roti Bakar dan Konspirasi Sarapan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.465860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Roti-Tawar.md",
+      "title": "Petualangan Roti dan Tersandung yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.465860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sabun.md",
+      "title": "Misteri Sabun dan Langkah yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.466863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Kejatuhan Tanpa Akhir",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.466863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Sapi.md",
+      "title": "Petualangan Tersandung dan Sapi dalam Kompetisi Lari Tercepat",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.467877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sapu-Lidi.md",
+      "title": "Misteri Besar di Balik Sapu Lidi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.467877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Selai-Kacang.md",
+      "title": "Sebuah Insiden Kacau di Toko Roti",
+      "path": "chatgpt/benda/Tersandung/tersandung-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.468882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Selang-Air.md",
+      "title": "Hari Ketika Selang Air Menjadi Ancaman Nasional",
+      "path": "chatgpt/benda/Tersandung/tersandung-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.468882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Semangka.md",
+      "title": "Misteri Semangka di Trotoar Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.468882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sendok-garpu.md",
+      "title": "Teka-Teki Sendok Garpu dan Langkah yang Salah",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.469884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sepatu.md",
+      "title": "Sepatu Takdir dan Tersandungnya Hidup Seorang Samson",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.469884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Setrika.md",
+      "title": "Dilema Setrika dan Sandungan yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.470887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sikat-Gigi.md",
+      "title": "Kejadian Luar Biasa di Antara Kamar Mandi dan Ruang Tamu",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.470887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sisir.md",
+      "title": "Insiden Sisir dan Keberuntungan yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.471890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Sofa.md",
+      "title": "Petualangan Sofa dan Insiden Tersandung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.471890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sosis.md",
+      "title": "Insiden Tersandung di Festival Sosis Nasional",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.472898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Sprei.md",
+      "title": "Sprei Pembawa Bencana di Hotel Bintang Tiga",
+      "path": "chatgpt/benda/Tersandung/tersandung-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.472898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Susu-Kaleng.md",
+      "title": "Petualangan Susu Kaleng di Toko Kertas",
+      "path": "chatgpt/benda/Tersandung/tersandung-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.473919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Tanaman-hias.md",
+      "title": "Ketika Tersandung Menjadi Seni dan Tanaman Hias Menjadi Simbol Kelas Sosial",
+      "path": "chatgpt/benda/Tersandung/tersandung-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.473919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Jalan Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.474944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Teh-Hijau.md",
+      "title": "Hari-Hari Berat di Kafe Teh Hijau",
+      "path": "chatgpt/benda/Tersandung/tersandung-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.474944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Petaka di Toko Kelontong",
+      "path": "chatgpt/benda/Tersandung/tersandung-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.474944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.475968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Terompet.md",
+      "title": "Konser Terompet yang Tertunda Karena Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.475968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Topi-Jerami.md",
+      "title": "Strategi Topi Jerami di Festival Desa",
+      "path": "chatgpt/benda/Tersandung/tersandung-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.477018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Uang-receh.md",
+      "title": "Tersandung di Jalan Menuju Kekayaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.477018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Udang-Goreng.md",
+      "title": "Tersandung di Jalan Udang Goreng",
+      "path": "chatgpt/benda/Tersandung/tersandung-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.478043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-Wortel.md",
+      "title": "Misteri Wortel dan Kebetulan yang Terjatuh",
+      "path": "chatgpt/benda/Tersandung/tersandung-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.478043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-Yoghurt.md",
+      "title": "Tersandung dalam Yoghurt",
+      "path": "chatgpt/benda/Tersandung/tersandung-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.479067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-action-figure.md",
+      "title": "Sang Raja Tersandung dan Kekacauan Miniatur",
+      "path": "chatgpt/benda/Tersandung/tersandung-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.479067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-akrobat.md",
+      "title": "Festival Tersandung Nasional",
+      "path": "chatgpt/benda/Tersandung/tersandung-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.480092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-akuarium.md",
+      "title": "Misteri Akuarium dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.480092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-album-foto.md",
+      "title": "Sebuah Insiden Album Foto dan Misteri Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.481122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-alien-miskroskopis.md",
+      "title": "Misteri Alien Mikroskopis di Toko Kelontong",
+      "path": "chatgpt/benda/Tersandung/tersandung-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.481122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-alternatif-dari-internet.md",
+      "title": "Kaki yang Tersandung dan Algoritma yang Tersesat",
+      "path": "chatgpt/benda/Tersandung/tersandung-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.482147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-alun-alun.md",
+      "title": "Tersandung di Alun-Alun yang Penuh Rahasia",
+      "path": "chatgpt/benda/Tersandung/tersandung-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.483277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-alur-cerita.md",
+      "title": "Misteri Tersandung di Supermarket",
+      "path": "chatgpt/benda/Tersandung/tersandung-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.483277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-anggota-DPR.md",
+      "title": "Kasus Misterius Di Tangga Gedung DPR",
+      "path": "chatgpt/benda/Tersandung/tersandung-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.484294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-angin-ribut.md",
+      "title": "Petualangan Jatuh dan Angin yang Tidak Pernah Tahu Diri",
+      "path": "chatgpt/benda/Tersandung/tersandung-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.484294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-angin.md",
+      "title": "Angin dan Tersandung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.485319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-anjing-laut.md",
+      "title": "Klub Peneliti Tersandung dan Anjing Laut yang Memecahkan Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.485319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-arsip-digital.md",
+      "title": "Arsip Misterius dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.486344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.486344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-asam-cuka.md",
+      "title": "Bencana Asam Cuka di Festival Jalanan",
+      "path": "chatgpt/benda/Tersandung/tersandung-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.486344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-asuransi-yang-tidak-umum.md",
+      "title": "Kejadian Tersandung Asuransi",
+      "path": "chatgpt/benda/Tersandung/tersandung-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.487369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-audisi-superhero.md",
+      "title": "Audisi Pahlawan dan Kasus Tersandung Legendaris",
+      "path": "chatgpt/benda/Tersandung/tersandung-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.488393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-awan-mendung.md",
+      "title": "Hari Dimana Tersandung Menjadi Sebuah Seni",
+      "path": "chatgpt/benda/Tersandung/tersandung-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.488393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ayam-goreng.md",
+      "title": "Sebuah Kecelakaan yang Mengubah Dunia Ayam Goreng",
+      "path": "chatgpt/benda/Tersandung/tersandung-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.488393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-badai-salju.md",
+      "title": "Salju, Sepatu Bot, dan Misteri Tergelincir yang Tak Terjawab",
+      "path": "chatgpt/benda/Tersandung/tersandung-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.489424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bajak-laut.md",
+      "title": "Petualangan Kapten Sandungan dan Misteri Pulau Kaki Ayam",
+      "path": "chatgpt/benda/Tersandung/tersandung-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.489424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-baju-baru.md",
+      "title": "Insiden Gaun Merah di Toko Serba Ada",
+      "path": "chatgpt/benda/Tersandung/tersandung-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.490449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-baju-bekas.md",
+      "title": "Petualangan Tersandung di Dunia Fashion Bekas",
+      "path": "chatgpt/benda/Tersandung/tersandung-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.490449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-baju-hazmat.md",
+      "title": "Panduan Keselamatan yang Tersandung Ironi",
+      "path": "chatgpt/benda/Tersandung/tersandung-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.491492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bakso.md",
+      "title": "Bakso yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.491492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-balsem-gosok.md",
+      "title": "Tersandung di Antara Mimpi dan Nyata",
+      "path": "chatgpt/benda/Tersandung/tersandung-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.492517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-banjir.md",
+      "title": "Ketika Sepatu Licin Menyelamatkan Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.492517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Tersandung Menjadi Bisnis Besar",
+      "path": "chatgpt/benda/Tersandung/tersandung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.493619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-barang-retro.md",
+      "title": "Nostalgia yang Hampir Membunuh",
+      "path": "chatgpt/benda/Tersandung/tersandung-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.493619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-barang-teraneh-yang-dijual-online.md",
+      "title": "Toko Online dan Kejatuhan yang Tidak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.494643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-bayangan.md",
+      "title": "Misteri Tersandung di Lorong Bayangan",
+      "path": "chatgpt/benda/Tersandung/tersandung-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.494643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-bedak-talkum.md",
+      "title": "Drama Bedak Talkum dan Insiden Tangga Spiral",
+      "path": "chatgpt/benda/Tersandung/tersandung-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.494643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-bekal-makanan.md",
+      "title": "Bekal Makanan Terheboh di Planet Kantor",
+      "path": "chatgpt/benda/Tersandung/tersandung-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.495668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bekal-piknik.md",
+      "title": "Piknik Paling Apes di Taman Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.495668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-belalang.md",
+      "title": "Kecelakaan dan Konspirasi Belalang di Tengah Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.496693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-belanja-bulanan.md",
+      "title": "Perjalanan Epik Melawan Keranjang Belanja yang Licik",
+      "path": "chatgpt/benda/Tersandung/tersandung-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.496693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-benda-luar-angkasa-supermassive.md",
+      "title": "Tersandung di Antara Gravitasi Supermassive",
+      "path": "chatgpt/benda/Tersandung/tersandung-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.497723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-berenang.md",
+      "title": "Rahasia Klub Terpeleset Kolam",
+      "path": "chatgpt/benda/Tersandung/tersandung-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.497723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-berita-dunia.md",
+      "title": "Tersandung dalam Berita Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.497723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-berjalan-mundur.md",
+      "title": "Hari di Mana Semua Orang Tersandung dan Berjalan Mundur",
+      "path": "chatgpt/benda/Tersandung/tersandung-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.499146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-berkedip.md",
+      "title": "Klub Mata Berkedip dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.499146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-berkemah.md",
+      "title": "Kemah dan Misteri Tersandung Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.500163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-berkeringat.md",
+      "title": "Pertemuan Tak Terduga di Lorong Supermarket",
+      "path": "chatgpt/benda/Tersandung/tersandung-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.500163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-berlari.md",
+      "title": "Konspirasi Sepatu Licin di Balik Kejuaraan Lari Tahunan",
+      "path": "chatgpt/benda/Tersandung/tersandung-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.501184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bernyanyi.md",
+      "title": "Konser Nyasar di Taman Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.501184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bersih-bersih-mingguan.md",
+      "title": "Strategi Tersandung dan Kiamat Debu Mingguan",
+      "path": "chatgpt/benda/Tersandung/tersandung-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.502215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bersin.md",
+      "title": "Sebuah Teori Tentang Tersandung dan Bersin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.502215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-beruang.md",
+      "title": "Tersandung dan Beruang",
+      "path": "chatgpt/benda/Tersandung/tersandung-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.503240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bicara-cepat.md",
+      "title": "Kompetisi Berjalan Santai Paling Membingungkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.503240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bintang-jatuh.md",
+      "title": "Tersandung dan Keajaiban Astrologi",
+      "path": "chatgpt/benda/Tersandung/tersandung-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.504265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bintang-laut.md",
+      "title": "Penelitian Revolusioner yang Tersandung di Pantai",
+      "path": "chatgpt/benda/Tersandung/tersandung-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.504265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-biografi.md",
+      "title": "Biografi Seorang Tersandung Profesional",
+      "path": "chatgpt/benda/Tersandung/tersandung-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.504265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bioluminescence.md",
+      "title": "Tersandung di Lorong Bioluminesensi",
+      "path": "chatgpt/benda/Tersandung/tersandung-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.505290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-biskuit.md",
+      "title": "Biskuit, Tersandung, dan Konferensi Keseimbangan Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.505290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bisnis-kripto-abal-abal.md",
+      "title": "Keributan di Aula Kripto",
+      "path": "chatgpt/benda/Tersandung/tersandung-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.506337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bola-plastik.md",
+      "title": "Bola Plastik dan Konspirasi Tapak Kaki Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.506337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bonus-pembelian.md",
+      "title": "Diskon Misterius dan Kejatuhan Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.507363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-buah-ara.md",
+      "title": "Sebuah Konspirasi Buah Ara dan Sepatu Kiri yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.508388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-buah-labu.md",
+      "title": "Misteri Tersandung di Festival Buah Labu",
+      "path": "chatgpt/benda/Tersandung/tersandung-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.508388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-buah-segar.md",
+      "title": "Kecelakaan Pisang dan Operasi Rahasia Jeruk Mandarin",
+      "path": "chatgpt/benda/Tersandung/tersandung-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.508388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-budaya-amerika-americana.md",
+      "title": "Misteri Tersandungnya Sepatu Koboi di Pusat Kota Fargo",
+      "path": "chatgpt/benda/Tersandung/tersandung-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.509404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-budaya-jepang.md",
+      "title": "Samurai dan Sandal Licin di Festival Mochi",
+      "path": "chatgpt/benda/Tersandung/tersandung-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.509404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Firaun yang Tidak Pernah Pas",
+      "path": "chatgpt/benda/Tersandung/tersandung-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.510421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-budaya-mesopotamia-kuno.md",
+      "title": "Raja Sargon dan Sandal yang Menjatuhkan Peradaban",
+      "path": "chatgpt/benda/Tersandung/tersandung-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.510421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-budaya-viking.md",
+      "title": "Pertemuan Dramatis Antara Sandal dan Viking",
+      "path": "chatgpt/benda/Tersandung/tersandung-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.511442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bertahan Hidup di Dunia Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.511442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-bulan-purnama.md",
+      "title": "Misteri Tersandung di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Tersandung/tersandung-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.512467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-burung-bangau.md",
+      "title": "Sebuah Petualangan Bangau dan Sebuah Kebetulan Sial",
+      "path": "chatgpt/benda/Tersandung/tersandung-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.512467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-burung-merak.md",
+      "title": "Misteri Burung Merak dan Lantai Licin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.513492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati Pos dan Ketidaksengajaan yang Fatal",
+      "path": "chatgpt/benda/Tersandung/tersandung-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.513492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-burung-pemakan-bangkai.md",
+      "title": "Kejadian Burung Pemakan Bangkai yang Melibatkan Sepatu Licin dan Kompetisi Lokal",
+      "path": "chatgpt/benda/Tersandung/tersandung-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.514585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-burung-unta.md",
+      "title": "Burung Unta dan Revolusi Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.514585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-cabai.md",
+      "title": "Kompetisi Cabai dan Misteri Dasar Kaki Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.514585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-catatan-kecil.md",
+      "title": "Konferensi Misterius di Lorong Berkilau",
+      "path": "chatgpt/benda/Tersandung/tersandung-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.515610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-cegukan.md",
+      "title": "Kompetisi Tersandung dan Cegukan Paling Bergengsi",
+      "path": "chatgpt/benda/Tersandung/tersandung-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.516634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Epik Menuju Lubang di Trotoar",
+      "path": "chatgpt/benda/Tersandung/tersandung-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.516634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-cerita-pendek.md",
+      "title": "Insiden Tersandung di Antara Kue dan Konspirasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.517659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-cerobong-asap.md",
+      "title": "Misteri Kue Tart dan Cerobong Asap",
+      "path": "chatgpt/benda/Tersandung/tersandung-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.517659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Sandungan Takdir di Restoran Mewah",
+      "path": "chatgpt/benda/Tersandung/tersandung-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.518690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-danau.md",
+      "title": "Misteri Tersandung di Tepi Danau",
+      "path": "chatgpt/benda/Tersandung/tersandung-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.518690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-daur-ulang.md",
+      "title": "Klub Tersandung dan Daur Ulang",
+      "path": "chatgpt/benda/Tersandung/tersandung-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.518690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-desain-font.md",
+      "title": "Kompetisi Font dan Kasus Tersandung Misterius",
+      "path": "chatgpt/benda/Tersandung/tersandung-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.519715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-desain-logo.md",
+      "title": "Tersandung di Puncak Karier Desain Logo",
+      "path": "chatgpt/benda/Tersandung/tersandung-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.519715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-dinding-tembok.md",
+      "title": "Misteri Tembok yang Memang Selalu Ada di Sana",
+      "path": "chatgpt/benda/Tersandung/tersandung-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.520739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-donasisumbangan.md",
+      "title": "Lomba Amal dan Sepatu yang Berkhianat",
+      "path": "chatgpt/benda/Tersandung/tersandung-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.520739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Keberadaan Kulit Pisang Misterius",
+      "path": "chatgpt/benda/Tersandung/tersandung-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.521783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-drama-berseri.md",
+      "title": "Klub Tersandung Tanpa Akhir",
+      "path": "chatgpt/benda/Tersandung/tersandung-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.521783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-drama-sekolah.md",
+      "title": "Kasus Tersandung yang Menentukan Takdir",
+      "path": "chatgpt/benda/Tersandung/tersandung-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.522814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-drum-alat-musik.md",
+      "title": "Kompetisi Drum dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.522814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ekonomi-global.md",
+      "title": "Konferensi Ekonomi Global yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.523838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ensiklopedia.md",
+      "title": "Perpustakaan, Tersandung, dan Skandal Entri Hilang",
+      "path": "chatgpt/benda/Tersandung/tersandung-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.523838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-es-krim.md",
+      "title": "Es Krim dan Kejadian Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.524863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-es-teh.md",
+      "title": "Kompetisi Tersandung Es Teh",
+      "path": "chatgpt/benda/Tersandung/tersandung-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.524863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-etalase-toko.md",
+      "title": "Tersandung Dalam Konspirasi Kue Susu",
+      "path": "chatgpt/benda/Tersandung/tersandung-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.525888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-fairytaledongeng.md",
+      "title": "Kerajaan Sepatu Licin dan Pangeran yang Tidak Sengaja Terpeleset ke Takdirnya",
+      "path": "chatgpt/benda/Tersandung/tersandung-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.525888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-fans-club.md",
+      "title": "Klub Jatuh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.526906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-fenomena-pasang-surut.md",
+      "title": "Misteri Tersandung di Atas Pasang Surut",
+      "path": "chatgpt/benda/Tersandung/tersandung-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.526906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-film-berbiaya-murah.md",
+      "title": "Produksi Film Horor Berbiaya Rendah dan Insiden Pintu yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.527945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-film-kartun.md",
+      "title": "Misteri Sebuah Pisang dan Pesta Kartun",
+      "path": "chatgpt/benda/Tersandung/tersandung-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.527945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-firaun-mesir.md",
+      "title": "Firaun yang Terjerat Sandal Keramat",
+      "path": "chatgpt/benda/Tersandung/tersandung-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.528969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-fosil.md",
+      "title": "Fosil, Tersandung, dan Komedi Arkeologi",
+      "path": "chatgpt/benda/Tersandung/tersandung-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.528969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-funitur-jenis-baru.md",
+      "title": "Kursi dengan Fitur yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Tersandung/tersandung-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.530076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-galaksi-bintang.md",
+      "title": "Misteri Sepatu dan Tersandungnya Sebuah Peradaban",
+      "path": "chatgpt/benda/Tersandung/tersandung-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.530076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-game-komputer.md",
+      "title": "Kejadian Konyol di Dunia Level-Up",
+      "path": "chatgpt/benda/Tersandung/tersandung-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.531106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gang-kecil.md",
+      "title": "Gang Kecil dengan Skema Besar",
+      "path": "chatgpt/benda/Tersandung/tersandung-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.531106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-garam-himalaya.md",
+      "title": "Konferensi Garam Himalaya dan Sepatu Licin yang Lebih Pintar dari Pemakainya",
+      "path": "chatgpt/benda/Tersandung/tersandung-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.532131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gas-mulia.md",
+      "title": "Laboratorium Keseimbangan dan Kelebihan Neon",
+      "path": "chatgpt/benda/Tersandung/tersandung-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.532131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gaun-malam.md",
+      "title": "Malam Gala dan Sepatu yang Berkhianat",
+      "path": "chatgpt/benda/Tersandung/tersandung-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.533156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gaya-hidup-alternatif.md",
+      "title": "Klub Tersandung dan Seni Hidup Sambil Terjatuh",
+      "path": "chatgpt/benda/Tersandung/tersandung-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.533156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tersandung/tersandung-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.534180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dan Strategi Anti-Tersandung yang Mengubah Nasib Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.534180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gelembung-sabun.md",
+      "title": "Kompetisi Sabun dan Nasib Malang Pak Beni",
+      "path": "chatgpt/benda/Tersandung/tersandung-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.535211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-geografi.md",
+      "title": "Panduan Menemukan Gunung yang Tidak Pernah Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.535211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gerakan-lambat.md",
+      "title": "Balet Epik di Tengah Toko Kelontong",
+      "path": "chatgpt/benda/Tersandung/tersandung-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.536253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-gerhana-bulan.md",
+      "title": "Malam Tersandung di Bawah Gerhana",
+      "path": "chatgpt/benda/Tersandung/tersandung-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.536253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gerimis.md",
+      "title": "Hujan Sedikit, Masalah Banyak",
+      "path": "chatgpt/benda/Tersandung/tersandung-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.536253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gitar.md",
+      "title": "Simfoni Kaki yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.537266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.537266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gosip-selebriti.md",
+      "title": "Tersandung dan Panggung Gosip",
+      "path": "chatgpt/benda/Tersandung/tersandung-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.538293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-gunung-berapi.md",
+      "title": "Misteri Sandungan di Lereng Lava",
+      "path": "chatgpt/benda/Tersandung/tersandung-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.538293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-halilintar.md",
+      "title": "Petualangan Halilintar dan Perangkap Pisang",
+      "path": "chatgpt/benda/Tersandung/tersandung-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.539323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-halte-bus.md",
+      "title": "Halte Bus dan Sepatu yang Berbicara Lewat Tindakan",
+      "path": "chatgpt/benda/Tersandung/tersandung-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.539323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-hantu.md",
+      "title": "Hantu yang Tersandung Kontrak Sendiri",
+      "path": "chatgpt/benda/Tersandung/tersandung-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.540348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-harapan.md",
+      "title": "Harapan Tersandung di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Tersandung/tersandung-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.540348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-harmonika.md",
+      "title": "Konser yang Tersandung oleh Harmoni",
+      "path": "chatgpt/benda/Tersandung/tersandung-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.540348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-harta-karun.md",
+      "title": "Misteri Sandal Emas di Lorong Ganjil",
+      "path": "chatgpt/benda/Tersandung/tersandung-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.541373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-helm.md",
+      "title": "Helm Keberuntungan dan Jalanan Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.541373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-hewan-purba.md",
+      "title": "Rahasia Fosil dan Sepatu yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Tersandung/tersandung-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.542397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-hujan-es.md",
+      "title": "Badai Tersandung di Tengah Pasar",
+      "path": "chatgpt/benda/Tersandung/tersandung-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.542397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-hukum-fisika.md",
+      "title": "Tersandung Newton",
+      "path": "chatgpt/benda/Tersandung/tersandung-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.543428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf yang Hilang di Antara Ubin Trotoar",
+      "path": "chatgpt/benda/Tersandung/tersandung-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.543428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-hutan-lebat.md",
+      "title": "Petualangan Miring di Hutan yang Salah",
+      "path": "chatgpt/benda/Tersandung/tersandung-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.544453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-hutan-yang-lebat.md",
+      "title": "Lembah Terjatuh dan Pohon Kesaksian",
+      "path": "chatgpt/benda/Tersandung/tersandung-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.544453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-ikan-asin.md",
+      "title": "Misteri Besar di Trotoar Pasar Ikan",
+      "path": "chatgpt/benda/Tersandung/tersandung-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.545503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-ikan-hias.md",
+      "title": "Petualangan Tersandung dan Aquarium yang Penuh Intrik",
+      "path": "chatgpt/benda/Tersandung/tersandung-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.545503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-ikan-hiu.md",
+      "title": "Hiu, Pasir, dan Sandungan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.545503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ikan-mas.md",
+      "title": "Misteri Tersandung di Tengah Festival Ikan Mas",
+      "path": "chatgpt/benda/Tersandung/tersandung-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.546520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-isi-dompet.md",
+      "title": "Tersandung pada Nasib dan Dompet Misterius",
+      "path": "chatgpt/benda/Tersandung/tersandung-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.546520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-isi-kulkas.md",
+      "title": "Petualangan Jatuh di Depan Kulkas",
+      "path": "chatgpt/benda/Tersandung/tersandung-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.547543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-isyarat-tangan.md",
+      "title": "Konspirasi Gelap di Lantai Keramik Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.547543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-iuran-warga.md",
+      "title": "Keajaiban Iuran Warga di Balik Tersandungnya Pak Hari",
+      "path": "chatgpt/benda/Tersandung/tersandung-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.548568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-jalan-buntu.md",
+      "title": "Tersandung Di Tengah Jalan Buntu",
+      "path": "chatgpt/benda/Tersandung/tersandung-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.548568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-jasa-pencucian.md",
+      "title": "Tersandung di Tengah Drama Laundry",
+      "path": "chatgpt/benda/Tersandung/tersandung-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.549593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Tengah Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.549593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-joged-dangdut.md",
+      "title": "Ketika Pelatih Aerobik Salah Tempat",
+      "path": "chatgpt/benda/Tersandung/tersandung-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.550617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-junk-food.md",
+      "title": "Tersandung di Kerajaan Junk Food",
+      "path": "chatgpt/benda/Tersandung/tersandung-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.550617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.551665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kacamata-baca.md",
+      "title": "Petualangan Kacamata yang Terjatuh dengan Elegan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.551665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kacamata.md",
+      "title": "Nasib Kacamata dan Misteri Sandungan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.552690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kaligrafi.md",
+      "title": "Tersandung di Jalur Kaligrafi",
+      "path": "chatgpt/benda/Tersandung/tersandung-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.552690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kamus.md",
+      "title": "Misteri Jatuhnya Kamus Edisi Terbatas",
+      "path": "chatgpt/benda/Tersandung/tersandung-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.552690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kantin-sekolah.md",
+      "title": "Surga Tersembunyi di Balik Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.553715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Insiden Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.553715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kapal-karam.md",
+      "title": "Bencana Akibat Sepatu Licin di Lautan Tropis",
+      "path": "chatgpt/benda/Tersandung/tersandung-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.554739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kaki yang Selalu Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.554739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kapal-selam.md",
+      "title": "Kapal Selam dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.555770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-karakter-NPC.md",
+      "title": "Tersandung di Dunia Skrip yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Tersandung/tersandung-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.555770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.556795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-keadaan-distopia.md",
+      "title": "Tersandung ke Pabrik Sepatu di Tengah Distopia",
+      "path": "chatgpt/benda/Tersandung/tersandung-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.556795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-keadaan-utopia.md",
+      "title": "Jatuh di Surga Modern",
+      "path": "chatgpt/benda/Tersandung/tersandung-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.557820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kebahagiaan.md",
+      "title": "Tersandung Menuju Kebahagiaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.557820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kebijakan-pajak-baru.md",
+      "title": "Pajak Baru dan Insiden Celaka di Tangga Balai Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.558844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kebingungan.md",
+      "title": "Karyawan Kantor dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Tersandung/tersandung-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.558844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kebosanan.md",
+      "title": "Sebuah Seminar yang Penuh dengan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.559875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kebun-sayur.md",
+      "title": "Misteri Tersandung di Kebun Paman Sastro",
+      "path": "chatgpt/benda/Tersandung/tersandung-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.559875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kecambah.md",
+      "title": "Misteri Kecambah di Jalan Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.560943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kedinginan.md",
+      "title": "Klub Terpeleset dan Teori Kedinginan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.560943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kegalauan.md",
+      "title": "Sepatu Licin dan Keputusan Hidup yang Aneh",
+      "path": "chatgpt/benda/Tersandung/tersandung-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.561960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Sepatu Pantai yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tersandung/tersandung-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.561960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kehabisan-persediaan.md",
+      "title": "Drama Sandal Hilang di Tengah Keputusasaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.562981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kehausan.md",
+      "title": "Malapetaka di Balik Sebotol Air Mineral",
+      "path": "chatgpt/benda/Tersandung/tersandung-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.562981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kehidupan-santai.md",
+      "title": "Sepatu Licin dan Filosofi Warung Kopi",
+      "path": "chatgpt/benda/Tersandung/tersandung-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.564012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kekenyangan.md",
+      "title": "Restoran All-You-Can-Eat dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.564012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kelaparan.md",
+      "title": "Langkah-Langkah Menuju Kafe yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Tersandung/tersandung-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.565036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kelelawar.md",
+      "title": "Klub Kelelawar dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.565036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kelomanghermit-crab.md",
+      "title": "Hari Dimana Kelomang Menyebabkan Kekacauan di Pasar Ikan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.565036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Misteri Sandungan Epik",
+      "path": "chatgpt/benda/Tersandung/tersandung-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.566078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kepanasan.md",
+      "title": "Musim Panas dan Konspirasi Sandal Jebakan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.566078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kepiting.md",
+      "title": "Strategi Kepiting dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.567103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Kerang dan Sandal Selip",
+      "path": "chatgpt/benda/Tersandung/tersandung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.567103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-keripik.md",
+      "title": "Misteri Keripik dan Kasus Sandal Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.568133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kerupuk.md",
+      "title": "Misteri Kerupuk Penghalang di Jalanan Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.569158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kesepian.md",
+      "title": "Perjalanan Piknik yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Tersandung/tersandung-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.570183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kisah-petualangan.md",
+      "title": "Petualangan Ajaib Si Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.570183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kliping-berita.md",
+      "title": "Sang Penyusun Kliping dan Misteri Langkah Kanan",
+      "path": "chatgpt/benda/Tersandung/tersandung-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.571214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-koboi.md",
+      "title": "Koboi Tersandung di Perbatasan Kecerdasan",
+      "path": "chatgpt/benda/Tersandung/tersandung-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.571214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-koleksi-perangko.md",
+      "title": "Koleksi Perangko dan Insiden Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.572255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kombinasi-warna.md",
+      "title": "Festival Warna dan Insiden Sandal Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.572255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-komputer-kuantum.md",
+      "title": "Kejadian Tak Terduga di Laboratorium Kuantum",
+      "path": "chatgpt/benda/Tersandung/tersandung-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.573282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kopi-instan.md",
+      "title": "Hari Dimana Kopi Instan Mengubah Hidup Pak Bandi",
+      "path": "chatgpt/benda/Tersandung/tersandung-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.573282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kosmetik.md",
+      "title": "Rahasia Foundation yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Tersandung/tersandung-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.574307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.574307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kriteria-barang-mewah.md",
+      "title": "Malapetaka Sepatu Hak Tinggi di Lelang Barang Mewah",
+      "path": "chatgpt/benda/Tersandung/tersandung-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.575332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kuda-terbang.md",
+      "title": "Tersandung dan Kuda Terbang",
+      "path": "chatgpt/benda/Tersandung/tersandung-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.575332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kuliner-ekstrim.md",
+      "title": "Restoran yang Melatih Para Pelanggan untuk Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.576416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kunang-kunang.md",
+      "title": "Kejadian Aneh di Festival Lampion Desa Sinar Kecil",
+      "path": "chatgpt/benda/Tersandung/tersandung-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.576416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-kura-kura.md",
+      "title": "Misteri Sepatu Licin dan Kura-Kura Berkecepatan Tinggi",
+      "path": "chatgpt/benda/Tersandung/tersandung-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.576416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kejadian Luar Biasa",
+      "path": "chatgpt/benda/Tersandung/tersandung-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.577441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur dan Misteri Sandungan Tengah Malam",
+      "path": "chatgpt/benda/Tersandung/tersandung-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.577441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-lampu-hemat-energi.md",
+      "title": "Petualangan Tanpa Sengaja di Toko Lampu",
+      "path": "chatgpt/benda/Tersandung/tersandung-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.578466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Kejadian Tersandung yang Memalukan",
+      "path": "chatgpt/benda/Tersandung/tersandung-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.578466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lauk-pauk.md",
+      "title": "Teka-teki di Balik Sambal Terpeleset",
+      "path": "chatgpt/benda/Tersandung/tersandung-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.579492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-laut-dalam.md",
+      "title": "Insiden Sepatu Basah dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Tersandung/tersandung-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.579492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lelucon.md",
+      "title": "Misteri Tersandung di Toko Roti",
+      "path": "chatgpt/benda/Tersandung/tersandung-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.579492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-lemari-besi.md",
+      "title": "Strategi Lemari Besi dan Tersandung Tak Sengaja",
+      "path": "chatgpt/benda/Tersandung/tersandung-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.580522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Menyandung Diri Sendiri",
+      "path": "chatgpt/benda/Tersandung/tersandung-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.580522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lorong-bawah-tanah.md",
+      "title": "Lorong Menuju Kacau: Petualangan Tersandung di Bawah Tanah",
+      "path": "chatgpt/benda/Tersandung/tersandung-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.581566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Sepatu Licin yang Fatal",
+      "path": "chatgpt/benda/Tersandung/tersandung-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.581566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.582591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba dan Sandungan Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.582591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-lupa.md",
+      "title": "Memori yang Tersandung di Tengah Jalan",
+      "path": "chatgpt/benda/Tersandung/tersandung-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.582591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-makan.md",
+      "title": "Roti Lapis yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Tersandung/tersandung-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.583616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-makanan-fermentasi.md",
+      "title": "Fermentasi Kaki dan Komedi yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.583616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-mandi.md",
+      "title": "Hari Dimana Tersandung adalah Awal Bencana",
+      "path": "chatgpt/benda/Tersandung/tersandung-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.584646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-manusia-masa-depan.md",
+      "title": "Masa Depan dan Sandungan Sang Pakar Sepatu",
+      "path": "chatgpt/benda/Tersandung/tersandung-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.584646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-manusia-purba.md",
+      "title": "Penemuan Misterius di Lembah Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.585671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-marketing.md",
+      "title": "Strategi Pasar dan Sandal yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.585671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-martabak.md",
+      "title": "Martabak yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Tersandung/tersandung-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.586695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-mata-uang-kuno.md",
+      "title": "Misteri Receh di Tangga Museum",
+      "path": "chatgpt/benda/Tersandung/tersandung-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.586695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-matahari-terbenam.md",
+      "title": "Perjalanan Tersandung Menuju Matahari Terbenam",
+      "path": "chatgpt/benda/Tersandung/tersandung-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.586695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-matahari-terbit.md",
+      "title": "Tersandung di Antara Cahaya Pertama",
+      "path": "chatgpt/benda/Tersandung/tersandung-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.587720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-matematika.md",
+      "title": "Matematika Di Balik Kejatuhan Paling Epik",
+      "path": "chatgpt/benda/Tersandung/tersandung-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.587720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-memasak.md",
+      "title": "Chef dan Misteri Bawang yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.588751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-membaca-terbalik.md",
+      "title": "Klub Pembaca Mundur dan Misteri Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.588751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-membaca.md",
+      "title": "Perpustakaan dan Sandungan Takdir",
+      "path": "chatgpt/benda/Tersandung/tersandung-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.589775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-mengantuk.md",
+      "title": "Konspirasi Kafe Kopi Mengantuk",
+      "path": "chatgpt/benda/Tersandung/tersandung-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.589775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-mengetik.md",
+      "title": "Kejadian Typo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.590800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-menguap-ngantuk.md",
+      "title": "Klub Tersandung dan Serangan Ngantuk Kolektif",
+      "path": "chatgpt/benda/Tersandung/tersandung-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.590800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-mental-baja.md",
+      "title": "Perjalanan Menaklukkan Tangga Spiral yang Tidak Berujung",
+      "path": "chatgpt/benda/Tersandung/tersandung-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.590800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-mikroskop.md",
+      "title": "Mikroskop yang Membuktikan Teori Tersandung Universal",
+      "path": "chatgpt/benda/Tersandung/tersandung-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.591966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-mimpi-buruk.md",
+      "title": "Tersandung di Dunia Mimpi yang Kacau dan Tak Masuk Akal",
+      "path": "chatgpt/benda/Tersandung/tersandung-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.591966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-mimpi.md",
+      "title": "Misteri Tersandung dan Mimpi di Kafe 24 Jam",
+      "path": "chatgpt/benda/Tersandung/tersandung-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.592988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-miniatur-hewan-plastik.md",
+      "title": "Insiden Museum Miniatur dan Misteri Seekor Dinosaurus Plastik",
+      "path": "chatgpt/benda/Tersandung/tersandung-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.592988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-minuman-non-alkohol.md",
+      "title": "Festival Lemonade dan Misteri Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.594014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-minuman-soda.md",
+      "title": "Kompetisi Minuman Bersoda dan Insiden Paling Memalukan",
+      "path": "chatgpt/benda/Tersandung/tersandung-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.594014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-minyak-angin.md",
+      "title": "Minyak Angin dan Perjalanan Lantai Basah",
+      "path": "chatgpt/benda/Tersandung/tersandung-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.595039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Kaki yang Bersekongkol",
+      "path": "chatgpt/benda/Tersandung/tersandung-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.595039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-msg-monosodium-glutamat.md",
+      "title": "Kecelakaan Gourmet di Festival Rasa Umami",
+      "path": "chatgpt/benda/Tersandung/tersandung-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.596081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-mumi-mesir.md",
+      "title": "Misteri Tersandung di Antara Gulungan Masa Lalu",
+      "path": "chatgpt/benda/Tersandung/tersandung-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.596081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-musik-instrumental.md",
+      "title": "Konser Simfoni Tersandung dan Sonata Kesialan",
+      "path": "chatgpt/benda/Tersandung/tersandung-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.597112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-musim-gugur.md",
+      "title": "Misteri Tersandung Klub Daun Gugur",
+      "path": "chatgpt/benda/Tersandung/tersandung-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.597112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-nada-musik.md",
+      "title": "Konser Kacau Penuh Kekeliruan yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.598136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-nafsu-makan.md",
+      "title": "Petualangan Martabak dan Sepatu Tak Tepat",
+      "path": "chatgpt/benda/Tersandung/tersandung-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.598136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-nasi.md",
+      "title": "Seminar Nasi dan Kejatuhan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.599161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Insiden di Tangga Perpustakaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.599161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-nelayan.md",
+      "title": "Nelayan yang Tersandung Masalah (Secara Harfiah)",
+      "path": "chatgpt/benda/Tersandung/tersandung-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.600185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-nostalgia.md",
+      "title": "Sepatu, Kenangan, dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Tersandung/tersandung-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.600185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-novel-klasik.md",
+      "title": "Perjalanan Sastra dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.601216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.601216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-obat-nyamuk.md",
+      "title": "Tersandung dalam Aroma Obat Nyamuk: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.602240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-olahraga-tinju.md",
+      "title": "Tersandung di Atas Ring",
+      "path": "chatgpt/benda/Tersandung/tersandung-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.602240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-otak-yang-cerdas.md",
+      "title": "Misteri Tersandung di Perpustakaan Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.603265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Keong dan Insiden Tersandung Misterius",
+      "path": "chatgpt/benda/Tersandung/tersandung-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.603265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-papan-reklame.md",
+      "title": "Tersandung Menuju Kesuksesan",
+      "path": "chatgpt/benda/Tersandung/tersandung-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.604289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-paracetamol.md",
+      "title": "Ketika Tersandung Menjadi Sebuah Petualangan Farmasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.604289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Seni Tersandung yang Terorganisir",
+      "path": "chatgpt/benda/Tersandung/tersandung-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.605320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pedang-plastik.md",
+      "title": "Duel yang Tidak Sengaja di Tengah Konferensi",
+      "path": "chatgpt/benda/Tersandung/tersandung-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.605320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pejalan-kaki.md",
+      "title": "Tersandungnya Manusia Paling Tidak Beruntung di Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.606345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-pelangi-sore.md",
+      "title": "Warna Langit dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.606345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pembaca-berita.md",
+      "title": "Pembaca Berita yang Tersandung oleh Konspirasi Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.606345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-penemuan-bersejarah.md",
+      "title": "Misteri Tersandung di Antara Artefak dan Kaki Sendiri",
+      "path": "chatgpt/benda/Tersandung/tersandung-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.607559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.607559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-penggemukan-ternak.md",
+      "title": "Kecelakaan Kecil yang Membuat Sapi Bahagia",
+      "path": "chatgpt/benda/Tersandung/tersandung-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.608576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-penghuni-apartemen.md",
+      "title": "Apartemen dan Misteri Tersandung Terorganisir",
+      "path": "chatgpt/benda/Tersandung/tersandung-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.608576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-penghuni-gua.md",
+      "title": "Gua, Batu, dan Sandungan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.609600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-penjual-kaki-lima.md",
+      "title": "Strategi Licik Penjual Gorengan dan Misteri Sandungan Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.609600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-penyakit-karangan.md",
+      "title": "Ketika Tersandung Menjadi Epidemi Nasional",
+      "path": "chatgpt/benda/Tersandung/tersandung-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.610625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-penyu.md",
+      "title": "Penyu dan Lintasan Sandungan: Sebuah Kisah Kebetulan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.610625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-perang-makanan.md",
+      "title": "Perang Makanan di Gudang Gigih",
+      "path": "chatgpt/benda/Tersandung/tersandung-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.611666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-perayaan-tahun-baru.md",
+      "title": "Tahun Baru, Tersandung, dan Misteri Keju",
+      "path": "chatgpt/benda/Tersandung/tersandung-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.611666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-perbaikan-jalan.md",
+      "title": "Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Tersandung/tersandung-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.612690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-perbaikan-rumah.md",
+      "title": "Proyek Kacau dan Sendok Ajaib",
+      "path": "chatgpt/benda/Tersandung/tersandung-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.612690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.613721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-perikanan.md",
+      "title": "Misteri Ikan Tersandung di Pasar Tradisional",
+      "path": "chatgpt/benda/Tersandung/tersandung-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.613721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-perisa-makanan-buatan.md",
+      "title": "Aroma Rahasia di Balik Pijakan Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.614745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-perjalaman-antariksa.md",
+      "title": "Petualangan Terpeleset di Kapal Antariksa",
+      "path": "chatgpt/benda/Tersandung/tersandung-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.614745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-perjalanan-darat.md",
+      "title": "Petualangan Tersandung Sepanjang Jalan Tol",
+      "path": "chatgpt/benda/Tersandung/tersandung-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.615770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-perjalanan-laut.md",
+      "title": "Kapal Layar dan Insiden Pisang yang Fatal",
+      "path": "chatgpt/benda/Tersandung/tersandung-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.615770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-perjalanan-udara.md",
+      "title": "Ketika Sandungan Menyelamatkan Dunia dari Maskapai Ekonomis",
+      "path": "chatgpt/benda/Tersandung/tersandung-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.616795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-permainan-kartu.md",
+      "title": "Kompetisi Kartu Paling Ceroboh di Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.616795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-permainan-sulap.md",
+      "title": "Trik Sulap yang Tersandung oleh Keajaiban",
+      "path": "chatgpt/benda/Tersandung/tersandung-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.617825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-permainan-ular-tangga.md",
+      "title": "Strategi Kejatuhan dan Tangga yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Tersandung/tersandung-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.617825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-permen-coklat.md",
+      "title": "Kekacauan Besar di Toko Permen",
+      "path": "chatgpt/benda/Tersandung/tersandung-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.618850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-permen-rasa-baru.md",
+      "title": "Tersandung di Toko Permen",
+      "path": "chatgpt/benda/Tersandung/tersandung-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.618850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-persaingan-antar-kementrian.md",
+      "title": "Kementerian Tersandung dan Seni Mengatasi Karpet",
+      "path": "chatgpt/benda/Tersandung/tersandung-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.619874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-persilangan-hewan-antar-spesies.md",
+      "title": "Kejadian Luar Biasa di Kantor Departemen Evolusi",
+      "path": "chatgpt/benda/Tersandung/tersandung-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.619874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Hybrid dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.620886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik di Hanggar Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.620886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pesta-tidak-jelas.md",
+      "title": "Pesta dan Sepatu Licin: Sebuah Komedi yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.621913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-peta-dunia.md",
+      "title": "Konspirasi Besar Peta Dunia dan Insiden Tersandung yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tersandung/tersandung-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.621913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-petir-menyambar.md",
+      "title": "Sambaran Petir di Tengah Drama Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.622998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-piano.md",
+      "title": "Konser di Tengah Kekacauan Sepatu",
+      "path": "chatgpt/benda/Tersandung/tersandung-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.622998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-pikiran.md",
+      "title": "Memori yang Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.624022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pintu-gerbang.md",
+      "title": "Petualangan Pintu Gerbang dan Tersandung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.624022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-piring-terbang.md",
+      "title": "Tersandung di Tengah Konspirasi UFO yang Salah Paham",
+      "path": "chatgpt/benda/Tersandung/tersandung-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.625046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pisau.md",
+      "title": "Pisau Berbisa dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.626093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pistol-air.md",
+      "title": "Tersandung Dalam Strategi Besar",
+      "path": "chatgpt/benda/Tersandung/tersandung-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.626093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pizza.md",
+      "title": "Petualangan Pizza dan Kaki yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.627118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-plester-luka.md",
+      "title": "Cedera Kecil dan Kecerdasan Besar",
+      "path": "chatgpt/benda/Tersandung/tersandung-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.627118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pohon-tertinggi.md",
+      "title": "Kompetisi Lari dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Tersandung/tersandung-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.628142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-politik-nasional.md",
+      "title": "Diplomasi dan Sepatu yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.628142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pomade.md",
+      "title": "Misteri Pomade dan Insiden Tersandung di Salon Calvin",
+      "path": "chatgpt/benda/Tersandung/tersandung-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.629173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-poster-pengumuman.md",
+      "title": "Insiden Poster Pengumuman dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.629173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-printer-makanan-3D.md",
+      "title": "Piring Beku di Era Makanan Cetak",
+      "path": "chatgpt/benda/Tersandung/tersandung-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.630207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-procrastination.md",
+      "title": "Strategi Menaklukkan Hari di Toko Roti yang Tidak Pernah Buka",
+      "path": "chatgpt/benda/Tersandung/tersandung-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.630207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-protein-shake.md",
+      "title": "Sebuah Hari di Gym yang Sangat Aneh",
+      "path": "chatgpt/benda/Tersandung/tersandung-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.631232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pupuk-kandang.md",
+      "title": "Insiden Sepatu Licin dan Strategi Pupuk Kandang",
+      "path": "chatgpt/benda/Tersandung/tersandung-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.631232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-putri-duyung.md",
+      "title": "Keajaiban Meluncur di Trotoar Basah",
+      "path": "chatgpt/benda/Tersandung/tersandung-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.632257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rakit.md",
+      "title": "Konspirasi di Sungai Kecil",
+      "path": "chatgpt/benda/Tersandung/tersandung-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.632257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengatur Keberuntungan",
+      "path": "chatgpt/benda/Tersandung/tersandung-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.633281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rambut-palsu.md",
+      "title": "Rambut Palsu dan Konspirasi di Tangga Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.633281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-ramuan-minuman.md",
+      "title": "Ramuan Ajaib dan Insiden Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.634311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ransum-makanan.md",
+      "title": "Petualangan Ransum dan Sandungan di Hari Yang Tidak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.634311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rasa-malas.md",
+      "title": "Pertemuan Aneh dengan Lintasan Hidup yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.635336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rasa-penasaran.md",
+      "title": "Misteri Sandungan Misterius di Jalan Lurus",
+      "path": "chatgpt/benda/Tersandung/tersandung-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.635336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rasi-bintang.md",
+      "title": "Zodiak, Sepatu Licin, dan Konspirasi Kosmik",
+      "path": "chatgpt/benda/Tersandung/tersandung-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.636360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rawa-yang-seram.md",
+      "title": "Misteri di Rawa Licin Tanpa Ampun",
+      "path": "chatgpt/benda/Tersandung/tersandung-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.636360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-rejeki-nomplok.md",
+      "title": "Keajaiban di Balik Trotoar Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.637385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-reklamasi-pantai.md",
+      "title": "Ketika Langkah Kecil Menyabotase Reklamasi Besar",
+      "path": "chatgpt/benda/Tersandung/tersandung-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.637385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rempah-rempah.md",
+      "title": "Bumbu Rahasia dan Kaki yang Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.638458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rental-kendaraan-aneh.md",
+      "title": "Agen Rental Kendaraan dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.638458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Misteri Tersandung di Dapur",
+      "path": "chatgpt/benda/Tersandung/tersandung-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.639483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-restoran.md",
+      "title": "Restoran Khusus Tersandung dengan Menu yang Tak Terlihat",
+      "path": "chatgpt/benda/Tersandung/tersandung-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.639483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ribuan-akun-gmail.md",
+      "title": "Petualangan Akun Gmail yang Tersandung Takdir",
+      "path": "chatgpt/benda/Tersandung/tersandung-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.640508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-robot.md",
+      "title": "Robot dan Lintasan Tidak Sengaja",
+      "path": "chatgpt/benda/Tersandung/tersandung-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.641542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rumah-kosong.md",
+      "title": "Sepatu Lari dan Misteri Rumah Kosong",
+      "path": "chatgpt/benda/Tersandung/tersandung-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.641542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-rusa.md",
+      "title": "Rusa, Tersandung, dan Konspirasi Lahan Parkir",
+      "path": "chatgpt/benda/Tersandung/tersandung-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.642566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.642566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Terpeleset di Jalan Kebijaksanaan",
+      "path": "chatgpt/benda/Tersandung/tersandung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.643591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan di Balik Toko Kue",
+      "path": "chatgpt/benda/Tersandung/tersandung-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.643591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-science-fiction.md",
+      "title": "Kejatuhan yang Mengubah Fisika Modern",
+      "path": "chatgpt/benda/Tersandung/tersandung-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.644615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sejarah.md",
+      "title": "Misteri Batu Licin di Tangga Museum Sejarah",
+      "path": "chatgpt/benda/Tersandung/tersandung-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.644615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Fenomena Tersandung yang Tak Terelakkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.645640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-selfie.md",
+      "title": "Sebuah Selfie yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.645640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-semak-belukar.md",
+      "title": "Kejadian Konyol di Balik Semak Belukar",
+      "path": "chatgpt/benda/Tersandung/tersandung-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.646671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-semboyan-perusahaan.md",
+      "title": "Filosofi Tersandung dan Semboyan Perusahaan yang Terlalu Serius",
+      "path": "chatgpt/benda/Tersandung/tersandung-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.646671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-senapan-mainan.md",
+      "title": "Misteri Senapan Mainan dan Kaki yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Tersandung/tersandung-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.647696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-seniman-jalanan.md",
+      "title": "Ketika Kaki Lebih Cepat dari Imajinasi",
+      "path": "chatgpt/benda/Tersandung/tersandung-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.647696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Sepatu Hak Tinggi dan Misteri Tersandung Yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.648721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sepatu-roda.md",
+      "title": "Kejadian Tak Terduga di Taman Sepatu Roda",
+      "path": "chatgpt/benda/Tersandung/tersandung-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.648721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sepeda-onthel.md",
+      "title": "Sepeda Onthel yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Tersandung/tersandung-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.649745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-serangan-hama.md",
+      "title": "Tersandung di Sarang Serangga",
+      "path": "chatgpt/benda/Tersandung/tersandung-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.649745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-serangga.md",
+      "title": "Keajaiban Lalat dan Jalan Licin di Taman Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.650776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-siaran-radio.md",
+      "title": "Stasiun Radio dan Kejadian Tersandung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tersandung/tersandung-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.650776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sinar-laser.md",
+      "title": "Klub Peneliti Laser dan Kejadian Tersandung Paling Bersejarah di Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.651801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-singkongubi.md",
+      "title": "Misteri Tersandung di Kebun Singkong",
+      "path": "chatgpt/benda/Tersandung/tersandung-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.651801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sinyal-asap.md",
+      "title": "Klub Hiking dan Insiden Sinyal Asap yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tersandung/tersandung-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.652826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sirkus.md",
+      "title": "Tersandung di Sirkus",
+      "path": "chatgpt/benda/Tersandung/tersandung-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.652826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sistem-operasi-DOS.md",
+      "title": "Manual Tersandung dan Error DOS yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.652826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sketsa-wajah.md",
+      "title": "Klub Sketsa Wajah dan Misteri Tersandung yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.653915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-skripsi-mahasiswa.md",
+      "title": "Skripsi Tersandung di Tengah Kekacauan Kampus",
+      "path": "chatgpt/benda/Tersandung/tersandung-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.653915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-soto-jenis-baru.md",
+      "title": "Soto dan Petaka di Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.654940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-sound-effects.md",
+      "title": "Perjalanan Teatrikal di Lorong Kantor Keuangan",
+      "path": "chatgpt/benda/Tersandung/tersandung-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.654940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-spidol-warna.md",
+      "title": "Investigasi Spidol Warna di Balik Insiden Tersandung Misterius",
+      "path": "chatgpt/benda/Tersandung/tersandung-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.655953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur dan Misteri Pintu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Tersandung/tersandung-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.655953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suara Misterius di Lorong Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.656970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-suara-bising.md",
+      "title": "Hari Ketika Tersandung Menjadi Seni",
+      "path": "chatgpt/benda/Tersandung/tersandung-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.656970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-suara-jangkrik.md",
+      "title": "Konferensi Jangkrik Untuk Perdamaian Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.656970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sumber-energi.md",
+      "title": "Ketika Sebuah Baterai Menjadi Alasan Dunia Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.657984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sumpit.md",
+      "title": "Peradaban yang Hampir Runtuh Gara-Gara Sumpit",
+      "path": "chatgpt/benda/Tersandung/tersandung-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.657984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sungai.md",
+      "title": "Misteri di Sungai Ketelanjangan Logika",
+      "path": "chatgpt/benda/Tersandung/tersandung-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.659000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-sunyi-senyap.md",
+      "title": "Kejadian di Balik Pintu Kayu Berderit",
+      "path": "chatgpt/benda/Tersandung/tersandung-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.659000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-supermarket.md",
+      "title": "Hari di Mana Semua Orang Tersandung di Supermarket",
+      "path": "chatgpt/benda/Tersandung/tersandung-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.660013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-supernova-bintang.md",
+      "title": "Petaka di Observatorium Supernova",
+      "path": "chatgpt/benda/Tersandung/tersandung-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.660013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-surat-dalam-botol.md",
+      "title": "Misteri Botol di Tepi Trotoar",
+      "path": "chatgpt/benda/Tersandung/tersandung-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.661023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-surplus-panen.md",
+      "title": "Panen Jagung dan Sepatu yang Menolak Patuh",
+      "path": "chatgpt/benda/Tersandung/tersandung-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.661023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-suvenir-wisata.md",
+      "title": "Suvenir Misterius dan Pria yang Selalu Tersandung",
+      "path": "chatgpt/benda/Tersandung/tersandung-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.661023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-taman-bunga-liar.md",
+      "title": "Petualangan Tak Terduga di Taman Bunga Liar",
+      "path": "chatgpt/benda/Tersandung/tersandung-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.662029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tambak-ikan.md",
+      "title": "Petualangan Epik di Tambak Ikan yang Tak Sengaja",
+      "path": "chatgpt/benda/Tersandung/tersandung-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.662029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tanaman-karnivora.md",
+      "title": "Tersandung di Taman Kematian",
+      "path": "chatgpt/benda/Tersandung/tersandung-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.663036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tanaman-langka.md",
+      "title": "Misteri Tersandung dan Anggrek yang Tidak Mau Mekar",
+      "path": "chatgpt/benda/Tersandung/tersandung-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.663036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kejadian Kacau di Ladang Jagung Super",
+      "path": "chatgpt/benda/Tersandung/tersandung-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.664039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tanda-baca-tambahan.md",
+      "title": "Seminar Tanda Baca dan Insiden Misterius di Tangga Tiga Tingkat",
+      "path": "chatgpt/benda/Tersandung/tersandung-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.664039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tanda-tangan.md",
+      "title": "Konspirasi Tanda Tangan dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.664039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tarian-hujan.md",
+      "title": "Konspirasi Hujan dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.665041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tas-belanja.md",
+      "title": "Misteri Tersandung di Toko Serba Ada",
+      "path": "chatgpt/benda/Tersandung/tersandung-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.665041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tata-bahasa.md",
+      "title": "Klub Pengoreksi Gramatika dan Misteri Tersandung Tiada Akhir",
+      "path": "chatgpt/benda/Tersandung/tersandung-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.666044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-teka-teki.md",
+      "title": "Misteri Tersandung di Lorong Hotel dan Puzzle yang Menggila",
+      "path": "chatgpt/benda/Tersandung/tersandung-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.666044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-telegram.md",
+      "title": "Telegram dan Sepatu Licin Bos Kantor",
+      "path": "chatgpt/benda/Tersandung/tersandung-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.667049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-telepati.md",
+      "title": "Tersandung Pikiran Orang Lain",
+      "path": "chatgpt/benda/Tersandung/tersandung-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.667049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-telur-mata-sapi.md",
+      "title": "Seminar Telur Mata Sapi dan Misteri Tersandung Tak Terelakkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.668051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir dan Insiden Sandal Jepit",
+      "path": "chatgpt/benda/Tersandung/tersandung-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.668051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-teropong.md",
+      "title": "Insiden Tersandung dan Teropong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tersandung/tersandung-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.668051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tidur.md",
+      "title": "Hari di Mana Tersandung Menjadi Olahraga Nasional",
+      "path": "chatgpt/benda/Tersandung/tersandung-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.669095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-toko-buku-loak.md",
+      "title": "Tersandung di Toko Buku Loak: Sebuah Kronik yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.669095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tokoh-figuran.md",
+      "title": "Sebuah Kebetulan yang Janggal di Taman Kota",
+      "path": "chatgpt/benda/Tersandung/tersandung-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.670098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Kesialan yang Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.670098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-traktiran.md",
+      "title": "Sebuah Traktiran yang Tergelincir",
+      "path": "chatgpt/benda/Tersandung/tersandung-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.671115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-traktor.md",
+      "title": "Traktor dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.671115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-trenggiling.md",
+      "title": "Tersandung dan Trenggiling",
+      "path": "chatgpt/benda/Tersandung/tersandung-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.672118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tulisan-sandi.md",
+      "title": "Misteri Tersandung di Balik Tulisan Sandi",
+      "path": "chatgpt/benda/Tersandung/tersandung-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.672118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-turis-dari-planet-lain.md",
+      "title": "Panduan Turis Antarplanet dan Kesialan yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Tersandung/tersandung-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.673121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-udara-pegunungan.md",
+      "title": "Petualangan Tersandung di Pegunungan Angin Ribut",
+      "path": "chatgpt/benda/Tersandung/tersandung-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.673121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-ukiran-tangan.md",
+      "title": "Ukiran Misterius dan Kejatuhan Beruntun di Lantai Marmer",
+      "path": "chatgpt/benda/Tersandung/tersandung-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.674123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-vampir.md",
+      "title": "Klub Vampir dan Masalah Teknikal di Lantai Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.674123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-vitamin-C.md",
+      "title": "Vitamin C dan Misteri Tersandung di Toko Kelontong",
+      "path": "chatgpt/benda/Tersandung/tersandung-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.675128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-waktu.md",
+      "title": "Waktu Tersandung di Kaki Sendiri",
+      "path": "chatgpt/benda/Tersandung/tersandung-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.675128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-warung-pojok.md",
+      "title": "Sebuah Insiden Pelik di Warung Pojok",
+      "path": "chatgpt/benda/Tersandung/tersandung-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.675128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kesialan Seekor Were-Tupai dalam Kompetisi Maraton Desa",
+      "path": "chatgpt/benda/Tersandung/tersandung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.676131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-wisata-alam.md",
+      "title": "Misteri di Tengah Hutan dan Sepatu Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.676131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-wisata-kota.md",
+      "title": "Ketika Wisata Kota Menjadi Olahraga Ekstrem Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.677134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-zebra.md",
+      "title": "Zebra dan Misteri Trotoar Licin",
+      "path": "chatgpt/benda/Tersandung/tersandung-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.677134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-zombie.md",
+      "title": "Lomba Lari Estafet dan Insiden Zombie Tak Terduga",
+      "path": "chatgpt/benda/Tersandung/tersandung-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.678137+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1712,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1712,
+  "lastUpdated": "2025-05-09T03:24:29.410986+00:00"
+}

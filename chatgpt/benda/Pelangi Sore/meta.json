@@ -1,0 +1,3512 @@
+{
+  "name": "Pelangi Sore",
+  "path": "chatgpt/benda/Pelangi Sore",
+  "files": [
+    {
+      "name": "pelangi-sore-Ayam.md",
+      "title": "Ketika Ayam dan Pelangi Sore Bertemu di Persimpangan Takdir",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.875809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Balon-Udara.md",
+      "title": "Balon Udara yang Mengejar Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.877258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Ban-Bekas.md",
+      "title": "Ban Bekas dan Rahasia Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.878268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Bantal-Guling.md",
+      "title": "Misteri Pelangi Sore dan Revolusi Bantal Guling",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.878725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Batu-Bata.md",
+      "title": "Batu Bata dan Pelangi Sore yang Terlalu Serius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.879250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.879776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Bebek.md",
+      "title": "Bebek dan Pelangi Sore yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.879776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Beras.md",
+      "title": "Misteri Pelangi Sore di Ladang Beras",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.880688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Botol-Kaca.md",
+      "title": "Pelangi di Dalam Botol dan Misteri Tukang Pos Lari Cepat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.881218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Buku-Catatan.md",
+      "title": "Misteri Pelangi Tujuh Lembar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.881218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Bunga-Mawar.md",
+      "title": "Strategi Warna untuk Menyelamatkan Desa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.882272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Cendol.md",
+      "title": "Kompetisi Cendol Pelangi dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.882723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Cermin.md",
+      "title": "Pelangi di Cermin dan Misteri yang Menyertainya",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.882723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Cokelat-Batangan.md",
+      "title": "Misteri Pelangi Sore dan Konspirasi Cokelat Batangan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.883615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Daftar-belanja.md",
+      "title": "Rahasia Pelangi di Pasar Senja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.883615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Pelangi Sore dan Simposium Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.884634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Donat.md",
+      "title": "Pelangi Sore dan Donat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.885334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Drama-Radio.md",
+      "title": "Pelangi Sore dan Drama Radio yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.885334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Ember-air.md",
+      "title": "Pelangi Sore dan Teori Ember Air",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.886275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Gamelan.md",
+      "title": "Orkestra Pelangi Sore dan Konspirasi Gamelan Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.886275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Gelas.md",
+      "title": "Pertemuan Rahasia di Warung Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.887336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Gudang.md",
+      "title": "Pelangi Sore dan Gudang yang (Tidak Sengaja) Jadi Pusat Konspirasi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.887919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Halaman-rumah.md",
+      "title": "Misteri Pelangi yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.888403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Ikan-tuna.md",
+      "title": "Pelangi Tuna di Teluk Miring",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.888890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Jalan-Setapak.md",
+      "title": "Kompetisi Pelangi Sore di Jalan Setapak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.888890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Jam-Dinding.md",
+      "title": "Pelangi Sore dan Misteri Jam Dinding yang Tidak Pernah Berdetak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.889820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Jendela.md",
+      "title": "Misteri Pelangi Sore di Balik Jendela yang Tertutup",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.890317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Jeruk.md",
+      "title": "Keajaiban Jeruk di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.890317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kacang.md",
+      "title": "Pelangi Sore dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.891319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kalkulator.md",
+      "title": "Kalkulator Pelangi dan Misteri Sore Hari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.891319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kambing.md",
+      "title": "Misteri Pelangi Sore dan Kambing yang Menyendiri",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.892343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kasur.md",
+      "title": "Pelangi Sore dan Kasur yang Tak Pernah Istirahat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.892343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kebun-binatang.md",
+      "title": "Misteri Pelangi Sore di Kebun Binatang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.892343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Keju.md",
+      "title": "Keju dan Pelangi Sore: Sebuah Studi tentang Ambisi dan Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.893704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kendi-Tanah-Liat.md",
+      "title": "Misteri Pelangi yang Tertunda di Balik Ladang Kendi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.894877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kentang-Goreng.md",
+      "title": "Pelangi Sore dan Misteri Kentang Goreng Tak Pernah Gosong",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.895883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kerajinan-tangan.md",
+      "title": "Klub Pelangi Sore dan Kompetisi Rajut Misterius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.896887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Keranjang.md",
+      "title": "Pelangi Sore dan Keranjang yang Terlalu Serius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.897432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kereta-Api.md",
+      "title": "Pelangi Sore dan Misteri Gerbong Ketujuh",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.897991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kertas.md",
+      "title": "Misteri Pelangi yang Disusun dengan Kertas",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.898526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Kipas-Angin.md",
+      "title": "Kompetisi Kipas Angin dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.899030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kopi-Bubuk.md",
+      "title": "Ramuan Misterius di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.899583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Korek-Api.md",
+      "title": "Korek Api yang Meminang Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.899583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kue-lebaran.md",
+      "title": "Misteri Warna-Warni Pelangi dan Rahasia Kue Nastar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.899583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Kunci-Gembok.md",
+      "title": "Pelangi di Balik Gembok Misterius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.901159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Lampu-Minyak.md",
+      "title": "Kompetisi Pelangi Sore dan Misteri Lampu Minyak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.901690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Lem-Uhu.md",
+      "title": "Pelangi Sore dan Lem Uhu yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.902234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Lilin.md",
+      "title": "Lilin Malu dan Pelangi yang Naik Gengsi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.902802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Lonceng.md",
+      "title": "Petualangan Ganjar dan Lonceng Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.903323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Madu-Murni.md",
+      "title": "Pelangi Sore dan Kode Rahasia Madu Murni",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.903323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Mainan-Anak-anak.md",
+      "title": "Kompetisi Pelangi Sore dan Misteri Mainan yang Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.903323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Mangga.md",
+      "title": "Pelangi Sore dan Ramalan Mangga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.904724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Meja.md",
+      "title": "Misteri Kursi Kosong di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.904724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Menu-sarapan.md",
+      "title": "Sarapan di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.905815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Mie-Instan.md",
+      "title": "Warna-Warni Dilema dan Semangkuk Mie Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.906299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Nanas-Kaleng.md",
+      "title": "Operasi Rahasia Klub Pecinta Nanas Kaleng",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.906840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Nyamuk.md",
+      "title": "Misteri Pelangi Sore dan Nyamuk dengan Ambisi Politik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.907373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Obeng.md",
+      "title": "Rahasia Pelangi Sore dan Obeng di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.907861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Oreo.md",
+      "title": "Misteri Pelangi Sore dan Ritual Oreo di Bukit Tersembunyi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.907861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Pakan-Ternak.md",
+      "title": "Pelangi Sore dan Konspirasi Pakan Ternak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.908863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Paku.md",
+      "title": "Paku, Pelangi, dan Kompetisi Paling Kacau di Desa Semprul",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.908863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Panci.md",
+      "title": "Misteri Panci dan Pelangi di Ladang Pak Jono",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.909863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Patung.md",
+      "title": "Misteri Pelangi Sore dan Patung yang Tidak Pernah Dilihat Orang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.909863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Pelelangan.md",
+      "title": "Pelangi Sore dan Pelelangan Paling Absurd di Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.911144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Permen-Karet.md",
+      "title": "Misteri Pelangi Sore dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.911659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Piring.md",
+      "title": "Piring Pelangi di Sore yang Menyebalkan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.912152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Pisang.md",
+      "title": "Pisang Misterius dan Pelangi yang Salah Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.912692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Pohon-kelapa.md",
+      "title": "Konspirasi Pelangi Sore di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.913206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Roti-Bakar.md",
+      "title": "Misteri Pelangi Sore dan Roti Bakar Beraroma Kopi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.913746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Roti-Tawar.md",
+      "title": "Pelangi Sore dan Roti Tawar dalam Konspirasi Sarapan Kolosal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.913746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Sabun.md",
+      "title": "Pelangi Sore, Sabun, dan Ramuan Rahasia di Desa Tirta Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.913746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Sandal-Jepit.md",
+      "title": "Rahasia Pelangi Sore dan Sandal Jepit yang Lolos dari Takdir",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.915038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sapi.md",
+      "title": "Sapi yang Memahami Seni Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.915038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sapu-Lidi.md",
+      "title": "Misteri Klub Sapu Lidi dan Keajaiban Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.916333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Selai-Kacang.md",
+      "title": "Misteri Pelangi Sore dan Rahasia Selai Kacang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.916842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Selang-Air.md",
+      "title": "Pelangi Sore dan Selang Air dalam Revolusi Kebun Sempit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.916842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Semangka.md",
+      "title": "Misteri Pelangi Sore dan Klub Semangka Rahasia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.917750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Fenomena Pelangi Sore yang Menyebalkan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.918597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sepatu.md",
+      "title": "Sepatu Ajaib dan Pelangi Sore yang Selalu Terlambat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.919202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Setrika.md",
+      "title": "Klub Setrika dan Misteri di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.919202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Sikat-Gigi.md",
+      "title": "Kompetisi Sikat Gigi Tercepat di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.919202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sisir.md",
+      "title": "Sisir Ajaib dan Kejadian Tak Terduga di Penghujung Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.920676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Sofa.md",
+      "title": "Kursi Empuk di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.920676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sosis.md",
+      "title": "Kejadian Aneh di Kompetisi Sosis Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.921544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Sprei.md",
+      "title": "Pelangi Sore dan Misteri Sprei Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.921544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Susu-Kaleng.md",
+      "title": "Petualangan Pelangi Sore dan Sekte Susu Kaleng",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.922503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Tanaman-hias.md",
+      "title": "Taman Pelangi Sore dan Misteri Tanaman Hias",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.922503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Tas-Sekolah.md",
+      "title": "Misteri Pelangi dan Tas Sekolah yang Terlalu Berwarna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.922503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Teh-Hijau.md",
+      "title": "Kafe Pelangi yang Menjual Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.923924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Telur-Asin.md",
+      "title": "Ketika Pelangi Sore Bertemu Telur Asin",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.923924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Tempe-Bacem.md",
+      "title": "Pelangi Sore, Tempe Bacem, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.925071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Terompet.md",
+      "title": "Festival Pelangi dan Derita Terompet",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.925071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Topi-Jerami.md",
+      "title": "Misteri Pelangi Sore dan Kompetisi Topi Jerami",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.926139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Uang-receh.md",
+      "title": "Pelangi Sore dan Misteri Uang Receh yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.926697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-Udang-Goreng.md",
+      "title": "Fenomena Udang Goreng dan Pelangi Sore di Desa Parung Cerah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.927186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Wortel.md",
+      "title": "Misteri Pelangi Sore dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.927722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-Yoghurt.md",
+      "title": "Pelangi Sore dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.927722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-action-figure.md",
+      "title": "Pelangi di Atas Toko Mainan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.927722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-akrobat.md",
+      "title": "Akrobat, Pelangi, dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.929143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-akuarium.md",
+      "title": "Keajaiban Akuarium yang Mencintai Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.929143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-album-foto.md",
+      "title": "Kompetisi Foto Pelangi Sore di Desa Langit Cerah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.930068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-alien-miskroskopis.md",
+      "title": "Ketika Pelangi Sore Menyelamatkan Dunia Mikroba",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.931010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-alternatif-dari-internet.md",
+      "title": "Pelangi Sore dan Alternatif Internet yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.931499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-alun-alun.md",
+      "title": "Pelangi Sore di Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.931983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-alur-cerita.md",
+      "title": "Misteri Pelangi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.931983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-anggota-DPR.md",
+      "title": "Legislator dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.933146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-angin-ribut.md",
+      "title": "Misteri Pelangi Tersesat di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.933583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-angin.md",
+      "title": "Pelangi Sore yang Tersesat dan Angin yang Terlalu Serius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.934085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-anjing-laut.md",
+      "title": "Pelangi di Tengah Seminar Motivasi Anjing Laut",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.934567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-arsip-digital.md",
+      "title": "Misteri Arsip Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.935050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Misteri di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.935548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-asam-cuka.md",
+      "title": "Keajaiban Pelangi Sore dan Asam Cuka",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.936027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-asuransi-yang-tidak-umum.md",
+      "title": "Kejadian Ajaib di Balik Asuransi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.936027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-audisi-superhero.md",
+      "title": "Audisi Superhero dan Sekelumit Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.937150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-awan-mendung.md",
+      "title": "Misteri Di Balik Pelangi yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.937150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-ayam-goreng.md",
+      "title": "Pelangi Sore dan Misteri Ayam Goreng Terbang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.937150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-badai-salju.md",
+      "title": "Ramalan Cuaca Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.938610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.938977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-baju-baru.md",
+      "title": "Ketika Pelangi Sore Menjadi Kritikus Mode",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.938977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-baju-bekas.md",
+      "title": "Ketika Pelangi Sore Berkonspirasi dengan Baju Bekas",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.939978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-baju-hazmat.md",
+      "title": "Konspirasi Pelangi Sore dan Klub Baju Hazmat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.939978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bakso.md",
+      "title": "Bakso di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.940991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-balsem-gosok.md",
+      "title": "Petualangan Lembut di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.940991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-banjir.md",
+      "title": "Pelangi Sore dan Misteri Banjir yang Tak Pernah Reda",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.942030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pelangi Sore yang Hilang Gara-Gara Gantungan Kunci Berbentuk Pecahan Batu Bata",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.942030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-barang-retro.md",
+      "title": "Klub Pelangi Sore dan Mesin Tik yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.943431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Pelangi Sore dan Kaus Kaki Anti-Gravitasi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.944000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bayangan.md",
+      "title": "Bayangan yang Malu dengan Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.944611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bedak-talkum.md",
+      "title": "Misteri Pelangi Sore dan Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.944611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bekal-makanan.md",
+      "title": "Bekal Makanan yang Melukis Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.945572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bekal-piknik.md",
+      "title": "Bekal Piknik dan Misteri Pelangi Tiga Lapis",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.946067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-belalang.md",
+      "title": "Ketika Pelangi dan Belalang Membentuk Aliansi Rahasia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.946067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-belanja-bulanan.md",
+      "title": "Pelangi di Lorong Diskon",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.947071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-benda-luar-angkasa-supermassive.md",
+      "title": "Pelangi Sore di Bawah Bayangan Gravitasi Super",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.947071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-berenang.md",
+      "title": "Misteri Kolam Renang dan Pelangi yang Terlalu Serius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.948190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-berita-dunia.md",
+      "title": "Pelangi Sore dan Ramalan Cuaca Paling Akurat di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.948767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-berjalan-mundur.md",
+      "title": "Kompetisi Jalan Mundur Menuju Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.949307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-berkedip.md",
+      "title": "Misteri Pelangi yang Berkedip di Langit Desa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.949907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-berkemah.md",
+      "title": "Misteri Pelangi Sore di Perkemahan Lembah Umbra",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.950438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-berkeringat.md",
+      "title": "Pelangi Sore dan Misteri Keringat di Taman Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.950438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-berlari.md",
+      "title": "Pelangi Sore dan Maraton Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.950438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bernyanyi.md",
+      "title": "Festival Lagu Pelangi Sore yang Hampir Membawa Kekacauan Nasional",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.951828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bersih-bersih-mingguan.md",
+      "title": "Pelangi Sore dan Kecelakaan Keranjang Pel",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.951828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bersin.md",
+      "title": "Pelangi Sore dan Bersin yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.952960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-beruang.md",
+      "title": "Pelangi Sore dan Misteri Beruang Berbulu Lembut",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.953459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bicara-cepat.md",
+      "title": "Misteri Pelangi yang Terlalu Cepat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.953948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bintang-jatuh.md",
+      "title": "Festival Penyesalan Kosmik di Jalan Tol Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.954435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bintang-laut.md",
+      "title": "Konferensi Rahasia Pelangi dan Bintang Laut",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.954928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-biografi.md",
+      "title": "Kisah Pelangi yang Menulis Biografi di Kala Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.954928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bioluminescence.md",
+      "title": "Misteri Pelangi Sore dan Cahaya Ajaib di Teluk Nirmala",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.955930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-biskuit.md",
+      "title": "Konspirasi Biskuit dan Keberadaan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.955930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kripto Pelangi dan Keajaiban Sore Hari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.955930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bola-plastik.md",
+      "title": "Misteri Kompetisi Bola Plastik dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.957372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-bonus-pembelian.md",
+      "title": "Misteri Bonus Diskon dan Pelangi yang Disalahpahami",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.958312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-buah-ara.md",
+      "title": "Misteri Pelangi Sore dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.958896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-buah-labu.md",
+      "title": "Klub Labu dan Pelangi Sore yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.959404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-buah-segar.md",
+      "title": "Konspirasi Pelangi dan Jeruk yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.959948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-budaya-amerika-americana.md",
+      "title": "Misteri Pelangi Sore dan Festival Pai Apel Montana",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.959948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-budaya-jepang.md",
+      "title": "Misteri Pelangi Sore yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.959948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-budaya-mesir-kuno.md",
+      "title": "Misteri Pelangi Sore di Atas Piramida",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.961375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pelangi Sore dan Kitab Rahasia Sumeria",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.961375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-budaya-viking.md",
+      "title": "Fenomena Pelangi Sore dan Festival Helm Viking",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.962807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rahasia untuk Memperbaiki Pelangi yang Retak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.963385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-bulan-purnama.md",
+      "title": "Kompetisi Memasak dengan Pelangi Sore dan Bulan Purnama",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.963890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-burung-bangau.md",
+      "title": "Misteri Pelangi yang Selalu Telat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.963890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-burung-merak.md",
+      "title": "Merak, Pelangi, dan Kompetisi Internasional yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.964884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-burung-merpati-pos.md",
+      "title": "Klub Peneliti Pelangi dan Burung Pos yang Hampir Tidak Sengaja Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.965379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-burung-pemakan-bangkai.md",
+      "title": "Pelangi Sore dan Burung Pemakan Bangkai yang Menganggur",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.965379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-burung-unta.md",
+      "title": "Burung Unta dan Pelangi Sore di Tengah Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.966383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-cabai.md",
+      "title": "Warna Cabai dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.966383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-catatan-kecil.md",
+      "title": "Kejutan di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.966383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-cegukan.md",
+      "title": "Cegukan Saat Mengejar Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.967772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pelangi Sore dan Sepatu Gandalf yang Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.968343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-cerita-pendek.md",
+      "title": "Petualangan Menulis di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.968894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-cerobong-asap.md",
+      "title": "Misteri Pelangi dan Cerobong Asap yang Mengepul Kesalahpahaman",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.969386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-daging-sapi-wagyu-termahal.md",
+      "title": "Kejutan Pelangi Sore di Restoran Wagyu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.969386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-danau.md",
+      "title": "Strategi Pelangi untuk Menyelamatkan Danau",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.970388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-daur-ulang.md",
+      "title": "Pelangi Sore dan Insinyur Sampah yang Jenius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.970388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-desain-font.md",
+      "title": "Kompetisi Desain Font di Tengah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.971595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-desain-logo.md",
+      "title": "Kompetisi Logo Pelangi Sore dan Misteri Warna Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.971595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-dinding-tembok.md",
+      "title": "Tembok, Pelangi, dan Rahasia di Antara Keduanya",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.972714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-donasisumbangan.md",
+      "title": "Pelangi Sore dan Sumbangan untuk Kucing Berhati Lembut",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.972714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-dosen-filsafat.md",
+      "title": "Pelangi Sore yang Filosofis",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.973799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-drama-berseri.md",
+      "title": "Misteri Pelangi Sore dan Kegilaan Drama Tanpa Akhir",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.973799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-drama-sekolah.md",
+      "title": "Misteri Pelangi Sore di Tengah Kekacauan Audisi Drama Sekolah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.974803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-drum-alat-musik.md",
+      "title": "Kompetisi Drum dan Pelangi yang Tidak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.974803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ekonomi-global.md",
+      "title": "Skema Pelangi Sore dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.976418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ensiklopedia.md",
+      "title": "Misteri Pelangi Sore dan Perburuan Ensiklopedia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.977023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-es-krim.md",
+      "title": "Fenomena Misterius di Kedai Es Krim Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.977023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-es-teh.md",
+      "title": "Es Teh dan Pelangi yang Tidak Pernah Singgah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.978077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-etalase-toko.md",
+      "title": "Misteri Pelangi Sore di Etalase Toko",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.978632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-fairytaledongeng.md",
+      "title": "Malam yang Ditunda oleh Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.978632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-fans-club.md",
+      "title": "Klub Pelangi dan Misteri Sore yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.978632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-fenomena-pasang-surut.md",
+      "title": "Pelangi Sore dan Misteri Gelombang Pasang Surut yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.980064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-film-berbiaya-murah.md",
+      "title": "Pelangi Sore dan Tragedi Film Murah Siang Hari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.980064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-film-kartun.md",
+      "title": "Festival Warna dan Film Animasi: Sebuah Petualangan Sore yang Tak Terlupakan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.981553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-firaun-mesir.md",
+      "title": "Warna-Warni Cleopatra dan Komite Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.982130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-fosil.md",
+      "title": "Misteri Fosil yang Mengantarkan Ke Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.982704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-funitur-jenis-baru.md",
+      "title": "Parade Furnitur di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.983212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-galaksi-bintang.md",
+      "title": "Kompetisi Astronomi dan Seni Rupa Paling Kacau Sedunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.983728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-game-komputer.md",
+      "title": "Pelangi Sore dan Kompetisi Game Terabsurd di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.984299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gang-kecil.md",
+      "title": "Misteri Pelangi di Ujung Gang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.984299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-garam-himalaya.md",
+      "title": "Kompetisi Pelangi Sore dan Misteri Garam Himalaya",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.985391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gas-mulia.md",
+      "title": "Misteri Gas Mulia dan Pelangi yang Salah Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.985888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gaun-malam.md",
+      "title": "Sebuah Pesta yang Diresapi Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.986456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gaya-hidup-alternatif.md",
+      "title": "Klub Pelangi dan Kebebasan Waktu Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.987009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gaya-potongan-rambut.md",
+      "title": "Salon Pelangi dan Misteri Potongan Rambut Tiga Sisi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.987009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gedung-bertingkat.md",
+      "title": "Misteri Pelangi dan Gedung Seribu Janji",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.987009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gelembung-sabun.md",
+      "title": "Petualangan Sabun yang Kecewa dengan Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.988499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-geografi.md",
+      "title": "Pelangi Sore dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.989564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gerakan-lambat.md",
+      "title": "Korespondensi Rahasia di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.989564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gerhana-bulan.md",
+      "title": "Kompetisi Pelangi Paling Berguna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.991048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gerimis.md",
+      "title": "Petualangan Tak Terduga di Balik Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.991765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gitar.md",
+      "title": "Konser Gitar dan Misteri Pelangi Palsu di Desa Muara Senja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.991765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Pelangi dan Misteri Pukulan 13",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.992737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-gosip-selebriti.md",
+      "title": "Pelangi Sore dan Skandal Tersembunyi di Balik Pancake",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.993333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-gunung-berapi.md",
+      "title": "Misteri Pelangi Sore di Kaki Gunung Api",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.993333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-halilintar.md",
+      "title": "Kompetisi Memotret Halilintar dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.993333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-halte-bus.md",
+      "title": "Kejutan Pelangi dan Misteri Halte Bus",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.994335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-hantu.md",
+      "title": "Hantu Pelangi yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.995643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-harapan.md",
+      "title": "Klub Pecinta Pelangi dan Misi Menemukan Warna Kesembilan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.996097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-harmonika.md",
+      "title": "Harmoni Pelangi di Tengah Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.996097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-harta-karun.md",
+      "title": "Harta Karun di Ujung Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.997099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-helm.md",
+      "title": "Helm Kesialan dan Pelangi yang Tak Diminta",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.997470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-hewan-purba.md",
+      "title": "Misteri Pelangi Sore dan Klub Rahasia Dinosaurus",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.997470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-hujan-es.md",
+      "title": "Ketika Pelangi Sore dan Hujan Es Bertemu di Kafe Pojok Jalan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.998472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-hukum-fisika.md",
+      "title": "Misteri Pelangi Sore yang Tersangkut di Jaring Listrik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.998472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.998472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-hutan-lebat.md",
+      "title": "Misteri Menyeberangi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.999733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-hutan-yang-lebat.md",
+      "title": "Misteri Pelangi Sore yang Tidak Pernah Sempurna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.000338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-ikan-asin.md",
+      "title": "Pelangi Sore di Tengah Perang Ikan Asin",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.000884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ikan-hias.md",
+      "title": "Misteri Klub Akuarium dan Pelangi yang Suka Muncul di Tempat Salah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.001410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-ikan-hiu.md",
+      "title": "Hiu yang Terjebak dalam Kompetisi Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.001909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ikan-mas.md",
+      "title": "Misteri Pelangi Sore dan Kompetisi Ikan Mas Terbang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.002486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-isi-dompet.md",
+      "title": "Dompet Kosong dan Pelangi Sore yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.002486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-isi-kulkas.md",
+      "title": "Kejadian Misterius di Balik Pelangi Sore dan Kulkas yang Menggigil",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.002486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-isyarat-tangan.md",
+      "title": "Pelangi Sore dan Isyarat Tangan Rahasia Klub Meteorologi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.003737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-iuran-warga.md",
+      "title": "Pelangi Sore dan Iuran Warga yang Mengguncang Desa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.004862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-jalan-buntu.md",
+      "title": "Pelangi Sore di Jalan Buntu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.004862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-jasa-pencucian.md",
+      "title": "Pelangi Sore dan Bisnis Cuci yang Menggilas Logika",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.006258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-jejak-kaki.md",
+      "title": "Misteri Pelangi dan Jejak Kaki yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.006258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-joged-dangdut.md",
+      "title": "Kompetisi Dangdut dan Pelangi yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.007290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-junk-food.md",
+      "title": "Misteri Pelangi Sore dan Jamuan Junk Food",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.007290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kabut-tebal.md",
+      "title": "Klub Meteorologi dan Misteri Kabut Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.008485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kacamata-baca.md",
+      "title": "Misteri Kacamata dan Pelangi yang Selalu Datang Terlambat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.008485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kacamata.md",
+      "title": "Kacamata yang Melihat Warna Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.009525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kaligrafi.md",
+      "title": "Pelangi Sore dan Misteri Kaligrafi di Desa Langit Senja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.009988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kamus.md",
+      "title": "Kamus Ajaib dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.010562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kantin-sekolah.md",
+      "title": "Pelangi Sore di Atas Meja Kantin",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.011111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kantong-baju.md",
+      "title": "Kantong Baju dan Pelangi yang Tertunda",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.011671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kapal-karam.md",
+      "title": "Kapal Karam dan Pelangi yang Tidak Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.012222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Mengejar Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.012222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kapal-selam.md",
+      "title": "Petualangan Kapal Selam di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.012222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-karakter-NPC.md",
+      "title": "Pelangi Sore dan Misteri Para NPC",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.013529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kaset-pita.md",
+      "title": "Pelangi Sore dan Misteri Kaset Pita yang Tak Pernah Berdenting",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.013529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-keadaan-distopia.md",
+      "title": "Pelangi Sore dan Revolusi Kunyit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.014491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-keadaan-utopia.md",
+      "title": "Pelangi Sore dan Komite Utopia yang Kebingungan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.014491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kebahagiaan.md",
+      "title": "Pelangi Sore Klub Bahagia dan Misteri Catatan Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.014491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kebijakan-pajak-baru.md",
+      "title": "Ketika Pelangi Menjadi Dasar Tarif Pajak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.015820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kebingungan.md",
+      "title": "Pelangi Sore dan Misteri Kursi Taman",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.015820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kebosanan.md",
+      "title": "Pelangi Sore dan Kejenuhan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.016821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kebun-sayur.md",
+      "title": "Pelangi Sore dan Misteri Brokoli Raksasa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.016821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kecambah.md",
+      "title": "Pelangi Sore dan Kecambah yang Berambisi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.016821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kedinginan.md",
+      "title": "Misteri Pelangi Sore yang Membeku",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.018063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kegalauan.md",
+      "title": "Pelangi Sore dan Konspirasi Kesedihan Kolektif",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.018063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kegiatan-merambah-pantai.md",
+      "title": "Operasi Rahasia Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.018063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kehabisan-persediaan.md",
+      "title": "Petualangan Pelangi dan Krisis Salad Kentang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.019474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kehausan.md",
+      "title": "Perburuan Air di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.020719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kehidupan-santai.md",
+      "title": "Sore Santai dan Misteri Pelangi yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.020719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kekenyangan.md",
+      "title": "Pelangi Sore dan Lawan Terberat Kekenyangan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.021734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kelaparan.md",
+      "title": "Lomba Memakan Pelangi di Desa Kembang Langit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.021734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kelelawar.md",
+      "title": "Pelangi Sore dan Kelelawar yang Merasa Ingin Pensiun",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.022864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kelomanghermit-crab.md",
+      "title": "Kelomang Pemalu dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.022864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Pelangi Sore yang Mengesankan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.023767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kepanasan.md",
+      "title": "Ketika Pelangi Sore dan Kepanasan Bertemu di Tengah Kompetisi Lomba Lari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.023767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kepiting.md",
+      "title": "Kepiting Penyair dan Pelangi yang Terlalu Cepat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.024769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang yang Menjual Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.025119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-keripik.md",
+      "title": "Misteri Keripik dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.025119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kerupuk.md",
+      "title": "Sebuah Kompetisi Kerupuk dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.026120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kesepian.md",
+      "title": "Pelangi untuk Satu Orang Saja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.026120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kisah-petualangan.md",
+      "title": "Petualangan Memburu Ujung Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.026120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kliping-berita.md",
+      "title": "Misteri Pelangi di Halaman 5",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.027420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-koboi.md",
+      "title": "Koboi dan Kompetisi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.027849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-koleksi-perangko.md",
+      "title": "Pelangi Sore dan Misteri Perangko Langka",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.028327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kombinasi-warna.md",
+      "title": "Klub Kombinasi Warna dan Insiden Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.028327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-komputer-kuantum.md",
+      "title": "Kejadian Aneh di Tepi Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.028327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kopi-instan.md",
+      "title": "Kompetisi Pelangi dan Kopi di Desa Serba Belang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.029650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kosmetik.md",
+      "title": "Rahasia Pelangi Sore dan Lipstik Beraroma Cokelat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.029650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kota-bawah-tanah.md",
+      "title": "Pelangi Sore dan Revolusi Kota Bawah Tanah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.030651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kriteria-barang-mewah.md",
+      "title": "Ketika Pelangi Sore Menjadi Barang Mewah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.030651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kuda-terbang.md",
+      "title": "Kuda Terbang dan Rahasia di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.031652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kuliner-ekstrim.md",
+      "title": "Kompetisi Kuliner Pelangi di Atas Bukit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.032076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-kunang-kunang.md",
+      "title": "Persekongkolan Rahasia di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.032573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kura-kura.md",
+      "title": "Kompetisi Lari Marathon Kura-Kura dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.033062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.033554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-lagu-pengantar-tidur.md",
+      "title": "Senandung Pelangi di Tepi Bukit yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.034050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lampu-hemat-energi.md",
+      "title": "Keajaiban Pelangi Sore dan Dilema Lampu Hemat Energi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.034050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Menolak Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.035052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-lauk-pauk.md",
+      "title": "Warna-warni Kuliner dan Rahasia di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.035052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-laut-dalam.md",
+      "title": "Petualangan Pelangi yang Tak Sengaja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.036333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-lelucon.md",
+      "title": "Pelangi Sore dan Kompetisi Stand-Up Komedi di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.036333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lemari-besi.md",
+      "title": "Misteri Pelangi yang Dapat Dikunci",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.037584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-libur-panjang.md",
+      "title": "Libur Panjang dan Pelangi yang Tertunda",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.038691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-lorong-bawah-tanah.md",
+      "title": "Pelangi Sore di Tengah Kekacauan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.038691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lukisan-abstrak.md",
+      "title": "Kanvas Warna-Warni di Tangan Maestro Gagal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.039736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lukisan-gua.md",
+      "title": "Misteri Pelangi Sore dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.039736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Mengelola Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.040821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-lupa.md",
+      "title": "Keajaiban Pelangi Sore dan Misteri Kelupaan Massal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.040821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-makan.md",
+      "title": "Restoran Pelangi Sore: Sebuah Revolusi Gastronomi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.041772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-makanan-fermentasi.md",
+      "title": "Resep Rahasia Pelangi dan Fermentasi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.042324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-mandi.md",
+      "title": "Mandi di Bawah Pelangi yang Terkutuk",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.042324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-manusia-masa-depan.md",
+      "title": "Pelangi Sore dan Konspirasi Mesin Waktu Para Pecinta Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.043256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-manusia-purba.md",
+      "title": "Rahasia Pelangi Sore dan Kejutan di Zaman Batu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.043256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-marketing.md",
+      "title": "Kampanye Pelangi Sore yang Hampir Membuat Semua Orang Berhenti Melihat Langit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.043256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-martabak.md",
+      "title": "Martabak di Bawah Pelangi: Sebuah Fenomena Sore yang Luar Biasa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.044713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mata-uang-kuno.md",
+      "title": "Keajaiban Pelangi Sore dan Koin Kuno yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.044713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-matahari-terbenam.md",
+      "title": "Teka Teki Pelangi dan Matahari yang Berseteru",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.044713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-matahari-terbit.md",
+      "title": "Misteri Klub Penyintas Pagi dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.045716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-matematika.md",
+      "title": "Misteri Pelangi Sore dan Persamaan Tak Terpecahkan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.045716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-memasak.md",
+      "title": "Pelangi Sore dan Resep Sup Misterius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.046887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-membaca-terbalik.md",
+      "title": "Misteri Pelangi yang Tidak Mau Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.047382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-membaca.md",
+      "title": "Klub Pembaca Pelangi yang Tidak Pernah Selesai Membaca",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.047882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-mengantuk.md",
+      "title": "Misteri Lomba Tidur Ketika Pelangi Muncul",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.047882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mengetik.md",
+      "title": "Pelangi Sore dalam Balada Kursus Mengetik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.049013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-menguap-ngantuk.md",
+      "title": "Konferensi Rahasia Pelangi Sore dan Klub Menguap Nasional",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.049013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mental-baja.md",
+      "title": "Pelangi Sore di Perbukitan Kuatir",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.050023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mikroskop.md",
+      "title": "Rahasia Pelangi Sore di Balik Lensa Mikroskop",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.050023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mimpi-buruk.md",
+      "title": "Klub Pelangi Sore dan Konferensi Mimpi Buruk",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.051034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mimpi.md",
+      "title": "Pelangi Sore dan Konspirasi Mimpi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.051034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Pelangi Sore dan Rahasia Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.052199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-minuman-non-alkohol.md",
+      "title": "Strategi Pelangi dan Sirup Jeruk di Puncak Bukit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.052199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-minuman-soda.md",
+      "title": "Ramuan Pelangi Sore yang Mengubah Dunia Soda",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.053200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-minyak-angin.md",
+      "title": "Petualangan Minyak Angin dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.054215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Pelangi Sore dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.054215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-msg-monosodium-glutamat.md",
+      "title": "Misteri Pelangi Sore dan Monosodium Glutamat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.055226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-mumi-mesir.md",
+      "title": "Misteri Pelangi Sore di Pyramid Timur",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.055226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-musik-instrumental.md",
+      "title": "Konser Mendadak di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.056227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-musim-gugur.md",
+      "title": "Misteri Pelangi Sore dan Klub Peminat Musim Gugur",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.056227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-nada-musik.md",
+      "title": "Orkestra Pelangi dan Misteri Nada Sumbing",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.057229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-nafsu-makan.md",
+      "title": "Dilema Pelangi dan Sang Raja Lapar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.057573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-nasi.md",
+      "title": "Petualangan Nasi Misterius di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.058127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-naskah-kuno.md",
+      "title": "Misteri Pelangi Sore dan Naskah Kuno yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.058127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-nelayan.md",
+      "title": "Nelayan dan Mitos Pelangi yang Menyandera",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.059229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-nostalgia.md",
+      "title": "Warna Pelangi yang Salah Tempat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.059687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-novel-klasik.md",
+      "title": "Klub Buku dan Misteri Pelangi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.060272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-obat-batuk-sirup.md",
+      "title": "Pelangi Sore dan Sirup Pengubah Suara",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.060845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-obat-nyamuk.md",
+      "title": "Pelangi Sore Dan Strategi Anti Nyamuk Yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.061404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-olahraga-tinju.md",
+      "title": "Pelangi Sore di Ring Tinju Kampung Tanjung",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.061903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-otak-yang-cerdas.md",
+      "title": "Misteri Pelangi Sore dan Otak Terlalu Cerdas",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.061903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.062905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-papan-reklame.md",
+      "title": "Petualangan Papan Reklame yang Salah Sasaran",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.062905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-paracetamol.md",
+      "title": "Pelangi Sore dan Misteri Obat yang Tak Terduga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.062905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-pasar-tradisional.md",
+      "title": "Pelangi Sore dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.064492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pedang-plastik.md",
+      "title": "Petualangan Gagal Seorang Ksatria di Taman Bermain",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.065411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pejalan-kaki.md",
+      "title": "Pelangi Sore dan Misteri Langkah Pejalan Kaki",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.065411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pembaca-berita.md",
+      "title": "Pelangi Sore dan Konspirasi Pembaca Berita",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.066413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-penemuan-bersejarah.md",
+      "title": "Penemuan Heboh di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.066413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pengetahuan-trivia.md",
+      "title": "Misteri Pelangi Sore dan Klub Trivia Terlarang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.067637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-penggemukan-ternak.md",
+      "title": "Strategi Berwarna untuk Peternakan Modern",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.067637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-penghuni-apartemen.md",
+      "title": "Pelangi di Atas Atap Apartemen",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.068982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-penghuni-gua.md",
+      "title": "Misteri Pelangi yang Tertahan di Pintu Gua",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.069738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-penjual-kaki-lima.md",
+      "title": "Rahasia Kaki Lima yang Memburu Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.070421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-penyakit-karangan.md",
+      "title": "Penyakit Pelangi di Desa Senja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.070929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-penyu.md",
+      "title": "Penyu yang Menolak Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.071494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perang-makanan.md",
+      "title": "Perang Makanan di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.071989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perayaan-tahun-baru.md",
+      "title": "Pelangi di Tengah Parade Kembang Api",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.073068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perbaikan-jalan.md",
+      "title": "Misteri Pelangi di Tengah Asap Aspal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.073564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-perbaikan-rumah.md",
+      "title": "Pelangi Sore dan Misteri Genteng Ungu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.074063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-percabangan-jalan-yang-membingungkan.md",
+      "title": "Pelangi Sore dan Labirin Jalan yang Mengecoh",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.074063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perikanan.md",
+      "title": "Klub Pelangi Sore dan Misteri Ikan yang Tak Mau Dipancing",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.074983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perisa-makanan-buatan.md",
+      "title": "Pelangi Sore dan Revolusi Es Krim Rasa Ajaib",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.074983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perjalaman-antariksa.md",
+      "title": "Misteri Pelangi Sore di Orbit Jupiter",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.075910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-perjalanan-darat.md",
+      "title": "Kehidupan di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.075910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-perjalanan-laut.md",
+      "title": "Pelangi Sore dan Kapal yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.077071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-perjalanan-udara.md",
+      "title": "Ketika Pelangi dan Pesawat Berkolaborasi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.077071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-permainan-kartu.md",
+      "title": "Turnamen Kartu di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.078084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-permainan-sulap.md",
+      "title": "Sulap Pelangi dan Rahasia Kopi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.078579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-permainan-ular-tangga.md",
+      "title": "Strategi Menghindari Ular Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.079065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-permen-coklat.md",
+      "title": "Festival Pelangi Sore dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.079561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-permen-rasa-baru.md",
+      "title": "Misteri Pelangi Sore dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.080333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-persaingan-antar-kementrian.md",
+      "title": "Perjuangan Epik untuk Hak Atas Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.080333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Hybrid dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.081335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Pelangi Sore dan Kacang Mangga yang Misterius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.081335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-pesawat-antik.md",
+      "title": "Misteri Pelangi Sore dan Pesawat Antik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.082767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pesta-tidak-jelas.md",
+      "title": "Misteri Pelangi Sore dan Undangan Pesta Paling Tidak Jelas",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.082767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-peta-dunia.md",
+      "title": "Warna-Warni Konspirasi di Tepi Desa",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.083938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-petir-menyambar.md",
+      "title": "Ketika Pelangi dan Petir Bekerjasama di Tengah Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.084563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-piano.md",
+      "title": "Konser di Ujung Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.085115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pikiran.md",
+      "title": "Pikiran yang Mengintip di Antara Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.085743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pintu-gerbang.md",
+      "title": "Pelangi Sore di Gerbang Keabadian",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.085743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-piring-terbang.md",
+      "title": "Sebuah Pelangi, Sebuah Piring Terbang, dan Sebuah Kesalahpahaman Besar di Tepi Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.086771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pisau.md",
+      "title": "Misteri Pelangi Sore dan Pisau yang Terlalu Tajam",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.087776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pistol-air.md",
+      "title": "Kompetisi Pistol Air di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.088284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-pizza.md",
+      "title": "Festival Pizza dan Fenomena Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.088781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-plester-luka.md",
+      "title": "Pelangi Sore dan Plester Luka di Tengah Konspirasi Warna-Warni",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.089334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-pohon-tertinggi.md",
+      "title": "Pelangi Sore dan Pohon Tertinggi dalam Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.089830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-politik-nasional.md",
+      "title": "Pelangi Sore di Atas Gedung Parlemen",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.090383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-pomade.md",
+      "title": "Misteri Pomade Pelangi di Sore Hari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.090383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-poster-pengumuman.md",
+      "title": "Misteri Pelangi Sore dan Poster Kehilangan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.090383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-printer-makanan-3D.md",
+      "title": "Makan Malam di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.092074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-procrastination.md",
+      "title": "Pelangi Sore dan Prokrastinasi Filosofis",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.092074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-protein-shake.md",
+      "title": "Resep Rahasia Kesuksesan Gym dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.093054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-pupuk-kandang.md",
+      "title": "Misteri Pelangi Sore di Lahan Kompos Desa Sukamaju",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.093576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-putri-duyung.md",
+      "title": "Pelangi Sore di Tengah Kompetisi Putri Duyung yang Terlalu Serius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.094128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rakit.md",
+      "title": "Rakit Pelangi dan Kompetisi Terbesar di Desa Tepi Danau",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.094128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rambu-lalu-lintas-baru.md",
+      "title": "Pelangi Sore dan Rambu Lalu Lintas yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.095155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.095155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-ramuan-minuman.md",
+      "title": "Rahasia Pelangi Sore di Warung Ramuan Pak Didi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.096467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-ransum-makanan.md",
+      "title": "Pelangi Sore di Tengah Ladang Ransum",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.096467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rasa-malas.md",
+      "title": "Misteri Pelangi Sore yang Selalu Miring",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.097470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rasa-penasaran.md",
+      "title": "Misteri Pelangi Sore dan Rasa Penasaran Tak Terbendung",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.097470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-rasi-bintang.md",
+      "title": "Klub Rasi Bintang dan Pelangi Sore yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.097470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rawa-yang-seram.md",
+      "title": "Pelangi Sore di Tengah Rawa dan Misteri yang Aneh",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.098470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rejeki-nomplok.md",
+      "title": "Keberuntungan yang Tersangkut di Ujung Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.099525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-reklamasi-pantai.md",
+      "title": "Skandal Pelangi Sore di Tanah Reklamasi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.099525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rempah-rempah.md",
+      "title": "Di Balik Pelangi Sore dan Ramuan Rahasia Tukang Rempah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.100527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-rental-kendaraan-aneh.md",
+      "title": "Pelangi Sore di Atas Rental Kendaraan Paling Aneh di Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.101223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-resep-nenek.md",
+      "title": "Rahasia di Balik Pelangi Sore dan Puding Nostalgia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.102213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-restoran.md",
+      "title": "Restoran Pelangi Sore: Tempat Makan dengan Pesanan yang Selalu Terlambat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.102777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ribuan-akun-gmail.md",
+      "title": "Pelangi Sore dan Ribuan Akun Gmail yang Misterius",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.103314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-robot.md",
+      "title": "Robot yang Menuntut Hak Cipta Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.103314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rumah-kosong.md",
+      "title": "Misteri Pelangi di Rumah Nomor 17",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.103314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-rusa.md",
+      "title": "Rusa dan Pelangi Sore yang Bersekongkol",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.104842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sambal-pedas.md",
+      "title": "Strategi Rahasia Klub Pelangi Sambal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.105345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Terobsesi dengan Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.105345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sarung-tangan.md",
+      "title": "Misteri Pemuda dengan Sarung Tangan Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.106312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-science-fiction.md",
+      "title": "Institut Pelangi Sore dan Rahasia Foton Pembangkang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.106862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sejarah.md",
+      "title": "Misteri Pelangi Sore dan Rahasia Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.107415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia di Balik Spektrum Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.107415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-selfie.md",
+      "title": "Dilema Fotogenik di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.108534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-semak-belukar.md",
+      "title": "Misteri Pelangi Sore di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.108534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-semboyan-perusahaan.md",
+      "title": "Perusahaan Pelangi Sore Paling Jujur di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.109515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-senapan-mainan.md",
+      "title": "Kompetisi Menembak Pelangi yang Sangat Tidak Resmi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.109990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-seniman-jalanan.md",
+      "title": "Pelangi Sore dan Seniman Jalanan yang Menolak Senja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.110712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi yang Memahami Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.110712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sepatu-roda.md",
+      "title": "Perburuan Sepatu Roda di Bawah Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.111715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Pelangi yang Tidak Menyerah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.111715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-serangan-hama.md",
+      "title": "Misteri Pelangi Sore dan Invasi Serangga Berperilaku Aneh",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.111715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-serangga.md",
+      "title": "Keajaiban Lembah Pelangi Serangga",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.113118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-siaran-radio.md",
+      "title": "Stasiun Radio dengan Frekuensi Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.113118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sinar-laser.md",
+      "title": "Klub Eksklusif Pengamat Pelangi Laser",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.113118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-singkongubi.md",
+      "title": "Singkong Karamel dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.114949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sinyal-asap.md",
+      "title": "Kompetisi Pelangi dan Sinyal Asap: Kisah Strategi yang Mengherankan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.115951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sirkus.md",
+      "title": "Sirkus Pelangi yang Hampir Membahayakan Seluruh Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.116970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sistem-operasi-DOS.md",
+      "title": "Pelangi Sore dan Sistem Operasi DOS dalam Kompetisi Pemrograman Teraneh di Dunia",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.118398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sketsa-wajah.md",
+      "title": "Pelangi Sore dan Wajah yang Tertinggal di Langit",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.118398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Dicerminkan di Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.119413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-soto-jenis-baru.md",
+      "title": "Pelangi di Atas Mangkok Soto",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.120427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-sound-effects.md",
+      "title": "Pelangi Sore dan Misteri Efek Suara di Padang Parkir",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.120427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-spidol-warna.md",
+      "title": "Perburuan Pelangi Sore dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.120427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pelangi Sore dan Eksperimen Lapangan Kelas Tiga-B",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.121450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-suara-atau-jejak-hewan.md",
+      "title": "Detektif Jejak Pelangi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.122467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-suara-bising.md",
+      "title": "Konser Pelangi dan Orkestra Kompresor",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.122467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-suara-jangkrik.md",
+      "title": "Misteri Pelangi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.123463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sumber-energi.md",
+      "title": "Revolusi Energi dari Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.123463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sumpit.md",
+      "title": "Warung Makan dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.124465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sungai.md",
+      "title": "Rahasia Pelangi Sore dan Kompetisi Memancing Paling Aneh di Desa Sungai Tepi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.124465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-sunyi-senyap.md",
+      "title": "Pelangi yang Terlalu Serius dan Keheningan yang Tersinggung",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.125499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-supermarket.md",
+      "title": "Pelangi, Diskon, dan Dilema Roti Gandum",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.126714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-supernova-bintang.md",
+      "title": "Supernova di Tengah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.127770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-surat-dalam-botol.md",
+      "title": "Misteri Pelangi Sore dan Botol Berisi Surat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.127770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-surplus-panen.md",
+      "title": "Festival Pelangi dan Misteri Panen Melimpah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.128677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-suvenir-wisata.md",
+      "title": "Misteri Pelangi Sore dan Suvenir Beraneka Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.128677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-taman-bunga-liar.md",
+      "title": "Misteri Pelangi Sore di Taman Bunga Liar",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.129710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tambak-ikan.md",
+      "title": "Misteri Pelangi yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.129710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tanaman-karnivora.md",
+      "title": "Kebun Pelangi dan Kompetisi Tanaman Karnivora Nasional",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.130806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-tanaman-langka.md",
+      "title": "Misteri Pelangi Sore dan Tanaman Langka yang Tak Tahan Kritik",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.130806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rahasia di Balik Pelangi Sore yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.131834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-tanda-baca-tambahan.md",
+      "title": "Misteri Pelangi Sore dan Tanda Baca yang Hilang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.132388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tanda-tangan.md",
+      "title": "Pelangi Sore dan Kontrak yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.132388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tarian-hujan.md",
+      "title": "Ketika Pelangi dan Hujan Berkonspirasi dalam Sebuah Kompetisi Tari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.133370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-tas-belanja.md",
+      "title": "Pelangi Sore dan Tas Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.133370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tata-bahasa.md",
+      "title": "Pelangi Sore dan Seminar Gramatika",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.133370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-teka-teki.md",
+      "title": "Misteri Pelangi Sore yang Tidak Pernah Berulang",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.134810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-telegram.md",
+      "title": "Misteri Telegram dan Pelangi yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.135409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-telepati.md",
+      "title": "Telepati dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.135966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-telur-mata-sapi.md",
+      "title": "Rahasia Telur Mata Sapi di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.135966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tenaga-nuklir.md",
+      "title": "Pelangi Sore di Tengah Krisis Nuklir yang Tidak Sengaja",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.136911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-teropong.md",
+      "title": "Misteri Pelangi Sore dan Teropong Warisan Kakek Jaya",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.137469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tersandung.md",
+      "title": "Klub Pecinta Pelangi dan Sepatu Licin",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.137469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tidur.md",
+      "title": "Tidur Siang yang Dicurigai Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.137469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-toko-buku-loak.md",
+      "title": "Misteri Pelangi Sore di Antara Rak Buku Bekas",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.138814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tokoh-figuran.md",
+      "title": "Pelangi Sore dan Misteri Tokoh Figuran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.139646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pelangi Sore dan Tombol Setuju dalam Aplikasi Pencari Kebahagiaan",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.140950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-traktiran.md",
+      "title": "Traktiran Pelangi Sore dan Insiden Kue Stroberi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.141484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-traktor.md",
+      "title": "Traktor yang Mengejar Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.141484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-trenggiling.md",
+      "title": "Trenggiling dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.141484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-tulisan-sandi.md",
+      "title": "Misteri Pelangi Sore dan Pesan Rahasia di Tengah Lapangan Golf",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.142992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-turis-dari-planet-lain.md",
+      "title": "Pelangi Sore dan Rahasia di Balik Tumpukan Koper",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.142992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-udara-pegunungan.md",
+      "title": "Keajaiban Pelangi Sore di Desa Tersembunyi",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.143994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-ukiran-tangan.md",
+      "title": "Misteri Pelangi Sore dan Ukiran Tangan di Desa Cerah",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.143994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-vampir.md",
+      "title": "Vampir, Pelangi, dan Doktrin Sore Hari",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.145211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-vitamin-C.md",
+      "title": "Misteri Pelangi Sore dan Jeruk yang Terlalu Asam",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.145211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-waktu.md",
+      "title": "Klub Pecinta Waktu dan Pelangi Sore",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.146214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-warung-pojok.md",
+      "title": "Pelangi Sore di Warung Pojok yang Tersesat",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.147217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Perawatan Rambut Purnama",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.147798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-wisata-alam.md",
+      "title": "Misteri Pelangi Sore di Bukit Gugus Warna",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.148412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-wisata-kota.md",
+      "title": "Wisata Pelangi dan Misteri Pemandu Tak Tampak",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.149200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pelangi-sore-zebra.md",
+      "title": "Zebra yang Menolak Menjadi Hitam-Putih",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.149200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pelangi-sore-zombie.md",
+      "title": "Pelangi Sore dan Revolusi Zombie di Taman Kota",
+      "path": "chatgpt/benda/Pelangi Sore/pelangi-sore-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.149200+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1770,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1770,
+  "lastUpdated": "2025-05-09T03:23:06.317268+00:00"
+}

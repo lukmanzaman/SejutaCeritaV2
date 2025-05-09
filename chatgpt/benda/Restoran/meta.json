@@ -1,0 +1,3512 @@
+{
+  "name": "Restoran",
+  "path": "chatgpt/benda/Restoran",
+  "files": [
+    {
+      "name": "restoran-Ayam.md",
+      "title": "Restoran Ayam dan Seni Menipu Lidah",
+      "path": "chatgpt/benda/Restoran/restoran-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.014237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Balon-Udara.md",
+      "title": "Restoran Terbang dan Seni Memasak di Atas Awan",
+      "path": "chatgpt/benda/Restoran/restoran-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.014237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Ban-Bekas.md",
+      "title": "Restoran Ban Bekas dan Filosofi Rasa yang Mengejutkan",
+      "path": "chatgpt/benda/Restoran/restoran-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.015157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Bantal-Guling.md",
+      "title": "Restoran Bantal Guling dan Dilema Kepala Chef",
+      "path": "chatgpt/benda/Restoran/restoran-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.015157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Batu-Bata.md",
+      "title": "Makan Malam di Antara Batu Bata",
+      "path": "chatgpt/benda/Restoran/restoran-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.016164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Bawang-Putih.md",
+      "title": "Bawang Putih yang Memulai Revolusi Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.016164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Bebek.md",
+      "title": "Bebek-Bebek dan Restoran yang Nyaris Meledak",
+      "path": "chatgpt/benda/Restoran/restoran-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.016164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Beras.md",
+      "title": "Restoran Beras dengan Menu yang Melewati Batas Waktu",
+      "path": "chatgpt/benda/Restoran/restoran-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.017166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Botol-Kaca.md",
+      "title": "Restoran Botol Kaca dan Filosofi Rasa yang Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.017703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Buku-Catatan.md",
+      "title": "Kegilaan Kuliner di Restoran Rasa Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.017703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Bunga-Mawar.md",
+      "title": "Restoran Mawar Lezat",
+      "path": "chatgpt/benda/Restoran/restoran-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.017703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Cendol.md",
+      "title": "Ketika Restoran Beradu dengan Cendol",
+      "path": "chatgpt/benda/Restoran/restoran-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.018705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Cermin.md",
+      "title": "Restoran Terkecil di Dunia dengan Cermin Ajaib",
+      "path": "chatgpt/benda/Restoran/restoran-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.018705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Cokelat-Batangan.md",
+      "title": "Restoran Rahasia dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Restoran/restoran-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.019849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Daftar-belanja.md",
+      "title": "Hidup dan Daftar Belanja yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Restoran/restoran-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.019849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Dasi-Kupu-kupu.md",
+      "title": "Restoran Kupu-Kupu dan Misteri Dasi Elegan",
+      "path": "chatgpt/benda/Restoran/restoran-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.019849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Donat.md",
+      "title": "Restoran Donat dan Konspirasi Lubang Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.020851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Drama-Radio.md",
+      "title": "Restoran dengan Bumbu Frekuensi FM",
+      "path": "chatgpt/benda/Restoran/restoran-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.021550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Ember-air.md",
+      "title": "Restoran dan Ember Air yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.021550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Gamelan.md",
+      "title": "Restoran Gamelan dan Hidangan Irama",
+      "path": "chatgpt/benda/Restoran/restoran-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.021550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Gelas.md",
+      "title": "Restoran Gelas Pecah dan Pelanggan yang Bingung",
+      "path": "chatgpt/benda/Restoran/restoran-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.022830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Gudang.md",
+      "title": "Restoran Gudang dan Teori Konspirasi Saus Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.022830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Halaman-rumah.md",
+      "title": "Restoran Halaman yang Memutarbalikkan Selera",
+      "path": "chatgpt/benda/Restoran/restoran-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.022830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Ikan-tuna.md",
+      "title": "Restoran Tuna dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Restoran/restoran-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.023833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Jalan-Setapak.md",
+      "title": "Restoran Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.023833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Jam-Dinding.md",
+      "title": "Restoran dengan Jam Dinding yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Restoran/restoran-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.025043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Jendela.md",
+      "title": "Restoran dengan Jendela yang Selalu Tertutup",
+      "path": "chatgpt/benda/Restoran/restoran-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.025043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Jeruk.md",
+      "title": "Restoran Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.025808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kacang.md",
+      "title": "Kekacauan di Restoran Kacang",
+      "path": "chatgpt/benda/Restoran/restoran-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.026430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Kalkulator.md",
+      "title": "Restoran yang Menghitung Rasa",
+      "path": "chatgpt/benda/Restoran/restoran-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.026430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kambing.md",
+      "title": "Masalah Besar di Restoran Berbintang Lima",
+      "path": "chatgpt/benda/Restoran/restoran-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.027286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Kasur.md",
+      "title": "Restoran Kasur dan Seni Menghidangkan Tidur",
+      "path": "chatgpt/benda/Restoran/restoran-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.027286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kebun-binatang.md",
+      "title": "Restoran Safari dan Kebun Binatang dengan Menu Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.028288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Keju.md",
+      "title": "Restoran Misteri Keju dan Nostalgia Parmesan",
+      "path": "chatgpt/benda/Restoran/restoran-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.028288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kendi-Tanah-Liat.md",
+      "title": "Restoran Tersukses yang Tak Pernah Menyajikan Makanan",
+      "path": "chatgpt/benda/Restoran/restoran-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.029326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Kentang-Goreng.md",
+      "title": "Misteri Restoran Kentang Goreng Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.029326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kerajinan-tangan.md",
+      "title": "Restoran Seni dan Misteri Kertas Origami",
+      "path": "chatgpt/benda/Restoran/restoran-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.030157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Keranjang.md",
+      "title": "Restoran Keranjang Khayangan",
+      "path": "chatgpt/benda/Restoran/restoran-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.030157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kereta-Api.md",
+      "title": "Restoran Lezat di Atas Rel",
+      "path": "chatgpt/benda/Restoran/restoran-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.030157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kertas.md",
+      "title": "Restoran Terbaik di Kota yang Hanya Menyajikan Kertas",
+      "path": "chatgpt/benda/Restoran/restoran-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.031159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kipas-Angin.md",
+      "title": "Restoran yang Menyajikan Angin Segar",
+      "path": "chatgpt/benda/Restoran/restoran-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.031872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kopi-Bubuk.md",
+      "title": "Restoran Kopi Bubuk dan Seni Menghancurkan Harapan",
+      "path": "chatgpt/benda/Restoran/restoran-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.031872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Korek-Api.md",
+      "title": "Restoran yang Menghidupkan Korek Api",
+      "path": "chatgpt/benda/Restoran/restoran-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.031872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Kue-lebaran.md",
+      "title": "Restoran Rasa Tak Tercerna",
+      "path": "chatgpt/benda/Restoran/restoran-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.031872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Kunci-Gembok.md",
+      "title": "Restoran dan Kunci Gembok Kebahagiaan",
+      "path": "chatgpt/benda/Restoran/restoran-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.033330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Lampu-Minyak.md",
+      "title": "Restoran Lampu Minyak dan Keajaiban yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Restoran/restoran-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.033330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Lem-Uhu.md",
+      "title": "Restoran dan Misteri Lem Uhu",
+      "path": "chatgpt/benda/Restoran/restoran-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.033330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Lilin.md",
+      "title": "Lilin dan Restoran yang Menyala",
+      "path": "chatgpt/benda/Restoran/restoran-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.034541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Lonceng.md",
+      "title": "Restoran Lonceng Abadi dan Misteri Menu Tanpa Bunyi",
+      "path": "chatgpt/benda/Restoran/restoran-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.035208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Madu-Murni.md",
+      "title": "Restoran Rasa Tak Terlihat dan Keajaiban Madu Murni",
+      "path": "chatgpt/benda/Restoran/restoran-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.035208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Mainan-Anak-anak.md",
+      "title": "Restoran Mainan dan Dilema Si Gorila Plastik",
+      "path": "chatgpt/benda/Restoran/restoran-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.036090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Mangga.md",
+      "title": "Restoran dan Mangga yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.036090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Meja.md",
+      "title": "Restoran dan Meja yang Berhubungan Rumit",
+      "path": "chatgpt/benda/Restoran/restoran-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.036983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Menu-sarapan.md",
+      "title": "Restoran dengan Menu Sarapan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Restoran/restoran-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.036983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Mie-Instan.md",
+      "title": "Restoran Mie Instan dan Rahasia di Balik Kuahnya",
+      "path": "chatgpt/benda/Restoran/restoran-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.036983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Nanas-Kaleng.md",
+      "title": "Restoran Bintang Lima yang Terjebak dalam Dilema Nanas Kaleng",
+      "path": "chatgpt/benda/Restoran/restoran-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.037985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Nyamuk.md",
+      "title": "Restoran dengan Masalah Terbang",
+      "path": "chatgpt/benda/Restoran/restoran-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.039104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Obeng.md",
+      "title": "Restoran Rahasia dan Obeng yang Menentukan Takdir",
+      "path": "chatgpt/benda/Restoran/restoran-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.039104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Oreo.md",
+      "title": "Restoran Khusus Oreo dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.039104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Pakan-Ternak.md",
+      "title": "Restoran Gourmet untuk Pelanggan Berkaki Empat",
+      "path": "chatgpt/benda/Restoran/restoran-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.040106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Paku.md",
+      "title": "Restoran dengan Rasa Besi di Ujung Lidah",
+      "path": "chatgpt/benda/Restoran/restoran-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.040106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Panci.md",
+      "title": "Restoran Misterius dan Panci yang Mengubah Hidangan",
+      "path": "chatgpt/benda/Restoran/restoran-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.041203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Patung.md",
+      "title": "Restoran dan Patung yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Restoran/restoran-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.041203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Pelelangan.md",
+      "title": "Hidangan Tak Terlihat di Lelang Restoran Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.042415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Permen-Karet.md",
+      "title": "Restoran dengan Menu Spesial yang Harus Dikunyah Selamanya",
+      "path": "chatgpt/benda/Restoran/restoran-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.042415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Piring.md",
+      "title": "Restoran yang Melegenda Berkat Piring Kosong",
+      "path": "chatgpt/benda/Restoran/restoran-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.043549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Pisang.md",
+      "title": "Pisang dalam Hidangan Tiga Bintang",
+      "path": "chatgpt/benda/Restoran/restoran-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.043549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Pohon-kelapa.md",
+      "title": "Restoran dengan Menu Pohon Kelapa Eksklusif",
+      "path": "chatgpt/benda/Restoran/restoran-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.044584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Roti-Bakar.md",
+      "title": "Roti Bakar yang Membakar Ambisi",
+      "path": "chatgpt/benda/Restoran/restoran-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.044584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Roti-Tawar.md",
+      "title": "Restoran Roti Tawar dan Seni Mengisi Kekosongan",
+      "path": "chatgpt/benda/Restoran/restoran-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.045659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sabun.md",
+      "title": "Restoran Sabun Sabda Sabri",
+      "path": "chatgpt/benda/Restoran/restoran-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.045659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Sandal-Jepit.md",
+      "title": "Restoran Sandal Jepit dan Masalah Rasa Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.046663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Sapi.md",
+      "title": "Restoran dan Sapi yang Memiliki Gelar Doktor di Bidang Gastronomi",
+      "path": "chatgpt/benda/Restoran/restoran-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.046663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sapu-Lidi.md",
+      "title": "Restoran Lidiku, Tempat Unik dengan Filosofi yang Menyapu",
+      "path": "chatgpt/benda/Restoran/restoran-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.047798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Selai-Kacang.md",
+      "title": "Kejadian Luar Biasa di Restoran Selai Kacang",
+      "path": "chatgpt/benda/Restoran/restoran-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.047798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Selang-Air.md",
+      "title": "Misteri Selang Air di Restoran Tepi Jalan",
+      "path": "chatgpt/benda/Restoran/restoran-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.047798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Semangka.md",
+      "title": "Restoran Semangka dan Misteri Piring Kosong",
+      "path": "chatgpt/benda/Restoran/restoran-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.048815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Sendok-garpu.md",
+      "title": "Restoran Berkonsep dan Sendok Garpu yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Restoran/restoran-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.048815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sepatu.md",
+      "title": "Sepatu di Meja Tamu Nomor Tiga",
+      "path": "chatgpt/benda/Restoran/restoran-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.049836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Setrika.md",
+      "title": "Restoran Setrika Panas dan Seni Kuliner yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.049836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sikat-Gigi.md",
+      "title": "Restoran Bintang Lima dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Restoran/restoran-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.049836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sisir.md",
+      "title": "Restoran Sisir dan Mitos Rambut yang Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.050860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Sofa.md",
+      "title": "Sofa yang Menyantap Hidup",
+      "path": "chatgpt/benda/Restoran/restoran-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.050860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sosis.md",
+      "title": "Restoran yang Mengklaim Sosis Lebih Pintar dari Pelanggan",
+      "path": "chatgpt/benda/Restoran/restoran-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.052102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Sprei.md",
+      "title": "Restoran dan Dilema Sprei Beraroma Lemon",
+      "path": "chatgpt/benda/Restoran/restoran-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.052719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Susu-Kaleng.md",
+      "title": "Restoran Susu Kaleng dan Misteri Sapi yang Menghilang",
+      "path": "chatgpt/benda/Restoran/restoran-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.052719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Tanaman-hias.md",
+      "title": "Restoran yang Tidak Bisa Membiarkan Tanaman Hias Hidup Tenang",
+      "path": "chatgpt/benda/Restoran/restoran-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.052719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Tas-Sekolah.md",
+      "title": "Misi Rahasia Tas Sekolah di Restoran Lima Bintang",
+      "path": "chatgpt/benda/Restoran/restoran-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.053721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Teh-Hijau.md",
+      "title": "Teh Hijau dan Restoran dengan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.054435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Telur-Asin.md",
+      "title": "Restoran Telur Asin dan Revolusi Menu Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.054435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Tempe-Bacem.md",
+      "title": "Restoran Bacem dan Misteri Rasa yang Menghilang",
+      "path": "chatgpt/benda/Restoran/restoran-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.054435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Terompet.md",
+      "title": "Restoran dan Terompet yang Mengubah Nasib",
+      "path": "chatgpt/benda/Restoran/restoran-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.054435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Topi-Jerami.md",
+      "title": "Makan Siang di Restoran dan Misteri Topi Jerami",
+      "path": "chatgpt/benda/Restoran/restoran-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.055908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Uang-receh.md",
+      "title": "Restoran Koin dan Ketidaknyamanan yang Elegan",
+      "path": "chatgpt/benda/Restoran/restoran-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.055908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Udang-Goreng.md",
+      "title": "Udang Goreng dan Restoran dengan Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.055908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-Wortel.md",
+      "title": "Misteri Wortel Renyah di Restoran Tepi Kota",
+      "path": "chatgpt/benda/Restoran/restoran-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.057156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-Yoghurt.md",
+      "title": "Restoran Yoghurt dan Kompetisi Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Restoran/restoran-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.057156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-action-figure.md",
+      "title": "Restoran Terbaik untuk Action Figure yang Sangat Lapar",
+      "path": "chatgpt/benda/Restoran/restoran-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.058497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-akrobat.md",
+      "title": "Restoran Piring Bergoyang",
+      "path": "chatgpt/benda/Restoran/restoran-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.058497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-akuarium.md",
+      "title": "Makan Malam di Restoran dengan Akuarium yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.058497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-album-foto.md",
+      "title": "Restoran Rahasia dan Album Foto Penuh Misteri",
+      "path": "chatgpt/benda/Restoran/restoran-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.059499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-alien-miskroskopis.md",
+      "title": "Restoran Terkecil di Dunia dan Masalah Alien Mikroskopis",
+      "path": "chatgpt/benda/Restoran/restoran-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.059499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-alternatif-dari-internet.md",
+      "title": "Restoran Cloud Tanpa Internet",
+      "path": "chatgpt/benda/Restoran/restoran-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.060669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-alun-alun.md",
+      "title": "Warung di Tengah Alun-Alun yang Menjual Menu Tak Terjamah Logika",
+      "path": "chatgpt/benda/Restoran/restoran-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.060669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-alur-cerita.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Dipesan",
+      "path": "chatgpt/benda/Restoran/restoran-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.061395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-anggota-DPR.md",
+      "title": "Restoran yang Tidak Terlihat dan Wakil Rakyat yang Terlalu Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.061395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-angin-ribut.md",
+      "title": "Restoran di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Restoran/restoran-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.061395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-angin.md",
+      "title": "Angin dan Restoran yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.062690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-anjing-laut.md",
+      "title": "Restoran Spesialisasi Sup Rumput Laut dan Pelanggan yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.063246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-arsip-digital.md",
+      "title": "Arsip Digital dan Restoran Rahasia di Balik Menu",
+      "path": "chatgpt/benda/Restoran/restoran-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.063842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Dapur",
+      "path": "chatgpt/benda/Restoran/restoran-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.063842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-asam-cuka.md",
+      "title": "Restoran Rahasia yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.064844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-asuransi-yang-tidak-umum.md",
+      "title": "Polis Santapan dan Dapur Ketidakpastian",
+      "path": "chatgpt/benda/Restoran/restoran-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.065255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-audisi-superhero.md",
+      "title": "Restoran Pahlawan dan Koki Bertopeng",
+      "path": "chatgpt/benda/Restoran/restoran-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.065255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-awan-mendung.md",
+      "title": "Restoran dan Awan Mendung yang Selalu Salah Tanggal",
+      "path": "chatgpt/benda/Restoran/restoran-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.065255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Restoran/restoran-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.066257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-badai-salju.md",
+      "title": "Restoran Terkutuk di Tengah Badai Salju",
+      "path": "chatgpt/benda/Restoran/restoran-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.067025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bajak-laut.md",
+      "title": "Perburuan Sendok di Restoran Bajak Laut",
+      "path": "chatgpt/benda/Restoran/restoran-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.067025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-baju-baru.md",
+      "title": "Restoran yang Mengharamkan Baju Baru",
+      "path": "chatgpt/benda/Restoran/restoran-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.067025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-baju-bekas.md",
+      "title": "Restoran Tersembunyi dan Rahasia Baju Bekas",
+      "path": "chatgpt/benda/Restoran/restoran-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.068027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-baju-hazmat.md",
+      "title": "Restoran Hazmat dan Masalah Roti Panggang yang Tidak Pernah Gosong",
+      "path": "chatgpt/benda/Restoran/restoran-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.068027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bakso.md",
+      "title": "Restoran Bakso dan Misteri Rasa Tak Terjelaskan",
+      "path": "chatgpt/benda/Restoran/restoran-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.069226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-balsem-gosok.md",
+      "title": "Restoran yang Menyembuhkan Segala Rasa Sakit",
+      "path": "chatgpt/benda/Restoran/restoran-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.069226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-banjir.md",
+      "title": "Restoran Terapung dan Menu yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Restoran/restoran-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.069226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Restoran Rasa Tak Terlihat dan Perangkap Pisang Online",
+      "path": "chatgpt/benda/Restoran/restoran-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.070420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-barang-retro.md",
+      "title": "Restoran Nostalgia dan Mesin Ketik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Restoran/restoran-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.070420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-barang-teraneh-yang-dijual-online.md",
+      "title": "Kafe Sulap dan Celana Anti-Gravitasi",
+      "path": "chatgpt/benda/Restoran/restoran-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.070420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bayangan.md",
+      "title": "Restoran Bayangan dan Seni Kuliner yang Menghilang",
+      "path": "chatgpt/benda/Restoran/restoran-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.071422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bedak-talkum.md",
+      "title": "Restoran Bedak Talkum: Aroma yang Menggetarkan Jiwa",
+      "path": "chatgpt/benda/Restoran/restoran-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.071422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bekal-makanan.md",
+      "title": "Restoran Rasa Bekal: Inovasi yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.072623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bekal-piknik.md",
+      "title": "Restoran Piknik dan Misteri Bekal yang Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.072623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-belalang.md",
+      "title": "Restoran Belalang dan Strategi Spesialnya",
+      "path": "chatgpt/benda/Restoran/restoran-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.072623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-belanja-bulanan.md",
+      "title": "Petualangan Supermarket dan Restoran Tepian Logika",
+      "path": "chatgpt/benda/Restoran/restoran-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.073626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-benda-luar-angkasa-supermassive.md",
+      "title": "Restoran Terbesar di Alam Semesta yang Tidak Bisa Menyajikan Es Teh Manis",
+      "path": "chatgpt/benda/Restoran/restoran-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.073626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-berenang.md",
+      "title": "Restoran Renang dan Filosofi Hidup",
+      "path": "chatgpt/benda/Restoran/restoran-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.073626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-berita-dunia.md",
+      "title": "Restoran yang Membenahi Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.074921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-berjalan-mundur.md",
+      "title": "Restoran Satu Arah yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.075996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-berkedip.md",
+      "title": "Restoran Misterius dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Restoran/restoran-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.075996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-berkemah.md",
+      "title": "Perkemahan Gourmet dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.075996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-berkeringat.md",
+      "title": "Restoran yang Membuat Pelanggan Berkeringat",
+      "path": "chatgpt/benda/Restoran/restoran-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.076999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-berlari.md",
+      "title": "Restoran Lari Lari",
+      "path": "chatgpt/benda/Restoran/restoran-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.076999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bernyanyi.md",
+      "title": "Restoran yang Mengubah Lagu Jadi Hidangan",
+      "path": "chatgpt/benda/Restoran/restoran-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.078303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bersih-bersih-mingguan.md",
+      "title": "Panduan Rahasia Membersihkan Restoran dan Keajaiban Mingguan yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.078303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bersin.md",
+      "title": "Restoran dengan Menu yang Bersin",
+      "path": "chatgpt/benda/Restoran/restoran-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.078303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-beruang.md",
+      "title": "Beruang yang Tahu Menu Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.079565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bicara-cepat.md",
+      "title": "Restoran dan Badai Kata-Kata di Meja 13",
+      "path": "chatgpt/benda/Restoran/restoran-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.079565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bintang-jatuh.md",
+      "title": "Restoran Tersukses di Dunia Berkat Bintang Jatuh",
+      "path": "chatgpt/benda/Restoran/restoran-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.079565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-bintang-laut.md",
+      "title": "Restoran dengan Menu Bintang Laut",
+      "path": "chatgpt/benda/Restoran/restoran-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.080566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-biografi.md",
+      "title": "Kisah Chef Tanpa Resep dan Restoran Biografi",
+      "path": "chatgpt/benda/Restoran/restoran-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.080566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bioluminescence.md",
+      "title": "Restoran Cahaya yang Memukau",
+      "path": "chatgpt/benda/Restoran/restoran-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.081834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-biskuit.md",
+      "title": "Restoran Biskuit dan Kisah Tentang Meja Nomor Tujuh",
+      "path": "chatgpt/benda/Restoran/restoran-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.081834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bisnis-kripto-abal-abal.md",
+      "title": "Restoran Rasa Tak Terlihat dan Mata Uang Kripto Pura-Pura",
+      "path": "chatgpt/benda/Restoran/restoran-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.081834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bola-plastik.md",
+      "title": "Warung Bola Plastik dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.083029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bonus-pembelian.md",
+      "title": "Restoran Bonus yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.083029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-buah-ara.md",
+      "title": "Restoran Buah Ara dan Rahasia di Balik Daun",
+      "path": "chatgpt/benda/Restoran/restoran-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.083029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-buah-labu.md",
+      "title": "Restoran dan Misteri Buah Labu Terlarang",
+      "path": "chatgpt/benda/Restoran/restoran-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.084048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-buah-segar.md",
+      "title": "Restoran Buah dan Perjuangan Melawan Misteri Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.084048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-budaya-amerika-americana.md",
+      "title": "Makan Malam di Restoran 66: Petualangan Kuliner Absurd di Negeri Americana",
+      "path": "chatgpt/benda/Restoran/restoran-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.085073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-budaya-jepang.md",
+      "title": "Restoran dengan Menu yang Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.085073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-budaya-mesir-kuno.md",
+      "title": "Restoran Rahasia Firaun dan Keajaiban Menu Papirus",
+      "path": "chatgpt/benda/Restoran/restoran-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.086098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-budaya-mesopotamia-kuno.md",
+      "title": "Restoran Misteri dalam Gaya Mesopotamia",
+      "path": "chatgpt/benda/Restoran/restoran-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.086098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-budaya-viking.md",
+      "title": "Restoran Viking dan Kode Etik Salad",
+      "path": "chatgpt/benda/Restoran/restoran-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.087123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Restoran Panduan Makan yang Tak Terbaca",
+      "path": "chatgpt/benda/Restoran/restoran-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.087123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-bulan-purnama.md",
+      "title": "Restoran Bulan Purnama dan Sup yang Memantulkan Cahaya",
+      "path": "chatgpt/benda/Restoran/restoran-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.088214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-burung-bangau.md",
+      "title": "Filosofi Saus Bangau di Restoran Pinggir Danau",
+      "path": "chatgpt/benda/Restoran/restoran-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.088214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-burung-merak.md",
+      "title": "Burung Merak yang Menjadi Manajer Restoran",
+      "path": "chatgpt/benda/Restoran/restoran-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.088214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-burung-merpati-pos.md",
+      "title": "Restoran Rasa Pos yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.089279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-burung-pemakan-bangkai.md",
+      "title": "Restoran Eksklusif dan Burung Pemakan Bangkai yang Terlalu Jujur",
+      "path": "chatgpt/benda/Restoran/restoran-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.089279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-burung-unta.md",
+      "title": "Restoran Rahasia Burung Unta",
+      "path": "chatgpt/benda/Restoran/restoran-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.090300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-cabai.md",
+      "title": "Restoran Pedas yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Restoran/restoran-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.090300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-catatan-kecil.md",
+      "title": "Restoran Paling Sibuk yang Tidak Pernah Menyajikan Apa Pun",
+      "path": "chatgpt/benda/Restoran/restoran-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.090300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-cegukan.md",
+      "title": "Restoran yang Menyediakan Cegukan",
+      "path": "chatgpt/benda/Restoran/restoran-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.091325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Restoran All-You-Can-Eat Terbaik di Middle-earth",
+      "path": "chatgpt/benda/Restoran/restoran-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.091325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-cerita-pendek.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Bisa Dipilih",
+      "path": "chatgpt/benda/Restoran/restoran-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.092425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-cerobong-asap.md",
+      "title": "Restoran Asap Asli yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.092425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Termahal dan Restoran dengan Kursi Cadangan",
+      "path": "chatgpt/benda/Restoran/restoran-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.092425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-danau.md",
+      "title": "Restoran Terapung dan Misteri Ikan Berbisik",
+      "path": "chatgpt/benda/Restoran/restoran-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.093450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-daur-ulang.md",
+      "title": "Restoran Daur Ulang dengan Rasa yang Tak Biasa",
+      "path": "chatgpt/benda/Restoran/restoran-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.093450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-desain-font.md",
+      "title": "Restoran Helvetica dan Masalah Tipografi Sup Ayam",
+      "path": "chatgpt/benda/Restoran/restoran-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.094474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-desain-logo.md",
+      "title": "Restoran dengan Logo Tak Berbentuk",
+      "path": "chatgpt/benda/Restoran/restoran-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.094474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-dinding-tembok.md",
+      "title": "Restoran dengan Menu Rahasia yang Tertulis di Dinding",
+      "path": "chatgpt/benda/Restoran/restoran-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.095499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-donasisumbangan.md",
+      "title": "Restoran Amal dengan Menu yang Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.095499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-dosen-filsafat.md",
+      "title": "Filosofi di Atas Piring",
+      "path": "chatgpt/benda/Restoran/restoran-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.095499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-drama-berseri.md",
+      "title": "Restoran Drama Berseri dan Misteri Sup Hari Selasa",
+      "path": "chatgpt/benda/Restoran/restoran-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.096606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-drama-sekolah.md",
+      "title": "Restoran Terselubung dan Konflik Teater Kafetaria",
+      "path": "chatgpt/benda/Restoran/restoran-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.096606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-drum-alat-musik.md",
+      "title": "Restoran Rhapsody Ala Drumstick",
+      "path": "chatgpt/benda/Restoran/restoran-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.097631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ekonomi-global.md",
+      "title": "Restoran di Tengah Perang Ekonomi Sup Ayam",
+      "path": "chatgpt/benda/Restoran/restoran-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.097631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ensiklopedia.md",
+      "title": "Restoran Ensiklopedia dan Masakan yang Tak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Restoran/restoran-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.097631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-es-krim.md",
+      "title": "Kompetisi Chef Es Krim Paling Aneh di Restoran Paling Normal",
+      "path": "chatgpt/benda/Restoran/restoran-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.098656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-es-teh.md",
+      "title": "Kehebohan Es Teh dan Restoran yang Eksentrik",
+      "path": "chatgpt/benda/Restoran/restoran-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.099680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-etalase-toko.md",
+      "title": "Restoran Tersembunyi di Balik Etalase Toko Kain",
+      "path": "chatgpt/benda/Restoran/restoran-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.099680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-fairytaledongeng.md",
+      "title": "Restoran Rahasia Raja Kurcaci",
+      "path": "chatgpt/benda/Restoran/restoran-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.099680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-fans-club.md",
+      "title": "Klub Penggemar Sup Misterius dan Restoran yang Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.100778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-fenomena-pasang-surut.md",
+      "title": "Restoran Pasang Surut dan Keajaiban Kuliner yang Menghilang",
+      "path": "chatgpt/benda/Restoran/restoran-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.100778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-film-berbiaya-murah.md",
+      "title": "Restoran Tak Terlihat dan Film yang Nyaris Tak Ada",
+      "path": "chatgpt/benda/Restoran/restoran-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.101805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-film-kartun.md",
+      "title": "Restoran yang Hanya Menyediakan Makanan dari Film Kartun",
+      "path": "chatgpt/benda/Restoran/restoran-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.101805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-firaun-mesir.md",
+      "title": "Raja Firaun dan Restoran Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.101805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-fosil.md",
+      "title": "Fosil Ayam Goreng dan Restoran Paling Purba",
+      "path": "chatgpt/benda/Restoran/restoran-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.102829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-funitur-jenis-baru.md",
+      "title": "Restoran yang Menyajikan Kursi sebagai Hidangan Utama",
+      "path": "chatgpt/benda/Restoran/restoran-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.102829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-galaksi-bintang.md",
+      "title": "Restoran Terbaik di Galaksi yang Tidak Pernah Anda Dengar",
+      "path": "chatgpt/benda/Restoran/restoran-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.103854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-game-komputer.md",
+      "title": "Restoran Pixel Rasa dan Level Tersulit dalam Hidup",
+      "path": "chatgpt/benda/Restoran/restoran-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.103854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gang-kecil.md",
+      "title": "Restoran di Gang yang Selalu Mengecil",
+      "path": "chatgpt/benda/Restoran/restoran-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.103854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-garam-himalaya.md",
+      "title": "Restoran Garam Himalaya dan Misteri Tepian Rasa",
+      "path": "chatgpt/benda/Restoran/restoran-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.105095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gas-mulia.md",
+      "title": "Restoran Gas Mulia dan Keajaiban yang Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.105095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gaun-malam.md",
+      "title": "Gaun Malam dengan Aroma Lobster",
+      "path": "chatgpt/benda/Restoran/restoran-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.106103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gaya-hidup-alternatif.md",
+      "title": "Restoran Vegan Vampir dan Pelanggan Berkulit Pucat",
+      "path": "chatgpt/benda/Restoran/restoran-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.106103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gaya-potongan-rambut.md",
+      "title": "Salon Rasa Pangkas dan Restoran Gaya Potongan",
+      "path": "chatgpt/benda/Restoran/restoran-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.106103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gedung-bertingkat.md",
+      "title": "Restoran Terbang dan Elevator yang Tidak Mau Berhenti di Lantai",
+      "path": "chatgpt/benda/Restoran/restoran-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.107124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gelembung-sabun.md",
+      "title": "Restoran Sabun Mewah yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.107124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-geografi.md",
+      "title": "Restoran Paling Strategis di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.108149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gerakan-lambat.md",
+      "title": "Restoran Lambat dengan Kecepatan yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.108149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-gerhana-bulan.md",
+      "title": "Restoran dengan Jam Operasional Berdasarkan Gerhana",
+      "path": "chatgpt/benda/Restoran/restoran-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.108149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gerimis.md",
+      "title": "Restoran Hujan yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Restoran/restoran-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.109240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gitar.md",
+      "title": "Gitar Steakhouse dan Fenomena Senar Rasa",
+      "path": "chatgpt/benda/Restoran/restoran-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.109240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Restoran dengan Menu Tersembunyi",
+      "path": "chatgpt/benda/Restoran/restoran-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.110459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gosip-selebriti.md",
+      "title": "Restoran Tak Terlihat dan Skandal Saus Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.110459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-gunung-berapi.md",
+      "title": "Restoran yang Mengusung Konsep Panas Meletup",
+      "path": "chatgpt/benda/Restoran/restoran-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.111462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-halilintar.md",
+      "title": "Restoran Kilat Rasa Gurih",
+      "path": "chatgpt/benda/Restoran/restoran-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.111462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-halte-bus.md",
+      "title": "Restoran di Halte Bus yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Restoran/restoran-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.111462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-hantu.md",
+      "title": "Restoran dengan Reservasi untuk yang Sudah Lama Pergi",
+      "path": "chatgpt/benda/Restoran/restoran-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.112511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-harapan.md",
+      "title": "Restoran Harapan dan Misteri Menu Kosong",
+      "path": "chatgpt/benda/Restoran/restoran-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.113224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-harmonika.md",
+      "title": "Restoran dengan Simfoni Harmonika",
+      "path": "chatgpt/benda/Restoran/restoran-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.113224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-harta-karun.md",
+      "title": "Misteri Peta di Dapur Restoran",
+      "path": "chatgpt/benda/Restoran/restoran-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.113224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-helm.md",
+      "title": "Restoran dengan Helm: Sebuah Revolusi Kuliner yang Menghebohkan",
+      "path": "chatgpt/benda/Restoran/restoran-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.114226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-hewan-purba.md",
+      "title": "Restoran Brontosaurus dan Masalah Kursi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Restoran/restoran-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.114928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-hujan-es.md",
+      "title": "Restoran yang Membuka Cabang di Bawah Hujan Es",
+      "path": "chatgpt/benda/Restoran/restoran-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.114928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-hukum-fisika.md",
+      "title": "Restoran Kuantum dan Dilema Sup Schrödinger",
+      "path": "chatgpt/benda/Restoran/restoran-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.114928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-huruf-huruf-baru-di-alfabet.md",
+      "title": "Restoran dan Revolusi Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Restoran/restoran-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.115930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-hutan-lebat.md",
+      "title": "Restoran Rahasia di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Restoran/restoran-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.115930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-hutan-yang-lebat.md",
+      "title": "Restoran di Tengah Hutan dan Rahasia Sup Sabana",
+      "path": "chatgpt/benda/Restoran/restoran-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.117152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ikan-asin.md",
+      "title": "Restoran Rahasia dengan Menu Ikan Asin",
+      "path": "chatgpt/benda/Restoran/restoran-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.117152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ikan-hias.md",
+      "title": "Restoran yang Memiliki Akuarium Berbicara Secara Tidak Sengaja",
+      "path": "chatgpt/benda/Restoran/restoran-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.117152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ikan-hiu.md",
+      "title": "Restoran Rahasia di Tengah Laut",
+      "path": "chatgpt/benda/Restoran/restoran-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.118501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ikan-mas.md",
+      "title": "Restoran Rahasia dan Kolam Ikan Mas yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.118501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-isi-dompet.md",
+      "title": "Dompet Kosong dan Restoran Penuh Janji",
+      "path": "chatgpt/benda/Restoran/restoran-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.119586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-isi-kulkas.md",
+      "title": "Restoran Khusus dengan Kebijakan Kulkas yang Menjengkelkan",
+      "path": "chatgpt/benda/Restoran/restoran-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.119586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-isyarat-tangan.md",
+      "title": "Restoran Isyarat Tangan",
+      "path": "chatgpt/benda/Restoran/restoran-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.119586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-iuran-warga.md",
+      "title": "Restoran Iuran Warga dan Misteri Uang yang Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.120824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-jalan-buntu.md",
+      "title": "Restoran Jalan Buntu",
+      "path": "chatgpt/benda/Restoran/restoran-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.120824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-jasa-pencucian.md",
+      "title": "Restoran Sabun dan Spesialisasi Noda Saus Tomat",
+      "path": "chatgpt/benda/Restoran/restoran-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.120824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-jejak-kaki.md",
+      "title": "Jejak Misterius di Restoran Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.121826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-joged-dangdut.md",
+      "title": "Joged Dangdut di Restoran Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.122544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-junk-food.md",
+      "title": "Kios Nugget yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.122544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kabut-tebal.md",
+      "title": "Restoran Kabut dan Resep Rahasia yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.123546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kacamata-baca.md",
+      "title": "Restoran Dengan Menu yang Hanya Bisa Dibaca Menggunakan Kacamata Khusus",
+      "path": "chatgpt/benda/Restoran/restoran-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.124094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kacamata.md",
+      "title": "Restoran dengan Menu yang Hanya Bisa Dilihat Menggunakan Kacamata Khusus",
+      "path": "chatgpt/benda/Restoran/restoran-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.124094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kaligrafi.md",
+      "title": "Restoran dengan Menu yang Tidak Bisa Dibaca",
+      "path": "chatgpt/benda/Restoran/restoran-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.125096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kamus.md",
+      "title": "Restoran Kata-Kata dan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.125096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kantin-sekolah.md",
+      "title": "Restoran Rahasia di Kantin Sekolah",
+      "path": "chatgpt/benda/Restoran/restoran-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.125096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kantong-baju.md",
+      "title": "Restoran Kantong Baju dan Misteri Sup yang Tak Pernah Tumpah",
+      "path": "chatgpt/benda/Restoran/restoran-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.126470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kapal-karam.md",
+      "title": "Restoran Apung dan Panduan Bertahan Hidup ala Menu Degustasi",
+      "path": "chatgpt/benda/Restoran/restoran-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.126470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kapal-pesiar.md",
+      "title": "Restoran Mewah dan Kapal Pesiar dengan Chef yang Tidak Bisa Renang",
+      "path": "chatgpt/benda/Restoran/restoran-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.127368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kapal-selam.md",
+      "title": "Restoran Kapal Selam dan Masalah Dengan Saus Tartar",
+      "path": "chatgpt/benda/Restoran/restoran-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.127843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-karakter-NPC.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Restoran/restoran-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.128327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kaset-pita.md",
+      "title": "Restoran Kaset Pita: Kuliner dan Revolusi Magnetik",
+      "path": "chatgpt/benda/Restoran/restoran-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.128327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-keadaan-distopia.md",
+      "title": "Restoran Terakhir di Tepi Kehancuran",
+      "path": "chatgpt/benda/Restoran/restoran-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.129227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-keadaan-utopia.md",
+      "title": "Restoran Terbaik di Dunia yang Tidak Menyajikan Apa Pun",
+      "path": "chatgpt/benda/Restoran/restoran-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.129227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kebahagiaan.md",
+      "title": "Restoran Bahagia dan Hidangan yang Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.129227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kebijakan-pajak-baru.md",
+      "title": "Restoran dengan Pajak Terselubung dan Salad Transparan",
+      "path": "chatgpt/benda/Restoran/restoran-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.130474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kebingungan.md",
+      "title": "Restoran Rasa Tak Terlihat: Kisah Kekacauan yang Terorganisir",
+      "path": "chatgpt/benda/Restoran/restoran-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.130474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kebosanan.md",
+      "title": "Restoran Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.131493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kebun-sayur.md",
+      "title": "Restoran Rahasia di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Restoran/restoran-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.131493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kecambah.md",
+      "title": "Misteri Restoran Kecambah Abadi",
+      "path": "chatgpt/benda/Restoran/restoran-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.131493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kedinginan.md",
+      "title": "Restoran Dingin dan Rahasia Sup Abadi",
+      "path": "chatgpt/benda/Restoran/restoran-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.132495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kegalauan.md",
+      "title": "Restoran Kesedihan dan Sop Ayam Tanpa Ayam",
+      "path": "chatgpt/benda/Restoran/restoran-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.132495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Piring Pasir di Restoran Pesisir",
+      "path": "chatgpt/benda/Restoran/restoran-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.133750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kehabisan-persediaan.md",
+      "title": "Restoran yang Kehabisan Segalanya Tapi Tidak Kehilangan Pelanggan",
+      "path": "chatgpt/benda/Restoran/restoran-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.133750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kehausan.md",
+      "title": "Restoran Air H2Oh dan Kehausan yang Tidak Pernah Terpuaskan",
+      "path": "chatgpt/benda/Restoran/restoran-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.133750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kehidupan-santai.md",
+      "title": "Restoran Dimana Santai Adalah Menu Utama",
+      "path": "chatgpt/benda/Restoran/restoran-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.135189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kekenyangan.md",
+      "title": "Menu Rahasia dan Pelanggan Tak Terkalahkan",
+      "path": "chatgpt/benda/Restoran/restoran-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.136194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kelaparan.md",
+      "title": "Restoran Paling Lapar di Kota",
+      "path": "chatgpt/benda/Restoran/restoran-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.136621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kelelawar.md",
+      "title": "Restoran Malam dan Manajer Kelelawar",
+      "path": "chatgpt/benda/Restoran/restoran-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.136621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kelomanghermit-crab.md",
+      "title": "Restoran Spesialis Kelomang di Jalan Raya Karang",
+      "path": "chatgpt/benda/Restoran/restoran-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.136621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kendang-alat-musik.md",
+      "title": "Restoran Kendang dan Misteri Memukul Rasa",
+      "path": "chatgpt/benda/Restoran/restoran-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.137925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kepanasan.md",
+      "title": "Restoran Terpanas di Kota yang Menolak Pendingin Udara",
+      "path": "chatgpt/benda/Restoran/restoran-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.137925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kepiting.md",
+      "title": "Restoran Spesialisasi Kepiting dan Masalah Kecil di Baliknya",
+      "path": "chatgpt/benda/Restoran/restoran-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.138927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Kerang dan Misteri Menu Tersembunyi",
+      "path": "chatgpt/benda/Restoran/restoran-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.138927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-keripik.md",
+      "title": "Rahasia Restoran Keripik Harapan",
+      "path": "chatgpt/benda/Restoran/restoran-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.138927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kerupuk.md",
+      "title": "Restoran Kerupuk yang Terlalu Serius",
+      "path": "chatgpt/benda/Restoran/restoran-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.140197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kesepian.md",
+      "title": "Restoran Sepi yang Penuh dengan Kesepian",
+      "path": "chatgpt/benda/Restoran/restoran-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.140197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kisah-petualangan.md",
+      "title": "Petualangan Menu Rahasia Restoran Tepi Kota",
+      "path": "chatgpt/benda/Restoran/restoran-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.140197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kliping-berita.md",
+      "title": "Restoran Kliping dan Seni Mengisi Ruang Kosong",
+      "path": "chatgpt/benda/Restoran/restoran-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.141489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-koboi.md",
+      "title": "Koboi, Steak, dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.141489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-koleksi-perangko.md",
+      "title": "Restoran Prasmanan dan Perangko Termahal Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.142490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kombinasi-warna.md",
+      "title": "Kombinasi Warna dan Restoran Penuh Absurd",
+      "path": "chatgpt/benda/Restoran/restoran-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.142816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-komputer-kuantum.md",
+      "title": "Restoran dengan Menu Kuantum yang Selalu Berubah",
+      "path": "chatgpt/benda/Restoran/restoran-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.142816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kopi-instan.md",
+      "title": "Misteri Restoran Kopi Instan di Sudut Kota",
+      "path": "chatgpt/benda/Restoran/restoran-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.143818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kosmetik.md",
+      "title": "Restoran Eksperimen Wajah",
+      "path": "chatgpt/benda/Restoran/restoran-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.143818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kota-bawah-tanah.md",
+      "title": "Lezatnya Misteri di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Restoran/restoran-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.143818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kriteria-barang-mewah.md",
+      "title": "Restoran Mewah dan Misteri Kursi yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Restoran/restoran-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.145240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-kuda-terbang.md",
+      "title": "Restoran dengan Parkir Kuda Eksklusif",
+      "path": "chatgpt/benda/Restoran/restoran-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.145240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kuliner-ekstrim.md",
+      "title": "Restoran Eksperimental dan Spatula Beraroma Risiko",
+      "path": "chatgpt/benda/Restoran/restoran-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.146007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kunang-kunang.md",
+      "title": "Restoran Cahaya yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Restoran/restoran-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.146007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kura-kura.md",
+      "title": "Restoran Eksklusif dan Klub Kura-Kura",
+      "path": "chatgpt/benda/Restoran/restoran-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.147008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-kursi-yg-nyaman.md",
+      "title": "Restoran dengan Kursi Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.147340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lagu-pengantar-tidur.md",
+      "title": "Restoran Lelah dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Restoran/restoran-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.147340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lampu-hemat-energi.md",
+      "title": "Restoran Cahaya Hemat Energi dan Misteri Menu Gelap",
+      "path": "chatgpt/benda/Restoran/restoran-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.148342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lapangan-kosong.md",
+      "title": "Restoran di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Restoran/restoran-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.148342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lauk-pauk.md",
+      "title": "Restoran dengan Sistem Pesanan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.149342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-laut-dalam.md",
+      "title": "Restoran Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Restoran/restoran-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.149806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-lelucon.md",
+      "title": "Restoran Lele Rasa Kucing-Adaptasi Kuliner yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.149806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lemari-besi.md",
+      "title": "Restoran Rahasia di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Restoran/restoran-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.150808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-libur-panjang.md",
+      "title": "Libur Panjang dan Restoran yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Restoran/restoran-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.150808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-lorong-bawah-tanah.md",
+      "title": "Restoran Rahasia dan Kebijakan Bawah Tanah",
+      "path": "chatgpt/benda/Restoran/restoran-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.151556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-lukisan-abstrak.md",
+      "title": "Restoran di Mana Lukisan Abstrak Menentukan Menu Hari Ini",
+      "path": "chatgpt/benda/Restoran/restoran-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.151556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-lukisan-gua.md",
+      "title": "Restoran Rasa Purba: Tempat Makan dengan Sentuhan Zaman Batu",
+      "path": "chatgpt/benda/Restoran/restoran-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.152557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-lumba-lumba.md",
+      "title": "Restoran Lumba-Lumba dan Masalah Menu Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.152557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-lupa.md",
+      "title": "Restoran yang Lupa dengan Menunya",
+      "path": "chatgpt/benda/Restoran/restoran-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.152557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-makan.md",
+      "title": "Restoran Dengan Menu yang Selalu Kehabisan",
+      "path": "chatgpt/benda/Restoran/restoran-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.153813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-makanan-fermentasi.md",
+      "title": "Restoran Fermentasi dan Kompetisi Asam yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.153813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mandi.md",
+      "title": "Restoran Aroma Sabun di Balik Pancuran",
+      "path": "chatgpt/benda/Restoran/restoran-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.153813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-manusia-masa-depan.md",
+      "title": "Restoran Masa Depan dan Pelanggan yang Terlalu Cerdas untuk Kebaikannya Sendiri",
+      "path": "chatgpt/benda/Restoran/restoran-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.155132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-manusia-purba.md",
+      "title": "Restoran Batu dan Revolusi Makanan Purba",
+      "path": "chatgpt/benda/Restoran/restoran-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.155132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-marketing.md",
+      "title": "Strategi Pemasaran Restoran dan Petualangan Nyeleneh Tim Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.155132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-martabak.md",
+      "title": "Dilema Martabak dan Restoran Paling Jujur di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.156133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mata-uang-kuno.md",
+      "title": "Restoran Misteri dan Harga yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.156133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-matahari-terbenam.md",
+      "title": "Restoran Rasa Matahari Terbenam",
+      "path": "chatgpt/benda/Restoran/restoran-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.157395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-matahari-terbit.md",
+      "title": "Restoran yang Hanya Buka Saat Matahari Terbit",
+      "path": "chatgpt/benda/Restoran/restoran-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.157395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-matematika.md",
+      "title": "Restoran Rumus dan Rasa",
+      "path": "chatgpt/benda/Restoran/restoran-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.157395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-memasak.md",
+      "title": "Restoran Tertutup dan Misteri Menu Kejutan",
+      "path": "chatgpt/benda/Restoran/restoran-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.158398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-membaca-terbalik.md",
+      "title": "Restoran Membaca Mundur",
+      "path": "chatgpt/benda/Restoran/restoran-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.158398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-membaca.md",
+      "title": "Restoran Bacaan dan Menu yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.159532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-mengantuk.md",
+      "title": "Restoran Tengah Malam dan Misteri Pelayan Mengantuk",
+      "path": "chatgpt/benda/Restoran/restoran-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.159532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mengetik.md",
+      "title": "Restoran yang Melayani Makanan Hanya dengan Mengetik",
+      "path": "chatgpt/benda/Restoran/restoran-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.160669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-menguap-ngantuk.md",
+      "title": "Restoran Ngantuk dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.161192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mental-baja.md",
+      "title": "Restoran yang Membuat Pelanggan Bertanya-tanya",
+      "path": "chatgpt/benda/Restoran/restoran-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.161192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mikroskop.md",
+      "title": "Mikroskop Menu dan Restoran Molekuler",
+      "path": "chatgpt/benda/Restoran/restoran-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.161192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mimpi-buruk.md",
+      "title": "Restoran Tersesat di Dunia Mimpi",
+      "path": "chatgpt/benda/Restoran/restoran-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.162592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-mimpi.md",
+      "title": "Restoran Mimpi dan Kursi yang Tak Pernah Dipesan",
+      "path": "chatgpt/benda/Restoran/restoran-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.162592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-miniatur-hewan-plastik.md",
+      "title": "Restoran dengan Ambisi Miniatur",
+      "path": "chatgpt/benda/Restoran/restoran-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.163595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-minuman-non-alkohol.md",
+      "title": "Rahasia Di Balik Koktail Tanpa Alkohol yang Mengubah Hidup",
+      "path": "chatgpt/benda/Restoran/restoran-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.163595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-minuman-soda.md",
+      "title": "Restoran Fizzy dan Konspirasi Soda yang Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.163595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-minyak-angin.md",
+      "title": "Restoran Aroma Rasa dan Misteri Minyak Angin",
+      "path": "chatgpt/benda/Restoran/restoran-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.164851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-monitor-CRT-hitam-putih.md",
+      "title": "Restoran CRT dan Rahasia Monokromatik",
+      "path": "chatgpt/benda/Restoran/restoran-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.164851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-msg-monosodium-glutamat.md",
+      "title": "Restoran Tanpa MSG dan Misteri Rasa Ketujuh",
+      "path": "chatgpt/benda/Restoran/restoran-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.165853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-mumi-mesir.md",
+      "title": "Restoran Rahasia dan Mumi Pemilih",
+      "path": "chatgpt/benda/Restoran/restoran-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.165853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-musik-instrumental.md",
+      "title": "Orkestra Sup Krim dan Penjahat Sembunyi-Sembunyi",
+      "path": "chatgpt/benda/Restoran/restoran-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.165853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-musim-gugur.md",
+      "title": "Musim Gugur dan Restoran yang Hanya Membuka di Hari Berangin",
+      "path": "chatgpt/benda/Restoran/restoran-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.167195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-nada-musik.md",
+      "title": "Simfoni di Atas Meja Makan",
+      "path": "chatgpt/benda/Restoran/restoran-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.167195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-nafsu-makan.md",
+      "title": "Menu Rahasia Restoran Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.167195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-nasi.md",
+      "title": "Restoran Nasi di Ujung Filosofi",
+      "path": "chatgpt/benda/Restoran/restoran-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.168457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-naskah-kuno.md",
+      "title": "Rahasia Resep Restoran Terlarang",
+      "path": "chatgpt/benda/Restoran/restoran-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.168457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-nelayan.md",
+      "title": "Restoran dengan Menu yang Selalu Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.168457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-nostalgia.md",
+      "title": "Restoran Rahasia Resep Nenek",
+      "path": "chatgpt/benda/Restoran/restoran-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.169706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-novel-klasik.md",
+      "title": "Restoran yang Menghidangkan Novel",
+      "path": "chatgpt/benda/Restoran/restoran-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.169706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Restoran yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Restoran/restoran-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.170708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-obat-nyamuk.md",
+      "title": "Dapur Anti-Nyamuk dan Misteri Aroma Kritis",
+      "path": "chatgpt/benda/Restoran/restoran-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.170708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-olahraga-tinju.md",
+      "title": "Restoran Tinju dan Hidangan Knockout",
+      "path": "chatgpt/benda/Restoran/restoran-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.171517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-otak-yang-cerdas.md",
+      "title": "Restoran yang Menyajikan Ide Brilian",
+      "path": "chatgpt/benda/Restoran/restoran-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.171517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Restoran Kudapan dan Lumba-Lumba Berkaki Empat",
+      "path": "chatgpt/benda/Restoran/restoran-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.172723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-papan-reklame.md",
+      "title": "Restoran Spesialis Makanan Tak Terlihat dan Papan Reklame Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.172723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-paracetamol.md",
+      "title": "Paracetamol dan Restoran Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.173589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Restoran Telur Dingin",
+      "path": "chatgpt/benda/Restoran/restoran-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.173589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-pedang-plastik.md",
+      "title": "Restoran Lezat dan Duel yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.174591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pejalan-kaki.md",
+      "title": "Restoran yang Menyajikan Hujan",
+      "path": "chatgpt/benda/Restoran/restoran-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.174591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pelangi-sore.md",
+      "title": "Restoran Pelangi dan Misteri Meja Nomor Lima",
+      "path": "chatgpt/benda/Restoran/restoran-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.175338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-pembaca-berita.md",
+      "title": "Laporan Langsung dari Restoran Tersenyum",
+      "path": "chatgpt/benda/Restoran/restoran-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.175338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-penemuan-bersejarah.md",
+      "title": "Restoran yang Membuat Sejarah Ulang",
+      "path": "chatgpt/benda/Restoran/restoran-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.175338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pengetahuan-trivia.md",
+      "title": "Restoran dengan Menu yang Membuat Pengunjung Merasa Pintar",
+      "path": "chatgpt/benda/Restoran/restoran-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.176727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-penggemukan-ternak.md",
+      "title": "Restoran Ternak dan Revolusi Kuliner dalam Dunia yang Tidak Siap",
+      "path": "chatgpt/benda/Restoran/restoran-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.177079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-penghuni-apartemen.md",
+      "title": "Restoran di Antar Jemuran",
+      "path": "chatgpt/benda/Restoran/restoran-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.177079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-penghuni-gua.md",
+      "title": "Restoran Batu dan Menu Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Restoran/restoran-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.178099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-penjual-kaki-lima.md",
+      "title": "Restoran Berkelas dan Misteri Semangkuk Bakso",
+      "path": "chatgpt/benda/Restoran/restoran-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.178099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-penyakit-karangan.md",
+      "title": "Restoran Diagnosa: Menu Kesehatan Anda",
+      "path": "chatgpt/benda/Restoran/restoran-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.179124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-penyu.md",
+      "title": "Restoran Rahasia Penyu dan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.179124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perang-makanan.md",
+      "title": "Perang Saus Tomat di Restoran Ayam Goreng Tepian Kota",
+      "path": "chatgpt/benda/Restoran/restoran-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.179124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Restoran Paling Visioner",
+      "path": "chatgpt/benda/Restoran/restoran-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.180148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-perbaikan-jalan.md",
+      "title": "Restoran Spesialis Aspal Goreng",
+      "path": "chatgpt/benda/Restoran/restoran-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.180148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perbaikan-rumah.md",
+      "title": "Renovasi Rasa di Dapur Restoran",
+      "path": "chatgpt/benda/Restoran/restoran-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.181199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-percabangan-jalan-yang-membingungkan.md",
+      "title": "Restoran Misteri di Persimpangan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Restoran/restoran-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.181199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perikanan.md",
+      "title": "Restoran dengan Menu Tangkap Sendiri",
+      "path": "chatgpt/benda/Restoran/restoran-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.182229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perisa-makanan-buatan.md",
+      "title": "Restoran Rasa yang Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.182229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perjalaman-antariksa.md",
+      "title": "Restoran Terbaik di Tepi Spiral Galaksi",
+      "path": "chatgpt/benda/Restoran/restoran-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.182229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Restoran Terbaik yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Restoran/restoran-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.183536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perjalanan-laut.md",
+      "title": "Restoran Tepi Laut yang Mencari Ikan",
+      "path": "chatgpt/benda/Restoran/restoran-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.184262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-perjalanan-udara.md",
+      "title": "Restoran Langit dan Kursi Keseimbangan",
+      "path": "chatgpt/benda/Restoran/restoran-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.184262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-permainan-kartu.md",
+      "title": "Restoran Tersembunyi dan Kartu yang Mengubah Takdir",
+      "path": "chatgpt/benda/Restoran/restoran-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.185264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-permainan-sulap.md",
+      "title": "Restoran dan Rahasia Sulap Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.185264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-permainan-ular-tangga.md",
+      "title": "Restoran Ular Tangga dan Bisnis yang Licin",
+      "path": "chatgpt/benda/Restoran/restoran-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.186049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-permen-coklat.md",
+      "title": "Restoran Rasa Rindu dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Restoran/restoran-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.186049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-permen-rasa-baru.md",
+      "title": "Restoran Rasa Tersembunyi dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-persaingan-antar-kementrian.md",
+      "title": "Perang Sendok dalam Restoran Misterium",
+      "path": "chatgpt/benda/Restoran/restoran-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-persilangan-hewan-antar-spesies.md",
+      "title": "Restoran Fusion Paling Nyeleneh di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Restoran dan Revolusi Botani yang Nyaris Membingungkan",
+      "path": "chatgpt/benda/Restoran/restoran-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pesawat-antik.md",
+      "title": "Restoran Tua di Dalam Pesawat Antik",
+      "path": "chatgpt/benda/Restoran/restoran-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pesta-tidak-jelas.md",
+      "title": "Pesta Menu Misterius di Restoran Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.187814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-peta-dunia.md",
+      "title": "Restoran yang Menghidangkan Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.189551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-petir-menyambar.md",
+      "title": "Restoran Petir dan Rahasia Menu Kilat",
+      "path": "chatgpt/benda/Restoran/restoran-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.189551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-piano.md",
+      "title": "Restoran Sonata dalam Kunci Kelaparan",
+      "path": "chatgpt/benda/Restoran/restoran-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.190553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-pikiran.md",
+      "title": "Restoran Pikiran dan Menu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Restoran/restoran-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.190553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pintu-gerbang.md",
+      "title": "Restoran di Balik Pintu Gerbang",
+      "path": "chatgpt/benda/Restoran/restoran-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.191276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-piring-terbang.md",
+      "title": "Restoran UFO dan Resep Nasi Goreng Antarplanet",
+      "path": "chatgpt/benda/Restoran/restoran-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.191276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pisau.md",
+      "title": "Restoran Anti-Pisau dan Tragedi Salad yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Restoran/restoran-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.192277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-pistol-air.md",
+      "title": "Restoran Rahasia dan Revolusi Pistol Air",
+      "path": "chatgpt/benda/Restoran/restoran-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.192277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pizza.md",
+      "title": "Misteri Saus Rahasia yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Restoran/restoran-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.192277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-plester-luka.md",
+      "title": "Restoran yang Hanya Menyajikan Hidangan dengan Plester Luka",
+      "path": "chatgpt/benda/Restoran/restoran-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.193528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pohon-tertinggi.md",
+      "title": "Restoran Tersembunyi di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Restoran/restoran-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.193528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-politik-nasional.md",
+      "title": "Restoran Rahasia yang Mengatur Negara",
+      "path": "chatgpt/benda/Restoran/restoran-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.193528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pomade.md",
+      "title": "Restoran yang Hanya Menyajikan Rambut Sempurna",
+      "path": "chatgpt/benda/Restoran/restoran-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.194530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-poster-pengumuman.md",
+      "title": "Poster Ajaib dan Restoran Penuh Dilema",
+      "path": "chatgpt/benda/Restoran/restoran-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.194530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-printer-makanan-3D.md",
+      "title": "Restoran 3D dengan Menu yang Tidak Bisa Dimakan",
+      "path": "chatgpt/benda/Restoran/restoran-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.195742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-procrastination.md",
+      "title": "Restoran dengan Filosofi Tunggu Sebentar",
+      "path": "chatgpt/benda/Restoran/restoran-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.195742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-protein-shake.md",
+      "title": "Restoran Protein Shake dan Misteri Pelanggan Berotot",
+      "path": "chatgpt/benda/Restoran/restoran-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.197005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-pupuk-kandang.md",
+      "title": "Restoran dengan Menu Pupuk Kandang",
+      "path": "chatgpt/benda/Restoran/restoran-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.197005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-putri-duyung.md",
+      "title": "Restoran Hidangan Bawah Laut dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Restoran/restoran-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.198010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rakit.md",
+      "title": "Restoran Terapung Spesial Hari Minggu",
+      "path": "chatgpt/benda/Restoran/restoran-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.198010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rambu-lalu-lintas-baru.md",
+      "title": "Restoran Lampu Merah dan Persimpangan Absurd",
+      "path": "chatgpt/benda/Restoran/restoran-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.199298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rambut-palsu.md",
+      "title": "Restoran Rambut Palsu dan Sup Keju yang Memikat",
+      "path": "chatgpt/benda/Restoran/restoran-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.199298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ramuan-minuman.md",
+      "title": "Minuman Rahasia di Restoran Paling Tersembunyi",
+      "path": "chatgpt/benda/Restoran/restoran-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.200300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-ransum-makanan.md",
+      "title": "Restoran Ransum dan Kejutan di Balik Kemasan",
+      "path": "chatgpt/benda/Restoran/restoran-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.200300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rasa-malas.md",
+      "title": "Restoran Dengan Konsep Malas Profesional",
+      "path": "chatgpt/benda/Restoran/restoran-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.200300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rasa-penasaran.md",
+      "title": "Restoran Rasa Tak Terlihat dan Misteri yang Menggoda",
+      "path": "chatgpt/benda/Restoran/restoran-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.201620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rasi-bintang.md",
+      "title": "Restoran Zodiak dan Satu Pisces yang Nyasar",
+      "path": "chatgpt/benda/Restoran/restoran-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.201620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rawa-yang-seram.md",
+      "title": "Restoran di Tengah Rawa dan Masalah Spesialisasi Menu",
+      "path": "chatgpt/benda/Restoran/restoran-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.201620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-rejeki-nomplok.md",
+      "title": "Restoran dengan Menu Tak Terlihat dan Rejeki Nomplok yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.202622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-reklamasi-pantai.md",
+      "title": "Restoran Pasir dan Gelombang",
+      "path": "chatgpt/benda/Restoran/restoran-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.202622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-rempah-rempah.md",
+      "title": "Bumbu Rahasia dan Restoran Paling Dicari di Kota",
+      "path": "chatgpt/benda/Restoran/restoran-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.203836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-rental-kendaraan-aneh.md",
+      "title": "Petualangan Kuliner dan Kendaraan yang Mengguncang Perut",
+      "path": "chatgpt/benda/Restoran/restoran-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.203836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-resep-nenek.md",
+      "title": "Dapur Rahasia Nenek dan Restoran Paling Nyeleneh di Kota",
+      "path": "chatgpt/benda/Restoran/restoran-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.204643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-ribuan-akun-gmail.md",
+      "title": "Restoran Rahasia dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Restoran/restoran-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.204643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-robot.md",
+      "title": "Restoran Tanpa Rasa Tapi Penuh Kode",
+      "path": "chatgpt/benda/Restoran/restoran-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.205645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-rumah-kosong.md",
+      "title": "Restoran Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.205645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-rusa.md",
+      "title": "Restoran Terbaik untuk Rusa yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Restoran/restoran-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.205645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-sambal-pedas.md",
+      "title": "Sambal Pedas Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Restoran/restoran-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.206921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Restoran Rahasia di Tengah Kompetisi Samurai",
+      "path": "chatgpt/benda/Restoran/restoran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.206921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-sarung-tangan.md",
+      "title": "Restoran Sarung Tangan dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.207831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-science-fiction.md",
+      "title": "Restoran di Antara Dua Planet",
+      "path": "chatgpt/benda/Restoran/restoran-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.208541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sejarah.md",
+      "title": "Restoran yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Restoran/restoran-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.208541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Kuliner dan Restoran Paling Berbahaya di Kota",
+      "path": "chatgpt/benda/Restoran/restoran-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.209544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-selfie.md",
+      "title": "Restoran Selfie dan Misteri Bayangan",
+      "path": "chatgpt/benda/Restoran/restoran-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.209544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-semak-belukar.md",
+      "title": "Misteri Semak Belukar di Restoran Fine Dining",
+      "path": "chatgpt/benda/Restoran/restoran-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.209544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-semboyan-perusahaan.md",
+      "title": "Restoran Terbaik Adalah Restoran Tanpa Pelanggan",
+      "path": "chatgpt/benda/Restoran/restoran-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.210778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-senapan-mainan.md",
+      "title": "Restoran yang Membingungkan dan Masalah Senapan Mainan",
+      "path": "chatgpt/benda/Restoran/restoran-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.210778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-seniman-jalanan.md",
+      "title": "Restoran Terbaik di Dunia yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Restoran/restoran-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.211781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sepatu-berhak-tinggi.md",
+      "title": "Restoran Tinggi Tinggi Sekali",
+      "path": "chatgpt/benda/Restoran/restoran-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.212213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sepatu-roda.md",
+      "title": "Restoran Cepat Saji dan Revolusi Sepatu Roda",
+      "path": "chatgpt/benda/Restoran/restoran-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.212213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sepeda-onthel.md",
+      "title": "Restoran Sepeda Onthel dan Keajaiban Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.212213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-serangan-hama.md",
+      "title": "Restoran Terbaik di Kota dengan Masalah yang Tak Terlupakan",
+      "path": "chatgpt/benda/Restoran/restoran-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.213214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-serangga.md",
+      "title": "Restoran Serangga dan Kebijakan \"Harus Renyah\"",
+      "path": "chatgpt/benda/Restoran/restoran-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.213980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-siaran-radio.md",
+      "title": "Restoran yang Siarannya Lebih Populer dari Makanannya",
+      "path": "chatgpt/benda/Restoran/restoran-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.213980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-sinar-laser.md",
+      "title": "Restoran Cahaya Rasa dan Misteri Laser",
+      "path": "chatgpt/benda/Restoran/restoran-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.214982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-singkongubi.md",
+      "title": "Restoran Singkong dan Rasa yang Terlalu Nyata",
+      "path": "chatgpt/benda/Restoran/restoran-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.214982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sinyal-asap.md",
+      "title": "Restoran Asap dan Kebingungan Kuliner",
+      "path": "chatgpt/benda/Restoran/restoran-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.214982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sirkus.md",
+      "title": "Restoran Sirkus dan Keajaiban Sup Berjalan",
+      "path": "chatgpt/benda/Restoran/restoran-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.216208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sistem-operasi-DOS.md",
+      "title": "Restoran Dengan Sistem Pemesanan Berbasis DOS",
+      "path": "chatgpt/benda/Restoran/restoran-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.216208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Restoran Mimpi Buram",
+      "path": "chatgpt/benda/Restoran/restoran-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.216208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-skripsi-mahasiswa.md",
+      "title": "Restoran Skripsi: Makan Malam di Antara Kutipan dan Bab Pembahasan",
+      "path": "chatgpt/benda/Restoran/restoran-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.217469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-soto-jenis-baru.md",
+      "title": "Soto Metaforis dan Restoran yang Nyaris Tidak Ada",
+      "path": "chatgpt/benda/Restoran/restoran-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.217469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sound-effects.md",
+      "title": "Restoran Simfoni Lidah",
+      "path": "chatgpt/benda/Restoran/restoran-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.217469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-spidol-warna.md",
+      "title": "Restoran dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Restoran/restoran-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.218470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Tak Terlupakan di Restoran Tak Kasatmata",
+      "path": "chatgpt/benda/Restoran/restoran-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.219198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-suara-atau-jejak-hewan.md",
+      "title": "Restoran Jejak Kaki dan Suara Misterius",
+      "path": "chatgpt/benda/Restoran/restoran-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.219198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-suara-bising.md",
+      "title": "Restoran Sunyi dan Simfoni Lalu Lintas",
+      "path": "chatgpt/benda/Restoran/restoran-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.220211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-suara-jangkrik.md",
+      "title": "Restoran Rahasia dengan Konser Jangkrik",
+      "path": "chatgpt/benda/Restoran/restoran-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.220211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sumber-energi.md",
+      "title": "Restoran Berbasis Nasi dan Tenaga Listrik Kinetik",
+      "path": "chatgpt/benda/Restoran/restoran-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.220211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sumpit.md",
+      "title": "Restoran Sumpit Terbaik yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Restoran/restoran-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.221647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sungai.md",
+      "title": "Restoran Terapung dan Sungai yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Restoran/restoran-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.221647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-sunyi-senyap.md",
+      "title": "Restoran Senyap dan Misteri Serbet yang Hilang",
+      "path": "chatgpt/benda/Restoran/restoran-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.221647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-supermarket.md",
+      "title": "Penemuan Epik Sup Supermarket di Restoran",
+      "path": "chatgpt/benda/Restoran/restoran-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.222928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-supernova-bintang.md",
+      "title": "Restoran yang Membakar Langit",
+      "path": "chatgpt/benda/Restoran/restoran-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.222928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-surat-dalam-botol.md",
+      "title": "Restoran Surat dalam Botol",
+      "path": "chatgpt/benda/Restoran/restoran-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.223930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-surplus-panen.md",
+      "title": "Restoran dan Dilema Kubis Tak Berujung",
+      "path": "chatgpt/benda/Restoran/restoran-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.223930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-suvenir-wisata.md",
+      "title": "Restoran Suvenir dan Misteri Garpu Kuning",
+      "path": "chatgpt/benda/Restoran/restoran-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.223930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-taman-bunga-liar.md",
+      "title": "Resep Rahasia Taman Bunga Liar",
+      "path": "chatgpt/benda/Restoran/restoran-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.225223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tambak-ikan.md",
+      "title": "Restoran Hening di Tengah Tambak",
+      "path": "chatgpt/benda/Restoran/restoran-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.225223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tanaman-karnivora.md",
+      "title": "Restoran Dimana Salad Bisa Membalas Dendam",
+      "path": "chatgpt/benda/Restoran/restoran-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.225223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tanaman-langka.md",
+      "title": "Hidangan Rahasia dari Tanaman yang Hampir Punah",
+      "path": "chatgpt/benda/Restoran/restoran-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.226225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Restoran Rahasia dan Tanaman yang Tak Boleh Berbunga",
+      "path": "chatgpt/benda/Restoran/restoran-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.226225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tanda-baca-tambahan.md",
+      "title": "Restoran dengan Menu Tanda Baca",
+      "path": "chatgpt/benda/Restoran/restoran-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.227530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-tanda-tangan.md",
+      "title": "Restoran dan Fenomena Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.228531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tarian-hujan.md",
+      "title": "Restoran Hujan dan Ritual Pelanggan Basah",
+      "path": "chatgpt/benda/Restoran/restoran-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.228531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-tas-belanja.md",
+      "title": "Restoran dan Dilema Tas Belanja",
+      "path": "chatgpt/benda/Restoran/restoran-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.229655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-tata-bahasa.md",
+      "title": "Restoran Tata Bahasa dan Seni Memasak Gramatikal",
+      "path": "chatgpt/benda/Restoran/restoran-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.229655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-teka-teki.md",
+      "title": "Restoran Teka-Teki Rahasia di Ujung Gang",
+      "path": "chatgpt/benda/Restoran/restoran-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.230658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-telegram.md",
+      "title": "Restoran Telegram dan Pesanan yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Restoran/restoran-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.231382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-telepati.md",
+      "title": "Restoran Telepatik yang Kehilangan Sinyal",
+      "path": "chatgpt/benda/Restoran/restoran-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.231382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-telur-mata-sapi.md",
+      "title": "Rahasia Telur yang Tidak Pernah Terbalik",
+      "path": "chatgpt/benda/Restoran/restoran-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.232384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tenaga-nuklir.md",
+      "title": "Restoran Nuklir dan Menu yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Restoran/restoran-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.232384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-teropong.md",
+      "title": "Restoran dengan Pemandangan yang Tidak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.233454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tersandung.md",
+      "title": "Restoran dengan Lantai yang Selalu Licin",
+      "path": "chatgpt/benda/Restoran/restoran-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.233454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tidur.md",
+      "title": "Restoran Tidur Rasa Mimpi",
+      "path": "chatgpt/benda/Restoran/restoran-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.233454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-toko-buku-loak.md",
+      "title": "Restoran Tanpa Rasa dan Toko Buku Dengan Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.234661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-tokoh-figuran.md",
+      "title": "Pelayan Terlalu Jujur di Restoran Tak Kasatmata",
+      "path": "chatgpt/benda/Restoran/restoran-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.234661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Restoran Tombol Setuju dan Salad yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Restoran/restoran-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.235690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-traktiran.md",
+      "title": "Traktiran Termahal dalam Sejarah Makanan",
+      "path": "chatgpt/benda/Restoran/restoran-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.235690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-traktor.md",
+      "title": "Restoran Traktor dan Misteri Senyum Pelanggan",
+      "path": "chatgpt/benda/Restoran/restoran-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.235690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-trenggiling.md",
+      "title": "Trenggiling dan Restoran Paling Eksklusif di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.236971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-tulisan-sandi.md",
+      "title": "Restoran Makanan Tak Terlihat dan Menu dalam Sandi Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.236971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-turis-dari-planet-lain.md",
+      "title": "Restoran dengan Menu yang Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.236971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-udara-pegunungan.md",
+      "title": "Restoran di Ujung Tebing yang Hanya Melayani di Ketinggian 1.800 Meter",
+      "path": "chatgpt/benda/Restoran/restoran-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.237973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-ukiran-tangan.md",
+      "title": "Restoran dengan Sentuhan Ukiran Rahasia",
+      "path": "chatgpt/benda/Restoran/restoran-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.238676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-vampir.md",
+      "title": "Restoran Khusus Jam Tengah Malam",
+      "path": "chatgpt/benda/Restoran/restoran-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.238676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-vitamin-C.md",
+      "title": "Restoran Terbaik di Dunia yang Tidak Pernah Menyajikan Jeruk",
+      "path": "chatgpt/benda/Restoran/restoran-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.238676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-waktu.md",
+      "title": "Restoran Waktu: Tempat Makan dengan Menu yang Selalu Terlambat",
+      "path": "chatgpt/benda/Restoran/restoran-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.239693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-warung-pojok.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Restoran/restoran-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.239693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Restoran Malam Bulan Purnama",
+      "path": "chatgpt/benda/Restoran/restoran-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.240917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-wisata-alam.md",
+      "title": "Restoran di Tengah Hutan yang Melayani Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Restoran/restoran-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.240917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-wisata-kota.md",
+      "title": "Tur Misterius dan Restoran Tak Kasatmata",
+      "path": "chatgpt/benda/Restoran/restoran-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.242071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-zebra.md",
+      "title": "Zebra di Restoran Vegan Terbaik di Kota",
+      "path": "chatgpt/benda/Restoran/restoran-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.242541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-zombie.md",
+      "title": "Restoran Steak dan Rahasia Zombie yang Tak Terduga",
+      "path": "chatgpt/benda/Restoran/restoran-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:43.242541+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1648,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1648,
+  "lastUpdated": "2025-05-09T03:23:40.848416+00:00"
+}

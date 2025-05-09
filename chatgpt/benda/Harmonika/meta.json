@@ -1,0 +1,3512 @@
+{
+  "name": "Harmonika",
+  "path": "chatgpt/benda/Harmonika",
+  "files": [
+    {
+      "name": "harmonika-Ayam.md",
+      "title": "Ayam dan Harmoni yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.706294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Balon-Udara.md",
+      "title": "Konspirasi Harmonik di Balon Udara Festival",
+      "path": "chatgpt/benda/Harmonika/harmonika-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.706294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Ban-Bekas.md",
+      "title": "Harmoni di Balik Ban Bekas",
+      "path": "chatgpt/benda/Harmonika/harmonika-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.707470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Bantal-Guling.md",
+      "title": "Konspirasi Harmonika di Balik Kompetisi Bantal Guling Nasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.707470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Batu-Bata.md",
+      "title": "Batu Bata dan Harmoni Keajaiban Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.707470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Bawang-Putih.md",
+      "title": "Konspirasi Bawang Putih dan Harmonika dalam Kompetisi Kuliner",
+      "path": "chatgpt/benda/Harmonika/harmonika-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.708540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Bebek.md",
+      "title": "Konser Bebek dan Harmonika di Tengah Kekacauan Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.708540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Beras.md",
+      "title": "Konser Akbar di Gudang Beras",
+      "path": "chatgpt/benda/Harmonika/harmonika-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.709807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Botol-Kaca.md",
+      "title": "Kompetisi Harmoni Botol di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Harmonika/harmonika-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.710243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Buku-Catatan.md",
+      "title": "Kompetisi Musik dan Misteri Buku Catatan Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.710717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Bunga-Mawar.md",
+      "title": "Harmoni Mawar dan Harmonika di Festival Mawar Tahunan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.710717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Cendol.md",
+      "title": "Kompetisi Harmoni Cendol Internasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.711878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Cermin.md",
+      "title": "Konser Mini di Kamar Mandi Apartemen 3B",
+      "path": "chatgpt/benda/Harmonika/harmonika-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.711878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Cokelat-Batangan.md",
+      "title": "Simfoni Manis di Warung Kopi",
+      "path": "chatgpt/benda/Harmonika/harmonika-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.712794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Daftar-belanja.md",
+      "title": "Konser Harmonika dan Daftar Belanja yang Tidak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.712794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Konser dan Persekutuan Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Harmonika/harmonika-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.712794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Donat.md",
+      "title": "Kompetisi Donat Harmonika yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Harmonika/harmonika-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.714132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Drama-Radio.md",
+      "title": "Kompetisi Harmonika dan Drama Radio di Balik Layar",
+      "path": "chatgpt/benda/Harmonika/harmonika-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.714979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Ember-air.md",
+      "title": "Kompetisi Harmonika dan Ember Air yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.714979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Gamelan.md",
+      "title": "Orkestra Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.715999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Gelas.md",
+      "title": "Kompetisi Musik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.717043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Gudang.md",
+      "title": "Gudang Harmonika dan Misteri Suara yang Menggila",
+      "path": "chatgpt/benda/Harmonika/harmonika-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.717043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Halaman-rumah.md",
+      "title": "Harmoni Halaman dan Misteri Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.717043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Ikan-tuna.md",
+      "title": "Tuna dan Harmonika di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Harmonika/harmonika-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.718137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Jalan-Setapak.md",
+      "title": "Misteri Harmonika di Jalan Setapak",
+      "path": "chatgpt/benda/Harmonika/harmonika-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.718137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Jam-Dinding.md",
+      "title": "Melodi Jam dan Langit Biru",
+      "path": "chatgpt/benda/Harmonika/harmonika-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.719161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Jendela.md",
+      "title": "Konspirasi Harmonika di Balik Jendela",
+      "path": "chatgpt/benda/Harmonika/harmonika-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.719161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Jeruk.md",
+      "title": "Festival Suara Jeruk dan Harmoni Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.720178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kacang.md",
+      "title": "Festival Harmoni Kacang",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.720178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kalkulator.md",
+      "title": "Misteri Seminar Kalkulasi Musik Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.720178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kambing.md",
+      "title": "Festival Musik dan Keajaiban Kambing Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.721199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kasur.md",
+      "title": "Festival Tidur dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.721199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kebun-binatang.md",
+      "title": "Konser Harmonika di Kandang Singa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.722223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Keju.md",
+      "title": "Klub Keju dan Harmonika Rahasia yang Hampir Tidak Sengaja Ada",
+      "path": "chatgpt/benda/Harmonika/harmonika-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.722223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kendi-Tanah-Liat.md",
+      "title": "Misteri Festival Harmoni di Desa Kendi Raya",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.723255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kentang-Goreng.md",
+      "title": "Konser Kentang Goreng dan Harmonika di Tengah Keabsurdan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.723255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kerajinan-tangan.md",
+      "title": "Klub Harmonika dan Seni Merajut yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.723255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Keranjang.md",
+      "title": "Kompetisi Harmonika dan Keranjang Terhebat di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.724788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kereta-Api.md",
+      "title": "Siapa yang Membunyikan Harmonika di Kereta Pagi?",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.724788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kertas.md",
+      "title": "Harmonika dan Kertas dalam Kompetisi Ilmiah yang Absurditasnya Gagal Dituliskan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.726226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kipas-Angin.md",
+      "title": "Konser Angin yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.726226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kopi-Bubuk.md",
+      "title": "Konser Harmonik di Tengah Kafe Kopi Bubuk",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.726226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Korek-Api.md",
+      "title": "Konspirasi Korek Api dan Harmonika di Balik Kompetisi Musik Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.727630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Kue-lebaran.md",
+      "title": "Harmoni di Balik Kue Nastar",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.728082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Kunci-Gembok.md",
+      "title": "Konser Harmoni di Balik Gembok",
+      "path": "chatgpt/benda/Harmonika/harmonika-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.728082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Lampu-Minyak.md",
+      "title": "Kompetisi Harmonik di Bawah Sinar Lampu Minyak",
+      "path": "chatgpt/benda/Harmonika/harmonika-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.728976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Lem-Uhu.md",
+      "title": "Misteri Cepat Kering di Festival Musik Desa Tanggul",
+      "path": "chatgpt/benda/Harmonika/harmonika-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.729447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Lilin.md",
+      "title": "Kompetisi Harmonika di Toko Lilin",
+      "path": "chatgpt/benda/Harmonika/harmonika-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.729920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Lonceng.md",
+      "title": "Konser Bencana di Desa Tertinggal",
+      "path": "chatgpt/benda/Harmonika/harmonika-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.730479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Madu-Murni.md",
+      "title": "Persekongkolan Harmonik Madu Murni",
+      "path": "chatgpt/benda/Harmonika/harmonika-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.730479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Mainan-Anak-anak.md",
+      "title": "Harmoni yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.730479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Mangga.md",
+      "title": "Harmonika Rahasia dan Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.731634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Meja.md",
+      "title": "Kompetisi Meja dan Harmonika: Sebuah Bencana Kultural",
+      "path": "chatgpt/benda/Harmonika/harmonika-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.731634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Orkestra Kacau",
+      "path": "chatgpt/benda/Harmonika/harmonika-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.731634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Mie-Instan.md",
+      "title": "Konser Harmoni dan Mie Rasa Sarden yang Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.733289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Nanas-Kaleng.md",
+      "title": "Kompetisi Musik dan Buah Tropis",
+      "path": "chatgpt/benda/Harmonika/harmonika-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.733289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Nyamuk.md",
+      "title": "Konser Nyamuk dan Harmonika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.734292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Obeng.md",
+      "title": "Harmoni Obeng di Tengah Kekacauan Bengkel",
+      "path": "chatgpt/benda/Harmonika/harmonika-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.734292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Oreo.md",
+      "title": "Kompetisi Harmonikoreo di Desa Puharjo",
+      "path": "chatgpt/benda/Harmonika/harmonika-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.735486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Pakan-Ternak.md",
+      "title": "Konser Merdu di Gudang Pakan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.735486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Paku.md",
+      "title": "Kompetisi Suara Paku Nasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.736490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Panci.md",
+      "title": "Konser Dapur yang Mengguncang Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.736490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Patung.md",
+      "title": "Kompetisi Harmonika di Tengah Parade Patung Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.737489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Pelelangan.md",
+      "title": "Lelang Harmoni di Balai Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.738643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Permen-Karet.md",
+      "title": "Konspirasi Suara Lengket di Kota Lendirton",
+      "path": "chatgpt/benda/Harmonika/harmonika-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.739449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Piring.md",
+      "title": "Konspirasi Harmonik di Restoran Piring Melayang",
+      "path": "chatgpt/benda/Harmonika/harmonika-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.740379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Pisang.md",
+      "title": "Kompetisi Pisang dan Harmonika Teraneh di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.740379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Pohon-kelapa.md",
+      "title": "Konser Bagus di Tengah Kebun Kelapa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.741719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Roti-Bakar.md",
+      "title": "Konser Sarapan dan Lagu-lagu Mentega",
+      "path": "chatgpt/benda/Harmonika/harmonika-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.741719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Roti-Tawar.md",
+      "title": "Simfoni Roti Tawar di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Harmonika/harmonika-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.742739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Sabun.md",
+      "title": "Kompetisi Harmonika di Pabrik Sabun",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.742739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sandal-Jepit.md",
+      "title": "Kompetisi Musik dan Kekacauan Sandal Jepit",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.743771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sapi.md",
+      "title": "Konser Harmonik Sapi di Bukit Hijau",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.744798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sapu-Lidi.md",
+      "title": "Perusahaan Pembersih dan Musik Jalanan Terbaik di Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.744798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Selai-Kacang.md",
+      "title": "Kompetisi Harmonik dan Selai Kacang Terhebat Sejagad",
+      "path": "chatgpt/benda/Harmonika/harmonika-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.745807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Selang-Air.md",
+      "title": "Konser Darurat Irigasi Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.745807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Semangka.md",
+      "title": "Kompetisi Musik dan Buah di Tengah Kota Paling Aneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.746864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Sendok-garpu.md",
+      "title": "Konser Kuliner yang Tak Terlupakan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.746864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Sepatu.md",
+      "title": "Harmoni Sepatu dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.747871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Setrika.md",
+      "title": "Kompetisi Harmonika dan Setrika Terkonyol di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.747871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sikat-Gigi.md",
+      "title": "Misteri Harmoni Sikat Gigi di Festival Musik Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.748885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Sisir.md",
+      "title": "Musisi Jalanan dan Kompetisi Sisir Terhebat Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.748885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Sofa.md",
+      "title": "Perburuan Sofa dan Harmonika Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.749971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sosis.md",
+      "title": "Kursus Musik dan Sosis: Kegagalan yang Mengenyangkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.749971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Sprei.md",
+      "title": "Konspirasi Besar di Toko Sprei dan Harmonika Bahagia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.751015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Susu-Kaleng.md",
+      "title": "Konspirasi Susu Kaleng dan Harmonika Sang Maestro",
+      "path": "chatgpt/benda/Harmonika/harmonika-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.751015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Tanaman-hias.md",
+      "title": "Opera Kaktus dan Bunyi Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.752024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Tas-Sekolah.md",
+      "title": "Sekolah dan Misteri Federasi Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.753041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Teh-Hijau.md",
+      "title": "Kompetisi Harmonika dan Teh Hijau Tahunan di Desa Tepi Teh",
+      "path": "chatgpt/benda/Harmonika/harmonika-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.753041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Telur-Asin.md",
+      "title": "Kejadian Aneh di Festival Musik dan Kuliner Desa Cempluk",
+      "path": "chatgpt/benda/Harmonika/harmonika-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.753041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Tempe-Bacem.md",
+      "title": "Misteri Kompetisi Harmonika dan Tempe Bacem",
+      "path": "chatgpt/benda/Harmonika/harmonika-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.754054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Terompet.md",
+      "title": "Konser Simfoni Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.754952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Topi-Jerami.md",
+      "title": "Konspirasi Harmonik di Festival Topi Jerami",
+      "path": "chatgpt/benda/Harmonika/harmonika-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.754952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Uang-receh.md",
+      "title": "Operasi Harmoni di Tengah Pasar Receh",
+      "path": "chatgpt/benda/Harmonika/harmonika-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.755838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Udang-Goreng.md",
+      "title": "Festival Udang Goreng dan Harmonikanya yang Melengking",
+      "path": "chatgpt/benda/Harmonika/harmonika-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.755838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-Wortel.md",
+      "title": "Harmonika dan Wortel dalam Orkestra Keabsurdan",
+      "path": "chatgpt/benda/Harmonika/harmonika-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.756720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-Yoghurt.md",
+      "title": "Kompetisi Musik dan Kuliner Antar Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.756720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-action-figure.md",
+      "title": "Harmoni Palsu di Tengah Perang Mainan",
+      "path": "chatgpt/benda/Harmonika/harmonika-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.756720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-akrobat.md",
+      "title": "Sirkus Aksidental dan Harmonika yang Terlalu Serius",
+      "path": "chatgpt/benda/Harmonika/harmonika-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.758143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-akuarium.md",
+      "title": "Harmoni di Balik Gelas Akuarium",
+      "path": "chatgpt/benda/Harmonika/harmonika-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.758619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-album-foto.md",
+      "title": "Harmonika dan Album Foto yang Membakar Kenangan",
+      "path": "chatgpt/benda/Harmonika/harmonika-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.759126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-alien-miskroskopis.md",
+      "title": "Harmoni Menggelitik di Laboratorium Mini",
+      "path": "chatgpt/benda/Harmonika/harmonika-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.759615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-alternatif-dari-internet.md",
+      "title": "Harmoni Dunia Maya dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.759615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-alun-alun.md",
+      "title": "Konspirasi Harmoni di Balik Alun-Alun",
+      "path": "chatgpt/benda/Harmonika/harmonika-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.760527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-alur-cerita.md",
+      "title": "Harmonika Di Tengah Drama yang Tidak Seharusnya Terjadi",
+      "path": "chatgpt/benda/Harmonika/harmonika-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.761017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-anggota-DPR.md",
+      "title": "Harmonika di Sidang Anggota DPR",
+      "path": "chatgpt/benda/Harmonika/harmonika-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.761017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-angin-ribut.md",
+      "title": "Konser Tunggal di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Harmonika/harmonika-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.762019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-angin.md",
+      "title": "Harmonik-Angin dan Konspirasi Festival Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.762019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-anjing-laut.md",
+      "title": "Konser Akustik di Pantai Paling Absurd",
+      "path": "chatgpt/benda/Harmonika/harmonika-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.762019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-arsip-digital.md",
+      "title": "Simfoni Arsip Digital dan Misteri Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.763465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Nada Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-asam-cuka.md",
+      "title": "Sebuah Kompetisi yang Berbau Aneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.763465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-asuransi-yang-tidak-umum.md",
+      "title": "Pengacara Harmonika dan Asuransi Kehidupan untuk Tupai",
+      "path": "chatgpt/benda/Harmonika/harmonika-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.764954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-audisi-superhero.md",
+      "title": "Audisi Superhero dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.764954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-awan-mendung.md",
+      "title": "Harmoni Awan Mendung dan Harmonika yang Tidak Sengaja",
+      "path": "chatgpt/benda/Harmonika/harmonika-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.766028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ayam-goreng.md",
+      "title": "Simfoni Renyah di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Harmonika/harmonika-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.766028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-badai-salju.md",
+      "title": "Harmoni di Tengah Badai Salju",
+      "path": "chatgpt/benda/Harmonika/harmonika-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.766028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bajak-laut.md",
+      "title": "Bajak Laut dan Harmonika yang Mengubah Takdir",
+      "path": "chatgpt/benda/Harmonika/harmonika-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.767380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-baju-baru.md",
+      "title": "Harmonika dan Baju Baru yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Harmonika/harmonika-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.767380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-baju-bekas.md",
+      "title": "Harmoni Kacau di Toko Barang Bekas",
+      "path": "chatgpt/benda/Harmonika/harmonika-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.768809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-baju-hazmat.md",
+      "title": "Harmonika dalam Kabut Beracun dan Dilema Baju Hazmat",
+      "path": "chatgpt/benda/Harmonika/harmonika-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.769278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bakso.md",
+      "title": "Kompetisi Musik dan Bakso yang Mengubah Hidup",
+      "path": "chatgpt/benda/Harmonika/harmonika-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.769278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-balsem-gosok.md",
+      "title": "Konser Harmonika dan Misteri Aroma Mentol",
+      "path": "chatgpt/benda/Harmonika/harmonika-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.770156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-banjir.md",
+      "title": "Kompetisi Harmonika di Tengah Banjir Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.770653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Harmoni Tak Berguna di Tengah Pasar Online",
+      "path": "chatgpt/benda/Harmonika/harmonika-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.771138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-barang-retro.md",
+      "title": "Konser Harmoni di Toko Barang Retro",
+      "path": "chatgpt/benda/Harmonika/harmonika-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.771647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-barang-teraneh-yang-dijual-online.md",
+      "title": "Harmonika dan Fenomena Kaus Kaki Bersertifikat",
+      "path": "chatgpt/benda/Harmonika/harmonika-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.771647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bayangan.md",
+      "title": "Konser Harmonika Bayangan di Tepi Sungai",
+      "path": "chatgpt/benda/Harmonika/harmonika-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.771647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bedak-talkum.md",
+      "title": "Opera Bedak dan Harmonikawan Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.772756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bekal-makanan.md",
+      "title": "Harmoni Bekal dan Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.772756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bekal-piknik.md",
+      "title": "Piknik Harmonika di Tengah Kekacauan",
+      "path": "chatgpt/benda/Harmonika/harmonika-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.773946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-belalang.md",
+      "title": "Misteri Kompetisi Harmonik Belalang Nasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.774341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-belanja-bulanan.md",
+      "title": "Harmoni dalam Belanja di Tengah Supermarket",
+      "path": "chatgpt/benda/Harmonika/harmonika-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.774928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-benda-luar-angkasa-supermassive.md",
+      "title": "Harmonika Kosmik dan Misteri Lubang Hitam Terlalu Ramah",
+      "path": "chatgpt/benda/Harmonika/harmonika-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.774928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-berenang.md",
+      "title": "Kompetisi Berenang dan Harmonika di Kolam Renang Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.775930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-berita-dunia.md",
+      "title": "Harmoni Dunia dalam Tiupan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.775930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-berjalan-mundur.md",
+      "title": "Konser Mundur di Tengah Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.775930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-berkedip.md",
+      "title": "Misteri Kompetisi Berkedip dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.777325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-berkemah.md",
+      "title": "Harmonikator dan Misi Rahasia di Tengah Hutan",
+      "path": "chatgpt/benda/Harmonika/harmonika-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.777737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-berkeringat.md",
+      "title": "Konser Harmonika Paling Berkeringat di Sejarah Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.777737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-berlari.md",
+      "title": "Maraton Harmonika Terakhir di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.777737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bernyanyi.md",
+      "title": "Kompetisi Harmonika Bernyanyi Paling Absurd",
+      "path": "chatgpt/benda/Harmonika/harmonika-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.779056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bersih-bersih-mingguan.md",
+      "title": "Orkestra Debu dan Kegaduhan Minggu",
+      "path": "chatgpt/benda/Harmonika/harmonika-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.779056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bersin.md",
+      "title": "Harmoni Bersin di Tengah Kompetisi Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.780058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-beruang.md",
+      "title": "Konser Harmoni di Tengah Hutan",
+      "path": "chatgpt/benda/Harmonika/harmonika-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.780058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bicara-cepat.md",
+      "title": "Pertemuan Harmonika dan Seni Bicara Cepat di Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.781277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bintang-jatuh.md",
+      "title": "Harmonikawan yang Meramal Bintang Jatuh",
+      "path": "chatgpt/benda/Harmonika/harmonika-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.781277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bintang-laut.md",
+      "title": "Konser Harmonica dan Bintang Laut Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.782099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-biografi.md",
+      "title": "Harmonika dan Pengakuan Rahasia Seorang Biograf Terkenal",
+      "path": "chatgpt/benda/Harmonika/harmonika-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.782099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bioluminescence.md",
+      "title": "Konser Akbar di Tengah Laut",
+      "path": "chatgpt/benda/Harmonika/harmonika-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.782999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-biskuit.md",
+      "title": "Simfoni Biskuit di Tengah Festival Harmoni",
+      "path": "chatgpt/benda/Harmonika/harmonika-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.782999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-bisnis-kripto-abal-abal.md",
+      "title": "HarmonicaCoin dan Konferensi Kripto Paling Nyeleneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.782999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bola-plastik.md",
+      "title": "Kompetisi Harmoni dan Bola yang Menyesatkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.784001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bonus-pembelian.md",
+      "title": "Harmoni di Tengah Bonus Palsu",
+      "path": "chatgpt/benda/Harmonika/harmonika-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.784001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Harmonika di Desa Sentosa",
+      "path": "chatgpt/benda/Harmonika/harmonika-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.785228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-buah-labu.md",
+      "title": "Festival Labu dan Harmonika Terselubung",
+      "path": "chatgpt/benda/Harmonika/harmonika-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.785228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-buah-segar.md",
+      "title": "Kompetisi Musik dan Jus: Sebuah Petualangan Harmoni Vitamin",
+      "path": "chatgpt/benda/Harmonika/harmonika-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.785228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-budaya-amerika-americana.md",
+      "title": "Harmoni Harmonika dan Misteri Lumbung Tua",
+      "path": "chatgpt/benda/Harmonika/harmonika-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.786557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-budaya-jepang.md",
+      "title": "Pertemuan Harmonika dan Samurai Modern",
+      "path": "chatgpt/benda/Harmonika/harmonika-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.786557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-budaya-mesir-kuno.md",
+      "title": "Misteri Harmonika Pharaoh yang Terlupakan",
+      "path": "chatgpt/benda/Harmonika/harmonika-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.786557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-budaya-mesopotamia-kuno.md",
+      "title": "Ketika Harmonika Menemukan Ziggurat",
+      "path": "chatgpt/benda/Harmonika/harmonika-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.787870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-budaya-viking.md",
+      "title": "Harmonika Terakhir dari Valhalla",
+      "path": "chatgpt/benda/Harmonika/harmonika-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.787870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Ajaib dan Harmonika Pemecah Masalah",
+      "path": "chatgpt/benda/Harmonika/harmonika-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.788773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-bulan-purnama.md",
+      "title": "Harmonika Misterius dalam Lembayung Bulan Purnama",
+      "path": "chatgpt/benda/Harmonika/harmonika-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.788773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-burung-bangau.md",
+      "title": "Festival Musik dan Bangau yang Tersinggung",
+      "path": "chatgpt/benda/Harmonika/harmonika-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.788773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-burung-merak.md",
+      "title": "Kompetisi Harmoni dan Bulunya",
+      "path": "chatgpt/benda/Harmonika/harmonika-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.790179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-burung-merpati-pos.md",
+      "title": "Harmoni Burung Pos dan Melodi Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.790179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-burung-pemakan-bangkai.md",
+      "title": "Simfoni Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Harmonika/harmonika-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.790179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-burung-unta.md",
+      "title": "Festival Harmoni di Padang Pasir",
+      "path": "chatgpt/benda/Harmonika/harmonika-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.791620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-cabai.md",
+      "title": "Kompetisi Harmonikabasa: Cabai dan Nada yang Membakar Jiwa",
+      "path": "chatgpt/benda/Harmonika/harmonika-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.791620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-catatan-kecil.md",
+      "title": "Konspirasi Harmonik di Balik Papan Iklan Kosong",
+      "path": "chatgpt/benda/Harmonika/harmonika-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.792896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-cegukan.md",
+      "title": "Orkestra Cegukan di Balik Tirai Harmoni",
+      "path": "chatgpt/benda/Harmonika/harmonika-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.793400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Hilangnya Harmonika di Persekutuan Penyanyi Jalanan",
+      "path": "chatgpt/benda/Harmonika/harmonika-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.793892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-cerita-pendek.md",
+      "title": "Misteri di Klub Cerita Pendek",
+      "path": "chatgpt/benda/Harmonika/harmonika-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.794391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-cerobong-asap.md",
+      "title": "Orkestra Asap dan Harmonika di Desa Kujang",
+      "path": "chatgpt/benda/Harmonika/harmonika-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.794391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-daging-sapi-wagyu-termahal.md",
+      "title": "Simfoni Wagyu Harmoni yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.794391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-danau.md",
+      "title": "Skandal Harmonika di Danau Sepi",
+      "path": "chatgpt/benda/Harmonika/harmonika-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.795624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-daur-ulang.md",
+      "title": "Harmonika dan Daur Ulang dalam Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.795624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-desain-font.md",
+      "title": "Harmonika Tipografi dan Revolusi Poster Pemilu",
+      "path": "chatgpt/benda/Harmonika/harmonika-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.796821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-desain-logo.md",
+      "title": "Desain Logo dan Harmonika dalam Kompetisi Terselubung",
+      "path": "chatgpt/benda/Harmonika/harmonika-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.797471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-dinding-tembok.md",
+      "title": "Harmonika di Ujung Dinding Tembok",
+      "path": "chatgpt/benda/Harmonika/harmonika-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.797471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-donasisumbangan.md",
+      "title": "Festival Sumbangan Harmoni yang Tak Diduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.798389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Harmoni yang Gagal Total",
+      "path": "chatgpt/benda/Harmonika/harmonika-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.798389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-drama-berseri.md",
+      "title": "Musisi Hilang dan Harmonika yang Tak Pernah Salah Nada",
+      "path": "chatgpt/benda/Harmonika/harmonika-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.798389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-drama-sekolah.md",
+      "title": "Harmoni Harmonika di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Harmonika/harmonika-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.799628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-drum-alat-musik.md",
+      "title": "Konser Dua Nada dan Sebuah Rahasia",
+      "path": "chatgpt/benda/Harmonika/harmonika-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.799628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-ekonomi-global.md",
+      "title": "Revolusi Pasar Dunia dan Harmonika yang Mengguncang Bursa",
+      "path": "chatgpt/benda/Harmonika/harmonika-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.800675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ensiklopedia.md",
+      "title": "Klub Harmonika dan Ensiklopedia Komunitas Paling Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.801176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-es-krim.md",
+      "title": "Kompetisi Harmonika Rasa Stroberi",
+      "path": "chatgpt/benda/Harmonika/harmonika-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.801176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-es-teh.md",
+      "title": "Konspirasi Es Teh dan Harmoni yang Gagal",
+      "path": "chatgpt/benda/Harmonika/harmonika-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.802093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-etalase-toko.md",
+      "title": "Konser Harmonika di Etalase Toko",
+      "path": "chatgpt/benda/Harmonika/harmonika-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.802680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-fairytaledongeng.md",
+      "title": "Harmonika Ajaib dan Penjaga Hutan yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Harmonika/harmonika-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.802680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-fans-club.md",
+      "title": "Klub Harmonikawan yang Hampir Terlalu Serius",
+      "path": "chatgpt/benda/Harmonika/harmonika-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.803559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-fenomena-pasang-surut.md",
+      "title": "Harmonika Pasang Surut dan Misteri Lautan Lenyap",
+      "path": "chatgpt/benda/Harmonika/harmonika-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.803559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-film-berbiaya-murah.md",
+      "title": "Festival Film dan Harmonika yang Membingungkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.803559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-film-kartun.md",
+      "title": "Harmonika Misterius di Festival Animasi",
+      "path": "chatgpt/benda/Harmonika/harmonika-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.804957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-firaun-mesir.md",
+      "title": "Misteri Harmoni di Tengah Gurun",
+      "path": "chatgpt/benda/Harmonika/harmonika-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.804957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-fosil.md",
+      "title": "Seminar Fosil dan Harmonika dalam Kekacauan Arkeologis",
+      "path": "chatgpt/benda/Harmonika/harmonika-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.805854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-funitur-jenis-baru.md",
+      "title": "Harmonika dan Sofa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Harmonika/harmonika-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.806550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-galaksi-bintang.md",
+      "title": "Konser Harmoni Kosmik di Tepi Galaksi",
+      "path": "chatgpt/benda/Harmonika/harmonika-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.806550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-game-komputer.md",
+      "title": "Harmonika Misterius dan Misi Game yang Kacau",
+      "path": "chatgpt/benda/Harmonika/harmonika-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.806550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gang-kecil.md",
+      "title": "Konser Harmonik di Gang Paling Sempit di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.807553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-garam-himalaya.md",
+      "title": "Kompetisi Harmoni dan Garam",
+      "path": "chatgpt/benda/Harmonika/harmonika-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.807553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gas-mulia.md",
+      "title": "Harmonika Helium dan Misteri Konferensi Kimia",
+      "path": "chatgpt/benda/Harmonika/harmonika-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.808917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gaun-malam.md",
+      "title": "Malam Gala dan Kode Rahasia Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.808917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gaya-hidup-alternatif.md",
+      "title": "Klub Harmoni dan Pancuran Air Panas",
+      "path": "chatgpt/benda/Harmonika/harmonika-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.808917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gaya-potongan-rambut.md",
+      "title": "Salon Harmoni dan Misteri Rambut Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.810133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gedung-bertingkat.md",
+      "title": "Harmoni di Lantai Dua Puluh Dua",
+      "path": "chatgpt/benda/Harmonika/harmonika-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.810133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gelembung-sabun.md",
+      "title": "Festival Harmoni Gelembung",
+      "path": "chatgpt/benda/Harmonika/harmonika-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.810133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-geografi.md",
+      "title": "Kompetisi Harmonika Antarnegara yang Penuh Intrik Geografis",
+      "path": "chatgpt/benda/Harmonika/harmonika-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.811134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gerakan-lambat.md",
+      "title": "Kompetisi Harmonika Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.811134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gerhana-bulan.md",
+      "title": "Pertemuan Harmonis di Bawah Gerhana",
+      "path": "chatgpt/benda/Harmonika/harmonika-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.811134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gerimis.md",
+      "title": "Harmoni Gerimis dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.812443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gitar.md",
+      "title": "Harmoni yang Mengundang Kekacauan",
+      "path": "chatgpt/benda/Harmonika/harmonika-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.812443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Harmoni yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.813732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-gosip-selebriti.md",
+      "title": "Konspirasi Harmonika dan Gosip Selebriti di Balik Panggung",
+      "path": "chatgpt/benda/Harmonika/harmonika-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.814150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-gunung-berapi.md",
+      "title": "Simfoni Vulkanik Terakhir",
+      "path": "chatgpt/benda/Harmonika/harmonika-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.814150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-halilintar.md",
+      "title": "Orkestra Halilintar di Tengah Lapangan Jagung",
+      "path": "chatgpt/benda/Harmonika/harmonika-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.814150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-halte-bus.md",
+      "title": "Misteri Harmonika di Halte Bus",
+      "path": "chatgpt/benda/Harmonika/harmonika-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.815458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-hantu.md",
+      "title": "Harmoni di Tengah Gangguan Gaib",
+      "path": "chatgpt/benda/Harmonika/harmonika-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.815458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-harapan.md",
+      "title": "Harmonikamu Membuat Semua Orang Gelisah",
+      "path": "chatgpt/benda/Harmonika/harmonika-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.816460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-harta-karun.md",
+      "title": "Misteri Harmoni dan Peti Emas di Desa Gila-Gilanya",
+      "path": "chatgpt/benda/Harmonika/harmonika-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.816460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-helm.md",
+      "title": "Konspirasi Harmonik di Balik Helm",
+      "path": "chatgpt/benda/Harmonika/harmonika-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.816460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-hewan-purba.md",
+      "title": "Harmoni Zaman Batu",
+      "path": "chatgpt/benda/Harmonika/harmonika-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.818000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-hujan-es.md",
+      "title": "Konser Harmoni di Tengah Hujan Es",
+      "path": "chatgpt/benda/Harmonika/harmonika-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.818000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-hukum-fisika.md",
+      "title": "Harmoni Kosmik dan Hukum Fisika di Ruang Latihan Musik",
+      "path": "chatgpt/benda/Harmonika/harmonika-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.819020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-huruf-huruf-baru-di-alfabet.md",
+      "title": "Harmonika dan Konspirasi Alfabet Baru",
+      "path": "chatgpt/benda/Harmonika/harmonika-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.819020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-hutan-lebat.md",
+      "title": "Harmonika Pemanggil Gajah",
+      "path": "chatgpt/benda/Harmonika/harmonika-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.819969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-hutan-yang-lebat.md",
+      "title": "Konser Akbar di Tengah Hutan yang Tak Punya Penonton",
+      "path": "chatgpt/benda/Harmonika/harmonika-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.819969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ikan-asin.md",
+      "title": "Konser Harmonika dan Misteri Ikan Asin",
+      "path": "chatgpt/benda/Harmonika/harmonika-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.820972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-ikan-hias.md",
+      "title": "Harmoni di Akuarium",
+      "path": "chatgpt/benda/Harmonika/harmonika-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.820972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ikan-hiu.md",
+      "title": "Simfoni Laut dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.820972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ikan-mas.md",
+      "title": "Harmoni Ikan Mas dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.822347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-isi-dompet.md",
+      "title": "Lelang Harmonika dan Dompet Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.822347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-isi-kulkas.md",
+      "title": "Harmonika dan Kulkas yang Mengubah Hidup Pak Gunawan",
+      "path": "chatgpt/benda/Harmonika/harmonika-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.823100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-isyarat-tangan.md",
+      "title": "Festival Misteri di Balik Harmonik dan Tangan",
+      "path": "chatgpt/benda/Harmonika/harmonika-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.823100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-iuran-warga.md",
+      "title": "Harmoni Iuran Warga dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.824102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-jalan-buntu.md",
+      "title": "Misteri Harmonika di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Harmonika/harmonika-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.824480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-jasa-pencucian.md",
+      "title": "Rahasia Harmoni di Balik Tumpukan Cucian",
+      "path": "chatgpt/benda/Harmonika/harmonika-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.824480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Harmonika yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.825482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-joged-dangdut.md",
+      "title": "Kompetisi Harmonika Dangdut Paling Absurd di Desa Pelan-Pelan Saja",
+      "path": "chatgpt/benda/Harmonika/harmonika-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.825482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-junk-food.md",
+      "title": "Festival Junk Food dan Harmonika yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.825482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kabut-tebal.md",
+      "title": "Misteri Kabut dan Harmonika di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Harmonika/harmonika-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.825482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kacamata-baca.md",
+      "title": "Kasus Kacamata dan Harmonika di Klub Senja",
+      "path": "chatgpt/benda/Harmonika/harmonika-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.826820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kacamata.md",
+      "title": "Misteri Kacamata Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.826820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kaligrafi.md",
+      "title": "Simfoni Tinta dan Nafas",
+      "path": "chatgpt/benda/Harmonika/harmonika-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.828037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kamus.md",
+      "title": "Kamus Rahasia dan Harmonika Penuh Intrik",
+      "path": "chatgpt/benda/Harmonika/harmonika-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.828037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kantin-sekolah.md",
+      "title": "Strategi Gurih Harmonika dan Kantin",
+      "path": "chatgpt/benda/Harmonika/harmonika-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.828037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Harmonika yang Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.829322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kapal-karam.md",
+      "title": "Harmonika Penyelamat di Tengah Lautan",
+      "path": "chatgpt/benda/Harmonika/harmonika-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.829322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kapal-pesiar.md",
+      "title": "Konser Tunggal di Lautan Sepi",
+      "path": "chatgpt/benda/Harmonika/harmonika-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.830325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kapal-selam.md",
+      "title": "Kapal Selam dan Harmonika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.830325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-karakter-NPC.md",
+      "title": "Harmoni NPC di Balik Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.831588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kaset-pita.md",
+      "title": "Konspirasi Harmonika dan Kaset Pita di Festival Musik Desa Sukamaju",
+      "path": "chatgpt/benda/Harmonika/harmonika-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.831588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-keadaan-distopia.md",
+      "title": "Harmonika Terakhir di Dunia yang Bising",
+      "path": "chatgpt/benda/Harmonika/harmonika-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.831588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-keadaan-utopia.md",
+      "title": "Harmoni Utopis dan Harmonika Aneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.832908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kebahagiaan.md",
+      "title": "Kompetisi Harmonik Kebahagiaan di Desa Gembiraria",
+      "path": "chatgpt/benda/Harmonika/harmonika-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.832908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kebijakan-pajak-baru.md",
+      "title": "Harmonika dan Pajak: Revolusi Ekonomi lewat Nada Sumbang",
+      "path": "chatgpt/benda/Harmonika/harmonika-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.833910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kebingungan.md",
+      "title": "Kompetisi Harmonika Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.833910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kebosanan.md",
+      "title": "Klub Harmonika dan Tragedi Teh Earl Grey",
+      "path": "chatgpt/benda/Harmonika/harmonika-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.833910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kebun-sayur.md",
+      "title": "Harmoni Kebun Sayur dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.835178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kecambah.md",
+      "title": "Kompetisi Harmonik Kecambah Internasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.835178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kedinginan.md",
+      "title": "Konser Musim Dingin yang Beku dan Harmoni yang Tidak Sengaja",
+      "path": "chatgpt/benda/Harmonika/harmonika-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.835178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kegalauan.md",
+      "title": "Kegalauan Harmonis di Balik Nada Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.836471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kegiatan-merambah-pantai.md",
+      "title": "Harmoni Pasir dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.836471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kehabisan-persediaan.md",
+      "title": "Kompetisi Harmonik Terakhir di Kota Tanpa Persediaan",
+      "path": "chatgpt/benda/Harmonika/harmonika-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.837473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kehausan.md",
+      "title": "Harmonika Kehausan dan Kompetisi Hidup Mati",
+      "path": "chatgpt/benda/Harmonika/harmonika-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.837473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kehidupan-santai.md",
+      "title": "Harmonika, Kehidupan Santai, dan Sekte Rahasia Penyelamat Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.838206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kekenyangan.md",
+      "title": "Klub Makan Siang dan Misteri Harmonika Ajaib",
+      "path": "chatgpt/benda/Harmonika/harmonika-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.838206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kelaparan.md",
+      "title": "Kompetisi Harmonik Terakhir di Desa Lapar",
+      "path": "chatgpt/benda/Harmonika/harmonika-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.839207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kelelawar.md",
+      "title": "Festival Harmonika dan Kelelawar di Desa Buntut Laler",
+      "path": "chatgpt/benda/Harmonika/harmonika-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.839207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kelomanghermit-crab.md",
+      "title": "Konser Kelomang dan Konspirasi Pantai Berpasir",
+      "path": "chatgpt/benda/Harmonika/harmonika-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.839207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kendang-alat-musik.md",
+      "title": "Kompetisi Musik Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.840483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kepanasan.md",
+      "title": "Konser Harmoni Panas di Atap Bengkel",
+      "path": "chatgpt/benda/Harmonika/harmonika-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.840483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kepiting.md",
+      "title": "Harmoni Kepiting dan Harmonika di Pantai Krustasea",
+      "path": "chatgpt/benda/Harmonika/harmonika-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.840483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Harmonika dan Rahasia Festival Kerang Internasional",
+      "path": "chatgpt/benda/Harmonika/harmonika-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.841774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-keripik.md",
+      "title": "Kompetisi Akbar Harmonika dan Keripik",
+      "path": "chatgpt/benda/Harmonika/harmonika-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.841774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kerupuk.md",
+      "title": "Konser Harmonika dan Kompetisi Kerupuk: Sebuah Kekacauan Kuliner",
+      "path": "chatgpt/benda/Harmonika/harmonika-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.842776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kesepian.md",
+      "title": "Harmonika di Tengah Kesunyian Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.842776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kisah-petualangan.md",
+      "title": "Harmonikawan Terakhir dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.842776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kliping-berita.md",
+      "title": "Misteri Klub Harmonika dan Kliping Berita",
+      "path": "chatgpt/benda/Harmonika/harmonika-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.844176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-koboi.md",
+      "title": "Duel Harmoni di Padang Gersang",
+      "path": "chatgpt/benda/Harmonika/harmonika-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.844176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-koleksi-perangko.md",
+      "title": "Konspirasi Harmonika dan Perangko Langka",
+      "path": "chatgpt/benda/Harmonika/harmonika-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.844176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kombinasi-warna.md",
+      "title": "Kompetisi Warna dan Harmoni di Desa Pelangi",
+      "path": "chatgpt/benda/Harmonika/harmonika-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.845599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-komputer-kuantum.md",
+      "title": "Rahasia Nada Quantum di Balik Harmoni Harmonica",
+      "path": "chatgpt/benda/Harmonika/harmonika-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.845599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kopi-instan.md",
+      "title": "Konspirasi Kopi dan Harmonika di Warung Pak Gundul",
+      "path": "chatgpt/benda/Harmonika/harmonika-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.845599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kosmetik.md",
+      "title": "Harmoni Wajah dan Nada",
+      "path": "chatgpt/benda/Harmonika/harmonika-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.846884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kota-bawah-tanah.md",
+      "title": "Harmonika di Kota yang Terkubur",
+      "path": "chatgpt/benda/Harmonika/harmonika-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.846884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kriteria-barang-mewah.md",
+      "title": "Klub Harmonika dan Revolusi Barang Mewah",
+      "path": "chatgpt/benda/Harmonika/harmonika-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.846884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kuda-terbang.md",
+      "title": "Konser Terbang di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Harmonika/harmonika-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.847887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kuliner-ekstrim.md",
+      "title": "Restoran Harmoni Rasa",
+      "path": "chatgpt/benda/Harmonika/harmonika-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.847887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kunang-kunang.md",
+      "title": "Misteri Malam Harmonika dan Kunang-Kunang di Pinggir Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.849116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-kura-kura.md",
+      "title": "Klub Kura-Kura dan Harmonika yang Mengubah Hidup",
+      "path": "chatgpt/benda/Harmonika/harmonika-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.849116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-kursi-yg-nyaman.md",
+      "title": "Kompetisi Harmonika dan Kursi di Taman Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.849116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-lagu-pengantar-tidur.md",
+      "title": "Harmonikawan dan Lullaby Berbahaya",
+      "path": "chatgpt/benda/Harmonika/harmonika-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.850399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.850399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-lapangan-kosong.md",
+      "title": "Konspirasi Harmoni di Lapangan Kosong",
+      "path": "chatgpt/benda/Harmonika/harmonika-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.851331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lauk-pauk.md",
+      "title": "Konser Harmoni Lauk Pauk",
+      "path": "chatgpt/benda/Harmonika/harmonika-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.851812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-laut-dalam.md",
+      "title": "Misteri Harmonika yang Tersesat di Palung Mariana",
+      "path": "chatgpt/benda/Harmonika/harmonika-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.852298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lelucon.md",
+      "title": "Misteri Klub Harmonikawan dan Sandi Lelucon",
+      "path": "chatgpt/benda/Harmonika/harmonika-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.852787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lemari-besi.md",
+      "title": "Misteri Harmoni dan Brankas yang Terlupakan",
+      "path": "chatgpt/benda/Harmonika/harmonika-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.852787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-libur-panjang.md",
+      "title": "Harmoni Liburan yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Harmonika/harmonika-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.853789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-lorong-bawah-tanah.md",
+      "title": "Harmonika Terakhir di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Harmonika/harmonika-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.853789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lukisan-abstrak.md",
+      "title": "Harmonikawan dan Misteri Cat Tumpah",
+      "path": "chatgpt/benda/Harmonika/harmonika-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.855152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lukisan-gua.md",
+      "title": "Misteri Festival Harmonika Pra-Sejarah",
+      "path": "chatgpt/benda/Harmonika/harmonika-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.855152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-lumba-lumba.md",
+      "title": "Konser Lumba-Lumba di Tengah Pasar Ikan",
+      "path": "chatgpt/benda/Harmonika/harmonika-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.856152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-lupa.md",
+      "title": "Misteri Kursus Cepat Lupa dan Harmonika yang Mengubah Hidup",
+      "path": "chatgpt/benda/Harmonika/harmonika-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.856515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-makan.md",
+      "title": "Festival Kuliner Harmoni Kacau di Desa Melodi",
+      "path": "chatgpt/benda/Harmonika/harmonika-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.856515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-makanan-fermentasi.md",
+      "title": "Harmoni Asam dan Tiupan Hidup",
+      "path": "chatgpt/benda/Harmonika/harmonika-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.857517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-mandi.md",
+      "title": "Kamar Mandi dan Misteri Nada Fals",
+      "path": "chatgpt/benda/Harmonika/harmonika-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.857517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-manusia-masa-depan.md",
+      "title": "Revolusi Harmonik Masa Depan",
+      "path": "chatgpt/benda/Harmonika/harmonika-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.857517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-manusia-purba.md",
+      "title": "Harmoni Purba di Tengah Zaman Batu",
+      "path": "chatgpt/benda/Harmonika/harmonika-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.858774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-marketing.md",
+      "title": "Harmonika, Strategi Marketing, dan Konspirasi Pasar Loak",
+      "path": "chatgpt/benda/Harmonika/harmonika-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.858774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-martabak.md",
+      "title": "Harmoni di Balik Lapisan Martabak",
+      "path": "chatgpt/benda/Harmonika/harmonika-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.859776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mata-uang-kuno.md",
+      "title": "Misteri Harmoni dan Koin Tertua di Kota Kecil",
+      "path": "chatgpt/benda/Harmonika/harmonika-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.859776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-matahari-terbenam.md",
+      "title": "Harmonikawan Misterius dan Kompetisi Senja Terbesar",
+      "path": "chatgpt/benda/Harmonika/harmonika-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.859776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-matahari-terbit.md",
+      "title": "Konser Harmonik di Pinggir Matahari",
+      "path": "chatgpt/benda/Harmonika/harmonika-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.861275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-matematika.md",
+      "title": "Simfoni Matematika dalam Nada Absurd",
+      "path": "chatgpt/benda/Harmonika/harmonika-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.861275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-memasak.md",
+      "title": "Resep Rahasia yang Berbunyi",
+      "path": "chatgpt/benda/Harmonika/harmonika-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.862094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-membaca-terbalik.md",
+      "title": "Kompetisi Harmonika dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Harmonika/harmonika-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.862094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-membaca.md",
+      "title": "Festival Buku dan Harmonika Terhebat di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.863096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mengantuk.md",
+      "title": "Konser Harmonika Paling Mengantuk di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.863096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mengetik.md",
+      "title": "Konser Harmonik di Tengah Lomba Mengetik",
+      "path": "chatgpt/benda/Harmonika/harmonika-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.863096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-menguap-ngantuk.md",
+      "title": "Harmonika dan Kafe Insomnia",
+      "path": "chatgpt/benda/Harmonika/harmonika-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.864346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mental-baja.md",
+      "title": "Kompetisi Harmonika dan Baja yang Mengguncang Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.864346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mikroskop.md",
+      "title": "Harmonika di Balik Kaca Pembesar",
+      "path": "chatgpt/benda/Harmonika/harmonika-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.864346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-mimpi-buruk.md",
+      "title": "Harmonika Penyebab Trauma Kolektif",
+      "path": "chatgpt/benda/Harmonika/harmonika-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.865631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-mimpi.md",
+      "title": "Harmonika Rahasia dan Mimpi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Harmonika/harmonika-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.865631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-miniatur-hewan-plastik.md",
+      "title": "Kasus Harmonika dan Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Harmonika/harmonika-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.866633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-minuman-non-alkohol.md",
+      "title": "Kompetisi Harmoni di Kedai Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Harmonika/harmonika-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.866633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-minuman-soda.md",
+      "title": "Simfoni Soda di Tengah Pasar Pecah Belah",
+      "path": "chatgpt/benda/Harmonika/harmonika-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.866633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-minyak-angin.md",
+      "title": "Konser Tiupan dan Gosokan yang Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Harmonika/harmonika-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.867953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-monitor-CRT-hitam-putih.md",
+      "title": "Rahasia Teknologi Monokrom dalam Kompetisi Musik Jalanan",
+      "path": "chatgpt/benda/Harmonika/harmonika-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.867953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-msg-monosodium-glutamat.md",
+      "title": "Kelas Harmonika dan Rahasia MSG: Petualangan di Akademi Masak Tak Terlihat",
+      "path": "chatgpt/benda/Harmonika/harmonika-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.867953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-mumi-mesir.md",
+      "title": "Harmonika di Padang Pasir dan Misteri Mumi yang Mendengkur",
+      "path": "chatgpt/benda/Harmonika/harmonika-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.869456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-musik-instrumental.md",
+      "title": "Orkestra Harmonik Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.869456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Harmonika yang Tak Pernah Dimainkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.869456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-nada-musik.md",
+      "title": "Konspirasi Nada Sumbang di Pasar Minggu",
+      "path": "chatgpt/benda/Harmonika/harmonika-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.870458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-nafsu-makan.md",
+      "title": "Kompetisi Harmonika dan Nasi Goreng",
+      "path": "chatgpt/benda/Harmonika/harmonika-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.871187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-nasi.md",
+      "title": "Harmoni di Balik Nasi dan Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.871187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-naskah-kuno.md",
+      "title": "Harmonika Kuno dan Misteri Konferensi Rahasia",
+      "path": "chatgpt/benda/Harmonika/harmonika-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.872189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-nelayan.md",
+      "title": "Konser Harmonik di Tengah Laut",
+      "path": "chatgpt/benda/Harmonika/harmonika-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.872189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-nostalgia.md",
+      "title": "Konser Harmoni Terakhir di Stasiun Kereta yang Sudah Lama Ditutup",
+      "path": "chatgpt/benda/Harmonika/harmonika-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.872189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-novel-klasik.md",
+      "title": "Harmonika Hamlet dan Misteri Kode Shakespeare",
+      "path": "chatgpt/benda/Harmonika/harmonika-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.873528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-obat-batuk-sirup.md",
+      "title": "Harmoni Batuk di Festival Kota Rasa Manis",
+      "path": "chatgpt/benda/Harmonika/harmonika-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.873528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-obat-nyamuk.md",
+      "title": "Konser Nyamuk dan Harmonika Pemadam Api",
+      "path": "chatgpt/benda/Harmonika/harmonika-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.873528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-olahraga-tinju.md",
+      "title": "Klub Tinju Harmonika dan Filosofi Pukulan Lembut",
+      "path": "chatgpt/benda/Harmonika/harmonika-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.874530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-otak-yang-cerdas.md",
+      "title": "Harmonika dan Simposium Otak Jenius yang Berujung Kacau",
+      "path": "chatgpt/benda/Harmonika/harmonika-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.874530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Harmonika dan Balapan Keong Turbo",
+      "path": "chatgpt/benda/Harmonika/harmonika-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.875801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-papan-reklame.md",
+      "title": "Papan Reklame Harmonik dan Fakta yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.875801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-paracetamol.md",
+      "title": "Konspirasi Pasien Nomor 17",
+      "path": "chatgpt/benda/Harmonika/harmonika-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.875801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pasar-tradisional.md",
+      "title": "Harmoni Pasar dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.877166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pedang-plastik.md",
+      "title": "Duel di Festival Harmoni Plastik",
+      "path": "chatgpt/benda/Harmonika/harmonika-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.877166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pejalan-kaki.md",
+      "title": "Perjalanan Harmonik di Trotoar Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.877166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pelangi-sore.md",
+      "title": "Harmonika Rahasia dan Mitos Pelangi Sore",
+      "path": "chatgpt/benda/Harmonika/harmonika-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.878399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pembaca-berita.md",
+      "title": "Konser Harmonik yang Membingungkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.878399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-penemuan-bersejarah.md",
+      "title": "Harmonika dan Rahasia Tersembunyi Napoleon",
+      "path": "chatgpt/benda/Harmonika/harmonika-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.879264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pengetahuan-trivia.md",
+      "title": "Kompetisi Harmonika Trivia Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.879264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-penggemukan-ternak.md",
+      "title": "Peternakan Musik dan Misteri Bobot Sapi",
+      "path": "chatgpt/benda/Harmonika/harmonika-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.879264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-penghuni-apartemen.md",
+      "title": "Konspirasi Harmonika di Apartemen 47B",
+      "path": "chatgpt/benda/Harmonika/harmonika-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.880266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-penghuni-gua.md",
+      "title": "Harmoni di Gua Batu Kecil",
+      "path": "chatgpt/benda/Harmonika/harmonika-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.881033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-penjual-kaki-lima.md",
+      "title": "Harmoni di Tengah Keramaian",
+      "path": "chatgpt/benda/Harmonika/harmonika-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.881033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-penyakit-karangan.md",
+      "title": "Harmonika Dokter Halim dan Sindrom Nafas Melodi",
+      "path": "chatgpt/benda/Harmonika/harmonika-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.881033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-penyu.md",
+      "title": "Orkestra Penyu di Festival Laut",
+      "path": "chatgpt/benda/Harmonika/harmonika-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.882403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perang-makanan.md",
+      "title": "Perang Saus Tomat dan Harmonika Keras Kepala",
+      "path": "chatgpt/benda/Harmonika/harmonika-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.882799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perayaan-tahun-baru.md",
+      "title": "Harmonikawan Malam Tahun Baru",
+      "path": "chatgpt/benda/Harmonika/harmonika-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.882799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-perbaikan-jalan.md",
+      "title": "Harmoni Aspal yang Tersendat",
+      "path": "chatgpt/benda/Harmonika/harmonika-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.883801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perbaikan-rumah.md",
+      "title": "Melodi Renovasi yang Ajaib",
+      "path": "chatgpt/benda/Harmonika/harmonika-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.883801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-percabangan-jalan-yang-membingungkan.md",
+      "title": "Harmonikathon di Persimpangan Labirin",
+      "path": "chatgpt/benda/Harmonika/harmonika-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.884525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perikanan.md",
+      "title": "Mengapa Harmonika Tidak Cocok untuk Umpan Ikan",
+      "path": "chatgpt/benda/Harmonika/harmonika-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.884525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perisa-makanan-buatan.md",
+      "title": "Resital Harmonika di Pabrik Perisa Ayam",
+      "path": "chatgpt/benda/Harmonika/harmonika-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.885527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perjalaman-antariksa.md",
+      "title": "Harmonika di Antariksa dan Misteri Suara Kosmik",
+      "path": "chatgpt/benda/Harmonika/harmonika-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.885527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-perjalanan-darat.md",
+      "title": "Petualangan Harmonika dan Jalan Lurus Tak Berujung",
+      "path": "chatgpt/benda/Harmonika/harmonika-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.885527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-perjalanan-laut.md",
+      "title": "Petualangan Harmonik di Lautan Serba Salah",
+      "path": "chatgpt/benda/Harmonika/harmonika-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.886781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-perjalanan-udara.md",
+      "title": "Harmonika di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Harmonika/harmonika-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.886781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-permainan-kartu.md",
+      "title": "Harmoni Kartu dan Nafas yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.887783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-permainan-sulap.md",
+      "title": "Harmoni Ajaib di Festival Taman Bontang",
+      "path": "chatgpt/benda/Harmonika/harmonika-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.888139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-permainan-ular-tangga.md",
+      "title": "Konser Ular Tangga dan Harmonika di Balik Rumah Pak Joko",
+      "path": "chatgpt/benda/Harmonika/harmonika-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.888139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-permen-coklat.md",
+      "title": "Konser Harmonik Coklat dan Misteri Kantong Celana",
+      "path": "chatgpt/benda/Harmonika/harmonika-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.889141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-permen-rasa-baru.md",
+      "title": "Revolusi Rasa di Balik Tiupan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.889141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-persaingan-antar-kementrian.md",
+      "title": "Perang Harmonika di Balik Layar Kementerian",
+      "path": "chatgpt/benda/Harmonika/harmonika-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.889141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Harmonika dan Kebun Binatang Genetik",
+      "path": "chatgpt/benda/Harmonika/harmonika-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.890435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Harmonikultur: Revolusi Petani dan Musik",
+      "path": "chatgpt/benda/Harmonika/harmonika-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.890435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pesawat-antik.md",
+      "title": "Harmonika Terkutuk di Ketinggian 10.000 Kaki",
+      "path": "chatgpt/benda/Harmonika/harmonika-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.890435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pesta-tidak-jelas.md",
+      "title": "Pesta Malam dan Harmonikawan Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.891438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-peta-dunia.md",
+      "title": "Persekutuan Harmonika dan Peta Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.891438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-petir-menyambar.md",
+      "title": "Konser Petir dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.892755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-piano.md",
+      "title": "Duel Musik di Balik Tirai",
+      "path": "chatgpt/benda/Harmonika/harmonika-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.892755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pikiran.md",
+      "title": "Orkestra Pikiran dan Harmonika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.893567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pintu-gerbang.md",
+      "title": "Sekolah Harmonika dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.893567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-piring-terbang.md",
+      "title": "Harmoni Kosmik di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Harmonika/harmonika-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.893567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pisau.md",
+      "title": "Misteri Pertandingan Harmonik-Pisau di Warung Sederhana",
+      "path": "chatgpt/benda/Harmonika/harmonika-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.894569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-pistol-air.md",
+      "title": "Operasi Harmoni Berair",
+      "path": "chatgpt/benda/Harmonika/harmonika-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.894569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pizza.md",
+      "title": "Klub Rahasia Pizza dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.895806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-plester-luka.md",
+      "title": "Kompetisi Musik Darurat di Tengah Bencana Kecil",
+      "path": "chatgpt/benda/Harmonika/harmonika-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.895806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pohon-tertinggi.md",
+      "title": "Melodi Kocak di Bawah Pohon Raksasa",
+      "path": "chatgpt/benda/Harmonika/harmonika-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.896809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-politik-nasional.md",
+      "title": "Revolusi Harmonika dan Kursi Parlemen",
+      "path": "chatgpt/benda/Harmonika/harmonika-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.897160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pomade.md",
+      "title": "Harmonika dan Pomade dalam Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Harmonika/harmonika-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.897160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-poster-pengumuman.md",
+      "title": "Kompetisi Harmonika dan Poster Pengumuman yang Memicu Kiamat Lokal",
+      "path": "chatgpt/benda/Harmonika/harmonika-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.898161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-printer-makanan-3D.md",
+      "title": "Harmoni Rasa dan Nada",
+      "path": "chatgpt/benda/Harmonika/harmonika-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.898161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-procrastination.md",
+      "title": "Harmonika dan Penundaan Terhebat di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.898161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-protein-shake.md",
+      "title": "Harmoni Shake dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.899488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-pupuk-kandang.md",
+      "title": "Rahasia Kompos Ajaib dan Harmonika Pengendali Hujan",
+      "path": "chatgpt/benda/Harmonika/harmonika-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.899488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-putri-duyung.md",
+      "title": "Harmoni Aneh di Pantai Karang Merdu",
+      "path": "chatgpt/benda/Harmonika/harmonika-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.899488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-rakit.md",
+      "title": "Rakit Harmoni dan Kompetisi Harmonik Terbesar di Sungai Kencana",
+      "path": "chatgpt/benda/Harmonika/harmonika-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.900491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rambu-lalu-lintas-baru.md",
+      "title": "Peraturan Baru dan Harmonika Jalan Raya",
+      "path": "chatgpt/benda/Harmonika/harmonika-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.900491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rambut-palsu.md",
+      "title": "Orkes Rambut Palsu dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.901666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Harmonika Penyelamat",
+      "path": "chatgpt/benda/Harmonika/harmonika-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.901666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ransum-makanan.md",
+      "title": "Simfoni Darurat di Tengah Hutan",
+      "path": "chatgpt/benda/Harmonika/harmonika-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.902650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rasa-malas.md",
+      "title": "Klub Harmonika Pemalas Kota Tertawa",
+      "path": "chatgpt/benda/Harmonika/harmonika-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.902650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rasa-penasaran.md",
+      "title": "Harmoni yang Membingungkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.902650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rasi-bintang.md",
+      "title": "Orkestra Langit dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.903653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-rawa-yang-seram.md",
+      "title": "Konser Akbar di Tengah Rawa",
+      "path": "chatgpt/benda/Harmonika/harmonika-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.903653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-rejeki-nomplok.md",
+      "title": "Harmoni dalam Harmonika dan Keajaiban Rejeki Nomplok",
+      "path": "chatgpt/benda/Harmonika/harmonika-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.904910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Harmonika dalam Misi Penyelamatan Krustasea",
+      "path": "chatgpt/benda/Harmonika/harmonika-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.904910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-rempah-rempah.md",
+      "title": "Misteri Harmoni dan Bubuk Kari",
+      "path": "chatgpt/benda/Harmonika/harmonika-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.904910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-rental-kendaraan-aneh.md",
+      "title": "Harmoni Rental dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.905912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-resep-nenek.md",
+      "title": "Harmoni di Dapur Nenek",
+      "path": "chatgpt/benda/Harmonika/harmonika-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.905912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-restoran.md",
+      "title": "Restoran Dengan Menu Bernyanyi",
+      "path": "chatgpt/benda/Harmonika/harmonika-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.907140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ribuan-akun-gmail.md",
+      "title": "Harmonikageddon dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Harmonika/harmonika-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.907140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-robot.md",
+      "title": "Harmoni dan Kabel Mikrofon yang Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.908141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rumah-kosong.md",
+      "title": "Harmoni di Rumah Kosong",
+      "path": "chatgpt/benda/Harmonika/harmonika-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.908141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-rusa.md",
+      "title": "Harmoni Rusa dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.909163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sambal-pedas.md",
+      "title": "Kompetisi Harmonica-Sambal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.909163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Samurai dan Misteri Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.909163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-sarung-tangan.md",
+      "title": "Kompetisi Harmonika dan Misteri Sarung Tangan Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.910446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-science-fiction.md",
+      "title": "Konser Tunggal di Planet Harmoni",
+      "path": "chatgpt/benda/Harmonika/harmonika-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.910446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sejarah.md",
+      "title": "Harmonika yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Harmonika/harmonika-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.910446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain Harmonik, Tempat Mimpi Jahat Dimainkan",
+      "path": "chatgpt/benda/Harmonika/harmonika-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.911449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-selfie.md",
+      "title": "Selfie Harmonika yang Membawa Keruwetan",
+      "path": "chatgpt/benda/Harmonika/harmonika-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.911449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-semak-belukar.md",
+      "title": "Kompetisi Musik Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Harmonika/harmonika-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.911449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-semboyan-perusahaan.md",
+      "title": "Harmonika, Slogan, dan Revolusi Kantor: Sebuah Drama Tanpa Not Balok",
+      "path": "chatgpt/benda/Harmonika/harmonika-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.912717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-senapan-mainan.md",
+      "title": "Konspirasi Harmoni dan Peluru Plastik",
+      "path": "chatgpt/benda/Harmonika/harmonika-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.912717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-seniman-jalanan.md",
+      "title": "Harmonika dan Misteri Seniman Jalanan",
+      "path": "chatgpt/benda/Harmonika/harmonika-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.913956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sepatu-berhak-tinggi.md",
+      "title": "Harmonika dan Sepatu Berhak Tinggi dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.913956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sepatu-roda.md",
+      "title": "Kompetisi Harmoni Roda di Taman Ketidaksengajaan",
+      "path": "chatgpt/benda/Harmonika/harmonika-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.914958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia Orkestra Jalanan",
+      "path": "chatgpt/benda/Harmonika/harmonika-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.914958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-serangan-hama.md",
+      "title": "Rhapsodi Hama dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.914958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-serangga.md",
+      "title": "Konser Serangga dan Harmonika Terlarang",
+      "path": "chatgpt/benda/Harmonika/harmonika-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.916392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-siaran-radio.md",
+      "title": "Radio Harmonika FM dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.916392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sinar-laser.md",
+      "title": "Harmonikawan Terakhir dan Laser Keselamatan Perkotaan",
+      "path": "chatgpt/benda/Harmonika/harmonika-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.916392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-singkongubi.md",
+      "title": "Kompetisi Harmonikubi dan Misteri Rasa Ubi",
+      "path": "chatgpt/benda/Harmonika/harmonika-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.917763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sinyal-asap.md",
+      "title": "Konser Asap di Atas Bukit",
+      "path": "chatgpt/benda/Harmonika/harmonika-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.917763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sirkus.md",
+      "title": "Harmonika Misterius dan Sirkus Tersesat",
+      "path": "chatgpt/benda/Harmonika/harmonika-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.917763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sistem-operasi-DOS.md",
+      "title": "Harmonika di Dunia DOS",
+      "path": "chatgpt/benda/Harmonika/harmonika-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.919111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sketsa-wajah.md",
+      "title": "Detektif Harmonika dan Kasus Sketsa Wajah yang Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.919111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-skripsi-mahasiswa.md",
+      "title": "Harmoni Skripsi dan Harmonika: Drama di Ruang Sidang",
+      "path": "chatgpt/benda/Harmonika/harmonika-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.919111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-soto-jenis-baru.md",
+      "title": "Harmoni Soto dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.920462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-sound-effects.md",
+      "title": "Harmoni Tak Terduga di Tengah Konser Kacau",
+      "path": "chatgpt/benda/Harmonika/harmonika-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.920462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-spidol-warna.md",
+      "title": "Harmoni dalam Spidol dan Nada",
+      "path": "chatgpt/benda/Harmonika/harmonika-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.920462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-studi-tur-murid-murid-SD.md",
+      "title": "Harmoni Kacau di Petualangan Studi Tur SD",
+      "path": "chatgpt/benda/Harmonika/harmonika-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.921464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-suara-atau-jejak-hewan.md",
+      "title": "Konser Rahasia di Hutan Belantara",
+      "path": "chatgpt/benda/Harmonika/harmonika-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.921464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-suara-bising.md",
+      "title": "Orkestra Insomnia dan Harmonika Ajaib",
+      "path": "chatgpt/benda/Harmonika/harmonika-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.921464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-suara-jangkrik.md",
+      "title": "Festival Lomba Harmoni Jangkrik yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.922718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-sumber-energi.md",
+      "title": "Harmonika yang Menyetrum Kota",
+      "path": "chatgpt/benda/Harmonika/harmonika-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.922718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sumpit.md",
+      "title": "Harmoni Dalam Sumpit: Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.924135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-sungai.md",
+      "title": "Tragedi Sungai Harmoni yang Belum Pernah Dibicarakan",
+      "path": "chatgpt/benda/Harmonika/harmonika-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.924135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-sunyi-senyap.md",
+      "title": "Festival Keheningan dan Harmoni",
+      "path": "chatgpt/benda/Harmonika/harmonika-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.924135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-supermarket.md",
+      "title": "Simfoni Diskon di Lorong Empat",
+      "path": "chatgpt/benda/Harmonika/harmonika-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.925387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-supernova-bintang.md",
+      "title": "Supernova dan Harmonika: Sebuah Konser Kosmis yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.925387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-surat-dalam-botol.md",
+      "title": "Harmoni Botol dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.926390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-surplus-panen.md",
+      "title": "Festival Harmoni Panen dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.926390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-suvenir-wisata.md",
+      "title": "Misteri Harmonika dan Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Harmonika/harmonika-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.926390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-taman-bunga-liar.md",
+      "title": "Harmonika dan Konspirasi Bunga Liar",
+      "path": "chatgpt/benda/Harmonika/harmonika-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.927753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tambak-ikan.md",
+      "title": "Kompetisi Harmoni di Tambak Pak Sastro",
+      "path": "chatgpt/benda/Harmonika/harmonika-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.927753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tanaman-karnivora.md",
+      "title": "Konser Harmoni di Kebun Tanaman Pemakan Segala",
+      "path": "chatgpt/benda/Harmonika/harmonika-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.927753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-tanaman-langka.md",
+      "title": "Kompetisi Harmonikultur: Sebuah Kegagalan yang Berbunga",
+      "path": "chatgpt/benda/Harmonika/harmonika-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.929033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Harmoni Tani dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.929033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-tanda-baca-tambahan.md",
+      "title": "Harmonika Tersesat di Dunia Tanda Baca",
+      "path": "chatgpt/benda/Harmonika/harmonika-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.929033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tanda-tangan.md",
+      "title": "Klub Tanda Tangan dan Misteri Harmonika yang Hilang",
+      "path": "chatgpt/benda/Harmonika/harmonika-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.930035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tarian-hujan.md",
+      "title": "Harmonikawan dan Fenomena Hujan Palsu di Desa Tandus",
+      "path": "chatgpt/benda/Harmonika/harmonika-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.930035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-tas-belanja.md",
+      "title": "Klub Tas Belanja dan Konser Harmonika Rahasia",
+      "path": "chatgpt/benda/Harmonika/harmonika-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.930035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tata-bahasa.md",
+      "title": "Klub Harmonika dan Tata Bahasa",
+      "path": "chatgpt/benda/Harmonika/harmonika-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.931325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-teka-teki.md",
+      "title": "Konser Harmoni Misteri di Balik Panggung",
+      "path": "chatgpt/benda/Harmonika/harmonika-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.931325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-telegram.md",
+      "title": "Klub Harmoni Telegram: Sebuah Eksperimen yang Sarat Kekacauan",
+      "path": "chatgpt/benda/Harmonika/harmonika-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.932566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-telepati.md",
+      "title": "Harmoni Pikiran dan Harmoni Bunyi",
+      "path": "chatgpt/benda/Harmonika/harmonika-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.932566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-telur-mata-sapi.md",
+      "title": "Kompetisi Harmoni dan Telur: Sebuah Festival yang Tak Terduga",
+      "path": "chatgpt/benda/Harmonika/harmonika-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.932566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tenaga-nuklir.md",
+      "title": "Konferensi Harmonika Nuklir dan Sandwich Meleleh",
+      "path": "chatgpt/benda/Harmonika/harmonika-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.933568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-teropong.md",
+      "title": "Festival Harmoni Lensa",
+      "path": "chatgpt/benda/Harmonika/harmonika-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.933568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tersandung.md",
+      "title": "Harmoni Kecil di Tengah Kekacauan",
+      "path": "chatgpt/benda/Harmonika/harmonika-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.934850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-tidur.md",
+      "title": "Sonata Tidur dan Harmonika Misterius",
+      "path": "chatgpt/benda/Harmonika/harmonika-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.934850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-toko-buku-loak.md",
+      "title": "Harmoni dalam Buku Bekas",
+      "path": "chatgpt/benda/Harmonika/harmonika-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.934850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tokoh-figuran.md",
+      "title": "Konser Harmonik Tokoh Figuran",
+      "path": "chatgpt/benda/Harmonika/harmonika-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.936144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Harmonika Persetujuan: Revolusi Aplikasi Musik Digital",
+      "path": "chatgpt/benda/Harmonika/harmonika-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.936144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-traktiran.md",
+      "title": "Konser Kejutan di Tengah Traktiran",
+      "path": "chatgpt/benda/Harmonika/harmonika-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.936144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-traktor.md",
+      "title": "Kompetisi Musik Ladang dan Rahasia Harmonika Traktor",
+      "path": "chatgpt/benda/Harmonika/harmonika-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.937146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-trenggiling.md",
+      "title": "Harmoni Trenggiling dan Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.937146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-tulisan-sandi.md",
+      "title": "Harmoni Rahasia di Balik Konser Pasar Minggu",
+      "path": "chatgpt/benda/Harmonika/harmonika-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.938415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-turis-dari-planet-lain.md",
+      "title": "Harmoni di Tengah Kebingungan Antarplanet",
+      "path": "chatgpt/benda/Harmonika/harmonika-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.938415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-udara-pegunungan.md",
+      "title": "Harmoni Pegunungan dan Misteri Angin Selatan",
+      "path": "chatgpt/benda/Harmonika/harmonika-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.938415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-ukiran-tangan.md",
+      "title": "Seksi Harmonika dan Skandal Ukiran Tangan",
+      "path": "chatgpt/benda/Harmonika/harmonika-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.939847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-vampir.md",
+      "title": "Vampir, Harmonika, dan Klub Musik Malam",
+      "path": "chatgpt/benda/Harmonika/harmonika-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.939847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-vitamin-C.md",
+      "title": "Konferensi Nasional Para Ahli Harmonika dan Vitamin C",
+      "path": "chatgpt/benda/Harmonika/harmonika-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.939847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-waktu.md",
+      "title": "Jadwal Konser yang Hampir Menghancurkan Kalender Dunia",
+      "path": "chatgpt/benda/Harmonika/harmonika-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.940849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-warung-pojok.md",
+      "title": "Misteri Harmoni di Warung Pojok",
+      "path": "chatgpt/benda/Harmonika/harmonika-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.940849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Harmoni di Malam Purnama",
+      "path": "chatgpt/benda/Harmonika/harmonika-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.942126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-wisata-alam.md",
+      "title": "Harmoni di Hutan Pinus",
+      "path": "chatgpt/benda/Harmonika/harmonika-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.942126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-wisata-kota.md",
+      "title": "Harmoni Kota dan Misteri Wisata Harmonik",
+      "path": "chatgpt/benda/Harmonika/harmonika-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.942126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-zebra.md",
+      "title": "Zebra dan Kompetisi Harmonikanya",
+      "path": "chatgpt/benda/Harmonika/harmonika-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.943492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harmonika-zombie.md",
+      "title": "Klub Musik dan Insiden Zombie Harmonika",
+      "path": "chatgpt/benda/Harmonika/harmonika-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:38.943492+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1749,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1749,
+  "lastUpdated": "2025-05-09T03:21:36.372900+00:00"
+}

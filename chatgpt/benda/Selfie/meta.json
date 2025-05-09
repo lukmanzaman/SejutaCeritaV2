@@ -1,0 +1,3512 @@
+{
+  "name": "Selfie",
+  "path": "chatgpt/benda/Selfie",
+  "files": [
+    {
+      "name": "selfie-Ayam.md",
+      "title": "Ayam Selfie dan Misteri Filter Ayam Goreng",
+      "path": "chatgpt/benda/Selfie/selfie-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.935409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Balon-Udara.md",
+      "title": "Balon Udara dan Seni Swafoto yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.935409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Ban-Bekas.md",
+      "title": "Selfie Ban Bekas dan Misteri Lomba yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Selfie/selfie-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.936433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Bantal-Guling.md",
+      "title": "Misteri Foto dan Bantal Guling yang Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.936433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Batu-Bata.md",
+      "title": "Kamera Pintar dan Sepotong Batu Bata",
+      "path": "chatgpt/benda/Selfie/selfie-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.937458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Bawang-Putih.md",
+      "title": "Kekacauan Selfie dan Bawang Putih di Pasar Malam",
+      "path": "chatgpt/benda/Selfie/selfie-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.937458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Bebek.md",
+      "title": "Bebek Selfie dan Kompetisi Fotografi Teraneh Abad Ini",
+      "path": "chatgpt/benda/Selfie/selfie-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.938486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Beras.md",
+      "title": "Selfie di Tengah Ladang Beras",
+      "path": "chatgpt/benda/Selfie/selfie-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.938486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Botol-Kaca.md",
+      "title": "Momen Selfie yang Mengubah Nasib",
+      "path": "chatgpt/benda/Selfie/selfie-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.938486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Buku-Catatan.md",
+      "title": "Misteri Selfie yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.939510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Bunga-Mawar.md",
+      "title": "Kejadian Aneh di Taman Mawar dan Selfie yang Tidak Sengaja Mengubah Takdir",
+      "path": "chatgpt/benda/Selfie/selfie-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.939510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Cendol.md",
+      "title": "Selfie Terakhir dan Insiden Cendol di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.940535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Cermin.md",
+      "title": "Misteri Selfie Yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Selfie/selfie-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.940535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Cokelat-Batangan.md",
+      "title": "Misi Rahasia Selfie dan Cokelat",
+      "path": "chatgpt/benda/Selfie/selfie-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.941559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Daftar-belanja.md",
+      "title": "Seni Memotret Diri Bersama Daftar Belanja",
+      "path": "chatgpt/benda/Selfie/selfie-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.941559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu yang Menghantui Klub Fotografi",
+      "path": "chatgpt/benda/Selfie/selfie-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.941559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Donat.md",
+      "title": "Donat Selfie dan Rahasia Kehidupan",
+      "path": "chatgpt/benda/Selfie/selfie-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.942589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Drama-Radio.md",
+      "title": "Selfie dan Drama Radio yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.943460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Ember-air.md",
+      "title": "Selfie Ember Air dan Masalah Sosial",
+      "path": "chatgpt/benda/Selfie/selfie-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.944039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Gamelan.md",
+      "title": "Selfie di Tengah Gong Besar",
+      "path": "chatgpt/benda/Selfie/selfie-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.944039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Gelas.md",
+      "title": "Selfie di Tengah Konspirasi Gelas",
+      "path": "chatgpt/benda/Selfie/selfie-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.944039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Gudang.md",
+      "title": "Gudang Selfie dan Misteri Cermin Tanpa Pantulan",
+      "path": "chatgpt/benda/Selfie/selfie-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.945042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Halaman-rumah.md",
+      "title": "Halaman Rumah yang Terobsesi dengan Angle Sempurna",
+      "path": "chatgpt/benda/Selfie/selfie-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.945042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Ikan-tuna.md",
+      "title": "Selfie Misterius di Pasar Ikan",
+      "path": "chatgpt/benda/Selfie/selfie-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.946346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Jalan-Setapak.md",
+      "title": "Misteri Kamera Selfie di Ujung Jalan Setapak",
+      "path": "chatgpt/benda/Selfie/selfie-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.946346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Jam-Dinding.md",
+      "title": "Konspirasi Selfie dan Jam Dinding di Kafe Tujuh Detik",
+      "path": "chatgpt/benda/Selfie/selfie-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.947141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Jendela.md",
+      "title": "Selfie di Balik Jendela Kebenaran",
+      "path": "chatgpt/benda/Selfie/selfie-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.947598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Jeruk.md",
+      "title": "Jeruk, Selfie, dan Skandal Foto Tak Sempurna",
+      "path": "chatgpt/benda/Selfie/selfie-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.948057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kacang.md",
+      "title": "Misteri Foto Selfie dan Kacang di Taman Kota",
+      "path": "chatgpt/benda/Selfie/selfie-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.948513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kalkulator.md",
+      "title": "Strategi Selfie Logaritma Sang Juru Hitung",
+      "path": "chatgpt/benda/Selfie/selfie-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.948980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kambing.md",
+      "title": "Kambing yang Sangat Memahami Sudut Kamera",
+      "path": "chatgpt/benda/Selfie/selfie-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.948980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kasur.md",
+      "title": "Selfie Misterius di Atas Kasur Bergelombang",
+      "path": "chatgpt/benda/Selfie/selfie-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.948980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kebun-binatang.md",
+      "title": "Petualangan Selfie di Kebun Binatang yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Selfie/selfie-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.950414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Keju.md",
+      "title": "Selfie Terakhir dan Misteri Keju Swiss",
+      "path": "chatgpt/benda/Selfie/selfie-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.950881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Selfie yang Mengubah Takdir",
+      "path": "chatgpt/benda/Selfie/selfie-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.951338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Terancam Viral",
+      "path": "chatgpt/benda/Selfie/selfie-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.951864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kerajinan-tangan.md",
+      "title": "Klub Selfie dan Kerajinan Tangan yang Hampir Menguasai Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.952397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Keranjang.md",
+      "title": "Selfie di Tengah Keranjang yang Tidak Sesuai Harapan",
+      "path": "chatgpt/benda/Selfie/selfie-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.952845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kereta-Api.md",
+      "title": "Misteri Si Selfie Epik di Kereta Lokal",
+      "path": "chatgpt/benda/Selfie/selfie-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.953319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kertas.md",
+      "title": "Selfie Kertas dan Konspirasi Kantor: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Selfie/selfie-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.953319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kipas-Angin.md",
+      "title": "Selfie di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Selfie/selfie-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.954322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kopi-Bubuk.md",
+      "title": "Strategi Pemasaran Kopi Terburuk di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.954322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Korek-Api.md",
+      "title": "Perburuan Korek Api dan Selfie yang Nyaris Meledak",
+      "path": "chatgpt/benda/Selfie/selfie-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.954322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.955694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Kunci-Gembok.md",
+      "title": "Ketika Selfie Menjadi Awal dari Sebuah Misteri",
+      "path": "chatgpt/benda/Selfie/selfie-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.955694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Lampu-Minyak.md",
+      "title": "Selfie dan Lampu Minyak di Tengah Skema yang Tak Terkendali",
+      "path": "chatgpt/benda/Selfie/selfie-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.956461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Lem-Uhu.md",
+      "title": "Petualangan Selfie dan Lem Uhu di Tengah Konferensi Teknologi",
+      "path": "chatgpt/benda/Selfie/selfie-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.956978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Lilin.md",
+      "title": "Lilin Terakhir di Selfie Tengah Malam",
+      "path": "chatgpt/benda/Selfie/selfie-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.957433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Lonceng.md",
+      "title": "Misteri Lonceng Selfie di Desa Klatak-Klontong",
+      "path": "chatgpt/benda/Selfie/selfie-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.957896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Madu-Murni.md",
+      "title": "Perang Selfie dan Kekuatan Madu Murni di Festival Desa",
+      "path": "chatgpt/benda/Selfie/selfie-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.958359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Mainan-Anak-anak.md",
+      "title": "Selfie yang Memicu Kekacauan di Toko Mainan",
+      "path": "chatgpt/benda/Selfie/selfie-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.958359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Mangga.md",
+      "title": "Keajaiban Mangga dan Selfie yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.959360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Meja.md",
+      "title": "Selfie di Meja Konferensi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.959360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Menu-sarapan.md",
+      "title": "Sarapan, Selfie, dan Nasib Tumpukan Pancake",
+      "path": "chatgpt/benda/Selfie/selfie-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.959360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Mie-Instan.md",
+      "title": "Mie Instan Selfie Club",
+      "path": "chatgpt/benda/Selfie/selfie-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.960688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Nanas-Kaleng.md",
+      "title": "Misteri Selfie dan Nanas Kaleng yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.960688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Nyamuk.md",
+      "title": "Nyamuk, Selfie, dan Konspirasi Global",
+      "path": "chatgpt/benda/Selfie/selfie-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.960688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Obeng.md",
+      "title": "Misteri Obeng yang Membenci Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.962068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Oreo.md",
+      "title": "Perang Selfie Oreo di Tengah Festival Kue",
+      "path": "chatgpt/benda/Selfie/selfie-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.962068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Pakan-Ternak.md",
+      "title": "Ketika Selfie Menyelamatkan Industri Pakan Ternak",
+      "path": "chatgpt/benda/Selfie/selfie-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.963174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Paku.md",
+      "title": "Momen Selfie Paling Penting Dalam Hidup Paku",
+      "path": "chatgpt/benda/Selfie/selfie-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.963174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Panci.md",
+      "title": "Panci yang Menciptakan Tren Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.963174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Patung.md",
+      "title": "Selfie Monumental dan Dilema Kurator",
+      "path": "chatgpt/benda/Selfie/selfie-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.964566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Pelelangan.md",
+      "title": "Selfie Termahal Sejagat Raya",
+      "path": "chatgpt/benda/Selfie/selfie-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.965608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Permen-Karet.md",
+      "title": "Misteri Selfie dan Permen Karet di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.966510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Piring.md",
+      "title": "Ketika Selfie dan Piring Menjadi Alasan untuk Revolusi Kecil",
+      "path": "chatgpt/benda/Selfie/selfie-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.966998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Pisang.md",
+      "title": "Pisang, Selfie, dan Misteri Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.967485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Masalah Selfie yang Menentukan Masa Depan",
+      "path": "chatgpt/benda/Selfie/selfie-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.967948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Roti-Bakar.md",
+      "title": "Pertemuan Tak Terduga di Festival Roti Bakar dan Selfie Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.968426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Roti-Tawar.md",
+      "title": "Petualangan Fotogenik dan Roti Tawar Berjiwa Kompetitif",
+      "path": "chatgpt/benda/Selfie/selfie-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.968426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sabun.md",
+      "title": "Sabun Selfie dan Misteri di Toilet Publik",
+      "path": "chatgpt/benda/Selfie/selfie-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.969611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sandal-Jepit.md",
+      "title": "Misteri Selfie dan Sandal Jepit di Pasar Kaget",
+      "path": "chatgpt/benda/Selfie/selfie-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.969611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Sapi.md",
+      "title": "Revolusi Selfie di Ladang Sapi",
+      "path": "chatgpt/benda/Selfie/selfie-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.971205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sapu-Lidi.md",
+      "title": "Selfie Terlarang dan Misteri Sapu Lidi",
+      "path": "chatgpt/benda/Selfie/selfie-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.971672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Selai-Kacang.md",
+      "title": "Kursus Selfie Selai Kacang: Revolusi dalam Seni Swafoto",
+      "path": "chatgpt/benda/Selfie/selfie-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.971672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Selang-Air.md",
+      "title": "Selfie Selang Air dan Ambisi yang Meluap",
+      "path": "chatgpt/benda/Selfie/selfie-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.972527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Semangka.md",
+      "title": "Petaka Di Balik Semangka dan Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.972527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sendok-garpu.md",
+      "title": "Kompetisi Selfie Teraneh dengan Sendok Garpu",
+      "path": "chatgpt/benda/Selfie/selfie-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.973388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sepatu.md",
+      "title": "Sepatu Selfie dan Misteri di Toko Sepatu",
+      "path": "chatgpt/benda/Selfie/selfie-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.973388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Setrika.md",
+      "title": "Petualangan Ironis di Balik Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.973388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sikat-Gigi.md",
+      "title": "Selfie Pagi dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Selfie/selfie-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.974679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Sisir.md",
+      "title": "Konspirasi Sisir dan Selfie Viral",
+      "path": "chatgpt/benda/Selfie/selfie-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.974679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Sofa.md",
+      "title": "Misteri Sofa yang Mencuri Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.975836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Sosis.md",
+      "title": "Selfie Sosis dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Selfie/selfie-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.976215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Sprei.md",
+      "title": "Misteri Sprei yang Dicari-cari",
+      "path": "chatgpt/benda/Selfie/selfie-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.976215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Susu-Kaleng.md",
+      "title": "Drama Selfie Dalam Kaleng Susu",
+      "path": "chatgpt/benda/Selfie/selfie-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.977218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Tanaman-hias.md",
+      "title": "Drama Potret dan Daun Monstera",
+      "path": "chatgpt/benda/Selfie/selfie-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.977929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Tas-Sekolah.md",
+      "title": "Selfie yang Mengubah Dunia Pendidikan",
+      "path": "chatgpt/benda/Selfie/selfie-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.978492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Teh-Hijau.md",
+      "title": "Selfie dan Teh Hijau di Tengah Kekacauan Urban",
+      "path": "chatgpt/benda/Selfie/selfie-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.978492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Telur-Asin.md",
+      "title": "Selfie Di Era Telur Asin Digital",
+      "path": "chatgpt/benda/Selfie/selfie-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.978492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.979884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Terompet.md",
+      "title": "Sekolah Musik dan Seni Swafoto Terpadu",
+      "path": "chatgpt/benda/Selfie/selfie-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.980369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Topi-Jerami.md",
+      "title": "Petualangan Selfie dan Topi Jerami di Tengah Ladang",
+      "path": "chatgpt/benda/Selfie/selfie-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.980837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Uang-receh.md",
+      "title": "Selfie dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Selfie/selfie-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.981294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-Udang-Goreng.md",
+      "title": "Udang Goreng Paling Fotogenik di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.981811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Wortel.md",
+      "title": "Pengadilan Wortel dan Selfie Terlarang",
+      "path": "chatgpt/benda/Selfie/selfie-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.981811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-Yoghurt.md",
+      "title": "Misteri Selfie dan Yoghurt yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.982673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-action-figure.md",
+      "title": "Aksi Selfie dan Action Figure di Tengah Keanehan Kantor",
+      "path": "chatgpt/benda/Selfie/selfie-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.982673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-akrobat.md",
+      "title": "Kompetisi Selfie Akrobat di Karnaval Tersulit Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.982673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-akuarium.md",
+      "title": "Selfie Ikan dan Keajaiban Akuarium Kota Kecil",
+      "path": "chatgpt/benda/Selfie/selfie-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.984035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-album-foto.md",
+      "title": "Misteri Album Foto Selfie yang Tak Pernah Diambil",
+      "path": "chatgpt/benda/Selfie/selfie-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.984035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-alien-miskroskopis.md",
+      "title": "Selfie Paling Penting dalam Sejarah Manusia",
+      "path": "chatgpt/benda/Selfie/selfie-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.985037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-alternatif-dari-internet.md",
+      "title": "Momen Selfie dan Alternatif Internet yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.985445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-alun-alun.md",
+      "title": "Selfie Terlarang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Selfie/selfie-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.985445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-alur-cerita.md",
+      "title": "Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.985445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-anggota-DPR.md",
+      "title": "Operasi Rahasia Komisi Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.986727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-angin-ribut.md",
+      "title": "Selfie Terakhir Sebelum Angin Ribut",
+      "path": "chatgpt/benda/Selfie/selfie-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.987267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-angin.md",
+      "title": "Angin dan Selfie dalam Insiden Kompetisi Instagram",
+      "path": "chatgpt/benda/Selfie/selfie-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.987267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-anjing-laut.md",
+      "title": "Klub Selfie dan Anjing Laut yang Tersesat",
+      "path": "chatgpt/benda/Selfie/selfie-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.987267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-arsip-digital.md",
+      "title": "Arsip Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.988269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.988269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-asam-cuka.md",
+      "title": "Rahasia Kamera dan Asam Cuka di Balik Kompetisi Selfie Terbesar Desa Cuka Asin",
+      "path": "chatgpt/benda/Selfie/selfie-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.989552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-asuransi-yang-tidak-umum.md",
+      "title": "Ketika Selfie Menjadi Polis Asuransi",
+      "path": "chatgpt/benda/Selfie/selfie-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.989552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-audisi-superhero.md",
+      "title": "Audisi Superhero Dan Dilema Selfie Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.990353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-awan-mendung.md",
+      "title": "Selfie Terakhir Sebelum Langit Mengeluh",
+      "path": "chatgpt/benda/Selfie/selfie-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.990819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Selfie Terakhir",
+      "path": "chatgpt/benda/Selfie/selfie-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.991291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-badai-salju.md",
+      "title": "Pose Terakhir di Tengah Badai",
+      "path": "chatgpt/benda/Selfie/selfie-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.991291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bajak-laut.md",
+      "title": "Kapten Selfie dan Kegilaan Bajak Laut Modern",
+      "path": "chatgpt/benda/Selfie/selfie-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.991291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-baju-baru.md",
+      "title": "Dilema Selfie yang Nyata",
+      "path": "chatgpt/benda/Selfie/selfie-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.992292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-baju-bekas.md",
+      "title": "Selfie dan Misteri Baju Bekas di Toko Bertuah",
+      "path": "chatgpt/benda/Selfie/selfie-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.992292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-baju-hazmat.md",
+      "title": "Hari Ketika Selfie Menjadi Olahraga Ekstrim",
+      "path": "chatgpt/benda/Selfie/selfie-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.993605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bakso.md",
+      "title": "Revolusi Bakso dan Selfie di Taman Pinggir Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.993992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-balsem-gosok.md",
+      "title": "Perburuan Selfie Balsem Gosok",
+      "path": "chatgpt/benda/Selfie/selfie-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.994506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-banjir.md",
+      "title": "Banjir Selfie dan Mitos Sungai Sebelah",
+      "path": "chatgpt/benda/Selfie/selfie-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.994506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Selfie dan Barang Paling Tidak Berguna di Dunia Online",
+      "path": "chatgpt/benda/Selfie/selfie-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.995498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-barang-retro.md",
+      "title": "Kamera Polaroid dan Selfie yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.996648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-barang-teraneh-yang-dijual-online.md",
+      "title": "Penguasa Selfie dan Misteri Sepatu Ikan Piranha",
+      "path": "chatgpt/benda/Selfie/selfie-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.996648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bayangan.md",
+      "title": "Bayangan yang Tidak Mau Diajak Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.996648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bedak-talkum.md",
+      "title": "Skandal Talkum dan Selfie di Balai Kota",
+      "path": "chatgpt/benda/Selfie/selfie-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.998125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bekal-makanan.md",
+      "title": "Kekacauan di Kantin Selfie dan Bekal Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.998554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bekal-piknik.md",
+      "title": "Piknik Selfie yang Berakhir dengan Insiden Marmut",
+      "path": "chatgpt/benda/Selfie/selfie-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.999027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-belalang.md",
+      "title": "Selfie Belalang dan Misteri Senyuman Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.999507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-belanja-bulanan.md",
+      "title": "Lensa Ganda dan Keranjang Belanja",
+      "path": "chatgpt/benda/Selfie/selfie-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:48.999974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-benda-luar-angkasa-supermassive.md",
+      "title": "Swafoto Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Selfie/selfie-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.000456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-berenang.md",
+      "title": "Kehebohan Selfie Kolam Renang dan Misteri Si Kacamata Hijau",
+      "path": "chatgpt/benda/Selfie/selfie-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.000944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-berita-dunia.md",
+      "title": "Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.000944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-berjalan-mundur.md",
+      "title": "Misteri Kompetisi Jalan Mundur Internasional dan Selfie Terbalik",
+      "path": "chatgpt/benda/Selfie/selfie-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.000944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-berkedip.md",
+      "title": "Misteri Besar Kompetisi Berkedip dan Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.002306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-berkemah.md",
+      "title": "Kamp Selfie dan Misteri Sudut Terbaik",
+      "path": "chatgpt/benda/Selfie/selfie-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.002306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-berkeringat.md",
+      "title": "Kompetisi Selfie Berkeringat Paling Elegan",
+      "path": "chatgpt/benda/Selfie/selfie-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.003308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-berlari.md",
+      "title": "Pelari yang Mengejar Selfie yang Sempurna",
+      "path": "chatgpt/benda/Selfie/selfie-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.003755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-bernyanyi.md",
+      "title": "Kompetisi Nyanyi di Balik Kamera Depan",
+      "path": "chatgpt/benda/Selfie/selfie-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.003755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-bersih-bersih-mingguan.md",
+      "title": "Klub Sabtu Selfie dan Badai Debu yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Selfie/selfie-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.004669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bersin.md",
+      "title": "Kompetisi Bersin Selfie Antar Warga Kota",
+      "path": "chatgpt/benda/Selfie/selfie-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.004669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-beruang.md",
+      "title": "Petualangan Fotogenik di Hutan Beruang",
+      "path": "chatgpt/benda/Selfie/selfie-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.005615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-bicara-cepat.md",
+      "title": "Fenomena Viral Selfie Paling Cepat di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.006084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bintang-jatuh.md",
+      "title": "Selfie dan Bintang Jatuh yang Terlalu Berambisi",
+      "path": "chatgpt/benda/Selfie/selfie-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.006084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bintang-laut.md",
+      "title": "Bintang Laut dan Selfie di Tengah Kompetisi Konyol",
+      "path": "chatgpt/benda/Selfie/selfie-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.007087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-biografi.md",
+      "title": "Biografi Selfie Sang Guru Yoga",
+      "path": "chatgpt/benda/Selfie/selfie-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.007087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bioluminescence.md",
+      "title": "Cahaya Selfie dan Misteri Plankton Berpendar",
+      "path": "chatgpt/benda/Selfie/selfie-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.007087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-biskuit.md",
+      "title": "Biskuit dan Selfie dalam Kekacauan Kelas Memasak",
+      "path": "chatgpt/benda/Selfie/selfie-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.008557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-bisnis-kripto-abal-abal.md",
+      "title": "Selfie Kripto dan Skema Abal-Abal di Toko Kelontong",
+      "path": "chatgpt/benda/Selfie/selfie-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.008557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-bola-plastik.md",
+      "title": "Petualangan Bola Plastik dan Selfie di Lapangan Parkir",
+      "path": "chatgpt/benda/Selfie/selfie-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.008557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bonus-pembelian.md",
+      "title": "Fenomena Selfie dan Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.009998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-buah-ara.md",
+      "title": "Buah Ara dan Selfie: Sebuah Petualangan di Taman Botani",
+      "path": "chatgpt/benda/Selfie/selfie-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.009998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-buah-labu.md",
+      "title": "Selfie Labu dan Misteri Kompetisi yang Menggelikan",
+      "path": "chatgpt/benda/Selfie/selfie-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.010996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-buah-segar.md",
+      "title": "Selfie Rahasia dan Misteri Pisang yang Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.010996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-budaya-amerika-americana.md",
+      "title": "Hari Dimana Selfie Menyelamatkan Amerika",
+      "path": "chatgpt/benda/Selfie/selfie-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.010996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-budaya-jepang.md",
+      "title": "Klub Selfie Samurai dan Misteri Nasi Goreng",
+      "path": "chatgpt/benda/Selfie/selfie-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.012365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-budaya-mesir-kuno.md",
+      "title": "Misteri Selfie Firaun dan Kuil yang Tak Pernah Difoto",
+      "path": "chatgpt/benda/Selfie/selfie-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.012365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-budaya-mesopotamia-kuno.md",
+      "title": "Selfie di Ziggurat Ur: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.012365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-budaya-viking.md",
+      "title": "Fenomena Selfie yang Mengubah Ekonomi Viking",
+      "path": "chatgpt/benda/Selfie/selfie-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.013779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Selfie yang Memicu Kehancuran Romantis",
+      "path": "chatgpt/benda/Selfie/selfie-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.014196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-bulan-purnama.md",
+      "title": "Bulan Purnama dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.014667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-burung-bangau.md",
+      "title": "Bangau yang Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.015139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-burung-merak.md",
+      "title": "Selfie dan Seekor Burung Merak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Selfie/selfie-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.015605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.015605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Selfie dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Selfie/selfie-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.015605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-burung-unta.md",
+      "title": "Burung Unta dan Kamera Depan yang Memecah Belah Desa",
+      "path": "chatgpt/benda/Selfie/selfie-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.016607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-cabai.md",
+      "title": "Misteri Cabai Terpedas dan Selfie yang Mematikan",
+      "path": "chatgpt/benda/Selfie/selfie-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.016607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-catatan-kecil.md",
+      "title": "Selfie yang Mengungkap Rahasia Kantor",
+      "path": "chatgpt/benda/Selfie/selfie-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.017904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-cegukan.md",
+      "title": "Petualangan Fotogenik dan Cegukan Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.018371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-cerita-The-Lord-of-the-Rings.md",
+      "title": "Komunitas Selfie Terakhir di Lembah Cincin",
+      "path": "chatgpt/benda/Selfie/selfie-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.018847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-cerita-pendek.md",
+      "title": "Potret Diri yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Selfie/selfie-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.018847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-cerobong-asap.md",
+      "title": "Kontes Selfie dan Misteri Cerobong Asap",
+      "path": "chatgpt/benda/Selfie/selfie-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.018847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-daging-sapi-wagyu-termahal.md",
+      "title": "Misi Wagyu Selfie di Restoran Tertutup",
+      "path": "chatgpt/benda/Selfie/selfie-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.020160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-danau.md",
+      "title": "Danau Selfie dan Misteri Paling Membingungkan di Masa Kini",
+      "path": "chatgpt/benda/Selfie/selfie-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.020160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-daur-ulang.md",
+      "title": "Huru-Hara Selfie dan Daur Ulang di Kota Sampah Sukarela",
+      "path": "chatgpt/benda/Selfie/selfie-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.021162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-desain-font.md",
+      "title": "Pameran Font dan Selfie yang Mengubah Takdir",
+      "path": "chatgpt/benda/Selfie/selfie-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.021162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-desain-logo.md",
+      "title": "Kompetisi Selfie dan Logo Paling Absurd Se-Jagat Raya",
+      "path": "chatgpt/benda/Selfie/selfie-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.022292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-dinding-tembok.md",
+      "title": "Seni Tembok dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.022831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-donasisumbangan.md",
+      "title": "Revolusi Amal dan Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.023369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.023906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-drama-berseri.md",
+      "title": "Selfie yang Mengubah Dunia Serial Televisi",
+      "path": "chatgpt/benda/Selfie/selfie-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.024410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-drama-sekolah.md",
+      "title": "Selfie yang Mengubah Nasib Para Pelajar",
+      "path": "chatgpt/benda/Selfie/selfie-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.024410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-drum-alat-musik.md",
+      "title": "Festival Swafoto dan Ketukan Tak Sengaja",
+      "path": "chatgpt/benda/Selfie/selfie-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.024410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-ekonomi-global.md",
+      "title": "Revolusi Selfie dan Ekonomi Global",
+      "path": "chatgpt/benda/Selfie/selfie-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.025881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ensiklopedia.md",
+      "title": "Panduan Selfie Terhebat yang Tersesat dalam Ensiklopedia",
+      "path": "chatgpt/benda/Selfie/selfie-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.025881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-es-krim.md",
+      "title": "Misteri Es Krim Terselfie",
+      "path": "chatgpt/benda/Selfie/selfie-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.026951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-es-teh.md",
+      "title": "Selfie Es Teh dan Konspirasi di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.026951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-etalase-toko.md",
+      "title": "Selfie di Etalase dan Misteri Refleksi yang Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.028057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-fairytaledongeng.md",
+      "title": "Selfie dan Sepatu Kaca yang Membawa Malu",
+      "path": "chatgpt/benda/Selfie/selfie-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.028057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-fans-club.md",
+      "title": "Klub Swadaya Selfie: Revolusi Tanpa Filter",
+      "path": "chatgpt/benda/Selfie/selfie-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.028942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-fenomena-pasang-surut.md",
+      "title": "Misteri Selfie dan Pasang Surut yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Selfie/selfie-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.028942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-film-berbiaya-murah.md",
+      "title": "Produksi Selfie yang Mengubah Dunia Hiburan",
+      "path": "chatgpt/benda/Selfie/selfie-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.029853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-film-kartun.md",
+      "title": "Selfie Terakhir di Sebuah Bioskop yang Meragukan",
+      "path": "chatgpt/benda/Selfie/selfie-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.029853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-firaun-mesir.md",
+      "title": "Firaun, Selfie, dan Skandal Tombak Emas",
+      "path": "chatgpt/benda/Selfie/selfie-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.030955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-fosil.md",
+      "title": "Museum Fosil dan Selfie yang Menyusun Takdir",
+      "path": "chatgpt/benda/Selfie/selfie-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.031400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-funitur-jenis-baru.md",
+      "title": "Revolusi Selfie dan Sofa dengan Teknologi Anti-Malu",
+      "path": "chatgpt/benda/Selfie/selfie-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.031894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-galaksi-bintang.md",
+      "title": "Selfie Terakhir di Galaksi yang Penuh Drama",
+      "path": "chatgpt/benda/Selfie/selfie-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.031894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-game-komputer.md",
+      "title": "Sesi Foto yang Mengubah Segalanya di Dunia Game",
+      "path": "chatgpt/benda/Selfie/selfie-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.032793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-gang-kecil.md",
+      "title": "Misteri Pose Selfie dan Gang yang Terlupakan",
+      "path": "chatgpt/benda/Selfie/selfie-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.032793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-garam-himalaya.md",
+      "title": "Selfie Himalaya dan Konspirasi Garam Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.033796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gas-mulia.md",
+      "title": "Misteri Gas Mulia dan Obsesinya pada Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.033796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gaun-malam.md",
+      "title": "Malam Gaun dan Selfie yang Berujung Kacau",
+      "path": "chatgpt/benda/Selfie/selfie-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.033796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gaya-hidup-alternatif.md",
+      "title": "Klub Swafoto Vegan dengan Filosofi yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.035125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gaya-potongan-rambut.md",
+      "title": "Salon Tanpa Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.035125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gedung-bertingkat.md",
+      "title": "Petaka Selfie di Puncak Gedung",
+      "path": "chatgpt/benda/Selfie/selfie-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.036305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gelembung-sabun.md",
+      "title": "Efek Samping dari Selfie Gelembung Sabun",
+      "path": "chatgpt/benda/Selfie/selfie-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.036305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-geografi.md",
+      "title": "Peta dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.037239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gerakan-lambat.md",
+      "title": "Lomba Selfie Gerakan Lambat di Festival Kentang Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.037794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gerhana-bulan.md",
+      "title": "Malam Ketika Selfie Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.037794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-gerimis.md",
+      "title": "Hujan, Selfie, dan Teori Konspirasi Basah",
+      "path": "chatgpt/benda/Selfie/selfie-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.037794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gitar.md",
+      "title": "Konser Heboh di Tengah Selfie dan Dilema Gitar",
+      "path": "chatgpt/benda/Selfie/selfie-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.039258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Selfie di Padang Golf Eksklusif",
+      "path": "chatgpt/benda/Selfie/selfie-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.039258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-gosip-selebriti.md",
+      "title": "Skandal Selfie di Kedai Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.040260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-gunung-berapi.md",
+      "title": "Gunung Berapi yang Malu Difoto",
+      "path": "chatgpt/benda/Selfie/selfie-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.040260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-halilintar.md",
+      "title": "Petaka di Balik Pose Selfie Terbaik",
+      "path": "chatgpt/benda/Selfie/selfie-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.041436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-halte-bus.md",
+      "title": "Halte Bus, Selfie, dan Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.041436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-hantu.md",
+      "title": "Selfie Terseram yang Pernah Ada",
+      "path": "chatgpt/benda/Selfie/selfie-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.042446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-harapan.md",
+      "title": "Selfie Terakhir di Dunia yang Sempurna",
+      "path": "chatgpt/benda/Selfie/selfie-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.042951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-harmonika.md",
+      "title": "Harmoni Selfie di Tengah Kekacauan",
+      "path": "chatgpt/benda/Selfie/selfie-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.042951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-harta-karun.md",
+      "title": "Selfie Terakhir di Tengah Ladang Kubis",
+      "path": "chatgpt/benda/Selfie/selfie-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.042951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-helm.md",
+      "title": "Helm Selfie Terbaik yang Pernah Ada",
+      "path": "chatgpt/benda/Selfie/selfie-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.044453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-hewan-purba.md",
+      "title": "Sertifikasi Selfie Brontosaurus",
+      "path": "chatgpt/benda/Selfie/selfie-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.044453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-hujan-es.md",
+      "title": "Selfie Dalam Badai Es yang Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Selfie/selfie-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.045472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-hukum-fisika.md",
+      "title": "Selfie Gravitasional dan Hukum Kekacauan",
+      "path": "chatgpt/benda/Selfie/selfie-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.045929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-huruf-huruf-baru-di-alfabet.md",
+      "title": "Selfie dan Revolusi Alfabet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.046444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-hutan-lebat.md",
+      "title": "Hutan Selfie dan Misteri Kamera yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Selfie/selfie-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.046931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Selfie Terakhir",
+      "path": "chatgpt/benda/Selfie/selfie-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.046931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ikan-asin.md",
+      "title": "Kompetisi Selfie Ikan Asin Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.047933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-ikan-hias.md",
+      "title": "Lensa Selfie dan Fenomena Arwana yang Pemalu",
+      "path": "chatgpt/benda/Selfie/selfie-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.047933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-ikan-hiu.md",
+      "title": "Ketika Hiu Menjadi Kritikus Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.047933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ikan-mas.md",
+      "title": "Selfie Terakhir di Kolam Ikan Mas",
+      "path": "chatgpt/benda/Selfie/selfie-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.049560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-isi-dompet.md",
+      "title": "Misteri Selfie yang Mengubah Nasib Isi Dompet",
+      "path": "chatgpt/benda/Selfie/selfie-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.050066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-isi-kulkas.md",
+      "title": "Misteri Selfie yang Tertukar di Kulkas Kantor",
+      "path": "chatgpt/benda/Selfie/selfie-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.050586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-isyarat-tangan.md",
+      "title": "Misteri di Balik Selfie dan Isyarat Tangan",
+      "path": "chatgpt/benda/Selfie/selfie-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.051121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-iuran-warga.md",
+      "title": "Komunitas Selfie dan Misteri Iuran yang Tak Tertagih",
+      "path": "chatgpt/benda/Selfie/selfie-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.051121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-jalan-buntu.md",
+      "title": "Selfie di Tikungan Terakhir",
+      "path": "chatgpt/benda/Selfie/selfie-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.052135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-jasa-pencucian.md",
+      "title": "Petualangan Laundry Selfie yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.052135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Selfie Terlarang di Pantai Tersesat",
+      "path": "chatgpt/benda/Selfie/selfie-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.052135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-joged-dangdut.md",
+      "title": "Dilema Joged Dangdut dan Selfie Terlarang",
+      "path": "chatgpt/benda/Selfie/selfie-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.053561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-junk-food.md",
+      "title": "Revolusi Selfie dan Junk Food di Kafe Kalori Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.053561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kabut-tebal.md",
+      "title": "Fotografi Kabut dan Misteri Lensa Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.054471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kacamata-baca.md",
+      "title": "Misteri Selfie dan Kacamata Baca di Toko Buku Antik",
+      "path": "chatgpt/benda/Selfie/selfie-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.054955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kacamata.md",
+      "title": "Misteri Kacamata dengan Fitur Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.054955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kaligrafi.md",
+      "title": "Persekutuan Rahasia Kaligrafi dan Selfie Abadi",
+      "path": "chatgpt/benda/Selfie/selfie-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.055956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kamus.md",
+      "title": "Perkara Kamus dan Selfie di Tengah Kompetisi Bahasa Purba",
+      "path": "chatgpt/benda/Selfie/selfie-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.055956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kantin-sekolah.md",
+      "title": "Revolusi Selfie di Kantin Sekolah",
+      "path": "chatgpt/benda/Selfie/selfie-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.055956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Mengubah Dunia Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.057400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kapal-karam.md",
+      "title": "Pose Terbaik Sebelum Tenggelam",
+      "path": "chatgpt/benda/Selfie/selfie-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.057400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kapal-pesiar.md",
+      "title": "Skandal Kapal Pesiar dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.057400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kapal-selam.md",
+      "title": "Selfie Terakhir di Kedalaman",
+      "path": "chatgpt/benda/Selfie/selfie-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.059010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-karakter-NPC.md",
+      "title": "Misteri Selfie dan NPC di Kafe Pixelated",
+      "path": "chatgpt/benda/Selfie/selfie-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.059586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kaset-pita.md",
+      "title": "Misteri Kaset Pita Selfie yang Menyebalkan",
+      "path": "chatgpt/benda/Selfie/selfie-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.059586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-keadaan-distopia.md",
+      "title": "Selfie Terakhir Sebelum Kiamat",
+      "path": "chatgpt/benda/Selfie/selfie-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.060552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-keadaan-utopia.md",
+      "title": "Peradaban Swafoto di Negeri Tersenyum",
+      "path": "chatgpt/benda/Selfie/selfie-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.061101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kebahagiaan.md",
+      "title": "Kamera Bahagia Manusia Malang",
+      "path": "chatgpt/benda/Selfie/selfie-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.061594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kebijakan-pajak-baru.md",
+      "title": "Pajak Selfie dan Revolusi Ekonomi Swafoto",
+      "path": "chatgpt/benda/Selfie/selfie-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.061594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kebingungan.md",
+      "title": "Misteri Selfie Tanpa Wajah",
+      "path": "chatgpt/benda/Selfie/selfie-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.062598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kebosanan.md",
+      "title": "Petualangan Selfie di Tengah Kebosanan Kosmik",
+      "path": "chatgpt/benda/Selfie/selfie-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.062598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kebun-sayur.md",
+      "title": "Selfie Terakhir di Antara Tomat dan Selada",
+      "path": "chatgpt/benda/Selfie/selfie-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.063674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kecambah.md",
+      "title": "Kecambah yang Nyaris Merusak Dunia Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.064173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kedinginan.md",
+      "title": "Selfie di Tengah Beku",
+      "path": "chatgpt/benda/Selfie/selfie-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.064668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kegalauan.md",
+      "title": "Selfie dan Kronik Kegalauan di Kafe Instagrammable",
+      "path": "chatgpt/benda/Selfie/selfie-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.065246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kegiatan-merambah-pantai.md",
+      "title": "Selfie, Pasir, dan Misteri Sepatu Nyeleneh",
+      "path": "chatgpt/benda/Selfie/selfie-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.065740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kehabisan-persediaan.md",
+      "title": "Selfie Terakhir di Tengah Krisis Kacang Almond",
+      "path": "chatgpt/benda/Selfie/selfie-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.065740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kehausan.md",
+      "title": "Pose Terakhir di Tengah Padang Tandus",
+      "path": "chatgpt/benda/Selfie/selfie-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.066641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kehidupan-santai.md",
+      "title": "Hari Ketika Selfie Menjadi Lebih Penting dari Udara",
+      "path": "chatgpt/benda/Selfie/selfie-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.066641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kekenyangan.md",
+      "title": "Selfie Lapar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.067677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kelaparan.md",
+      "title": "Lomba Selfie dan Krisis Sandwich di Kota Lapar",
+      "path": "chatgpt/benda/Selfie/selfie-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.068125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kelelawar.md",
+      "title": "Selfie di Sarang Kelelawar",
+      "path": "chatgpt/benda/Selfie/selfie-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.068125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kelomanghermit-crab.md",
+      "title": "Selfie Terakhir di Pantai Kekeliruan",
+      "path": "chatgpt/benda/Selfie/selfie-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.069103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kendang-alat-musik.md",
+      "title": "Selfie Terakhir dan Kendang Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.069656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kepanasan.md",
+      "title": "Penyuka Selfie dan Misteri Alat Pendingin",
+      "path": "chatgpt/benda/Selfie/selfie-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.070204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kepiting.md",
+      "title": "Selfie Kepiting dan Misteri Pantai Pasir Merah",
+      "path": "chatgpt/benda/Selfie/selfie-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.070763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Selfie di Pantai dan Misteri Kerang yang Posesif",
+      "path": "chatgpt/benda/Selfie/selfie-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.070763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-keripik.md",
+      "title": "Kamera Palsu dan Konspirasi Keripik",
+      "path": "chatgpt/benda/Selfie/selfie-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.070763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kerupuk.md",
+      "title": "Revolusi Kerupuk Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.072174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kesepian.md",
+      "title": "Misteri Lensa Berpandangan Jauh",
+      "path": "chatgpt/benda/Selfie/selfie-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.072174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kisah-petualangan.md",
+      "title": "Petualangan Kamera dengan Sudut Pandang yang Memalukan",
+      "path": "chatgpt/benda/Selfie/selfie-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.073242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kliping-berita.md",
+      "title": "Misi Selfie dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.074320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-koboi.md",
+      "title": "Petualangan Koboi dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.075324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-koleksi-perangko.md",
+      "title": "Perangko Selfie Klub dan Misteri Wajah yang Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.075324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kombinasi-warna.md",
+      "title": "Warna-Warni Selfie di Kota Monokrom",
+      "path": "chatgpt/benda/Selfie/selfie-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.075324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-komputer-kuantum.md",
+      "title": "Algoritma Swafoto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.076957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kopi-instan.md",
+      "title": "Kopi Instan dan Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.077525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kosmetik.md",
+      "title": "Rahasia Krim Wajah yang Menghapus Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.078022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kota-bawah-tanah.md",
+      "title": "Selfie Terakhir di Kota yang Terlupakan",
+      "path": "chatgpt/benda/Selfie/selfie-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.078678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kriteria-barang-mewah.md",
+      "title": "Selfie di Balik Harga Sebuah Tas Tangan",
+      "path": "chatgpt/benda/Selfie/selfie-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.079183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-kuda-terbang.md",
+      "title": "Kuda Terbang dan Selfie yang Membahayakan Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.079725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kuliner-ekstrim.md",
+      "title": "Selfie dan Steak Piranha: Sebuah Petualangan Kuliner Sangat Berbahaya",
+      "path": "chatgpt/benda/Selfie/selfie-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.079725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kunang-kunang.md",
+      "title": "Selfie Kunang-Kunang yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.080821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kura-kura.md",
+      "title": "Kura-Kura dan Selfie di Tengah Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.081380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.081912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lagu-pengantar-tidur.md",
+      "title": "Petualangan Penyanyi Lagu Pengantar Tidur Profesional dan Selfie Penuh Dendam",
+      "path": "chatgpt/benda/Selfie/selfie-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.081912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Selfie Selebriti",
+      "path": "chatgpt/benda/Selfie/selfie-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.083197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Selfie yang Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.083197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-lauk-pauk.md",
+      "title": "Kompetisi Selfie Lauk Pauk Nasional: Sebuah Kegilaan Kuliner",
+      "path": "chatgpt/benda/Selfie/selfie-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.084469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-laut-dalam.md",
+      "title": "Selfie Buram di Dasar Laut",
+      "path": "chatgpt/benda/Selfie/selfie-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.085492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lelucon.md",
+      "title": "Selfie yang Mengungkap Rahasia Klub Rahasia",
+      "path": "chatgpt/benda/Selfie/selfie-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.085925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lemari-besi.md",
+      "title": "Siapa Yang Menyimpan Selfie dalam Lemari Besi",
+      "path": "chatgpt/benda/Selfie/selfie-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.086421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-libur-panjang.md",
+      "title": "Libur Panjang dan Selfie Terlarang di Bukit Penasaran",
+      "path": "chatgpt/benda/Selfie/selfie-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.086915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-lorong-bawah-tanah.md",
+      "title": "Selfie Terakhir di Lorong Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.086915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lukisan-abstrak.md",
+      "title": "Pameran Seni dan Selfie yang Nyaris Membahayakan",
+      "path": "chatgpt/benda/Selfie/selfie-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.087920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lukisan-gua.md",
+      "title": "Selfie Paling Kuno di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.087920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lumba-lumba.md",
+      "title": "Lumba-lumba dan Selfie yang Mencurigakan",
+      "path": "chatgpt/benda/Selfie/selfie-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.088924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-lupa.md",
+      "title": "Foto Selfie yang Menghilangkan Ingatan",
+      "path": "chatgpt/benda/Selfie/selfie-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.088924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-makan.md",
+      "title": "Restoran yang Mengharuskan Selfie Sebelum Setiap Gigitan",
+      "path": "chatgpt/benda/Selfie/selfie-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.090608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-makanan-fermentasi.md",
+      "title": "Petualangan Selfie dan Makanan Fermentasi di Festival Fermentasi",
+      "path": "chatgpt/benda/Selfie/selfie-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.091195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mandi.md",
+      "title": "Kamera Mandi dan Revolusi Pose Basah",
+      "path": "chatgpt/benda/Selfie/selfie-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.091195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-manusia-masa-depan.md",
+      "title": "Selfie dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Selfie/selfie-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.092128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-manusia-purba.md",
+      "title": "Selfie Pertama dalam Sejarah",
+      "path": "chatgpt/benda/Selfie/selfie-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.092646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-marketing.md",
+      "title": "Strategi Selfie untuk Menjual Pencukur Tanpa Pisau",
+      "path": "chatgpt/benda/Selfie/selfie-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.092646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-martabak.md",
+      "title": "Martabak dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.092646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mata-uang-kuno.md",
+      "title": "Kekacauan Arkeologis dan Selfie Bersejarah",
+      "path": "chatgpt/benda/Selfie/selfie-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.094013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-matahari-terbenam.md",
+      "title": "Sunset dan Selfie: Sebuah Drama Eksistensi Sepele di Pantai",
+      "path": "chatgpt/benda/Selfie/selfie-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.094527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-matahari-terbit.md",
+      "title": "Matahari Terbit dan Kompetisi Selfie Teraneh di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.094527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-matematika.md",
+      "title": "Misteri Selfie dan Rumus Matematika yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.095432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-memasak.md",
+      "title": "Masakan dan Selfie yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Selfie/selfie-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.095432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-membaca-terbalik.md",
+      "title": "Klub Baca Terbalik dan Misteri Selfie Terlarang",
+      "path": "chatgpt/benda/Selfie/selfie-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.096343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-membaca.md",
+      "title": "Klub Buku dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.096971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-mengantuk.md",
+      "title": "Selfie Mengantuk di Tengah Konferensi",
+      "path": "chatgpt/benda/Selfie/selfie-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.096971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mengetik.md",
+      "title": "Selfie Terakhir di Era Keyboard",
+      "path": "chatgpt/benda/Selfie/selfie-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.098017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-menguap-ngantuk.md",
+      "title": "Kompetisi Selfie Menguap Terbesar di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.098017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mental-baja.md",
+      "title": "Misteri Kompetisi Selfie Ekstrem",
+      "path": "chatgpt/benda/Selfie/selfie-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.099047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mikroskop.md",
+      "title": "Selfie Mikro yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.099546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-mimpi-buruk.md",
+      "title": "Ketika Selfie Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Selfie/selfie-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.100083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-mimpi.md",
+      "title": "Selfie yang Membingungkan Waktu Tidur",
+      "path": "chatgpt/benda/Selfie/selfie-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.100571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-miniatur-hewan-plastik.md",
+      "title": "Selfie Rahasia dan Miniatur Hewan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.101069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-minuman-non-alkohol.md",
+      "title": "Selfie dengan Segelas Kesadaran Jeruk Nipis",
+      "path": "chatgpt/benda/Selfie/selfie-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.101069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-minuman-soda.md",
+      "title": "Sebuah Soda untuk Selfie Terakhir",
+      "path": "chatgpt/benda/Selfie/selfie-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.101972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-minyak-angin.md",
+      "title": "Selfie dan Minyak Angin dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.101972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-monitor-CRT-hitam-putih.md",
+      "title": "Selfie Terlupakan di Era Monitor CRT",
+      "path": "chatgpt/benda/Selfie/selfie-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.103050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-msg-monosodium-glutamat.md",
+      "title": "Selfie Beraroma MSG",
+      "path": "chatgpt/benda/Selfie/selfie-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.103050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-mumi-mesir.md",
+      "title": "Selfie di Tengah Kutukan Mumi",
+      "path": "chatgpt/benda/Selfie/selfie-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.103050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-musik-instrumental.md",
+      "title": "Orkestra Selfie dalam Kompetisi Tanpa Penonton",
+      "path": "chatgpt/benda/Selfie/selfie-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.104432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-musim-gugur.md",
+      "title": "Musim Gugur, Selfie, dan Konspirasi Daun yang Terlalu Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.105161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-nada-musik.md",
+      "title": "Kontes Selfie Nada Musik yang Hampir Memicu Krisis Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.105161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-nafsu-makan.md",
+      "title": "Restoran Selfie Lezat: Makanannya Tidak Penting",
+      "path": "chatgpt/benda/Selfie/selfie-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.106132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-nasi.md",
+      "title": "Selfie dan Nasi: Kronik Sebuah Kompetisi Absurditas",
+      "path": "chatgpt/benda/Selfie/selfie-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.106630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-naskah-kuno.md",
+      "title": "Kutukan Selfie dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.107121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-nelayan.md",
+      "title": "Nelayan, Selfie, dan Lensa Ikan yang Terlalu Harfiah",
+      "path": "chatgpt/benda/Selfie/selfie-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.107121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-nostalgia.md",
+      "title": "Selfie Terakhir yang Menentukan Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.107121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-novel-klasik.md",
+      "title": "Misteri Selfie dan Kutukan Buku yang Mengagumkan",
+      "path": "chatgpt/benda/Selfie/selfie-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.108436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Seni Swafoto yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.109084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-obat-nyamuk.md",
+      "title": "Persekongkolan Selfie dan Obat Nyamuk yang Terlalu Rumit",
+      "path": "chatgpt/benda/Selfie/selfie-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.109573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-olahraga-tinju.md",
+      "title": "Ketika Lensa Selfie Bertemu Sarung Tinju",
+      "path": "chatgpt/benda/Selfie/selfie-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.109573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-otak-yang-cerdas.md",
+      "title": "Otak Selfie dan Misteri Algoritma Tersembunyi",
+      "path": "chatgpt/benda/Selfie/selfie-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.110575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Llama dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.111009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-papan-reklame.md",
+      "title": "Selfie Terlarang dan Papan Reklame Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.111009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-paracetamol.md",
+      "title": "Selfie dan Pil Ajaib Anti Sakit Kepala",
+      "path": "chatgpt/benda/Selfie/selfie-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.111009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.112011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pedang-plastik.md",
+      "title": "Pertarungan Epik di Taman Kota",
+      "path": "chatgpt/benda/Selfie/selfie-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.112011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pejalan-kaki.md",
+      "title": "Ekspedisi Foto Selfie dan Pejalan Kaki yang Tak Terlupakan",
+      "path": "chatgpt/benda/Selfie/selfie-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.113463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pelangi-sore.md",
+      "title": "Selfie Sebelum Pelangi Kabur",
+      "path": "chatgpt/benda/Selfie/selfie-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.113965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pembaca-berita.md",
+      "title": "Fenomena Selfie yang Mengubah Karir Pembaca Berita",
+      "path": "chatgpt/benda/Selfie/selfie-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.114473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penemuan-bersejarah.md",
+      "title": "Misteri Selfie di Balik Penemuan Batu Kuno",
+      "path": "chatgpt/benda/Selfie/selfie-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.114473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pengetahuan-trivia.md",
+      "title": "Klub Selfie dan Trivia di Kafe Tempat Waktu Terhenti",
+      "path": "chatgpt/benda/Selfie/selfie-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.115475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-penggemukan-ternak.md",
+      "title": "Selfie dan Rahasia Ayam Terberat di Desa",
+      "path": "chatgpt/benda/Selfie/selfie-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.115804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penghuni-apartemen.md",
+      "title": "Apartemen Selfie dan Fenomena Misterius",
+      "path": "chatgpt/benda/Selfie/selfie-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.116293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penghuni-gua.md",
+      "title": "Misteri Kegelapan dan Kamera Depan",
+      "path": "chatgpt/benda/Selfie/selfie-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.116293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penjual-kaki-lima.md",
+      "title": "Selfie Bakso dan Misteri Kuah Abadi",
+      "path": "chatgpt/benda/Selfie/selfie-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.116293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penyakit-karangan.md",
+      "title": "Wajah Pucat dan Selfie Penghakiman",
+      "path": "chatgpt/benda/Selfie/selfie-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.117819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-penyu.md",
+      "title": "Penyu, Selfie, dan Kejayaan yang Tak Disangka",
+      "path": "chatgpt/benda/Selfie/selfie-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.118390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-perang-makanan.md",
+      "title": "Festival Selfie dan Perang Makanan Paling Tidak Masuk Akal yang Pernah Ada",
+      "path": "chatgpt/benda/Selfie/selfie-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.118891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.118891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-perbaikan-jalan.md",
+      "title": "Selfie di Tengah Aspal Panas",
+      "path": "chatgpt/benda/Selfie/selfie-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.119898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-perbaikan-rumah.md",
+      "title": "Renovasi Epik dengan Selfie yang Tak Sengaja Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.120513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Selfie dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.120513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-perikanan.md",
+      "title": "Lensa dan Ikan: Petualangan di Tengah Danau",
+      "path": "chatgpt/benda/Selfie/selfie-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.120513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-perisa-makanan-buatan.md",
+      "title": "Restoran Selfie-Rasa: Ketika Teknologi dan Lidah Bertabrakan",
+      "path": "chatgpt/benda/Selfie/selfie-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.122012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-perjalaman-antariksa.md",
+      "title": "Selfie Terakhir di Orbit Mars",
+      "path": "chatgpt/benda/Selfie/selfie-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.122622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-perjalanan-darat.md",
+      "title": "Perjalanan Selfie ke Pulau Tanpa Nama",
+      "path": "chatgpt/benda/Selfie/selfie-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.123198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-perjalanan-laut.md",
+      "title": "Perjalanan Kapal Pesiar dan Selfie Kontroversial",
+      "path": "chatgpt/benda/Selfie/selfie-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.123764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-perjalanan-udara.md",
+      "title": "Petualangan Selfie di Ketinggian",
+      "path": "chatgpt/benda/Selfie/selfie-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.124326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-permainan-kartu.md",
+      "title": "Klub Poker dan Selfie Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.124899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-permainan-sulap.md",
+      "title": "Misteri Kamera yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.124899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-permainan-ular-tangga.md",
+      "title": "Lensa Penuh Lubang dan Dadu yang Berkhianat",
+      "path": "chatgpt/benda/Selfie/selfie-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.126015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-permen-coklat.md",
+      "title": "Misteri Kamera Depresi dan Permen Coklat",
+      "path": "chatgpt/benda/Selfie/selfie-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.126015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-permen-rasa-baru.md",
+      "title": "Permen Seketika dan Fenomena Wajah Ganda",
+      "path": "chatgpt/benda/Selfie/selfie-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.127068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Selfie Antar Kementerian untuk Mencapai Target Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.127068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-persilangan-hewan-antar-spesies.md",
+      "title": "Ketika Selfie Menyelamatkan Genetik Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.128170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Selfie Dan Eksperimen Botani Yang Mengubah Dunia (Agak)",
+      "path": "chatgpt/benda/Selfie/selfie-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.128719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pesawat-antik.md",
+      "title": "Fotografi Menyelamatkan Dunia (Atau Setidaknya Membuatnya Lebih Absurd)",
+      "path": "chatgpt/benda/Selfie/selfie-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.128719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pesta-tidak-jelas.md",
+      "title": "Pesta Selfie yang Tidak Jelas dan Mengesankan",
+      "path": "chatgpt/benda/Selfie/selfie-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.129634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-peta-dunia.md",
+      "title": "Petualangan Selfie dan Peta Dunia yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.129634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-petir-menyambar.md",
+      "title": "Selfie di Tengah Cuaca Buruk adalah Kesalahan yang Epik",
+      "path": "chatgpt/benda/Selfie/selfie-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.129634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-piano.md",
+      "title": "Piano dan Selfie yang Mengubah Nasib",
+      "path": "chatgpt/benda/Selfie/selfie-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.131072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pikiran.md",
+      "title": "Pikiran yang Terselfie",
+      "path": "chatgpt/benda/Selfie/selfie-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.131610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pintu-gerbang.md",
+      "title": "Gerbang Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.132160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Tengah Kompetisi Selfie Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.132675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pisau.md",
+      "title": "Pisau yang Selalu Tersenyum di Kamera",
+      "path": "chatgpt/benda/Selfie/selfie-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.133209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pistol-air.md",
+      "title": "Kompetisi Selfie Terbasah di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.133701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-pizza.md",
+      "title": "Selfie Pizza dan Konspirasi Keju yang Meleleh",
+      "path": "chatgpt/benda/Selfie/selfie-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.133701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-plester-luka.md",
+      "title": "Masalah Sepele Selfie dan Plester Luka",
+      "path": "chatgpt/benda/Selfie/selfie-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.134704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pohon-tertinggi.md",
+      "title": "Selfie Terhebat yang Gagal Total",
+      "path": "chatgpt/benda/Selfie/selfie-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.134704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-politik-nasional.md",
+      "title": "Selfie Kandidat dan Revolusi Hashtag",
+      "path": "chatgpt/benda/Selfie/selfie-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.135735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pomade.md",
+      "title": "Pomade Selfie dan Konspirasi Rahasia di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Selfie/selfie-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.135735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Berkonspirasi dengan Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.136890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.136890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-procrastination.md",
+      "title": "Foto Diri Terakhir yang Tidak Pernah Diambil",
+      "path": "chatgpt/benda/Selfie/selfie-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.136890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-protein-shake.md",
+      "title": "Terjebak di Kompetisi Selfie Protein Shake",
+      "path": "chatgpt/benda/Selfie/selfie-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.138274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-pupuk-kandang.md",
+      "title": "Potret Diri dan Aroma Petualangan",
+      "path": "chatgpt/benda/Selfie/selfie-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.138274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-putri-duyung.md",
+      "title": "Selfie di Lautan Duyung",
+      "path": "chatgpt/benda/Selfie/selfie-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.139276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rakit.md",
+      "title": "Selfie, Rakit, dan Sebuah Kesalahpahaman yang Mengapung",
+      "path": "chatgpt/benda/Selfie/selfie-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.139276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rambu-lalu-lintas-baru.md",
+      "title": "Selfie Di Zona Larangan Swafoto",
+      "path": "chatgpt/benda/Selfie/selfie-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.139276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Studio Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.140924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ramuan-minuman.md",
+      "title": "Resep Rahasia Kedai Selfie dan Ramuan Minuman",
+      "path": "chatgpt/benda/Selfie/selfie-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.140924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ransum-makanan.md",
+      "title": "Ransum Makanan dan Selfie Terhebat dalam Sejarah",
+      "path": "chatgpt/benda/Selfie/selfie-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.141912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rasa-malas.md",
+      "title": "Teknologi Selfie dan Revolusi Malas Abad Modern",
+      "path": "chatgpt/benda/Selfie/selfie-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.142460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rasa-penasaran.md",
+      "title": "Misteri Selfie yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Selfie/selfie-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.143000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rasi-bintang.md",
+      "title": "Konspirasi Horoskop dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.143536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rawa-yang-seram.md",
+      "title": "Misteri Selfie Rawa dan Pengunjung yang Selalu Terlambat",
+      "path": "chatgpt/benda/Selfie/selfie-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.143536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rejeki-nomplok.md",
+      "title": "Selfie Berujung Hadiah Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.143536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-reklamasi-pantai.md",
+      "title": "Pantai Selfie dan Misteri Pembangun Pasir",
+      "path": "chatgpt/benda/Selfie/selfie-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.144928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-rempah-rempah.md",
+      "title": "Dua Selfie dan Satu Sendok Ketumbar",
+      "path": "chatgpt/benda/Selfie/selfie-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.145705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rental-kendaraan-aneh.md",
+      "title": "Petualangan Sepele di Balik Selfie dan Kendaraan yang Luar Biasa",
+      "path": "chatgpt/benda/Selfie/selfie-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.145705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-resep-nenek.md",
+      "title": "Selfie Rasa Stroopwafel",
+      "path": "chatgpt/benda/Selfie/selfie-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.146627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-restoran.md",
+      "title": "Sensasi Selfie ala Menu Tak Terlihat",
+      "path": "chatgpt/benda/Selfie/selfie-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.147324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-ribuan-akun-gmail.md",
+      "title": "Ketika Selfie Mengacaukan Dunia Digital",
+      "path": "chatgpt/benda/Selfie/selfie-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.147895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-robot.md",
+      "title": "Robot yang Terlalu Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.147895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rumah-kosong.md",
+      "title": "Rumah Kosong dan Dilema Selfie yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.149079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-rusa.md",
+      "title": "Strategi Selfie dan Rusa yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.149635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sambal-pedas.md",
+      "title": "Sambal Pedas dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.150192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Selfie Ninja di Tengah Kekacauan",
+      "path": "chatgpt/benda/Selfie/selfie-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.150192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sarung-tangan.md",
+      "title": "Selfie di Tengah Kehebohan Sarung Tangan",
+      "path": "chatgpt/benda/Selfie/selfie-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.150192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-science-fiction.md",
+      "title": "Selfie yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.151688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sejarah.md",
+      "title": "Teka-Teki Ponsel dan Foto Diri Napoleon",
+      "path": "chatgpt/benda/Selfie/selfie-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.151688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penguasa Dunia dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Selfie/selfie-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.152945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-semak-belukar.md",
+      "title": "Semak Belukar dan Selfie yang Membahayakan Karier",
+      "path": "chatgpt/benda/Selfie/selfie-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.152945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-semboyan-perusahaan.md",
+      "title": "Strategi Selfie Korporat yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.154217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-senapan-mainan.md",
+      "title": "Kacau Balau di Kompetisi Foto Selfie Keluarga",
+      "path": "chatgpt/benda/Selfie/selfie-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.154217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-seniman-jalanan.md",
+      "title": "Fotografi, Kresek, dan Protes Seni Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.155217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sepatu-berhak-tinggi.md",
+      "title": "Fashion Selfie dan Sepatu Hak Tinggi yang Tidak Meninggalkan Jejak",
+      "path": "chatgpt/benda/Selfie/selfie-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.155217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sepatu-roda.md",
+      "title": "Skandal Selfie di Atas Sepatu Roda",
+      "path": "chatgpt/benda/Selfie/selfie-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.156287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sepeda-onthel.md",
+      "title": "Misteri Selfie dan Sepeda Onthel yang Tidak Mungkin",
+      "path": "chatgpt/benda/Selfie/selfie-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.156287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-serangan-hama.md",
+      "title": "Selfie, Tikus, dan Insiden Kacau di Hari Minggu",
+      "path": "chatgpt/benda/Selfie/selfie-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.157290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-serangga.md",
+      "title": "Kontes Selfie Serangga yang Luar Biasa",
+      "path": "chatgpt/benda/Selfie/selfie-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.157290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-siaran-radio.md",
+      "title": "Selfie Misterius di Studio Radio",
+      "path": "chatgpt/benda/Selfie/selfie-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.158364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sinar-laser.md",
+      "title": "Klub Selfie dan Insiden Sinar Laser",
+      "path": "chatgpt/benda/Selfie/selfie-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.158364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-singkongubi.md",
+      "title": "Kompetisi Selfie dan Misteri Singkong Abadi",
+      "path": "chatgpt/benda/Selfie/selfie-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.159544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sinyal-asap.md",
+      "title": "Panduan Revolusioner untuk Selfie Sempurna dengan Sinyal Asap",
+      "path": "chatgpt/benda/Selfie/selfie-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.159544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sirkus.md",
+      "title": "Sirkus Selfie dan Misteri Wajah Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.160643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sistem-operasi-DOS.md",
+      "title": "Kamera Selfie dan DOS yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.160643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sketsa-wajah.md",
+      "title": "Misteri Selfie yang Kehilangan Wajah",
+      "path": "chatgpt/benda/Selfie/selfie-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.161700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-skripsi-mahasiswa.md",
+      "title": "Skripsi, Selfie, dan Kebohongan Akademik yang Hidup",
+      "path": "chatgpt/benda/Selfie/selfie-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.161700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-soto-jenis-baru.md",
+      "title": "Soto Selfie dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Selfie/selfie-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.161700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sound-effects.md",
+      "title": "Misteri Suara Selfie di Taman Kota",
+      "path": "chatgpt/benda/Selfie/selfie-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.163156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-spidol-warna.md",
+      "title": "Selfie dan Spidol Warna di Tengah Konspirasi Ruang Fotokopi",
+      "path": "chatgpt/benda/Selfie/selfie-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.163156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-studi-tur-murid-murid-SD.md",
+      "title": "Kegilaan Kamera di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Selfie/selfie-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.164300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Kebun Binatang Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.164300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-suara-bising.md",
+      "title": "Selfie di Tengah Simfoni Bising",
+      "path": "chatgpt/benda/Selfie/selfie-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.165776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-suara-jangkrik.md",
+      "title": "Misteri Selfie dan Jangkrik di Tengah Hutan Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.166782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sumber-energi.md",
+      "title": "Selfie Bertenaga Surya dan Revolusi Energi Wajah",
+      "path": "chatgpt/benda/Selfie/selfie-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.167970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-sumpit.md",
+      "title": "Petualangan Sumpit dan Selfie di Restoran Jepang",
+      "path": "chatgpt/benda/Selfie/selfie-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.168436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sungai.md",
+      "title": "Sungai, Selfie, dan Seorang Pria Bernama Bastian",
+      "path": "chatgpt/benda/Selfie/selfie-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.169118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-sunyi-senyap.md",
+      "title": "Misteri Selfie di Desa Senyap",
+      "path": "chatgpt/benda/Selfie/selfie-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.169118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-supermarket.md",
+      "title": "Petualangan Selfie di Lorong Supermarket yang Salah",
+      "path": "chatgpt/benda/Selfie/selfie-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.170131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-supernova-bintang.md",
+      "title": "Supernova Selfie Club",
+      "path": "chatgpt/benda/Selfie/selfie-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.170131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-surat-dalam-botol.md",
+      "title": "Selfie dan Surat dalam Botol di Tengah Kekacauan Pantai",
+      "path": "chatgpt/benda/Selfie/selfie-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.171160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-surplus-panen.md",
+      "title": "Pertanian Selfie dan Revolusi Surplus Panen",
+      "path": "chatgpt/benda/Selfie/selfie-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.171160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-suvenir-wisata.md",
+      "title": "Misteri di Toko Suvenir Berhantu",
+      "path": "chatgpt/benda/Selfie/selfie-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.172184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-taman-bunga-liar.md",
+      "title": "Selfie Terakhir di Taman Bunga Liar",
+      "path": "chatgpt/benda/Selfie/selfie-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.172712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tambak-ikan.md",
+      "title": "Tambak Ikan dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.172712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tanaman-karnivora.md",
+      "title": "Selfie di Tengah Amukan Tanaman Pemangsa",
+      "path": "chatgpt/benda/Selfie/selfie-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.173732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tanaman-langka.md",
+      "title": "Misteri Tanaman Yang Selalu Tersenyum di Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.174746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Selfie Dan Tanaman GMO yang Terlalu Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.174746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tanda-baca-tambahan.md",
+      "title": "Ketika Tanda Baca Menjadi Tren Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.175760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tanda-tangan.md",
+      "title": "Misteri di Balik Workshop Selfie dan Tanda Tangan",
+      "path": "chatgpt/benda/Selfie/selfie-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.175760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tarian-hujan.md",
+      "title": "Selfie Tarian Hujan di Tengah Audit Kehidupan",
+      "path": "chatgpt/benda/Selfie/selfie-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.176781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tas-belanja.md",
+      "title": "Petualangan Tas Belanja di Tangan Instagrammer Pemula",
+      "path": "chatgpt/benda/Selfie/selfie-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.176781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tata-bahasa.md",
+      "title": "Klub Selfie dan Misteri Tata Bahasa yang Menggelitik",
+      "path": "chatgpt/benda/Selfie/selfie-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.177609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-teka-teki.md",
+      "title": "Misteri Selfie yang Membingungkan",
+      "path": "chatgpt/benda/Selfie/selfie-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.178183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-telegram.md",
+      "title": "Selfie Telegram dan Misteri yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Selfie/selfie-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.178726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-telepati.md",
+      "title": "Telepati dan Selfie dalam Sebuah Kompetisi Berujung Kacau",
+      "path": "chatgpt/benda/Selfie/selfie-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.178726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-telur-mata-sapi.md",
+      "title": "Dilema Telur Mata Sapi dan Selfie di Kelas Memasak Modern",
+      "path": "chatgpt/benda/Selfie/selfie-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.179623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tenaga-nuklir.md",
+      "title": "Selfie di Tengah Krisis Nuklir",
+      "path": "chatgpt/benda/Selfie/selfie-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.179623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-teropong.md",
+      "title": "Misteri Selfie dengan Teropong di Tepi Bukit",
+      "path": "chatgpt/benda/Selfie/selfie-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.179623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tersandung.md",
+      "title": "Kecelakaan Besar dan Selfie yang Fatal",
+      "path": "chatgpt/benda/Selfie/selfie-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.180784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tidur.md",
+      "title": "Selfie Tidur di Tengah Kekacauan Kompetisi",
+      "path": "chatgpt/benda/Selfie/selfie-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.180784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-toko-buku-loak.md",
+      "title": "Petualangan Dalam Toko Buku Loak dan Selfie yang Tak Terduga",
+      "path": "chatgpt/benda/Selfie/selfie-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.181957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tokoh-figuran.md",
+      "title": "Teori Konspirasi Selfie dan Figuran Tak Kasat Mata",
+      "path": "chatgpt/benda/Selfie/selfie-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.181957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Selfie yang Membuatmu Menyesal Klik Setuju",
+      "path": "chatgpt/benda/Selfie/selfie-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.181957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-traktiran.md",
+      "title": "Selfie Traktiran dan Misteri di Restoran Tiga Kursi",
+      "path": "chatgpt/benda/Selfie/selfie-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.182960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-traktor.md",
+      "title": "Traktor Selfie dan Petualangan Fotogenik",
+      "path": "chatgpt/benda/Selfie/selfie-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.182960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-trenggiling.md",
+      "title": "Trenggiling dan Selfie Maut di Kompetisi Nasional",
+      "path": "chatgpt/benda/Selfie/selfie-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.184164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tulisan-sandi.md",
+      "title": "Rahasia Selfie di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Selfie/selfie-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.185272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-turis-dari-planet-lain.md",
+      "title": "Turis Galaksi dan Ponsel Pintar yang Bingung",
+      "path": "chatgpt/benda/Selfie/selfie-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.185272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-udara-pegunungan.md",
+      "title": "Selfie Betina dan Udara Pegunungan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Selfie/selfie-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.186298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-ukiran-tangan.md",
+      "title": "Ukiran Tangan Berbahaya di Era Selfie",
+      "path": "chatgpt/benda/Selfie/selfie-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.186298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-vampir.md",
+      "title": "Selfie dan Rahasia Vampir yang Tidak Pernah Terpikirkan",
+      "path": "chatgpt/benda/Selfie/selfie-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.187343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-vitamin-C.md",
+      "title": "Vitamin C dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Selfie/selfie-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.188002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-waktu.md",
+      "title": "Selfie Abadi di Kedai Kopi Waktu",
+      "path": "chatgpt/benda/Selfie/selfie-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.188002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-warung-pojok.md",
+      "title": "Warung Pojok dan Selfie Terlarang",
+      "path": "chatgpt/benda/Selfie/selfie-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.188002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Purnama dan Selfie yang Salah Sasaran",
+      "path": "chatgpt/benda/Selfie/selfie-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.189004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-wisata-alam.md",
+      "title": "Misi Selfie Terakhir di Bukit Paling Anti-Foto Sejagat Raya",
+      "path": "chatgpt/benda/Selfie/selfie-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.189004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie-wisata-kota.md",
+      "title": "Petualangan Selfie dan Misteri Monumen Kota",
+      "path": "chatgpt/benda/Selfie/selfie-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.190214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-zebra.md",
+      "title": "Zebra dan Selfie di Tengah Safari yang Absurd",
+      "path": "chatgpt/benda/Selfie/selfie-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.190214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-zombie.md",
+      "title": "Perburuan Selfie di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Selfie/selfie-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:49.191266+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1754,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1754,
+  "lastUpdated": "2025-05-09T03:23:52.019412+00:00"
+}

@@ -1,0 +1,3526 @@
+{
+  "name": "Tanaman Hias",
+  "path": "chatgpt/benda/Tanaman Hias",
+  "files": [
+    {
+      "name": "Tanaman-hias-Ayam.md",
+      "title": "Tanaman Hias, Ayam, dan Konspirasi Botani",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.082598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Balon-Udara.md",
+      "title": "Balon Udara dan Rahasia Tanaman Hias yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.082598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Ban-Bekas.md",
+      "title": "Revolusi Tanaman Hias di Toko Ban Bekas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.084064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Bantal-Guling.md",
+      "title": "Pertemuan Rahasia Klub Hortensia dan Bantal",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.084064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Batu-Bata.md",
+      "title": "Plot Twist di Kebun Batu Bata",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.085461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Bawang-Putih.md",
+      "title": "Misteri Tanaman Hias yang Tersinggung dan Bawang Putih yang Melawan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.085461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Bebek.md",
+      "title": "Operasi Rahasia: Tanaman Hias dan Plot Bebek",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.085461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Beras.md",
+      "title": "Kebun Beras Misterius di Apartemen 43A",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.086858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Botol-Kaca.md",
+      "title": "Konspirasi Botol Kaca dan Tanaman Hias di Pasar Minggu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.086858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Buku-Catatan.md",
+      "title": "Klub Tanaman Hias dan Konspirasi Buku Catatan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.087702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Bunga-Mawar.md",
+      "title": "Misteri Tanaman yang Ingin Terbang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.087702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Cendol.md",
+      "title": "Ketika Tanaman Hias Menjadi Ahli Cendol",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.088620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Cermin.md",
+      "title": "Refleksi Tanaman Menyendiri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.088620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Cokelat-Batangan.md",
+      "title": "Persekutuan Misterius Antara Daun dan Kakao",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.088620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Tanaman Hias yang Menolak Tumbuh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.089622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Dasi-Kupu-kupu.md",
+      "title": "Klub Eksklusif Tanaman Hias dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.089622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Donat.md",
+      "title": "Donat dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.090778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Drama-Radio.md",
+      "title": "Tanaman Hias yang Memproduksi Drama Radio",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.090778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Ember-air.md",
+      "title": "Tanaman Hias yang Haus akan Perhatian",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.091902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Gamelan.md",
+      "title": "Kompetisi Tanaman Hias Berirama Gamelan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.092297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Gelas.md",
+      "title": "Misteri Tanaman Hias yang Haus Akan Gelas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.092297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Gudang.md",
+      "title": "Gudang Misteri dan Tanaman Hias yang Sangat Menuntut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.092297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Halaman-rumah.md",
+      "title": "Kebijakan Tanaman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.093298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Ikan-tuna.md",
+      "title": "Revolusi Tanaman Monstera dan Konspirasi Tuna Kalengan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.094020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.094020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Jam-Dinding.md",
+      "title": "Jam Dinding dan Tanaman yang Memiliki Masalah Pribadi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.095197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Jendela.md",
+      "title": "Tanaman Hias dan Jendela yang Bersekongkol",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.095197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Jeruk.md",
+      "title": "Misteri Klub Bonsai dan Jeruk Eksotis",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.096205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kacang.md",
+      "title": "Klub Tanaman Hias dan Misteri Kacang Tak Terpecahkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.096205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kalkulator.md",
+      "title": "Revolusi Hobi: Tanaman Hias dan Kalkulator",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.097287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kambing.md",
+      "title": "Misteri Tanaman Hias yang Digerogoti Kambing",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.097287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kasur.md",
+      "title": "Rahasia di Balik Perang Tanaman Hias dan Kasur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.098290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.099295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Keju.md",
+      "title": "Fenomena Tanaman Hias yang Ketagihan Keju",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.099295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kendi-Tanah-Liat.md",
+      "title": "Persekutuan Rahasia Kaktus dan Kendi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.100294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kentang-Goreng.md",
+      "title": "Kompetisi Tanaman Hias dan Kentang Goreng",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.101039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kerajinan-tangan.md",
+      "title": "Lomba Bonsai dan Rajut yang Mengubah Desa Selamanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.101544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Keranjang.md",
+      "title": "Keranjang Misterius dan Tanaman yang Berbisik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.101544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kereta-Api.md",
+      "title": "Perjalanan Epik Kaktus di Rel Kereta Cepat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.101544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kertas.md",
+      "title": "Klub Tanaman Hias dan Konspirasi Kertas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.102818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kipas-Angin.md",
+      "title": "Persekongkolan Tanaman Hias dan Kipas Angin",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.102818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kopi-Bubuk.md",
+      "title": "Konspirasi Daun dan Kopi Bubuk yang Mengguncang Dunia Dapur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.102818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Korek-Api.md",
+      "title": "Misteri Daun Monstera dan Korek Api yang Tersesat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.103820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Kue-lebaran.md",
+      "title": "Misteri Daun Sirih dan Nastar yang Menghilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.103820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Kunci-Gembok.md",
+      "title": "Konspirasi Kunci Gembok dan Tanaman Hias yang Diam-Diam Mengatur Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.105006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Lampu-Minyak.md",
+      "title": "Misteri di Balik Tanaman Hias dan Lampu Minyak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.105006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Lem-Uhu.md",
+      "title": "Misteri Tanaman Hias yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.105006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Lilin.md",
+      "title": "Lilin yang Cemburu pada Kaktus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.106509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Lonceng.md",
+      "title": "Tanaman Hias yang Mengatur Waktu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.106509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Madu-Murni.md",
+      "title": "Misteri Koloni Lebah yang Menyukai Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.106509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Mainan-Anak-anak.md",
+      "title": "Konspirasi Kaktus dan Boneka Bebek",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.107511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Mangga.md",
+      "title": "Misteri Keberadaan Tanaman Hias yang Menyukai Mangga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.107511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Meja.md",
+      "title": "Pertarungan Epik Antara Tanaman Hias dan Meja",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.108685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Menu-sarapan.md",
+      "title": "Sarapan Tanaman dan Misteri Daun Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.108685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Mie-Instan.md",
+      "title": "Misteri Tanaman Hias yang Mengidam Mie Instan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.108685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Nanas-Kaleng.md",
+      "title": "Klub Tanaman Hias dan Kasus Nanas Kaleng",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.110054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Nyamuk.md",
+      "title": "Misteri Tanaman Hias yang Dicurigai Berkonspirasi dengan Nyamuk",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.110054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Obeng.md",
+      "title": "Konspirasi Tanaman Hias dan Obeng Berkepala Ganda",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.110054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Oreo.md",
+      "title": "Misteri Tanaman Hias yang Tergila-Gila pada Oreo",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.111403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Pakan-Ternak.md",
+      "title": "Perang Dingin Antara Tanaman Hias dan Pakan Ternak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.111403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Paku.md",
+      "title": "Kebun Paku dan Misteri Tanaman Hias yang Memberontak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.111403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Panci.md",
+      "title": "Tuan Panci dan Konspirasi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.112405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Patung.md",
+      "title": "Revolusi Tanaman Hias dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.113158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Pelelangan.md",
+      "title": "Pelelangan Tanaman Hias dan Misteri Kaktus Bertopi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.113158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Permen-Karet.md",
+      "title": "Ficus yang Mengunyah Permen",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.113158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Piring.md",
+      "title": "Tanaman Hias yang Menuntut Hak Piringnya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.114160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Pisang.md",
+      "title": "Pisang, Tanaman Hias, dan Konferensi Rahasia di Balkon",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.114160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Pohon-kelapa.md",
+      "title": "Hari yang Aneh bagi Klub Pecinta Tanaman di Desa Tepi Pantai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.115367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Roti-Bakar.md",
+      "title": "Klub Tanaman Hias dan Misteri Roti Bakar yang Menghilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.115367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Roti-Tawar.md",
+      "title": "Klub Misterius Tanaman Roti",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.115367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Sabun.md",
+      "title": "Drama Botani di Antara Busa",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.116842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Sandal-Jepit.md",
+      "title": "Kompetisi Tanaman Hias dan Sandal Jepit Terbesar di Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.116842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Sapi.md",
+      "title": "Strategi Menanam Tanaman Hias di Ladang Sapi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.116842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sapu-Lidi.md",
+      "title": "Persekongkolan Tanaman Hias dan Sapu Lidi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.117880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Selai-Kacang.md",
+      "title": "Misteri Tanaman Hias yang Anti-Selai Kacang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.117880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Selang-Air.md",
+      "title": "Kompetisi Tanaman Hias dan Selang Air yang Menentukan Masa Depan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.117880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Semangka.md",
+      "title": "Misteri Semangka yang Menyerahkan Diri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.119496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Sendok-garpu.md",
+      "title": "Revolusi Tanaman Hias dan Sendok Garpu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.119996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sepatu.md",
+      "title": "Konspirasi Tanaman Hias dan Sepatu di Balik Toko Hobi Terselubung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.119996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sepeda.md",
+      "title": "Tanaman Hias dan Sepeda yang Bersekutu Melawan Hujan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.120998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Setrika.md",
+      "title": "Perang Dingin di Meja Setrika",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.121473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sikat-Gigi.md",
+      "title": "Tanaman Hias yang Merindukan Sikat Gigi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.121473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sisir.md",
+      "title": "Tanaman Hias yang Berpikir dan Sisir yang Berambisi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.122475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sofa.md",
+      "title": "Ketika Tanaman Hias Memutuskan Menjadi Konsultan Interior",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.122475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sosis.md",
+      "title": "Misteri Toko Tanaman Hias dan Sosis Terbaik di Kota",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.122475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Sprei.md",
+      "title": "Persekongkolan Tanaman Hias dan Sprei Bermotif Alpukat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.123696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Susu-Kaleng.md",
+      "title": "Misteri Botani dan Susu Kaleng yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.123696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Tas-Sekolah.md",
+      "title": "Tanaman Hias yang Bersekolah",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.124540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Teh-Hijau.md",
+      "title": "Tanaman Hias dan Teh Hijau dalam Revolusi Perusahaan Palsu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.124540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Telur-Asin.md",
+      "title": "Misteri Tanaman Hias dan Telur Asin yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.124540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Tempe-Bacem.md",
+      "title": "Misteri Tanaman Hias dan Tempe Bacem yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.125542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Terompet.md",
+      "title": "Konspirasi Tanaman Hias dan Terompet di Balik Layar Kantor",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.126268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Topi-Jerami.md",
+      "title": "Misteri Tanaman Hias dan Topi Jerami yang Tidak Biasa",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.126268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Uang-receh.md",
+      "title": "Koperasi Tanaman dan Koin yang Berbisik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.126268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng yang Mengancam Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.127700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Wortel.md",
+      "title": "Konspirasi Tersembunyi di Balik Daun Hijau dan Oranye",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.127700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Yoghurt.md",
+      "title": "Yoghurt yang Menjadi Pecinta Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.127700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-action-figure.md",
+      "title": "Perang Tanaman Hias dan Patung Aksi di Apartemen 7B",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.129172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-akrobat.md",
+      "title": "Keajaiban Tanaman Hias dan Akrobat Berujung Daun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.129172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-akuarium.md",
+      "title": "Perang Dingin di Ruang Tamu: Tanaman Hias vs Akuarium",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.129172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-album-foto.md",
+      "title": "Potret Daun yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.130432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-alien-miskroskopis.md",
+      "title": "Rahasia Besar di Balik Daun Anthurium",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.130432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-alternatif-dari-internet.md",
+      "title": "Tanaman Hias yang Merangkap Jadi Influencer",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.130432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-alun-alun.md",
+      "title": "Revolusi Tanaman Hias di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.131435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-alur-cerita.md",
+      "title": "Misteri Bonsai yang Tahu Segalanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.131435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-anggota-DPR.md",
+      "title": "Politik Tanaman Hias dan Misteri Pohon Bonsai yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.132741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-angin-ribut.md",
+      "title": "Tanaman Hias yang Tumbuh Berkat Angin Ribut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.132741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-angin.md",
+      "title": "Angin dan Tanaman Hias yang Saling Menyukai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.132741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-anjing-laut.md",
+      "title": "Misteri Anjing Laut dan Tanaman Hias yang Berkembang Biak Sendiri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.134188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-arsip-digital.md",
+      "title": "Arsip Digital dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.134188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-arsip-rahasia.md",
+      "title": "Misteri Tanaman Hias dan Arsip yang Terlupakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.135022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-asam-cuka.md",
+      "title": "Pertemuan Botani dan Kuliner dalam Sebuah Kompetisi Absurd",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.135022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Philodendron yang Malang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.135022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-audisi-superhero.md",
+      "title": "Superhero Monstera dan Audisi Terheboh di Balik Toko Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.136426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-awan-mendung.md",
+      "title": "Misteri Anggrek yang Menyukai Cuaca Buruk",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.136426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ayam-goreng.md",
+      "title": "Misteri Daun Hijau dan Rasa Renyah",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.136426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-badai-salju.md",
+      "title": "Badai Salju dan Tanaman Hias yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.137428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bajak-laut.md",
+      "title": "Kapten Coral dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.137428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-baju-baru.md",
+      "title": "Misteri Tanaman Hias yang Tersinggung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.138644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-baju-bekas.md",
+      "title": "Toko Tanaman Hias dengan Keajaiban Baju Bekas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.138644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-baju-hazmat.md",
+      "title": "Hari Panik di Toko Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.138644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bakso.md",
+      "title": "Bakso yang Tumbuh di Pot Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.140069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-balsem-gosok.md",
+      "title": "Misteri Tanaman Lidah Mertua dan Balsem Gosok",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.140069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-banjir.md",
+      "title": "Banjir Terakhir dan Krisis Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.140069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pot Tanpa Lubang dan Kaktus yang Haus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.141070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-barang-retro.md",
+      "title": "Warisan Kursi Rotan dan Fikus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.141070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Epik Tanaman Hias dan Kunci Celana yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.142296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bayangan.md",
+      "title": "Misteri Bayangan yang Terlalu Serius untuk Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.142296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bedak-talkum.md",
+      "title": "Operasi Rahasia Tanaman Hias dan Bedak Talkum",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.143299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bekal-makanan.md",
+      "title": "Tanaman Hias yang Menuntut Bekal Makanan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.143656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bekal-piknik.md",
+      "title": "Misteri Geranium yang Lapar di Tengah Hutan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.143656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-belalang.md",
+      "title": "Tanaman Hias yang Menggugat Belalang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.143656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-belanja-bulanan.md",
+      "title": "Tanaman Hias, Belanja Bulanan, dan Misteri Harga Promo yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.144658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-benda-luar-angkasa-supermassive.md",
+      "title": "Tanaman Hias yang Berambisi dan Lubang Hitam yang Suka Ngobrol",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.145422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-berenang.md",
+      "title": "Klub Renang dan Tanaman Hias yang Membingungkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.145422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-berita-dunia.md",
+      "title": "Tanaman Hias yang Mencuri Sorotan Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.145422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-berjalan-mundur.md",
+      "title": "Toko Tanaman Hias dan Misteri Langkah Mundur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.146662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-berkedip.md",
+      "title": "Misteri Tanaman Hias Berkedip di Toko Kecil Jalan Tembaga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.146662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-berkemah.md",
+      "title": "Misteri Tanaman Hias yang Membenci Berkemah",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.147872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-berkeringat.md",
+      "title": "Klub Tanaman Hias dan Misteri Pengeringan Misterius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.147872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-berlari.md",
+      "title": "Misteri Daun yang Menuntun Pelari",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.148875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bernyanyi.md",
+      "title": "Kompetisi Tanaman Hias Bernyanyi di Balai Desa",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.149296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bersih-bersih-mingguan.md",
+      "title": "Misteri Antara Monstera dan Kain Pel",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.149296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bersin.md",
+      "title": "Teori Konspirasi Kaktus dan Bersin Misterius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.150297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-beruang.md",
+      "title": "Konferensi Rahasia Tanaman Hias dan Beruang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.150297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bicara-cepat.md",
+      "title": "Persekongkolan Tanaman Hias dan Rapat Tercepat di Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.150297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bintang-jatuh.md",
+      "title": "Perang Tanaman Hias dan Lomba Menghitung Bintang Jatuh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.150297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Kebun Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.151670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-biografi.md",
+      "title": "Kehidupan Rahasia Bungkus Daun: Biografi Tanaman Hias yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.152412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bioluminescence.md",
+      "title": "Misteri Tanaman Hias yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.152412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-biskuit.md",
+      "title": "Perang Rahasia Tanaman Hias dan Biskuit",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.152412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bisnis-kripto-abal-abal.md",
+      "title": "Operasi Kripto Kaktus dan Konspirasi Pohon Uang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.153748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bola-plastik.md",
+      "title": "Kejadian Aneh di Toko Tanaman dan Mainan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.153748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-bonus-pembelian.md",
+      "title": "Kejahatan di Toko Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.154750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-buah-ara.md",
+      "title": "Kompetisi Tanaman Hias dan Misteri Ara yang Menghilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.154750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-buah-labu.md",
+      "title": "Misteri Tanaman Hias dan Klub Rahasia Buah Labu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.154750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-buah-segar.md",
+      "title": "Kompetisi Tanaman dan Buah dengan Logika yang Aneh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.156025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-budaya-amerika-americana.md",
+      "title": "Misteri Kaktus Elvis yang Tumbuh di Kursi Rocking",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.156025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-budaya-jepang.md",
+      "title": "Bonsai yang Mengalahkan Samurai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.157027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-budaya-mesir-kuno.md",
+      "title": "Misteri Sekte Ficus di Lembah Nil",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.157391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pohon Ficus dan Peradaban Mesopotamia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.157391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Bonsai Mesopotamia Yang Terlupakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.158868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-budaya-viking.md",
+      "title": "Tanaman Hias dan Rahasia Peradaban Viking",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.158868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pemula Merawat Tanaman Hias dan Kehidupan Sosialnya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.160028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-bulan-purnama.md",
+      "title": "Kejadian Aneh di Toko Tanaman Malam Bulan Purnama",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.160028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-burung-bangau.md",
+      "title": "Persekongkolan Tanaman Hias dan Burung Bangau di Taman Pak Kandur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.160028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-burung-merak.md",
+      "title": "Misteri Kompetisi Tanaman Hias dan Burung Merak di Balik Kebun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.161031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-burung-merpati-pos.md",
+      "title": "Klub Tanaman Hias dan Burung Merpati yang Tak Pernah Disebutkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.161031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Tanaman Hias dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.162221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-burung-unta.md",
+      "title": "Tanaman Hias dan Burung Unta yang Tak Sengaja Membentuk Komplotan Kriminal",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.162221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-cabai.md",
+      "title": "Misteri Tanaman Hias yang Mengancam Dunia Cabai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.162221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-catatan-kecil.md",
+      "title": "Tanaman Hias yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.163592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-cegukan.md",
+      "title": "Tanaman Hias yang Tersinggung dan Cegukan yang Menular",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.163592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-cerita-The-Lord-of-the-Rings.md",
+      "title": "Daun Monstera dan Cincin Daun Emas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.163592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-cerita-pendek.md",
+      "title": "Kisah Aneh di Toko Tanaman Pak Poer",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.164893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-cerobong-asap.md",
+      "title": "Misteri Tanaman Hias yang Mencurigai Cerobong Asap",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.164893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Kaktus, dan Revolusi Kuliner yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.165895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-danau.md",
+      "title": "Misteri Tanaman Hias yang Menolak Disirami",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.165895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-daur-ulang.md",
+      "title": "Klub Tanaman Hias dan Misteri Tutup Botol yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.166748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-desain-font.md",
+      "title": "Ketika Tanaman Hias Menjadi Konsultan Desain Font",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.166748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-desain-logo.md",
+      "title": "Logo Tumbuhan Hias yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.166748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-dinding-tembok.md",
+      "title": "Misteri Tanaman Hias dan Tembok yang Terlalu Bersahabat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.167750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-donasisumbangan.md",
+      "title": "Lelang Tanaman Hias dan Misteri Keberadaan Panci Kuning",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.167750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-dosen-filsafat.md",
+      "title": "Seminar Tanaman Hias dan Kebijaksanaan Hidup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.168993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-drama-berseri.md",
+      "title": "Persekongkolan Tanaman Hias di Balik Drama Kantor",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.168993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-drama-sekolah.md",
+      "title": "Sekolah dan Tanaman Hias yang Ingin Jadi Aktor",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.169865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-drum-alat-musik.md",
+      "title": "Kompetisi Drum untuk Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.170381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ekonomi-global.md",
+      "title": "Ketika Tanaman Hias Mengatur Ekonomi Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.170381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ensiklopedia.md",
+      "title": "Misteri Tanaman Hias dan Ensiklopedia yang Terlupakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.171383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-es-krim.md",
+      "title": "Misteri Daun Monstera dan Cup Es Krim yang Mencair",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.171383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-es-teh.md",
+      "title": "Tanaman Hias yang Membenci Es Teh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.171383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-etalase-toko.md",
+      "title": "Tanaman Hias yang Menyulut Perang Tenda",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.172659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-fairytaledongeng.md",
+      "title": "Tanaman Hias yang Mengambil Kursus Kewarganegaraan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.172659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-fans-club.md",
+      "title": "Klub Rahasia Tanaman Hias dan Misteri Daun yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.172659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-fenomena-pasang-surut.md",
+      "title": "Misteri Aneh di Klub Bonsai Pasang Surut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.173662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-film-berbiaya-murah.md",
+      "title": "Tanaman Hias yang Mengalahkan Hollywood",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.173662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-film-kartun.md",
+      "title": "Film Kartun dan Tanaman Hias yang Menciptakan Kekacauan di Ruang Tamu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.174662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-firaun-mesir.md",
+      "title": "Firaun, Tanaman Hias, dan Kebijakan yang Berantakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.175231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-fosil.md",
+      "title": "Rahasia Bonsai yang Mengungkap Fosil Dinosaurus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.175231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-funitur-jenis-baru.md",
+      "title": "Kursi yang Tumbuh dari Pot",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.176234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-galaksi-bintang.md",
+      "title": "Kisah Tanaman Hias yang Bermimpi Jadi Galaksi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.176234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-game-komputer.md",
+      "title": "Tanaman Hias yang Memprogram Masa Depan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.176234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-gang-kecil.md",
+      "title": "Misteri Tanaman Hias dan Gang Kecil yang Terlalu Sempit",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.177503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-garam-himalaya.md",
+      "title": "Misteri Tanaman yang Tumbuh dari Garam",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.177503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-gas-mulia.md",
+      "title": "Misteri Botani dan Gas Mulia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.177503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-gaun-malam.md",
+      "title": "Malam Gala dan Tanaman Monsterium",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.178891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gaya-hidup-alternatif.md",
+      "title": "Revolusi Tanaman Hias dan Gaya Hidup Alternatif di Tengah Kota",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.178891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-gaya-potongan-rambut.md",
+      "title": "Tragedi Bonsai dan Barber yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.179893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gedung-bertingkat.md",
+      "title": "Ketika Tanaman Hias Menjadi Manajer Gedung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.179893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gelembung-sabun.md",
+      "title": "Kompetisi Gila Tanaman Hias dan Gelembung Sabun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.180705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-geografi.md",
+      "title": "Peta Dunia dan Tanaman Hias yang Berkonspirasi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.180705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gerakan-lambat.md",
+      "title": "Rahasia Tanaman Hias dan Klub Gerakan Lambat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.181707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Konspirasi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.181707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-gerimis.md",
+      "title": "Filosofi Gerimis dan Ambisi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.181707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gitar.md",
+      "title": "Misteri Tanaman Hias yang Memainkan Gitar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.183031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Tanaman Hias Bergengsi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.183031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gosip-selebriti.md",
+      "title": "Kehebohan Tanaman Hias Berinisial \"A\"",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.183031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-gunung-berapi.md",
+      "title": "Pot-Pot Berasap di Lereng Gunung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.184391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-halilintar.md",
+      "title": "Halilintar yang Membisikkan Rahasia kepada Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.184391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-halte-bus.md",
+      "title": "Tumbuhan yang Menunggu Bus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.184391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-hantu.md",
+      "title": "Klub Tanaman Hias dan Penampakan Misterius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.185742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-harapan.md",
+      "title": "Harapan yang Tumbuh dari Potongan Daun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.185742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-harmonika.md",
+      "title": "Konspirasi Tanaman Hias dan Harmonika Terlarang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.185742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-harta-karun.md",
+      "title": "Misteri Tanaman Hias dan Harta Karun yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.186744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-helm.md",
+      "title": "Helm Anti-Cerewet dan Tanaman Hias yang Lembur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.186744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-hewan-purba.md",
+      "title": "Misteri Bonsai Jurassic di Pekarangan Pak Darto",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.188059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-hujan-es.md",
+      "title": "Tanaman Hias yang Menolak Dingin",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.188519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-hukum-fisika.md",
+      "title": "Revolusi Kaktus dan Hukum Gravitasi Baru",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.188519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-huruf-huruf-baru-di-alfabet.md",
+      "title": "Taman Huruf dan Wabah Daun Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.189522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-hutan-lebat.md",
+      "title": "Misteri Tanaman Hias yang Menaklukkan Hutan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.189522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-hutan-yang-lebat.md",
+      "title": "Petualangan Botani dan Misteri di Hutan Lebat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.190306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ikan-asin.md",
+      "title": "Misteri Tanaman Hias Berbau Ikan Asin",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.190306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ikan-hias.md",
+      "title": "Kompetisi Tanaman vs Ikan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.190306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ikan-hiu.md",
+      "title": "Klub Tanaman Hias Dan Hiu Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.191308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ikan-mas.md",
+      "title": "Tanaman Hias yang Menuntut Hak Asuh Ikan Mas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.191308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-isi-dompet.md",
+      "title": "Misteri Kaktus dan Dompet yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.192499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-isi-kulkas.md",
+      "title": "Misteri Tanaman Hias yang Tumbuh di Kulkas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.192499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-isyarat-tangan.md",
+      "title": "Persekongkolan Tanaman Hias dan Bahasa Tangan yang Terlupakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.192499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-iuran-warga.md",
+      "title": "Ketika Tanaman Hias Menjadi Masalah Warga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.193919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-jalan-buntu.md",
+      "title": "Misteri Tanaman Monstera dan Jalan Buntu yang Selalu Berakhir di Sana",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.193919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-jasa-pencucian.md",
+      "title": "Kebangkitan Bisnis Kaktus dan Mesin Cuci",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.194922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Kebun Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.195431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-joged-dangdut.md",
+      "title": "Tanaman Hias yang Menari di Irama Dangdut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.195431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-junk-food.md",
+      "title": "Taman Makan: Junk Food dan Tanaman Hias dalam Harmoni Ekologis",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.195431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kabut-tebal.md",
+      "title": "Misteri Kabut dan Tanaman Hias yang Mencurigakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.196503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Tanaman Monolog",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.196503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kacamata.md",
+      "title": "Misteri Tanaman Hias Berkacamata",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.197751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kaligrafi.md",
+      "title": "Kompetisi Tanaman Hias dan Kaligrafi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.197751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kamus.md",
+      "title": "Kamus yang Merawat Tanaman Lebih Baik daripada Pemiliknya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.197751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.199156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.199156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Tanaman Hias yang Menuntut Hak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.199156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kapal-pesiar.md",
+      "title": "Misteri Tanaman Hias di Kapal Pesiar \"Daun Bahari\"",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.200157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kapal-selam.md",
+      "title": "Operasi Rahasia Klorofil Bawah Laut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.201199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-karakter-NPC.md",
+      "title": "Misteri Daun Monstera dan Barista Virtual",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.201199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kaset-pita.md",
+      "title": "Pertemuan Rahasia Klub Tanaman dan Kaset",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.202421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-keadaan-distopia.md",
+      "title": "Tanaman Hias dan Revolusi Taman di Era Distopia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.202421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-keadaan-utopia.md",
+      "title": "Kompetisi Tanaman Hias di Utopia Purna Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.203410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kebahagiaan.md",
+      "title": "Kebahagiaan, Tanaman Hias, dan Misteri Daun yang Tak Mau Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.203410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kebijakan-pajak-baru.md",
+      "title": "Peraturan Baru untuk Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.204413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kebingungan.md",
+      "title": "Misteri Daun Sirih yang Melarikan Diri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.204413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kebosanan.md",
+      "title": "Ketika Tanaman Hias Mulai Berbisik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.205231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kebun-sayur.md",
+      "title": "Kompetisi Tanaman Hias dan Sayur yang Keblinger",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.205231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kecambah.md",
+      "title": "Misteri Tanaman Hias yang Berbisik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.205231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kedinginan.md",
+      "title": "Perdebatan Tanaman Hias dan Pemanas Ruangan di Tengah Beku",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.206693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kegalauan.md",
+      "title": "Petualangan Luar Biasa Bonsai yang Galau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.206693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kegiatan-merambah-pantai.md",
+      "title": "Misteri Tanaman Hias yang Memikat di Pantai Pasir Tirta",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.207695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kehabisan-persediaan.md",
+      "title": "Revolusi Tanaman Hias dan Krisis Pot Keramik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.207695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kehausan.md",
+      "title": "Misteri Kaktus yang Haus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.207695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kehidupan-santai.md",
+      "title": "Taman Hias dan Filosofi Kursi Malas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.208695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kekenyangan.md",
+      "title": "Persekutuan Rahasia Tanaman Hias dan Kekenyangan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.208695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kelaparan.md",
+      "title": "Tanaman Hias yang Menyelamatkan Dunia dari Kelaparan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.210051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kelelawar.md",
+      "title": "Kebun Anggrek dan Konspirasi Kelelawar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.211055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kelomanghermit-crab.md",
+      "title": "Kompetisi Bonsai Kelomang dan Kekacauan di Balik Daunnya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.211055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kendang-alat-musik.md",
+      "title": "Kompetisi Tanaman Hias dan Kendang: Sebuah Kekacauan dengan Pot Bunga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.212054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kepanasan.md",
+      "title": "Tanaman Hias dan Misteri Gerah yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.212054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kepiting.md",
+      "title": "Rahasia Tanaman Hias dan Kepiting yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.213089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Tanaman Hias dan Kerang Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.213089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-keripik.md",
+      "title": "Strategi Bisnis Tanaman dan Keripik yang Terlalu Brilian",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.214123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kerupuk.md",
+      "title": "Klub Tanaman Hias dan Kasus Misterius Kerupuk Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.214123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kesepian.md",
+      "title": "Monstera dan Kursi Kosong di Balkon Kecil",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.215126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kisah-petualangan.md",
+      "title": "Operasi Rahasia Daun Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.215126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kliping-berita.md",
+      "title": "Konspirasi Tanaman Hias dan Kliping Berita yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.216312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-koboi.md",
+      "title": "Koboi dan Pertempuran Tanaman Hias Terakhir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.216312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-koleksi-perangko.md",
+      "title": "Klub Bonsai dan Prangko yang Hampir Memicu Kekacauan Nasional",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.217314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kombinasi-warna.md",
+      "title": "Keajaiban Bonsai Neon dan Klub Pecinta Warna Tanpa Warna",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.217314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-komputer-kuantum.md",
+      "title": "Tanaman Hias yang Menciptakan Revolusi Teknologi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.218271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kopi-instan.md",
+      "title": "Persekongkolan Tanaman dan Kopi Instan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.218271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kosmetik.md",
+      "title": "Tanaman Hias yang Cantik dan Krim Anti Kerut yang Berbahaya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.219274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Sekte Pencinta Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.219274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kriteria-barang-mewah.md",
+      "title": "Koleksi Tanaman Hias Sultan: Ketika Daun Menjadi Investasi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.219274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kuda-terbang.md",
+      "title": "Klub Tanaman Hias dan Masalah Kuda yang Tidak Mau Mendarat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.220553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kuliner-ekstrim.md",
+      "title": "Restoran Tumbuhan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.220553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kunang-kunang.md",
+      "title": "Tanaman Hias yang Mengajukan Gugatan kepada Kunang-Kunang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.220553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kura-kura.md",
+      "title": "Tanaman Hias, Kura-Kura, dan Misteri Penyerbuk Rahasia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.221921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-kursi-yg-nyaman.md",
+      "title": "Tanaman Hias yang Memperjuangkan Hak Kursi Nyaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.221921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-lagu-pengantar-tidur.md",
+      "title": "Nasib Tanaman Hias yang Mendadak Jadi Penyanyi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.222923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-lampu-hemat-energi.md",
+      "title": "Kompetisi Tanaman Hias dan Lampu Hemat Energi yang Menentukan Takdir Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.223347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lapangan-kosong.md",
+      "title": "Tanaman Hias dan Misteri Lapangan Kosong",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.223347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lauk-pauk.md",
+      "title": "Perdebatan Akhir Antara Tanaman Hias dan Tumis Kangkung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.223347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-laut-dalam.md",
+      "title": "Rencana Penyelamatan Kaktus dari Kedalaman Laut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.224349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-lelucon.md",
+      "title": "Teka-Teki Tanaman Hias dan Kursi Kuning",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.224349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lemari-besi.md",
+      "title": "Misteri Tanaman Hias yang Terkunci",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.225675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Tanaman Hias yang Menuntut Penghormatan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.226120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Tanaman Hias Revolusioner",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.226120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lukisan-abstrak.md",
+      "title": "Kompetisi Tanaman Hias dan Keajaiban Lukisan Abstrak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.227122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lukisan-gua.md",
+      "title": "Misteri Monster Pakis dan Lukisan Gua yang Salah Kaprah",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.227122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba dan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.227911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-lupa.md",
+      "title": "Misteri Tanaman Hias yang Terlalu Produktif",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.227911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-makan.md",
+      "title": "Restoran Eksklusif Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.228913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-makanan-fermentasi.md",
+      "title": "Klub Tanaman dan Fermentasi Rahasia di Balik Toko Kain",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.228913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-mandi.md",
+      "title": "Drama Tanaman Hias dan Sabun yang Terlalu Wangi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.228913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-manusia-masa-depan.md",
+      "title": "Tanaman Hias dan Manusia Masa Depan yang Terobsesi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.230232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-manusia-purba.md",
+      "title": "Misteri Bonsai dan Manusia Purba",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.230232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-marketing.md",
+      "title": "Pemasaran Tanaman Hias Dan Kegagalan Bernama \"Philodendron Phil\"",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.230232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-martabak.md",
+      "title": "Tanaman Hias yang Haus Martabak",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.231582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-mata-uang-kuno.md",
+      "title": "Misteri Tanaman Hias dan Dinari yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.231582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-matahari-terbenam.md",
+      "title": "Kompetisi Tanaman Hias dan Matahari Terbenam",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.232584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-matahari-terbit.md",
+      "title": "Kopi, Tanaman Hias, dan Matahari Terbit yang Tertunda",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.232944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-matematika.md",
+      "title": "Matematika Tanaman dan Ketidakadilan Pot Keramik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.232944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-memasak.md",
+      "title": "Kompetisi Masak Tanaman Hias dan Krisis Daun Kenikir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.232944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-membaca-terbalik.md",
+      "title": "Misteri Daun Bertulisan Rahasia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.233945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-membaca.md",
+      "title": "Klub Membaca dan Misteri Pohon Bonsai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.233945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-mengantuk.md",
+      "title": "Misteri Tanaman Hias yang Selalu Mengantuk",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.235558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-mengetik.md",
+      "title": "Ketika Tanaman Hias Menjadi Manajer Proyek",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.236170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-menguap-ngantuk.md",
+      "title": "Kompetisi Menguap dan Tanaman yang Terlalu Kompetitif",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.236170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-mental-baja.md",
+      "title": "Tanaman Hias dan Mental Baja: Strategi Bertahan Hidup di Dunia yang Aneh",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.237171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-mikroskop.md",
+      "title": "Tanaman Hias Yang Dicurigai Melakukan Kejahatan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.237171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-mimpi-buruk.md",
+      "title": "Persekutuan Rahasia Pot Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.237948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-mimpi.md",
+      "title": "Klub Rahasia Pemimpi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.237948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-miniatur-hewan-plastik.md",
+      "title": "Komplotan Tanaman Hias dan Kerajaan Hewan Plastik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.237948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-minuman-non-alkohol.md",
+      "title": "Teh Hijau dan Monstera yang Menggugat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.239264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-minuman-soda.md",
+      "title": "Strategi Hibrida Tanaman Hias dan Soda yang Gagal Total",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.239730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-minyak-angin.md",
+      "title": "Misteri Tanaman Hias yang Bau Mint",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.239730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-monitor-CRT-hitam-putih.md",
+      "title": "Tanaman Hias yang Menyukai Monitor CRT",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.240732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-msg-monosodium-glutamat.md",
+      "title": "Misteri Tanaman Hias yang Berselera Tinggi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.240732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-mumi-mesir.md",
+      "title": "Misteri Ficus dan Mumi yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.240732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-musik-instrumental.md",
+      "title": "Sonata untuk Daun Monstera yang Pemalu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.242116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-musim-gugur.md",
+      "title": "Konspirasi Daun Gugur dan Sekte Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.242116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-nada-musik.md",
+      "title": "Sonata Kaktus di Taman Tropis",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.243217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-nafsu-makan.md",
+      "title": "Tanaman Hias yang Dipersalahkan atas Krisis Nafsu Makan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.243217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-nasi.md",
+      "title": "Misteri Tanaman Hias dan Nasi yang Menolak Bersatu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.244303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-naskah-kuno.md",
+      "title": "Misteri Tanaman Hias yang Memiliki Rahasia Peradaban Kuno",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.244303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-nelayan.md",
+      "title": "Nelayan dan Siasat Tanaman Hias yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.244303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-nostalgia.md",
+      "title": "Nostalgia Daun Monstera",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.245558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-novel-klasik.md",
+      "title": "Rahasia Bonsai dan Karya Sastra yang Tersembunyi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.245558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-obat-batuk-sirup.md",
+      "title": "Teka-teki Tanaman Hias dan Sirup Batuk",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.245558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-obat-nyamuk.md",
+      "title": "Misteri Tanaman Hias dan Obat Nyamuk yang Bersekongkol",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.246986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-olahraga-tinju.md",
+      "title": "Turnamen Tinju Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.246986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-otak-yang-cerdas.md",
+      "title": "Persekongkolan Tanaman Hias dan Otak Brilian di Ruang Tamu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.246986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Tanaman Hias dan Pacuan Bekicot Super Cepat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.248394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-papan-reklame.md",
+      "title": "Revolusi Tanaman Hias: Drama di Balik Papan Reklame",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.248394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-paracetamol.md",
+      "title": "Paracetamol untuk Monstera yang Sakit Hati",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.249323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pasar-tradisional.md",
+      "title": "Misteri Daun Monstera dan Pasar yang Gila",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.249323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pedang-plastik.md",
+      "title": "Duel Akbar di Toko Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.250326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pejalan-kaki.md",
+      "title": "Persekongkolan Tanaman Hias dan Pejalan Kaki Tercecer",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.250764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pelangi-sore.md",
+      "title": "Kompetisi Tanaman Hias dan Pelangi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.250764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pembaca-berita.md",
+      "title": "Ketika Tanaman Hias Menjadi Narasumber Berita",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.251766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penemuan-bersejarah.md",
+      "title": "Misteri Tanaman Hias yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.251766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pengetahuan-trivia.md",
+      "title": "Tanaman Hias yang Tahu Segalanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.251766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penggemukan-ternak.md",
+      "title": "Petualangan Si Bonsai dan Babi Gemuk",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.253003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penghuni-apartemen.md",
+      "title": "Misteri Tanaman Hias yang Selalu Pindah Pot",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.253003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penghuni-gua.md",
+      "title": "Tanaman Hias dan Revolusi Penghuni Gua: Sebuah Drama Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.253898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penjual-kaki-lima.md",
+      "title": "Tanaman Hias yang Menjual Kembali Dirinya Sendiri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.253898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-penyakit-karangan.md",
+      "title": "Epidemik Misterius Tanaman Hias dan Kegemparan di Taman Kota",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.254817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-penyu.md",
+      "title": "Daun Monstera dan Penyu Penuntut",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.254817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-perang-makanan.md",
+      "title": "Perang Daun: Ketika Tanaman Hias dan Makanan Bertikai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.255819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-perayaan-tahun-baru.md",
+      "title": "Tanaman Hias dan Krisis Tahun Baru",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.255819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perbaikan-jalan.md",
+      "title": "Konspirasi Tanaman Hias dan Jalan Berlubang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.256903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Krisis Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.256903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Tanaman Hias dan Jalan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.256903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perikanan.md",
+      "title": "Tanaman Hias yang Iri dengan Akuarium",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.258477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perisa-makanan-buatan.md",
+      "title": "Misteri Daun Mint Plastik di Balik Jendela",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.259055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perjalaman-antariksa.md",
+      "title": "Ketika Kaktus Menjadi Tiket ke Bintang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.259055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perjalanan-darat.md",
+      "title": "Petualangan Tanaman Hias dalam Mobil Boxy Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.259982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-perjalanan-laut.md",
+      "title": "Kapten, Kaktus, dan Lautan yang Tak Bertepi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.259982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-perjalanan-udara.md",
+      "title": "Pertemuan Tak Terduga di Kabin Pesawat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.259982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Tanaman Ajaib",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.261397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-permainan-sulap.md",
+      "title": "Misteri Tanaman Hias yang Menghilang di Udara Tipis",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.261397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-permainan-ular-tangga.md",
+      "title": "Teka-Teki Bonsai dan Ular Tangga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.262479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-permen-coklat.md",
+      "title": "Lomba Tanaman Hias dan Kasus Misterius Permen Coklat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.262479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-permen-rasa-baru.md",
+      "title": "Tanaman Pahit Permen Manis",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.263358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Epik Tanaman Hias di Kompleks Istana",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.263358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Tanaman Hias yang Berbisik dan Kambing Berbulu Sirip",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.264304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Lomba Tanaman Hias yang Nyaris Menghancurkan Kota",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.264304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pesawat-antik.md",
+      "title": "Klub Tanaman Hias dan Kejahatan Pesawat Antik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.265519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pesta-tidak-jelas.md",
+      "title": "Pesta Tertutup untuk Tanaman Hias yang Berhak Mendapatkan Undangan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.265519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-peta-dunia.md",
+      "title": "Dunia di Balik Pot Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.266570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-petir-menyambar.md",
+      "title": "Pabrik Tanaman Hias yang Mengundang Petir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.266570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-piano.md",
+      "title": "Konser Tanaman yang Berujung Petaka",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.267574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pikiran.md",
+      "title": "Misteri Pothos yang Berpikir",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.267574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pintu-gerbang.md",
+      "title": "Gerbang yang Membenci Kaktus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.268572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-piring-terbang.md",
+      "title": "Misteri Tanaman Hias yang Mengudara",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.269006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pisau.md",
+      "title": "Pisau, Tanaman Hias, dan Misteri Pot yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.269531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pistol-air.md",
+      "title": "Persekongkolan Tanaman Hias dan Pistol Air",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.269531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pizza.md",
+      "title": "Pizzeria Hijau di Tengah Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.270458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-plester-luka.md",
+      "title": "Misteri Tanaman Hias yang Bersumpah untuk Membalas Dendam",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.270458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pohon-tertinggi.md",
+      "title": "Konspirasi Tanaman Hias dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.270458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-politik-nasional.md",
+      "title": "Komisi Tanaman Hias dan Kekacauan Demokrasi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.271868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-pomade.md",
+      "title": "Kebun Botani yang Mengilap",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.271868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-poster-pengumuman.md",
+      "title": "Kompetisi Tanaman Hias dan Poster yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.272873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-printer-makanan-3D.md",
+      "title": "Revolusi Tanaman Makan Siang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.272873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-procrastination.md",
+      "title": "Tumbuhan yang Menunggu Giliran untuk Disiram",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.273877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-protein-shake.md",
+      "title": "Klub Tanaman Hias dan Protein Shake yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.273877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-pupuk-kandang.md",
+      "title": "Kejadian Aneh di Balik Ladang Bonsai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.273877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-putri-duyung.md",
+      "title": "Taman Cangkir Kopi dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.275292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rakit.md",
+      "title": "Keajaiban Ekspedisi Tanaman Hias di Tengah Danau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.275292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.275292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-rambut-palsu.md",
+      "title": "Kejadian Aneh di Toko Tanaman Hias dan Wig",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.276763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-ramuan-minuman.md",
+      "title": "Ketika Tanaman Hias Menjadi Konsultan Minuman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.276763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ransum-makanan.md",
+      "title": "Kebun Ransum: Revolusi Hijau di Dapur yang Gagal Total",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.277708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-rasa-malas.md",
+      "title": "Revolusi Tanaman Hias di Tengah Kemalasan Global",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.277708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-rasa-penasaran.md",
+      "title": "Misteri Tanaman Hias yang Selalu Berbalik ke Timur",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.278631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rasi-bintang.md",
+      "title": "Ramalan Bintang dan Kaktus yang Tidak Bisa Diajak Bicara",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.279188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rawa-yang-seram.md",
+      "title": "Misteri Rawa Anggrek Melamun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.279720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rejeki-nomplok.md",
+      "title": "Tanaman Hias yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.279720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-reklamasi-pantai.md",
+      "title": "Revolusi Tanaman Hias di Tepi Pantai",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.280766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-rempah-rempah.md",
+      "title": "Klub Rahasia Pencicip Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.281173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rental-kendaraan-aneh.md",
+      "title": "Agen Rahasia Bonsai dan Mobil Sepeda Unta",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.281730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-resep-nenek.md",
+      "title": "Tanaman Hias dan Resep Rahasia Nenek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.281730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-restoran.md",
+      "title": "Restoran Tumbuhan Tropis dan Misteri Salad yang Hilang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.282655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ribuan-akun-gmail.md",
+      "title": "Misteri Tanaman Hias yang Berbisik Lewat Gmail",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.282655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-robot.md",
+      "title": "Robot dan Tanaman Hias: Sebuah Petualangan Menawan di Kebun Konspirasi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.283657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rumah-kosong.md",
+      "title": "Misteri Bonsai yang Mengatur Rumah",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.283657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-rusa.md",
+      "title": "Tanaman Hias dan Rusa yang Menuntut Keadilan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.283657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sambal-pedas.md",
+      "title": "Persekutuan Tanaman Hias dan Sambal Pedas",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.284999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Bonsai Ninja dan Rahasia Tanaman Hias yang Terlupakan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.284999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Tanaman Hias yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.285894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-science-fiction.md",
+      "title": "Konspirasi Tanaman Hias dan Rahasia Teknologi Nano",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.285894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sejarah.md",
+      "title": "Misteri Monstera dan Kunci Sejarah yang Tersembunyi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.286896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Mawar Berduri dan Rencana Supervillain yang Terlalu Hijau",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.286896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-selfie.md",
+      "title": "Kisah Tanaman Hias yang Mengancam Influencer Lokal",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.287895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-semak-belukar.md",
+      "title": "Misteri Semak Belukar yang Terlalu Berbakat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.287895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-semboyan-perusahaan.md",
+      "title": "Tanaman Hias dan Filosofi Sukses Abadi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.289042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-senapan-mainan.md",
+      "title": "Strategi Hebat Secara Tak Sengaja",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.289042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-seniman-jalanan.md",
+      "title": "Taman Potret: Eksperimen Tanaman Hias dan Seniman Jalanan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.290136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sepatu-berhak-tinggi.md",
+      "title": "Tumbuhan Berhak Tinggi dan Revolusi di Ruang Tamu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.290136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sepatu-roda.md",
+      "title": "Taman Sepatu Roda yang Dikelola Tanaman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.291138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sepeda-onthel.md",
+      "title": "Misteri Tanaman Hias yang Selalu Pindah Sendiri",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.291138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-serangan-hama.md",
+      "title": "Perang Rahasia Antara Tanaman Hias dan Kutu Daun",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.291913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-serangga.md",
+      "title": "Persekongkolan Tanaman Monstera dan Pasukan Kumbang",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.291913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-siaran-radio.md",
+      "title": "Radio Tanaman 101 FM dan Misteri Daun Monstera",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.291913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sinar-laser.md",
+      "title": "Perang Tanaman Hias dan Revolusi Laser",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.293045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-singkongubi.md",
+      "title": "Misteri Tanaman Hias dan Singkong yang Terlalu Bijaksana",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.293045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sinyal-asap.md",
+      "title": "Strategi Menyampaikan Sinyal Asap di Tengah Hutan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.294254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sirkus.md",
+      "title": "Tanaman Hias yang Tidak Mau Tumbuh di Sirkus",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.294678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sistem-operasi-DOS.md",
+      "title": "Tanaman Hias dan DOS yang Berbicara dalam Bahasa Kode",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.295215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sketsa-wajah.md",
+      "title": "Misteri Sketsa dan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.295770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-skripsi-mahasiswa.md",
+      "title": "Skripsi Daun-Daun yang Dipetik dari Kehidupan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.295770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-soto-jenis-baru.md",
+      "title": "Soto Misterius dan Tanaman Hias yang Berbisik",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.296773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sound-effects.md",
+      "title": "Misteri Tanaman Hias yang Menggelegar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.296773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-spidol-warna.md",
+      "title": "Misteri Tanaman Hias yang Punya Selera Seni",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.296773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-studi-tur-murid-murid-SD.md",
+      "title": "Tanaman Hias dan Misteri Keberadaan Pak Herman",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.298068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Antara Daun Monstera",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.298068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-suara-bising.md",
+      "title": "Kompetisi Tanaman Hias dan Misteri Mesin Pemotong Rumput",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.299075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-suara-jangkrik.md",
+      "title": "Jangkrik dan Tanaman Hias yang Berdebat",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.299075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sumber-energi.md",
+      "title": "Revolusi Hijau di Rumah Pak Grendle",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.300077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sumpit.md",
+      "title": "Misteri Philodendron yang Lapar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.300689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-sungai.md",
+      "title": "Persekongkolan Air Sungai dan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.300689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-sunyi-senyap.md",
+      "title": "Misteri Tanaman Hias yang Tiba-tiba Menyukai Jazz",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.301691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-supermarket.md",
+      "title": "Tanaman Hias Pengintai dan Revolusi Harga Diskon",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.301691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-supernova-bintang.md",
+      "title": "Supernova di Ujung Jendela",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.301691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-surat-dalam-botol.md",
+      "title": "Misteri Tanaman Hias dan Surat dalam Botol",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.302930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-surplus-panen.md",
+      "title": "Revolusi Tanaman Hias dan Lumbung yang Meluap",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.302930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-suvenir-wisata.md",
+      "title": "Kaktus yang Menyimpan Trauma Kolektif",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.303932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-taman-bunga-liar.md",
+      "title": "Perang Dingin antara Tanaman Hias dan Bunga Liar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.303932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tambak-ikan.md",
+      "title": "Misteri Taman Air dan Pemberontakan Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.303932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tanaman-karnivora.md",
+      "title": "Kejadian Aneh di Toko Tanaman yang Tak Pernah Tutup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.305280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tanaman-langka.md",
+      "title": "Pertarungan Epik di Komunitas Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.305280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kompetisi Tanaman Hias dan Kacang Pintar",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.306544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tanda-baca-tambahan.md",
+      "title": "Tanaman Hias yang Mendikte Ejaan",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.306544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan dan Tanaman Hias yang Tak Tertandingi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.307546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tarian-hujan.md",
+      "title": "Tarian Hujan untuk Sirih Gading yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.307546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tas-belanja.md",
+      "title": "Tanaman Hias yang Membenci Tas Belanja",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.307546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tata-bahasa.md",
+      "title": "Kursus Tata Bahasa untuk Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.309113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-teka-teki.md",
+      "title": "Misteri Daun Monstera dan Teka-Teki yang Menguras Logika",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.309717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-telegram.md",
+      "title": "Misteri Surat Telegram dan Tanaman Monstera yang Memendam Rahasia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.309717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-telepati.md",
+      "title": "Klub Rahasia Tanaman Bicara yang Tidak Bicara",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.310675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi yang Tak Pernah Layu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.310675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tenaga-nuklir.md",
+      "title": "Pabrik Energi Nuklir dan Klub Bonsai Rahasia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.311677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-teropong.md",
+      "title": "Misteri Tanaman Hias dan Teropong Tetangga",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.312050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tersandung.md",
+      "title": "Persekongkolan Tanaman Hias dan Sepatu Licin",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.312050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-tidur.md",
+      "title": "Insomnia dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.313138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-toko-buku-loak.md",
+      "title": "Pot Bunga yang Membaca",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.313138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tokoh-figuran.md",
+      "title": "Revolusi Tanaman: Drama Tokoh Figuran dan Daun Monster",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.313138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju untuk Monstera yang Merenung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.314550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-traktiran.md",
+      "title": "Traktiran yang Mengubah Ekonomi Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.314550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-traktor.md",
+      "title": "Saat Traktor Jatuh Cinta pada Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.315532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-trenggiling.md",
+      "title": "Trenggiling yang Menolak Menjadi Pakar Tanaman Hias",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.316044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi di Daun Monstera",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.316044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-turis-dari-planet-lain.md",
+      "title": "Liburan Botani Antarplanet yang Luar Biasa",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.317046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-udara-pegunungan.md",
+      "title": "Misteri Anggrek yang Mencintai Angin Gunung",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.317046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-ukiran-tangan.md",
+      "title": "Misteri Bonsai dengan Ukiran Tersembunyi",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.318187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-vampir.md",
+      "title": "Misteri Anggrek dan Vampir yang Vegetarian",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.318187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-vitamin-C.md",
+      "title": "Tanaman Hias yang Membutuhkan Vitamin C Lebih dari Manusia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.319169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-waktu.md",
+      "title": "Tanaman Hias yang Mengeluh Tentang Waktu",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.319169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Tanaman Hias yang Terlalu Hidup",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.320171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Bonsai dan Werekelinci",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.320171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-wisata-alam.md",
+      "title": "Liburan Tanaman Hias dan Misteri di Taman Polkadot",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.320171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-wisata-kota.md",
+      "title": "Tanaman Hias di Balik Wisata Kota yang Terlalu Serius",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.321446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-zebra.md",
+      "title": "Misteri Tanaman Hias di Kebun Zebra",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.321446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-zombie.md",
+      "title": "Kejutan di Taman Botani Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Tanaman Hias/Tanaman-hias-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.322448+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1778,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1778,
+  "lastUpdated": "2025-05-09T03:24:19.278708+00:00"
+}

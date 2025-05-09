@@ -1,0 +1,3512 @@
+{
+  "name": "Vitamin C",
+  "path": "chatgpt/benda/Vitamin C",
+  "files": [
+    {
+      "name": "vitamin-C-Ayam.md",
+      "title": "Akademi Ayam Citrus dan Misteri Kuliner",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.005904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Vitamin C yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.006922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Ban-Bekas.md",
+      "title": "Revolusi Vitamin C dan Ban Bekas di Desa Roda Kring",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.008364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Bantal-Guling.md",
+      "title": "Konspirasi Vitamin C dan Bantal Guling di Balik Tidur Nyenyak",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.008364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Batu-Bata.md",
+      "title": "Revolusi Vitamin C dan Batu Bata",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.010060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Bawang-Putih.md",
+      "title": "Konspirasi Vitamin C dan Bawang Putih di Balik Layar Dunia Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.010060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Bebek.md",
+      "title": "Konspirasi Bebek dan Jeruk di Balik Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.010060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Beras.md",
+      "title": "Konspirasi Vitamin C dan Beras di Desa Tumpil Miring",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.011480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Botol-Kaca.md",
+      "title": "Botol Kaca Vitamin C dan Misteri Penyegar Kulit",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.011480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Buku-Catatan.md",
+      "title": "Konspirasi Vitamin C dan Buku Catatan yang Membingungkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.012572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Bunga-Mawar.md",
+      "title": "Rahasia Vitamin C dan Mawar di Balik Kompetisi Kecantikan Desa Kembang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.012572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Cendol.md",
+      "title": "Revolusi Cendol yang Kaya Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.013832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Cermin.md",
+      "title": "Refleksi Cemerlang dan Jeruk Nipis yang Meledak",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.014834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Cokelat-Batangan.md",
+      "title": "Vitamin C dan Cokelat Batangan dalam Sebuah Insiden Kuliner yang Terlalu Kompleks",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.014834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Daftar-belanja.md",
+      "title": "Konspirasi Jeruk dan Daftar Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.015997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Dasi-Kupu-kupu.md",
+      "title": "Misteri Konferensi Vitamin dan Elegansi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.015997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Donat.md",
+      "title": "Konspirasi Vitamin C dan Donat di Balik Meja Kantor",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.017446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Drama-Radio.md",
+      "title": "Vitamin C dan Stasiun Drama Radio yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.018275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Ember-air.md",
+      "title": "Eksperimen Vitamin C dan Ember Air yang Mengubah Hidup",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.018275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Gamelan.md",
+      "title": "Orkestra Tropis dan Misteri Jeruk Tak Berbunyi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.019277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Gelas.md",
+      "title": "Vitamin C dan Gelas: Kisah Lembaga Kesehatan dengan Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.019893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Gudang.md",
+      "title": "Gudang Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.019893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Halaman-rumah.md",
+      "title": "Misteri Jeruk yang Mengganggu Halaman Rumah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.020913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Ikan-tuna.md",
+      "title": "Misteri Vitamin C dan Ikan Tuna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.020913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Jalan-Setapak.md",
+      "title": "Vitamin C dan Misteri Jalan Setapak",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.021949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Jam-Dinding.md",
+      "title": "Jam Dinding dan Vitamin C yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.021949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Jendela.md",
+      "title": "Konspirasi Jendela dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.022975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Jeruk.md",
+      "title": "Klub Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.023676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Kacang.md",
+      "title": "Seminar Rahasia Kacang dan Vitamin C yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.023676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kalkulator.md",
+      "title": "Penghitungan Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.024691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Kambing.md",
+      "title": "Kambing Sehat dengan Vitamin C: Revolusi Peternakan Modern",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.024691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kasur.md",
+      "title": "Kasur, Vitamin C, dan Rahasia Tidur Sempurna",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.025695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kebun-binatang.md",
+      "title": "Vitamin C dan Revolusi Jeruk di Kebun Binatang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.025695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Keju.md",
+      "title": "Misteri Keju yang Menggerogoti Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.026699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Kendi-Tanah-Liat.md",
+      "title": "Misteri Vitamin C di Dalam Kendi Tanah Liat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.026699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Kentang-Goreng.md",
+      "title": "Seminar Gizi dan Kentang Goreng Revolusioner",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.027706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kerajinan-tangan.md",
+      "title": "Rahasia Vitamin C yang Terkubur di Balik Kursi Rotan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.027706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Keranjang.md",
+      "title": "Keranjang Vitamin C dan Misteri Senyap di Pasar Pagi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.028710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Kereta-Api.md",
+      "title": "Revolusi Jeruk di Atas Rel",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.029713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kertas.md",
+      "title": "Misteri di Balik Konferensi Kertas dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.029713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kipas-Angin.md",
+      "title": "Vitamin C dan Kipas Angin dalam Skema Rahasia Penyelamatan Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.030733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kopi-Bubuk.md",
+      "title": "Kompetisi Sains Kopi Bubuk dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.030733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Korek-Api.md",
+      "title": "Vitamin C dan Korek Api dalam Misi Penyelamatan yang Mustahil",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.030733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kue-lebaran.md",
+      "title": "Reuni Lebaran dan Misteri Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.031759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Kunci-Gembok.md",
+      "title": "Misteri Jeruk Kunci dan Gembok Vitamin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.032558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Lampu-Minyak.md",
+      "title": "Misteri Vitamin C dan Lampu Minyak di Balik Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.032558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Lem-Uhu.md",
+      "title": "Vitamin C dan Lem Uhu dalam Misi Penyelamatan yang Tidak Terlalu Penting",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.032558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Lilin.md",
+      "title": "Vitamin C dan Lilin dalam Konspirasi Festival Kesehatan Desa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.033561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Lonceng.md",
+      "title": "Seminar Kesehatan di Balik Lonceng Misterius",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.034688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Madu-Murni.md",
+      "title": "Vitamin C dan Madu Murni dalam Misi Memecahkan Misteri Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.034688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Mainan-Anak-anak.md",
+      "title": "Perusahaan Mainan yang Memproduksi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.035762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Mangga.md",
+      "title": "Misteri Vitamin C di Pasar Mangga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.035762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Meja.md",
+      "title": "Sebuah Vitamin C, Sebuah Meja, dan Sebuah Kebenaran yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.036779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Menu-sarapan.md",
+      "title": "Skandal Jeruk Nipis di Restoran Sarapan Pagi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.036779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Mie-Instan.md",
+      "title": "Konspirasi Vitamin C dalam Kerajaan Mie Instan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.036779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Nanas-Kaleng.md",
+      "title": "Konspirasi Vitamin C dan Nanas Kaleng di Balai Desa Kecil",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.037783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Nyamuk.md",
+      "title": "Nyamuk, Vitamin C, dan Perdebatan Ilmiah di Taman Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.037783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Obeng.md",
+      "title": "Klub Reparasi dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.038786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Oreo.md",
+      "title": "Persekongkolan Vitamin C dan Oreo",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.038786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Pakan-Ternak.md",
+      "title": "Revolusi Jeruk dan Ayam yang Penuh Vitamin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.038786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Paku.md",
+      "title": "Vitamin C dan Paku dalam Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.039848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Panci.md",
+      "title": "Misteri Vitamin C di Dalam Panci",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.039848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Patung.md",
+      "title": "Rahasia Patung Jeruk yang Tidak Pernah Sakit",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.040852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Pelelangan.md",
+      "title": "Pelelangan Jeruk Termahal di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.040852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Permen-Karet.md",
+      "title": "Konspirasi Vitamin C dan Permen Karet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.042616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Piring.md",
+      "title": "Perang Piring dan Vitamin C di Konferensi Nutrisi Nasional",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.043130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Pisang.md",
+      "title": "Persekongkolan Pisang dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.043130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Pohon-kelapa.md",
+      "title": "Misteri Vitamin C dan Pohon Kelapa di Pulau Terkutuk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.044133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Roti-Bakar.md",
+      "title": "Sarapan Terakhir di Kantor Vitaminologi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.044133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Roti-Tawar.md",
+      "title": "Pemberontakan Vitamin C dan Roti Tawar di Tengah Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.045493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sabun.md",
+      "title": "Vitamin C dan Sabun dalam Sebuah Konspirasi Kebersihan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.045990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Sandal-Jepit.md",
+      "title": "Vitamin C dan Sandal Jepit di Balik Revolusi Kesehatan Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.045990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sapi.md",
+      "title": "Misi Vitamin C untuk Sapi yang Bahagia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.046957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sapu-Lidi.md",
+      "title": "Akademi Sapu Lidi dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.046957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Selai-Kacang.md",
+      "title": "Sebuah Kafe dengan Misi Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.046957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Selang-Air.md",
+      "title": "Misteri Selang Air dan Konsentrasi Vitamin C yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.047959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Semangka.md",
+      "title": "Vitamin C dan Semangka: Sebuah Kisah Kompetisi Ilmiah yang Absurd",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.047959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sendok-garpu.md",
+      "title": "Sendok Garpu, Vitamin C, dan Konspirasi Jeruk Besar",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.049154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Sepatu.md",
+      "title": "Sepatu Vitamin C dan Misteri Pasar Pagi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.049154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Setrika.md",
+      "title": "Misteri Setrika yang Mengandung Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.049154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sikat-Gigi.md",
+      "title": "Misteri Klub Vitamin C dan Sikat Gigi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.050567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Sisir.md",
+      "title": "Misteri Vitamin C dan Sisir yang Terungkap di Salon Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.051254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Sofa.md",
+      "title": "Sofa dan Vitamin C dalam Konspirasi Klinik Alternatif",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.051254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Sosis.md",
+      "title": "Vitamin C dan Sosis Terakhir di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.051254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Sprei.md",
+      "title": "Vitamin C dan Sprei yang Menyelamatkan Dunia (Atau Setidaknya Sebuah Hotel)",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.052617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Susu-Kaleng.md",
+      "title": "Dilema Sang Dokter dan Koki Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.052617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Tanaman-hias.md",
+      "title": "Kebun Jeruk Misterius dan Kompetisi Bonsai Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.052617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Kelebihan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.053619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Teh-Hijau.md",
+      "title": "Pertarungan Legendaris Antara Vitamin C dan Teh Hijau",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.053619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Telur-Asin.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.054818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Vitamin C dan Tempe Bacem",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.055327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Terompet.md",
+      "title": "Simfoni Jeruk: Revolusi Vitamin C dan Terompet",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.056385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Topi-Jerami.md",
+      "title": "The Topi Jerami Conundrum",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.057396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-Uang-receh.md",
+      "title": "Vitamin C dan Uang Receh dalam Konspirasi Pasar Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.057396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Udang-Goreng.md",
+      "title": "Misi Rahasia Udang Goreng dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.058398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Wortel.md",
+      "title": "Perdebatan Vitamin C dan Wortel di Klub Nutrisi 24 Jam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.058398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-Yoghurt.md",
+      "title": "Konspirasi Vitamin C dan Yoghurt di Desa Cempedak",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.058398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-action-figure.md",
+      "title": "Operasi Citrus di Balik Layar Dunia Action Figure",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.059639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-akrobat.md",
+      "title": "Pertunjukan Akrobat dan Vitamin C yang Mengguncang Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.059639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-akuarium.md",
+      "title": "Vitamin C dan Akuarium yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.059639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-album-foto.md",
+      "title": "Misteri Album Foto dan Jeruk yang Mengubah Riwayat Keluarga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.060976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-alien-miskroskopis.md",
+      "title": "Konspirasi Mikro Asam Askorbat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.060976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-alternatif-dari-internet.md",
+      "title": "Vitamin C dan Alternatif Digital: Sebuah Panduan Absurd",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.060976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-alun-alun.md",
+      "title": "Keajaiban Jeruk dan Alun-Alun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.061977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-alur-cerita.md",
+      "title": "Konspirasi Vitamin C yang Menggemparkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.061977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-anggota-DPR.md",
+      "title": "Rapat Rahasia Vitamin C dan Kebijakan Buah Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.063200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-angin-ribut.md",
+      "title": "Kehebohan Vitamin C dan Angin Ribut di Balai Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.063200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-angin.md",
+      "title": "Vitamin C dan Angin Dalam Kompetisi Lari Terburuk Sejagat Raya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.064536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-anjing-laut.md",
+      "title": "Rahasia Jeruk yang Dicuri di Pulau Segel",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.064957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-arsip-digital.md",
+      "title": "Arsip Jeruk yang Memecahkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.064957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-arsip-rahasia.md",
+      "title": "Konspirasi Jeruk dan Arsip Rahasia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.065872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-asam-cuka.md",
+      "title": "Konspirasi Vitamin C dan Asam Cuka di Desa Cemplang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.065872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-asuransi-yang-tidak-umum.md",
+      "title": "Vitamin C dan Asuransi yang Tidak Biasa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.066946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-audisi-superhero.md",
+      "title": "Vitamin C dan Audisi Superhero yang Penuh Drama",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.066946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-awan-mendung.md",
+      "title": "Vitamin C dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.067948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ayam-goreng.md",
+      "title": "Ayam Goreng Vitamin C dan Konspirasi Nutrisi yang Menggelikan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.067948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-badai-salju.md",
+      "title": "Rahasia Jeruk dalam Badai Salju",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.067948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bajak-laut.md",
+      "title": "Bajak Laut Vitamin C yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.069266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-baju-baru.md",
+      "title": "Kompetisi Vitamin C dan Baju Baru",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.069266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-baju-bekas.md",
+      "title": "Konspirasi Jeruk dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.069266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-baju-hazmat.md",
+      "title": "Pertempuran Vitamin C Melawan Jerawat Berbaju Hazmat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.071048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bakso.md",
+      "title": "Konspirasi Bakso dan Vitamin C di Balik Layar Dapur",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.071048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-balsem-gosok.md",
+      "title": "Konspirasi Vitamin C dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.072050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-banjir.md",
+      "title": "Banjir Jeruk dan Dilema Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.072050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Vitamin C dan Revolusi Rak Sepatu Mengkilap",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.073092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-barang-retro.md",
+      "title": "Klub Jeruk dan Kaset VHS yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.073092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-barang-teraneh-yang-dijual-online.md",
+      "title": "Vitamin C dan Rahasia di Balik Kacamata untuk Ayam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.073092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bayangan.md",
+      "title": "Misteri Bayangan yang Tak Pernah Kekurangan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.074105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bedak-talkum.md",
+      "title": "Seminar Ajaib: Rahasia Vitamin C dan Bedak Talkum",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.074784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bekal-makanan.md",
+      "title": "Revolusi Jeruk dan Bekal Misterius di Kantin Sekolah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.074784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bekal-piknik.md",
+      "title": "Piknik Revolusioner dan Misteri Vitamin C yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.075786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-belalang.md",
+      "title": "Belalang dan Vitamin C Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.075786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-belanja-bulanan.md",
+      "title": "Vitamin C dan Misteri Keranjang Belanja yang Selalu Penuh",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.076646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-benda-luar-angkasa-supermassive.md",
+      "title": "Vitamin C dan Persekutuan Supermassive",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.076646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-berenang.md",
+      "title": "Vitamin C dan Kolam Renang Misterius di Pinggiran Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.076646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-berita-dunia.md",
+      "title": "Konspirasi Jeruk dan Konferensi Pers Lemon Internasional",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.078108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-berjalan-mundur.md",
+      "title": "Vitamin C dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.078108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-berkedip.md",
+      "title": "Klub Berkedip dan Misteri Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.079207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-berkemah.md",
+      "title": "Perkemahan Penuh Jeruk dan Misteri",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.079207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-berkeringat.md",
+      "title": "Vitamin C dan Berkeringat di Balik Misi Rahasia Klub Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.079207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-berlari.md",
+      "title": "Maraton Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.080596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bernyanyi.md",
+      "title": "Konspirasi Vitamin C dan Paduan Suara Jeruk yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.080596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bersih-bersih-mingguan.md",
+      "title": "Klub Vitamin C dan Debu Abadi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.081598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bersin.md",
+      "title": "Persekongkolan Jeruk dan Klub Anti-Bersin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.081598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-beruang.md",
+      "title": "Konspirasi Beruang dan Vitamin C di Tengah Hutan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.081598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bicara-cepat.md",
+      "title": "Misteri Persediaan Jeruk dan Klinik Bicara Cepat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.082826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bintang-jatuh.md",
+      "title": "Konferensi Vitamin C dan Fenomena Kosmik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.082826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bintang-laut.md",
+      "title": "Penyakit Misterius yang Menggoncang Kota Pantai",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.082826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-biografi.md",
+      "title": "Biografi Seorang Ahli Vitamin C yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.084229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-bioluminescence.md",
+      "title": "Misteri Jeruk Menyala di Lab Malam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.084229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-biskuit.md",
+      "title": "Misteri Vitamin C yang Hilang di Konferensi Biskuit",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.085231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bisnis-kripto-abal-abal.md",
+      "title": "Jeruk, Blockchain, dan Konspirasi Dapur Kos",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.085231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bola-plastik.md",
+      "title": "Bola Plastik dan Vitamin C dalam Kompetisi Sains Paling Absurd",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.085231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bonus-pembelian.md",
+      "title": "Promosi Jeruk untuk Masa Depan yang Lebih Cerah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.086484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Vitamin C di Balik Kejayaan Kesehatan Modern",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.086484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-buah-labu.md",
+      "title": "Seminar Labu dan Vitamin C yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.087528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-buah-segar.md",
+      "title": "Petualangan Penuh Vitamin di Pasar Buah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.087528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-budaya-amerika-americana.md",
+      "title": "Festival Jeruk dan Rahasia Vitamin C Amerika",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.089020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-budaya-jepang.md",
+      "title": "Vitamin C dan Samurai Jeruk di Tengah Festival Matsuri",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.089020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-budaya-mesir-kuno.md",
+      "title": "Misteri Jeruk Sang Firaun",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.090031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Jeruk Puntung dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.090513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-budaya-viking.md",
+      "title": "Jeruk Viking dan Rahasia Vitamin C Terlarang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.090513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai Vitamin C yang Membingungkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.091515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-bulan-purnama.md",
+      "title": "Misteri Vitamin C di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.091515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-burung-bangau.md",
+      "title": "Konferensi Vitamin C dan Burung Bangau: Sebuah Kisah Kacau",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.091515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-burung-merak.md",
+      "title": "Burung Merak dan Kapsul Vitamin C yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.092800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-burung-merpati-pos.md",
+      "title": "Misi Burung Merpati dan Vitamin C yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.092800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-burung-pemakan-bangkai.md",
+      "title": "Klub Vitamin C dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.092800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-burung-unta.md",
+      "title": "Burung Unta dan Konspirasi Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.094152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-cabai.md",
+      "title": "Perjamuan Rahasia Klub Cabai dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.094152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-catatan-kecil.md",
+      "title": "Jurnal Ilmiah yang Tertukar dengan Resep Jus Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.094152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-cegukan.md",
+      "title": "Vitamin C dan Misteri Cegukan Tak Berkesudahan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.095154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Jeruk Nipis dan Kekeliruan Gandalf",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.095154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-cerita-pendek.md",
+      "title": "Misteri Hilangnya Jeruk di Pasar Centauri",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.096414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-cerobong-asap.md",
+      "title": "Konspirasi Cerobong Asap dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.096414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Vitamin C, dan Revolusi Kuliner Absurd",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.096414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-danau.md",
+      "title": "Misteri Danau Jeruk dan Penemuan Vitamin C yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.097758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-daur-ulang.md",
+      "title": "Misteri Jeruk dan Konspirasi Plastik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.097758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-desain-font.md",
+      "title": "Vitamin C dan Tipografi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.098760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-desain-logo.md",
+      "title": "Vitamin C dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.098760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-dinding-tembok.md",
+      "title": "Misteri Besar Vitamin C dan Tembok Berlubang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.099632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-donasisumbangan.md",
+      "title": "Vitamin C dan Sumbangan Amal di Balik Layar Keanehan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.099632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-dosen-filsafat.md",
+      "title": "Masalah Besar Vitamin C di Ruang Kuliah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.099632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-drama-berseri.md",
+      "title": "Vitamin C dan Misteri Drama Jeruk di Kota Kecil",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.100634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-drama-sekolah.md",
+      "title": "Vitamin C dan Kekacauan Sekolah Drama",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.100634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-drum-alat-musik.md",
+      "title": "Orkestra Jeruk dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.101859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-ekonomi-global.md",
+      "title": "Jeruk, Krisis, dan Konferensi Ekonomi Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.101859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-ensiklopedia.md",
+      "title": "Kebenaran Vitamin C dan Ensiklopedia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.103127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-es-krim.md",
+      "title": "Vitamin C dan Es Krim dalam Konspirasi Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.103127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-es-teh.md",
+      "title": "Vitamin C dan Es Teh yang Mengubah Nasib",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.103127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-etalase-toko.md",
+      "title": "Pertemuan Vitamin C dan Etalase Toko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.104601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-fairytaledongeng.md",
+      "title": "Dongeng Jeruk yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.104601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-fans-club.md",
+      "title": "Klub Jeruk dan Misteri Asam Askorbat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.104601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-fenomena-pasang-surut.md",
+      "title": "Ketika Pasang Surut Memberi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.105960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-film-berbiaya-murah.md",
+      "title": "Sutradara yang Terobsesi dengan Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.105960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-film-kartun.md",
+      "title": "Vitamin C dan Kartun Sabtu Pagi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.105960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-firaun-mesir.md",
+      "title": "Misteri Jeruk di Piramida Agung",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.107392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-fosil.md",
+      "title": "Misteri Fosil Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.107392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-funitur-jenis-baru.md",
+      "title": "Meja Vitamin C yang Nyaris Menyebabkan Revolusi Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.108395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-galaksi-bintang.md",
+      "title": "Vitamin C dan Galaksi yang Tersesat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.108395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-game-komputer.md",
+      "title": "Kompetisi Vitamin C dan Game di Kota Ludikron",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.109207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gang-kecil.md",
+      "title": "Misteri Jeruk dan Gang Paling Tidak Strategis di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.109207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-garam-himalaya.md",
+      "title": "Ketika Vitamin C dan Garam Himalaya Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.109207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gas-mulia.md",
+      "title": "Rahasia Cemerlang di Balik Jeruk dan Balon Helium",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.110209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gaun-malam.md",
+      "title": "Kompetisi Gaun Malam dan Jeruk yang Mencurigakan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.110209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gaya-hidup-alternatif.md",
+      "title": "Konspirasi Jeruk dan Klub Yoga Rahasia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.111460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gaya-potongan-rambut.md",
+      "title": "Vitamin C dan Rahasia Model Rambut Terbaik di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.112018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Revolusi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.112018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gelembung-sabun.md",
+      "title": "Revolusi Gelembung Sabun di Laboratorium Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.113155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-geografi.md",
+      "title": "Peta Dunia, Jeruk, dan Misi Menyelamatkan Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.113155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gerakan-lambat.md",
+      "title": "Eksperimen Vitamin C dan Misteri Gerakan Lambat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.113155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gerhana-bulan.md",
+      "title": "Konspirasi Vitamin C dan Gerhana Bulan yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.114157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gerimis.md",
+      "title": "Konspirasi Jeruk dan Hujan Tipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.114157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gitar.md",
+      "title": "Konspirasi Vitamin C dan Gitar Akustik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.115402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Vitamin C di Lapangan Golf",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.115402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-gosip-selebriti.md",
+      "title": "Vitamin C dan Rahasia Gosip Oranye",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.115402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-gunung-berapi.md",
+      "title": "Gunung Jeruk dan Misteri Letusan Cerdas",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.116405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-halilintar.md",
+      "title": "Perdebatan Vitamin C dan Halilintar di Tengah Konferensi Cuaca",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.116405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-halte-bus.md",
+      "title": "Misteri Jeruk dan Halte Bus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.117674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-hantu.md",
+      "title": "Hantu yang Kekurangan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.117674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-harapan.md",
+      "title": "Keajaiban Vitamin C di Balik Mimpi Kota Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.119135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-harmonika.md",
+      "title": "Kompetisi Harmonika Jeruk Oranye",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.119135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-harta-karun.md",
+      "title": "Perburuan Jeruk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.120141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-helm.md",
+      "title": "Vitamin C dan Helm dalam Misi Pelindung Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.120141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-hewan-purba.md",
+      "title": "Misteri Jeruk Titanik dan Dinosaurus Herbivora",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.121207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-hujan-es.md",
+      "title": "Vitamin C dan Hujan Es di Balik Konspirasi Jeruk Purut",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.121207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-hukum-fisika.md",
+      "title": "Kejadian Aneh di Laboratorium Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.121207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Vitamin C Menemukan Huruf yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.122227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-hutan-lebat.md",
+      "title": "Persekongkolan Jeruk dan Misteri Hutan Liar",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.123016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-hutan-yang-lebat.md",
+      "title": "Misteri di Tengah Hutan Jeruk Raksasa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.123016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ikan-asin.md",
+      "title": "Konspirasi Vitamin C dan Ikan Asin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.123016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ikan-hias.md",
+      "title": "Misteri Vitamin C dan Ikan Hias yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.124019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ikan-hiu.md",
+      "title": "Jeruk, Hiu, dan Konferensi Ekologi yang Sedikit Gila",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.125129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-ikan-mas.md",
+      "title": "Misi Rahasia Ikan Mas dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.125129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-isi-dompet.md",
+      "title": "Konspirasi Jeruk dan Dompet Misterius di Kantor Kecamatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.125129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-isi-kulkas.md",
+      "title": "Perang Dingin di Kulkas Antara Jeruk dan Brokoli",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.126132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Vitamin C dan Persekongkolan Tangan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.126865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-iuran-warga.md",
+      "title": "Misteri Kocak di Balik Vitamin C dan Iuran Warga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.126865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-jalan-buntu.md",
+      "title": "Vitamin C dan Jalan Buntu",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.127867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-jasa-pencucian.md",
+      "title": "Detergen Vitamin C dan Konspirasi Jeruk di Layanan Binatu",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.127867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-jejak-kaki.md",
+      "title": "Dalam Jejak Kaki Sang Asam Askorbat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.128669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-joged-dangdut.md",
+      "title": "Festival Vitamin C dan Joged Dangdut",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.128669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-junk-food.md",
+      "title": "Perang Vitamin C Melawan Junk Food di Kota Semangka",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.128669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kabut-tebal.md",
+      "title": "Misteri Kabut Jeruk di Lereng Gunung Wibisono",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.128669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kacamata-baca.md",
+      "title": "Misi Rahasia di Balik Jeruk dan Lensa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.130556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kacamata.md",
+      "title": "Sebuah Vitamin dan Sebuah Kacamata",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.130556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kaligrafi.md",
+      "title": "Misteri Kaligrafi Jeruk Sensasi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.131558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kamus.md",
+      "title": "Konspirasi Jeruk dan Kamus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.131558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kantin-sekolah.md",
+      "title": "Perang Vitamin C di Kantin Sekolah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.131558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kantong-baju.md",
+      "title": "Ketika Kantong Baju Menjadi Pahlawan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.132806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kapal-karam.md",
+      "title": "Misteri Jeruk dan Bahtera yang Terlupakan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.132806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kapal-pesiar.md",
+      "title": "Misteri Jeruk di Laut Lepas",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.133809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kapal-selam.md",
+      "title": "Kapal Selam Jeruk dan Perang Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.134883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-karakter-NPC.md",
+      "title": "Vitamin C dan NPC yang Mencari Artinya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.134883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kaset-pita.md",
+      "title": "Revolusi Musik dan Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.135891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-keadaan-distopia.md",
+      "title": "Revolusi Jeruk di Tengah Kekacauan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.135891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-keadaan-utopia.md",
+      "title": "Dunia Utopia dengan Jeruk Sakti",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.137076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kebahagiaan.md",
+      "title": "Rahasia Jeruk Bahagia di Desa Cerah Manis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.137076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kebijakan-pajak-baru.md",
+      "title": "Perjuangan Vitamin C dan Pajak Jeruk di Negeri Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.138039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kebingungan.md",
+      "title": "Seminar Vitamin C Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.138039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kebosanan.md",
+      "title": "Ujian Nasional Vitamin C dan Kebosanan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.139188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kebun-sayur.md",
+      "title": "Perang Vitamin di Kebun Sayur",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.139188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kecambah.md",
+      "title": "Klinik Kecambah dan Vitamin C: Solusi Sehat atau Konspirasi Global?",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.140189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kedinginan.md",
+      "title": "Misteri Vitamin C yang Membeku",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.140189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kegalauan.md",
+      "title": "Kegalauan dan Vitamin C di Kota Jeruklandia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.141089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kegiatan-merambah-pantai.md",
+      "title": "Vitamin C dan Misteri Sepatu Ketiga di Pantai Pasir Oranye",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.141089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kehabisan-persediaan.md",
+      "title": "Konspirasi Jeruk di Tengah Krisis Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.142091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kehausan.md",
+      "title": "Kehidupan di Tengah Krisis Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.142091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kehidupan-santai.md",
+      "title": "Vitamin C dan Misteri Hidup Santai di Pantai Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.142091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kekenyangan.md",
+      "title": "Misteri Toko Jus Jeruk dan Sekte Kekenyangan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.143368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kelaparan.md",
+      "title": "Klinik Jeruk dan Krisis Kelaparan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.143368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kelelawar.md",
+      "title": "Konspirasi Jeruk dan Kelelawar Malam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.144370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kelomanghermit-crab.md",
+      "title": "Vitamin C dan Kelomang dalam Misi Rahasia Pulau Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.144821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kendang-alat-musik.md",
+      "title": "Vitamin C dan Kendang dalam Kompetisi Musik Paling Absurd",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.144821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kepanasan.md",
+      "title": "Kesalahan Pahit di Festival Jeruk Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.145823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kepiting.md",
+      "title": "Kepiting, Vitamin C, dan Teori Konspirasi di Meja Operasional Restoran",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.145823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Kerang dan Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.145823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-keripik.md",
+      "title": "Keripik dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.147105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kerupuk.md",
+      "title": "Seminar Kerupuk dan Vitamin C untuk Masa Depan yang Lebih Cerah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.147105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kesepian.md",
+      "title": "Klub Jeruk dan Lembar Kesepian",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.147105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kisah-petualangan.md",
+      "title": "Persekutuan Jeruk dan Misi Melawan Scurvy",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.148108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kliping-berita.md",
+      "title": "Investigasi Vitamin C dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.148108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-koboi.md",
+      "title": "Koboi Jeruk dan Vitamin C yang Tersesat di Gurun",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.149425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-koleksi-perangko.md",
+      "title": "Misteri Jeruk dan Perangko yang Sangat Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.149425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kombinasi-warna.md",
+      "title": "Misteri Warna Jeruk dan Rahasia Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.150573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-komputer-kuantum.md",
+      "title": "Teori Jeruk dan Paradoks Kuantum",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.150573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kopi-instan.md",
+      "title": "Kombinasi Rahasia Vitamin C dan Kopi Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.151575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kosmetik.md",
+      "title": "Serum Vitamin C dan Konspirasi Kecantikan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.151575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kota-bawah-tanah.md",
+      "title": "Misteri Jeruk Tropis dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.152832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kriteria-barang-mewah.md",
+      "title": "Vitamin C dan Kemewahan dalam Ladang Jeruk Eksklusif",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.152832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kuda-terbang.md",
+      "title": "Kuda Terbang dan Penemu Vitamin C dengan Ambisi Gila",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.153846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kuliner-ekstrim.md",
+      "title": "Vitamin C dan Seni Kuliner Ekstrem yang Mendebarkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.153846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-kunang-kunang.md",
+      "title": "Misteri Malam dan Vitamin C yang Terlupakan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.155219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kura-kura.md",
+      "title": "Konspirasi Kura-Kura dan Jeruk di Kota Kecil",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.155219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-kursi-yg-nyaman.md",
+      "title": "Vitamin C dan Kursi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.155219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-lagu-pengantar-tidur.md",
+      "title": "Vitamin C Dan Lagu Pengantar Tidur: Kisah Misi Mustahil Di Malam Hari",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.156220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-lampu-hemat-energi.md",
+      "title": "Vitamin C dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.156220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Obat Mujarab Asam Askorbat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.157482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lauk-pauk.md",
+      "title": "Rahasia Sup Jeruk Nipis di Balik Lomba Masak Nasional",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.157482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-laut-dalam.md",
+      "title": "Jeruk, Penyelam, dan Misi Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.158484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lelucon.md",
+      "title": "Misteri Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.158941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-lemari-besi.md",
+      "title": "Lemari Besi yang Mengandung Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.158941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-libur-panjang.md",
+      "title": "Vitamin C dan Rahasia Libur Panjang yang Terlalu Panjang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.159944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.159944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lukisan-abstrak.md",
+      "title": "Manifesto Jeruk dan Kuas Kebebasan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.159944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lukisan-gua.md",
+      "title": "Misteri Jeruk Hilang di Gua Prasejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.161215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Persekongkolan Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.161215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-lupa.md",
+      "title": "Misteri Vitamin C yang Menghapus Ingatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.162218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-makan.md",
+      "title": "Konspirasi Jeruk Misterius di Balik Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.162677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-makanan-fermentasi.md",
+      "title": "Vitamin C dan Revolusi Fermentasi di Desa Jeruk Asam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.162677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mandi.md",
+      "title": "Vitamin C dan Ritual Mandi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.163679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-manusia-masa-depan.md",
+      "title": "Peradaban Jeruk Masa Depan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.163679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-manusia-purba.md",
+      "title": "Misteri Jeruk dan Lelaki Berbulu di Gua Kuning",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.165011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-marketing.md",
+      "title": "Vitamin C dan Strategi Pemasaran Teraneh yang Pernah Ada",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.165011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-martabak.md",
+      "title": "Vitamin C dan Martabak Menciptakan Kekacauan Kuliner",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.166221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mata-uang-kuno.md",
+      "title": "Misteri Vitamin C dan Dinar Kuno yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.166221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-matahari-terbenam.md",
+      "title": "Rahasia Jus Jeruk dan Matahari Terbenam di Pantai Carambola",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.167271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-matahari-terbit.md",
+      "title": "Misi Rahasia di Bawah Matahari",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.167271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-matematika.md",
+      "title": "Teorema Jeruk dan Paradoks Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.167271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-memasak.md",
+      "title": "Vitamin C dan Revolusi Sup Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.168287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-membaca-terbalik.md",
+      "title": "Misteri Tablet Jeruk dan Buku Terbalik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.168999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-membaca.md",
+      "title": "Perpustakaan Jeruk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.168999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-mengantuk.md",
+      "title": "Teori Vitamin C dan Konspirasi Kantuk Nasional",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.168999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mengetik.md",
+      "title": "Surat Vitamin C yang Hilang di Dunia Mengetik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.170002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-menguap-ngantuk.md",
+      "title": "Kelelahan Misterius dan Jeruk yang Terlalu Berambisi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.170002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mental-baja.md",
+      "title": "Konspirasi Jeruk dan Klub Mental Baja",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.171329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mikroskop.md",
+      "title": "Misteri Vitamin C dan Mikroskop Super Ultra HD",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.171329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-mimpi-buruk.md",
+      "title": "Vitamin Kecil di Balik Mimpi Buruk Besar",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.172301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mimpi.md",
+      "title": "Paradoks Jeruk dan Keajaiban Tidur",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.172301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-miniatur-hewan-plastik.md",
+      "title": "Klub Vitamin C dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.173303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Penyeduh Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.173303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-minuman-soda.md",
+      "title": "Vitamin C dan Soda yang Menghancurkan Batas Logika Minuman",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.174194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-minyak-angin.md",
+      "title": "Pelatihan Rahasia Agen Vitamin dan Minyak Angin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.174194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-monitor-CRT-hitam-putih.md",
+      "title": "Perjuangan Vitamin C dan Monitor CRT Hitam Putih di Dunia Klinik Alternatif",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.174194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-msg-monosodium-glutamat.md",
+      "title": "Vitamin C dan MSG dalam Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.175332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-mumi-mesir.md",
+      "title": "Misteri Jeruk di Piramida Terlarang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.176117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-musik-instrumental.md",
+      "title": "Konser Jeruk: Simfoni dan Asam Askorbat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.176606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-musim-gugur.md",
+      "title": "Misteri Jeruk Ajaib di Tengah Hutan Daun Gugur",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.176606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-nada-musik.md",
+      "title": "Simfoni Jeruk Nipis dan Orkestra Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.177608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-nafsu-makan.md",
+      "title": "Revolusi Vitamin C di Desa Jerukmanis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.178123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-nasi.md",
+      "title": "Revolusi Gizi di Desa Sunyi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.178123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-naskah-kuno.md",
+      "title": "Misteri Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.179126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-nelayan.md",
+      "title": "Misteri Jeruk dan Nelayan yang Tidak Suka Laut",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.179126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-nostalgia.md",
+      "title": "Jeruk, Kenangan, dan Klub Rahasia yang Terlalu Serius",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.180607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-novel-klasik.md",
+      "title": "Misteri Jeruk dan Klub Sastra Minggu Pagi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.183611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-obat-batuk-sirup.md",
+      "title": "Konspirasi Vitamin C dan Sirup Batuk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.183611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-obat-nyamuk.md",
+      "title": "Vitamin C dan Misteri Obat Nyamuk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.183611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-olahraga-tinju.md",
+      "title": "Vitamin C dan Tinju: Sebuah Kombinasi yang Menyegarkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.186033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-otak-yang-cerdas.md",
+      "title": "Kecerdasan Otak dan Vitamin C: Revolusi Jeruk di Kantor Paten",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.187061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Jeruk, Kura-Kura, dan Kebutuhan Manusia akan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.188283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-papan-reklame.md",
+      "title": "Perusahaan Vitamin C yang Mengguncang Desa Seluruhnya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.189287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-paracetamol.md",
+      "title": "Pertemuan Aneh di Balik Resep Obat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.190339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pasar-tradisional.md",
+      "title": "Rahasia Vitamin C dan Pasar Tradisional yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.190339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pedang-plastik.md",
+      "title": "Misi Rahasia di Balik Jus Jeruk dan Pedang Plastik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.191342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pejalan-kaki.md",
+      "title": "Keajaiban Jeruk dan Pejalan Kaki dalam Revolusi Perkotaan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.191342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pelangi-sore.md",
+      "title": "Vitamin C dan Pelangi Sore: Sebuah Petualangan Warna-warni",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.192377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pembaca-berita.md",
+      "title": "Kekacauan di Balik Meja Berita dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.193380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-penemuan-bersejarah.md",
+      "title": "Misteri Jeruk Abad Pertengahan dan Pemenang Hadiah Nobel yang Lupa Namanya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.193380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pengetahuan-trivia.md",
+      "title": "Vitamin C dan Trivia yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.194387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-penggemukan-ternak.md",
+      "title": "Revolusi Jeruk dan Sapi yang Bermasalah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.194988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-penghuni-apartemen.md",
+      "title": "Revolusi Vitamin C di Apartemen Citrus Heights",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.194988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-penghuni-gua.md",
+      "title": "Perang Jeruk dan Revolusi Para Penghuni Gua",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.195990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-penjual-kaki-lima.md",
+      "title": "Vitamin C dan Misteri Pedagang Jeruk yang Tak Berujung",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.195990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-penyakit-karangan.md",
+      "title": "Klinik Vitamin C dan Penyakit Misterius",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.197162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-penyu.md",
+      "title": "Penyu, Vitamin C, dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.198166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-perang-makanan.md",
+      "title": "Pertempuran Jeruk Melawan Sup Bayam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.198166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perayaan-tahun-baru.md",
+      "title": "Resolusi Tahun Baru dan Vitamin C yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.199517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perbaikan-jalan.md",
+      "title": "Revolusi Jeruk di Tengah Jalan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.199517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perbaikan-rumah.md",
+      "title": "Renovasi Jeruk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.200518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Jeruk dan Dosen yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.200518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perikanan.md",
+      "title": "Persekutuan Jeruk Nipis dan Ikan Koi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.201538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perisa-makanan-buatan.md",
+      "title": "Vitamin C dan Misteri Rasa Stroberi yang Tak Pernah Stroberi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.201538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perjalaman-antariksa.md",
+      "title": "Vitamin C dan Konspirasi Jeruk Galaksi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.202559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perjalanan-darat.md",
+      "title": "Vitamin C dan Misteri Jeruk di Perjalanan Darat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.202559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-perjalanan-laut.md",
+      "title": "Kapten dan Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.203915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-perjalanan-udara.md",
+      "title": "Maskapai Jeruk Tropis dan Misteri Bagasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.203915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-permainan-kartu.md",
+      "title": "Turnamen Citrus dan Kartu Keberuntungan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.204916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-permainan-sulap.md",
+      "title": "Trik Jeruk Ajaib di Festival Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.204916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-permainan-ular-tangga.md",
+      "title": "Vitamin C dan Ular Tangga: Sebuah Petualangan Logis yang Aneh",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.205949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-permen-coklat.md",
+      "title": "Konspirasi Permen Coklat dan Vitamin C dalam Kompetisi Rasa Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.205949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-permen-rasa-baru.md",
+      "title": "Misteri Vitamin C dan Permen dengan Rasa yang Tidak Pernah Kamu Bayangkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.206957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-persaingan-antar-kementrian.md",
+      "title": "Perang Jeruk di Balik Meja Pemerintahan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.206957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Jeruk Genetik dan Keledai Berkepala Burung Unta",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.208420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Operasi Lemon-Apel dan Insiden Kecil di Laboratorium Botani",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.208420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pesawat-antik.md",
+      "title": "Penerbangan Jeruk Keprok",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.209421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pesta-tidak-jelas.md",
+      "title": "Pesta Jeruk dan Misteri Kesehatan yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.209421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-peta-dunia.md",
+      "title": "Vitamin C dan Peta Dunia: Rahasia di Balik Globalisasi Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.211657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-petir-menyambar.md",
+      "title": "Hujan Jeruk dan Petir yang Jahil",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.212678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-piano.md",
+      "title": "Konspirasi Piano dan Vitamin C di Balik Festival Jeruk Tahunan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.214773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pikiran.md",
+      "title": "Pikiran Vitamin C dan Revolusi Jeruk di Kantor",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.215832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.216865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-piring-terbang.md",
+      "title": "Misteri yang Terbang Rendah dan Mengandung Vitamin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.217874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pisau.md",
+      "title": "Operasi Jeruk Gawat Darurat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.218878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pistol-air.md",
+      "title": "Vitamin C dan Perang Pistol Air di Taman Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.219894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pizza.md",
+      "title": "Vitamin C dan Revolusi Pizza Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.220901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-plester-luka.md",
+      "title": "Toko Vitamin dan Luka yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.221954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-pohon-tertinggi.md",
+      "title": "Vitamin C dan Rahasia Pohon Tertinggi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.222957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-politik-nasional.md",
+      "title": "Skandal Jeruk dan Vitamin C Kebangsaan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.223968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pomade.md",
+      "title": "Pomade dan Vitamin C di Balik Konspirasi Rambut Sehat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.224975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-poster-pengumuman.md",
+      "title": "Misteri Poster Vitamin C yang Menggemparkan Kantor",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.225984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-printer-makanan-3D.md",
+      "title": "Revolusi Jeruk dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.225984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-procrastination.md",
+      "title": "Vitamin C dan Misteri Lembaga Anti-Prokrastinasi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.227032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-protein-shake.md",
+      "title": "Ketika Vitamin C dan Protein Shake Beradu di Meja Konsultasi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.232710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-pupuk-kandang.md",
+      "title": "Revolusi Jeruk dan Kotoran",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.233822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-putri-duyung.md",
+      "title": "Misi Rahasia Jeruk dan Putri Duyung",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.233822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rakit.md",
+      "title": "Misi Rakit Jeruk di Tengah Samudra",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.234837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Vitamin C: Revolusi Jalan Raya yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.235854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rambut-palsu.md",
+      "title": "Vitamin C dan Konspirasi Rambut Palsu",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.236883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Kompetisi Vitamin C Terbesar di Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.236883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ransum-makanan.md",
+      "title": "Konspirasi Jeruk di Gudang Ransum",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.238921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-rasa-malas.md",
+      "title": "Eksperimen Vitamin C dan Revolusi Dunia Kemalasan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.238921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-rasa-penasaran.md",
+      "title": "Misteri Jeruk yang Menghilang di Aula Vitamin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.239988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rasi-bintang.md",
+      "title": "Konspirasi Jeruk dan Ramalan Zodiak",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.241029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-rawa-yang-seram.md",
+      "title": "Misteri Jeruk di Rawa Beraroma Seram",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.242047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-rejeki-nomplok.md",
+      "title": "Jeruk, Lotre, dan Misteri Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.242047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-reklamasi-pantai.md",
+      "title": "Revolusi Pantai Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.243106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rempah-rempah.md",
+      "title": "Resep Rahasia Vitamin C dan Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.244181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-rental-kendaraan-aneh.md",
+      "title": "Komedi Vitamin C dan Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.246241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-resep-nenek.md",
+      "title": "Resep Rahasia Jeruk Nipis dan Nenek yang Lolos dari Birokrasi Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.247317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-restoran.md",
+      "title": "Restoran Jeruk dan Keajaiban Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.247317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ribuan-akun-gmail.md",
+      "title": "Vitamin C dan Ribuan Akun Gmail yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.248321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-robot.md",
+      "title": "Revolusi Jeruk dan Robot Pelayan yang Serba Salah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.249115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong Dengan Bau Jeruk yang Tak Kunjung Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.250244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-rusa.md",
+      "title": "Misteri Rusa yang Kekurangan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.251253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sambal-pedas.md",
+      "title": "Vitamin C dan Sambal Pedas dalam Misi Penyelamatan Kuliner",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.251253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Jeruk dan Misteri Vitamin C yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.252258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sarung-tangan.md",
+      "title": "Sarung Tangan Vitamin C dan Konspirasi Jeruk Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.252258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-science-fiction.md",
+      "title": "Proyek Rahasia Jeruk Kosmis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.253058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sejarah.md",
+      "title": "Misteri Jeruk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.253058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sekolah-bagi-calon-supervillain.md",
+      "title": "Vitamin C dan Akademi Supervillain: Sebuah Resep Kesialan Berencana",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.254060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-selfie.md",
+      "title": "Kegilaan Vitamin C di Festival Selfie Tahunan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.254060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-semak-belukar.md",
+      "title": "Petualangan Gila di Antara Semak Belukar dan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.254060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-semboyan-perusahaan.md",
+      "title": "Vitamin C dan Semboyan Perusahaan dalam Petualangan Luar Biasa",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.255301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-senapan-mainan.md",
+      "title": "Rahasia Vitamin C dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.255301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-seniman-jalanan.md",
+      "title": "Jeruk, Kanvas, dan Kode Rahasia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.255301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Jeruk dan Vitamin C Jahanam",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.256303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sepatu-roda.md",
+      "title": "Vitamin C dan Sepatu Roda di Balik Kejayaan Jus Oranye Supermarket",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.256303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Jeruk Segar",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.257539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-serangan-hama.md",
+      "title": "Invasi Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.257539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-serangga.md",
+      "title": "Vitamin C dan Kerajaan Serangga yang Tak Terduga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.257539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-siaran-radio.md",
+      "title": "Stasiun Radio dan Konspirasi Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.258889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sinar-laser.md",
+      "title": "Revolusi Vitamin C dan Laser di Laboratorium Citrus",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.258889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-singkongubi.md",
+      "title": "Konspirasi Vitamin C dan Revolusi Singkong",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.259891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-sinyal-asap.md",
+      "title": "Eksperimen Jeruk dan Kerinduan di Bukit Asap",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.260417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-sirkus.md",
+      "title": "Festival Jeruk Ajaib dan Sirkus yang Terlalu Serius",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.260417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sistem-operasi-DOS.md",
+      "title": "Konspirasi Jeruk dan Kode Rahasia DOS",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.260417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Balik Jeruk Nipis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.261419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-skripsi-mahasiswa.md",
+      "title": "Skripsi Jeruk dan Satu Sendok Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.262238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Vitamin C yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.262730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-sound-effects.md",
+      "title": "Konspirasi Jeruk dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.262730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-spidol-warna.md",
+      "title": "Vitamin C dan Spidol Warna dalam Konspirasi Pelangi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.263732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Jeruk Ajaib di Kebun Sains Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.263732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Jeruk di Hutan Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.263732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-suara-bising.md",
+      "title": "Penemuan Revolusioner: Jeruk Anti-Bising",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.265145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-suara-jangkrik.md",
+      "title": "Vitamin C dan Jangkrik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.265676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-sumber-energi.md",
+      "title": "Revolusi Jeruk dan Misteri Kafein Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.266233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-sumpit.md",
+      "title": "Misteri Vitamin C dan Sumpit Tak Terkalahkan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.266743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sungai.md",
+      "title": "Sungai yang Mendikte Asupan Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.267315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-sunyi-senyap.md",
+      "title": "Vitamin C dan Klub Diam di Tengah Kota",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.267862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-supermarket.md",
+      "title": "Vitamin C dan Supermarket: Konspirasi di Lorong Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.267862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-supernova-bintang.md",
+      "title": "Ledakan Jeruk dan Vitamin C Kosmik",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.269149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-surat-dalam-botol.md",
+      "title": "Surat Botol dan Vitamin C Membawa Malapetaka",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.269149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-surplus-panen.md",
+      "title": "Petualangan Surplus Jeruk dan Komite Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.269149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-suvenir-wisata.md",
+      "title": "Vitamin C dan Suvenir Misterius di Toko Pinggir Pantai",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.270520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-taman-bunga-liar.md",
+      "title": "Keajaiban Vitamin C di Tengah Ladang Bunga Liar",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.270520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tambak-ikan.md",
+      "title": "Revolusi Vitamin C di Tambak Pak Gunadi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.271521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tanaman-karnivora.md",
+      "title": "Pertempuran Vitamin C dan Tanaman Karnivora di Kebun Raya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.271955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tanaman-langka.md",
+      "title": "Misteri Vitamin C dan Tanaman Langka di Desa Paling Terpencil Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.271955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Perang Vitamin C dan Tanaman GMO di Tengah Ladang Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.272957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tanda-baca-tambahan.md",
+      "title": "Misteri Vitamin C dan Tanda Baca yang Menghilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.272957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tanda-tangan.md",
+      "title": "Konspirasi Jeruk dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.273957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tarian-hujan.md",
+      "title": "Vitamin C dan Tarian Hujan: Konspirasi di Desa Citrus",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.273957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tas-belanja.md",
+      "title": "Misteri Vitamin C dan Tas Belanja yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.274982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tata-bahasa.md",
+      "title": "Sekolah Vitamin C dan Tata Bahasa yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.274982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-teka-teki.md",
+      "title": "Misteri Jeruk yang Hilang di Kantor Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.275807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-telegram.md",
+      "title": "Misteri Telegram Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.275807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-telepati.md",
+      "title": "Vitamin C dan Pikiran yang Bermasalah",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.276809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-telur-mata-sapi.md",
+      "title": "Vitamin C dan Telur Mata Sapi dalam Perang Dingin Nutrisi",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.276809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tenaga-nuklir.md",
+      "title": "Reaktor Jeruk: Revolusi Energi dan Kesehatan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.277652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-teropong.md",
+      "title": "Konspirasi Lensa dan Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.277652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tersandung.md",
+      "title": "Konspirasi Jeruk di Lantai Tiga",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.277652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tidur.md",
+      "title": "Konspirasi Vitamin C dan Misteri Tidur yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.278986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Vitamin C yang Dipertanyakan",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.278986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tokoh-figuran.md",
+      "title": "Konspirasi Jeruk di Kantin Kantor",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.280051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Vitamin C dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.280051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-traktiran.md",
+      "title": "Taktik Cerdas Vitamin C dan Traktiran Gratis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.281027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-traktor.md",
+      "title": "Revolusi Jeruk dan Traktor yang Tidak Pernah Istirahat",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.281027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-trenggiling.md",
+      "title": "Misteri Kulit Jeruk dan Komunitas Rahasia Trenggiling",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.282029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tulisan-sandi.md",
+      "title": "Misteri Jeruk dan Tulisan Rahasia di Laboratorium Vitamin",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.282029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Misteri Obat Sempurna",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.282855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-udara-pegunungan.md",
+      "title": "Vitamin C dan Udara Pegunungan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.282855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-ukiran-tangan.md",
+      "title": "Skandal Jeruk dan Ukiran Misterius",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.282855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-vampir.md",
+      "title": "Klub Malam Tanpa Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.284054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-waktu.md",
+      "title": "Waktu, Vitamin C, dan Misteri Jeruk yang Hilang",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.284054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-warung-pojok.md",
+      "title": "Vitamin C dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.284054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Vitamin C dan Masalah Besar di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.285518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-wisata-alam.md",
+      "title": "Vitamin C dan Misteri Wisata Jeruk di Pegunungan Tropis",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.285518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-wisata-kota.md",
+      "title": "Wisata Kota dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.286723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "vitamin-C-zebra.md",
+      "title": "Safari Jeruk: Vitamin C dan Zebra yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.286723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-zombie.md",
+      "title": "Panduan Anti-Zombie Berbasis Jeruk",
+      "path": "chatgpt/benda/Vitamin C/vitamin-C-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.287725+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1739,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1739,
+  "lastUpdated": "2025-05-09T03:24:37.946111+00:00"
+}

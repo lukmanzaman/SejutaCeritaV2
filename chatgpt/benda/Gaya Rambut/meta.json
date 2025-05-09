@@ -1,0 +1,3512 @@
+{
+  "name": "Gaya Rambut",
+  "path": "chatgpt/benda/Gaya Rambut",
+  "files": [
+    {
+      "name": "gaya-potongan-rambut-Ayam.md",
+      "title": "Salon Ayam dan Misteri Rambut Mohawk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.104235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Balon-Udara.md",
+      "title": "Salon Rambut Terbang dan Balon Udara Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.104235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Ban-Bekas.md",
+      "title": "Revolusi Rambut dan Ban Bekas di Tepi Jalan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.105091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Bantal-Guling.md",
+      "title": "Salon Bantal Guling dan Misteri Rambut Seribu Sudut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.105559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Batu-Bata.md",
+      "title": "Revolusi Rambut dan Batu Bata",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.106021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Bawang-Putih.md",
+      "title": "Misteri Potongan Rambut dan Aroma Bawang Putih",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.106485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Bebek.md",
+      "title": "Potongan Rambut Bebek dan Misteri Salon Jalan Sudut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.106955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Beras.md",
+      "title": "Misteri Salon dan Dapur di Desa Pandan Wangi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.106955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Botol-Kaca.md",
+      "title": "Klub Potongan Rambut dan Botol Kaca Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.107956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Buku-Catatan.md",
+      "title": "Misteri Potongan Rambut dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.107956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Bunga-Mawar.md",
+      "title": "Salon Rambut dan Mawar yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.107956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Cendol.md",
+      "title": "Salon Cendol dan Misteri Gaya Rambut Tropis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.109321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Cermin.md",
+      "title": "Salon Kebingungan dan Misteri Cermin Ajaib",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.109962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Cokelat-Batangan.md",
+      "title": "Salon Cokelat dan Misteri Rambut Lurus",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.110861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Daftar-belanja.md",
+      "title": "Konsultan Gaya Rambut dan Daftar Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.110861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Dasi-Kupu-kupu.md",
+      "title": "Misteri Salon dan Konferensi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.111823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Donat.md",
+      "title": "Perang Bisu Antara Tukang Cukur dan Pengrajin Donat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.112280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Drama-Radio.md",
+      "title": "Siaran Rambut dan Revolusi Gelombang FM",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.112280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Ember-air.md",
+      "title": "Ember Air dan Gaya Rambut di Tengah Kompetisi Desa",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.112280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Gamelan.md",
+      "title": "Misteri Tukang Cukur dan Suara Gamelan yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.113555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Gelas.md",
+      "title": "Salon dan Gelas yang Mengubah Nasib",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.114214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Gudang.md",
+      "title": "Gudang Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.114695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Halaman-rumah.md",
+      "title": "Salon Rambut dan Misteri Halaman yang Tertata",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.114695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Ikan-tuna.md",
+      "title": "Salon Tuna dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.115562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Jalan-Setapak.md",
+      "title": "Perjalanan Potongan Rambut Menuju Jalan Setapak yang Lebih Baik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.116030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Jam-Dinding.md",
+      "title": "Salon Waktu dan Rambut Tak Terkendali",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.116508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Jendela.md",
+      "title": "Misteri Tukang Pangkas dan Jendela yang Selalu Tertutup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.116508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Jeruk.md",
+      "title": "Salon Jeruk dan Filosofi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.116508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kacang.md",
+      "title": "Salon Kacang dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.117558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Kalkulator.md",
+      "title": "Salon Matematika dan Potongan Rambut Paling Logis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.118809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Kambing.md",
+      "title": "Barber dan Kambing yang Berambisi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.118809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kasur.md",
+      "title": "Salon Tidur dan Tukang Potong Rambut Insomnia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.119707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kebun-binatang.md",
+      "title": "Safari Rambut dan Misteri Kebun Binatang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.120392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Keju.md",
+      "title": "Salon Keju dan Dilema Poni Parmesan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.120940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kendi-Tanah-Liat.md",
+      "title": "Salon dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.120940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kentang-Goreng.md",
+      "title": "Salon Kentang dan Potongan Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.121960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kerajinan-tangan.md",
+      "title": "Salon Pandai dan Misteri Rajutan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.121960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Keranjang.md",
+      "title": "Misteri Keranjang dan Salon Potongan Rambut Tergila di Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.123011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Kereta-Api.md",
+      "title": "Potongan Rambut Terakhir di Stasiun 9 dan Tiga Perempat Mil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.123495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kertas.md",
+      "title": "Salon Rambut dan Seminar Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.123495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kipas-Angin.md",
+      "title": "Kompetisi Gaya Potong Rambut dan Kipas Angin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.124526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kopi-Bubuk.md",
+      "title": "Barbershop Cappuccino dan Revolusi Gaya Rambut Arabika",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.124526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Korek-Api.md",
+      "title": "Korek Api dan Potongan Rambut Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.124526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Kue-lebaran.md",
+      "title": "Salon Lebaran dan Misteri Kue Nastar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.125973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Kunci-Gembok.md",
+      "title": "Salon Terkunci dan Rahasia di Balik Poni Miring",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.125973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Lampu-Minyak.md",
+      "title": "Potongan Rambut Terbaik yang Hanya Bisa Dilihat dengan Lampu Minyak",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.127014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Lem-Uhu.md",
+      "title": "Salon Misterius dan Lem Uhu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.127014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Lilin.md",
+      "title": "Misteri Rambut dan Lilin di Salon Cahaya Terakhir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.128245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Lonceng.md",
+      "title": "Lonceng dan Potongan Rambut Revolusioner di Desa Klakson",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.128733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Madu-Murni.md",
+      "title": "Salon dan Madu: Sebuah Petualangan Potongan Rambut yang Manis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.129278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Mainan-Anak-anak.md",
+      "title": "Salon dan Kerajaan Mainan Plastik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.129278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Mangga.md",
+      "title": "Kompetisi Potongan Rambut dan Mangga Terbaik di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.130188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Meja.md",
+      "title": "Potongan Rambut di Balik Meja Mewah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.130750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Menu-sarapan.md",
+      "title": "Potongan Rambut Omelet: Tren Baru yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.130750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Mie-Instan.md",
+      "title": "Salon Mie Instan dan Strategi Potong Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.130750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Nanas-Kaleng.md",
+      "title": "Salon Nanas dan Misteri Gaya Rambut Tropis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.132119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Nyamuk.md",
+      "title": "Salon Potong Rambut dan Nyamuk Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.132119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Obeng.md",
+      "title": "Potongan Rambut dan Obeng di Balik Revolusi Salon Modern",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.133121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Oreo.md",
+      "title": "Bisnis Cukur dan Rahasia Oreo",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.133121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Pakan-Ternak.md",
+      "title": "Trend Rambut dan Revolusi Silase: Sebuah Cerita yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.134204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Paku.md",
+      "title": "Salon Rambut Dan Paku Yang Menentukan Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.134204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Panci.md",
+      "title": "Salon Panci dan Gunting yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.135257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Patung.md",
+      "title": "Salon dan Patung Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.135257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Pelelangan.md",
+      "title": "Potongan Rambut Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.135257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Permen-Karet.md",
+      "title": "Salon Rambut dan Permen Karet yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.136890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Piring.md",
+      "title": "Salon dan Piring yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.137565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Pisang.md",
+      "title": "Salon Pisang dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.138111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Pohon-kelapa.md",
+      "title": "Salon Tropis dan Misteri Daun Kelapa",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.138111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Roti-Bakar.md",
+      "title": "Salon Roti Bakar dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.139055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Roti-Tawar.md",
+      "title": "Salon Roti Tawar dan Tren Rambut yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.139553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sabun.md",
+      "title": "Rahasia Rambut Berbusa: Sebuah Petualangan di Salon Sabun",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.139553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Sandal-Jepit.md",
+      "title": "Potongan Rambut dan Sandal Jepit di Balik Misteri Salon Tropis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.140555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sapi.md",
+      "title": "Revolusi Gaya Rambut dan Sapi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.140555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sapu-Lidi.md",
+      "title": "Habis Potong Rambut Terbitlah Sapu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.140555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Selai-Kacang.md",
+      "title": "Salon Rambut dan Revolusi Selai Kacang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.142011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Selang-Air.md",
+      "title": "Revolusi Potongan Rambut dan Selang Air: Sebuah Kisah Cerdas di Salon Kampung Lembayung",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.142506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Semangka.md",
+      "title": "Revolusi Potong Rambut Semangka",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.142506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Sendok-garpu.md",
+      "title": "Salon dan Makan Malam dengan Sentuhan Pisau Cukur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.143431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sepatu.md",
+      "title": "Skandal Rambut dan Sepatu di Kota Kecil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.143431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Setrika.md",
+      "title": "Setrika dan Gaya Rambut: Sebuah Drama di Salon Pinggiran Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.144332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Sikat-Gigi.md",
+      "title": "Potongan Rambut dan Sikat Gigi yang Merubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.144825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Sisir.md",
+      "title": "Salon Rahasia di Balik Cermin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.144825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sofa.md",
+      "title": "Potongan Rambut dan Sofa yang Menentukan Nasib Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.144825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sosis.md",
+      "title": "Salon dan Sosis: Sebuah Simfoni Potongan dan Panggang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.145827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Sprei.md",
+      "title": "Salon Sprei dan Misteri Rambut Kusut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.145827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Susu-Kaleng.md",
+      "title": "Salon Rambut dan Susu Kaleng: Sebuah Kisah yang Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.147159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Tanaman-hias.md",
+      "title": "Pangkas Rambut dan Pothos: Investigasi Botani Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.147159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Tas-Sekolah.md",
+      "title": "Potongan Rambut dan Tas Sekolah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.147159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Teh-Hijau.md",
+      "title": "Salon Teh Hijau: Potongan Rambut dengan Filosofi Tersembunyi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.148449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Telur-Asin.md",
+      "title": "Salon Haircut Asin dan Misteri Rontoknya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.148449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Tempe-Bacem.md",
+      "title": "Potongan Rambut Bacem yang Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.148449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Terompet.md",
+      "title": "Salon Jazz dan Simfoni Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.149877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-Topi-Jerami.md",
+      "title": "Salon Misterius dan Topi Jerami yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.149877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Uang-receh.md",
+      "title": "Potongan Rambut Revolusioner dan Dilema Uang Receh",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.151325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Udang-Goreng.md",
+      "title": "Salon Udang Goreng dan Revolusi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.152344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Wortel.md",
+      "title": "Salon Karisma dan Misteri Wortel Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.152344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-Yoghurt.md",
+      "title": "Salon dan Yoghurt: Sebuah Revolusi Kuliner Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.152344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-action-figure.md",
+      "title": "Kombinasi Mematikan Gunting Rambut dan Koleksi Mainan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.153434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-akrobat.md",
+      "title": "Kompetisi Potong Rambut Akrobatik di Balik Bukit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.153434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-akuarium.md",
+      "title": "Potongan Rambut dan Akuarium di Tengah Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.154459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-album-foto.md",
+      "title": "Potongan Rambut Misterius dan Album Foto Kegagalan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.154459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-alien-miskroskopis.md",
+      "title": "Salon Mikro dan Rahasia di Balik Kepala",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.154459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-alternatif-dari-internet.md",
+      "title": "Sebuah Revolusi Rambut di Salon Pinggiran Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.155484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-alun-alun.md",
+      "title": "Misteri Rambut dan Revolusi di Alun-Alun",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.155484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-alur-cerita.md",
+      "title": "Salon Rahasia dan Kasus Potongan Rambut Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.156528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-anggota-DPR.md",
+      "title": "Salon Kebijakan dan Rambut Kusut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.156528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-angin-ribut.md",
+      "title": "Salon Angin Ribut dan Misteri Gaya Rambut Terbang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.157603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-angin.md",
+      "title": "Persekutuan Rahasia Tukang Potong Rambut dan Angin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.157603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-anjing-laut.md",
+      "title": "Salon Pantai dan Dilema Anjing Laut Bergaya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.158625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-arsip-digital.md",
+      "title": "Misteri Tersembunyi di Antara Rambut dan Pixel",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.158625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-arsip-rahasia.md",
+      "title": "Salon Konspirasi dan Rahasia Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.158625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-asam-cuka.md",
+      "title": "Aroma Kemenangan di Salon Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.159650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-asuransi-yang-tidak-umum.md",
+      "title": "Polis Rambut dan Salon Tersesat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.159650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-audisi-superhero.md",
+      "title": "Superhero dengan Gaya Rambut yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.160674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-awan-mendung.md",
+      "title": "Salon Hujan dan Misteri Rambut Berponi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.160674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-ayam-goreng.md",
+      "title": "Juru Potong Rambut dan Ayam Goreng Renyah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.161765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-badai-salju.md",
+      "title": "Salon Dingin dan Misteri Rambut Salju",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.161765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bajak-laut.md",
+      "title": "Kapten Rambut dan Revolusi Gaya di Lautan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.162790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-baju-baru.md",
+      "title": "Revolusi Potongan Rambut dan Baju Baru di Toko Pojok",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.163258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-baju-bekas.md",
+      "title": "Salon dan Sekte Baju Bekas",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.163258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-baju-hazmat.md",
+      "title": "Salon Karantina dan Tren Rambut Nuklir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.164261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bakso.md",
+      "title": "Misteri Rambut Basah dan Bakso Sempurna",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.164261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-balsem-gosok.md",
+      "title": "Misteri Potongan Rambut dan Balsem Gosok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.165809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-banjir.md",
+      "title": "Salon Rambut di Tengah Banjir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.166492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Toko Rambut dan Barang-Barang Tak Berguna",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.167487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-barang-retro.md",
+      "title": "Misteri Salon Retro dan Potongan Rambut yang Mengubah Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.167487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-barang-teraneh-yang-dijual-online.md",
+      "title": "Keajaiban Rambut dan Bantal Berbentuk Alpukat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.168521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bayangan.md",
+      "title": "Pangkas Rambut dan Bayangan yang Mengkhianati",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.168521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bedak-talkum.md",
+      "title": "Salon Penuh Konspirasi dan Bedak Talkum",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.169545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bekal-makanan.md",
+      "title": "Salon Rambut dan Lunchbox Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.169545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bekal-piknik.md",
+      "title": "Potongan Rambut yang Mengubah Segalanya di Piknik Tahunan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.169545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-belalang.md",
+      "title": "Potongan Rambut Belalang dan Misteri di Balik Salon Tertutup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.170580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-belanja-bulanan.md",
+      "title": "Toko Kelontong dan Tukang Cukur: Sebuah Drama Konyol",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.170580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-benda-luar-angkasa-supermassive.md",
+      "title": "Salon Astrofisika dan Misteri Gravitasi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.171626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-berenang.md",
+      "title": "Kompetisi Gaya Rambut Bawah Air",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.171626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-berita-dunia.md",
+      "title": "Potongan Rambut yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.172652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-berjalan-mundur.md",
+      "title": "Salon Retrograde dan Misteri Rambut Mundur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.172652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-berkedip.md",
+      "title": "Salon Misterius dan Seni Berkedip",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.173678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-berkemah.md",
+      "title": "Perkemahan Rambut dan Kisah Tukang Cukur Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.173678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-berkeringat.md",
+      "title": "Salon Misterius dan Keringat yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.174713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-berlari.md",
+      "title": "Lari Cepat dari Tren Rambut yang Tidak Relevan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.174713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bernyanyi.md",
+      "title": "Kompetisi Barbershop dan Opera di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.175740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bersih-bersih-mingguan.md",
+      "title": "Salon Minggu dan Konspirasi Debu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.175740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bersin.md",
+      "title": "Toko Rambut Hipster dan Misteri Bersin Abadi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.176757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-beruang.md",
+      "title": "Pelatih Rambut dan Beruang yang Ingin Gaya Baru",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.176757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bicara-cepat.md",
+      "title": "Potongan Rambut yang Bisa Membunuh Waktu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.177987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bintang-jatuh.md",
+      "title": "Salon Meteor dan Misteri Potongan Rambut Bintang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.178651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bintang-laut.md",
+      "title": "Salon di Tengah Laut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.179149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-biografi.md",
+      "title": "Salon Biografis: Kisah Potongan Rambut yang Menentukan Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.179149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bioluminescence.md",
+      "title": "Salon Neon dan Misteri Cahaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.180151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-biskuit.md",
+      "title": "Kehebohan di Salon dan Konsultan Biskuit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.180151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-bisnis-kripto-abal-abal.md",
+      "title": "Potongan Rambut Terburuk dan Keajaiban Kripto Palsu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.180151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bola-plastik.md",
+      "title": "Salon Plastik dan Filosofi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.181552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bonus-pembelian.md",
+      "title": "Potongan Rambut dan Bonus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.181552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-buah-ara.md",
+      "title": "Salon Buah Ara dan Gaya Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.182683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-buah-labu.md",
+      "title": "Potongan Rambut Labu: Tren yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.183140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-buah-segar.md",
+      "title": "Salon Buah Segar dan Kisah Tukang Cukur Tanpa Ampun",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.183140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-budaya-amerika-americana.md",
+      "title": "Misteri Tukang Cukur yang Mengubah Sejarah Amerika",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.184036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-budaya-jepang.md",
+      "title": "Salon Samurai dan Perang Gaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.184521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-budaya-mesir-kuno.md",
+      "title": "Konspirasi Salon Cleopatra",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.185013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-budaya-mesopotamia-kuno.md",
+      "title": "Potongan Rambut Raja dan Misteri Batu Bata Berlubang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.185502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-budaya-viking.md",
+      "title": "Fenomena Tukang Cukur Viking yang Terlupakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.185502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rambut dan Kisah Tragis Mesin Pangkas Otomatis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.186504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-bulan-purnama.md",
+      "title": "Salon Bulan Purnama dan Rahasia Gunting Perak",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.186504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-burung-bangau.md",
+      "title": "Potongan Rambut yang Mengubah Nasib Burung Bangau",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.187576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-burung-merak.md",
+      "title": "Salon Revolusi dan Burung Merak yang Tidak Bersalah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.187576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-burung-merpati-pos.md",
+      "title": "Merpati Pos Dan Tukang Cukur yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.188365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-burung-pemakan-bangkai.md",
+      "title": "Salon Burung dan Misteri Potongan Rambut \"Vulturine\"",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.188365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-burung-unta.md",
+      "title": "Salon Burung Unta dan Misteri Rambut Mohawk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.189320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-cabai.md",
+      "title": "Rahasia Potongan Rambut Cabai Level 10",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.189810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-catatan-kecil.md",
+      "title": "Misteri Tukang Cukur dan Gulungan Kertas Sial",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.189810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-cegukan.md",
+      "title": "Salon Tersesat dan Cegukan Tak Terkendali",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.190811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-cerita-The-Lord-of-the-Rings.md",
+      "title": "Salon Rambut dan Cincin Penguasa",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.190811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-cerita-pendek.md",
+      "title": "Potongan Rambut yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.192111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-cerobong-asap.md",
+      "title": "Misteri Rambut dan Cerobong Asap",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.192714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-daging-sapi-wagyu-termahal.md",
+      "title": "Salon Wagyu dan Gaya Rambut Paling Lezat di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.193219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-danau.md",
+      "title": "Ketika Danau Menjadi Tempat Potong Rambut Paling Hip di Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.193710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-daur-ulang.md",
+      "title": "Salon Rambut dan Revolusi Plastik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.193710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-desain-font.md",
+      "title": "Persekutuan Rahasia Tukang Cukur dan Desainer Font",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.194713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-desain-logo.md",
+      "title": "Revolusi Rambut dan Logo di Tangan Tukang Cukur Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.194713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-dinding-tembok.md",
+      "title": "Salon Tembok dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.194713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-donasisumbangan.md",
+      "title": "Potongan Rambut Amal dan Misteri Uang Koin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.196000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-dosen-filsafat.md",
+      "title": "Diskusi Rambut dan Kehidupan Bersama Profesor Gondez",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.196000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-drama-berseri.md",
+      "title": "Teka-Teki Salon Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.196000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-drama-sekolah.md",
+      "title": "Potongan Rambut yang Mengubah Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.197470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-drum-alat-musik.md",
+      "title": "Potongan Rambut Perkusif",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.197470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-ekonomi-global.md",
+      "title": "Potongan Rambut yang Mengubah Ekonomi Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.198530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ensiklopedia.md",
+      "title": "Salon Misteri dan Ensiklopedia Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.199019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-es-krim.md",
+      "title": "Salon Es Krim dan Misteri Rambut Karamel",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.199524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-es-teh.md",
+      "title": "Salon Es Teh dan Potongan Rambut Terbaik di Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.199524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-etalase-toko.md",
+      "title": "Toko Potong Rambut dan Misteri Etalase yang Menggoda",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.200435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-fairytaledongeng.md",
+      "title": "Sang Tukang Cukur dan Hutan yang Terlupakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.200435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-fans-club.md",
+      "title": "Klub Rambut dan Revolusi Gaya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.201533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-fenomena-pasang-surut.md",
+      "title": "Keajaiban Salon Pinggir Pantai dan Pasang Surut yang Membandel",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.201533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-film-berbiaya-murah.md",
+      "title": "Salon dan Studio: Sebuah Kolaborasi yang Gagal Total",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.202534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-film-kartun.md",
+      "title": "Salon Kartun dan Misteri Rambut yang Menghilang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.202916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-firaun-mesir.md",
+      "title": "Revolusi Rambut dan Rahasia Firaun",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.202916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-fosil.md",
+      "title": "Potongan Rambut Trilobit dan Revolusi Paleontologi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.203831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-funitur-jenis-baru.md",
+      "title": "Salon dan Sofa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.204468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-galaksi-bintang.md",
+      "title": "Salon Galaksi dan Rahasia Potongan Meteor",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.204468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-game-komputer.md",
+      "title": "Kompetisi Rambut Pixelated di Dunia Nyata",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.205470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gang-kecil.md",
+      "title": "Misteri Potongan Rambut di Gang Sempit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.205470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-garam-himalaya.md",
+      "title": "Salon Himalaya dan Misteri Potongan Rambut Ganjil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.206489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-gas-mulia.md",
+      "title": "Salon Ion Helium dan Misteri Rambut Melayang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.206489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gaun-malam.md",
+      "title": "Rahasia Potongan Rambut dan Gaun Malam yang Nyaris Membawa Perang Dunia Mode",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.207491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gaya-hidup-alternatif.md",
+      "title": "Salon Eksentrika dan Klub Vegan Tanpa Sayur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.207840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gedung-bertingkat.md",
+      "title": "Misteri Rambut Lantai Ketiga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.207840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gelembung-sabun.md",
+      "title": "Salon Sabun Spesialis dan Misteri Rambut Mengembang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.208754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-geografi.md",
+      "title": "Peta Rambut dan Misteri Salon Kartograf",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.208754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gerakan-lambat.md",
+      "title": "Salon Lambat dan Gaya Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.209664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gerhana-bulan.md",
+      "title": "Potongan Rambut Gerhana: Kisah Para Penata dan Astronom",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.209664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gerimis.md",
+      "title": "Potongan Rambut yang Membawa Gerimis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.210667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-gitar.md",
+      "title": "Salon Gitar dan Misteri Rambut yang Selalu Tegak",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.210667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-golf-atau-olahraga-mahal-lain.md",
+      "title": "Dilema Pompadour di Lapangan Golf",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.210667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-gosip-selebriti.md",
+      "title": "Salon Rahasia dan Gosip Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.212021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-gunung-berapi.md",
+      "title": "Salon Lava: Potongan Rambut Terbaik dari Gunung Berapi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.212021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-halilintar.md",
+      "title": "Salon Petir dan Rahasia Gaya Potongan Kilat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.212021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-halte-bus.md",
+      "title": "Potongan Rambut dan Rencana Bus yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.213399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-hantu.md",
+      "title": "Salon Potong Rambut dan Misteri Hantu Rambut Tipis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.213399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-harapan.md",
+      "title": "Potongan Rambut dan Harapan Tak Bertepi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.214479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-harmonika.md",
+      "title": "Simfoni Rambut dan Harmonika",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.214479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-harta-karun.md",
+      "title": "Rahasia Rambut dan Harta Karun di Balik Salon Pinggiran",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.215481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-helm.md",
+      "title": "Salon Rambut dan Helm Misterius di Perempatan Gagal",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.215481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-hewan-purba.md",
+      "title": "Salon Prasejarah: Gaya Rambut Zaman Jurassic",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.215481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-hujan-es.md",
+      "title": "Salon Rambut dan Hujan Es Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.216913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-hukum-fisika.md",
+      "title": "Salon Gravitas dan Misteri Potongan Rambut Anti-Gravitasi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.216913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-huruf-huruf-baru-di-alfabet.md",
+      "title": "Salon Huruf dan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.217801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-hutan-lebat.md",
+      "title": "Misteri Salon Pinggir Hutan yang Memotong Lebih dari Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.218329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-hutan-yang-lebat.md",
+      "title": "Salon di Tengah Hutan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.218329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ikan-asin.md",
+      "title": "Salon Potong Rambut dan Ikan Asin Terselubung",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.219331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-ikan-hias.md",
+      "title": "Salon Ikan Hias dan Guntingan Terbalik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.219736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ikan-hiu.md",
+      "title": "Potongan Rambut Bergaya Hiu dan Kontes Kecantikan Lautan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.219736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ikan-mas.md",
+      "title": "Salon Ikan Mas dan Potongan Rambut Terbaik di Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.220738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-isi-dompet.md",
+      "title": "Perang Gaya Rambut dan Krisis Dompet di Kota Kecil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.220738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-isi-kulkas.md",
+      "title": "Salon Es Krim dan Misteri Kulkas Kosong",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.220738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-isyarat-tangan.md",
+      "title": "Salon Seperti Ini Hanya Ada di Sini",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.222010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-iuran-warga.md",
+      "title": "Kompetisi Potongan Rambut dan Iuran Warga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.222010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-jalan-buntu.md",
+      "title": "Misteri Tukang Cukur dan Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.222010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-jasa-pencucian.md",
+      "title": "Misteri Rambut Basah di Kota Kecil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.223288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-jejak-kaki.md",
+      "title": "Pemotong Rambut dan Detektif Jejak Kaki",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.223288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-joged-dangdut.md",
+      "title": "Salon Dangdut dan Misteri Potongan Miring",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.224290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-junk-food.md",
+      "title": "Barbershop Fries dan Hot Dog Berponi: Kisah Salon yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.224798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kabut-tebal.md",
+      "title": "Salon Rambut di Tengah Kabut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.224798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kacamata-baca.md",
+      "title": "Salon Misteri dan Kacamata yang Membaca",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.224798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kacamata.md",
+      "title": "Klub Rahasia Tukang Cukur dan Pembuat Kacamata",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.226014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kaligrafi.md",
+      "title": "Potongan Rambut Kacau dan Kaligrafi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.226014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kamus.md",
+      "title": "Kompetisi Rambut dan Kamus di Balik Salon Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.227016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kantin-sekolah.md",
+      "title": "Drama Potongan Rambut dan Nasi Goreng Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.227016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Barber yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.228056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kapal-karam.md",
+      "title": "Misteri Rambut Ombré dan Kapal Karam di Teluk Monticello",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.228056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kapal-pesiar.md",
+      "title": "Potongan Rambut Terbaik di Lautan Tropis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.228056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kapal-selam.md",
+      "title": "Misteri Gaya Rambut dan Kapal Selam di Kota Pinggir Laut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.229753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-karakter-NPC.md",
+      "title": "Misteri Rambut dan NPC Pemangkas Harapan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.229753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kaset-pita.md",
+      "title": "Klub Kaset Pita dan Tukang Cukur Filosofis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.230754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-keadaan-distopia.md",
+      "title": "Salon Terakhir di Kota Tanpa Cermin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.230754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-keadaan-utopia.md",
+      "title": "Salon Utopia dan Gaya Rambut Anti-Kacau",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.231994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kebahagiaan.md",
+      "title": "Salon Bahagia dan Misteri di Balik Poni Melengkung",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.231994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kebijakan-pajak-baru.md",
+      "title": "Rambut Tak Bisa Dibohongi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.232844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kebingungan.md",
+      "title": "Potongan Rambut Dan Misteri Tukang Cukur Yang Hilang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.232844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kebosanan.md",
+      "title": "Potongan Rambut Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.233846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kebun-sayur.md",
+      "title": "Potongan Rambut Revolusi dan Kubis yang Hilang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.234200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kecambah.md",
+      "title": "Salon Kecambah dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.234200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kedinginan.md",
+      "title": "Salon Dingin dan Teori Potongan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.235202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kegalauan.md",
+      "title": "Salon Kegalauan dan Potongan Rambut Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.235202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kegiatan-merambah-pantai.md",
+      "title": "Salon Pantai dan Misteri Angin Laut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.236534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kehabisan-persediaan.md",
+      "title": "Salon Terakhir di Kampung Kecil",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.236534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kehausan.md",
+      "title": "Salon Rahasia dan Misteri Kehausan Tak Terpuaskan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.237591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kehidupan-santai.md",
+      "title": "Salon dan Misteri Ketenangan Abadi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.237968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kekenyangan.md",
+      "title": "Potongan Rambut yang Membawa Bencana Kuliner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.237968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kelaparan.md",
+      "title": "Salon Rambut dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.238970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kelelawar.md",
+      "title": "Salon dan Kelelawar yang Tidak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.239296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kelomanghermit-crab.md",
+      "title": "Salon Kelomang dan Misteri Gaya Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.239296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kendang-alat-musik.md",
+      "title": "Salon Musik dan Misteri Kendang Berbisik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.240298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kepanasan.md",
+      "title": "Kebijakan Rambut Tropis dan Masalah Kipas Angin",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.240298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kepiting.md",
+      "title": "Salon Kepiting dan Rahasia Gunting Emas",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.240298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Rambut dan Kerang di Desa Pantai Pasir Lidi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.241747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-keripik.md",
+      "title": "Salon Rambut dan Misteri Keripik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.241747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kerupuk.md",
+      "title": "Kompetisi Mode Rambut dan Kerupuk: Sebuah Drama Krisis Karbohidrat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.242748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kesepian.md",
+      "title": "Potongan Rambut yang Mengubah Dunia (Setidaknya Dunia Dia Sendiri)",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.243163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kisah-petualangan.md",
+      "title": "Petualangan Tukang Cukur dan Rahasia Rambut Komunal",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.243163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kliping-berita.md",
+      "title": "Salon Rahasia dan Konspirasi Potongan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.244165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-koboi.md",
+      "title": "Salon Rambut Terbaik di Barat Liar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.244165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-koleksi-perangko.md",
+      "title": "Tukang Cukur dan Misteri Perangko Langka",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.244165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kombinasi-warna.md",
+      "title": "Salon Potongan Rambut yang Mengubah Nasib",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.245165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-komputer-kuantum.md",
+      "title": "Potong Rambut Kuantum: Sebuah Eksperimen Pelik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.245165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kopi-instan.md",
+      "title": "Salon Kopi dan Gaya Rambut Revolusi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.246547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kosmetik.md",
+      "title": "Pertemuan Rahasia di Salon Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.246547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kota-bawah-tanah.md",
+      "title": "Rahasia Rambut dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.247379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kriteria-barang-mewah.md",
+      "title": "Pertemuan Rahasia Para Penata Rambut dan Barang Mewah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.247379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kuda-terbang.md",
+      "title": "Salon Langit dan Kuda dengan Rambut Mohawk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.248380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-kuliner-ekstrim.md",
+      "title": "Salon Sambal dan Koki Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.248774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kunang-kunang.md",
+      "title": "Salon di Tengah Hutan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.249336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kura-kura.md",
+      "title": "Kura-Kura dan Tukang Cukur yang Tak Pernah Belajar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.249336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-kursi-yg-nyaman.md",
+      "title": "Potongan Rambut Revolusi dan Kursi Pemikir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.249336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lagu-pengantar-tidur.md",
+      "title": "Salon Tidur dan Simfoni Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.250551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lampu-hemat-energi.md",
+      "title": "Revolusi Gaya Rambut Hemat Energi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.251266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-lapangan-kosong.md",
+      "title": "Rahasia Potongan Rambut dan Lapangan Tanpa Rumput",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.251266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-lauk-pauk.md",
+      "title": "Salon Gaya dan Sop Ayam Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.252267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-laut-dalam.md",
+      "title": "Salon Rambut Pertama di Laut Dalam",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.252657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lelucon.md",
+      "title": "Salon Komedi dan Misteri Potongan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.252657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-lemari-besi.md",
+      "title": "Misteri di Salon Rambut dan Lemari Besi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.253659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-libur-panjang.md",
+      "title": "Drama Duka Tukang Cukur dan Kalender Liburan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.253659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lorong-bawah-tanah.md",
+      "title": "Misteri Barber Bawah Tanah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.253659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-lukisan-abstrak.md",
+      "title": "Salon Seni dan Kegilaan Gunting",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.254985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lukisan-gua.md",
+      "title": "Salon Zaman Batu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.254985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-lumba-lumba.md",
+      "title": "Salon Laut dan Misteri Gaya Potongan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.254985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-lupa.md",
+      "title": "Salon dan Misteri Rambut yang Terlupakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.255987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-makan.md",
+      "title": "Salon Cukur dan Warung Soto: Kisah Dua Dunia yang Bertabrakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.255987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-makanan-fermentasi.md",
+      "title": "Salon Rambut dan Kimchi Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.257150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-mandi.md",
+      "title": "Hari Potong Rambut Nasional yang Menghanyutkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.257720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-manusia-masa-depan.md",
+      "title": "Salon Rambut Masa Depan dan Revolusi Folikel",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.257720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-manusia-purba.md",
+      "title": "Tren Rambut Zaman Batu dan Salon Paling Dicari di 3000 SM",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.257720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-marketing.md",
+      "title": "Revolusi Rambut dan Strategi Pemasaran Tak Terkalahkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.258988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-martabak.md",
+      "title": "Salon dan Martabak: Sebuah Drama Kuliner Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.258988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-mata-uang-kuno.md",
+      "title": "Tukang Cukur dan Koin Zaman Majapahit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.260317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-matahari-terbenam.md",
+      "title": "Pelanggan Terakhir di Salon Senja",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.261000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-matahari-terbit.md",
+      "title": "Potongan Rambut dan Pagi yang Sangat Salah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.261000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-matematika.md",
+      "title": "Teorema Rambut dan Rahasia Pangkas Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.261940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-memasak.md",
+      "title": "Resep Rahasia di Salon Cukur dan Kuliner \"Potong dan Panggang\"",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.261940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-membaca-terbalik.md",
+      "title": "Salon dan Sastra: Kekacauan Terbalik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.262850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-membaca.md",
+      "title": "Salon Literasi dan Potongan Rambut yang Memecahkan Paradigma",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.262850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-mengantuk.md",
+      "title": "Kompetisi Rambut Mengantuk di Salon Tengah Malam",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.262850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-mengetik.md",
+      "title": "Potongan Rambut yang Mengetik Sejarah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.264321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-menguap-ngantuk.md",
+      "title": "Potongan Rambut yang Mengubah Dunia Ngantuk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.264321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-mental-baja.md",
+      "title": "Kompetisi Potongan Rambut Baja Nasional",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.265274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-mikroskop.md",
+      "title": "Rambut, Mikroskop, dan Misteri Salon",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.265834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-mimpi-buruk.md",
+      "title": "Malam yang Berakhir dengan Potongan Rambut 90-an",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.266393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-mimpi.md",
+      "title": "Mimpi Rambut yang Terlalu Rapih",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.266904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-miniatur-hewan-plastik.md",
+      "title": "Salon dan Sekte Miniatur Plastik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.266904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-minuman-non-alkohol.md",
+      "title": "Teh Bergaya dan Rambut yang Terlalu Lurus",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.266904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-minuman-soda.md",
+      "title": "Salon Fizz dan Rahasia Gaya Rambut Bersoda",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.268325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-minyak-angin.md",
+      "title": "Kompetisi Rambut dan Aroma yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.268325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-monitor-CRT-hitam-putih.md",
+      "title": "Salon Antariksa dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.269423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-msg-monosodium-glutamat.md",
+      "title": "Potongan Rambut MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.269991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-mumi-mesir.md",
+      "title": "Salon Cleopatra dan Misteri Rambut Firaun",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.269991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-musik-instrumental.md",
+      "title": "Simfoni Rambut Di Tangan Maestro Gunting",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.270997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Gaya Potongan Rambut Terlarang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.271557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-nada-musik.md",
+      "title": "Salon Sonata dan Simfoni Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.271557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-nafsu-makan.md",
+      "title": "Salon Potong Rambut dan Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.271557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-nasi.md",
+      "title": "Salon Beras dan Potongan Rambut Rasa Gurih",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.272957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-naskah-kuno.md",
+      "title": "Misteri Rambut dan Kitab yang Terlupakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.272957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-nelayan.md",
+      "title": "Misteri Rambut Mullet dan Ikan Haring yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.274213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-nostalgia.md",
+      "title": "Salon Kenangan dan Rambut yang Tak Mau Move On",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.274213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-novel-klasik.md",
+      "title": "Misteri Salon dan Sastra Absurditas",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.275215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Potongan Rambut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.276308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-obat-nyamuk.md",
+      "title": "Potong Rambut Khusus Anti Nyamuk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.276308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-olahraga-tinju.md",
+      "title": "Rambut Yang Bertinju",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.277641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-otak-yang-cerdas.md",
+      "title": "Salon Rahasia di Balik Pemikiran Tajam",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.277641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Potongan Rambut dan Pacuan Siput",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.278816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-papan-reklame.md",
+      "title": "Potongan Rambut Revolusioner dan Papan Reklame yang Menyesatkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.278816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-paracetamol.md",
+      "title": "Salon Rambut dan Klinik Kesehatan Sampingan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.279818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pasar-tradisional.md",
+      "title": "Sisi Lain Tukang Cukur Pasar Tradisional",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.280324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pedang-plastik.md",
+      "title": "Salon Samurai dan Potongan Rambut Berbahaya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.280324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pejalan-kaki.md",
+      "title": "Misteri Rambut dan Pejalan Kaki di Jalan Lurus yang Salah",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.281326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pelangi-sore.md",
+      "title": "Salon Langit dan Misteri Pelangi Terbagi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.281733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pembaca-berita.md",
+      "title": "Saluran Berita dan Revolusi Gunting Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.281733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-penemuan-bersejarah.md",
+      "title": "Misteri Rambut Napoleon dan Kunci Kejayaan Dunia Modern",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.282708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pengetahuan-trivia.md",
+      "title": "Sang Tukang Cukur dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.283090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-penggemukan-ternak.md",
+      "title": "Salon Sapi dan Revolusi Gaya Rambut Peternakan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.283090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-penghuni-apartemen.md",
+      "title": "Perang Gaya Rambut di Apartemen No. 23",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.284045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-penghuni-gua.md",
+      "title": "Barbershop Prasejarah dan Revolusi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.284045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-penjual-kaki-lima.md",
+      "title": "Revolusi Rambut di Pinggir Jalan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.285030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-penyakit-karangan.md",
+      "title": "Barbershop Epidemi Fantasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.285030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-penyu.md",
+      "title": "Rahasia Potongan Rambut Penyu Tertinggi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.285030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-perang-makanan.md",
+      "title": "Perang Makanan dan Gaya Rambut Paling Kontroversial di Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.286457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Revolusi Gunting Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.286457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-perbaikan-jalan.md",
+      "title": "Revolusi Jalan dan Rambut yang Berlapis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.287551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-perbaikan-rumah.md",
+      "title": "Tukang Cukur dan Tukang Cat yang Memperbaiki Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.288064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Rambut dan Jalan yang Tak Ada Akhirnya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.288064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-perikanan.md",
+      "title": "Salon Ikan dan Krisis Gaya Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.289066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-perisa-makanan-buatan.md",
+      "title": "Salon Rasa dan Aroma yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.289066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-perjalaman-antariksa.md",
+      "title": "Salon Antariksa dan Misi Rambut Runcing",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.289066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-perjalanan-darat.md",
+      "title": "Potongan Rambut Jalan Raya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.290066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-perjalanan-laut.md",
+      "title": "Barber Laut dan Kapal Mimpi Buruk",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.290066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-perjalanan-udara.md",
+      "title": "Petualangan Barbershop di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.291066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-permainan-kartu.md",
+      "title": "Tukang Cukur dan Raja Tiga Berlian",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.291066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-permainan-sulap.md",
+      "title": "Potong Rambut dan Rahasia Topi Pesulap",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.292218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-permainan-ular-tangga.md",
+      "title": "Salon Ular-Tangga dan Nasib di Ujung Gunting",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.292218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-permen-coklat.md",
+      "title": "Salon Koko dan Konspirasi Coklat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.293303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-permen-rasa-baru.md",
+      "title": "Salon Rasa Permen dan Konsep Revolusi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.293820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Rambut Kebangsaan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.293820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Rambut dan Zoologi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.294822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Salon Botani dan Misteri Rambut Liar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.295181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pesawat-antik.md",
+      "title": "Salon Rambut dan Pesawat yang Tak Bisa Terbang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.295181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pesta-tidak-jelas.md",
+      "title": "Malapetaka Tatanan Rambut di Pesta Bertema Kabur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.296221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-peta-dunia.md",
+      "title": "Salon Peta Dunia dan Kasus Potongan Rambut Hilang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.296221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-petir-menyambar.md",
+      "title": "Salon Kilat dan Misteri Potongan Rambut Aneh",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.296221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-piano.md",
+      "title": "Simfoni Rambut dan Piano di Salon Maestro",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.297627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pikiran.md",
+      "title": "Salon Pikiran Hairflection",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.297627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pintu-gerbang.md",
+      "title": "Potongan Rambut dan Pintu Gerbang Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.298655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-piring-terbang.md",
+      "title": "Kompetisi Rambut dan UFO di Lapangan Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.299034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pisau.md",
+      "title": "Salon Pisau dan Masalah Gaya Rambut yang Mengancam Kemanusiaan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.299034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pistol-air.md",
+      "title": "Salon Siram dan Potongan Rambut Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.300036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pizza.md",
+      "title": "Salon Rambut dan Mafia Topping Pizza",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.300392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-plester-luka.md",
+      "title": "Kompetisi Rambut dan Plester Luka yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.300392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pohon-tertinggi.md",
+      "title": "Misteri Pangkas Rambut dan Pohon Setinggi Langit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.301394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-politik-nasional.md",
+      "title": "Kudeta Rambut di Balik Layar Politik Nasional",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.301394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-pomade.md",
+      "title": "Pertemuan Rahasia Tukang Cukur dan Revolusi Pomade",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.301394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-poster-pengumuman.md",
+      "title": "Misteri Potongan Rambut dan Poster Pengumuman yang Terlalu Serius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.302727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-printer-makanan-3D.md",
+      "title": "Tukang Cukur dan Chef di Era Teknologi Tinggi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.302727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-procrastination.md",
+      "title": "Sebuah Toko Potong Rambut dan Seni Menunda",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.303573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-protein-shake.md",
+      "title": "Perang Gaya Rambut dan Protein Shake di Salon Gymbo",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.303573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-pupuk-kandang.md",
+      "title": "Salon Rambut dan Rahasia Pupuk Ajaib",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.304576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-putri-duyung.md",
+      "title": "Salon Bawah Laut dan Misteri Rambut Bergelombang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.304576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rakit.md",
+      "title": "Salon Terapung dan Misteri Rambut Anti Air",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.304576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rambu-lalu-lintas-baru.md",
+      "title": "Rambut, Rambu, dan Revolusi Kecil di Jalan Raya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.306014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rambut-palsu.md",
+      "title": "Salon Rahasia di Balik Toko Perabot Bekas",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.306014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ramuan-minuman.md",
+      "title": "Ramuan Rahasia Tukang Cukur dan Barista",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.307224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-ransum-makanan.md",
+      "title": "Salon Pangkas dan Ransum: Bisnis yang Tidak Pernah Kelaparan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.307224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rasa-malas.md",
+      "title": "Salon Hari Minggu dan Misteri Malas Kolektif",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.308226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rasa-penasaran.md",
+      "title": "Salon Potongan Rambut Misterius dan Klub Rasa Penasaran",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.308567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rasi-bintang.md",
+      "title": "Salon Zodiak dan Misteri Rambut Astrologis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.308567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rawa-yang-seram.md",
+      "title": "Salon Rawa dan Kebangkitan Gaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.309569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rejeki-nomplok.md",
+      "title": "Kisah Tukang Cukur dan Undian Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.309569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-reklamasi-pantai.md",
+      "title": "Salonsaurus dan Pantai yang Pindah ke Tengah Kota",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.309569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rempah-rempah.md",
+      "title": "Salon Rempah dan Model Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.310848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rental-kendaraan-aneh.md",
+      "title": "Salon Motor dan Mobil Mullet",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.310848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-resep-nenek.md",
+      "title": "Salon Rambut dan Rahasia Sup Kuah Ajaib",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.311853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-restoran.md",
+      "title": "Restoran Potong Rambut yang Membingungkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.312356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-ribuan-akun-gmail.md",
+      "title": "Revolusi Rambut dan Ribuan Gmail",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.312356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-robot.md",
+      "title": "Salon Robotik dan Krisis Rambut Esensial",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.313359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-rumah-kosong.md",
+      "title": "Misteri Rambut Apex di Jalan Kaktus Nomor 17",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.313736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-rusa.md",
+      "title": "Salon Rambut dan Rusa yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.314248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sambal-pedas.md",
+      "title": "Sambal Pedas dan Potongan Rambut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.314756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Potongan Rambut Rahasia dari Klan Samurai Modern",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.314756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sarung-tangan.md",
+      "title": "Salon dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.315857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-science-fiction.md",
+      "title": "Salon Yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.316234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sejarah.md",
+      "title": "Revolusi Rambut dan Rahasia Napoleon",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.316234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Rambut Jahat dan Seni Supervillainy",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.317236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-selfie.md",
+      "title": "Hari Ketika Gaya Potongan Rambut Menentukan Nasib Selfie",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.317236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-semak-belukar.md",
+      "title": "Salon di Tengah Belukar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.318027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-semboyan-perusahaan.md",
+      "title": "Potongan Rambut Revolusioner dan Slogan yang Merubah Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.318541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-senapan-mainan.md",
+      "title": "Ujian Gaya Rambut dan Revolusi Plastik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.318541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-seniman-jalanan.md",
+      "title": "Misteri Rambut dan Seniman Jalanan yang Terlalu Nyeni",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.319543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Potongan Rambut yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.319543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sepatu-roda.md",
+      "title": "Salon Cepat Luncur",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.319543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sepeda-onthel.md",
+      "title": "Potongan Rambut Revolusioner dan Sepeda Onthel Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.320873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-serangan-hama.md",
+      "title": "Tukang Cukur dan Invasi Belalang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.320873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-serangga.md",
+      "title": "Salon Serangga dan Misteri Potongan Rambut Terbaik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.321913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-siaran-radio.md",
+      "title": "Siaran Radio dan Krisis Gaya Rambut Nasional",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.321913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sinar-laser.md",
+      "title": "Salon Laser dan Potongan yang Hampir Membunuh",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.323004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-singkongubi.md",
+      "title": "Salon Singkong dan Misteri Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.323403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sinyal-asap.md",
+      "title": "Salon Asap dan Misteri Rambut Berlapis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.323403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sirkus.md",
+      "title": "Potongan Rambut Sirkus dan Misteri Sabun Anti Gravitasi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.324405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sistem-operasi-DOS.md",
+      "title": "Salon DOS dan Mesin Ketakutan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.324405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sketsa-wajah.md",
+      "title": "Salon dan Sketsa di Balik Kasus Hilangnya Jambang Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.325434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-skripsi-mahasiswa.md",
+      "title": "Potongan Rambut Revolusioner dan Skripsi Paling Kontroversial di Kampus",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.325434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-soto-jenis-baru.md",
+      "title": "Warung Soto Dan Salon Berpadu Dalam Satu Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.325434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sound-effects.md",
+      "title": "Salon Misterius dan Orkestra Suara Klakson",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.326755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-spidol-warna.md",
+      "title": "Salon Warna-Warni dan Perang Gaya Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.326755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Edukatif ke Barberium: Studi Tur dan Revolusi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.327715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-suara-atau-jejak-hewan.md",
+      "title": "Salon Misterius dan Jejak Hoofprint yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.327715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-suara-bising.md",
+      "title": "Salon Penuh Rahasia dan Misteri Decibel",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.327715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-suara-jangkrik.md",
+      "title": "Jangkrik di Salon Milenium",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.328717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sumber-energi.md",
+      "title": "Energi Ramah Lingkungan dari Salon Potong Rambut Masa Depan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.328717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sumpit.md",
+      "title": "Salon Samurai dan Misteri Sumpit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.329982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-sungai.md",
+      "title": "Salon Sungai dan Misteri Rambut Bergelombang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.329982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-sunyi-senyap.md",
+      "title": "Salon Sunyi dan Potongan Rambut yang Membawa Kedamaian",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.329982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-supermarket.md",
+      "title": "Potongan Rambut Diskon Seumur Hidup di Supermarket Lokal",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.330985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-supernova-bintang.md",
+      "title": "Salon Kosmik dan Supernova yang Meledak di Tengah Pompadour",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.330985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-surat-dalam-botol.md",
+      "title": "Misteri Tukang Cukur dengan Pesan Rahasia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.331985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-surplus-panen.md",
+      "title": "Salon Tani dan Surplus Panen yang Tak Sengaja Menciptakan Tren",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.332594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-suvenir-wisata.md",
+      "title": "Misteri Salon Turis yang Memakan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.332594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-taman-bunga-liar.md",
+      "title": "Potongan Rambut Revolusi dan Taman Bunga Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.332594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tambak-ikan.md",
+      "title": "Salon Gaya Rambut dan Tambak Ikan Arief",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.333986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tanaman-karnivora.md",
+      "title": "Salon Venus yang Menggigit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.334400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tanaman-langka.md",
+      "title": "Salon Eksentrik dan Misteri Bonsai Venus",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.334400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Potongan Rambut dan Tomat Berambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.335402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tanda-baca-tambahan.md",
+      "title": "Salon yang Membingungkan dan Klien yang Berbahaya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.335402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tanda-tangan.md",
+      "title": "Salon Tanda Tangan: Kisah Potongan Rambut dan Tinta yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.335402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tarian-hujan.md",
+      "title": "Salon Rambut dan Ramalan Hujan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.336759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tas-belanja.md",
+      "title": "Salon dan Tas Belanja di Hari yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.336759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tata-bahasa.md",
+      "title": "Tata Bahasa dan Rambut Sebagai Sebuah Seni Perjuangan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.336759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-teka-teki.md",
+      "title": "Misteri Rambut Mohawk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.338085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-telegram.md",
+      "title": "Potongan Rambut yang Memberikan Kabar Mendadak",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.338085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-telepati.md",
+      "title": "Salon Rahasia dan Pikiran yang Terbaca",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.339038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-telur-mata-sapi.md",
+      "title": "Salon dan Sarapan di Tepi Kehancuran",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.339038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tenaga-nuklir.md",
+      "title": "Salon Nuklir dan Ancaman Frisur Dunia",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.339981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-teropong.md",
+      "title": "Salon Pengintai: Potongan yang Terlihat Jauh Lebih Baik",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.339981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tersandung.md",
+      "title": "Salon Misterius dan Insiden Tersandung Tak Terduga",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.340882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-tidur.md",
+      "title": "Misteri Gaya Rambut Tidur Lurus 90 Derajat",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.340882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-toko-buku-loak.md",
+      "title": "Potongan Rambut yang Membuka Rahasia Buku",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.340882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tokoh-figuran.md",
+      "title": "Hari Ketika Potongan Rambut Menentukan Takdir",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.342089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sebuah Kesalahan Potong yang Membuat Dunia Gempar",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.342089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-traktiran.md",
+      "title": "Potongan Rambut dan Pizza Abadi",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.343311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-traktor.md",
+      "title": "Traktor dan Tatanan Rambut yang Mengubah Desa",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.343311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-trenggiling.md",
+      "title": "Trenggiling, Rambut, dan Konspirasi di Salon",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.344097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-tulisan-sandi.md",
+      "title": "Potongan Rambut Rahasia dan Kode Misterius",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.344606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-turis-dari-planet-lain.md",
+      "title": "Salon dan Turis dari Planet Kretux",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.345093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-udara-pegunungan.md",
+      "title": "Puncak Rambut dan Udara Keajaiban",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.345093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-ukiran-tangan.md",
+      "title": "Salon dan Rahasia Ukiran Tangan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.346095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-vampir.md",
+      "title": "Potongan Rambut Vampir yang Terlalu Kekinian",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.346095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-vitamin-C.md",
+      "title": "Salon Jeruk dan Filosofi Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.346095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-waktu.md",
+      "title": "Salon Horologi dan Misteri Potong Rambut 30 Menit",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.347095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-warung-pojok.md",
+      "title": "Warung Pojok dan Revolusi Potongan Rambut",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.347095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Salon Malam Purnama",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.348539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-wisata-alam.md",
+      "title": "Kompetisi Rambut Liar di Puncak Bukit Angin Kencang",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.348993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-wisata-kota.md",
+      "title": "Misteri Tukang Cukur dan Peta Wisata yang Menyesatkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.349504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-potongan-rambut-zebra.md",
+      "title": "Salon Safari dan Misteri Garis-Garis",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.350009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-potongan-rambut-zombie.md",
+      "title": "Salon Potong Rambut dan Epidemik Zombie yang Mengejutkan",
+      "path": "chatgpt/benda/Gaya Rambut/gaya-potongan-rambut-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.350009+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1745,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1745,
+  "lastUpdated": "2025-05-09T03:21:27.232826+00:00"
+}

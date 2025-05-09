@@ -1,0 +1,3512 @@
+{
+  "name": "Teropong",
+  "path": "chatgpt/benda/Teropong",
+  "files": [
+    {
+      "name": "teropong-Ayam.md",
+      "title": "Ayam, Teropong, dan Kompetisi Spionase Antar Kampung",
+      "path": "chatgpt/benda/Teropong/teropong-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.176287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Balon-Udara.md",
+      "title": "Balon Udara dan Teropong Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.177312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Ban-Bekas.md",
+      "title": "Petualangan Teropong dan Ban Bekas di Tengah Kota",
+      "path": "chatgpt/benda/Teropong/teropong-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.177312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Bantal-Guling.md",
+      "title": "Teropong dan Misteri Bantal Guling di Tengah Malam",
+      "path": "chatgpt/benda/Teropong/teropong-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.178336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Batu-Bata.md",
+      "title": "Teropong dan Batu Bata dalam Misi Rahasia Parkiran",
+      "path": "chatgpt/benda/Teropong/teropong-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.178336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Bawang-Putih.md",
+      "title": "Investigasi Bawang Putih dan Teropong di Festival Kearifan Lokal",
+      "path": "chatgpt/benda/Teropong/teropong-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.179367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Bebek.md",
+      "title": "Misteri Teropong Bebek di Tepi Danau",
+      "path": "chatgpt/benda/Teropong/teropong-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.179367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Beras.md",
+      "title": "Misteri Beras dan Teropong di Festival Panen",
+      "path": "chatgpt/benda/Teropong/teropong-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.179367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Botol-Kaca.md",
+      "title": "Misteri Teropong dan Botol Kaca di Tepi Pantai",
+      "path": "chatgpt/benda/Teropong/teropong-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.180392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Buku-Catatan.md",
+      "title": "Kehebohan di Balik Teropong dan Buku Catatan",
+      "path": "chatgpt/benda/Teropong/teropong-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.180392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Bunga-Mawar.md",
+      "title": "Teropong dan Konspirasi Kebun Mawar",
+      "path": "chatgpt/benda/Teropong/teropong-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.181417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Cendol.md",
+      "title": "Teropong Misterius dan Konspirasi Cendol",
+      "path": "chatgpt/benda/Teropong/teropong-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.181417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Cermin.md",
+      "title": "Kekacauan Optik di Balik Jendela Toko Antik",
+      "path": "chatgpt/benda/Teropong/teropong-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.182441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Cokelat-Batangan.md",
+      "title": "Misteri Observasi dan Cokelat yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.182441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Daftar-belanja.md",
+      "title": "Kacamata Jauh-Jauh dan Daftar Belanja Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.183472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Dasi-Kupu-kupu.md",
+      "title": "Misteri Teropong dan Dasi Kupu-Kupu dalam Malam Gala",
+      "path": "chatgpt/benda/Teropong/teropong-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.183472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Donat.md",
+      "title": "Donat Teropong dan Misteri Lubang Tengah",
+      "path": "chatgpt/benda/Teropong/teropong-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.183472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Drama-Radio.md",
+      "title": "Teropong Misterius dan Drama Radio yang Tidak Sengaja Mendunia",
+      "path": "chatgpt/benda/Teropong/teropong-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.184496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Ember-air.md",
+      "title": "Operasi Teropong dan Ember Sang Penyelidik Taman",
+      "path": "chatgpt/benda/Teropong/teropong-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.185521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Gamelan.md",
+      "title": "Sekolah Detektif Teropong dan Gamelan",
+      "path": "chatgpt/benda/Teropong/teropong-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.185521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Gelas.md",
+      "title": "Gangguan di Klub Astronomi",
+      "path": "chatgpt/benda/Teropong/teropong-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.186546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Gudang.md",
+      "title": "Misteri Gudang dan Teropong yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.186546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Halaman-rumah.md",
+      "title": "Misteri Halaman yang Terlalu Hijau",
+      "path": "chatgpt/benda/Teropong/teropong-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.187576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Ikan-tuna.md",
+      "title": "Misi Rahasia di Balik Pasar Ikan",
+      "path": "chatgpt/benda/Teropong/teropong-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.187576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Jalan-Setapak.md",
+      "title": "Petualangan Spektakuler di Jalan Setapak",
+      "path": "chatgpt/benda/Teropong/teropong-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.188630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Jam-Dinding.md",
+      "title": "Detektif Amatir dan Misteri Jam Dinding",
+      "path": "chatgpt/benda/Teropong/teropong-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.188630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Jendela.md",
+      "title": "Ketika Teropong dan Jendela Berdebat tentang Privasi",
+      "path": "chatgpt/benda/Teropong/teropong-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.189655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Jeruk.md",
+      "title": "Misteri Jeruk di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.189655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kacang.md",
+      "title": "Misteri Teropong dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.189655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kalkulator.md",
+      "title": "Misteri di Balik Teropong dan Kalkulator",
+      "path": "chatgpt/benda/Teropong/teropong-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.190680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kambing.md",
+      "title": "Rahasia Kambing dan Teropong Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.190680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kasur.md",
+      "title": "Misteri Kasur dan Teropong yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.191734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kebun-binatang.md",
+      "title": "Misteri Makhluk Tak Terlihat di Kebun Binatang",
+      "path": "chatgpt/benda/Teropong/teropong-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.191734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Keju.md",
+      "title": "Misteri Teropong dan Keju di Festival Mengintip",
+      "path": "chatgpt/benda/Teropong/teropong-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.192764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi dan Mata-mata Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.192764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kentang-Goreng.md",
+      "title": "Spionase Rahasia dan Kentang Goreng Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.193788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kerajinan-tangan.md",
+      "title": "Klub Teropong dan Tantangan Rajutan",
+      "path": "chatgpt/benda/Teropong/teropong-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.193788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Keranjang.md",
+      "title": "Misteri Teropong dan Keranjang di Pasar Minggu",
+      "path": "chatgpt/benda/Teropong/teropong-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.194813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kereta-Api.md",
+      "title": "Misteri Teropong di Atas Rel",
+      "path": "chatgpt/benda/Teropong/teropong-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.194813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kertas.md",
+      "title": "Misteri Teropong di Balik Kertas",
+      "path": "chatgpt/benda/Teropong/teropong-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.195843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kipas-Angin.md",
+      "title": "Misteri Teropong dan Kipas Angin di Perpustakaan Kota",
+      "path": "chatgpt/benda/Teropong/teropong-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.195843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kopi-Bubuk.md",
+      "title": "Misteri Teropong dan Kopi Bubuk di Desa Lereng Timur",
+      "path": "chatgpt/benda/Teropong/teropong-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.195843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Korek-Api.md",
+      "title": "Misteri Teropong dan Korek Api yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Teropong/teropong-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.196868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Kue-lebaran.md",
+      "title": "Misteri Teropong Lebaran yang Mengguncang Kompleks",
+      "path": "chatgpt/benda/Teropong/teropong-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.196868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Kunci-Gembok.md",
+      "title": "Klub Rahasia di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Teropong/teropong-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.197893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Lampu-Minyak.md",
+      "title": "Operasi Lampu Minyak Tengah Malam",
+      "path": "chatgpt/benda/Teropong/teropong-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.197893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Lem-Uhu.md",
+      "title": "Konspirasi Lem Uhu di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.198918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Lilin.md",
+      "title": "Misteri Teropong Lilin di Malam Yang Tak Begitu Gelap",
+      "path": "chatgpt/benda/Teropong/teropong-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.198918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Lonceng.md",
+      "title": "Kompetisi Lonceng dan Teropong Terbesar di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.198918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Madu-Murni.md",
+      "title": "Misteri Teropong dan Madu Murni di Tengah Desa",
+      "path": "chatgpt/benda/Teropong/teropong-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.199948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Mainan-Anak-anak.md",
+      "title": "Teropong Keramat dan Misi Rahasia Taman Bermain",
+      "path": "chatgpt/benda/Teropong/teropong-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.199948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Mangga.md",
+      "title": "Detektif Mangga dan Kasus Teropong yang Tidak Berguna",
+      "path": "chatgpt/benda/Teropong/teropong-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.200973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Meja.md",
+      "title": "Kejadian Aneh di Balik Teropong dan Meja",
+      "path": "chatgpt/benda/Teropong/teropong-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.200973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Menu-sarapan.md",
+      "title": "Teropong Sarapan dan Ramalan Telur Mata Sapi",
+      "path": "chatgpt/benda/Teropong/teropong-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.201998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Mie-Instan.md",
+      "title": "Misteri Teropong dan Filosofi Mie Instan",
+      "path": "chatgpt/benda/Teropong/teropong-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.201998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Nanas-Kaleng.md",
+      "title": "Rahasia Nanas Kaleng dan Teropong yang Terlalu Jujur",
+      "path": "chatgpt/benda/Teropong/teropong-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.203023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Nyamuk.md",
+      "title": "Teropong Dan Nyamuk Dalam Misi Paling Mustahil",
+      "path": "chatgpt/benda/Teropong/teropong-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.203023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Obeng.md",
+      "title": "Investigasi Heboh di Balik Kaca Pembesar",
+      "path": "chatgpt/benda/Teropong/teropong-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.203023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Oreo.md",
+      "title": "Misteri Teropong yang Selalu Menatap Oreo",
+      "path": "chatgpt/benda/Teropong/teropong-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.204247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Pakan-Ternak.md",
+      "title": "Misteri Seputar Teropong dan Pakan Ternak",
+      "path": "chatgpt/benda/Teropong/teropong-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.204247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Paku.md",
+      "title": "Investigasi Teropong dan Paku yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Teropong/teropong-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.204247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Panci.md",
+      "title": "Operasi Rahasia Teropong dan Panci",
+      "path": "chatgpt/benda/Teropong/teropong-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.205270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Patung.md",
+      "title": "Misteri Teropong dan Patung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.206302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Pelelangan.md",
+      "title": "Teropong Ajaib dan Rahasia di Balik Meja Lelang",
+      "path": "chatgpt/benda/Teropong/teropong-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.206302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Permen-Karet.md",
+      "title": "Operasi Rahasia di Balik Teropong dan Permen Karet",
+      "path": "chatgpt/benda/Teropong/teropong-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.206302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Piring.md",
+      "title": "Perjamuan Misterius di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.207326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Pisang.md",
+      "title": "Operasi Pisang dan Teropong yang Salah Sasaran",
+      "path": "chatgpt/benda/Teropong/teropong-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.208357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Pohon-kelapa.md",
+      "title": "Teropong Misterius dan Dilema Pohon Kelapa",
+      "path": "chatgpt/benda/Teropong/teropong-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.208357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Roti-Bakar.md",
+      "title": "Kegagalan Observasi di Tengah Sarapan Pagi",
+      "path": "chatgpt/benda/Teropong/teropong-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.209382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Roti-Tawar.md",
+      "title": "Misteri Teropong dan Roti Tawar di Bukit Lapar",
+      "path": "chatgpt/benda/Teropong/teropong-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.209382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Sabun.md",
+      "title": "Misteri Sabun yang Meleleh di Balik Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.210406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Sandal-Jepit.md",
+      "title": "Investigasi Misterius di Balik Teropong dan Sandal Jepit",
+      "path": "chatgpt/benda/Teropong/teropong-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.210406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sapi.md",
+      "title": "Ketika Teropong dan Sapi Menjadi Kunci Keseimbangan Ekonomi Desa",
+      "path": "chatgpt/benda/Teropong/teropong-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.210406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Sapu-Lidi.md",
+      "title": "Misteri Teleskop Pembersih Langit",
+      "path": "chatgpt/benda/Teropong/teropong-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.211431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Selai-Kacang.md",
+      "title": "Misteri Teropong Selai Kacang di Klub Astronomi",
+      "path": "chatgpt/benda/Teropong/teropong-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.211431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Selang-Air.md",
+      "title": "Operasi Rahasia di Tengah Guyuran Hujan",
+      "path": "chatgpt/benda/Teropong/teropong-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.212462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Semangka.md",
+      "title": "Misteri Teropong Semangka di Festival Buah Tahunan",
+      "path": "chatgpt/benda/Teropong/teropong-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.212462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Sendok-garpu.md",
+      "title": "Keberadaan Teropong di Tengah Perang Sendok Garpu",
+      "path": "chatgpt/benda/Teropong/teropong-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.213487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sepatu.md",
+      "title": "Misteri Sepatu dan Teropong di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.213487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Setrika.md",
+      "title": "Konspirasi Teropong dan Setrika di Balik Tirai Laundry",
+      "path": "chatgpt/benda/Teropong/teropong-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.213487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Sikat-Gigi.md",
+      "title": "Operasi Teropong dan Sikat Gigi di Tengah Malam",
+      "path": "chatgpt/benda/Teropong/teropong-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.214511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sisir.md",
+      "title": "Rahasia Di Balik Teropong dan Sisir",
+      "path": "chatgpt/benda/Teropong/teropong-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.214511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sofa.md",
+      "title": "Sofa Pengintai dan Misteri Tetangga yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.215536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sosis.md",
+      "title": "Teropong dan Komplotan Sosis Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.216567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Sprei.md",
+      "title": "Spektakuler Sprei dan Teropong yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.216567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Susu-Kaleng.md",
+      "title": "Klub Peneliti Susu di Balik Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.217592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Teropong yang Menciptakan Revolusi di Kelas Botani",
+      "path": "chatgpt/benda/Teropong/teropong-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.217592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Mengintai",
+      "path": "chatgpt/benda/Teropong/teropong-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.217592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Teh-Hijau.md",
+      "title": "Teh Hijau dan Teropong Pengintai Tetangga yang Ternyata Detektif",
+      "path": "chatgpt/benda/Teropong/teropong-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.218617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin dan Teropong di Tengah Keramaian Pasar",
+      "path": "chatgpt/benda/Teropong/teropong-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.218617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Teropong Pencari Kebenaran",
+      "path": "chatgpt/benda/Teropong/teropong-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.219733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Terompet.md",
+      "title": "Kompetisi Teropong dan Terompet Terhebat yang Pernah Ada",
+      "path": "chatgpt/benda/Teropong/teropong-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.219733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Teropong di Festival Tepi Pantai",
+      "path": "chatgpt/benda/Teropong/teropong-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.220753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Uang-receh.md",
+      "title": "Misteri Teropong dan Uang Receh di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.220753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Udang-Goreng.md",
+      "title": "Teropong Udang dan Konspirasi Renyah",
+      "path": "chatgpt/benda/Teropong/teropong-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.220753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-Wortel.md",
+      "title": "Misteri Teropong Wortel dan Klub Pengamat Bintang",
+      "path": "chatgpt/benda/Teropong/teropong-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.221789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-Yoghurt.md",
+      "title": "Detektif Amatir dan Misteri Yoghurt Berbintik",
+      "path": "chatgpt/benda/Teropong/teropong-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.221789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-action-figure.md",
+      "title": "Mata-Mata di Balik Jendela Sebelah",
+      "path": "chatgpt/benda/Teropong/teropong-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.222804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-akrobat.md",
+      "title": "Sebuah Kompetisi Akrobatik Melibatkan Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.222804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-akuarium.md",
+      "title": "Penemuan Besar di Toko Akuarium dan Teropong Pak Guruh",
+      "path": "chatgpt/benda/Teropong/teropong-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.222804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-album-foto.md",
+      "title": "Klub Rahasia Teropong dan Album Foto",
+      "path": "chatgpt/benda/Teropong/teropong-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.223818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-alien-miskroskopis.md",
+      "title": "Kacamata Sang Profesor dan Peradaban Alien yang Lupa Bersih-Bersih",
+      "path": "chatgpt/benda/Teropong/teropong-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.223818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-alternatif-dari-internet.md",
+      "title": "Ketika Teropong Adalah Internet Versi Analog",
+      "path": "chatgpt/benda/Teropong/teropong-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.224833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-alun-alun.md",
+      "title": "Perburuan Misteri dengan Teropong di Alun-Alun",
+      "path": "chatgpt/benda/Teropong/teropong-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.224833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-alur-cerita.md",
+      "title": "Petualangan Konyol Teropong dan Penemuannya",
+      "path": "chatgpt/benda/Teropong/teropong-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.225840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-anggota-DPR.md",
+      "title": "Skandal Teropong Dan Kejadian Tak Terduga di Gedung DPR",
+      "path": "chatgpt/benda/Teropong/teropong-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.225840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-angin-ribut.md",
+      "title": "Perkara Teropong dan Angin Ribut di Bukit Kapuk",
+      "path": "chatgpt/benda/Teropong/teropong-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.225840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-angin.md",
+      "title": "Angin dan Teropong yang Mencari Tujuan Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.226846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-anjing-laut.md",
+      "title": "Observatorium di Pantai dan Masalah Anjing Laut",
+      "path": "chatgpt/benda/Teropong/teropong-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.226846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-arsip-digital.md",
+      "title": "Misteri Teropong dan Arsip Digital yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.227850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-arsip-rahasia.md",
+      "title": "Misteri Teropong dan Arsip Rahasia di Kantor Kelurahan",
+      "path": "chatgpt/benda/Teropong/teropong-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.227850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-asam-cuka.md",
+      "title": "Operasi Rahasia: Teropong, Asam Cuka, dan Misteri di Bukit Pelangi",
+      "path": "chatgpt/benda/Teropong/teropong-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.228856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Burung Hilang dan Teropong yang Membuat Pusing",
+      "path": "chatgpt/benda/Teropong/teropong-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.228856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Teropong Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.229861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-awan-mendung.md",
+      "title": "Klub Teropong dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Teropong/teropong-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.229861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-ayam-goreng.md",
+      "title": "Misteri Teropong dan Ayam Goreng di Balik Bukit Salak",
+      "path": "chatgpt/benda/Teropong/teropong-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.230865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-badai-salju.md",
+      "title": "Teropong Ajaib dan Konspirasi Badai Salju",
+      "path": "chatgpt/benda/Teropong/teropong-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.230865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bajak-laut.md",
+      "title": "Misteri Teropong dan Bajak Laut yang Takut Air",
+      "path": "chatgpt/benda/Teropong/teropong-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.230865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-baju-baru.md",
+      "title": "Misteri Teropong Elegan dan Baju Baru yang Memalukan",
+      "path": "chatgpt/benda/Teropong/teropong-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.231869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-baju-bekas.md",
+      "title": "Kacamata Rahasia dan Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.231869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-baju-hazmat.md",
+      "title": "Komedi di Balik Sebuah Teropong dan Baju Hazmat",
+      "path": "chatgpt/benda/Teropong/teropong-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.232896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bakso.md",
+      "title": "Klub Teropong dan Konspirasi Bakso Rahasia",
+      "path": "chatgpt/benda/Teropong/teropong-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.232896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-balsem-gosok.md",
+      "title": "Klub Teropong dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Teropong/teropong-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.233921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-banjir.md",
+      "title": "Teropong Hebat dan Banjir yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Teropong/teropong-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.233921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keajaiban Teropong dan Kegilaan Belanja Online",
+      "path": "chatgpt/benda/Teropong/teropong-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.233921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-barang-retro.md",
+      "title": "Klub Teropong dan Radio Butut",
+      "path": "chatgpt/benda/Teropong/teropong-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.235016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Teropong Pemancing Barang Aneh",
+      "path": "chatgpt/benda/Teropong/teropong-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.235016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bayangan.md",
+      "title": "Bayangan Misterius di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.236041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bedak-talkum.md",
+      "title": "Konspirasi Teropong dan Bedak Talkum di Lantai Tiga",
+      "path": "chatgpt/benda/Teropong/teropong-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.236041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bekal-makanan.md",
+      "title": "Piknik Tersesat di Antara Teropong dan Sandwich",
+      "path": "chatgpt/benda/Teropong/teropong-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.237084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bekal-piknik.md",
+      "title": "Piknik di Bukit dengan Ketegangan Lensa Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.237084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-belalang.md",
+      "title": "Misteri Teropong Belalang dan Klub Observasi Pinggiran Kota",
+      "path": "chatgpt/benda/Teropong/teropong-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.238105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-belanja-bulanan.md",
+      "title": "Fenomena Teropong dan Diskon Detergen",
+      "path": "chatgpt/benda/Teropong/teropong-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.238105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-benda-luar-angkasa-supermassive.md",
+      "title": "Teropong Kosmik dan Misteri Obesitas Galaksi",
+      "path": "chatgpt/benda/Teropong/teropong-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.239136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-berenang.md",
+      "title": "Perburuan Teropong Hilang di Tengah Kolam Renang Teraneh di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.239136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-berita-dunia.md",
+      "title": "Konspirasi Teropong dan Peramal Palsu",
+      "path": "chatgpt/benda/Teropong/teropong-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.240163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-berjalan-mundur.md",
+      "title": "Misteri Teropong dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Teropong/teropong-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.240163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-berkedip.md",
+      "title": "Klub Teropong Berkedip",
+      "path": "chatgpt/benda/Teropong/teropong-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.241193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-berkemah.md",
+      "title": "Perkemahan dan Teropong Misterius yang Membuat Orang Bertanya-tanya",
+      "path": "chatgpt/benda/Teropong/teropong-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.241193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-berkeringat.md",
+      "title": "Misteri Keringat di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.242209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-berlari.md",
+      "title": "Petualangan Teropong di Balik Bukit",
+      "path": "chatgpt/benda/Teropong/teropong-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.242209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bernyanyi.md",
+      "title": "Misteri Teropong di Tengah Paduan Suara",
+      "path": "chatgpt/benda/Teropong/teropong-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.243256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bersih-bersih-mingguan.md",
+      "title": "Teropong Rahasia dan Debu yang Mengkhianati",
+      "path": "chatgpt/benda/Teropong/teropong-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.243256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bersin.md",
+      "title": "Teropong Bersin dan Teori Konspirasi Paling Menular di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.244281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-beruang.md",
+      "title": "Sehari di Kebun Binatang: Teropong, Beruang, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.244281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bicara-cepat.md",
+      "title": "Teropong dan Monolog Super Cepat di Tengah Misteri Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.245312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bintang-jatuh.md",
+      "title": "Rencana Brilian yang Hampir Tidak Brilian",
+      "path": "chatgpt/benda/Teropong/teropong-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.245312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bintang-laut.md",
+      "title": "Observasi Bintang Laut dan Misteri Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.246337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-biografi.md",
+      "title": "Biografi Misterius di Balik Lensa Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.246337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bioluminescence.md",
+      "title": "Misteri Teropong dan Cahaya Biru yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Teropong/teropong-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.247362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-biskuit.md",
+      "title": "Klub Observasi Rahasia dan Misteri Biskuit yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.247362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bisnis-kripto-abal-abal.md",
+      "title": "Teropong dan Koin Digital Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.248387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-bola-plastik.md",
+      "title": "Pengintai Bola Plastik di Tengah Kota",
+      "path": "chatgpt/benda/Teropong/teropong-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.248387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bonus-pembelian.md",
+      "title": "Penemuan Polisi Galaksi dan Bonus yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.249418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-buah-ara.md",
+      "title": "Buah Ara di Ujung Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.249418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-buah-labu.md",
+      "title": "Misteri Teropong dan Labu di Ladang Tersembunyi",
+      "path": "chatgpt/benda/Teropong/teropong-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.250498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-buah-segar.md",
+      "title": "Teropong Buah Segar dan Misteri di Ladang Tropis",
+      "path": "chatgpt/benda/Teropong/teropong-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.250498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-budaya-amerika-americana.md",
+      "title": "Misteri Teropong di Festival Labu",
+      "path": "chatgpt/benda/Teropong/teropong-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.251532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-budaya-jepang.md",
+      "title": "Teropong di Festival Daun Jatuh",
+      "path": "chatgpt/benda/Teropong/teropong-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.251532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-budaya-mesir-kuno.md",
+      "title": "Misteri Teropong Firaun dan Konsep Liburan Abadi",
+      "path": "chatgpt/benda/Teropong/teropong-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.252553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-budaya-mesopotamia-kuno.md",
+      "title": "Teropong Misterius dan Tablet Sumeria yang Salah Tafsir",
+      "path": "chatgpt/benda/Teropong/teropong-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.252553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-budaya-viking.md",
+      "title": "Teropong Rahasia Jarl Hjalmar",
+      "path": "chatgpt/benda/Teropong/teropong-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.253583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Misterius untuk Melihat yang Tak Terlihat",
+      "path": "chatgpt/benda/Teropong/teropong-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.253583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Teropong Kebetulan",
+      "path": "chatgpt/benda/Teropong/teropong-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.254608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-burung-bangau.md",
+      "title": "Misteri Burung Bangau dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.254608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-burung-merak.md",
+      "title": "Burung Merak di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.255633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-burung-merpati-pos.md",
+      "title": "Misteri Teropong dan Burung Merpati Pos yang Tersinggung",
+      "path": "chatgpt/benda/Teropong/teropong-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.255633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-burung-pemakan-bangkai.md",
+      "title": "Observasi Burung dengan Sentuhan Drama yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.255633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-burung-unta.md",
+      "title": "Teropong Burung Unta dan Misteri di Lapangan Golf",
+      "path": "chatgpt/benda/Teropong/teropong-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.256658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-cabai.md",
+      "title": "Rahasia Teropong Cabai dan Kompetisi Kejuaraan Pedas",
+      "path": "chatgpt/benda/Teropong/teropong-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.256658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-catatan-kecil.md",
+      "title": "Misteri Teropong dan Catatan Kecil di Tengah Festival Layang-Layang",
+      "path": "chatgpt/benda/Teropong/teropong-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.257688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-cegukan.md",
+      "title": "Klub Teropong dan Kasus Cegukan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Teropong/teropong-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.257688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-cerita-The-Lord-of-the-Rings.md",
+      "title": "Teropong Ajaib dan Misi Menyelamatkan Cincin di Toko Buku Bekas",
+      "path": "chatgpt/benda/Teropong/teropong-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.258713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-cerita-pendek.md",
+      "title": "Teropong Misterius dan Kisah Tak Terduga di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.258713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-cerobong-asap.md",
+      "title": "Misteri Asap yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Teropong/teropong-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.259738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-daging-sapi-wagyu-termahal.md",
+      "title": "Petualangan Wagyu dan Teropong Paling Aneh di Kota",
+      "path": "chatgpt/benda/Teropong/teropong-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.259738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-danau.md",
+      "title": "Misteri Danau dan Teropong yang Tidak Pernah Fokus",
+      "path": "chatgpt/benda/Teropong/teropong-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.260762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-daur-ulang.md",
+      "title": "Teropong Misterius dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Teropong/teropong-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.260762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-desain-font.md",
+      "title": "Font Misterius di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.261794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-desain-logo.md",
+      "title": "Klub Rahasia Desain Logo dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.261794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-dinding-tembok.md",
+      "title": "Misteri di Balik Tembok dan Teropong yang Salah Fokus",
+      "path": "chatgpt/benda/Teropong/teropong-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.262810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-donasisumbangan.md",
+      "title": "Teropong Amal dan Misteri Tukang Parkir",
+      "path": "chatgpt/benda/Teropong/teropong-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.262810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-dosen-filsafat.md",
+      "title": "Teropong, Dosen Filsafat, dan Misteri Semesta yang Terlalu Dekat",
+      "path": "chatgpt/benda/Teropong/teropong-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.263838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-drama-berseri.md",
+      "title": "Teropong Pengintip Drama Kehidupan",
+      "path": "chatgpt/benda/Teropong/teropong-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.263838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-drama-sekolah.md",
+      "title": "Teropong Misterius dan Kompetisi Lensa Terang",
+      "path": "chatgpt/benda/Teropong/teropong-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.264865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-drum-alat-musik.md",
+      "title": "Konser Langit yang Tak Sengaja",
+      "path": "chatgpt/benda/Teropong/teropong-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.264865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-ekonomi-global.md",
+      "title": "Teropong yang Melihat Masa Depan Ekonomi",
+      "path": "chatgpt/benda/Teropong/teropong-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.264865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ensiklopedia.md",
+      "title": "Misteri Teropong dan Ensiklopedia yang Menyebalkan",
+      "path": "chatgpt/benda/Teropong/teropong-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.266036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-es-krim.md",
+      "title": "Penyidik Teropong dan Misteri Sundae yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.266036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-es-teh.md",
+      "title": "Rahasia Es Teh di Bawah Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.267069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-etalase-toko.md",
+      "title": "Teropong Misterius dan Etalase yang Terlalu Jujur",
+      "path": "chatgpt/benda/Teropong/teropong-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.267069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-fairytaledongeng.md",
+      "title": "Misteri Teropong dan Kerajaan yang Tersesat",
+      "path": "chatgpt/benda/Teropong/teropong-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.268090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-fans-club.md",
+      "title": "Kacamata untuk Memata-matai Klub Fans Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.268090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Kacamata Ajaib di Pantai Selancar",
+      "path": "chatgpt/benda/Teropong/teropong-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.269120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-film-berbiaya-murah.md",
+      "title": "Petualangan Pasangan Sutradara dan Teropong Mewah",
+      "path": "chatgpt/benda/Teropong/teropong-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.269120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-film-kartun.md",
+      "title": "Klub Teropong dan Insiden Kartun yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.270154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-firaun-mesir.md",
+      "title": "Misteri Teropong Firaun dan Pandangan yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.270154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-fosil.md",
+      "title": "Misteri Fosil Kerang di Bukit Pelangi",
+      "path": "chatgpt/benda/Teropong/teropong-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.271179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-funitur-jenis-baru.md",
+      "title": "Kompetisi Kursi dan Teropong Terkutuk",
+      "path": "chatgpt/benda/Teropong/teropong-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.271179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-galaksi-bintang.md",
+      "title": "Teropong Ajaib dan Pertemuan Klub Astronomi yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.272203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-game-komputer.md",
+      "title": "Konspirasi Berlubang Piringan",
+      "path": "chatgpt/benda/Teropong/teropong-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.272203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gang-kecil.md",
+      "title": "Misteri Teropong di Gang Sempit",
+      "path": "chatgpt/benda/Teropong/teropong-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.272203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-garam-himalaya.md",
+      "title": "Klub Teropong dan Garam Himalaya",
+      "path": "chatgpt/benda/Teropong/teropong-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.273228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-gas-mulia.md",
+      "title": "Teropong Ajaib dan Gas Mulia yang Malu-Malu",
+      "path": "chatgpt/benda/Teropong/teropong-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.273228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-gaun-malam.md",
+      "title": "Malam Gala, Teropong, dan Misteri Si Pencuri Ikan",
+      "path": "chatgpt/benda/Teropong/teropong-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.274258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gaya-hidup-alternatif.md",
+      "title": "Teropong Super dan Sekte Vegetarian yang Terobsesi dengan Komet",
+      "path": "chatgpt/benda/Teropong/teropong-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.274258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-gaya-potongan-rambut.md",
+      "title": "Misteri Teropong Rambut di Toko Pangkas Pak Johan",
+      "path": "chatgpt/benda/Teropong/teropong-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.275283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-gedung-bertingkat.md",
+      "title": "Misteri Teropong di Lantai 53",
+      "path": "chatgpt/benda/Teropong/teropong-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.275283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gelembung-sabun.md",
+      "title": "Klub Teropong dan Gelembung Sabun yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.276308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-geografi.md",
+      "title": "Pemandangan dari Bukit Salah Kaprah",
+      "path": "chatgpt/benda/Teropong/teropong-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.276308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gerakan-lambat.md",
+      "title": "Kecepatan Rendah dan Teropong Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.277332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gerhana-bulan.md",
+      "title": "Malam di Atas Bukit dengan Teropong Hebat",
+      "path": "chatgpt/benda/Teropong/teropong-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.277332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gerimis.md",
+      "title": "Teropong Gerimis dan Misteri Kursi Taman",
+      "path": "chatgpt/benda/Teropong/teropong-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.278363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-gitar.md",
+      "title": "Misteri Teropong yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Teropong/teropong-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.278363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Teropong Berkekuatan Super",
+      "path": "chatgpt/benda/Teropong/teropong-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.279387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gosip-selebriti.md",
+      "title": "Misteri Teropong dan Gosip di Balik Balkon",
+      "path": "chatgpt/benda/Teropong/teropong-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.279387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-gunung-berapi.md",
+      "title": "Misteri Teropong Vulkanik dan Seminar Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.280411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-halilintar.md",
+      "title": "Teropong Halilintar dan Klub Pengamat Cuaca",
+      "path": "chatgpt/benda/Teropong/teropong-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.280411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-halte-bus.md",
+      "title": "Halte Bus dan Teropong Penuh Kejutan",
+      "path": "chatgpt/benda/Teropong/teropong-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.281493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-hantu.md",
+      "title": "Klub Teropong dan Misteri Hantu di Atas Genteng",
+      "path": "chatgpt/benda/Teropong/teropong-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.281493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-harapan.md",
+      "title": "Harapan di Balik Teropong Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.282516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-harmonika.md",
+      "title": "Operasi Rahasia Harmonika dan Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.282516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-harta-karun.md",
+      "title": "Petualangan Norbert dan Teropong yang Salah Arah",
+      "path": "chatgpt/benda/Teropong/teropong-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.283537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-helm.md",
+      "title": "Helm Visioner dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.283537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-hewan-purba.md",
+      "title": "Kebun Binatang Rahasia dan Teropong Peninggalan Kuno",
+      "path": "chatgpt/benda/Teropong/teropong-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.284561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-hujan-es.md",
+      "title": "Misteri Teropong dan Hujan Es yang Datang Tepat Waktu",
+      "path": "chatgpt/benda/Teropong/teropong-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.284561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-hukum-fisika.md",
+      "title": "Teropong dan Rahasia Fisika di Balik Kursi Taman",
+      "path": "chatgpt/benda/Teropong/teropong-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.285586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Pria dengan Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.285586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-hutan-lebat.md",
+      "title": "Perburuan Cacing Mitos dengan Teropong di Hutan Lebat",
+      "path": "chatgpt/benda/Teropong/teropong-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.286617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-hutan-yang-lebat.md",
+      "title": "Kejadian Aneh di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.286617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ikan-asin.md",
+      "title": "Teropong dan Ikan Asin dalam Perburuan Misteri yang Salah Sasaran",
+      "path": "chatgpt/benda/Teropong/teropong-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.287642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-ikan-hias.md",
+      "title": "Misteri Akuarium dan Teropong Tak Berguna",
+      "path": "chatgpt/benda/Teropong/teropong-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.287642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ikan-hiu.md",
+      "title": "Teropong Rahasia dan Hiu yang Salah Paham",
+      "path": "chatgpt/benda/Teropong/teropong-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.287642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ikan-mas.md",
+      "title": "Misteri Teropong dan Ikan Mas yang Tak Pernah Diharapkan",
+      "path": "chatgpt/benda/Teropong/teropong-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.288666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-isi-dompet.md",
+      "title": "Konspirasi Teropong dan Dompet yang Terlupakan",
+      "path": "chatgpt/benda/Teropong/teropong-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.289697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-isi-kulkas.md",
+      "title": "Misteri Teropong dan Kulkas yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Teropong/teropong-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.289697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-isyarat-tangan.md",
+      "title": "Konspirasi Teropong dan Isyarat Tangan di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.290732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-iuran-warga.md",
+      "title": "Komite Teropong dan Rahasia Warga",
+      "path": "chatgpt/benda/Teropong/teropong-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.290732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-jalan-buntu.md",
+      "title": "Teropong Misterius di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Teropong/teropong-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.291757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-jasa-pencucian.md",
+      "title": "Pemilik Jasa Cuci dan Misteri Pelanggan Bertopi",
+      "path": "chatgpt/benda/Teropong/teropong-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.291757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Atap Gedung Kantor",
+      "path": "chatgpt/benda/Teropong/teropong-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.292782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-joged-dangdut.md",
+      "title": "Teropong Dangdut dan Misteri Panggung Tersembunyi",
+      "path": "chatgpt/benda/Teropong/teropong-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.292782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-junk-food.md",
+      "title": "Malam Kebingungan di Warung Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.293807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kabut-tebal.md",
+      "title": "Teropong, Kabut Tebal, dan Misteri Menara Jam Tua",
+      "path": "chatgpt/benda/Teropong/teropong-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.293807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kacamata-baca.md",
+      "title": "Investigasi Optik Paling Kacau",
+      "path": "chatgpt/benda/Teropong/teropong-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.294837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kacamata.md",
+      "title": "Misteri di Balik Teropong dan Kacamata",
+      "path": "chatgpt/benda/Teropong/teropong-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.294837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kaligrafi.md",
+      "title": "Misteri Kaligrafi dan Teropong yang Tidak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.295863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kamus.md",
+      "title": "Misteri Kamus dan Teropong di Kota Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.296978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kantin-sekolah.md",
+      "title": "Fenomena Teropong Kantin dan Misteri Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Teropong/teropong-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.297996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kantong-baju.md",
+      "title": "Misteri Teropong dan Kantong Baju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.297996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kapal-karam.md",
+      "title": "Misteri Teropong dan Kapal Karam di Teluk Yang Salah",
+      "path": "chatgpt/benda/Teropong/teropong-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.299020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kapal-pesiar.md",
+      "title": "Misteri Teropong dan Kapal Pesiar Lima Lantai",
+      "path": "chatgpt/benda/Teropong/teropong-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.300044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kapal-selam.md",
+      "title": "Periskop yang Melihat Masa Depan",
+      "path": "chatgpt/benda/Teropong/teropong-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.300044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-karakter-NPC.md",
+      "title": "Misteri Teropong yang Mengerikan Namun Tak Begitu Penting",
+      "path": "chatgpt/benda/Teropong/teropong-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.301069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kaset-pita.md",
+      "title": "Kaset Pita dan Teropong di Tengah Kekacauan Kompetisi Burung",
+      "path": "chatgpt/benda/Teropong/teropong-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.301069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-keadaan-distopia.md",
+      "title": "Teropong Revolusi dan Distopia Tanpa Harapan",
+      "path": "chatgpt/benda/Teropong/teropong-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.302094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-keadaan-utopia.md",
+      "title": "Teropong Utopia yang Mempermalukan",
+      "path": "chatgpt/benda/Teropong/teropong-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.302094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kebahagiaan.md",
+      "title": "Teropong Kebahagiaan dan Misteri Senyum yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.303125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kebijakan-pajak-baru.md",
+      "title": "Pajak Penglihatan dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.303125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kebingungan.md",
+      "title": "Teropong Misterius dan Kebingungan Abadi di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.304150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kebosanan.md",
+      "title": "Petualangan Monoton di Balik Lensa",
+      "path": "chatgpt/benda/Teropong/teropong-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.305174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kebun-sayur.md",
+      "title": "Detektif Kebun Sayur dan Teropong Misteri",
+      "path": "chatgpt/benda/Teropong/teropong-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.305174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kecambah.md",
+      "title": "Revolusi Kecambah di Balik Lensa Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.305174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kedinginan.md",
+      "title": "Pengintai Beku di Balik Kabut",
+      "path": "chatgpt/benda/Teropong/teropong-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.306199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kegalauan.md",
+      "title": "Teropong Kegalauan dan Ujian Hidup di Tengah Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.307230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kegiatan-merambah-pantai.md",
+      "title": "Teropong Misterius dan Perburuan Kerang Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Teropong/teropong-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.307230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kehabisan-persediaan.md",
+      "title": "Klub Astronomi yang Kehabisan Sabar",
+      "path": "chatgpt/benda/Teropong/teropong-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.308255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kehausan.md",
+      "title": "Kehausan yang Menembus Jarak",
+      "path": "chatgpt/benda/Teropong/teropong-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.308255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kehidupan-santai.md",
+      "title": "Teropong Misterius dan Filosofi Santai Pak Sumarno",
+      "path": "chatgpt/benda/Teropong/teropong-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.309279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kekenyangan.md",
+      "title": "Teropong Kebesaran dan Kebodohan di Tengah Festival Makan",
+      "path": "chatgpt/benda/Teropong/teropong-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.309279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kelaparan.md",
+      "title": "Teropong Misterius yang Membawa Petaka",
+      "path": "chatgpt/benda/Teropong/teropong-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.310304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kelelawar.md",
+      "title": "Klub Teropong Malam dan Misteri Kelelawar yang Tersinggung",
+      "path": "chatgpt/benda/Teropong/teropong-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.310304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kelomanghermit-crab.md",
+      "title": "Kelomang dan Teropong Penyebab Kegaduhan di Pantai Selatan",
+      "path": "chatgpt/benda/Teropong/teropong-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.311352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kendang-alat-musik.md",
+      "title": "Kompetisi Teropong dan Kendang",
+      "path": "chatgpt/benda/Teropong/teropong-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.311352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kepanasan.md",
+      "title": "Petualangan Teropong Misterius dan Keringat Tanpa Henti",
+      "path": "chatgpt/benda/Teropong/teropong-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.312574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kepiting.md",
+      "title": "Kepiting-Kepiting dan Teropong Misterius di Pantai Mirador",
+      "path": "chatgpt/benda/Teropong/teropong-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.312574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Internasional Teleskop dan Kerang",
+      "path": "chatgpt/benda/Teropong/teropong-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.313591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-keripik.md",
+      "title": "Misteri Teropong dan Keripik di Atap Komplek",
+      "path": "chatgpt/benda/Teropong/teropong-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.313591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kerupuk.md",
+      "title": "Kompetisi Teropong dan Kerupuk Sabtu Pagi",
+      "path": "chatgpt/benda/Teropong/teropong-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.313591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kesepian.md",
+      "title": "Teropong Kesepian dan Misteri di Balkon",
+      "path": "chatgpt/benda/Teropong/teropong-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.314612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kisah-petualangan.md",
+      "title": "Teropong Yang Membongkar Rahasia Lumbung Padi",
+      "path": "chatgpt/benda/Teropong/teropong-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.314612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kliping-berita.md",
+      "title": "Klub Teropong dan Kasus Kliping Berita yang Aneh",
+      "path": "chatgpt/benda/Teropong/teropong-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.315642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-koboi.md",
+      "title": "Teropong Koboi dan Misteri Tak Terduga di Padang Kaktus",
+      "path": "chatgpt/benda/Teropong/teropong-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.315642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-koleksi-perangko.md",
+      "title": "Klub Teropong dan Perangko: Misteri di Balik Jendela",
+      "path": "chatgpt/benda/Teropong/teropong-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.316667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kombinasi-warna.md",
+      "title": "Misteri Teropong dan Jaket Ungu Neon di Lapangan Golf",
+      "path": "chatgpt/benda/Teropong/teropong-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.316667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-komputer-kuantum.md",
+      "title": "Teropong Misterius dan Revolusi Komputer Kuantum",
+      "path": "chatgpt/benda/Teropong/teropong-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.317692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kopi-instan.md",
+      "title": "Misteri Teropong dan Kopi Instan di Balik Jendela Kamar",
+      "path": "chatgpt/benda/Teropong/teropong-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.317692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kosmetik.md",
+      "title": "Pencuri Lipstik di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.318716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah dan Teropong Pemecah Kebiasaan",
+      "path": "chatgpt/benda/Teropong/teropong-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.318716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-kriteria-barang-mewah.md",
+      "title": "Teropong Mewah dan Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Teropong/teropong-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.319747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kuda-terbang.md",
+      "title": "Teropong untuk Melihat Kuda yang Tidak Mau Terbang",
+      "path": "chatgpt/benda/Teropong/teropong-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.319747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kuliner-ekstrim.md",
+      "title": "Restoran Teropong dan Tragedi Sup Vulkanik",
+      "path": "chatgpt/benda/Teropong/teropong-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.320772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kunang-kunang.md",
+      "title": "Teropong yang Menolak Fokus",
+      "path": "chatgpt/benda/Teropong/teropong-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.320772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kura-kura.md",
+      "title": "Teropong Misterius dan Kompetisi Kura-Kura Super Cepat",
+      "path": "chatgpt/benda/Teropong/teropong-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.320772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-kursi-yg-nyaman.md",
+      "title": "Klub Pengintai Sofa: Sebuah Revolusi Santai",
+      "path": "chatgpt/benda/Teropong/teropong-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.321797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lagu-pengantar-tidur.md",
+      "title": "Malam Misterius di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.321797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Teropong di Balik Konspirasi Langit Gelap",
+      "path": "chatgpt/benda/Teropong/teropong-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.322821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Teropong Ajaib (Namun Tidak Ajaib Sama Sekali)",
+      "path": "chatgpt/benda/Teropong/teropong-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.322821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lauk-pauk.md",
+      "title": "Pengamatan Rahasia di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Teropong/teropong-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.323852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-laut-dalam.md",
+      "title": "Pelatihan Rahasia untuk Hidup di Laut Dalam",
+      "path": "chatgpt/benda/Teropong/teropong-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.323852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lelucon.md",
+      "title": "Teropong Ajaib di Tengah Kota",
+      "path": "chatgpt/benda/Teropong/teropong-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.324877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-lemari-besi.md",
+      "title": "Konspirasi Klub Teropong dan Kode Lemari Besi",
+      "path": "chatgpt/benda/Teropong/teropong-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.324877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-libur-panjang.md",
+      "title": "Libur Panjang dan Teropong Misterius di Tepi Pantai",
+      "path": "chatgpt/benda/Teropong/teropong-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.324877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Teropong yang Tidak Berguna",
+      "path": "chatgpt/benda/Teropong/teropong-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.325901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lukisan-abstrak.md",
+      "title": "Teropong Kritis dan Misteri Lukisan Paling Abstrak di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.326944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lukisan-gua.md",
+      "title": "Kejadian Aneh di Balik Teropong dan Lukisan Gua",
+      "path": "chatgpt/benda/Teropong/teropong-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.326944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-lumba-lumba.md",
+      "title": "Teropong Lumba-Lumba dan Kebijakan Kota yang Rumit",
+      "path": "chatgpt/benda/Teropong/teropong-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.328026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-lupa.md",
+      "title": "Teropong Lupa dan Sang Detektif yang Tidak Ingat Apa-Apa",
+      "path": "chatgpt/benda/Teropong/teropong-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.328026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-makan.md",
+      "title": "Restoran dengan Pemandangan Jelas ke Piring Orang Lain",
+      "path": "chatgpt/benda/Teropong/teropong-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.329051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-makanan-fermentasi.md",
+      "title": "Misteri Kimchi dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.329051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-mandi.md",
+      "title": "Misteri Teropong di Kamar Mandi",
+      "path": "chatgpt/benda/Teropong/teropong-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.330075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-manusia-masa-depan.md",
+      "title": "Masa Depan yang Sempit Melalui Lensa Besar",
+      "path": "chatgpt/benda/Teropong/teropong-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.330075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-manusia-purba.md",
+      "title": "Misteri Teropong dan Manusia Purba di Bukit Punggung Gajah",
+      "path": "chatgpt/benda/Teropong/teropong-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.331099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-marketing.md",
+      "title": "Teropong dan Strategi Marketing Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.331099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-martabak.md",
+      "title": "Misteri Teropong dan Martabak Malam Kamis",
+      "path": "chatgpt/benda/Teropong/teropong-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.332129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-mata-uang-kuno.md",
+      "title": "Rahasia Teropong dan Koin Emas Tragedi Pasar Minggu",
+      "path": "chatgpt/benda/Teropong/teropong-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.332129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-matahari-terbenam.md",
+      "title": "Sunset dan Teropong yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Teropong/teropong-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.333146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-matahari-terbit.md",
+      "title": "Fenomena Aneh di Bukit Teleskop",
+      "path": "chatgpt/benda/Teropong/teropong-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.333146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-matematika.md",
+      "title": "Rahasia Teropong Aritmatika di Atap Kota",
+      "path": "chatgpt/benda/Teropong/teropong-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.334167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-memasak.md",
+      "title": "Rahasia Resep yang Tertangkap Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.334167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-membaca-terbalik.md",
+      "title": "Misteri Teropong dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Teropong/teropong-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.335191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-membaca.md",
+      "title": "Seseorang Membaca Buku di Ujung Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.335191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-mengantuk.md",
+      "title": "Insiden Teropong di Tengah Kantuk Massal",
+      "path": "chatgpt/benda/Teropong/teropong-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.336222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-mengetik.md",
+      "title": "Teropong Ketikan dan Misteri Kursi Kantor",
+      "path": "chatgpt/benda/Teropong/teropong-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.336222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-menguap-ngantuk.md",
+      "title": "Teropong Insomnia Klub Tengah Malam",
+      "path": "chatgpt/benda/Teropong/teropong-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.337246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-mental-baja.md",
+      "title": "Teropong untuk Melihat Masa Depan yang Tidak Mau Dilihat",
+      "path": "chatgpt/benda/Teropong/teropong-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.337246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-mikroskop.md",
+      "title": "Klub Pengamat Dunia Mikro dan Makro",
+      "path": "chatgpt/benda/Teropong/teropong-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.338271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-mimpi-buruk.md",
+      "title": "Teropong Mimpi Buruk dan Tetangga Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.338271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-mimpi.md",
+      "title": "Teropong yang Mengintip Mimpi",
+      "path": "chatgpt/benda/Teropong/teropong-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.339295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-miniatur-hewan-plastik.md",
+      "title": "Rahasia Klub Teropong dan Hewan Plastik",
+      "path": "chatgpt/benda/Teropong/teropong-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.339295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-minuman-non-alkohol.md",
+      "title": "Minuman Non-Alkohol Terbaik untuk Mengintip Tetangga",
+      "path": "chatgpt/benda/Teropong/teropong-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.340326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-minuman-soda.md",
+      "title": "Petualangan Detektif Soda di Puncak Bukit",
+      "path": "chatgpt/benda/Teropong/teropong-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.340326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-minyak-angin.md",
+      "title": "Misteri Teropong dan Aroma Minyak Angin di Klub Astronomi Kampung Silir",
+      "path": "chatgpt/benda/Teropong/teropong-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.341367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Teropong dan Monitor CRT Hitam Putih di Atas Menara Air",
+      "path": "chatgpt/benda/Teropong/teropong-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.341367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-msg-monosodium-glutamat.md",
+      "title": "Misteri Teropong dan Bubuk Penyedap Rasa",
+      "path": "chatgpt/benda/Teropong/teropong-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.342391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-mumi-mesir.md",
+      "title": "Rahasia Teropong dan Kegelisahan Mumi dalam Museum Kota Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.343465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-musik-instrumental.md",
+      "title": "Konser di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.343465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-musim-gugur.md",
+      "title": "Teropong Misterius di Tengah Dedauan Gugur",
+      "path": "chatgpt/benda/Teropong/teropong-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.344551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-nada-musik.md",
+      "title": "Simfoni di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.344551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-nafsu-makan.md",
+      "title": "Teropong dan Misteri Restoran Puncak Bukit",
+      "path": "chatgpt/benda/Teropong/teropong-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.345572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-nasi.md",
+      "title": "Konspirasi Nasi dan Teropong di Balik Jendela",
+      "path": "chatgpt/benda/Teropong/teropong-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.345572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-naskah-kuno.md",
+      "title": "Misteri Teropong dan Naskah Kuno di Tepi Bukit",
+      "path": "chatgpt/benda/Teropong/teropong-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.346597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-nelayan.md",
+      "title": "Misteri Teropong Emas dan Nelayan Berjaket Ungu",
+      "path": "chatgpt/benda/Teropong/teropong-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.346597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-nostalgia.md",
+      "title": "Rahasia Jendela Depan dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.347622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-novel-klasik.md",
+      "title": "Misteri Teropong dan Klub Pembaca yang Terlalu Serius",
+      "path": "chatgpt/benda/Teropong/teropong-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.347622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-obat-batuk-sirup.md",
+      "title": "Pemandangan Misterius di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.348718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-obat-nyamuk.md",
+      "title": "Misteri Teropong dan Obat Nyamuk di Malam Berangin",
+      "path": "chatgpt/benda/Teropong/teropong-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.349746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-olahraga-tinju.md",
+      "title": "Petinju dengan Teropong di Tangan",
+      "path": "chatgpt/benda/Teropong/teropong-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.349746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-otak-yang-cerdas.md",
+      "title": "Misteri Teropong yang Bisa Memahami Pikiran",
+      "path": "chatgpt/benda/Teropong/teropong-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.350770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Kuda Laut dan Teropong Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.350770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-papan-reklame.md",
+      "title": "Misteri Papan Reklame dan Teropong yang Menyesatkan",
+      "path": "chatgpt/benda/Teropong/teropong-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.351795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-paracetamol.md",
+      "title": "Seminar Kesehatan, Teropong, dan Konspirasi Paracetamol",
+      "path": "chatgpt/benda/Teropong/teropong-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.352825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Konspirasi Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.352825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pedang-plastik.md",
+      "title": "Detektif Teropong dan Ksatria Pedang Plastik",
+      "path": "chatgpt/benda/Teropong/teropong-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.353850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pejalan-kaki.md",
+      "title": "Misteri Teropong di Tanjakan Pejalan Kaki",
+      "path": "chatgpt/benda/Teropong/teropong-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.354875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pelangi-sore.md",
+      "title": "Kejadian Misterius di Balik Pelangi Sore",
+      "path": "chatgpt/benda/Teropong/teropong-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.355900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pembaca-berita.md",
+      "title": "Berita dari Dunia Seberang Taman",
+      "path": "chatgpt/benda/Teropong/teropong-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.355900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-penemuan-bersejarah.md",
+      "title": "Misteri Lensa Kuno di Toko Barang Antik",
+      "path": "chatgpt/benda/Teropong/teropong-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.356955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pengetahuan-trivia.md",
+      "title": "Klub Teropong dan Fakta Sepele yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.356955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-penggemukan-ternak.md",
+      "title": "Misteri Penggemukan Ternak dan Teropong Ajaib Desa Ngawur",
+      "path": "chatgpt/benda/Teropong/teropong-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.357989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-penghuni-apartemen.md",
+      "title": "Misteri Teropong dan Apartemen di Samping Toko Roti",
+      "path": "chatgpt/benda/Teropong/teropong-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.359077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-penghuni-gua.md",
+      "title": "Misteri Teropong dan Penghuni Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.359077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-penjual-kaki-lima.md",
+      "title": "Petualangan Teropong dan Penjual Kaki Lima yang Salah Paham",
+      "path": "chatgpt/benda/Teropong/teropong-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.360102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-penyakit-karangan.md",
+      "title": "Petualangan Dokter Karangan dan Teropong Ajaibnya",
+      "path": "chatgpt/benda/Teropong/teropong-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.360102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-penyu.md",
+      "title": "Operasi Penyu dan Misteri Teropong Gigantis",
+      "path": "chatgpt/benda/Teropong/teropong-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.361133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perang-makanan.md",
+      "title": "Perang Makanan dan Teropong Ajaib di Balik Bukit Kentang",
+      "path": "chatgpt/benda/Teropong/teropong-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.361133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Teropong Ghaib",
+      "path": "chatgpt/benda/Teropong/teropong-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.362158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-perbaikan-jalan.md",
+      "title": "Operasi Teropong di Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Teropong/teropong-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.362158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perbaikan-rumah.md",
+      "title": "Renovasi yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.363183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-percabangan-jalan-yang-membingungkan.md",
+      "title": "Teropong Misterius dan Simfoni Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.364207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perikanan.md",
+      "title": "Misteri Teropong dan Ikan yang Selalu Tertawa",
+      "path": "chatgpt/benda/Teropong/teropong-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.364207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perisa-makanan-buatan.md",
+      "title": "Misteri Teropong Rasa Perisa Ayam Goreng",
+      "path": "chatgpt/benda/Teropong/teropong-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.365238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perjalaman-antariksa.md",
+      "title": "Misi Teropong dan Rahasia Bintang Berjalan",
+      "path": "chatgpt/benda/Teropong/teropong-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.366251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perjalanan-darat.md",
+      "title": "Perjalanan Besar Melacak Kambing yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.367261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perjalanan-laut.md",
+      "title": "Teropong Misterius dan Kapten Kapal yang Bersumpah",
+      "path": "chatgpt/benda/Teropong/teropong-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.368269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-perjalanan-udara.md",
+      "title": "Teropong Misterius di Penerbangan 302",
+      "path": "chatgpt/benda/Teropong/teropong-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.369282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-permainan-kartu.md",
+      "title": "Klub Kartu dan Misteri Teropong Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.369282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-permainan-sulap.md",
+      "title": "Rahasia Teropong Ajaib dan Sulap yang Tak Sengaja",
+      "path": "chatgpt/benda/Teropong/teropong-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.370711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-permainan-ular-tangga.md",
+      "title": "Teropong dan Ular Tangga di Tengah Kehebohan Kompetisi Ilmiah",
+      "path": "chatgpt/benda/Teropong/teropong-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.370711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-permen-coklat.md",
+      "title": "Teropong dan Permen Coklat: Sebuah Investigasi Manis",
+      "path": "chatgpt/benda/Teropong/teropong-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.371742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-permen-rasa-baru.md",
+      "title": "Konspirasi Permen dan Teropong Rahasia",
+      "path": "chatgpt/benda/Teropong/teropong-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.371742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-persaingan-antar-kementrian.md",
+      "title": "Teropong Rahasia dan Kompetisi Terbesar Antar Kementerian",
+      "path": "chatgpt/benda/Teropong/teropong-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.372754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan Teropong dan Keledai-Bebek di Kebun Eksperimental",
+      "path": "chatgpt/benda/Teropong/teropong-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.373765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Hebat di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.373765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pesawat-antik.md",
+      "title": "Misteri Teropong dan Pesawat Antik di Lapangan Kentang",
+      "path": "chatgpt/benda/Teropong/teropong-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.374812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pesta-tidak-jelas.md",
+      "title": "Teropong dan Misteri Pesta yang Tak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Teropong/teropong-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.374812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-peta-dunia.md",
+      "title": "Misteri Geopolitik di Balik Teropong dan Peta Dunia",
+      "path": "chatgpt/benda/Teropong/teropong-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.375826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-petir-menyambar.md",
+      "title": "Teropong Sang Jenius dan Petir di Tengah Kompetisi",
+      "path": "chatgpt/benda/Teropong/teropong-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.375826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-piano.md",
+      "title": "Konser Piano Melawan Kecurigaan Optik",
+      "path": "chatgpt/benda/Teropong/teropong-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.376839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pikiran.md",
+      "title": "Misteri Teropong yang Membaca Pikiran",
+      "path": "chatgpt/benda/Teropong/teropong-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.376839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pintu-gerbang.md",
+      "title": "Teropong Misterius dan Pintu Gerbang Penuh Janji",
+      "path": "chatgpt/benda/Teropong/teropong-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.377856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.377856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pisau.md",
+      "title": "Kompetisi Teropong dan Pisau di Desa Sumur Kalong",
+      "path": "chatgpt/benda/Teropong/teropong-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.378869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pistol-air.md",
+      "title": "Klub Rahasia Pengintai dan Pistol Air",
+      "path": "chatgpt/benda/Teropong/teropong-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.378869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pizza.md",
+      "title": "Rahasia Terbesar dalam Dunia Pengamatan Langit",
+      "path": "chatgpt/benda/Teropong/teropong-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.379874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-plester-luka.md",
+      "title": "Misteri Teropong di Festival Plester Nasional",
+      "path": "chatgpt/benda/Teropong/teropong-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.379874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pohon-tertinggi.md",
+      "title": "Kompetisi Teropong Nasional dan Pohon yang Tak Pernah Mau Kerja Sama",
+      "path": "chatgpt/benda/Teropong/teropong-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.379874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-politik-nasional.md",
+      "title": "Teropong Kebenaran dan Pidato yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.380880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-pomade.md",
+      "title": "Konspirasi Pomade dan Teropong di Kota Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.380880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-poster-pengumuman.md",
+      "title": "Misteri Poster Hilang di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.381888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-printer-makanan-3D.md",
+      "title": "Rahasia Sandwich Berlapis 35 Dimensi Rasa",
+      "path": "chatgpt/benda/Teropong/teropong-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.381888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-procrastination.md",
+      "title": "Teropong Pengintai yang Terlalu Serius",
+      "path": "chatgpt/benda/Teropong/teropong-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.382893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-protein-shake.md",
+      "title": "Klub Observasi Bulan dan Protein Shake yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Teropong/teropong-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.383898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-pupuk-kandang.md",
+      "title": "Misteri Klub Teropong dan Pupuk Kandang",
+      "path": "chatgpt/benda/Teropong/teropong-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.383898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-putri-duyung.md",
+      "title": "Teropong dan Putri Duyung di Tengah Kompetisi Pengamatan Burung",
+      "path": "chatgpt/benda/Teropong/teropong-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.384911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rakit.md",
+      "title": "Teropong dan Rakit sebagai Pusat Investigasi Komedi",
+      "path": "chatgpt/benda/Teropong/teropong-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.384911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengatur Arah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.385927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rambut-palsu.md",
+      "title": "Operasi Rahasia di Balik Jendela Kaca",
+      "path": "chatgpt/benda/Teropong/teropong-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.385927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ramuan-minuman.md",
+      "title": "Ramuan Misterius dan Teropong Penuh Rahasia",
+      "path": "chatgpt/benda/Teropong/teropong-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.386953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ransum-makanan.md",
+      "title": "Teropong, Ransum, dan Sekelompok Pengamat Burung yang Lapar",
+      "path": "chatgpt/benda/Teropong/teropong-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.386953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rasa-malas.md",
+      "title": "Misteri Teropong yang Membongkar Kejahatan Malas",
+      "path": "chatgpt/benda/Teropong/teropong-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.387975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rasa-penasaran.md",
+      "title": "Misteri Teropong di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.387975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rasi-bintang.md",
+      "title": "Klub Astrologi dan Misteri Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.388999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rawa-yang-seram.md",
+      "title": "Teropong Tamasya dan Misteri Rawa yang Licik",
+      "path": "chatgpt/benda/Teropong/teropong-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.388999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-rejeki-nomplok.md",
+      "title": "Lensa Keberuntungan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Teropong/teropong-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.388999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-reklamasi-pantai.md",
+      "title": "Teropong dan Rahasia Reklamasi Pantai",
+      "path": "chatgpt/benda/Teropong/teropong-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.390104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-rempah-rempah.md",
+      "title": "Misteri Teropong dan Rahasia Bubuk Kapulaga",
+      "path": "chatgpt/benda/Teropong/teropong-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.390104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-rental-kendaraan-aneh.md",
+      "title": "Ketika Teropong dan Rental Skuter Jadi Sumber Masalah Nasional",
+      "path": "chatgpt/benda/Teropong/teropong-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.391122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-resep-nenek.md",
+      "title": "Misteri Teropong dan Resep Rahasia Nenek di Atap Kota",
+      "path": "chatgpt/benda/Teropong/teropong-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.391122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-restoran.md",
+      "title": "Restoran dengan Menu yang Hanya Bisa Dilihat Lewat Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.392143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-ribuan-akun-gmail.md",
+      "title": "Operasi Teropong dan Gmail: Sebuah Eksperimen Sosial yang Membingungkan",
+      "path": "chatgpt/benda/Teropong/teropong-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.392143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-robot.md",
+      "title": "Pengintai Robot dan Misteri Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.393167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Teropong Tetangga",
+      "path": "chatgpt/benda/Teropong/teropong-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.393167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-rusa.md",
+      "title": "Akibat Fatal dari Teropong dan Rusa di Tengah Hutan",
+      "path": "chatgpt/benda/Teropong/teropong-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.393167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sambal-pedas.md",
+      "title": "Sambal Pedas dan Rahasia Teropong Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.394198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja, Teropong, dan Misteri Mangkuk Ramen yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.394198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sarung-tangan.md",
+      "title": "Petualangan Detektif Teropong dan Sarung Tangan di Taman Kota",
+      "path": "chatgpt/benda/Teropong/teropong-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.395223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-science-fiction.md",
+      "title": "Teropong Misterius yang Memahami Bahasa Alien",
+      "path": "chatgpt/benda/Teropong/teropong-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.395223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sejarah.md",
+      "title": "Penemuan Hebat di Balik Teropong Kuno",
+      "path": "chatgpt/benda/Teropong/teropong-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.396248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia untuk Para Calon Penjahat Super Jenius",
+      "path": "chatgpt/benda/Teropong/teropong-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.396248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-selfie.md",
+      "title": "Teropong Selfie dan Misteri Jejak Sepatu",
+      "path": "chatgpt/benda/Teropong/teropong-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.397272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-semak-belukar.md",
+      "title": "Misteri Teropong dan Semak Belukar yang Memikat",
+      "path": "chatgpt/benda/Teropong/teropong-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.397272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-semboyan-perusahaan.md",
+      "title": "Petualangan Teropong dan Semboyan di Dunia Korporasi",
+      "path": "chatgpt/benda/Teropong/teropong-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.397272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-senapan-mainan.md",
+      "title": "Operasi Pengintaian Warna-Warni",
+      "path": "chatgpt/benda/Teropong/teropong-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.398303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-seniman-jalanan.md",
+      "title": "Teropong Ajaib dan Misteri Seniman Jalanan",
+      "path": "chatgpt/benda/Teropong/teropong-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.398303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Teropong yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Teropong/teropong-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.399328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sepatu-roda.md",
+      "title": "Klub Eksplorasi Kota dan Sepatu Roda Misterius",
+      "path": "chatgpt/benda/Teropong/teropong-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.399328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sepeda-onthel.md",
+      "title": "Petualangan Teropong dan Sepeda Onthel di Tengah Konspirasi Absurditas",
+      "path": "chatgpt/benda/Teropong/teropong-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.400353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-serangan-hama.md",
+      "title": "Invasi Tikus dan Teropong Halusinogenik",
+      "path": "chatgpt/benda/Teropong/teropong-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.400353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-serangga.md",
+      "title": "Misteri Besar di Balik Teropong dan Serangga",
+      "path": "chatgpt/benda/Teropong/teropong-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.401397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-siaran-radio.md",
+      "title": "Siaran Radio Misterius dan Teropong yang Menjerumuskan",
+      "path": "chatgpt/benda/Teropong/teropong-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.401397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sinar-laser.md",
+      "title": "Operasi Rahasia Pengintai Atap",
+      "path": "chatgpt/benda/Teropong/teropong-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.402427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-singkongubi.md",
+      "title": "Misteri Teropong dan Ubi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.402427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sinyal-asap.md",
+      "title": "Operasi Rahasia Teropong dan Asap",
+      "path": "chatgpt/benda/Teropong/teropong-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.403452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sirkus.md",
+      "title": "Teropong Misterius dan Tenda Sirkus yang Menghilang",
+      "path": "chatgpt/benda/Teropong/teropong-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.403452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sistem-operasi-DOS.md",
+      "title": "Operasi DOS dan Misteri di Bukit Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.404471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sketsa-wajah.md",
+      "title": "Teropong Misterius dan Sketsa yang Tak Terduga",
+      "path": "chatgpt/benda/Teropong/teropong-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.404471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Teropong Ajaib yang Sebenarnya Tidak Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.404471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-soto-jenis-baru.md",
+      "title": "Teropong Rahasia dan Soto yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.405674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sound-effects.md",
+      "title": "Misteri Besar di Bukit Kacamata",
+      "path": "chatgpt/benda/Teropong/teropong-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.405674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-spidol-warna.md",
+      "title": "Teropong dan Spidol Warna dalam Kompetisi Spionase Lingkungan",
+      "path": "chatgpt/benda/Teropong/teropong-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.406689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Teropong Ajaib dan Kunjungan Lapangan yang Hampir Berakhir Bencana",
+      "path": "chatgpt/benda/Teropong/teropong-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.406689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-suara-atau-jejak-hewan.md",
+      "title": "Misteri Teropong dan Jejak Kucing di Atap",
+      "path": "chatgpt/benda/Teropong/teropong-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.407703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-suara-bising.md",
+      "title": "Operasi Teropong dan Misteri Suara Berisik di Kebun Pak Edi",
+      "path": "chatgpt/benda/Teropong/teropong-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.407703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-suara-jangkrik.md",
+      "title": "Misteri Malam Jangkrik dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.408716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sumber-energi.md",
+      "title": "Misteri Teropong Tenaga Surya dan Kelinci yang Sangat Tahu Diri",
+      "path": "chatgpt/benda/Teropong/teropong-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.408716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-sumpit.md",
+      "title": "Warung Pinggir Jalan dan Pencarian Rahasia Besar",
+      "path": "chatgpt/benda/Teropong/teropong-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.408716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sungai.md",
+      "title": "Teropong Sungai dan Misteri Ikan yang Tidak Mau Basah",
+      "path": "chatgpt/benda/Teropong/teropong-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.409737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-sunyi-senyap.md",
+      "title": "Teropong Rahasia di Tengah Kebisuan Desa",
+      "path": "chatgpt/benda/Teropong/teropong-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.409737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-supermarket.md",
+      "title": "Teropong Ajaib dan Misteri Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Teropong/teropong-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.410768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-supernova-bintang.md",
+      "title": "Misteri Teropong dan Supernova yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Teropong/teropong-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.410768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-surat-dalam-botol.md",
+      "title": "Misteri Kepala di Balik Jendela",
+      "path": "chatgpt/benda/Teropong/teropong-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.411793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-surplus-panen.md",
+      "title": "Teropong, Surplus Panen, dan Misteri di Desa Tertutup",
+      "path": "chatgpt/benda/Teropong/teropong-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.411793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-suvenir-wisata.md",
+      "title": "Bisnis Suvenir dan Teropong yang Mengubah Nasib",
+      "path": "chatgpt/benda/Teropong/teropong-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.412817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-taman-bunga-liar.md",
+      "title": "Misteri Teropong dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Teropong/teropong-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.412817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-tambak-ikan.md",
+      "title": "Misteri Tambak Rahasia dan Teropong Ajaib (Bukan, Ini Bukan Cerita Mata-Mata)",
+      "path": "chatgpt/benda/Teropong/teropong-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.413842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-tanaman-karnivora.md",
+      "title": "Misteri Teropong dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Teropong/teropong-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.413842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tanaman-langka.md",
+      "title": "Misteri Teropong dan Tanaman Langka di Kebun Botani",
+      "path": "chatgpt/benda/Teropong/teropong-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.414872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Konspirasi Pertanian dan Teropong Berjangka Pendek",
+      "path": "chatgpt/benda/Teropong/teropong-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.414872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tanda-baca-tambahan.md",
+      "title": "Teka-Teki Tanda Baca di Bukit Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.415897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Balik Teropong",
+      "path": "chatgpt/benda/Teropong/teropong-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.415897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tarian-hujan.md",
+      "title": "Teropong dan Tarian Hujan di Tengah Kegilaan Kota",
+      "path": "chatgpt/benda/Teropong/teropong-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.415897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tas-belanja.md",
+      "title": "Perburuan Belanja yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Teropong/teropong-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.416942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tata-bahasa.md",
+      "title": "Teropong Tatabahasa dan Misteri Koma yang Hilang",
+      "path": "chatgpt/benda/Teropong/teropong-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.417966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-teka-teki.md",
+      "title": "Misteri Teropong dan Klub Pecinta Hidangan Kari",
+      "path": "chatgpt/benda/Teropong/teropong-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.417966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-telegram.md",
+      "title": "Kasus Telegram Berbau Asparagus",
+      "path": "chatgpt/benda/Teropong/teropong-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.417966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-telepati.md",
+      "title": "Teropong Telepati dan Misteri Pikiran Tetangga",
+      "path": "chatgpt/benda/Teropong/teropong-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.418997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-telur-mata-sapi.md",
+      "title": "Teropong Misterius dan Telur Mata Sapi di Balkon",
+      "path": "chatgpt/benda/Teropong/teropong-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.418997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tenaga-nuklir.md",
+      "title": "Misi Rahasia Teropong dan Reaktor Tukang Pijat",
+      "path": "chatgpt/benda/Teropong/teropong-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.420022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-tersandung.md",
+      "title": "Misteri Teropong yang Tersandung",
+      "path": "chatgpt/benda/Teropong/teropong-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.420022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-tidur.md",
+      "title": "Penemuan Hebat Klub Insomnia",
+      "path": "chatgpt/benda/Teropong/teropong-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.421148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-toko-buku-loak.md",
+      "title": "Misteri Teropong di Toko Buku Loak",
+      "path": "chatgpt/benda/Teropong/teropong-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.421148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tokoh-figuran.md",
+      "title": "Seorang Figuran dengan Teropong dan Ambisi Besar",
+      "path": "chatgpt/benda/Teropong/teropong-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.422165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Teknologi Teropong dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teropong/teropong-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.422165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-traktiran.md",
+      "title": "Traktiran Rahasia dan Teropong Ajaib di Restoran Atap Kota",
+      "path": "chatgpt/benda/Teropong/teropong-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.423191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-traktor.md",
+      "title": "Traktor yang Tidak Bisa Mundur dan Teropong Penyelamat Panen",
+      "path": "chatgpt/benda/Teropong/teropong-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.423191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-trenggiling.md",
+      "title": "Trenggiling yang Menatap Bintang",
+      "path": "chatgpt/benda/Teropong/teropong-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.424215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-tulisan-sandi.md",
+      "title": "Misteri Teropong dan Kode Rahasia di Atas Loteng",
+      "path": "chatgpt/benda/Teropong/teropong-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.424215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Teropong Sakti di Bukit Pelangi",
+      "path": "chatgpt/benda/Teropong/teropong-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.425240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-udara-pegunungan.md",
+      "title": "Misteri Pegunungan dan Teropong Ajaib",
+      "path": "chatgpt/benda/Teropong/teropong-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.425240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-ukiran-tangan.md",
+      "title": "Klub Teropong dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Teropong/teropong-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.426265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-vampir.md",
+      "title": "Vampir di Observatorium Kota Kecil",
+      "path": "chatgpt/benda/Teropong/teropong-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.426265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-vitamin-C.md",
+      "title": "Konspirasi Teropong dan Vitamin C di Balik Jendela Kamar 702",
+      "path": "chatgpt/benda/Teropong/teropong-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.426265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-waktu.md",
+      "title": "Teropong Waktu dan Misteri Jam Tangan Tua",
+      "path": "chatgpt/benda/Teropong/teropong-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.427295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-warung-pojok.md",
+      "title": "Teropong Ajaib Milik Warung Pojok",
+      "path": "chatgpt/benda/Teropong/teropong-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.428303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Panjang Di Menara Pengintai",
+      "path": "chatgpt/benda/Teropong/teropong-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.428303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teropong-wisata-alam.md",
+      "title": "Petualangan Teropong dan Misteri Burung yang Tidak Mau Terbang",
+      "path": "chatgpt/benda/Teropong/teropong-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.429625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-wisata-kota.md",
+      "title": "Wisata Kota dan Misteri Teropong Tetangga",
+      "path": "chatgpt/benda/Teropong/teropong-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.430632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-zebra.md",
+      "title": "Teori Konspirasi Zebra Bermata Empat",
+      "path": "chatgpt/benda/Teropong/teropong-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.430632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teropong-zombie.md",
+      "title": "Sebuah Teropong dan Wabah Zombie yang Tak Sengaja",
+      "path": "chatgpt/benda/Teropong/teropong-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:08.430632+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1754,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1754,
+  "lastUpdated": "2025-05-09T03:24:28.920365+00:00"
+}

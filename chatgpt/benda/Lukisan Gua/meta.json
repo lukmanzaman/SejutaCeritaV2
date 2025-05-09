@@ -1,0 +1,3512 @@
+{
+  "name": "Lukisan Gua",
+  "path": "chatgpt/benda/Lukisan Gua",
+  "files": [
+    {
+      "name": "lukisan-gua-Ayam.md",
+      "title": "Misteri Lukisan Gua dan Ayam Ilahi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.093424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Balon-Udara.md",
+      "title": "Petualangan Arkeolog Balonik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.093424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Seni Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.094382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Bantal-Guling.md",
+      "title": "Misteri Besar Gua dan Bantal Guling yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.094382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.094382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Bawang-Putih.md",
+      "title": "Rahasia Prasejarah di Balik Kultus Bawang Putih",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.095864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Bebek.md",
+      "title": "Bebek-Bebek di Balik Warna Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.096199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Beras.md",
+      "title": "Misteri Arkeolog dan Piring Nasi Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.096681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Botol-Kaca.md",
+      "title": "Misteri Lukisan Gua dan Botol Kaca yang Tidak Pernah Diminum",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.097149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.097149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Bunga-Mawar.md",
+      "title": "Rahasia Besar di Balik Lukisan Gua dan Bunga Mawar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.098150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Cendol.md",
+      "title": "Rahasia Cendol di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.098712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Cermin.md",
+      "title": "Penemuan Reflektif di Gua Batu Paling Tidak Strategis",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.098712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.098712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Daftar-belanja.md",
+      "title": "Misteri Lukisan Gua dan Daftar Belanja yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.100079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu dalam Gua Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.100079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Donat.md",
+      "title": "Penggalian Arkeologi dan Misteri Donat Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.101033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Drama-Radio.md",
+      "title": "Misteri Untaian Goresan Gua dan Frekuensi FM",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.101500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Ember-air.md",
+      "title": "Rahasia Ember dan Seni Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.101500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Gamelan.md",
+      "title": "Misteri Gamelan Gua dan Seni Abad Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.102502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Gelas.md",
+      "title": "Misteri Gelas Kuno dan Seni Gua yang Terlupakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.102869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Gudang.md",
+      "title": "Misteri Gudang Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.102869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Halaman-rumah.md",
+      "title": "Misteri Lukisan Gua di Tengah Kebun",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.102869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Ikan-tuna.md",
+      "title": "Misteri Ikan Tuna dan Karya Seni Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.103869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Menuju Gua yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.103869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Jam-Dinding.md",
+      "title": "Lukisan Gua dan Jam Dinding yang Melawan Logika Waktu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.105141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Jendela.md",
+      "title": "Sebuah Lubang Antara Masa Lalu dan Masa Kini",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.105141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Jeruk.md",
+      "title": "Jeruk di Atas Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.105896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kacang.md",
+      "title": "Komplotan Kacang dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.105896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kalkulator.md",
+      "title": "Sejarah Tidak Pernah Menghitung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.106766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kambing.md",
+      "title": "Kambing dan Misteri Goresan di Dinding",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.107238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kasur.md",
+      "title": "Misteri Kasur Berusia Tiga Puluh Ribu Tahun",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.107791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kebun-binatang.md",
+      "title": "Rahasia Lukisan Gua di Penangkaran Komodo",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.107791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Keju.md",
+      "title": "Misteri Lukisan Gua dan Keju yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.107791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kendi-Tanah-Liat.md",
+      "title": "Misteri Arkeolog dan Kendi yang Sempurna",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.109145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kentang-Goreng.md",
+      "title": "Misteri Lukisan Gua dan Revolusi Kentang Goreng",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.109145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kerajinan-tangan.md",
+      "title": "Klub Lukisan Gua dan Pemahat Sabun",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.110117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Keranjang.md",
+      "title": "Misteri Keranjang dan Lukisan Gua yang Tidak Perlu Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.110117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kereta-Api.md",
+      "title": "Misteri Kereta Api Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.110978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kertas.md",
+      "title": "Kertas di Antara Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.110978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kipas-Angin.md",
+      "title": "Misteri Angin Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.111851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.111851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Korek-Api.md",
+      "title": "Misteri Lukisan Gua dan Korek Api yang Membingungkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.111851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kue-lebaran.md",
+      "title": "Misteri Antara Lukisan Gua dan Kue Lebaran",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.113149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Warisan Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.113149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Lampu-Minyak.md",
+      "title": "Misteri Lukisan Gua dan Lampu Minyak yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.114223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Lem-Uhu.md",
+      "title": "Misteri Lukisan Gua dan Lem Uhu yang Terlalu Lengket",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.114223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Lilin.md",
+      "title": "Arkeolog yang Tersandung Lilin dan Rahasia Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.115307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Lonceng.md",
+      "title": "Konspirasi Akbar Lukisan Gua dan Lonceng Purbakala",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.115307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Madu-Murni.md",
+      "title": "Madu Murni dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.116188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Mainan-Anak-anak.md",
+      "title": "Misteri Lukisan Gua dan Invasi Mainan Plastik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.116188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Mangga.md",
+      "title": "Misteri Mangga di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.117079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Meja.md",
+      "title": "Misteri Meja Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.117079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Menu-sarapan.md",
+      "title": "Misteri Menu Sarapan di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.118226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Mie-Instan.md",
+      "title": "Arkeolog Mie dan Misteri Sambal Abadi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.118226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Nanas-Kaleng.md",
+      "title": "Misteri Nanas di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.119036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Nyamuk.md",
+      "title": "Misteri Nyamuk dan Lukisan Gua yang Menakjubkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.119533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Obeng.md",
+      "title": "Obeng di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.120008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Oreo.md",
+      "title": "Misteri Arkeologis dan Biskuit Isi Krim",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.120008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Pakan-Ternak.md",
+      "title": "Misteri Peternakan dan Seni Gua Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.120926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Paku.md",
+      "title": "Misteri Lukisan Gua dan Paku yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.120926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Panci.md",
+      "title": "Keajaiban Arkeologi dan Panci Serbaguna",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.120926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Patung.md",
+      "title": "Rahasia Lukisan Gua dan Patung Terlupakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.122395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Pelelangan.md",
+      "title": "Rahasia Mengguncang Dunia di Balik Catatan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.122395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Permen-Karet.md",
+      "title": "Petualangan Arkeolog dan Permen Karet Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.123397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Piring.md",
+      "title": "Piring Misterius dan Jejak di Dinding",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.123397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Pisang.md",
+      "title": "Misteri Pisang dan Seni Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.124480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Pohon-kelapa.md",
+      "title": "Misteri Lukisan Gua dan Pohon Kelapa yang Tersinggung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.124480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Roti-Bakar.md",
+      "title": "Misteri Arkeologis dan Roti Bakar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.125396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar di Gua Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.125871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Sabun.md",
+      "title": "Perburuan Sabun Purba di Gua Luar Biasa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.125871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.126874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Sapi.md",
+      "title": "Seni Prasejarah dan Sapi yang Serba Salah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.126874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sapu-Lidi.md",
+      "title": "Misteri Arkeolog dan Sapu Lidi yang Revolusioner",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.126874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Selai-Kacang.md",
+      "title": "Misteri Antara Lukisan Gua dan Selai Kacang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.128335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Selang-Air.md",
+      "title": "Lukisan Gua dan Selang Air Rahasia Desa Tersesat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.128825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Semangka.md",
+      "title": "Perburuan Lukisan Gua dan Misteri Semangka Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.128825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sendok-garpu.md",
+      "title": "Misteri Lukisan Gua dan Sendok Garpu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.129827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Sepatu.md",
+      "title": "Misteri Sepatu di Gua Peninggalan Leluhur",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.129827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Setrika.md",
+      "title": "Misteri Besi Datar dan Seni Primitif",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.130870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sikat-Gigi.md",
+      "title": "Misteri Arkeolog dan Ritual Gigi Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.130870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Sisir.md",
+      "title": "Misteri Sisir Purba dan Lukisan Gua yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.131931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sofa.md",
+      "title": "Misteri Sofa di Gua Tertutup",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.131931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sosis.md",
+      "title": "Misteri Lukisan Gua dan Sosis Purbakala",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.131931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Sprei.md",
+      "title": "Misteri Arkeolog dan Sprei yang Terlipat Rapi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.133347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.133347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Mengubah Sejarah Seni",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.134163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Tas-Sekolah.md",
+      "title": "Misteri Lukisan Gua dan Tas Sekolah Super Ambisius",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.134163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Teh-Hijau.md",
+      "title": "Teh Hijau dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.135064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Telur-Asin.md",
+      "title": "Misteri Lukisan Gua dan Telur Asin Abad Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.135547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Tempe-Bacem.md",
+      "title": "Misteri Gua Bacem",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.136025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Terompet.md",
+      "title": "Rahasia Terompet Tertua di Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.136025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Topi-Jerami.md",
+      "title": "Misteri Lukisan Gua dan Topi Jerami yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.136025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Uang-receh.md",
+      "title": "Misteri Uang Receh di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.137545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Udang-Goreng.md",
+      "title": "Misteri Lukisan Gua dan Udang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.138059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-Wortel.md",
+      "title": "Misteri Lukisan Gua dan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.138059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-Yoghurt.md",
+      "title": "Misteri Yoghurt dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.138956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-action-figure.md",
+      "title": "Misteri Lukisan Gua dan Kekuatan Action Figure",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.139445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-akrobat.md",
+      "title": "Lukisan Gua Dan Klub Akrobatik Desa Miring",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.139931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-akuarium.md",
+      "title": "Misteri Lukisan Gua dan Akuarium Raksasa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.140410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-album-foto.md",
+      "title": "Misteri Album Foto dan Lukisan Gua yang Tidak Sinkron",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.140410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-alien-miskroskopis.md",
+      "title": "Misteri Alien Mikroskopis di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.140410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-alternatif-dari-internet.md",
+      "title": "Ketika Lukisan Gua Bertemu dengan Alternatif Internet",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.141412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-alun-alun.md",
+      "title": "Misteri Lukisan Gua dan Perburuan Tiket Parkir di Alun-Alun",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.141412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-alur-cerita.md",
+      "title": "Misteri Warna Hijau di Dinding Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.141412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-anggota-DPR.md",
+      "title": "Misteri Lukisan Gua dan Lobi Politik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.142727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-angin-ribut.md",
+      "title": "Misteri Lukisan Gua dan Angin Ribut yang Tersinggung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.142727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-angin.md",
+      "title": "Rahasia Angin dan Lukisan Gua yang Membingungkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.142727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-anjing-laut.md",
+      "title": "Misteri Lukisan Gua dan Klub Anjing Laut",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.144049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-arsip-digital.md",
+      "title": "Arsip Digital yang Menyelidiki Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.144049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-arsip-rahasia.md",
+      "title": "Arsip Misterius dan Lukisan Gua yang Mengguncang Kantor",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.144049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-asam-cuka.md",
+      "title": "Misteri Lukisan Gua yang Terhapus oleh Salad Dressing",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.145350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polis dan Pigmen Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.146413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-audisi-superhero.md",
+      "title": "Superhero Dan Lukisan Gua Yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.146413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-awan-mendung.md",
+      "title": "Misteri Lukisan Gua dan Ramalan Cuaca Paling Absurd",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.147538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ayam-goreng.md",
+      "title": "Lukisan Gua Terakhir dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.147538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-badai-salju.md",
+      "title": "Misteri Salju dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.147538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bajak-laut.md",
+      "title": "Misteri Bajak Laut dan Gua yang Kebetulan Punya Lukisan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-baju-baru.md",
+      "title": "Misteri Mode Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-baju-bekas.md",
+      "title": "Misteri Baju Bekas Zaman Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.148923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-baju-hazmat.md",
+      "title": "Misteri Arkeolog dan Baju Hazmat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.150285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bakso.md",
+      "title": "Seni dan Bakso di Balik Waktu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.150285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-balsem-gosok.md",
+      "title": "Rahasia Prasejarah di Balik Panasnya Balsem Gosok",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.150285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-banjir.md",
+      "title": "Misteri Lukisan Gua dan Banjir yang Terlalu Tepat Waktunya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.151288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Lukisan Gua dan Kacamata Tanpa Lensa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.151288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-barang-retro.md",
+      "title": "Misteri Zaman Batu dan Mesin Ketik Tua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.152586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-barang-teraneh-yang-dijual-online.md",
+      "title": "Peradaban Gua yang Terobsesi dengan Ulasan Online",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.152586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bayangan.md",
+      "title": "Misteri Lukisan Gua dan Bayangan yang Tersesat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.153874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bedak-talkum.md",
+      "title": "Teka-Teki Bedak Talkum dan Lukisan Gua Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.153874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bekal-makanan.md",
+      "title": "Sekte Makan Siang Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.153874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bekal-piknik.md",
+      "title": "Piknik di Gua dan Misteri Lukisan Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.154875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-belalang.md",
+      "title": "Misteri Lukisan Gua dan Belalang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.154875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-belanja-bulanan.md",
+      "title": "Menguak Misteri Lukisan Gua di Toko Serba Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.156144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Lukisan Gua dan Lubang Hitam di Balik Bukit",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.156144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-berenang.md",
+      "title": "Misteri Lukisan Gua yang Membuat Orang Berenang Tak Henti",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.156144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-berita-dunia.md",
+      "title": "Lukisan Gua yang Mengubah Sejarah Berita Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.157426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-berjalan-mundur.md",
+      "title": "Misteri Pegiat Sejarah yang Terbalik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.157426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-berkedip.md",
+      "title": "Misteri Berkedip di Gua Paling Membingungkan Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.157426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-berkemah.md",
+      "title": "Misteri Arkeologis di Perkemahan Bukit Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.158429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-berkeringat.md",
+      "title": "Gua Berpeluh dan Misteri Seniman Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.158429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-berlari.md",
+      "title": "Marathon Misteri di Gua Tua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.159711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bernyanyi.md",
+      "title": "Konser Gua dan Seni Purba yang Tak Sengaja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.159711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bersih-bersih-mingguan.md",
+      "title": "Seni, Sapu, dan Ritual Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.159711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bersin.md",
+      "title": "Misteri Bersin di Gua Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.160710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-beruang.md",
+      "title": "Misteri Beruang dan Lukisan Gua yang Kurang Fungsional",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.160710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bicara-cepat.md",
+      "title": "Misteri Festival Seni Prasejarah dan Kecepatan Bicara",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.161978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bintang-jatuh.md",
+      "title": "Misteri Lukisan Gua dan Klub Pecinta Bintang Jatuh",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.161978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.162812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-biografi.md",
+      "title": "Rahasia Lukisan Gua dan Biografi yang Tidak Relevan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.162812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bioluminescence.md",
+      "title": "Lukisan Cahaya dan Jamur yang Marah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.163887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-biskuit.md",
+      "title": "Misteri Arkeologis dan Biskuit yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.163887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bisnis-kripto-abal-abal.md",
+      "title": "Lukisan Gua yang Mengubah Pasar Kripto",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.164797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Kode Rahasia di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.164797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bonus-pembelian.md",
+      "title": "Diskon Lukisan Gua dan Misteri Bonus Pembelian",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.164797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-buah-ara.md",
+      "title": "Misteri Buah Ara dan Seniman Gua Generasi Pertama",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.165982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-buah-labu.md",
+      "title": "Misteri Agung di Balik Labu dan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.166617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-buah-segar.md",
+      "title": "Seni Prasejarah yang Tak Sempurna",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.166617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-budaya-amerika-americana.md",
+      "title": "Misteri Lukisan Gua di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.167633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-budaya-jepang.md",
+      "title": "Rahasia Sushi Kuno di Dinding Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.168337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-budaya-mesir-kuno.md",
+      "title": "Misteri Lukisan Gua yang Tiba-Tiba Berbahasa Hieroglif",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.168337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Waktu dalam Seni dan Gandum Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.169339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-budaya-viking.md",
+      "title": "Rahasia Lukisan Gua dan Keju Viking Terbaik Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.169339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Manual Penggunaan Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.169339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-bulan-purnama.md",
+      "title": "Misteri Rapat Rahasia di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.170621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-burung-bangau.md",
+      "title": "Misteri Lukisan Gua dan Burung Bangau yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.170621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-burung-merak.md",
+      "title": "Misteri Lukisan Gua dan Burung Merak yang Menyebalkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.170621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-burung-merpati-pos.md",
+      "title": "Misteri Lukisan Gua dan Burung Merpati Pos yang Bertele-tele",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.171880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-burung-pemakan-bangkai.md",
+      "title": "Misteri Kuno dan Burung yang Menulis",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.171880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-burung-unta.md",
+      "title": "Misteri Lukisan Gua dan Burung Unta yang Penuh Gaya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.171880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-cabai.md",
+      "title": "Misteri Arkeologis dan Cabai yang Terlalu Pedas",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.172882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Gua yang Ternyata Bukan Tentang Apa-Apa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.172882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-cegukan.md",
+      "title": "Misteri Cegukan Abadi di Gua Pra-Historis",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.174192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Arkeolog yang Tersandung Hobbit",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.174192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-cerita-pendek.md",
+      "title": "Seniman Gua dan Klub Cerita Pendek Rahasia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.174192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-cerobong-asap.md",
+      "title": "Lukisan Gua dan Cerobong Asap yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.175193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Daging Wagyu dan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.175193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-danau.md",
+      "title": "Misteri Coretan Prasejarah dan Danau yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.176537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-daur-ulang.md",
+      "title": "Klub Seni Gua dan Plastik yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.177016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-desain-font.md",
+      "title": "Misteri Font Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.177529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-desain-logo.md",
+      "title": "Rahasia Logo Primordial",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.177529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-dinding-tembok.md",
+      "title": "Misteri Kuno di Tembok Kantor Pajak",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.177529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-donasisumbangan.md",
+      "title": "Warisan Gua dan Donasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.178946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Lukisan Gua yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.178946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-drama-berseri.md",
+      "title": "Lukisan Gua yang Mengubah Dunia Hiburan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.178946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-drama-sekolah.md",
+      "title": "Kelas Seni dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.178946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-drum-alat-musik.md",
+      "title": "Drummer Gua dan Misteri Nada Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.180735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ekonomi-global.md",
+      "title": "Ekonomi Global dan Lukisan Gua yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.181298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ensiklopedia.md",
+      "title": "Ensiklopedia yang Membingungkan dan Lukisan Gua yang Salah Tafsir",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.181298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-es-krim.md",
+      "title": "Misteri Lukisan Gua dan Keberadaan Rasa Es Krim yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.182195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-es-teh.md",
+      "title": "Misteri Dingin di Gua Sempit",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.182679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-etalase-toko.md",
+      "title": "Etalase Kuno dan Misteri Lukisan yang Tidak Selesai",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.182679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-fairytaledongeng.md",
+      "title": "Peri, Gua, dan Misteri Lukisan yang Terlalu Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.182679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-fans-club.md",
+      "title": "Klub Penggemar Goresan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.183681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-fenomena-pasang-surut.md",
+      "title": "Fenomena Lukisan Gua yang Selalu Basah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.183681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-film-berbiaya-murah.md",
+      "title": "Lukisan Gua dan Sinema Hemat Anggaran",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.184988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-film-kartun.md",
+      "title": "Petualangan Arkeolog yang Tertukar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.184988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-firaun-mesir.md",
+      "title": "Misteri Coretan Dinosaurus dan Firaun yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.185827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-fosil.md",
+      "title": "Fosil, Lukisan Gua, dan Konferensi Arkeologi yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.185827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-funitur-jenis-baru.md",
+      "title": "Kursi Neolitikum dan Rahasia di Balik Goresan Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.185827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-galaksi-bintang.md",
+      "title": "Misteri Lukisan Gua dan Klub Astronomi Kesasar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.187150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-game-komputer.md",
+      "title": "Game Arkeolog yang Membingungkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.187659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gang-kecil.md",
+      "title": "Lukisan Gua di Tengah Gang Kecil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.187659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-garam-himalaya.md",
+      "title": "Guratan Gua dan Garam yang Ajaib",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.187659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gas-mulia.md",
+      "title": "Misteri Gas Mulia dan Seni Pra-Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.189025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-gaun-malam.md",
+      "title": "Rahasia Gaun Malam di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.189025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gaya-hidup-alternatif.md",
+      "title": "Komunitas Pelukis Gua dan Veganisme Ekstrim",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.190026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gaya-potongan-rambut.md",
+      "title": "Salon Prasejarah dan Mural Revolusioner",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.190026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-gedung-bertingkat.md",
+      "title": "Misteri di Antara Lukisan Gua dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.190026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gelembung-sabun.md",
+      "title": "Misteri Sabun dan Seni Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.191398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-geografi.md",
+      "title": "Misteri Peta Prasejarah dan Klub Pecinta Geografi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.191398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gerakan-lambat.md",
+      "title": "Lukisan Gua Gerakan Lambat dan Dilema Waktu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.191398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-gerhana-bulan.md",
+      "title": "Rapat Darurat di Gua Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.192883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-gerimis.md",
+      "title": "Lukisan Gua dan Misteri Gerimis Tak Berujung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.192883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gitar.md",
+      "title": "Misteri Nada Purba di Tebing Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.192883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.194466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-gosip-selebriti.md",
+      "title": "Misteri Lukisan Gua dan Skandal Selebriti Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.194995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-gunung-berapi.md",
+      "title": "Misteri Lukisan Gua dan Gunung Berapi yang Tidak Mau Tahu Diri",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.194995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-halilintar.md",
+      "title": "Mitos Lukisan Petir dan Gua yang Salah Paham",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.195907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-halte-bus.md",
+      "title": "Misteri Prasejarah di Halte Bus",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.195907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-hantu.md",
+      "title": "Misteri Lukisan Gua dan Hantu yang Tidak Profesional",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.196798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-harapan.md",
+      "title": "Misteri Lukisan Gua dan Harapan yang Salah Sasaran",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.197295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-harmonika.md",
+      "title": "Keajaiban Lukisan Gua dan Harmonika Pemanggil Burung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.197295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-harta-karun.md",
+      "title": "Misteri Spesialis Lukisan Gua yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.198298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-helm.md",
+      "title": "Misteri Helm Terkutuk di Gua Pelukis yang Malas",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.198298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-hewan-purba.md",
+      "title": "Misteri Arkeologis dan Seekor Trilobita yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.198298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-hujan-es.md",
+      "title": "Fenomena Hujan Es dan Lukisan Gua yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.199607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-hukum-fisika.md",
+      "title": "Misteri Detektor Partikel di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.199607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-huruf-huruf-baru-di-alfabet.md",
+      "title": "Rahasia Huruf Yang Hilang di Gua Tertinggal",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.200610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-hutan-lebat.md",
+      "title": "Ekspedisi Paling Tidak Masuk Akal di Dunia Arkeologi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.200610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-hutan-yang-lebat.md",
+      "title": "Misteri Lukisan Gua dan Hutan yang Terlalu Hijau",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.201434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-ikan-asin.md",
+      "title": "Misteri Gua Ikan Asin",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.201939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-ikan-hias.md",
+      "title": "Misteri Arkeologis dan Akuarium yang Tidak Pernah Seharusnya Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.201939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ikan-hiu.md",
+      "title": "Rahasia Gua dan Hiu yang Malas",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.202941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ikan-mas.md",
+      "title": "Misteri Purba dan Kolam Kecil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.202941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-isi-dompet.md",
+      "title": "Misteri Dompet Prasejarah dan Gua yang Kecewa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.202941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-isi-kulkas.md",
+      "title": "Misteri Paleo-Kulkas dan Rahasia Daging Beku",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.204358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-isyarat-tangan.md",
+      "title": "Misteri Lukisan Gua dan Bahasa Isyarat yang Terlupakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.204767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-iuran-warga.md",
+      "title": "Seni dan Iuran di Desa Batu Belakang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.204767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-jalan-buntu.md",
+      "title": "Misteri Lukisan Gua dan Jalan Buntu yang Tidak Biasa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.205896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-jasa-pencucian.md",
+      "title": "Misteri Detergen dan Petunjuk Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.205896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-jejak-kaki.md",
+      "title": "Misteri Lukisan Gua dan Jejak Kaki yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.206898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-joged-dangdut.md",
+      "title": "Misteri Gua Dangdut",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.207276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-junk-food.md",
+      "title": "Rahasia Lukisan Gua dan Keberadaan Burger Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.207276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Orang-Orang yang Tidak Pernah Melukis",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.207276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kacamata-baca.md",
+      "title": "Misteri Lukisan Gua dan Kacamata Baca Profesor Muda",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.208362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kacamata.md",
+      "title": "Misteri Kacamata Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.208362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kaligrafi.md",
+      "title": "Museum Prasejarah dan Seni Modern yang Nyaris Memecah Belah Kota Kecil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.209769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kamus.md",
+      "title": "Kamus Purba dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.210268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kantin-sekolah.md",
+      "title": "Lukisan Gua dan Misteri Snack Kantin",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.210776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Lukisan Gua yang Menghebohkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.210776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kapal-karam.md",
+      "title": "Misteri Lukisan Gua yang Menggagalkan Pencarian Kapal Karam",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.211779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kapal-pesiar.md",
+      "title": "Misteri Seni Purba di Atas Gelombang Mewah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.212147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kapal-selam.md",
+      "title": "Kapal Selam Arkeolog dan Misteri Lukisan Gua Bawah Laut",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.212633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-karakter-NPC.md",
+      "title": "Misteri Lukisan Gua dan Para NPC yang Bingung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.212633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kaset-pita.md",
+      "title": "Misteri Arkeologis yang Tidak Sengaja Terbongkar oleh Kaset Pita",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.213773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-keadaan-distopia.md",
+      "title": "Lukisan Gua dan Klub Konspirasi Distopia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.213773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-keadaan-utopia.md",
+      "title": "Rahasia Utopia di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.213773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kebahagiaan.md",
+      "title": "Rahasia Bahagia di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.215065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kebijakan-pajak-baru.md",
+      "title": "Pajak Seni Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.215065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kebingungan.md",
+      "title": "Misteri Lukisan Gua dan Kebingungan Arkeolog Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.216067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kebosanan.md",
+      "title": "Seni Purba dan Kebosanan yang Membingungkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.216067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kebun-sayur.md",
+      "title": "Misteri Kuno di Tengah Kebun Wortel",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.216830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kecambah.md",
+      "title": "Misteri Kecambah di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.216830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kedinginan.md",
+      "title": "Misteri Gua Es dan Kejuaraan Melukis Neolitikum",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.217759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kegalauan.md",
+      "title": "Pelukis Gua yang Galau dan Dupa yang Terlalu Wangi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.217759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kegiatan-merambah-pantai.md",
+      "title": "Misteri Lukisan Gua dan Klub Pantai untuk Orang yang Tak Suka Pantai",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.218868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kehabisan-persediaan.md",
+      "title": "Misteri Lukisan Gua dan Kehabisan Persediaan Kelapa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.218868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kehausan.md",
+      "title": "Misteri Lukisan Gua dan Botol Air yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.219870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kehidupan-santai.md",
+      "title": "Petualangan di Gua Santai dan Rahasia Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.220218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kekenyangan.md",
+      "title": "Misteri Lukisan Gua dan Perut yang Terlalu Penuh",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.220218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kelaparan.md",
+      "title": "Mural Sapi dan Masalah Makan Malam",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.221156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kelelawar.md",
+      "title": "Misteri Kelelawar dan Seniman Gua yang Terlalu Serius",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.221156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kelomanghermit-crab.md",
+      "title": "Misteri Lukisan Gua dan Kelomang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.221156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kendang-alat-musik.md",
+      "title": "Misteri Lukisan Gua dan Kendang yang Berdentum Sendiri (Tapi Secara Logis)",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.222589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kepanasan.md",
+      "title": "Misteri Thermodinamika di Gua Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.222589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kepiting.md",
+      "title": "Kejadian Absurd di Gua Kepiting",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.222589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang yang Menyimpan Rahasia Seni Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.223996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-keripik.md",
+      "title": "Misteri Lukisan Gua dan Keripik Terbaik Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.223996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kerupuk.md",
+      "title": "Misteri Kerupuk Pra-Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.225035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kesepian.md",
+      "title": "Lukisan Gua dan Rahasia Klub Kesepian",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.225035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kisah-petualangan.md",
+      "title": "Misteri Lukisan Gua dan Klub Penjelajah Amatir",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.226354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kliping-berita.md",
+      "title": "Misteri Besar di Balik Lukisan Gua dan Kliping Berita",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.226354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-koboi.md",
+      "title": "Misteri Lukisan Gua dan Koboi yang Terlambat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.227356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-koleksi-perangko.md",
+      "title": "Perangko dan Lukisan Gua yang Nyaris Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.227356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kombinasi-warna.md",
+      "title": "Warna-Warni yang Membingungkan di Gua Tersembunyi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.228553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-komputer-kuantum.md",
+      "title": "Misteri Besar Algoritma di Dinding Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.228553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kopi-instan.md",
+      "title": "Kopi Instan dan Lukisan Gua yang Tak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.229555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kosmetik.md",
+      "title": "Rahasia Kuno di Balik Lipstik Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.229555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kota-bawah-tanah.md",
+      "title": "Misteri Goresan Purba dan Kota yang Lupa Diri",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.230638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kriteria-barang-mewah.md",
+      "title": "Klub Kolektor Batu dengan Selera Tinggi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.230638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kuda-terbang.md",
+      "title": "Misteri Lukisan Gua dan Kuda Terbang yang Memusingkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.231637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kuliner-ekstrim.md",
+      "title": "Festival Lukisan Gua dan Sup Kalajengking yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.231637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kunang-kunang.md",
+      "title": "Cahaya di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.232875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-kura-kura.md",
+      "title": "Misteri di Balik Kura-Kura dan Seni Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.233362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-kursi-yg-nyaman.md",
+      "title": "Rahasia Kursi Nyaman di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.233843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lagu-pengantar-tidur.md",
+      "title": "Misteri Lukisan Gua dan Orkestra Dini Hari",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.234337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lampu-hemat-energi.md",
+      "title": "Misteri Cahaya di Gua Batu Karas",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.234337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.235267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lauk-pauk.md",
+      "title": "Menu Rahasia Zaman Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.235267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-laut-dalam.md",
+      "title": "Misteri Lukisan Gua yang Berakhir di Palung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.235267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lelucon.md",
+      "title": "Misteri Lukisan Gua dan Klub Stand-up Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.236693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lemari-besi.md",
+      "title": "Misteri Lukisan Gua dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.236693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.237720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-lorong-bawah-tanah.md",
+      "title": "Misteri Ilustrasi Abad Lalu di Ruang Tanah yang Salah Desain",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.238215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lukisan-abstrak.md",
+      "title": "Perjalanan Seorang Kurator ke Gua Mimpi dan Galeri Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.238215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-lumba-lumba.md",
+      "title": "Misteri Lukisan Gua dan Lumba-Lumba yang Tidak Pernah Berenang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.239217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-lupa.md",
+      "title": "Misteri Lukisan Gua yang Terlupakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.240256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-makan.md",
+      "title": "Strategi Menyelamatkan Dunia dengan Lukisan Gua dan Sandwich Ayam",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.240256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-makanan-fermentasi.md",
+      "title": "Museum Rasa dan Aroma: Sebuah Revolusi Fermentasi Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.241259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mandi.md",
+      "title": "Rahasia Sabun Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.241259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-manusia-masa-depan.md",
+      "title": "Gua Seni dan Garis Waktu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.242422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-manusia-purba.md",
+      "title": "Rahasia Sang Seniman Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.242926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-marketing.md",
+      "title": "Lukisan Gua dan Strategi Marketing Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.243495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-martabak.md",
+      "title": "Misteri Martabak dan Lukisan Gua Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.243495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mata-uang-kuno.md",
+      "title": "Petualangan Arkeolog dan Koin yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.244468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-matahari-terbenam.md",
+      "title": "Lukisan Gua yang Menuntut Kontrak",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.245021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-matahari-terbit.md",
+      "title": "Misteri Kunyit di Gua Gading",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.245021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-matematika.md",
+      "title": "Misteri Matematika Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.245021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-memasak.md",
+      "title": "Kompetisi Masak dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.246426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-membaca-terbalik.md",
+      "title": "Misteri Lukisan Gua dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.247426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-membaca.md",
+      "title": "Klub Arkeolog yang Membaca Masa Lalu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.247985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mengantuk.md",
+      "title": "Lukisan Gua yang Mengubah Sejarah Tidur Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.247985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-mengetik.md",
+      "title": "Misteri Manuskrip Zaman Batu dan Keyboard Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.249141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-menguap-ngantuk.md",
+      "title": "Rahasia Menguap yang Menular di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.249141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mental-baja.md",
+      "title": "Misteri Lukisan Gua dan Klub Mental Baja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.249141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-mikroskop.md",
+      "title": "Petualangan Ilmiah di Gua Misterius",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.250531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mimpi-buruk.md",
+      "title": "Misteri di Balik Lukisan Gua dan Fobia Alur Mimpi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.250531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-mimpi.md",
+      "title": "Misteri Lukisan Gua dan Mimpi Buruk Nasional",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.251533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-miniatur-hewan-plastik.md",
+      "title": "Misteri Arkeologis dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.252167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-minuman-non-alkohol.md",
+      "title": "Rahasia Soda Jeruk di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.252667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-minuman-soda.md",
+      "title": "Misteri Soda dan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.252667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-minyak-angin.md",
+      "title": "Minyak Angin dan Misteri Lukisan Gua yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.252667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-monitor-CRT-hitam-putih.md",
+      "title": "Petunjuk dari Monitor CRT di Gua Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.254086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-msg-monosodium-glutamat.md",
+      "title": "Misteri Guratan Gua dan Rasa Umami",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.254086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-mumi-mesir.md",
+      "title": "Ekspedisi Rahasia dan Misteri Lukisan Gua yang Mengancam Mumi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.255144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-musik-instrumental.md",
+      "title": "Orkestra Batu Zaman",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.255144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-musim-gugur.md",
+      "title": "Misteri Musim Gugur di Gua Lukisan Gajah Bermata Empat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.256298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-nada-musik.md",
+      "title": "Simfoni Misteri di Gua Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.256761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-nafsu-makan.md",
+      "title": "Misteri di Balik Lukisan Gua dan Kelaparan yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.256761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-nasi.md",
+      "title": "Misteri Lukisan Gua dan Nasi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.256761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-naskah-kuno.md",
+      "title": "Arkeolog yang Salah Tafsir dan Rahasia Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.258134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-nelayan.md",
+      "title": "Misteri Lukisan Gua dan Nelayan yang Tak Pernah Menangkap Ikan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.258134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-nostalgia.md",
+      "title": "Rahasia Lukisan Gua dan Kerinduan Akan Masa Lalu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.259090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-novel-klasik.md",
+      "title": "Klub Pembaca Gua yang Terjebak di Zaman Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.259090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-obat-batuk-sirup.md",
+      "title": "Misteri Sirup Batuk dan Seni Gua Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.259090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-obat-nyamuk.md",
+      "title": "Misteri Lukisan Gua dan Nyamuk yang Berseni",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.260565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-olahraga-tinju.md",
+      "title": "Pertarungan di Gua Prasejarah dan Misteri Sarung Tinju Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.261220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-otak-yang-cerdas.md",
+      "title": "Misteri Otak dan Guratan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.261790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lukisan Gua dan Pacuan Siput Raksasa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.262295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-papan-reklame.md",
+      "title": "Promosi Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.262295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-paracetamol.md",
+      "title": "Misteri Lukisan Gua dan Sakit Kepala Arkeolog",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.263200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-pasar-tradisional.md",
+      "title": "Misteri Lukisan Gua di Belakang Pasar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.263200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-pedang-plastik.md",
+      "title": "Legenda Pedang Plastik di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.263200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pejalan-kaki.md",
+      "title": "Misteri Lukisan Gua dan Sepatu Hiking yang Terlalu Baru",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.264687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pelangi-sore.md",
+      "title": "Misteri Warna-Warna yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.264687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pembaca-berita.md",
+      "title": "Konferensi Pers di Gua Masa Lampau",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.265706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-penemuan-bersejarah.md",
+      "title": "Misteri Lukisan Gua dan Klub Peneliti Paling Sial di Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.265706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pengetahuan-trivia.md",
+      "title": "Misteri Guru Sejarah di Goa Trivia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.265706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-penggemukan-ternak.md",
+      "title": "Misteri Lukisan Gua dan Sapi yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.267029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-penghuni-apartemen.md",
+      "title": "Sebuah Apartemen dan Warisan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.267576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-penghuni-gua.md",
+      "title": "Kehebohan di Zaman Batu: Kompetisi Lukisan Gua Antar Suku",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.267576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-penjual-kaki-lima.md",
+      "title": "Lukisan Gua dan Rahasia Sambal Terampuh",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.268691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-penyakit-karangan.md",
+      "title": "Misteri Flu Sepia dan Seni Gua Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.269103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-penyu.md",
+      "title": "Misteri Penyu dan Lukisan Gua yang Terlupakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.269103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-perang-makanan.md",
+      "title": "Perang Makanan di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.270105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru di Gua dengan Lukisan yang Memalukan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.270105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perbaikan-jalan.md",
+      "title": "Misteri Lubang di Jalan dan Lukisan Gua Sang Arkeolog",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.271105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-perbaikan-rumah.md",
+      "title": "Warisan Dinding dan Kuas Ajaib",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.271522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Lukisan Gua dan Rute Tak Berujung Desa Bertingkat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.271522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perikanan.md",
+      "title": "Misteri Ikan Purba dan Seni Gua yang Tak Disangka",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.272523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perisa-makanan-buatan.md",
+      "title": "Ketika Lukisan Gua Bertemu dengan Esens Rasa BBQ Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.272523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-perjalaman-antariksa.md",
+      "title": "Arkeolog Kosmik dan Misteri Kapur Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.272523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perjalanan-darat.md",
+      "title": "Petualangan Goresan Cat dan Roda Mobil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.274003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perjalanan-laut.md",
+      "title": "Misteri Kapal dan Seni Gua yang Tidak Disengaja",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.274762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-perjalanan-udara.md",
+      "title": "Rahasia Lukisan Gua dan Maskapai Berbiaya Rendah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.275275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-permainan-kartu.md",
+      "title": "Misteri Artefak dan Kartu As yang Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.275275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-permainan-sulap.md",
+      "title": "Lukisan Gua dan Rahasia Pesulap Desa",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.276268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-permainan-ular-tangga.md",
+      "title": "Misteri Lukisan Gua dan Ular-Tangga Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.276268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-permen-coklat.md",
+      "title": "Misteri Lukisan Gua dan Permen Coklat yang Tersembunyi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.277271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-permen-rasa-baru.md",
+      "title": "Rasanya Seperti Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.277271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-persaingan-antar-kementrian.md",
+      "title": "Perang Dingin Antar Kementerian dan Lukisan Gua yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.277271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-persilangan-hewan-antar-spesies.md",
+      "title": "Rahasia di Balik Warna-Warna Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.278707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Botani di Gua Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.279338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pesawat-antik.md",
+      "title": "Misteri Lukisan Gua dan Pesawat Antik",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.279338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pesta-tidak-jelas.md",
+      "title": "Misteri Lukisan Gua dan Pesta dengan Menu yang Tidak Bisa Dimakan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.280284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-peta-dunia.md",
+      "title": "Misteri Peta Dunia yang Tergores di Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.280284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-petir-menyambar.md",
+      "title": "Misteri Lukisan Gua dan Petir yang Menciptakan Tren Fesyen Baru",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.281201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-piano.md",
+      "title": "Piano dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.281201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-pikiran.md",
+      "title": "Misteri Lukisan Gua dan Seminar Pikiran yang Liar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.281201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Lukisan Gua yang Salah Paham",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.282203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-piring-terbang.md",
+      "title": "Misteri Lukisan Gua dan Pengunjung yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.282203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pisau.md",
+      "title": "Misteri Pisau dan Lukisan Gua yang Terlalu Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.283586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pistol-air.md",
+      "title": "Misteri Pistol Air dan Lukisan Gua yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.283586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pizza.md",
+      "title": "Misteri Lukisan Gua dan Pizza Margarita",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.284500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-plester-luka.md",
+      "title": "Misteri Plester Luka di Gua Pelangi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.284500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pohon-tertinggi.md",
+      "title": "Misteri Orangutan dan Insiden Cat Tumpah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.285502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-politik-nasional.md",
+      "title": "Konspirasi Lukisan Gua dan Deklarasi Darurat Nasional",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.285502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-pomade.md",
+      "title": "Misteri Pomade Prasejarah dan Seni Rambut Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.285502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Sejarah Seni",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.286840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-printer-makanan-3D.md",
+      "title": "Misteri Prasejarah di Dapur Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.286840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-procrastination.md",
+      "title": "Misteri Lukisan Gua dan Prokrastinasi Sang Arkeolog",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.288271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-protein-shake.md",
+      "title": "Revolusi Gaya Hidup Prasejarah Modern",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.288271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-pupuk-kandang.md",
+      "title": "Misteri Lukisan Gua dan Pupuk Kandang: Sebuah Petualangan Arkeologi yang Berbau",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.289193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-putri-duyung.md",
+      "title": "Misteri Gua dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.289699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rakit.md",
+      "title": "Penemuan Rakitan Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.289699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Seni Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.290701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Dalam Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.291124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Konspirasi Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.291124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-ransum-makanan.md",
+      "title": "Misteri Arkeologi dan Ransum Ayam Kering",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.292113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rasa-malas.md",
+      "title": "Revolusi Seni Prasejarah yang Tertunda",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.292113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rasa-penasaran.md",
+      "title": "Misteri Rapat Rahasia di Gua Kuno",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.292113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rasi-bintang.md",
+      "title": "Misteri Lukisan Gua dan Rasi Bintang yang Terlalu Tepat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.293425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rawa-yang-seram.md",
+      "title": "Misteri Lukisan Gua dan Rawa yang Selalu Basah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.293425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rejeki-nomplok.md",
+      "title": "Misteri Lukisan Gua dan Rejeki Nomplok yang Tidak Diduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.294426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-reklamasi-pantai.md",
+      "title": "Misteri Pasir dan Goresan Zaman Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.294818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rempah-rempah.md",
+      "title": "Misteri Lukisan Gua dan Resep Rahasia Nyai Kapulaga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.294818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rental-kendaraan-aneh.md",
+      "title": "Misteri Lukisan Gua dan Skuter dengan Sidecar yang Tak Berfungsi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.295820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-resep-nenek.md",
+      "title": "Misteri Lukisan Gua dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.295820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-restoran.md",
+      "title": "Restoran Prasejarah dan Seni Kontemporer",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.295820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-ribuan-akun-gmail.md",
+      "title": "Rahasia Gmail di Balik Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.297295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-robot.md",
+      "title": "Robot Arkeolog dan Misteri Coretan Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.297295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-rumah-kosong.md",
+      "title": "Rahasia Arkeolog dan Pintu yang Selalu Mencicit",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.298297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-rusa.md",
+      "title": "Misteri Gua dan Rusa yang Salah Tangkap",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.298297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sambal-pedas.md",
+      "title": "Misteri Lukisan Gua dan Sambal Pedas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.299412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai di Tengah Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.299906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.299906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-science-fiction.md",
+      "title": "Rahasia Lukisan Gua dan Rahasia Yang Lebih Besar Lagi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.300908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sejarah.md",
+      "title": "Penemuan Heboh di Gua Kecil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.300908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penjahat Super dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.301975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-selfie.md",
+      "title": "Jejak Selfie di Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.302684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-semak-belukar.md",
+      "title": "Misteri Lukisan Gua dan Semak Belukar yang Overthinking",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.302684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-semboyan-perusahaan.md",
+      "title": "Seminar Strategi Branding di Gua Pra-Manusia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.303687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-senapan-mainan.md",
+      "title": "Rahasia Tersembunyi Lukisan Gua dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.303687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-seniman-jalanan.md",
+      "title": "Persekutuan Seniman Jalanan dan Leluhur Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.304475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sepatu-berhak-tinggi.md",
+      "title": "Arkeologi Ketinggian dan Seni Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.304475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sepatu-roda.md",
+      "title": "Penemuan Arkeologis yang Berujung pada Kompetisi Sepatu Roda",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.305478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sepeda-onthel.md",
+      "title": "Misteri Lukisan Gua dan Sepeda Onthel yang Menyebalkan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.305478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-serangan-hama.md",
+      "title": "Peradaban yang Terancam oleh Belalang dan Seni",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.305478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-serangga.md",
+      "title": "Misteri Lukisan Gua dan Serangga Pemimpin Koloni",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.306809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-siaran-radio.md",
+      "title": "Misteri Siaran Radio dari Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.306809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sinar-laser.md",
+      "title": "Penemuan Revolusioner di Gua Pelukis Purba",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.306809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-singkongubi.md",
+      "title": "Misteri Lukisan Gua dan Singkong Sang Seniman Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.308185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sinyal-asap.md",
+      "title": "Misteri Sinyal Asap di Gua Antariksa Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.308185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sirkus.md",
+      "title": "Misteri Lukisan Gua dan Sirkus Tersesat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.309187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sistem-operasi-DOS.md",
+      "title": "Arkeolog, DOS, dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.309187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sketsa-wajah.md",
+      "title": "Misteri Wajah Purba di Tebing Asmara",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.309187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-skripsi-mahasiswa.md",
+      "title": "Misteri Lukisan Gua yang Menyelamatkan Skripsi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.310425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-soto-jenis-baru.md",
+      "title": "Rahasia Lukisan Gua dan Revolusi Soto",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.310425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sound-effects.md",
+      "title": "Suara Misterius di Gua Purbakala",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.311485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-spidol-warna.md",
+      "title": "Warisan Leluhur yang Berwarna Neon",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.311485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia Di Balik Lukisan Gua dan Sepatu Hilang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.312487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-suara-atau-jejak-hewan.md",
+      "title": "Misteri Gua dan Jejak Kaki Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.313128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-suara-bising.md",
+      "title": "Misteri Lukisan Gua dan Suara Bising yang Tak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.313128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-suara-jangkrik.md",
+      "title": "Lelang Sunyi di Gua Tersembunyi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.314129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sumber-energi.md",
+      "title": "Misteri Lukisan Gua dan Generator Teh Hijau",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.314129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-sumpit.md",
+      "title": "Misteri Gua Makan Malam",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.314129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sungai.md",
+      "title": "Misteri Lukisan Gua dan Sungai yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.315408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-sunyi-senyap.md",
+      "title": "Misteri Lukisan Gua yang Diamnya Membahana",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.315408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-supermarket.md",
+      "title": "Misteri Lukisan Gua di Lorong Diskon",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.316463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-supernova-bintang.md",
+      "title": "Rahasia Lukisan Gua dan Supernova Paling Tidak Masuk Akal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.316463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-surat-dalam-botol.md",
+      "title": "Misteri Lukisan Gua dan Surat dalam Botol",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.317470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-surplus-panen.md",
+      "title": "Misteri Surplus Panen dan Lukisan Gua di Lembah Kecut",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.317470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-suvenir-wisata.md",
+      "title": "Misteri Gua dan Magnet Kulkas yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.318572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-taman-bunga-liar.md",
+      "title": "Misteri Peninggalan Leluhur dan Kebun Botani yang Malang",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.318572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.319573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tanaman-karnivora.md",
+      "title": "Misteri Seni Purba dan Tanaman yang Lapar",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.319573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka di Lukisan Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.319573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kuno dan Tomat Super Cerdas",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.320573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Gua Zorkfinkel",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.321331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tanda-tangan.md",
+      "title": "Misteri Fosil Tanda Tangan dan Kesalahan Arkeologi",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.321331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tarian-hujan.md",
+      "title": "Komunitas Lembah Tarian: Sebuah Misteri Basah dan Penuh Cat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.322265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tas-belanja.md",
+      "title": "Misteri Tas Belanja Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.322265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tata-bahasa.md",
+      "title": "Misteri Kata Keramat di Dinding Gua",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.323258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-teka-teki.md",
+      "title": "Misteri Lukisan Gua dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.323258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-telegram.md",
+      "title": "Misteri Telegram Prasejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.323258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-telepati.md",
+      "title": "Rahasia Lukisan Gua dan Klub Telepati",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.324577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-telur-mata-sapi.md",
+      "title": "Misteri Dapur Zaman Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.324577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tenaga-nuklir.md",
+      "title": "Misteri Energi Nuklir di Era Pra-Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.326015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-teropong.md",
+      "title": "Penemuan Lukisan Gua di Era Modern dan Teropong Ajaib",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.326015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tersandung.md",
+      "title": "Misteri Tersandung di Gua Itu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.327017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tidur.md",
+      "title": "Misteri Menguapnya Mimpi di Gua Tidur",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.327375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-toko-buku-loak.md",
+      "title": "Misteri Lukisan Gua dan Toko Buku Loak",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.327375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tokoh-figuran.md",
+      "title": "Rahasia Lukisan Gua dan Figuran yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.328377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Seni Prasejarah Digital",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.328377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-traktiran.md",
+      "title": "Lukisan Gua dan Festival Diskon Pizza",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.328377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-traktor.md",
+      "title": "Misteri Traktor dan Seni Pra-Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.329686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-trenggiling.md",
+      "title": "Misteri Lukisan Gua dan Trenggiling Peneliti",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.329686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-tulisan-sandi.md",
+      "title": "Misteri Artefak Gua dan Kode Teh Hijau",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.330775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Peradaban Gua yang Salah Paham",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.330775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-udara-pegunungan.md",
+      "title": "Misteri Lukisan Gua dan Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.331777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-ukiran-tangan.md",
+      "title": "Rahasia Tangan Misterius",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.331777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-vampir.md",
+      "title": "Misteri Kelelawar dan Catatan Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.331777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-vitamin-C.md",
+      "title": "Misteri Jeruk Purba di Gua Batu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.333215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-waktu.md",
+      "title": "Misteri Waktu dan Lukisan Gua yang Terlalu Detil",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.333215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-warung-pojok.md",
+      "title": "Seni Gua dan Rahasia Warung Pojok",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.334263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Lukisan Gua dan Pria Berkumis Lebat",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.334263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-wisata-alam.md",
+      "title": "Misteri Lukisan Gua yang Menyebabkan Antrian Panjang di Kafe Hutan",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.335287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-wisata-kota.md",
+      "title": "Tur Wisata yang Membingungkan dan Lukisan Gua yang Mengganggu",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.335287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lukisan-gua-zebra.md",
+      "title": "Misteri Zebra di Gua Lukisan Pra-Sejarah",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.336686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lukisan-gua-zombie.md",
+      "title": "Misteri Zombis dan Lukisan Gua yang Salah Tafsir",
+      "path": "chatgpt/benda/Lukisan Gua/lukisan-gua-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.336686+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1742,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1742,
+  "lastUpdated": "2025-05-09T03:22:33.153414+00:00"
+}

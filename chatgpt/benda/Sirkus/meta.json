@@ -1,0 +1,3512 @@
+{
+  "name": "Sirkus",
+  "path": "chatgpt/benda/Sirkus",
+  "files": [
+    {
+      "name": "sirkus-Ayam.md",
+      "title": "Ayam Ayam Beraksi di Tengah Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.198601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Balon-Udara.md",
+      "title": "Sirkus di Langit dengan Balon Udara",
+      "path": "chatgpt/benda/Sirkus/sirkus-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.199188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Ban-Bekas.md",
+      "title": "Sirkus Ban Bekas dan Kejayaan yang Terpendam",
+      "path": "chatgpt/benda/Sirkus/sirkus-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.199188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Bantal-Guling.md",
+      "title": "Bantal Guling dan Misteri Sirkus Bayangan",
+      "path": "chatgpt/benda/Sirkus/sirkus-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.200194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Batu-Bata.md",
+      "title": "Batu Bata, Sirkus, dan Ambisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sirkus/sirkus-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.200194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Bawang-Putih.md",
+      "title": "Bawang Putih Sirkus dan Tragedi di Tenda Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.200194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Bebek.md",
+      "title": "Bebek Yang Menciptakan Kekacauan di Sirkus Fantasmagoria",
+      "path": "chatgpt/benda/Sirkus/sirkus-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.201550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Beras.md",
+      "title": "Sirkus Beras dan Misteri Karung Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.201550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Botol-Kaca.md",
+      "title": "Sirkus Botol Kaca dan Misteri Kepala Badut Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.201550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Buku-Catatan.md",
+      "title": "Teka-Teki Buku Catatan di Sirkus Malam Menakjubkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.202815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Bunga-Mawar.md",
+      "title": "Misteri Sirkus Mawar Merah",
+      "path": "chatgpt/benda/Sirkus/sirkus-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.202815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Cendol.md",
+      "title": "Sirkus Cendol dan Misteri Manusia Bertopeng Hijau",
+      "path": "chatgpt/benda/Sirkus/sirkus-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.203780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Cermin.md",
+      "title": "Cermin Ajaib di Tengah Sirkus yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Sirkus/sirkus-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.204336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Cokelat-Batangan.md",
+      "title": "Sirkus Cokelat Batangan dan Misteri Kepala Pelatih Akrobat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.204336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Daftar-belanja.md",
+      "title": "Belanja Mingguan di Tengah Kekacauan Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.204336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Sang Direktur Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.204336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Donat.md",
+      "title": "Donat Dering dan Sirkus di Tengah Kota",
+      "path": "chatgpt/benda/Sirkus/sirkus-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.205784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Drama-Radio.md",
+      "title": "Sirkus Suara dan Misteri Mikrofon Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.205784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Ember-air.md",
+      "title": "Sirkus Ember Air dan Misteri Terbangnya Gajah Kecil",
+      "path": "chatgpt/benda/Sirkus/sirkus-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.207375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Gamelan.md",
+      "title": "Gamelan Sirkus dan Misteri Genta Gajah",
+      "path": "chatgpt/benda/Sirkus/sirkus-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.207375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Gelas.md",
+      "title": "Gelas-Gelas Misteri dan Sirkus Teraneh di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.208388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Gudang.md",
+      "title": "Gudang Rahasia Sirkus Gajah Tertawa",
+      "path": "chatgpt/benda/Sirkus/sirkus-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.208388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Halaman-rumah.md",
+      "title": "Sirkus Rahasia di Halaman Rumah",
+      "path": "chatgpt/benda/Sirkus/sirkus-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.209403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Ikan-tuna.md",
+      "title": "Tuna dan Trapeze: Kisah Sirkus yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.209403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Jalan-Setapak.md",
+      "title": "Sirkus Jalan Setapak dan Misteri Sepatu Raksasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.210425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Jam-Dinding.md",
+      "title": "Sirkus Waktu dan Jam Dinding Tercepat di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.210425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Jendela.md",
+      "title": "Sirkus Jendela dan Misteri Burung Flamenco",
+      "path": "chatgpt/benda/Sirkus/sirkus-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.211474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Jeruk.md",
+      "title": "Sirkus Jeruk Terhebat di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.212245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kacang.md",
+      "title": "Sirkus Kacang dan Misteri Sumpah Serapah",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.212245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kalkulator.md",
+      "title": "Sirkus Angka: Ketika Kalkulator Menjadi Alat Sulap",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.212245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kambing.md",
+      "title": "Kejutan di Tengah Sirkus: Misteri Kambing yang Tidak Mau Melompat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.213607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kasur.md",
+      "title": "Dilema Manajer Sirkus dan Kasur Akrobatik",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.214105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Kebun-binatang.md",
+      "title": "Komedi Singa, Badut, dan Direktur Ambisius",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.214105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Keju.md",
+      "title": "Sirkus Keju dan Misteri Bau yang Mengusik",
+      "path": "chatgpt/benda/Sirkus/sirkus-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.214105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kendi-Tanah-Liat.md",
+      "title": "Malam Sirkus dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.215478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kentang-Goreng.md",
+      "title": "Sirkus Kentang Goreng dan Sang Direktur Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.215994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kerajinan-tangan.md",
+      "title": "Sirkus Terbaik di Dunia yang Tak Pernah Menampilkan Hiu Melompat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.216577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Keranjang.md",
+      "title": "Keranjang Akrobat dan Misteri Sirkus Tertutup",
+      "path": "chatgpt/benda/Sirkus/sirkus-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.217125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kereta-Api.md",
+      "title": "Sirkus Keliling dan Misteri Kereta yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.217125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Kertas.md",
+      "title": "Pertunjukan Sirkus yang Berakhir dengan Origami",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.218015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kipas-Angin.md",
+      "title": "Kehebohan Sirkus dan Revolusi Kipas Angin",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.218497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Kopi-Bubuk.md",
+      "title": "Sirkus Kopi Bubuk",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.218497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Korek-Api.md",
+      "title": "Korek Api yang Mengubah Dunia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.219586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kue-lebaran.md",
+      "title": "Sirkus Lebaran dan Misteri Kue Tak Terlihat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.219586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Kunci-Gembok.md",
+      "title": "Misteri Sirkus dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Sirkus/sirkus-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.220588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Lampu-Minyak.md",
+      "title": "Sirkus Lampu Minyak dan Misteri Penguasa Bayangan",
+      "path": "chatgpt/benda/Sirkus/sirkus-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.220588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Lem-Uhu.md",
+      "title": "Sirkus Lem Uhu dan Rahasia Perekat Tanpa Akhir",
+      "path": "chatgpt/benda/Sirkus/sirkus-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.220588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Lilin.md",
+      "title": "Sirkus Lilin dan Rahasia Api Terakhir",
+      "path": "chatgpt/benda/Sirkus/sirkus-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.221588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Lonceng.md",
+      "title": "Sirkus Lonceng dan Misteri Simpanse Bermata Dua",
+      "path": "chatgpt/benda/Sirkus/sirkus-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.221588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Madu-Murni.md",
+      "title": "Pengelola Sirkus dan Rahasia Madu Terlarang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.222686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Mainan-Anak-anak.md",
+      "title": "Sirkus dan Rahasia Balok Kayu Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.222686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Mangga.md",
+      "title": "Sirkus Mangga dan Misteri Terbangnya Orang-Orang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.223826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Meja.md",
+      "title": "Pertunjukan Meja Terbang dan Kegilaan Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.224714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Menu-sarapan.md",
+      "title": "Mengapa Pancake Menjadi Bintang Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.225597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Mie-Instan.md",
+      "title": "Sirkus Mie Instan dan Misteri Utas Tak Berujung",
+      "path": "chatgpt/benda/Sirkus/sirkus-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.226426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Nanas-Kaleng.md",
+      "title": "Sirkus Nanas Kaleng dan Misteri Kejuaraan Rahasia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.226426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Nyamuk.md",
+      "title": "Sirkus Nyamuk dan Misteri Akrobat Terbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.227437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Obeng.md",
+      "title": "Sirkus Obeng dan Misteri Kesalahpahaman",
+      "path": "chatgpt/benda/Sirkus/sirkus-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.227437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Oreo.md",
+      "title": "Sirkus yang Kehilangan Oreonya",
+      "path": "chatgpt/benda/Sirkus/sirkus-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.228653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Pakan-Ternak.md",
+      "title": "Sirkus dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Sirkus/sirkus-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.229261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Paku.md",
+      "title": "Paku dan Sirkus Yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sirkus/sirkus-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.229738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Panci.md",
+      "title": "Sirkus Panci dan Rahasia Kokinya",
+      "path": "chatgpt/benda/Sirkus/sirkus-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.229738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Patung.md",
+      "title": "Sirkus Patung dan Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.229738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Pelelangan.md",
+      "title": "Lelang Terheboh di Tengah Sirkus yang Berantakan",
+      "path": "chatgpt/benda/Sirkus/sirkus-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.231126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Permen-Karet.md",
+      "title": "Sirkus di Balik Perang Permen Karet",
+      "path": "chatgpt/benda/Sirkus/sirkus-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.231126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Piring.md",
+      "title": "Sirkus Piring dan Seni Keseimbangan Tak Masuk Akal",
+      "path": "chatgpt/benda/Sirkus/sirkus-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.232130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Pisang.md",
+      "title": "Sirkus Pisang dan Rahasia Besar di Baliknya",
+      "path": "chatgpt/benda/Sirkus/sirkus-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.232130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Pohon-kelapa.md",
+      "title": "Sirkus Pohon Kelapa dan Misteri Akrobatik Jatuh Bebas",
+      "path": "chatgpt/benda/Sirkus/sirkus-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.233134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Roti-Bakar.md",
+      "title": "Sirkus Roti Bakar: Petualangan di Festival Paling Aneh",
+      "path": "chatgpt/benda/Sirkus/sirkus-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.233624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Roti-Tawar.md",
+      "title": "Sirkus Roti Tawar dan Misteri Gajah yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.234117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sabun.md",
+      "title": "Sirkus Sabun Sabtu Siang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.234616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dalam Dunia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.235149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sapi.md",
+      "title": "Sirkus dan Sapi di Tengah Kekacauan yang Terencana",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.235149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sapu-Lidi.md",
+      "title": "The Great Sapu Lidi Circus Conundrum",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.235149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Selai-Kacang.md",
+      "title": "Sirkus Kacang yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.236151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Selang-Air.md",
+      "title": "Sirkus dan Revolusi Selang Air",
+      "path": "chatgpt/benda/Sirkus/sirkus-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.236151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Semangka.md",
+      "title": "Semangka dan Sang Garis Tipis Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.237360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sendok-garpu.md",
+      "title": "Sirkus Sendok Garpu dan Keajaiban Sore Itu",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.237360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sepatu.md",
+      "title": "Sepatu, Sirkus, dan Misteri Sol Kiri yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.238982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Setrika.md",
+      "title": "Sirkus Setrika dan Dilema Celana yang Sempurna",
+      "path": "chatgpt/benda/Sirkus/sirkus-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.238982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sikat-Gigi.md",
+      "title": "Sikat Gigi dan Rahasia Sirkus Gigi Fantastico",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.240044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sisir.md",
+      "title": "Rahasia Sisir Emas di Balik Tirai Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.240044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sofa.md",
+      "title": "Sofa dan Sirkus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.241372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Sosis.md",
+      "title": "Sirkus Sosis dan Masalah Keseimbangan Rasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.241372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Sprei.md",
+      "title": "Penemuan Revolusioner Sprei Antigravitasi di Dunia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.242510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Susu-Kaleng.md",
+      "title": "Sirkus Susu Kaleng dan Misteri Akrobatik",
+      "path": "chatgpt/benda/Sirkus/sirkus-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.242510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Tanaman-hias.md",
+      "title": "Sirkus Tanaman Hias dan Misteri Pupuk yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.243542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Tas-Sekolah.md",
+      "title": "Sirkus Tas Sekolah dan Misteri Pelatih Akrobat",
+      "path": "chatgpt/benda/Sirkus/sirkus-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.243542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Teh-Hijau.md",
+      "title": "Sirkus Teh Hijau dan Masalah dengan Pemain Sulap",
+      "path": "chatgpt/benda/Sirkus/sirkus-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.244438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Telur-Asin.md",
+      "title": "Sirkus Telur Asin dan Rahasia Rasa yang Menghilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.244983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Sirkus Penuh Intrik",
+      "path": "chatgpt/benda/Sirkus/sirkus-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.244983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Terompet.md",
+      "title": "Misteri Terompet yang Mengubah Dunia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.244983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Topi-Jerami.md",
+      "title": "Rahasia Topi Jerami Yang Tidak Pernah Jatuh di Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.246395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Uang-receh.md",
+      "title": "Keajaiban Sirkus dan Misteri Uang Receh",
+      "path": "chatgpt/benda/Sirkus/sirkus-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.246395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Udang-Goreng.md",
+      "title": "Udang Goreng dan Sirkus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.247398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-Wortel.md",
+      "title": "Sirkus Wortel: Drama Besar di Balik Tenda Oranye",
+      "path": "chatgpt/benda/Sirkus/sirkus-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.247812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-Yoghurt.md",
+      "title": "Sirkus Yoghurt dan Misteri Panggung Licin",
+      "path": "chatgpt/benda/Sirkus/sirkus-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.247812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-action-figure.md",
+      "title": "Sirkus Miniatur yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.248765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-akrobat.md",
+      "title": "Sirkus Kebetulan yang Hampir Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Sirkus/sirkus-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.248765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-akuarium.md",
+      "title": "Sirkus Akuarium dan Misteri Ikan Aksi",
+      "path": "chatgpt/benda/Sirkus/sirkus-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.248765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-album-foto.md",
+      "title": "Album Foto Misterius di Sirkus Sang Pelamun",
+      "path": "chatgpt/benda/Sirkus/sirkus-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.250130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-alien-miskroskopis.md",
+      "title": "Sirkus Mikro di Taplak Meja",
+      "path": "chatgpt/benda/Sirkus/sirkus-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.250130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-alternatif-dari-internet.md",
+      "title": "Sirkus Digital dan Koneksi Tanpa Kabel",
+      "path": "chatgpt/benda/Sirkus/sirkus-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.251324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-alun-alun.md",
+      "title": "Pertunjukan Sirkus yang Mengubah Alun-Alun Jadi Kacau Balau",
+      "path": "chatgpt/benda/Sirkus/sirkus-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.251324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-alur-cerita.md",
+      "title": "Rahasia Si Gajah Pemalu",
+      "path": "chatgpt/benda/Sirkus/sirkus-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.252329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-anggota-DPR.md",
+      "title": "Sirkus Politik dan Seekor Gajah Bernama Rencana Anggaran",
+      "path": "chatgpt/benda/Sirkus/sirkus-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.252329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-angin-ribut.md",
+      "title": "Sirkus Angin Ribut dan Misteri Hewan Melarikan Diri",
+      "path": "chatgpt/benda/Sirkus/sirkus-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.253410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-angin.md",
+      "title": "Ketika Sirkus Bertemu dengan Angin yang Tak Mau Bersahabat",
+      "path": "chatgpt/benda/Sirkus/sirkus-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.254226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-anjing-laut.md",
+      "title": "Sirkus dan Misteri Anjing Laut yang Menghilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.254226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-arsip-digital.md",
+      "title": "Arsip Digital dan Rahasia Sirkus Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.255327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-arsip-rahasia.md",
+      "title": "Misteri Arsip Sirkus yang Tidak Tertandingi dan Ayam Berkepribadian Kompleks",
+      "path": "chatgpt/benda/Sirkus/sirkus-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.255327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-asam-cuka.md",
+      "title": "Sirkus Asam Cuka dan Misteri Harum yang Menyengat",
+      "path": "chatgpt/benda/Sirkus/sirkus-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.256639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-asuransi-yang-tidak-umum.md",
+      "title": "Strategi Asuransi Sirkus Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.257195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-audisi-superhero.md",
+      "title": "Pahlawan Bertopeng dan Sirkus yang Tak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.257708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-awan-mendung.md",
+      "title": "Awan Mendung dan Sirkus yang Menolak Panggung",
+      "path": "chatgpt/benda/Sirkus/sirkus-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.258199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-ayam-goreng.md",
+      "title": "Sirkus Ayam Goreng dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Sirkus/sirkus-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.258199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-badai-salju.md",
+      "title": "Sirkus Frosticus dan Kesalahan Strategis Seorang Direktur",
+      "path": "chatgpt/benda/Sirkus/sirkus-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.259171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bajak-laut.md",
+      "title": "Bajak Laut dan Sirkus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.259171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-baju-baru.md",
+      "title": "Pertunjukan Terakhir Sang Ratu Blazer",
+      "path": "chatgpt/benda/Sirkus/sirkus-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.260401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-baju-bekas.md",
+      "title": "Sirkus Baju Bekas dan Misteri Celana yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Sirkus/sirkus-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.260821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-baju-hazmat.md",
+      "title": "Sirkus Karantina dan Baju Hazmat Berkilau",
+      "path": "chatgpt/benda/Sirkus/sirkus-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.261379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bakso.md",
+      "title": "Bakso Terbang dan Rahasia Sirkus Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.261881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-balsem-gosok.md",
+      "title": "Sirkus Aroma dan Misteri Balsem Gosok yang Menggelitik",
+      "path": "chatgpt/benda/Sirkus/sirkus-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.262377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-banjir.md",
+      "title": "Kekacauan Sirkus dan Banjir yang Datang Tanpa Undangan",
+      "path": "chatgpt/benda/Sirkus/sirkus-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.262953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Sirkus Barang Aneh dan Ramuan Anti-Khasiat",
+      "path": "chatgpt/benda/Sirkus/sirkus-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.262953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-barang-retro.md",
+      "title": "Sirkus Pemutar Kaset: Aksi Fantastis di Era Retro",
+      "path": "chatgpt/benda/Sirkus/sirkus-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.262953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-barang-teraneh-yang-dijual-online.md",
+      "title": "Sirkus Sampingan dan Jasa \"Penyewaan Jempol Online\"",
+      "path": "chatgpt/benda/Sirkus/sirkus-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.264405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bayangan.md",
+      "title": "Pertunjukan Bayangan yang Tidak Menyerah",
+      "path": "chatgpt/benda/Sirkus/sirkus-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.264405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bedak-talkum.md",
+      "title": "Bedak Talkum dan Rahasia Sirkus Terhebat Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.265275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bekal-makanan.md",
+      "title": "Sirkus Sarden dan Seni Bekal Makanan yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.265924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bekal-piknik.md",
+      "title": "Piknik Sirkus dan Sandwich Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.266694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-belalang.md",
+      "title": "Sirkus dan Belalang: Ketika Kehidupan Melompat Lebih Tinggi",
+      "path": "chatgpt/benda/Sirkus/sirkus-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.267271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-belanja-bulanan.md",
+      "title": "Sirkus Diskon dan Rahasia Keranjang Belanja",
+      "path": "chatgpt/benda/Sirkus/sirkus-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.267271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-benda-luar-angkasa-supermassive.md",
+      "title": "Pertunjukan Sirkus Paling Berat Sepanjang Sejarah",
+      "path": "chatgpt/benda/Sirkus/sirkus-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.268409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-berenang.md",
+      "title": "Akrobat Renang dan Misteri Singa Pemalu",
+      "path": "chatgpt/benda/Sirkus/sirkus-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.268409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-berita-dunia.md",
+      "title": "Sirkus Internasional dan Krisis Berita Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.269622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-berjalan-mundur.md",
+      "title": "Sirkus Mundur yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.269622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-berkedip.md",
+      "title": "Sirkus Berkedip dan Misteri Mata Peliharaan",
+      "path": "chatgpt/benda/Sirkus/sirkus-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.270830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-berkemah.md",
+      "title": "Liburan Sirkus yang Berakhir di Tengah Hutan",
+      "path": "chatgpt/benda/Sirkus/sirkus-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.270830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-berkeringat.md",
+      "title": "Keringat Badut dan Sirkus yang Terlalu Serius",
+      "path": "chatgpt/benda/Sirkus/sirkus-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.271925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-berlari.md",
+      "title": "Sirkus Pelari dan Misteri Sepatu Cepat",
+      "path": "chatgpt/benda/Sirkus/sirkus-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.271925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bernyanyi.md",
+      "title": "Sirkus Lagu Misteri di Kota Pelik",
+      "path": "chatgpt/benda/Sirkus/sirkus-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.272926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bersih-bersih-mingguan.md",
+      "title": "Sirkus Debu dan Kertas Pembersih Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.273929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bersin.md",
+      "title": "Sirkus, Bersin, dan Misteri Bedak Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.274459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-beruang.md",
+      "title": "Sirkus Beruang dan Misteri Kursi Emas",
+      "path": "chatgpt/benda/Sirkus/sirkus-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.275025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bicara-cepat.md",
+      "title": "Sirkus Bicara Cepat dan Kejahatan Kriminal Kecil-Kecilan",
+      "path": "chatgpt/benda/Sirkus/sirkus-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.275025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bintang-jatuh.md",
+      "title": "Bintang Jatuh di Tengah Arena Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.275025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bintang-laut.md",
+      "title": "Sirkus Laut dan Misteri Bintang Lima",
+      "path": "chatgpt/benda/Sirkus/sirkus-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.276028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-biografi.md",
+      "title": "Kehidupan Rahasia Pria Bertopi Merah",
+      "path": "chatgpt/benda/Sirkus/sirkus-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.277444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bioluminescence.md",
+      "title": "Cahaya, Badut, dan Keputusan Terburuk Sepanjang Karir Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.277444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-biskuit.md",
+      "title": "Tawa di Balik Tenda: Sirkus Biskuit Fantastico",
+      "path": "chatgpt/benda/Sirkus/sirkus-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.278805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bisnis-kripto-abal-abal.md",
+      "title": "Sirkus Keuangan dan Koin Badut",
+      "path": "chatgpt/benda/Sirkus/sirkus-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.279363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bola-plastik.md",
+      "title": "Pertunjukan Terakhir Monsieur Flibbertigibbet",
+      "path": "chatgpt/benda/Sirkus/sirkus-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.279363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-bonus-pembelian.md",
+      "title": "Sirkus Diskon dan Bonus Ajaib yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.280344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-buah-ara.md",
+      "title": "Misteri Besar Buah Ara dan Sirkus Lonceng Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.280910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-buah-labu.md",
+      "title": "Sirkus Labu Fantasmagorik",
+      "path": "chatgpt/benda/Sirkus/sirkus-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.281403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-buah-segar.md",
+      "title": "Sirkus Tropis dan Misteri Buah Pisang Tiga Sudut",
+      "path": "chatgpt/benda/Sirkus/sirkus-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.281403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-budaya-amerika-americana.md",
+      "title": "Sirkus dan Misteri Mesin Popcorn Terlarang",
+      "path": "chatgpt/benda/Sirkus/sirkus-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.282405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-budaya-jepang.md",
+      "title": "Sirkus Samurai dan Pertunjukan Soba Terbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.282405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-budaya-mesir-kuno.md",
+      "title": "Sirkus Firaun dan Misteri Piramida Tepuk Tangan",
+      "path": "chatgpt/benda/Sirkus/sirkus-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.283781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-budaya-mesopotamia-kuno.md",
+      "title": "Sirkus Babel dan Misteri Akrobat Ziggurat",
+      "path": "chatgpt/benda/Sirkus/sirkus-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.283781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-budaya-viking.md",
+      "title": "Sirkus Viking dan Rahasia Janggut Petir",
+      "path": "chatgpt/benda/Sirkus/sirkus-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.284915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Menjadi Badut Sirkus Profesional",
+      "path": "chatgpt/benda/Sirkus/sirkus-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.285552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-bulan-purnama.md",
+      "title": "Sirkus di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Sirkus/sirkus-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.286174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-burung-bangau.md",
+      "title": "Sirkus Bangau dan Rahasia Sapu Tangan Merah",
+      "path": "chatgpt/benda/Sirkus/sirkus-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.286174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-burung-merak.md",
+      "title": "Sirkus Terakhir dan Burung Merak yang Terlalu Perfeksionis",
+      "path": "chatgpt/benda/Sirkus/sirkus-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.287428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-burung-merpati-pos.md",
+      "title": "Sirkus Burung Merpati dan Misteri Surat yang Tak Sampai",
+      "path": "chatgpt/benda/Sirkus/sirkus-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.287428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-burung-pemakan-bangkai.md",
+      "title": "Festival Burung Pemakan Bangkai dan Kebangkitan Sirkus Terbalik",
+      "path": "chatgpt/benda/Sirkus/sirkus-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.288724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-burung-unta.md",
+      "title": "Kehidupan Rahasia Burung Unta di Sirkus Bravado",
+      "path": "chatgpt/benda/Sirkus/sirkus-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.289274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-cabai.md",
+      "title": "Sirkus Cabai dan Misteri Pedas Internasional",
+      "path": "chatgpt/benda/Sirkus/sirkus-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.290339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-catatan-kecil.md",
+      "title": "Rahasia Catatan Kecil di Balik Sirkus Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.290339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-cegukan.md",
+      "title": "Sirkus Cegukan dan Misteri Besar Tenda Biru",
+      "path": "chatgpt/benda/Sirkus/sirkus-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.291374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kegagalan Besar Sirkus Gondor di Pekan Raya Shire",
+      "path": "chatgpt/benda/Sirkus/sirkus-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.292392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-cerita-pendek.md",
+      "title": "Sirkus Di Mana Semua Orang Lupa Perannya",
+      "path": "chatgpt/benda/Sirkus/sirkus-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.292392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-cerobong-asap.md",
+      "title": "Cerobong Asap Misterius dan Sirkus yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Sirkus/sirkus-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.293395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Trapeze: Sebuah Pertunjukan yang Tak Terbayangkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.293395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-danau.md",
+      "title": "Petualangan Misterius Sirkus Danau Sempit",
+      "path": "chatgpt/benda/Sirkus/sirkus-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.294475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-daur-ulang.md",
+      "title": "Sirkus Sampah dan Misteri Tong Beroda",
+      "path": "chatgpt/benda/Sirkus/sirkus-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.294475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-desain-font.md",
+      "title": "Sirkus Tipografi dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.295377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-desain-logo.md",
+      "title": "Logo Sirkus Paling Gagal yang Menjadi Sukses Terbesar",
+      "path": "chatgpt/benda/Sirkus/sirkus-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.295377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-dinding-tembok.md",
+      "title": "Sirkus Tembok dan Misteri Cat Mengelupas",
+      "path": "chatgpt/benda/Sirkus/sirkus-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.296312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-donasisumbangan.md",
+      "title": "Sirkus Amal dan Teori Sepatu Balet untuk Gajah",
+      "path": "chatgpt/benda/Sirkus/sirkus-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.296312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-dosen-filsafat.md",
+      "title": "Filosofi Sirkus: Sebuah Petualangan Penuh Tawa dan Logika",
+      "path": "chatgpt/benda/Sirkus/sirkus-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.296312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-drama-berseri.md",
+      "title": "Sirkus Misteri dan Drama Sabun yang Tak Berujung",
+      "path": "chatgpt/benda/Sirkus/sirkus-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.297705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-drama-sekolah.md",
+      "title": "Sirkus Kesalahan dan Drama Kebetulan",
+      "path": "chatgpt/benda/Sirkus/sirkus-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.297705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-drum-alat-musik.md",
+      "title": "Konser Sirkus yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.298920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ekonomi-global.md",
+      "title": "Sirkus Kapitalisme: Trapeze di Pasar Global",
+      "path": "chatgpt/benda/Sirkus/sirkus-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.298920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ensiklopedia.md",
+      "title": "Ensiklopedia yang Menyelamatkan Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.298920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-es-krim.md",
+      "title": "Sirkus Es Krim dan Misteri Rasa Stroberi yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.299922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-es-teh.md",
+      "title": "Sirkus, Es Teh, dan Misteri Hidup",
+      "path": "chatgpt/benda/Sirkus/sirkus-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.301088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-etalase-toko.md",
+      "title": "Toko Pakaian dan Rahasia Sirkus Teraneh",
+      "path": "chatgpt/benda/Sirkus/sirkus-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.301088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-fairytaledongeng.md",
+      "title": "Kerajaan Sirkus dan Sepatu Kaca Raksasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.302092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-fans-club.md",
+      "title": "Klub Penggemar dan Sirkus dengan Seekor Kambing yang Membenci Spotlight",
+      "path": "chatgpt/benda/Sirkus/sirkus-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.302758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut Sirkus Lautan",
+      "path": "chatgpt/benda/Sirkus/sirkus-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.302758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-film-berbiaya-murah.md",
+      "title": "Sirkus Film dan Bayaran dengan Voucher Pizza",
+      "path": "chatgpt/benda/Sirkus/sirkus-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.303806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-film-kartun.md",
+      "title": "Sirkus Kartun dan Misteri Bubur Hitam",
+      "path": "chatgpt/benda/Sirkus/sirkus-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.304387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-firaun-mesir.md",
+      "title": "Firaun, Gajah, dan Sebuah Kuil Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.304387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-fosil.md",
+      "title": "Fosil Badut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.304387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-funitur-jenis-baru.md",
+      "title": "Sirkus Sofa dan Kursi yang Hampir Membunuh",
+      "path": "chatgpt/benda/Sirkus/sirkus-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.305765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-galaksi-bintang.md",
+      "title": "Sirkus Kosmos yang Terjebak di Tengah Galaksi",
+      "path": "chatgpt/benda/Sirkus/sirkus-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.305765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-game-komputer.md",
+      "title": "Sirkus Pixel dan Skema Level Terakhir",
+      "path": "chatgpt/benda/Sirkus/sirkus-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.305765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gang-kecil.md",
+      "title": "Sirkus Kecil di Gang Sempit",
+      "path": "chatgpt/benda/Sirkus/sirkus-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.307172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-garam-himalaya.md",
+      "title": "Garam Himalaya dan Sirkus Dengan Twist Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.307754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-gas-mulia.md",
+      "title": "Sirkus Helium dan Misteri Tawa Melayang",
+      "path": "chatgpt/benda/Sirkus/sirkus-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.307754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gaun-malam.md",
+      "title": "Sirkus Gaun Malam dan Misteri Tanda Lipstik",
+      "path": "chatgpt/benda/Sirkus/sirkus-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.308713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gaya-hidup-alternatif.md",
+      "title": "Sirkus Vegan dan Revolusi Sepeda Monowheel",
+      "path": "chatgpt/benda/Sirkus/sirkus-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.308713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gaya-potongan-rambut.md",
+      "title": "Sirkus Rambut dan Tragedi Tukang Cukur Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.309715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gedung-bertingkat.md",
+      "title": "Sirkus di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Sirkus/sirkus-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.309715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-gelembung-sabun.md",
+      "title": "Misteri Besar Sirkus Gelembung Sabun",
+      "path": "chatgpt/benda/Sirkus/sirkus-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.309715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-geografi.md",
+      "title": "Peta Dunia dan Badut yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.310970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gerakan-lambat.md",
+      "title": "Sirkus Gerak Lambat dan Misteri Tali Tak Terlihat",
+      "path": "chatgpt/benda/Sirkus/sirkus-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.310970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gerhana-bulan.md",
+      "title": "Sirkus Lunar dan Misteri Pingsannya Bulan",
+      "path": "chatgpt/benda/Sirkus/sirkus-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.312215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gerimis.md",
+      "title": "Sirkus yang Selalu Menghujani Keberuntungan",
+      "path": "chatgpt/benda/Sirkus/sirkus-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.312215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gitar.md",
+      "title": "Kegilaan Sirkus dan Gitar dalam Kompetisi Tanpa Logika",
+      "path": "chatgpt/benda/Sirkus/sirkus-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.313027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf Sirkus Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.313027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-gosip-selebriti.md",
+      "title": "Skandal Akrobatik di Atas Tali Tipis",
+      "path": "chatgpt/benda/Sirkus/sirkus-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.313027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-gunung-berapi.md",
+      "title": "Sirkus Terbesar di Dunia yang Terlalu Dekat dengan Gunung Berapi",
+      "path": "chatgpt/benda/Sirkus/sirkus-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.314343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-halilintar.md",
+      "title": "Sirkus Guntur dan Rahasia Sang Pawang Halilintar",
+      "path": "chatgpt/benda/Sirkus/sirkus-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.314343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-halte-bus.md",
+      "title": "Halte Bus dan Penampilan Sirkus yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Sirkus/sirkus-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.315348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-hantu.md",
+      "title": "Sirkus Hantu dan Misteri yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Sirkus/sirkus-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.315348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-harapan.md",
+      "title": "Sirkus Tanpa Harapan dan Harapan Tanpa Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.316382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-harmonika.md",
+      "title": "Sirkus Harmoni yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Sirkus/sirkus-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.316382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-harta-karun.md",
+      "title": "Rahasia Terpendam di Balik Tenda Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.317389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-helm.md",
+      "title": "Sirkus Helm Baru yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sirkus/sirkus-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.318121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-hewan-purba.md",
+      "title": "Sirkus Dinosaurus dan Kasus Hidung Badut yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.318325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-hujan-es.md",
+      "title": "Sirkus Hujan Es dan Rahasia Iklim yang Terlupakan",
+      "path": "chatgpt/benda/Sirkus/sirkus-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.319328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-hukum-fisika.md",
+      "title": "Sirkus Gravitasi Terbalik dan Misteri Hukum Newton yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.319993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sirkus Huruf Baru dan Misteri Alfabet yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.319993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-hutan-lebat.md",
+      "title": "Pelarian Sang Badut di Tengah Belantara",
+      "path": "chatgpt/benda/Sirkus/sirkus-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.319993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-hutan-yang-lebat.md",
+      "title": "Sirkus Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Sirkus/sirkus-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.321403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ikan-asin.md",
+      "title": "Sirkus Ikan Asin dan Rahasia di Balik Tirai Tenda",
+      "path": "chatgpt/benda/Sirkus/sirkus-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.322545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-ikan-hias.md",
+      "title": "Sirkus Ikan Hias dan Misteri Kolam Tak Bertepi",
+      "path": "chatgpt/benda/Sirkus/sirkus-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.322545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ikan-hiu.md",
+      "title": "Sirkus Hiu dan Misteri Masker Renang",
+      "path": "chatgpt/benda/Sirkus/sirkus-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.323547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-ikan-mas.md",
+      "title": "Misteri Besar di Akuarium Sirkus Fantastico",
+      "path": "chatgpt/benda/Sirkus/sirkus-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.323964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-isi-dompet.md",
+      "title": "Keajaiban Sirkus dan Dompet Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.323964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-isi-kulkas.md",
+      "title": "Sirkus Kulkas dan Misteri Tanggal Kadaluarsa",
+      "path": "chatgpt/benda/Sirkus/sirkus-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.324967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-isyarat-tangan.md",
+      "title": "Sirkus Diam Tanpa Suara",
+      "path": "chatgpt/benda/Sirkus/sirkus-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.324967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-iuran-warga.md",
+      "title": "Sirkus dan Iuran Warga: Ketika Gajah dan Pajak Bertemu di Balik Tenda",
+      "path": "chatgpt/benda/Sirkus/sirkus-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.326230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-jalan-buntu.md",
+      "title": "Sebuah Sirkus, Seekor Zebra, dan Jalan Buntu yang Salah Tafsir",
+      "path": "chatgpt/benda/Sirkus/sirkus-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.326765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-jasa-pencucian.md",
+      "title": "Detergen, Gajah, dan Rahasia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.326765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Sirkus Fantastique",
+      "path": "chatgpt/benda/Sirkus/sirkus-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.327846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-joged-dangdut.md",
+      "title": "Sirkus Dangdut dan Misteri Sepatu Kuda",
+      "path": "chatgpt/benda/Sirkus/sirkus-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.327846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-junk-food.md",
+      "title": "Festival Karnaval Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.328804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kabut-tebal.md",
+      "title": "Kabut Misterius dan Pesawat Gajah Terbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.328804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kacamata-baca.md",
+      "title": "Misteri Kacamata dan Sirkus Tiga Hari",
+      "path": "chatgpt/benda/Sirkus/sirkus-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.328804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kacamata.md",
+      "title": "Sirkus Kacamata dan Misteri Lensa Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.330017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kaligrafi.md",
+      "title": "Akrobatik Huruf dan Misteri Tinta Tak Terhapuskan",
+      "path": "chatgpt/benda/Sirkus/sirkus-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.330017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kamus.md",
+      "title": "Kamus Misterius dan Sirkus Luar Biasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.331273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Sirkus dengan Rahasia Sup Krim Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.331273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kantong-baju.md",
+      "title": "Kantong Baju Sang Pesulap Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.332365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kapal-karam.md",
+      "title": "Sirkus Kapal Karam",
+      "path": "chatgpt/benda/Sirkus/sirkus-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.332968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Sirkus yang Hampir Menenggelamkan Logika",
+      "path": "chatgpt/benda/Sirkus/sirkus-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.332968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kapal-selam.md",
+      "title": "Sirkus Bawah Laut dan Misteri Serutan Pensil",
+      "path": "chatgpt/benda/Sirkus/sirkus-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.334321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-karakter-NPC.md",
+      "title": "Sirkus Bonanza dan Konspirasi NPC",
+      "path": "chatgpt/benda/Sirkus/sirkus-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.334321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kaset-pita.md",
+      "title": "Sirkus Kaset Pita dan Misteri Bunyi yang Melompat",
+      "path": "chatgpt/benda/Sirkus/sirkus-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.335349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-keadaan-distopia.md",
+      "title": "Sirkus Tanpa Badut di Ujung Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.335854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-keadaan-utopia.md",
+      "title": "Sirkus Utopia dan Pertunjukan Tanpa Beban",
+      "path": "chatgpt/benda/Sirkus/sirkus-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.335854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kebahagiaan.md",
+      "title": "Sirkus Bahagia dan Misteri Sosis Gaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.335854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kebijakan-pajak-baru.md",
+      "title": "Sirkus Pajak dan Keajaiban Akrobatik di Panggung Ekonomi",
+      "path": "chatgpt/benda/Sirkus/sirkus-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.336856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kebingungan.md",
+      "title": "Sirkus Tanpa Harimau dan Misteri Celana Ketat Hijau",
+      "path": "chatgpt/benda/Sirkus/sirkus-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.337656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kebosanan.md",
+      "title": "Sirkus yang Membosankan Itu",
+      "path": "chatgpt/benda/Sirkus/sirkus-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.337656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kebun-sayur.md",
+      "title": "Sirkus Beetroot dan Misteri Brokoli Melompat",
+      "path": "chatgpt/benda/Sirkus/sirkus-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.337656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kecambah.md",
+      "title": "Kecambah Raksasa dan Anggota Sirkus yang Bingung",
+      "path": "chatgpt/benda/Sirkus/sirkus-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.338658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kedinginan.md",
+      "title": "Sirkus Beku dan Misteri Topi Es Krim",
+      "path": "chatgpt/benda/Sirkus/sirkus-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.338658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kegalauan.md",
+      "title": "Sirkus Kegalauan dan Rahasia Hidung Badut",
+      "path": "chatgpt/benda/Sirkus/sirkus-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.340197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kegiatan-merambah-pantai.md",
+      "title": "Sirkus Laut dan Misteri Pasir Berbisik",
+      "path": "chatgpt/benda/Sirkus/sirkus-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.340907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kehabisan-persediaan.md",
+      "title": "Sirkus Papan Atas yang Kecewa Karena Kentang",
+      "path": "chatgpt/benda/Sirkus/sirkus-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.340907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kehausan.md",
+      "title": "Sirkus Sekarat dan Masalah Air Gelas Ke-27",
+      "path": "chatgpt/benda/Sirkus/sirkus-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.341933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kehidupan-santai.md",
+      "title": "Liburan Sirkus Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.342445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kekenyangan.md",
+      "title": "Lumba-Lumba, Pancake, dan Sirkus Hari Selasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.342445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kelaparan.md",
+      "title": "Sirkus dan Sandwich yang Selalu Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.342445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kelelawar.md",
+      "title": "Kelelawar di Bawah Lampu Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.343844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kelomanghermit-crab.md",
+      "title": "Kelomang Sirkus dan Misteri Pasir Berbusa",
+      "path": "chatgpt/benda/Sirkus/sirkus-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.343844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kendang-alat-musik.md",
+      "title": "Keajaiban Sirkus dan Misteri Kendang Terkutuk",
+      "path": "chatgpt/benda/Sirkus/sirkus-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.343844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kepanasan.md",
+      "title": "Sirkus di Tengah Gurun dengan Pendingin yang Melankolis",
+      "path": "chatgpt/benda/Sirkus/sirkus-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.345207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kepiting.md",
+      "title": "Kepiting-Kepiting Hebat dan Sirkus Teraneh di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.345659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang Ajaib dan Sirkus Luar Biasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.345659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-keripik.md",
+      "title": "Tragedi Keripik di Sirkus Delirium",
+      "path": "chatgpt/benda/Sirkus/sirkus-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.346661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kerupuk.md",
+      "title": "Sirkus Kerupuk dan Misteri Rasa Renyah",
+      "path": "chatgpt/benda/Sirkus/sirkus-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.346661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kesepian.md",
+      "title": "Sendu di Balik Tenda Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.348065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kisah-petualangan.md",
+      "title": "Rahasia Trapeze dan Misi Menemukan Gajah yang Kabur",
+      "path": "chatgpt/benda/Sirkus/sirkus-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.348065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kliping-berita.md",
+      "title": "Skandal Lutut Gajah dan Sirkus Yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sirkus/sirkus-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.349210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-koboi.md",
+      "title": "Sirkus Koboi dan Misteri Rambut Jagung",
+      "path": "chatgpt/benda/Sirkus/sirkus-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.350249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-koleksi-perangko.md",
+      "title": "Sirkus Datar dan Perangko Terakhir",
+      "path": "chatgpt/benda/Sirkus/sirkus-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.350249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kombinasi-warna.md",
+      "title": "Misteri Sirkus Warna-Warni dan Rahasia Kode Pelangi",
+      "path": "chatgpt/benda/Sirkus/sirkus-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.351182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-komputer-kuantum.md",
+      "title": "Sirkus Kuantum dan Panggung Ketidakpastian",
+      "path": "chatgpt/benda/Sirkus/sirkus-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.351686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kopi-instan.md",
+      "title": "Kopi Instan dan Akrobatik Sirkus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.351686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kosmetik.md",
+      "title": "Rahasia Riasan Badut Profesional yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.352701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kota-bawah-tanah.md",
+      "title": "Sirkus Bawah Tanah dan Misteri Keluarga Tertutup",
+      "path": "chatgpt/benda/Sirkus/sirkus-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.352701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kriteria-barang-mewah.md",
+      "title": "Sirkus Kemewahan Monsieur Baroque",
+      "path": "chatgpt/benda/Sirkus/sirkus-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.352701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kuda-terbang.md",
+      "title": "Sirkus Malam dan Misi Rahasia Kuda Pegasus",
+      "path": "chatgpt/benda/Sirkus/sirkus-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.354096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kuliner-ekstrim.md",
+      "title": "Sirkus Rasa dan Trapeze Piring Pedas",
+      "path": "chatgpt/benda/Sirkus/sirkus-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.355101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-kunang-kunang.md",
+      "title": "Sirkus Kunang-Kunang dan Rahasia Lampu Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.355551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kura-kura.md",
+      "title": "Kura-Kura dan Sirkus Terbesar di Kota Kecil",
+      "path": "chatgpt/benda/Sirkus/sirkus-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.356101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-kursi-yg-nyaman.md",
+      "title": "Sirkus Kursi Nyaman dan Rahasia Besar di Baliknya",
+      "path": "chatgpt/benda/Sirkus/sirkus-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.356101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur Sang Direktur Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.357113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Sirkus Misteri di Kota Kecil",
+      "path": "chatgpt/benda/Sirkus/sirkus-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.357113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Penuh Keajaiban",
+      "path": "chatgpt/benda/Sirkus/sirkus-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.358069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lauk-pauk.md",
+      "title": "Sirkus Lauk Pauk dan Misteri Kari Tiga Dimensi",
+      "path": "chatgpt/benda/Sirkus/sirkus-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.358069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-laut-dalam.md",
+      "title": "Penyelam Badut dan Rahasia Sirkus Laut",
+      "path": "chatgpt/benda/Sirkus/sirkus-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.359105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-lelucon.md",
+      "title": "Sirkus Kesalahan di Tengah Kota",
+      "path": "chatgpt/benda/Sirkus/sirkus-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.359105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lemari-besi.md",
+      "title": "Sirkus Lemari Besi dan Misteri Terkunci",
+      "path": "chatgpt/benda/Sirkus/sirkus-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.359105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-libur-panjang.md",
+      "title": "Libur Panjang dan Rahasia Sirkus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.360553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lorong-bawah-tanah.md",
+      "title": "Misteri Sirkus Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sirkus/sirkus-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.360553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-lukisan-abstrak.md",
+      "title": "Sirkus yang Kehilangan Gravitasi",
+      "path": "chatgpt/benda/Sirkus/sirkus-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.360553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lukisan-gua.md",
+      "title": "Sirkus Gua Pra-Sejarah",
+      "path": "chatgpt/benda/Sirkus/sirkus-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.361952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lumba-lumba.md",
+      "title": "Sirkus Lumba-Lumba yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.361952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-lupa.md",
+      "title": "Lupa di Sirkus Saputangan Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.362960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-makan.md",
+      "title": "Sirkus Makanan dan Kompetisi Rasa Tak Terlihat",
+      "path": "chatgpt/benda/Sirkus/sirkus-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.363964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-makanan-fermentasi.md",
+      "title": "Sirkus Aroma yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.363964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-mandi.md",
+      "title": "Mandian Sirkus Sabun Hiburan",
+      "path": "chatgpt/benda/Sirkus/sirkus-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.364969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-manusia-masa-depan.md",
+      "title": "Sirkus Masa Depan dan Perdebatan Tentang Paket Data",
+      "path": "chatgpt/benda/Sirkus/sirkus-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.365589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-manusia-purba.md",
+      "title": "Sirkus Zaman Batu dan Misteri Peninggalan Fosil",
+      "path": "chatgpt/benda/Sirkus/sirkus-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.365589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-marketing.md",
+      "title": "Sirkus yang Kehabisan Ide dan Strategi Marketing Gila",
+      "path": "chatgpt/benda/Sirkus/sirkus-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.366573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-martabak.md",
+      "title": "Sirkus Martabak Agung dan Misteri Adonan Tak Pernah Habis",
+      "path": "chatgpt/benda/Sirkus/sirkus-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.366573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-mata-uang-kuno.md",
+      "title": "Maharaja Sirkus dan Koin Kuno yang Meledak",
+      "path": "chatgpt/benda/Sirkus/sirkus-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.367481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-matahari-terbenam.md",
+      "title": "Senja di Atas Trapeze",
+      "path": "chatgpt/benda/Sirkus/sirkus-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.367481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-matahari-terbit.md",
+      "title": "Kegilaan Sirkus di Ujung Fajar",
+      "path": "chatgpt/benda/Sirkus/sirkus-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.367481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-matematika.md",
+      "title": "Hitung Lingkaran di Atas Tali",
+      "path": "chatgpt/benda/Sirkus/sirkus-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.368973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-memasak.md",
+      "title": "Rahasia Sup Krim Sirkus dan Akrobat yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.369670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-membaca-terbalik.md",
+      "title": "Sirkus Membaca Terbalik",
+      "path": "chatgpt/benda/Sirkus/sirkus-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.369670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-membaca.md",
+      "title": "Perpustakaan Sirkus dengan Buku-Buku yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Sirkus/sirkus-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.369670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-mengantuk.md",
+      "title": "Sirkus Mengantuk dan Misteri Pelatih Singa yang Berdengkur",
+      "path": "chatgpt/benda/Sirkus/sirkus-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.371034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-mengetik.md",
+      "title": "Rahasia Besar Penjaga Mesin Tik Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.371034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-menguap-ngantuk.md",
+      "title": "Rahasia Menguap di Tenda Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.371941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-mental-baja.md",
+      "title": "Rahasia Besar Sirkus dan Pria dengan Mental Baja",
+      "path": "chatgpt/benda/Sirkus/sirkus-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.371941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-mikroskop.md",
+      "title": "Misteri Tepuk Tangan di Sirkus Mikroskopis",
+      "path": "chatgpt/benda/Sirkus/sirkus-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.372977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-mimpi-buruk.md",
+      "title": "Malam di Sirkus Mimpi yang Tak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.372977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-mimpi.md",
+      "title": "Mimpi Seorang Badut dan Rahasia Roti Lembek",
+      "path": "chatgpt/benda/Sirkus/sirkus-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.372977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-miniatur-hewan-plastik.md",
+      "title": "Sirkus Miniatur dan Misteri Plastik",
+      "path": "chatgpt/benda/Sirkus/sirkus-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.374199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-minuman-non-alkohol.md",
+      "title": "Festival Lemonade dan Sirkus Terbalik",
+      "path": "chatgpt/benda/Sirkus/sirkus-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.374199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-minuman-soda.md",
+      "title": "Pertunjukan Soda dan Sirkus yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.375165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-minyak-angin.md",
+      "title": "Minyak Angin dan Sirkus yang Mengharumkan Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.375165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-monitor-CRT-hitam-putih.md",
+      "title": "Sirkus Monitor CRT dan Misteri Si Tukang Sandiwara",
+      "path": "chatgpt/benda/Sirkus/sirkus-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.376143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-msg-monosodium-glutamat.md",
+      "title": "Sirkus Lezat dan Misteri Rasa Umami",
+      "path": "chatgpt/benda/Sirkus/sirkus-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.376143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-mumi-mesir.md",
+      "title": "Misteri Sirkus dan Mumi yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Sirkus/sirkus-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.377167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-musik-instrumental.md",
+      "title": "Sirkus Simfoni dan Sekumpulan Biola Pemarah",
+      "path": "chatgpt/benda/Sirkus/sirkus-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.377167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Badut Pembawa Payung",
+      "path": "chatgpt/benda/Sirkus/sirkus-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.378304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-nada-musik.md",
+      "title": "Orkestra Kuda Terbang dan Aksi Sirkus yang Melodius",
+      "path": "chatgpt/benda/Sirkus/sirkus-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.378304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-nafsu-makan.md",
+      "title": "Sirkus Lapar dan Rahasia Popcorn Abadi",
+      "path": "chatgpt/benda/Sirkus/sirkus-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.379214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-nasi.md",
+      "title": "Sirkus Nasi dan Kompetisi Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Sirkus/sirkus-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.379214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-naskah-kuno.md",
+      "title": "Misteri Sirkus dan Gulungan Murni yang Tak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.380691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-nelayan.md",
+      "title": "Penyelamatan Sirkus oleh Nelayan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.380691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-nostalgia.md",
+      "title": "Sirkus Nostalgia dan Misteri Hidup Seorang Tukang Balon",
+      "path": "chatgpt/benda/Sirkus/sirkus-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.381694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-novel-klasik.md",
+      "title": "Perpustakaan Sirkus dan Misteri Novel yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.381694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Sirkus Penyembuh Lendir",
+      "path": "chatgpt/benda/Sirkus/sirkus-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.383193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-obat-nyamuk.md",
+      "title": "Sirkus Nyamuk dan Ramuan Ajaib Pengusir Gigitan",
+      "path": "chatgpt/benda/Sirkus/sirkus-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.383193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-olahraga-tinju.md",
+      "title": "Sirkus Tinju dan Misteri Celana Gajah",
+      "path": "chatgpt/benda/Sirkus/sirkus-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.383193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-otak-yang-cerdas.md",
+      "title": "Sirkus Misteri dan Otak Tercecer di Panggung",
+      "path": "chatgpt/benda/Sirkus/sirkus-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.384223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Sirkus Balapan Keledai Laut",
+      "path": "chatgpt/benda/Sirkus/sirkus-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.384223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-papan-reklame.md",
+      "title": "Papan Reklame dan Sirkus Misteri di Tengah Kota",
+      "path": "chatgpt/benda/Sirkus/sirkus-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.385250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-paracetamol.md",
+      "title": "Sirkus Sakit Kepala dan Pil Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.385250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pasar-tradisional.md",
+      "title": "Sirkus dan Pasar yang Berebut Takdir",
+      "path": "chatgpt/benda/Sirkus/sirkus-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.386276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pedang-plastik.md",
+      "title": "Ketika Sirkus Menjadi Arena Duel Plastik Terbesar",
+      "path": "chatgpt/benda/Sirkus/sirkus-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.386276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pejalan-kaki.md",
+      "title": "Parade Yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Sirkus/sirkus-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.387305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pelangi-sore.md",
+      "title": "Sirkus Pelangi dan Rahasia Sore yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.387305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pembaca-berita.md",
+      "title": "Pembaca Berita dan Sirkus yang Lupa Memasang Tali",
+      "path": "chatgpt/benda/Sirkus/sirkus-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.387305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-penemuan-bersejarah.md",
+      "title": "Misteri Luar Biasa Fosil Gajah di Sirkus Kusut",
+      "path": "chatgpt/benda/Sirkus/sirkus-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.388593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pengetahuan-trivia.md",
+      "title": "Sirkus, Trivia, dan Misteri Kue Stroberi",
+      "path": "chatgpt/benda/Sirkus/sirkus-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.388593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-penggemukan-ternak.md",
+      "title": "Rahasia Besar di Balik Sapi Berotot dan Badut Bersepatu Raksasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.389595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-penghuni-apartemen.md",
+      "title": "Sirkus Misterius di Atap Apartemen",
+      "path": "chatgpt/benda/Sirkus/sirkus-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.390087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-penghuni-gua.md",
+      "title": "Sirkus Agung Batu dan Penghuni Gua yang Tak Pernah Tertawa",
+      "path": "chatgpt/benda/Sirkus/sirkus-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.390087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-penjual-kaki-lima.md",
+      "title": "Pasar Malam dan Misteri Balon Ayam Raksasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.391088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-penyakit-karangan.md",
+      "title": "Dokter Sirkus dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sirkus/sirkus-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.391088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-penyu.md",
+      "title": "Misteri Penyu Sirkus yang Terlalu Lambat untuk Kabur",
+      "path": "chatgpt/benda/Sirkus/sirkus-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.391088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-perang-makanan.md",
+      "title": "Sirkus Jeruk dan Revolusi Spaghetti",
+      "path": "chatgpt/benda/Sirkus/sirkus-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.392574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Bawah Tenda Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.393334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perbaikan-jalan.md",
+      "title": "Sirkus Jalan Raya dan Lubang Takdir",
+      "path": "chatgpt/benda/Sirkus/sirkus-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.393334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Trapeze Terbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.394336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-percabangan-jalan-yang-membingungkan.md",
+      "title": "Sirkus Labirin dan Jalan Dua Puluh Tiga",
+      "path": "chatgpt/benda/Sirkus/sirkus-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.394917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perikanan.md",
+      "title": "Sirkus Ikan Paus dan Misteri Kolam Asin",
+      "path": "chatgpt/benda/Sirkus/sirkus-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.395439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perisa-makanan-buatan.md",
+      "title": "Sirkus Senzasional dan Misteri Popcorn Rasa Rendang",
+      "path": "chatgpt/benda/Sirkus/sirkus-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.395439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-perjalaman-antariksa.md",
+      "title": "Sirkus Antarplanet dan Misteri Hidung Badut yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.396648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-perjalanan-darat.md",
+      "title": "Sirkus Tanpa Warna dan Perjalanan Menuju Kebahagiaan",
+      "path": "chatgpt/benda/Sirkus/sirkus-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.396648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-perjalanan-laut.md",
+      "title": "Sirkus Terapung Kapten Bonifacio",
+      "path": "chatgpt/benda/Sirkus/sirkus-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.396648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-perjalanan-udara.md",
+      "title": "Sirkus di Langit dan Maskapai yang Menyajikan Trapeze",
+      "path": "chatgpt/benda/Sirkus/sirkus-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.398141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-permainan-kartu.md",
+      "title": "Raja Sirkus dan Kartu yang Tak Pernah Kalah",
+      "path": "chatgpt/benda/Sirkus/sirkus-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.398141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-permainan-sulap.md",
+      "title": "Sirkus Ajaib dan Misteri Topi yang Tak Pernah Terisi",
+      "path": "chatgpt/benda/Sirkus/sirkus-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.399231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-permainan-ular-tangga.md",
+      "title": "Ular Tangga Sirkus dan Rahasia di Balik Panggung",
+      "path": "chatgpt/benda/Sirkus/sirkus-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.399231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-permen-coklat.md",
+      "title": "Sirkus Coklat dan Misteri Praline yang Hilang",
+      "path": "chatgpt/benda/Sirkus/sirkus-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.400233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-permen-rasa-baru.md",
+      "title": "Sirkus Gula-Gula dan Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.400233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Akbar Sirkus Antar Kementerian",
+      "path": "chatgpt/benda/Sirkus/sirkus-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.401009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-persilangan-hewan-antar-spesies.md",
+      "title": "Sirkus dan Kegemparan Genetik di Kota Kecil",
+      "path": "chatgpt/benda/Sirkus/sirkus-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.401009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pertunjukan Sirkus Botani Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.402144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pesawat-antik.md",
+      "title": "Sirkus Penerbangan dan Pesawat Antik",
+      "path": "chatgpt/benda/Sirkus/sirkus-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.402144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pesta-tidak-jelas.md",
+      "title": "Sirkus Rahasia dan Pesta Tanpa Alasan",
+      "path": "chatgpt/benda/Sirkus/sirkus-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.403010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-peta-dunia.md",
+      "title": "Sirkus Geografi dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.403010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-petir-menyambar.md",
+      "title": "Sirkus Petir dan Tawa yang Tersambar",
+      "path": "chatgpt/benda/Sirkus/sirkus-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.403010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-piano.md",
+      "title": "Maestro Pentas yang Hilang Fokus",
+      "path": "chatgpt/benda/Sirkus/sirkus-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.404013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pikiran.md",
+      "title": "Pikiran yang Bergelantungan di Tali Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.405340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pintu-gerbang.md",
+      "title": "Sirkus Tertutup: Drama di Balik Pintu Gerbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.406360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-piring-terbang.md",
+      "title": "Sirkus Luar Angkasa dan Kompetisi Piring Terbang",
+      "path": "chatgpt/benda/Sirkus/sirkus-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.407403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pisau.md",
+      "title": "Pisau-Pisau yang Tersesat di Sirkus Celaka",
+      "path": "chatgpt/benda/Sirkus/sirkus-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.407403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pistol-air.md",
+      "title": "Sirkus Air dan Misteri Pistol Basah",
+      "path": "chatgpt/benda/Sirkus/sirkus-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.408532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pizza.md",
+      "title": "Sirkus Pecundang dan Rahasia Adonan Rahasia",
+      "path": "chatgpt/benda/Sirkus/sirkus-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.408532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-plester-luka.md",
+      "title": "Plester Luka dan Sirkus Kehidupan",
+      "path": "chatgpt/benda/Sirkus/sirkus-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.409720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pohon-tertinggi.md",
+      "title": "Sirkus yang Tumbuh ke Arah Langit",
+      "path": "chatgpt/benda/Sirkus/sirkus-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.410724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-politik-nasional.md",
+      "title": "Sirkus Demokrasi dan Kuda yang Tidak Mau Berdiri",
+      "path": "chatgpt/benda/Sirkus/sirkus-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.410724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-pomade.md",
+      "title": "Sirkus Rambut dan Misteri Pomade Ajaib",
+      "path": "chatgpt/benda/Sirkus/sirkus-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.411919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-poster-pengumuman.md",
+      "title": "Sirkus yang Kehilangan Poster Pengumuman",
+      "path": "chatgpt/benda/Sirkus/sirkus-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.411919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-printer-makanan-3D.md",
+      "title": "Sirkus dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Sirkus/sirkus-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.412931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-procrastination.md",
+      "title": "Sirkus Waktu yang Selalu Tertunda",
+      "path": "chatgpt/benda/Sirkus/sirkus-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.412931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-protein-shake.md",
+      "title": "Sirkus Protein Shake: Petualangan di Dunia Kekar dan Absurd",
+      "path": "chatgpt/benda/Sirkus/sirkus-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.412931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-pupuk-kandang.md",
+      "title": "Sirkus Kuda-Kuda dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Sirkus/sirkus-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.414228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-putri-duyung.md",
+      "title": "Sirkus Laut dan Rahasia Kaki Putri Duyung",
+      "path": "chatgpt/benda/Sirkus/sirkus-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.414228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rakit.md",
+      "title": "Sirkus Terapung dan Rakit dengan Kaca Pembesar",
+      "path": "chatgpt/benda/Sirkus/sirkus-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.414228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Sirkus yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.415229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rambut-palsu.md",
+      "title": "Sirkus Rambut Palsu Perjalanan Menuju Kekacauan",
+      "path": "chatgpt/benda/Sirkus/sirkus-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.415229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-ramuan-minuman.md",
+      "title": "Rahasia Besar di Balik Koktail Sirkus Fantastis",
+      "path": "chatgpt/benda/Sirkus/sirkus-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.416507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ransum-makanan.md",
+      "title": "Sirkus Kacau dan Ransum Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.416507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-rasa-malas.md",
+      "title": "Sirkus Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.416507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-rasa-penasaran.md",
+      "title": "Misteri Sirkus dan Kue yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sirkus/sirkus-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.417884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rasi-bintang.md",
+      "title": "Astrologi dan Akrobatik Sirkus: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.417884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rawa-yang-seram.md",
+      "title": "Sirkus Misterius dan Rawa yang Enggan",
+      "path": "chatgpt/benda/Sirkus/sirkus-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.417884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rejeki-nomplok.md",
+      "title": "Kejutan Besar di Balik Tenda Merah",
+      "path": "chatgpt/benda/Sirkus/sirkus-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.418886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-reklamasi-pantai.md",
+      "title": "Sirkus Pantai dan Proyek Pasir yang Memukau",
+      "path": "chatgpt/benda/Sirkus/sirkus-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.418886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rempah-rempah.md",
+      "title": "Resep Rahasia di Balik Tenda Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.420197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rental-kendaraan-aneh.md",
+      "title": "Parade Keanehan dan Keajaiban",
+      "path": "chatgpt/benda/Sirkus/sirkus-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.420197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-resep-nenek.md",
+      "title": "Rahasia Sirkus dan Pie Nenek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.421200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-restoran.md",
+      "title": "Restoran Sirkular: Tempat Makan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.421200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-ribuan-akun-gmail.md",
+      "title": "Sirkus Digital dan Pertunjukan Akun Gmail",
+      "path": "chatgpt/benda/Sirkus/sirkus-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.421200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-robot.md",
+      "title": "Sirkus Listrik dan Rahasia Nikelium",
+      "path": "chatgpt/benda/Sirkus/sirkus-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.422544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rumah-kosong.md",
+      "title": "Rumah Kosong dan Sirkus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.422544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-rusa.md",
+      "title": "Sirkus di Hutan dan Rusa yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Sirkus/sirkus-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.423548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sambal-pedas.md",
+      "title": "Sambal Pedas dan Sirkus Tidak Seharusnya Berbaur",
+      "path": "chatgpt/benda/Sirkus/sirkus-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.423548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pertunjukan Akrobatik Samurai yang Membingungkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.424733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sarung-tangan.md",
+      "title": "Sirkus Sarung Tangan dan Misteri Lengan Tersembunyi",
+      "path": "chatgpt/benda/Sirkus/sirkus-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.424733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-science-fiction.md",
+      "title": "Sirkus Kosmik dan Penemuan yang Tak Disengaja",
+      "path": "chatgpt/benda/Sirkus/sirkus-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.425819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sejarah.md",
+      "title": "Rahasia Besar Gajah Napoleon",
+      "path": "chatgpt/benda/Sirkus/sirkus-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.426838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sekolah-bagi-calon-supervillain.md",
+      "title": "Akrobat Jahat dan Pelajaran Menguasai Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.426838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-selfie.md",
+      "title": "Pertunjukan Sirkus yang Memburu Selfie Terbaik",
+      "path": "chatgpt/benda/Sirkus/sirkus-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.427697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-semak-belukar.md",
+      "title": "Petualangan Sirkus di Tengah Semak Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.428725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-semboyan-perusahaan.md",
+      "title": "Kekacauan Sirkus di Karnaval Korporat",
+      "path": "chatgpt/benda/Sirkus/sirkus-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.428725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-senapan-mainan.md",
+      "title": "Sirkus dan Senapan Mainan: Sebuah Kisah tentang Ambisi dan Kekacauan",
+      "path": "chatgpt/benda/Sirkus/sirkus-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.429734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-seniman-jalanan.md",
+      "title": "Festival Jalanan yang Melibatkan Badut dan Filosofi Garis Lurus",
+      "path": "chatgpt/benda/Sirkus/sirkus-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.429734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Tinggi dan Akrobat Sirkus: Sebuah Drama Tumit Tajam",
+      "path": "chatgpt/benda/Sirkus/sirkus-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.430737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sepatu-roda.md",
+      "title": "Sirkus Sepatu Roda dan Rahasia di Balik Tenda Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.431743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sepeda-onthel.md",
+      "title": "Pentas Terbesar dalam Sejarah Onthel",
+      "path": "chatgpt/benda/Sirkus/sirkus-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.431743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-serangan-hama.md",
+      "title": "Sekrup Longgar di Sirkus Lumba-Lumba: Ketika Hama Menyerang!",
+      "path": "chatgpt/benda/Sirkus/sirkus-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.432639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-serangga.md",
+      "title": "Sirkus Serangga dan Misteri Kursi Penonton Kosong",
+      "path": "chatgpt/benda/Sirkus/sirkus-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.432639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-siaran-radio.md",
+      "title": "Siaran Langsung di Tengah Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.432639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sinar-laser.md",
+      "title": "Sirkus Laser dan Misteri Kepala Badut yang Terbakar",
+      "path": "chatgpt/benda/Sirkus/sirkus-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.433641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-singkongubi.md",
+      "title": "Sirkus Ubi Fantasi dan Misteri Kelezatan",
+      "path": "chatgpt/benda/Sirkus/sirkus-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.433641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sinyal-asap.md",
+      "title": "Sirkus Asap dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Sirkus/sirkus-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.434868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sistem-operasi-DOS.md",
+      "title": "Sirkus Digital dan DOS yang Merevolusi Dunia Hiburan",
+      "path": "chatgpt/benda/Sirkus/sirkus-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.435384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sketsa-wajah.md",
+      "title": "Pertunjukan Sirkus yang Berakhir dengan Sketsa Wajah",
+      "path": "chatgpt/benda/Sirkus/sirkus-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.435384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-skripsi-mahasiswa.md",
+      "title": "Sirkus Skripsi dan Keajaiban Akrobatik Ilmiah",
+      "path": "chatgpt/benda/Sirkus/sirkus-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.436352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-soto-jenis-baru.md",
+      "title": "Sirkus Soto dan Misteri Kuah yang Menggelegar",
+      "path": "chatgpt/benda/Sirkus/sirkus-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.436819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sound-effects.md",
+      "title": "Sirkus Bebek dan Simfoni Kegaduhan",
+      "path": "chatgpt/benda/Sirkus/sirkus-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.436819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-spidol-warna.md",
+      "title": "Spidol Ajaib dan Sirkus Terhebat di Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.437838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur yang Berakhir dengan Lompatan Trapeze",
+      "path": "chatgpt/benda/Sirkus/sirkus-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.437838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tengah Panggung Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.438862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-suara-bising.md",
+      "title": "Sirkus Kekacauan yang Tidak Berujung",
+      "path": "chatgpt/benda/Sirkus/sirkus-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.438862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-suara-jangkrik.md",
+      "title": "Sirkus Malam dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Sirkus/sirkus-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.439887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-sumber-energi.md",
+      "title": "Sirkus Misterius dan Rahasia Energi Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.439887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sumpit.md",
+      "title": "Sirkus Makan Sumpit",
+      "path": "chatgpt/benda/Sirkus/sirkus-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.440973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sungai.md",
+      "title": "Sirkus Terapung dan Misteri Sungai Berhenti Mengalir",
+      "path": "chatgpt/benda/Sirkus/sirkus-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.442017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-sunyi-senyap.md",
+      "title": "Malam Paling Sepi di Arena Termegah",
+      "path": "chatgpt/benda/Sirkus/sirkus-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.442017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-supermarket.md",
+      "title": "Sirkus Diskon Supermarket",
+      "path": "chatgpt/benda/Sirkus/sirkus-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.442017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-supernova-bintang.md",
+      "title": "Komet Sirkus dan Supernova Sial",
+      "path": "chatgpt/benda/Sirkus/sirkus-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.443034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol di Tengah Panggung Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.443034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-surplus-panen.md",
+      "title": "Sirkus Kentang dan Revolusi Panen",
+      "path": "chatgpt/benda/Sirkus/sirkus-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.444055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-suvenir-wisata.md",
+      "title": "Tragedi Topi Tapir di Sirkus Sumbangsiur",
+      "path": "chatgpt/benda/Sirkus/sirkus-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.444055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-taman-bunga-liar.md",
+      "title": "Pesta Bunga Liar dan Sirkus yang Tersesat",
+      "path": "chatgpt/benda/Sirkus/sirkus-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.445196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tambak-ikan.md",
+      "title": "Sirkus Udang dan Misteri Kolam Lele",
+      "path": "chatgpt/benda/Sirkus/sirkus-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.445196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tanaman-karnivora.md",
+      "title": "Sirkus Tanpa Tawa dan Rahasia Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Sirkus/sirkus-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.445196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tanaman-langka.md",
+      "title": "Rahasia Sirkus dan Tanaman Langka yang Terlalu Mahal untuk Disentuh",
+      "path": "chatgpt/benda/Sirkus/sirkus-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.446577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Karnaval Genetik dan Misteri Kacang Super",
+      "path": "chatgpt/benda/Sirkus/sirkus-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.446577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tanda-baca-tambahan.md",
+      "title": "Sirkus dan Tanda Baca dalam Kekacauan Komedi",
+      "path": "chatgpt/benda/Sirkus/sirkus-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.447579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tanda-tangan.md",
+      "title": "Kontrak Paling Konyol di Dunia Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.447579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tarian-hujan.md",
+      "title": "Sirkus dan Hujan yang Tak Terkendali",
+      "path": "chatgpt/benda/Sirkus/sirkus-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.447579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tas-belanja.md",
+      "title": "Malapetaka di Tenda Besar",
+      "path": "chatgpt/benda/Sirkus/sirkus-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.448989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tata-bahasa.md",
+      "title": "Tata Bahasa dan Akrobatik Sirkus: Sebuah Cerita Absurd",
+      "path": "chatgpt/benda/Sirkus/sirkus-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.449496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-teka-teki.md",
+      "title": "Misteri Hilangnya Badut yang Tidak Pernah Tertawa",
+      "path": "chatgpt/benda/Sirkus/sirkus-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.450197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-telegram.md",
+      "title": "Sirkus Telegram: Pesan Singkat, Masalah Panjang",
+      "path": "chatgpt/benda/Sirkus/sirkus-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.450197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-telepati.md",
+      "title": "Sirkus Telepatik dan Misteri Pikiran Para Penonton",
+      "path": "chatgpt/benda/Sirkus/sirkus-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.450197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-telur-mata-sapi.md",
+      "title": "Sirkus Telur Mata Sapi dan Kesalahpahaman Epik",
+      "path": "chatgpt/benda/Sirkus/sirkus-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.451199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tenaga-nuklir.md",
+      "title": "Sirkus Atomik dan Rahasia Reaktor",
+      "path": "chatgpt/benda/Sirkus/sirkus-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.452006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-teropong.md",
+      "title": "Misteri Teropong dan Sirkus Tanpa Tepuk Tangan",
+      "path": "chatgpt/benda/Sirkus/sirkus-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.452006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tersandung.md",
+      "title": "Sirkus Kaki Tersandung dan Misteri Sepatu Raksasa",
+      "path": "chatgpt/benda/Sirkus/sirkus-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.452006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tidur.md",
+      "title": "Rahasia Tidur di Tenda Besar Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.453400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-toko-buku-loak.md",
+      "title": "Misteri Buku Hilang di Balik Tenda Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.453909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tokoh-figuran.md",
+      "title": "Misteri Besar di Balik Sirkus Sepi Penonton",
+      "path": "chatgpt/benda/Sirkus/sirkus-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.454411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Festival Akrobatik Tombol Setuju",
+      "path": "chatgpt/benda/Sirkus/sirkus-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.454411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-traktiran.md",
+      "title": "Sirkus Santapan: Traktiran di Atas Tali",
+      "path": "chatgpt/benda/Sirkus/sirkus-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.455415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-traktor.md",
+      "title": "Sirkus Traktor dan Misteri Roda Kelima",
+      "path": "chatgpt/benda/Sirkus/sirkus-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.456628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-trenggiling.md",
+      "title": "Trenggiling yang Menjadi Bintang Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.457633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-tulisan-sandi.md",
+      "title": "Sirkus Rahasia dan Misteri Tulisan Sandi",
+      "path": "chatgpt/benda/Sirkus/sirkus-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.458912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-turis-dari-planet-lain.md",
+      "title": "Kunjungan Turis Galaksi ke Sirkus Mikro Bumi",
+      "path": "chatgpt/benda/Sirkus/sirkus-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.459621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-udara-pegunungan.md",
+      "title": "Sirkus di Tepi Jurang Alpen: Cerita Tentang Ambisi dan Udara Tipis",
+      "path": "chatgpt/benda/Sirkus/sirkus-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.459621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Balik Sirkus Terbesar Dunia",
+      "path": "chatgpt/benda/Sirkus/sirkus-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.460570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-vampir.md",
+      "title": "Vampir dan Sirkus Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Sirkus/sirkus-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.460570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-vitamin-C.md",
+      "title": "Sirkus Jeruk dan Rahasia Vitamin C",
+      "path": "chatgpt/benda/Sirkus/sirkus-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.461636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-waktu.md",
+      "title": "Sang Pemangkas Waktu di Tengah Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.461636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-warung-pojok.md",
+      "title": "Warung Pojok dan Sirkus yang Kehilangan Harimau",
+      "path": "chatgpt/benda/Sirkus/sirkus-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.461636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Si Were-Kuda di Sirkus Malam Purnama",
+      "path": "chatgpt/benda/Sirkus/sirkus-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.462948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-wisata-alam.md",
+      "title": "Perjalanan Wisata Alam Bersama Sirkus Misterius",
+      "path": "chatgpt/benda/Sirkus/sirkus-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.463484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-wisata-kota.md",
+      "title": "Pemandu Wisata yang Tak Sengaja Jadi Bintang Sirkus",
+      "path": "chatgpt/benda/Sirkus/sirkus-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.464027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-zebra.md",
+      "title": "Zebra dan Kekacauan Sirkus yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Sirkus/sirkus-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.464027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus-zombie.md",
+      "title": "Sirkus Mayapada dan Para Penonton yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Sirkus/sirkus-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:55.464027+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1736,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1736,
+  "lastUpdated": "2025-05-09T03:24:03.928229+00:00"
+}

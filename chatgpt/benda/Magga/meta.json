@@ -1,0 +1,3526 @@
+{
+  "name": "Magga",
+  "path": "chatgpt/benda/Magga",
+  "files": [
+    {
+      "name": "Mangga-Ayam.md",
+      "title": "Lelang Ayam dan Mangga yang Mengubah Desa",
+      "path": "chatgpt/benda/Magga/Mangga-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.451166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Balon-Udara.md",
+      "title": "Petualangan Mangga dan Balon Udara di Festival Selera Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.451166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Ban-Bekas.md",
+      "title": "Kompetisi Mangga dan Ban Bekas yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.452225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Bantal-Guling.md",
+      "title": "Konspirasi Mangga dan Bantal Guling",
+      "path": "chatgpt/benda/Magga/Mangga-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.452225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Batu-Bata.md",
+      "title": "Pertarungan Epik Mangga Melawan Batu Bata di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Magga/Mangga-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.452225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Bawang-Putih.md",
+      "title": "Klub Kuliner Rahasia dan Perdebatan Mangga vs Bawang Putih",
+      "path": "chatgpt/benda/Magga/Mangga-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.453336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Bebek.md",
+      "title": "Konspirasi Mangga Bebek di Desa Kuah Bening",
+      "path": "chatgpt/benda/Magga/Mangga-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.453336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Beras.md",
+      "title": "Konspirasi Mangga dan Beras di Desa Tepi Rawa",
+      "path": "chatgpt/benda/Magga/Mangga-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.454619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Botol-Kaca.md",
+      "title": "Misteri Mangga dan Botol Kaca di Desa Tanjung Halu",
+      "path": "chatgpt/benda/Magga/Mangga-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.454619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Buku-Catatan.md",
+      "title": "Misteri Mangga yang Hilang dan Buku Catatan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Magga/Mangga-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.455619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Bunga-Mawar.md",
+      "title": "Mangga dan Mawar dalam Perebutan Gelar Kewibawaan Buah dan Bunga",
+      "path": "chatgpt/benda/Magga/Mangga-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.456043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Cendol.md",
+      "title": "Konspirasi Mangga dan Cendol",
+      "path": "chatgpt/benda/Magga/Mangga-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.456043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Cermin.md",
+      "title": "Misteri Mangga dan Cermin yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.457049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Cokelat-Batangan.md",
+      "title": "Mangga vs Cokelat: Pertempuran Gourmet yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.457049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Daftar-belanja.md",
+      "title": "Misteri Mangga di Tengah Pasar",
+      "path": "chatgpt/benda/Magga/Mangga-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.458069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Dasi-Kupu-kupu.md",
+      "title": "Misteri Mangga dan Dasi Kupu-kupu di Rapat Tahunan",
+      "path": "chatgpt/benda/Magga/Mangga-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.458649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Donat.md",
+      "title": "Mangga, Donat, dan Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Magga/Mangga-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.458649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Drama-Radio.md",
+      "title": "Misteri Mangga Hilang di Studio Radio",
+      "path": "chatgpt/benda/Magga/Mangga-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.459911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Ember-air.md",
+      "title": "Mangga dan Ember Air di Tengah Konferensi Perdamaian",
+      "path": "chatgpt/benda/Magga/Mangga-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.459911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Gamelan.md",
+      "title": "Kompetisi Mangga dan Gamelan Terhebat di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.459911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Gelas.md",
+      "title": "Pengadilan Mangga di Negeri Gelas",
+      "path": "chatgpt/benda/Magga/Mangga-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.460913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Gudang.md",
+      "title": "Misteri Gudang Mangga yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Magga/Mangga-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.460913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Halaman-rumah.md",
+      "title": "Misteri Mangga dan Halaman yang Terlalu Hijau",
+      "path": "chatgpt/benda/Magga/Mangga-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.461916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Ikan-tuna.md",
+      "title": "Konspirasi Salad Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.461916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Jalan-Setapak.md",
+      "title": "Misteri Mangga di Jalan Setapak",
+      "path": "chatgpt/benda/Magga/Mangga-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.462918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Jam-Dinding.md",
+      "title": "Jam Dinding dan Mangga yang Terlalu Serius",
+      "path": "chatgpt/benda/Magga/Mangga-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.462918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Jendela.md",
+      "title": "Petualangan Konyol Mangga dan Jendela",
+      "path": "chatgpt/benda/Magga/Mangga-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.463830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Jeruk.md",
+      "title": "Adu Lezat Mangga dan Jeruk di Festival Buah Nasional",
+      "path": "chatgpt/benda/Magga/Mangga-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.464303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kacang.md",
+      "title": "Misteri Kompetisi Kuliner di Desa Sumber Kacang",
+      "path": "chatgpt/benda/Magga/Mangga-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.464303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kalkulator.md",
+      "title": "Mangga dan Kalkulator dalam Sebuah Kompetisi Ekonomi Dadakan",
+      "path": "chatgpt/benda/Magga/Mangga-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.465358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kambing.md",
+      "title": "Kambing Filosofis dan Mangga Misterius di Taman Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.465358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kasur.md",
+      "title": "Konspirasi Mangga di Atas Kasur",
+      "path": "chatgpt/benda/Magga/Mangga-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.465358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kebun-binatang.md",
+      "title": "Mangga yang Mengubah Kebun Binatang",
+      "path": "chatgpt/benda/Magga/Mangga-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.466360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Keju.md",
+      "title": "Kompetisi Kuliner Paling Kontroversial di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.466360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kendi-Tanah-Liat.md",
+      "title": "Misteri Mangga Hilang dan Kendi Pemecah Rekor",
+      "path": "chatgpt/benda/Magga/Mangga-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.467817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kentang-Goreng.md",
+      "title": "Strategi Mangga dan Kentang Goreng",
+      "path": "chatgpt/benda/Magga/Mangga-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.467817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kerajinan-tangan.md",
+      "title": "Mangga dan Misteri Kelas Kerajinan Tangan",
+      "path": "chatgpt/benda/Magga/Mangga-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.468836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Keranjang.md",
+      "title": "Misteri Mangga di Keranjang yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Magga/Mangga-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.468836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kereta-Api.md",
+      "title": "Kereta Mangga Ekspres",
+      "path": "chatgpt/benda/Magga/Mangga-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.469862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kertas.md",
+      "title": "Mangga dan Kertas dalam Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.469862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kipas-Angin.md",
+      "title": "Strategi Mangga dan Kipas Angin dalam Kompetisi Cuaca Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.469862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kopi-Bubuk.md",
+      "title": "Rencana Panen Mangga dan Revolusi Kopi",
+      "path": "chatgpt/benda/Magga/Mangga-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.470949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Korek-Api.md",
+      "title": "Misteri Besar di Balik Mangga dan Korek Api",
+      "path": "chatgpt/benda/Magga/Mangga-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.470949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Kue-lebaran.md",
+      "title": "Misteri Mangga yang Membenci Kue Lebaran",
+      "path": "chatgpt/benda/Magga/Mangga-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.471975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Kunci-Gembok.md",
+      "title": "Misteri Mangga dan Kunci Gembok yang Tidak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.471975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Lampu-Minyak.md",
+      "title": "Mangga dan Lampu Minyak: Misteri di Desa Manggala",
+      "path": "chatgpt/benda/Magga/Mangga-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.471975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Lem-Uhu.md",
+      "title": "Mangga yang Tertempel Abadi",
+      "path": "chatgpt/benda/Magga/Mangga-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.473066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Lilin.md",
+      "title": "Misteri Aroma Mangga dan Lilin Pengungkap Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.473066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Lonceng.md",
+      "title": "Misteri Mangga dan Lonceng di Desa Ketapang",
+      "path": "chatgpt/benda/Magga/Mangga-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.474090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Madu-Murni.md",
+      "title": "Mangga, Madu, dan Intrik Konferensi Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.474090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Mainan-Anak-anak.md",
+      "title": "Misteri Mangga Bermain dan Pengusaha Mainan Sungkan",
+      "path": "chatgpt/benda/Magga/Mangga-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.475115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Meja.md",
+      "title": "Mangga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.475115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Menu-sarapan.md",
+      "title": "Misteri Mangga yang Menentukan Takdir Sarapan",
+      "path": "chatgpt/benda/Magga/Mangga-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.475115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Mie-Instan.md",
+      "title": "Mangga dan Mie Instan dalam Kasus Misteri Kuliner",
+      "path": "chatgpt/benda/Magga/Mangga-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.476619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Nanas-Kaleng.md",
+      "title": "Perang Dingin di Pasar Buah Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.476619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Nyamuk.md",
+      "title": "Siasat Nyamuk dan Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.476619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Obeng.md",
+      "title": "Mangga dan Obeng dalam Perjalanan Menuju Logika yang Hilang",
+      "path": "chatgpt/benda/Magga/Mangga-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.477850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Oreo.md",
+      "title": "Mangga dan Oreo serta Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Magga/Mangga-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.477850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Pakan-Ternak.md",
+      "title": "Misteri Mangga dan Pakan Ternak di Desa Manggaraya",
+      "path": "chatgpt/benda/Magga/Mangga-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.477850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Paku.md",
+      "title": "Misteri Mangga di Paku Tiga Sentimeter",
+      "path": "chatgpt/benda/Magga/Mangga-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.478852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Panci.md",
+      "title": "Misteri Mangga di Balik Tutup Panci",
+      "path": "chatgpt/benda/Magga/Mangga-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.478852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Patung.md",
+      "title": "Misteri Mangga dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Magga/Mangga-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.480019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Pelelangan.md",
+      "title": "Mangga-Mangga Misterius di Balik Lelang Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.480019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Permen-Karet.md",
+      "title": "Misteri Mangga dan Permen Karet di Kantin Pak Sutarjo",
+      "path": "chatgpt/benda/Magga/Mangga-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.480019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Piring.md",
+      "title": "Konspirasi Mangga yang Tak Kalah dari Piring",
+      "path": "chatgpt/benda/Magga/Mangga-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.481288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Pisang.md",
+      "title": "Mangga Pisang dan Penemuan Terbesar Abad Ini",
+      "path": "chatgpt/benda/Magga/Mangga-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.481288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Pohon-kelapa.md",
+      "title": "Kompetisi Internasional untuk Menentukan Buah Paling Superior",
+      "path": "chatgpt/benda/Magga/Mangga-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.482117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Roti-Bakar.md",
+      "title": "Klub Mangga dan Filosofi Roti Bakar",
+      "path": "chatgpt/benda/Magga/Mangga-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.482911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Roti-Tawar.md",
+      "title": "Misteri Mangga dan Roti Tawar yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Magga/Mangga-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.482911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Sabun.md",
+      "title": "Misteri Sabun Aroma Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.484000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sandal-Jepit.md",
+      "title": "Misteri Mangga dan Kejayaan Sandal Jepit",
+      "path": "chatgpt/benda/Magga/Mangga-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.484000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sapi.md",
+      "title": "Misteri Mangga dan Sapi di Desa Perempatan Ternak",
+      "path": "chatgpt/benda/Magga/Mangga-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.484000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sapu-Lidi.md",
+      "title": "Intrik Penuh Serat di Desa Mangga Lidi",
+      "path": "chatgpt/benda/Magga/Mangga-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.485537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Selai-Kacang.md",
+      "title": "Misteri Toko Kelontong dan Ramalan Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.486558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Selang-Air.md",
+      "title": "Mangga, Selang Air, dan Konspirasi Pencucian Buah Terbesar di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.486558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Semangka.md",
+      "title": "Konspirasi Kelas Buah-Buahan di Pasar Tradisional",
+      "path": "chatgpt/benda/Magga/Mangga-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.487576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Sendok-garpu.md",
+      "title": "Mangga, Sendok Garpu, dan Konspirasi Rahasia di Balik Salad Buah",
+      "path": "chatgpt/benda/Magga/Mangga-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.487576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Sepatu.md",
+      "title": "Misteri Mangga Hilang di Toko Sepatu",
+      "path": "chatgpt/benda/Magga/Mangga-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.488597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Sepeda.md",
+      "title": "Mangga dan Sepeda dalam Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.489622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Setrika.md",
+      "title": "Konspirasi Mangga dan Setrika",
+      "path": "chatgpt/benda/Magga/Mangga-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.490655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sikat-Gigi.md",
+      "title": "Misteri Mangga dan Sikat Gigi di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Magga/Mangga-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.491431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sisir.md",
+      "title": "Misteri Mangga Berbulu dan Sisir Emas",
+      "path": "chatgpt/benda/Magga/Mangga-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.491431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sofa.md",
+      "title": "Mangga di Atas Sofa",
+      "path": "chatgpt/benda/Magga/Mangga-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.491431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sosis.md",
+      "title": "Konspirasi Mangga dan Sosis di Pasar Minggu",
+      "path": "chatgpt/benda/Magga/Mangga-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.492432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Sprei.md",
+      "title": "Misteri Sprei dan Mangga di Penginapan Pak Gito",
+      "path": "chatgpt/benda/Magga/Mangga-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.492432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Susu-Kaleng.md",
+      "title": "Misteri Kompetisi Puding Mangga Nasional",
+      "path": "chatgpt/benda/Magga/Mangga-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.493566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Tanaman-hias.md",
+      "title": "Mangga dan Tanaman Hias yang Membentuk Peradaban Baru",
+      "path": "chatgpt/benda/Magga/Mangga-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.493566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Tas-Sekolah.md",
+      "title": "Mangga dan Tas Sekolah yang Memicu Revolusi Pendidikan",
+      "path": "chatgpt/benda/Magga/Mangga-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.493566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Teh-Hijau.md",
+      "title": "Kompetisi Mangga dan Teh Hijau di Desa Ngarumput",
+      "path": "chatgpt/benda/Magga/Mangga-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.494987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Telur-Asin.md",
+      "title": "Misteri Kompetisi Kuliner Mangga dan Telur Asin",
+      "path": "chatgpt/benda/Magga/Mangga-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.494987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Tempe-Bacem.md",
+      "title": "Konferensi Nasional Mangga dan Tempe Bacem",
+      "path": "chatgpt/benda/Magga/Mangga-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.494987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Terompet.md",
+      "title": "Kompetisi Mangga dan Terompet di Taman Kota",
+      "path": "chatgpt/benda/Magga/Mangga-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.495987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Topi-Jerami.md",
+      "title": "Misteri Kompetisi Mangga dan Topi Jerami di Lapangan Desa",
+      "path": "chatgpt/benda/Magga/Mangga-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.496562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-Uang-receh.md",
+      "title": "Misteri Mangga dan Uang Receh di Tepi Pasar",
+      "path": "chatgpt/benda/Magga/Mangga-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.497033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Udang-Goreng.md",
+      "title": "Pertemuan Aneh di Pasar Buah dan Laut",
+      "path": "chatgpt/benda/Magga/Mangga-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.497033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Wortel.md",
+      "title": "Rahasia Mangga dan Wortel dalam Politik Kulinari Desa Ujung Saru",
+      "path": "chatgpt/benda/Magga/Mangga-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.497033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-Yoghurt.md",
+      "title": "Kompetisi Mangga dan Yoghurt Paling Serius Sejagat Raya",
+      "path": "chatgpt/benda/Magga/Mangga-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.498035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-action-figure.md",
+      "title": "Misteri Mangga dan Kompetisi Action Figure",
+      "path": "chatgpt/benda/Magga/Mangga-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.498035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-akrobat.md",
+      "title": "Sirkus Mangga Terbang",
+      "path": "chatgpt/benda/Magga/Mangga-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.498035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-akuarium.md",
+      "title": "Mangga dan Akuarium",
+      "path": "chatgpt/benda/Magga/Mangga-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.499308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-album-foto.md",
+      "title": "Misteri Mangga Hilang di Album Foto Keluarga",
+      "path": "chatgpt/benda/Magga/Mangga-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.499308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-alien-miskroskopis.md",
+      "title": "Mangga dan Alien Mikroskopis yang Mengubah Dunia Pertanian",
+      "path": "chatgpt/benda/Magga/Mangga-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.500574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-alternatif-dari-internet.md",
+      "title": "Mangga dan Revolusi Digital yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.500574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-alun-alun.md",
+      "title": "Misteri Mangga di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Magga/Mangga-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.501575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-alur-cerita.md",
+      "title": "Mangga Misterius di Balik Hidup Pak Gino",
+      "path": "chatgpt/benda/Magga/Mangga-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.501959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-anggota-DPR.md",
+      "title": "Mangga Revolusi dan Politisi yang Lupa Janji",
+      "path": "chatgpt/benda/Magga/Mangga-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.501959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-angin-ribut.md",
+      "title": "Operasi Rahasia Mangga-Gedang",
+      "path": "chatgpt/benda/Magga/Mangga-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.502960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-angin.md",
+      "title": "Kompetisi Mangga dan Angin",
+      "path": "chatgpt/benda/Magga/Mangga-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.502960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-anjing-laut.md",
+      "title": "Mangga dan Anjing Laut yang Memunculkan Skandal Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.502960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-arsip-digital.md",
+      "title": "Misteri Arsip Mangga yang Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.504391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-arsip-rahasia.md",
+      "title": "Misteri Mangga dan Arsip Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.504391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-asam-cuka.md",
+      "title": "Misteri Kuliner: Mangga, Asam Cuka, dan Kompetisi Terlarang",
+      "path": "chatgpt/benda/Magga/Mangga-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.505411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-asuransi-yang-tidak-umum.md",
+      "title": "Mangga, Kerugian, dan Polis Asuransi Anti Kebosanan",
+      "path": "chatgpt/benda/Magga/Mangga-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.505411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Mangga yang Hilang",
+      "path": "chatgpt/benda/Magga/Mangga-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.505411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-awan-mendung.md",
+      "title": "Mangga yang Menyulut Perang Mendung",
+      "path": "chatgpt/benda/Magga/Mangga-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.506436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-ayam-goreng.md",
+      "title": "Misteri Kompetisi Kuliner Mangga dan Ayam Goreng",
+      "path": "chatgpt/benda/Magga/Mangga-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.506436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-badai-salju.md",
+      "title": "Mangga di Tengah Badai Salju",
+      "path": "chatgpt/benda/Magga/Mangga-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.507460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bajak-laut.md",
+      "title": "Bajak Laut Terakhir dan Mangga Terlarang",
+      "path": "chatgpt/benda/Magga/Mangga-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.507460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-baju-baru.md",
+      "title": "Misteri Baju Baru dan Konspirasi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.507460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-baju-bekas.md",
+      "title": "Misteri Mangga dan Baju Bekas di Tepi Jalan Raya",
+      "path": "chatgpt/benda/Magga/Mangga-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.508485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-baju-hazmat.md",
+      "title": "Baju Hazmat di Pasar Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.508485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bakso.md",
+      "title": "Kejadian Aneh di Festival Kuliner Mangga dan Bakso",
+      "path": "chatgpt/benda/Magga/Mangga-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.509575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-balsem-gosok.md",
+      "title": "Misteri Mangga dan Balsem Gosok di Kota Pinggiran",
+      "path": "chatgpt/benda/Magga/Mangga-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.509575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-banjir.md",
+      "title": "Strategi Mangga saat Banjir Besar",
+      "path": "chatgpt/benda/Magga/Mangga-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.509575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mangga dan Misteri Barang Paling Tidak Berguna di Internet",
+      "path": "chatgpt/benda/Magga/Mangga-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.510600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-barang-retro.md",
+      "title": "Klub Mangga dan Mesin Ketik yang Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.510600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-barang-teraneh-yang-dijual-online.md",
+      "title": "Mangga Ajaib dan Kehebohan Pasar Online",
+      "path": "chatgpt/benda/Magga/Mangga-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.511644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-bayangan.md",
+      "title": "Mangga Bayangan dan Konspirasi Tersembunyi di Pasar Eksotis",
+      "path": "chatgpt/benda/Magga/Mangga-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.511644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bedak-talkum.md",
+      "title": "Kompetisi Mangga dan Bedak Talkum Terhebat",
+      "path": "chatgpt/benda/Magga/Mangga-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.512669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bekal-makanan.md",
+      "title": "Bekal Mangga dan Misi Rahasia di Kantin Sekolah",
+      "path": "chatgpt/benda/Magga/Mangga-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.512669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-bekal-piknik.md",
+      "title": "Piknik Mangga dan Misteri Tiga Butir Garam",
+      "path": "chatgpt/benda/Magga/Mangga-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.512669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-belalang.md",
+      "title": "Mangga, Belalang, dan Misteri di Toko Buah Pak Romli",
+      "path": "chatgpt/benda/Magga/Mangga-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.513759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-belanja-bulanan.md",
+      "title": "Konspirasi Mangga dan Kartu Diskon Supermarket",
+      "path": "chatgpt/benda/Magga/Mangga-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.514574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-benda-luar-angkasa-supermassive.md",
+      "title": "Mangga Supermassive dan Misteri Gravitasi Tertinggi",
+      "path": "chatgpt/benda/Magga/Mangga-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.515471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-berenang.md",
+      "title": "Kolam Renang dan Diplomasi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.515471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-berita-dunia.md",
+      "title": "Mangga dan Konferensi Pers Teraneh di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.516473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-berjalan-mundur.md",
+      "title": "Misteri Mangga dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Magga/Mangga-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.516473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-berkedip.md",
+      "title": "Misteri Kompetisi Berkedip dan Mangga yang Menggoda",
+      "path": "chatgpt/benda/Magga/Mangga-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.517524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-berkemah.md",
+      "title": "Mangga yang Mengubah Segalanya di Tengah Perkemahan",
+      "path": "chatgpt/benda/Magga/Mangga-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.518002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-berkeringat.md",
+      "title": "Misteri Kompetisi Mangga Tropis dan Keringat Absurditas",
+      "path": "chatgpt/benda/Magga/Mangga-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.518002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-berlari.md",
+      "title": "Mangga Misterius dan Lomba Lari yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Magga/Mangga-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.518895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-bernyanyi.md",
+      "title": "Konser Mangga yang Aneh dan Tak Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.518895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-bersih-bersih-mingguan.md",
+      "title": "Mangga yang Tak Pernah Kita Duga",
+      "path": "chatgpt/benda/Magga/Mangga-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.518895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bersin.md",
+      "title": "Mangga dan Bersin dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.520207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-beruang.md",
+      "title": "Mangga dan Beruang dalam Kompetisi Kuliner yang Kacau",
+      "path": "chatgpt/benda/Magga/Mangga-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.520207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bicara-cepat.md",
+      "title": "Mangga Bicara Cepat dan Konferensi Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.520207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bintang-jatuh.md",
+      "title": "Keajaiban Mangga dan Bintang Jatuh di Desa Manggaraya",
+      "path": "chatgpt/benda/Magga/Mangga-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.521209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-bintang-laut.md",
+      "title": "Konspirasi Mangga dan Bintang Laut di Pantai Paling Misterius Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.521209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-biografi.md",
+      "title": "Biografi Seorang Penikmat Mangga yang Melawan Takdir",
+      "path": "chatgpt/benda/Magga/Mangga-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.521209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bioluminescence.md",
+      "title": "Mangga yang Bersinar di Tengah Malam",
+      "path": "chatgpt/benda/Magga/Mangga-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.522479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-biskuit.md",
+      "title": "Rahasia Mangga dan Biskuit di Balik Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Magga/Mangga-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.523145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bisnis-kripto-abal-abal.md",
+      "title": "Mangga Coin dan Dunia Investasi yang Kecut-Manis",
+      "path": "chatgpt/benda/Magga/Mangga-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.523145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bola-plastik.md",
+      "title": "Kompetisi Mangga dan Bola Plastik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Magga/Mangga-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.523145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bonus-pembelian.md",
+      "title": "Mangga, Bonus, dan Misteri di Toko Buah Segar Jaya",
+      "path": "chatgpt/benda/Magga/Mangga-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.524439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-buah-ara.md",
+      "title": "Konspirasi Mangga dan Buah Ara",
+      "path": "chatgpt/benda/Magga/Mangga-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.524439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-buah-labu.md",
+      "title": "Kompetisi Buah Tropis Paling Dramatis Sepanjang Masa",
+      "path": "chatgpt/benda/Magga/Mangga-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.524439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-buah-segar.md",
+      "title": "Klub Buah Segar dan Misteri Mangga yang Selalu Hilang",
+      "path": "chatgpt/benda/Magga/Mangga-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.525440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-budaya-amerika-americana.md",
+      "title": "Misteri Mangga Kansas",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.525440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-budaya-jepang.md",
+      "title": "Mangga Terakhir di Festival Matsuri",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.526791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-budaya-mesir-kuno.md",
+      "title": "Misteri Mangga Firaun dan Perjalanan Konyol Arkeolog Lapar",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.526791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Mangga dari Sumer",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.527579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Mangga Ziggurat yang Hilang",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.528250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-budaya-viking.md",
+      "title": "Perjalanan Mangga yang Mengubah Takdir Viking",
+      "path": "chatgpt/benda/Magga/Mangga-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.528250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Berdasarkan Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.528250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-bulan-purnama.md",
+      "title": "Mangga dan Misteri Cahaya Purnama",
+      "path": "chatgpt/benda/Magga/Mangga-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.529252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-burung-bangau.md",
+      "title": "Mangga yang Menolak Dimakan dan Burung Bangau yang Bingung",
+      "path": "chatgpt/benda/Magga/Mangga-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.529252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-burung-merak.md",
+      "title": "Burung Merak dan Misteri Mangga yang Tersinggung",
+      "path": "chatgpt/benda/Magga/Mangga-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.530252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-burung-merpati-pos.md",
+      "title": "Saat Mangga Menjadi Pesan Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.530252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-burung-pemakan-bangkai.md",
+      "title": "Kampanye Mangga Anti-Pemangsa",
+      "path": "chatgpt/benda/Magga/Mangga-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.531317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-burung-unta.md",
+      "title": "Klub Mangga dan Burung Unta",
+      "path": "chatgpt/benda/Magga/Mangga-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.531317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-cabai.md",
+      "title": "Konferensi Rahasia Mangga dan Cabai di Desa Cempluk",
+      "path": "chatgpt/benda/Magga/Mangga-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.531317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-catatan-kecil.md",
+      "title": "Mangga di Tengah Kekacauan Kecil",
+      "path": "chatgpt/benda/Magga/Mangga-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.532616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-cegukan.md",
+      "title": "Festival Mangga dan Misteri Cegukan",
+      "path": "chatgpt/benda/Magga/Mangga-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.532616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Mangga dan Misteri Lembah Shire",
+      "path": "chatgpt/benda/Magga/Mangga-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.533618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-cerita-pendek.md",
+      "title": "Mangga-Mangga dan Misteri Lomba Cerita Pendek",
+      "path": "chatgpt/benda/Magga/Mangga-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.533994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-cerobong-asap.md",
+      "title": "Misteri Mangga dan Cerobong Kokas",
+      "path": "chatgpt/benda/Magga/Mangga-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.533994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-daging-sapi-wagyu-termahal.md",
+      "title": "Dilema Kuliner: Mangga Misterius dan Wagyu yang Terlalu Mahal",
+      "path": "chatgpt/benda/Magga/Mangga-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.534997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-danau.md",
+      "title": "Misteri Danau dan Klub Pecinta Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.534997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-daur-ulang.md",
+      "title": "Misteri Mangga dan Revolusi Sampah",
+      "path": "chatgpt/benda/Magga/Mangga-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.534997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-desain-font.md",
+      "title": "Kompetisi Font Mangga Nasional",
+      "path": "chatgpt/benda/Magga/Mangga-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.536247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-desain-logo.md",
+      "title": "Mangga dan Logo yang Memicu Revolusi Pasar Buah",
+      "path": "chatgpt/benda/Magga/Mangga-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.536247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-dinding-tembok.md",
+      "title": "Misteri Mangga yang Melekat di Dinding",
+      "path": "chatgpt/benda/Magga/Mangga-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.537117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-donasisumbangan.md",
+      "title": "Kampanye Mangga untuk Masa Depan",
+      "path": "chatgpt/benda/Magga/Mangga-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.537117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-dosen-filsafat.md",
+      "title": "Filosofi Mangga dan Misteri Kulit yang Tak Terjawab",
+      "path": "chatgpt/benda/Magga/Mangga-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.537117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-drama-berseri.md",
+      "title": "Mangga Misterius dan Sinetron Abadi",
+      "path": "chatgpt/benda/Magga/Mangga-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.538119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-drama-sekolah.md",
+      "title": "Mangga Misterius di Tengah Perang Drama Sekolah",
+      "path": "chatgpt/benda/Magga/Mangga-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.538803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-drum-alat-musik.md",
+      "title": "Mangga Perkusi dan Konspirasi Resep Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.538803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-ekonomi-global.md",
+      "title": "Persekutuan Mangga Internasional dan Krisis Jus Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.538803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ensiklopedia.md",
+      "title": "Perburuan Mangga Bertuah dan Misteri Ensiklopedia Tidak Terpakai",
+      "path": "chatgpt/benda/Magga/Mangga-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.540251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-es-krim.md",
+      "title": "Kompetisi Mangga vs Es Krim yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.540251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-es-teh.md",
+      "title": "Mangga Terakhir di Meja Teh",
+      "path": "chatgpt/benda/Magga/Mangga-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.541336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-etalase-toko.md",
+      "title": "Misteri Mangga dan Toko Kaca di Jalan Raya",
+      "path": "chatgpt/benda/Magga/Mangga-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.541336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-fairytaledongeng.md",
+      "title": "Pangeran Mangga dan Rahasia Kerajaan Kulit Tebal",
+      "path": "chatgpt/benda/Magga/Mangga-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.541336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-fans-club.md",
+      "title": "Klub Rahasia Penggemar Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.542528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Mangga yang Bermasalah",
+      "path": "chatgpt/benda/Magga/Mangga-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.542528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-film-berbiaya-murah.md",
+      "title": "Studio Mangga dan Kisah Film 99 Persen Anggaran",
+      "path": "chatgpt/benda/Magga/Mangga-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.542528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-film-kartun.md",
+      "title": "Klub Pecinta Mangga dan Plot Kartun yang Hilang",
+      "path": "chatgpt/benda/Magga/Mangga-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.543530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-firaun-mesir.md",
+      "title": "Firaun dan Misteri Mangga yang Terlarang",
+      "path": "chatgpt/benda/Magga/Mangga-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.544239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-fosil.md",
+      "title": "Misteri Mangga Tertua di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.544239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-funitur-jenis-baru.md",
+      "title": "Mangga dan Inovasi Funitur yang Menyelesaikan Masalah Tak Pernah Ada",
+      "path": "chatgpt/benda/Magga/Mangga-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.544239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-galaksi-bintang.md",
+      "title": "Mangga Luar Angkasa dan Teori Konspirasi Luar Biasa",
+      "path": "chatgpt/benda/Magga/Mangga-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.545340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-game-komputer.md",
+      "title": "Mangga Level Maksimum",
+      "path": "chatgpt/benda/Magga/Mangga-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.545986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gang-kecil.md",
+      "title": "Misteri Gang Mangga yang Luar Biasa",
+      "path": "chatgpt/benda/Magga/Mangga-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.545986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-garam-himalaya.md",
+      "title": "Mangga, Garam Himalaya, dan Konspirasi Paling Manis di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.545986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gas-mulia.md",
+      "title": "Misteri Mangga dan Gas Mulia di Lab Rasa Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.546988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gaun-malam.md",
+      "title": "Pesta Mangga dan Gaun Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.546988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gaya-hidup-alternatif.md",
+      "title": "Klub Mangga Terpadu dan Revolusi Hidup Minimalis",
+      "path": "chatgpt/benda/Magga/Mangga-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.548285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gaya-potongan-rambut.md",
+      "title": "Salon Mangga Tropis dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Magga/Mangga-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.548285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Klub Penggemar Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.548285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gelembung-sabun.md",
+      "title": "Mangga Sabun dan Kompetisi Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.549412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-geografi.md",
+      "title": "Mangga dan Misteri Geografi Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.549412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gerakan-lambat.md",
+      "title": "Mangga dan Misteri Gerakan Lambat di Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Magga/Mangga-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.550422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gerhana-bulan.md",
+      "title": "Misteri Mangga di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Magga/Mangga-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.550422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gerimis.md",
+      "title": "Mangga Misterius dan Gerimis yang Berkomplot",
+      "path": "chatgpt/benda/Magga/Mangga-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.551486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gitar.md",
+      "title": "Kegilaan Mangga dan Gitar di Arena Kompetisi",
+      "path": "chatgpt/benda/Magga/Mangga-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.552325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Mangga Terbesar Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.552325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-gosip-selebriti.md",
+      "title": "Skandal Mangga Terbesar di Kalangan Selebriti",
+      "path": "chatgpt/benda/Magga/Mangga-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.552325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-gunung-berapi.md",
+      "title": "Mangga dan Misteri Gunung Lava Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.553327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-halilintar.md",
+      "title": "Misteri Mangga dan Halilintar",
+      "path": "chatgpt/benda/Magga/Mangga-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.553327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-halte-bus.md",
+      "title": "Halte Bus dan Mangga yang Mengubah Nasib",
+      "path": "chatgpt/benda/Magga/Mangga-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.554505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-hantu.md",
+      "title": "Hantu yang Terobsesi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.554505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-harapan.md",
+      "title": "Pencuri Mangga dan Harapan yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Magga/Mangga-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.555507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-harmonika.md",
+      "title": "Konser Mangga dan Harmonika yang Nyaris Berakhir dengan Perang Saudara",
+      "path": "chatgpt/benda/Magga/Mangga-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.555926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-harta-karun.md",
+      "title": "Misteri Mangga Sultan dan Peta Harta Karun",
+      "path": "chatgpt/benda/Magga/Mangga-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.555926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-helm.md",
+      "title": "Misteri Helm dan Mangga yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.556928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-hewan-purba.md",
+      "title": "Mangga Purba dan Misteri Evolusi yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Magga/Mangga-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.557292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-hujan-es.md",
+      "title": "Rahasia di Balik Musim Mangga dan Hujan Es",
+      "path": "chatgpt/benda/Magga/Mangga-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.557292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-hukum-fisika.md",
+      "title": "Mangga Newton dan Gravitasi yang Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.557292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Mangga dalam Dunia Linguistik",
+      "path": "chatgpt/benda/Magga/Mangga-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.558293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-hutan-lebat.md",
+      "title": "Misteri Mangga di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Magga/Mangga-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.558293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-hutan-yang-lebat.md",
+      "title": "Misteri Mangga Abadi di Hutan Tak Berujung",
+      "path": "chatgpt/benda/Magga/Mangga-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.559469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ikan-asin.md",
+      "title": "Misteri Mangga dan Ikan Asin di Kebun Belakang",
+      "path": "chatgpt/benda/Magga/Mangga-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.559867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ikan-hias.md",
+      "title": "Konspirasi Mangga dan Akuarium yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.560361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ikan-hiu.md",
+      "title": "Konspirasi Mangga Tropis dan Hiu yang Penasaran",
+      "path": "chatgpt/benda/Magga/Mangga-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.560361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ikan-mas.md",
+      "title": "Persaingan Tak Terduga di Festival Mangga dan Ikan Mas",
+      "path": "chatgpt/benda/Magga/Mangga-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.561268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-isi-dompet.md",
+      "title": "Misteri Mangga dan Dompet di Toko Buah",
+      "path": "chatgpt/benda/Magga/Mangga-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.561268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-isi-kulkas.md",
+      "title": "Misteri Mangga dan Kulkas yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Magga/Mangga-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.562222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-isyarat-tangan.md",
+      "title": "Misteri Mangga dan Tangan yang Bingung",
+      "path": "chatgpt/benda/Magga/Mangga-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.562222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-iuran-warga.md",
+      "title": "Misteri Mangga dan Keuangan Blok D",
+      "path": "chatgpt/benda/Magga/Mangga-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.562222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-jalan-buntu.md",
+      "title": "Misteri Mangga di Jalan Buntu",
+      "path": "chatgpt/benda/Magga/Mangga-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.563562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-jasa-pencucian.md",
+      "title": "Mangga di Tengah Kekacauan Mesin Cuci",
+      "path": "chatgpt/benda/Magga/Mangga-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.563562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-jejak-kaki.md",
+      "title": "Mangga di Tengah Misteri Jejak Kaki",
+      "path": "chatgpt/benda/Magga/Mangga-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.564720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-joged-dangdut.md",
+      "title": "Mangga, Joged Dangdut, dan Kehidupan yang Tak Terduga di Festival Buah",
+      "path": "chatgpt/benda/Magga/Mangga-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.564720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-junk-food.md",
+      "title": "Mangga Goreng dan Revolusi Junk Food",
+      "path": "chatgpt/benda/Magga/Mangga-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.565619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kabut-tebal.md",
+      "title": "Mangga di Tengah Kabut",
+      "path": "chatgpt/benda/Magga/Mangga-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.565619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kacamata-baca.md",
+      "title": "Mangga yang Melihat Lebih Jelas",
+      "path": "chatgpt/benda/Magga/Mangga-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.566622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kacamata.md",
+      "title": "Misteri di Balik Mangga Berkacamata",
+      "path": "chatgpt/benda/Magga/Mangga-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.566622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kaligrafi.md",
+      "title": "Misteri Mangga Kaligrafi dan Klub Rahasia Surat-Surat Tak Terjawab",
+      "path": "chatgpt/benda/Magga/Mangga-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.566622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kamus.md",
+      "title": "Misteri Mangga dan Kamus yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.567874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kantin-sekolah.md",
+      "title": "Mangga Sang Bintang Kantin",
+      "path": "chatgpt/benda/Magga/Mangga-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.567874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kantong-baju.md",
+      "title": "Misteri Kantong Baju Penuh Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.568677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kapal-karam.md",
+      "title": "Mangga Kapal dan Misteri di Laut Tersembunyi",
+      "path": "chatgpt/benda/Magga/Mangga-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.568677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kapal-pesiar.md",
+      "title": "Kapal Pesiar Mangga dan Klub Pecinta Kulitnya",
+      "path": "chatgpt/benda/Magga/Mangga-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.569679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kapal-selam.md",
+      "title": "Mangga dan Kapal Selam di Tengah Konflik Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.569679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-karakter-NPC.md",
+      "title": "Mangga yang Terlalu Penting dan NPC yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Magga/Mangga-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.570422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita dan Mangga di Tengah Pagi yang Aneh",
+      "path": "chatgpt/benda/Magga/Mangga-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.570422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-keadaan-distopia.md",
+      "title": "Revolusi Mangga di Dunia Tanpa Gula",
+      "path": "chatgpt/benda/Magga/Mangga-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.570422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-keadaan-utopia.md",
+      "title": "Mangga-Mangga Utama dan Masyarakat Tanpa Masalah",
+      "path": "chatgpt/benda/Magga/Mangga-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.571877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kebahagiaan.md",
+      "title": "Mangga dan Kebahagiaan dalam Revolusi Pasar Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.571877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kebijakan-pajak-baru.md",
+      "title": "Mangga, Pajak, dan Revolusi di Meja Dapur",
+      "path": "chatgpt/benda/Magga/Mangga-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.571877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kebingungan.md",
+      "title": "Misteri Mangga yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Magga/Mangga-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.573203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kebosanan.md",
+      "title": "Klub Filosofi Mangga dan Kejenuhan di Hari Rabu",
+      "path": "chatgpt/benda/Magga/Mangga-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.573601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kebun-sayur.md",
+      "title": "Misteri Mangga yang Menolak Berkembang",
+      "path": "chatgpt/benda/Magga/Mangga-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.573601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kecambah.md",
+      "title": "Kompetisi Mangga vs Kecambah di Desa Tanjung",
+      "path": "chatgpt/benda/Magga/Mangga-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.574510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kedinginan.md",
+      "title": "Misteri Mangga Beku dan Dingin yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Magga/Mangga-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.575000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kegalauan.md",
+      "title": "Mangga dan Kegalauan di Tengah Kompetisi Keluarga",
+      "path": "chatgpt/benda/Magga/Mangga-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.575556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kegiatan-merambah-pantai.md",
+      "title": "Strategi Mangga di Pantai",
+      "path": "chatgpt/benda/Magga/Mangga-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.575556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kehabisan-persediaan.md",
+      "title": "Drama Mangga yang Mengguncang Desa",
+      "path": "chatgpt/benda/Magga/Mangga-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.576557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kehausan.md",
+      "title": "Misteri Mangga yang Haus di Tengah Pasar",
+      "path": "chatgpt/benda/Magga/Mangga-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.576557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kehidupan-santai.md",
+      "title": "Rahasia Mangga di Kampung Serambi",
+      "path": "chatgpt/benda/Magga/Mangga-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.577624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kekenyangan.md",
+      "title": "Mangga Mangga dan Sebuah Kompetisi Penuh Kekhilafan",
+      "path": "chatgpt/benda/Magga/Mangga-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.577624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kelaparan.md",
+      "title": "Misteri Mangga dan Revolusi Perut Kosong",
+      "path": "chatgpt/benda/Magga/Mangga-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.577624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kelelawar.md",
+      "title": "Kompetisi Mangga Terbang di Malam Hari",
+      "path": "chatgpt/benda/Magga/Mangga-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.578990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kelomanghermit-crab.md",
+      "title": "Petualangan Mangga dan Kelomang di Pasar Ikan",
+      "path": "chatgpt/benda/Magga/Mangga-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.578990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kendang-alat-musik.md",
+      "title": "Misteri Kompetisi Mangga dan Kendang",
+      "path": "chatgpt/benda/Magga/Mangga-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.579801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kepanasan.md",
+      "title": "Strategi Menyelamatkan Mangga di Tengah Kepanasan Ekstrem",
+      "path": "chatgpt/benda/Magga/Mangga-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.579801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kepiting.md",
+      "title": "Misteri Mangga dan Kepiting di Festival Pantai",
+      "path": "chatgpt/benda/Magga/Mangga-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.579801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Mangga, Kerang, dan Konspirasi Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Magga/Mangga-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.581235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-keripik.md",
+      "title": "Konspirasi Rasa Mangga dan Keripik",
+      "path": "chatgpt/benda/Magga/Mangga-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.581235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kerupuk.md",
+      "title": "Konspirasi Mangga dan Kerupuk di Pasar Tradisional",
+      "path": "chatgpt/benda/Magga/Mangga-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.581235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kesepian.md",
+      "title": "Mangga yang Tidak Pernah Dicicipi",
+      "path": "chatgpt/benda/Magga/Mangga-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.582586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kisah-petualangan.md",
+      "title": "Petualangan Mangga Terlarang",
+      "path": "chatgpt/benda/Magga/Mangga-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.583012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kliping-berita.md",
+      "title": "Konspirasi Mangga dan Kliping Berita",
+      "path": "chatgpt/benda/Magga/Mangga-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.583504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-koboi.md",
+      "title": "Duel Mangga di Gurun Pasir",
+      "path": "chatgpt/benda/Magga/Mangga-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.583504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-koleksi-perangko.md",
+      "title": "Misteri Mangga Kolektor Perangko",
+      "path": "chatgpt/benda/Magga/Mangga-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.584407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kombinasi-warna.md",
+      "title": "Klub Mangga dan Teori Warna yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.584407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-komputer-kuantum.md",
+      "title": "Rahasia Mangga Kuantum",
+      "path": "chatgpt/benda/Magga/Mangga-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.585409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kopi-instan.md",
+      "title": "Mangga Kopi dan Rahasia di Balik Rasa",
+      "path": "chatgpt/benda/Magga/Mangga-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.585409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kosmetik.md",
+      "title": "Rahasia Kesegaran Kulit dan Mangga Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.585409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kota-bawah-tanah.md",
+      "title": "Misteri Mangga dan Kota Bawah Tanah yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.586719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kriteria-barang-mewah.md",
+      "title": "Mangga dan Filosofi Barang Mewah",
+      "path": "chatgpt/benda/Magga/Mangga-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.586719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kuda-terbang.md",
+      "title": "Misteri Mangga dan Kuda Terbang di Desa Kalang Kabut",
+      "path": "chatgpt/benda/Magga/Mangga-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.586719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kuliner-ekstrim.md",
+      "title": "Kompetisi Mangga Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.587919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kunang-kunang.md",
+      "title": "Kompetisi Mangga dan Kunang-Kunang",
+      "path": "chatgpt/benda/Magga/Mangga-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.588600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-kura-kura.md",
+      "title": "Persekongkolan Rahasia di Balik Kulit Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.589211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Nyaman dan Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.589211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lagu-pengantar-tidur.md",
+      "title": "Mangga dan Lullaby di Tengah Konspirasi Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.589211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-lampu-hemat-energi.md",
+      "title": "Kompetisi Mangga dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Magga/Mangga-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.590213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lapangan-kosong.md",
+      "title": "Misteri Mangga dan Lapangan Kosong",
+      "path": "chatgpt/benda/Magga/Mangga-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.590213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lauk-pauk.md",
+      "title": "Dilema Mangga dan Gulai Ayam di Restoran Megah",
+      "path": "chatgpt/benda/Magga/Mangga-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.591529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-laut-dalam.md",
+      "title": "Misteri Mangga di Laut Dalam",
+      "path": "chatgpt/benda/Magga/Mangga-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.591529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lelucon.md",
+      "title": "Mangga, Lelembut, dan Lelucon yang Melelahkan",
+      "path": "chatgpt/benda/Magga/Mangga-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.591529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lemari-besi.md",
+      "title": "Misteri Mangga dan Lemari Besi",
+      "path": "chatgpt/benda/Magga/Mangga-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.591529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-libur-panjang.md",
+      "title": "Misteri Libur Panjang dan Konspirasi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.592874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-lorong-bawah-tanah.md",
+      "title": "Misteri Mangga di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Magga/Mangga-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.592874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-lukisan-abstrak.md",
+      "title": "Mangga di Balik Kanvas",
+      "path": "chatgpt/benda/Magga/Mangga-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.594080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-lukisan-gua.md",
+      "title": "Mangga Terakhir di Gua Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.594080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lumba-lumba.md",
+      "title": "Konspirasi Mangga dan Lumba-Lumba di Pasar Ikan",
+      "path": "chatgpt/benda/Magga/Mangga-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.594080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-lupa.md",
+      "title": "Misteri Mangga yang Tak Pernah Diingat",
+      "path": "chatgpt/benda/Magga/Mangga-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.595397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-makan.md",
+      "title": "Konspirasi Kuliner Mangga Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.595397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-makanan-fermentasi.md",
+      "title": "Misteri Kompetisi Rasa: Mangga vs Makanan Fermentasi",
+      "path": "chatgpt/benda/Magga/Mangga-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.595397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mandi.md",
+      "title": "Mangga di Kamar Mandi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Magga/Mangga-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.596871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-manusia-masa-depan.md",
+      "title": "Revolusi Mangga Masa Depan",
+      "path": "chatgpt/benda/Magga/Mangga-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.597305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-manusia-purba.md",
+      "title": "Misteri Mangga Zaman Batu",
+      "path": "chatgpt/benda/Magga/Mangga-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.597305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-marketing.md",
+      "title": "Mangga, Marketing, dan Misteri di Balik Slogan Terhebat Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.598206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-martabak.md",
+      "title": "Persekutuan Mangga dan Martabak di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Magga/Mangga-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.598206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mata-uang-kuno.md",
+      "title": "Misteri Mangga Emas dan Koin Kuno",
+      "path": "chatgpt/benda/Magga/Mangga-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.598206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-matahari-terbenam.md",
+      "title": "Misteri Mangga di Senja Hari",
+      "path": "chatgpt/benda/Magga/Mangga-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.599508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-matahari-terbit.md",
+      "title": "Misteri Mangga dan Sang Mentari",
+      "path": "chatgpt/benda/Magga/Mangga-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.599508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-matematika.md",
+      "title": "Paradoks Mangga dan Persamaan Tak Tergoyahkan",
+      "path": "chatgpt/benda/Magga/Mangga-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.599508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-memasak.md",
+      "title": "Chef dan Mangga yang Memiliki Deadline",
+      "path": "chatgpt/benda/Magga/Mangga-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.600509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-membaca-terbalik.md",
+      "title": "Misteri Mangga dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Magga/Mangga-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.601673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-membaca.md",
+      "title": "Klub Mangga dan Membaca: Sebuah Simposium yang Tidak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.601673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mengantuk.md",
+      "title": "Mangga Mengantuk dan Misteri Siang Hari",
+      "path": "chatgpt/benda/Magga/Mangga-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.601673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mengetik.md",
+      "title": "Misteri Kompetisi Mangga Tercepat di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.602831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-menguap-ngantuk.md",
+      "title": "Mangga Lelah dan Konferensi Nasional Ngantuk",
+      "path": "chatgpt/benda/Magga/Mangga-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.602831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mental-baja.md",
+      "title": "Mangga Baja dan Cita-Cita yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.603832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mikroskop.md",
+      "title": "Misteri Mikroskop dan Mangga yang Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.604164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mimpi-buruk.md",
+      "title": "Mimpi Buruk Mangga dan Sekte Rahasia Si Tukang Jus",
+      "path": "chatgpt/benda/Magga/Mangga-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.604164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-mimpi.md",
+      "title": "Misteri Mangga yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.605165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Mangga dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Magga/Mangga-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.605165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-minuman-non-alkohol.md",
+      "title": "Kompetisi Jus Mangga Paling Serius di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.605165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-minuman-soda.md",
+      "title": "Kompetisi Mangga Soda Antar Desa",
+      "path": "chatgpt/benda/Magga/Mangga-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.606166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-minyak-angin.md",
+      "title": "Rahasia Mangga dan Minyak Angin di Balik Kompetisi Kuliner",
+      "path": "chatgpt/benda/Magga/Mangga-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.606793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-monitor-CRT-hitam-putih.md",
+      "title": "Mangga di Monitor Hitam Putih",
+      "path": "chatgpt/benda/Magga/Mangga-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.606793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Mangga MSG yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Magga/Mangga-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.606793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-mumi-mesir.md",
+      "title": "Konspirasi Mangga Para Firaun",
+      "path": "chatgpt/benda/Magga/Mangga-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.608105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-musik-instrumental.md",
+      "title": "Orkes Mangga di Tengah Cerita Absurd",
+      "path": "chatgpt/benda/Magga/Mangga-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.608105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-musim-gugur.md",
+      "title": "Rahasia Mangga Gugur di Kampung Emas Daun",
+      "path": "chatgpt/benda/Magga/Mangga-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.609027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-nada-musik.md",
+      "title": "Nada Mangga di Balik Dapur Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.609027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-nafsu-makan.md",
+      "title": "Mangga dan Misteri Nafsu Makan yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Magga/Mangga-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.609027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-nasi.md",
+      "title": "Misteri Mangga Nasi di Tepi Lumbung",
+      "path": "chatgpt/benda/Magga/Mangga-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.610523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-naskah-kuno.md",
+      "title": "Misteri Mangga dan Naskah yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.610523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-nelayan.md",
+      "title": "Nelayan dan Mangga dengan Ambisi Berlebihan",
+      "path": "chatgpt/benda/Magga/Mangga-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.611526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-nostalgia.md",
+      "title": "Nostalgia Mangga yang Melejitkan Karir Detektif Amatir",
+      "path": "chatgpt/benda/Magga/Mangga-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.611526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-novel-klasik.md",
+      "title": "Misteri Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.612309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-obat-batuk-sirup.md",
+      "title": "Perang Mangga dan Sirup Obat Batuk di Desa Sempoyongan",
+      "path": "chatgpt/benda/Magga/Mangga-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.612309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-obat-nyamuk.md",
+      "title": "Mangga dan Obat Nyamuk dalam Konspirasi Kesegaran Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.612309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-olahraga-tinju.md",
+      "title": "Kejuaraan Mangga Tinju dan Legenda Pelatih Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.613613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-otak-yang-cerdas.md",
+      "title": "Mangga dan Otak yang Berdebat di Bawah Pohon",
+      "path": "chatgpt/benda/Magga/Mangga-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.613613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Mangga dan Pacuan Keong Turbo",
+      "path": "chatgpt/benda/Magga/Mangga-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.614758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-papan-reklame.md",
+      "title": "Misteri Mangga dan Papan Reklame yang Mengubah Hidup",
+      "path": "chatgpt/benda/Magga/Mangga-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.614758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-paracetamol.md",
+      "title": "Konspirasi Mangga dan Paracetamol di Balik Rak Apotek",
+      "path": "chatgpt/benda/Magga/Mangga-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.614758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pasar-tradisional.md",
+      "title": "Perselisihan Mangga dan Pasar Tradisional",
+      "path": "chatgpt/benda/Magga/Mangga-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.616110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pedang-plastik.md",
+      "title": "Duel Mangga di Tengah Pasar",
+      "path": "chatgpt/benda/Magga/Mangga-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.616611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Misteri Mangga yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Magga/Mangga-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.616611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Mangga Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.616611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pembaca-berita.md",
+      "title": "Mangga dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Magga/Mangga-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.617613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-penemuan-bersejarah.md",
+      "title": "Misteri Besar Kerajaan Mangga Nusantara",
+      "path": "chatgpt/benda/Magga/Mangga-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.617613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pengetahuan-trivia.md",
+      "title": "Mangga, Klub Trivia, dan Konspirasi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.618888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-penggemukan-ternak.md",
+      "title": "Mangga Gemuk dan Rahasia Pertanian Johar",
+      "path": "chatgpt/benda/Magga/Mangga-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.619324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-penghuni-apartemen.md",
+      "title": "Misteri Mangga di Apartemen 17B",
+      "path": "chatgpt/benda/Magga/Mangga-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.619324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-penghuni-gua.md",
+      "title": "Misteri Mangga Emas dan Klub Eksklusif Gua Batu",
+      "path": "chatgpt/benda/Magga/Mangga-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.620322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-penjual-kaki-lima.md",
+      "title": "Mangga yang Dilarang Melawan Gravitasi",
+      "path": "chatgpt/benda/Magga/Mangga-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.620322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-penyakit-karangan.md",
+      "title": "Misteri Epidemi Mangga yang Menyerang Desa Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.621209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-penyu.md",
+      "title": "Kompetisi Mangga Penyu yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.621209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perang-makanan.md",
+      "title": "Revolusi Mangga di Festival Kuliner Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.622212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru dan Mangga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.622212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-perbaikan-jalan.md",
+      "title": "Mangga dan Misteri Aspal Berlubang",
+      "path": "chatgpt/benda/Magga/Mangga-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.622212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-perbaikan-rumah.md",
+      "title": "Renovasi Mangga di Tengah Kekacauan",
+      "path": "chatgpt/benda/Magga/Mangga-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.623541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Mangga dan Labirin Jalan yang Melintir Logika",
+      "path": "chatgpt/benda/Magga/Mangga-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.623907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perikanan.md",
+      "title": "Klub Rahasia Mangga Laut Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.623907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-perisa-makanan-buatan.md",
+      "title": "Mangga yang Tidak Mau Jadi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.623907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perjalaman-antariksa.md",
+      "title": "Petualangan Mangga di Orbit Luar Angkasa",
+      "path": "chatgpt/benda/Magga/Mangga-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.624909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-perjalanan-darat.md",
+      "title": "Mangga dan Misteri Perjalanan ke Lembah Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.626004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perjalanan-laut.md",
+      "title": "Misteri Mangga di Lautan Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.626004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-perjalanan-udara.md",
+      "title": "Penerbangan Mangga di Langit Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.626004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-permainan-kartu.md",
+      "title": "Strategi Mangga dan Trik Kartu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Magga/Mangga-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.627403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-permainan-sulap.md",
+      "title": "Kompetisi Sulap Mangga Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.627403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-permainan-ular-tangga.md",
+      "title": "Rahasia Mangga dan Ular-Tangga yang Mengubah Hidup",
+      "path": "chatgpt/benda/Magga/Mangga-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.627403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-permen-coklat.md",
+      "title": "Konspirasi Mangga dan Permen Coklat",
+      "path": "chatgpt/benda/Magga/Mangga-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.628723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-permen-rasa-baru.md",
+      "title": "Mangga, Permen Baru, dan Teori Konspirasi yang Mengerikan",
+      "path": "chatgpt/benda/Magga/Mangga-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.628723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-persaingan-antar-kementrian.md",
+      "title": "Mangga dan Kontroversi Antar Kementerian",
+      "path": "chatgpt/benda/Magga/Mangga-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.628723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-persilangan-hewan-antar-spesies.md",
+      "title": "Lembaga Riset Mangga dan Kelinci-Berbulu-Ikan",
+      "path": "chatgpt/benda/Magga/Mangga-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.629958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Mangga dengan Genetik yang Terlalu Hebat untuk Dunia Ini",
+      "path": "chatgpt/benda/Magga/Mangga-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.629958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pesawat-antik.md",
+      "title": "Mangga, Pesawat Antik, dan Seorang Kapten yang Tidak Suka Terbang",
+      "path": "chatgpt/benda/Magga/Mangga-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.630876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pesta-tidak-jelas.md",
+      "title": "Pesta Mangga yang Menyembunyikan Misteri",
+      "path": "chatgpt/benda/Magga/Mangga-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.630876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-peta-dunia.md",
+      "title": "Konspirasi Mangga Internasional",
+      "path": "chatgpt/benda/Magga/Mangga-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.630876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-petir-menyambar.md",
+      "title": "Mangga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.632266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-piano.md",
+      "title": "Mangga dan Piano dalam Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.632266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pikiran.md",
+      "title": "Pikiran Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.632266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pintu-gerbang.md",
+      "title": "Mangga Terakhir di Pintu Gerbang",
+      "path": "chatgpt/benda/Magga/Mangga-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.633612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-piring-terbang.md",
+      "title": "Kejadian Aneh di Festival Mangga dan UFO",
+      "path": "chatgpt/benda/Magga/Mangga-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.633612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pisau.md",
+      "title": "Mangga, Pisau, dan Misteri Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Magga/Mangga-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.633612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-pistol-air.md",
+      "title": "Kompetisi Mangga dan Pistol Air yang Mencengangkan",
+      "path": "chatgpt/benda/Magga/Mangga-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.634943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pizza.md",
+      "title": "Konspirasi Mangga dan Pizza di Pinggir Jalan",
+      "path": "chatgpt/benda/Magga/Mangga-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.634943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-plester-luka.md",
+      "title": "Operasi Rahasia Mangga dan Plester Luka",
+      "path": "chatgpt/benda/Magga/Mangga-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.635826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pohon-tertinggi.md",
+      "title": "Misteri Mangga Abadi dan Pohon yang Tidak Mau Berhenti Tumbuh",
+      "path": "chatgpt/benda/Magga/Mangga-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.636314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-politik-nasional.md",
+      "title": "Konspirasi Mangga Nasional yang Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.636314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pomade.md",
+      "title": "Pomade Mangga dan Sekte Rahasia Tukang Cukur",
+      "path": "chatgpt/benda/Magga/Mangga-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.636314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-poster-pengumuman.md",
+      "title": "Misteri Mangga Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Magga/Mangga-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.637316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-printer-makanan-3D.md",
+      "title": "Mangga dan Printer Makanan 3D di Tengah Revolusi Kuliner",
+      "path": "chatgpt/benda/Magga/Mangga-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.637316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-procrastination.md",
+      "title": "Mangga yang Tidak Pernah Dipetik",
+      "path": "chatgpt/benda/Magga/Mangga-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.638534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-protein-shake.md",
+      "title": "Konspirasi di Balik Mangga dan Protein Shake",
+      "path": "chatgpt/benda/Magga/Mangga-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.638534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-pupuk-kandang.md",
+      "title": "Revolusi Mangga dan Pupuk Kandang",
+      "path": "chatgpt/benda/Magga/Mangga-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.639534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-putri-duyung.md",
+      "title": "Misteri Mangga Tropis dan Putri Duyung yang Tersesat",
+      "path": "chatgpt/benda/Magga/Mangga-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.639995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rakit.md",
+      "title": "Mangga Misterius dan Rakit Terlupakan",
+      "path": "chatgpt/benda/Magga/Mangga-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.639995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rambu-lalu-lintas-baru.md",
+      "title": "Mangga, Rambu Lalu Lintas, dan Revolusi Transportasi Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.639995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rambut-palsu.md",
+      "title": "Ramuan Mangga dan Rambut Palsu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.640996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-ramuan-minuman.md",
+      "title": "Persekutuan Mangga dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Magga/Mangga-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.640996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-ransum-makanan.md",
+      "title": "Mangga dan Ransum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.642333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rasa-malas.md",
+      "title": "Strategi Mengupas Mangga Tanpa Upaya Berlebihan",
+      "path": "chatgpt/benda/Magga/Mangga-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.642333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rasa-penasaran.md",
+      "title": "Misteri Mangga di Taman Kota",
+      "path": "chatgpt/benda/Magga/Mangga-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.642333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rasi-bintang.md",
+      "title": "Mangga dan Rahasia Langit Malam",
+      "path": "chatgpt/benda/Magga/Mangga-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.643594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rawa-yang-seram.md",
+      "title": "Misteri Mangga di Tengah Rawa",
+      "path": "chatgpt/benda/Magga/Mangga-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.643997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rejeki-nomplok.md",
+      "title": "Ketiban Mangga di Tengah Pasar",
+      "path": "chatgpt/benda/Magga/Mangga-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.643997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-reklamasi-pantai.md",
+      "title": "Persekongkolan Mangga di Tepi Pantai",
+      "path": "chatgpt/benda/Magga/Mangga-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.644956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rempah-rempah.md",
+      "title": "Perburuan Resep Legendaris dan Mangga Berbumbu Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.644956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rental-kendaraan-aneh.md",
+      "title": "Mangga, Mobil Kaki Lima, dan Misteri Rasa Asam",
+      "path": "chatgpt/benda/Magga/Mangga-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.645843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-resep-nenek.md",
+      "title": "Mangga, Nenek, dan Resep yang Mengubah Hidup",
+      "path": "chatgpt/benda/Magga/Mangga-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.645843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-restoran.md",
+      "title": "Restoran Mangga Terakhir di Bumi",
+      "path": "chatgpt/benda/Magga/Mangga-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.646845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-ribuan-akun-gmail.md",
+      "title": "Operasi Mangga dan Spam Gmail",
+      "path": "chatgpt/benda/Magga/Mangga-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.646845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-robot.md",
+      "title": "Mangga Premium dan Robot Pemikir",
+      "path": "chatgpt/benda/Magga/Mangga-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.646845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rumah-kosong.md",
+      "title": "Misteri Mangga yang Tak Tersentuh di Rumah Kosong",
+      "path": "chatgpt/benda/Magga/Mangga-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.648148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-rusa.md",
+      "title": "Misteri Mangga dan Rusa yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.648148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-sambal-pedas.md",
+      "title": "Misteri Mangga dan Sambal Pedas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.648963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Perang Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.649521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sarung-tangan.md",
+      "title": "Mangga, Sarung Tangan, dan Klub Tangan Kiri Paling Eksentrik di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.649521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-science-fiction.md",
+      "title": "Revolusi Mangga Berteknologi Tinggi",
+      "path": "chatgpt/benda/Magga/Mangga-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.650523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sejarah.md",
+      "title": "Misteri Mangga Terlarang di Lembah Sejarah",
+      "path": "chatgpt/benda/Magga/Mangga-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.651016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-sekolah-bagi-calon-supervillain.md",
+      "title": "Mangga Misterius dan Konspirasi di Sekolah Supervillain",
+      "path": "chatgpt/benda/Magga/Mangga-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.651016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-selfie.md",
+      "title": "Mangga Selfie dan Teori Konspirasi Terbesar Desa Manggarasa",
+      "path": "chatgpt/benda/Magga/Mangga-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.651016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-semak-belukar.md",
+      "title": "Misteri Mangga dan Semak Belukar Berencana",
+      "path": "chatgpt/benda/Magga/Mangga-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.652018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-semboyan-perusahaan.md",
+      "title": "Mangga dan Semboyan yang Membingungkan Dunia Pemasaran",
+      "path": "chatgpt/benda/Magga/Mangga-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.652018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-senapan-mainan.md",
+      "title": "Mangga dan Revolusi Senapan Mainan di Pasar Tradisional",
+      "path": "chatgpt/benda/Magga/Mangga-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.653328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-seniman-jalanan.md",
+      "title": "Mangga, Lukisan, dan Konspirasi Jalanan",
+      "path": "chatgpt/benda/Magga/Mangga-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.653841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Mangga yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Magga/Mangga-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.653841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sepatu-roda.md",
+      "title": "Mangga dan Sepatu Roda di Tengah Kompetisi Kuliner Paling Unik",
+      "path": "chatgpt/benda/Magga/Mangga-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.654843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sepeda-onthel.md",
+      "title": "Konspirasi Mangga dan Sepeda Onthel di Balik Senyuman Pak Kus",
+      "path": "chatgpt/benda/Magga/Mangga-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.655211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-serangan-hama.md",
+      "title": "Mangga yang Sungguh Lezat Namun Terlalu Populer",
+      "path": "chatgpt/benda/Magga/Mangga-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.655211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-serangga.md",
+      "title": "Misteri Mangga Hilang di Tengah Perusahaan Penangkaran Serangga",
+      "path": "chatgpt/benda/Magga/Mangga-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.655211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-siaran-radio.md",
+      "title": "Misteri Mangga FM dan Sosok di Balik Siaran Tengah Malam",
+      "path": "chatgpt/benda/Magga/Mangga-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.656213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sinar-laser.md",
+      "title": "Operasi Mangga Laser Nasional",
+      "path": "chatgpt/benda/Magga/Mangga-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.656213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-singkongubi.md",
+      "title": "Kompetisi Kuliner Antar Kampung yang Berakhir dengan Dendam Singkong",
+      "path": "chatgpt/benda/Magga/Mangga-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.656213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sinyal-asap.md",
+      "title": "Misteri Mangga dan Sinyal Asap di Desa Tersembunyi",
+      "path": "chatgpt/benda/Magga/Mangga-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.657494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-sirkus.md",
+      "title": "Mangga Misterius di Atas Trapeze",
+      "path": "chatgpt/benda/Magga/Mangga-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.657494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sistem-operasi-DOS.md",
+      "title": "Revolusi Mangga dan DOS di Tangan Pak Tarjo",
+      "path": "chatgpt/benda/Magga/Mangga-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.658864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sketsa-wajah.md",
+      "title": "Misteri Mangga dan Sketsa yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Magga/Mangga-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.658864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-skripsi-mahasiswa.md",
+      "title": "Tragedi Mangga di Tangan Mahasiswa Skripsi",
+      "path": "chatgpt/benda/Magga/Mangga-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.658864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-soto-jenis-baru.md",
+      "title": "Mangga, Soto, dan Sebuah Revolusi Kuliner yang Kacau",
+      "path": "chatgpt/benda/Magga/Mangga-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.658864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-sound-effects.md",
+      "title": "Klub Mangga dan Simfoni Misterius",
+      "path": "chatgpt/benda/Magga/Mangga-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.660549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Mangga Terlarang",
+      "path": "chatgpt/benda/Magga/Mangga-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.660549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Mangga Misterius dan Studi Tur Paling Membingungkan",
+      "path": "chatgpt/benda/Magga/Mangga-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.660549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Hewan dan Aroma Mangga yang Mengguncang Desa",
+      "path": "chatgpt/benda/Magga/Mangga-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.661894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-suara-bising.md",
+      "title": "Sebuah Mangga, Sebuah Klakson, dan Sebuah Kesalahpahaman yang Nyaring",
+      "path": "chatgpt/benda/Magga/Mangga-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.661894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-suara-jangkrik.md",
+      "title": "Mangga, Jangkrik, dan Misteri Malam di Desa Mangkaraya",
+      "path": "chatgpt/benda/Magga/Mangga-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.662867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sumber-energi.md",
+      "title": "Revolusi Mangga Bertenaga Listrik",
+      "path": "chatgpt/benda/Magga/Mangga-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.662867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sumpit.md",
+      "title": "Kompetisi Mangga dan Sumpit di Desa Terselip",
+      "path": "chatgpt/benda/Magga/Mangga-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.663869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-sungai.md",
+      "title": "Misteri Mangga yang Selalu Mengapung",
+      "path": "chatgpt/benda/Magga/Mangga-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.663869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-sunyi-senyap.md",
+      "title": "Misteri Mangga dan Kebisuan Kolosal",
+      "path": "chatgpt/benda/Magga/Mangga-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.664888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-supermarket.md",
+      "title": "Mangga Terlarang di Aisle 5",
+      "path": "chatgpt/benda/Magga/Mangga-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.664888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-supernova-bintang.md",
+      "title": "Mangga Supernova dan Rencana Akhir Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.664888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-surat-dalam-botol.md",
+      "title": "Misteri Mangga yang Ditukar",
+      "path": "chatgpt/benda/Magga/Mangga-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.666200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-surplus-panen.md",
+      "title": "Mangga dan Masalah Surplus yang Menggelikan",
+      "path": "chatgpt/benda/Magga/Mangga-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.666200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-suvenir-wisata.md",
+      "title": "Misteri Mangga Termahal di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.667202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-taman-bunga-liar.md",
+      "title": "Misteri Mangga Super dan Taman Bunga Liar yang Tidak Tertib",
+      "path": "chatgpt/benda/Magga/Mangga-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.667202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tambak-ikan.md",
+      "title": "Konspirasi Mangga dan Tambak Ikan",
+      "path": "chatgpt/benda/Magga/Mangga-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.667202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tanaman-karnivora.md",
+      "title": "Konspirasi Taman Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.668444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tanaman-langka.md",
+      "title": "Misteri Mangga yang Tidak Ada di Buku Botani",
+      "path": "chatgpt/benda/Magga/Mangga-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.668444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Mangga Super Cerdas dan Misteri Perkebunan GMO",
+      "path": "chatgpt/benda/Magga/Mangga-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.669273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tanda-baca-tambahan.md",
+      "title": "Mangga di Balik Tanda Baca",
+      "path": "chatgpt/benda/Magga/Mangga-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.669273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tanda-tangan.md",
+      "title": "Misteri Mangga dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.670275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tarian-hujan.md",
+      "title": "Mangga dan Rahasia Tarian Hujan",
+      "path": "chatgpt/benda/Magga/Mangga-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.670275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tas-belanja.md",
+      "title": "Misteri Mangga yang Tak Dapat Dikupas",
+      "path": "chatgpt/benda/Magga/Mangga-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.671029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tata-bahasa.md",
+      "title": "Mangga yang Mengoreksi Tata Bahasa",
+      "path": "chatgpt/benda/Magga/Mangga-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.671029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-teka-teki.md",
+      "title": "Mangga Misterius dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Magga/Mangga-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.671029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-telegram.md",
+      "title": "Sebuah Mangga untuk Tuan Telegram",
+      "path": "chatgpt/benda/Magga/Mangga-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.671029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-telepati.md",
+      "title": "Mangga Telepati dan Kontroversi Pikiran",
+      "path": "chatgpt/benda/Magga/Mangga-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.672448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-telur-mata-sapi.md",
+      "title": "Kompetisi Sarapan Teraneh di Dunia",
+      "path": "chatgpt/benda/Magga/Mangga-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.672448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tenaga-nuklir.md",
+      "title": "Nuklir dan Mangga: Sebuah Revolusi Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.673726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-teropong.md",
+      "title": "Konspirasi Mangga Tropis dan Teropong Tercanggih",
+      "path": "chatgpt/benda/Magga/Mangga-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.674432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tersandung.md",
+      "title": "Misteri Mangga yang Selalu Tersandung",
+      "path": "chatgpt/benda/Magga/Mangga-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.675113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tidur.md",
+      "title": "Misteri Mangga dan Tidur yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Magga/Mangga-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.675113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-toko-buku-loak.md",
+      "title": "Misteri Mangga dan Buku yang Menghilang di Toko Loak",
+      "path": "chatgpt/benda/Magga/Mangga-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.676115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tokoh-figuran.md",
+      "title": "Misteri Mangga yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Magga/Mangga-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.676480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Mangga yang Harus Disetujui",
+      "path": "chatgpt/benda/Magga/Mangga-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.676480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-traktiran.md",
+      "title": "Traktiran Mangga dan Misteri Perasaan yang Tak Terduga",
+      "path": "chatgpt/benda/Magga/Mangga-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.676480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-traktor.md",
+      "title": "Traktor Berlari Mengejar Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.677482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-trenggiling.md",
+      "title": "Ketika Mangga Menjadi Mata Uang dan Trenggiling Menjadi Bankir",
+      "path": "chatgpt/benda/Magga/Mangga-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.677482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-tulisan-sandi.md",
+      "title": "Misteri Mangga dan Pesan Rahasia di Pasar Senja",
+      "path": "chatgpt/benda/Magga/Mangga-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.678684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-turis-dari-planet-lain.md",
+      "title": "Mangga dan Turis dari Planet Zarkonia",
+      "path": "chatgpt/benda/Magga/Mangga-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.678684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-udara-pegunungan.md",
+      "title": "Mangga, Udara Pegunungan, dan Teori Konspirasi Vitamin M",
+      "path": "chatgpt/benda/Magga/Mangga-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.679477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-ukiran-tangan.md",
+      "title": "Mangga, Ukiran Tangan, dan Misteri Kompetisi Seni Buah yang Memanas",
+      "path": "chatgpt/benda/Magga/Mangga-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.679477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-vampir.md",
+      "title": "Mangga Sakti dan Vampir yang Alergi Tropis",
+      "path": "chatgpt/benda/Magga/Mangga-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.680365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-vitamin-C.md",
+      "title": "Vitamin C dan Konspirasi Mangga",
+      "path": "chatgpt/benda/Magga/Mangga-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.680365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-waktu.md",
+      "title": "Teori Mangga dan Paradoks Jam Tangan",
+      "path": "chatgpt/benda/Magga/Mangga-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.681281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-warung-pojok.md",
+      "title": "Warung Pojok dan Mangga yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Magga/Mangga-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.681281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Mangga Purnama dan Serigala Malam",
+      "path": "chatgpt/benda/Magga/Mangga-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.681281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-wisata-alam.md",
+      "title": "Rahasia Mangga Misterius di Wisata Alam Lembah Ceria",
+      "path": "chatgpt/benda/Magga/Mangga-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.682689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-wisata-kota.md",
+      "title": "Misteri Mangga di Kota Wisata",
+      "path": "chatgpt/benda/Magga/Mangga-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.682689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mangga-zebra.md",
+      "title": "Mangga dan Zebra yang Tak Mungkin Bertemu",
+      "path": "chatgpt/benda/Magga/Mangga-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.682689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-zombie.md",
+      "title": "Misteri Mangga Hiperaktif dan Zombie Lapar di Desa Kalibengong",
+      "path": "chatgpt/benda/Magga/Mangga-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.684086+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1733,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1733,
+  "lastUpdated": "2025-05-09T03:22:35.210647+00:00"
+}

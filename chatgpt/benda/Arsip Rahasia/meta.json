@@ -1,0 +1,3512 @@
+{
+  "name": "Arsip Rahasia",
+  "path": "chatgpt/benda/Arsip Rahasia",
+  "files": [
+    {
+      "name": "arsip-rahasia-Ayam.md",
+      "title": "Konspirasi Ayam dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.235512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Balon-Udara.md",
+      "title": "Arsip Rahasia dan Persekongkolan Balon Udara",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.236558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Ban-Bekas.md",
+      "title": "Rahasia Di Balik Gudang Ban Dan Dokumen Misterius",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.237028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Bantal-Guling.md",
+      "title": "Bantal Guling dan Rahasia Negara",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.237028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Batu-Bata.md",
+      "title": "Batu Bata dan Dosa Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.238030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Bawang-Putih.md",
+      "title": "Arsip Rahasia dan Konspirasi Bawang Putih",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.238030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Bebek.md",
+      "title": "Misteri Arsip Rahasia dan Bebek yang Memutuskan untuk Pensiun",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.239191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Beras.md",
+      "title": "Konspirasi Beras dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.239750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Botol-Kaca.md",
+      "title": "Botol Kaca dan Arsip Rahasia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.239750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Buku-Catatan.md",
+      "title": "Misteri Arsip yang Hampir Membosankan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.239750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Bunga-Mawar.md",
+      "title": "Arsip Rahasia Bunga Mawar dan Konspirasi Kabur di Kantor Pos",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.241168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Cendol.md",
+      "title": "Arsip Rahasia dan Cendol yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.241750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Cermin.md",
+      "title": "Arsip Rahasia dan Ruang Cermin Berkabut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.241750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Cokelat-Batangan.md",
+      "title": "Arsip Rahasia dan Persekongkolan Cokelat Batangan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.241750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Daftar-belanja.md",
+      "title": "Arsip Rahasia Di Balik Daftar Belanja",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.243177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Dasi-Kupu-kupu.md",
+      "title": "Arsip Rahasia dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.243177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Donat.md",
+      "title": "Donat yang Mengungkap Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.244271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Drama-Radio.md",
+      "title": "Arsip Rahasia di Studio Drama Radio",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.244271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Ember-air.md",
+      "title": "Arsip Rahasia dan Ember Air: Sebuah Misteri yang Basah Kuyup",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.245280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Gamelan.md",
+      "title": "Misteri Arsip Rahasia dan Orkestra Gamelan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.245826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Gelas.md",
+      "title": "Arsip Rahasia dan Gelas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.245826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Gudang.md",
+      "title": "Arsip Rahasia dan Gudang Terlarang yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.245826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Halaman-rumah.md",
+      "title": "Misteri Arsip Rahasia di Halaman Rumah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.247180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Ikan-tuna.md",
+      "title": "Arsip Rahasia dan Konspirasi Ikan Tuna",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.247180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Jalan-Setapak.md",
+      "title": "Arsip Rahasia di Akhir Jalan Setapak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.247180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Jam-Dinding.md",
+      "title": "Arsip Rahasia dan Jam Dinding: Kronologi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.248519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Jendela.md",
+      "title": "Konspirasi Jendela Kantor dan Arsip Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.249039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Jeruk.md",
+      "title": "Misteri Arsip Rahasia dan Jeruk yang Tak Pernah Dikupas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.249586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Kacang.md",
+      "title": "Misteri Kacang dan Arsip Kacau",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.249586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kalkulator.md",
+      "title": "Arsip Rahasia dan Kalkulator yang Salah Kalkulasi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.250588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kambing.md",
+      "title": "Arsip Rahasia dan Kambing yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.250588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kasur.md",
+      "title": "Arsip Rahasia Kasur Nomor Tiga Belas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.251910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kebun-binatang.md",
+      "title": "Arsip Rahasia dan Rahasia di Kebun Binatang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.251910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Keju.md",
+      "title": "Arsip Rahasia dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.252911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat yang Memecahkan Konspirasi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.252911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Kentang-Goreng.md",
+      "title": "Arsip Rahasia dan Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.253970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Kerajinan-tangan.md",
+      "title": "Tangan Rahasia dan Dossier yang Dijahit",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.253970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Keranjang.md",
+      "title": "Misteri Arsip Rahasia dan Keranjang di Balik Pintu Terkunci",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.255025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Kereta-Api.md",
+      "title": "Arsip Kereta Api dan Misteri Kursi Nomor 14",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.255025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kertas.md",
+      "title": "Konspirasi Kertas yang Tak Pernah Terbakar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.255025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kipas-Angin.md",
+      "title": "Arsip Rahasia dan Kipas Angin yang Menyimpan Rahasia Negara",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.256028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kopi-Bubuk.md",
+      "title": "Operasi Kopi Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.257028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Korek-Api.md",
+      "title": "Operasi Korek Api dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.257470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kue-lebaran.md",
+      "title": "Operasi Rahasia dan Kue Nastar Penuh Intrik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.258021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Kunci-Gembok.md",
+      "title": "Arsip Rahasia di Ruang Gembok yang Salah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.258594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Lampu-Minyak.md",
+      "title": "Arsip Rahasia dan Lampu Minyak Ketut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.258594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Lem-Uhu.md",
+      "title": "Operasi Lem Uhu dan Arsip Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.258594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Lilin.md",
+      "title": "Lilin, Arsip Rahasia, dan Klub Pencinta Kode Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.260160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Lonceng.md",
+      "title": "Arsip Rahasia dan Misteri Lonceng: Sebuah Kejadian yang Tidak Terlalu Mengguncang Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.260679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Madu-Murni.md",
+      "title": "Arsip Madu Yang Tak Terlupakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.260679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia: Taman Bermain",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.261707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Mangga.md",
+      "title": "Operasi Mangga Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.262213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Meja.md",
+      "title": "Arsip Rahasia dan Meja yang Selalu Terlupakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.262704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Menu-sarapan.md",
+      "title": "Misi Rahasia di Balik Telur Mata Sapi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.262704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Mie-Instan.md",
+      "title": "Rahasia Arsip Sebungkus Mie",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.263706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Nanas-Kaleng.md",
+      "title": "Operasi Rahasia Nanas Kaleng",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.263706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Nyamuk.md",
+      "title": "Arsip Nyamuk di Balik Misteri Kantor Pemerintahan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.264796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Obeng.md",
+      "title": "Arsip Rahasia yang Terjebak di Obeng",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.265363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Oreo.md",
+      "title": "Misteri Arsip Rahasia dan Kue Oreo yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.265858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Pakan-Ternak.md",
+      "title": "Misteri Arsip Rahasia dan Pakan Ternak: Sebuah Komedi Lokal",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.266337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Paku.md",
+      "title": "Arsip Rahasia dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.266337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Panci.md",
+      "title": "Arsip Rahasia dan Panci Konspirasi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.267253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Patung.md",
+      "title": "Misteri Arsip Rahasia dan Patung yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.267799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Pelelangan.md",
+      "title": "Arsip Rahasia dan Pelelangan yang Sangat Tidak Diinginkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.267799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Permen-Karet.md",
+      "title": "Operasi Permen Karet: Proyek Rahasia Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.268879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Piring.md",
+      "title": "Rahasia Besar dan Piring Kecil",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.268879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Pisang.md",
+      "title": "Pisang Rahasia di Balik Arsip Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.270500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Pohon-kelapa.md",
+      "title": "Arsip Rahasia Pohon Kelapa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.271079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Roti-Bakar.md",
+      "title": "Arsip Rahasia dan Dosa Roti Bakar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.271657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Roti-Tawar.md",
+      "title": "Operasi Roti Tawar dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.271657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Sabun.md",
+      "title": "Misteri Licin Sabun dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.271657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sandal-Jepit.md",
+      "title": "Arsip Rahasia Dan Misteri Sandal Jepit",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.272883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sapi.md",
+      "title": "Misteri Arsip Rahasia dan Sapi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.272883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Sapu-Lidi.md",
+      "title": "Arsip Rahasia dan Misi Sapu Lidi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.274085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Selai-Kacang.md",
+      "title": "Konspirasi Selai Kacang dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.274085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Selang-Air.md",
+      "title": "Konspirasi Selang Air dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.275085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Semangka.md",
+      "title": "Arsip Rahasia dan Misteri Semangka yang Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.275584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sendok-garpu.md",
+      "title": "Konspirasi Sendok Garpu dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.276171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sepatu.md",
+      "title": "Arsip Rahasia dan Sepatu Beradu di Balai Kota",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.276730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Setrika.md",
+      "title": "Arsip Rahasia dan Setrika yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.276730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.276730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sisir.md",
+      "title": "Misteri Sisir Emas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.278088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sofa.md",
+      "title": "Sofa dan Arsip Rahasia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.278902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sosis.md",
+      "title": "Operasi Sosis Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.279423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Sprei.md",
+      "title": "Misteri Arsip Rahasia di Toko Sprei Maulana",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.279423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Arsip yang Tak Terlihat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.279423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias dan Arsip Rahasia di Balik Konspirasi Pupuk",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.280798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Tas-Sekolah.md",
+      "title": "Arsip Rahasia dan Tas Sekolah yang Terlalu Berat untuk Diabaikan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.280798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau di Balik Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.281800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Arsip Rahasia yang Mengejutkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.281800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Tempe-Bacem.md",
+      "title": "Misteri Arsip Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.282991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Terompet.md",
+      "title": "Arsip Rahasia dan Konspirasi Terompet",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.282991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Topi-Jerami.md",
+      "title": "Topi Jerami yang Menguak Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.284053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Uang-receh.md",
+      "title": "Petualangan Rahasia di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.284053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Udang-Goreng.md",
+      "title": "Arsip Rahasia dan Revolusi Udang Goreng",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.285138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-Wortel.md",
+      "title": "Operasi Rahasia dan Insiden Konyol di Lumbung Kelinci",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.285138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-Yoghurt.md",
+      "title": "Arsip Rahasia Dan Misteri Yoghurt Tersembunyi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.285138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-action-figure.md",
+      "title": "Operasi Plastik Rahasia di Balik Lemari Mainan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.286637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-akrobat.md",
+      "title": "Akrobat dan Arsip Rahasia yang Tertukar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.286637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-akuarium.md",
+      "title": "Arsip Rahasia dan Misteri Guppy yang Hilang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.286637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-album-foto.md",
+      "title": "Arsip Rahasia dan Album Foto yang Mengubah Hidup",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.288024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-alien-miskroskopis.md",
+      "title": "Konspirasi Mikro yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.288549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-alternatif-dari-internet.md",
+      "title": "Arsip Rahasia dan Alternatif Internet yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.288549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-alun-alun.md",
+      "title": "Ketika Arsip Rahasia Bertemu Alun-Alun yang Terlalu Ramai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.289524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-alur-cerita.md",
+      "title": "Arsip Rahasia dan Pesta Teh di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.290121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-anggota-DPR.md",
+      "title": "Arsip Rahasia dan Kopi Pahit di Ruang Rapat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.290612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-angin-ribut.md",
+      "title": "Arsip Rahasia di Tengah Angin Ribut Besar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.290612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-angin.md",
+      "title": "Arsip Rahasia dan Bisikan Angin di Balik Tirai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.291613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-anjing-laut.md",
+      "title": "Arsip Rahasia dan Klub Anjing Laut Internasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.291613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-arsip-digital.md",
+      "title": "Arsip Rahasia dan Kehancuran Digital yang Tidak Sengaja Lucu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.292708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-asam-cuka.md",
+      "title": "Konspirasi Arsip Asam Cuka",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.293204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-asuransi-yang-tidak-umum.md",
+      "title": "Operasi Rahasia Divisi Asuransi Bulu Kucing",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.293769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-audisi-superhero.md",
+      "title": "Audisi Aneh di Balik Arsip Super Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.294270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-awan-mendung.md",
+      "title": "Rahasia Negara dan Awan yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.295031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ayam-goreng.md",
+      "title": "Rahasia Besar di Balik Sayap Ayam Goreng",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.295611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-badai-salju.md",
+      "title": "Arsip Rahasia di Tengah Badai Salju dan Seekor Tikus dengan Gelar Doktor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.295611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-bajak-laut.md",
+      "title": "Arsip Rahasia Kapten Gading dan Kode Kacang Kedelai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.296727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-baju-baru.md",
+      "title": "Konspirasi Baju Baru yang Membuat Kepala Pusing",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.297266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-baju-bekas.md",
+      "title": "Operasi Rahasia dan Kardigan Bermotif Alpaka",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.297815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-baju-hazmat.md",
+      "title": "Proyek Rahasia dan Gas yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.297815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-bakso.md",
+      "title": "Misteri Bakso Rahasia di Arsip Kota",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.298817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-balsem-gosok.md",
+      "title": "Arsip Rahasia dan Aroma yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.299294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-banjir.md",
+      "title": "Arsip Rahasia dan Banjir Misterius di Lingkungan Perpustakaan Kota",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.299294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perburuan Arsip Rahasia yang Terjebak di Situs Lelang Barang Aneh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.300297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-barang-retro.md",
+      "title": "Arsip Rahasia dan Mesin Tik yang Nyaris Membunuhku",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.301639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-barang-teraneh-yang-dijual-online.md",
+      "title": "Konspirasi Kucing Kuning dan Rak Cokelat di Dunia E-commerce",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.302305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bayangan.md",
+      "title": "Arsip Bayangan dan Kejahatan Camilan Malam",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.303031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bedak-talkum.md",
+      "title": "Aroma Misteri di Kantor Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.303570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bekal-makanan.md",
+      "title": "Arsip Rahasia dan Sandwich yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.304065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-bekal-piknik.md",
+      "title": "Piknik di Tengah Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.304065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-belalang.md",
+      "title": "Belalang dan Arsip Rahasia yang Salah Kode",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.305067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-belanja-bulanan.md",
+      "title": "Rahasia Arsip dan Kupon Diskon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.305067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-benda-luar-angkasa-supermassive.md",
+      "title": "Arsip Rahasia dan Lubang Hitam Bernama Gerald",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.306186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-berenang.md",
+      "title": "Rahasia Kolam Renang dan Arsip yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.306768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-berita-dunia.md",
+      "title": "Arsip Rahasia dan Konspirasi Sandwich Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.307308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-berjalan-mundur.md",
+      "title": "Arsip Rahasia dan Fenomena Berjalan Mundur",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.307832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-berkedip.md",
+      "title": "Arsip Rahasia dan Kedipan yang Meresahkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.307832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-berkemah.md",
+      "title": "Tenda Rahasia dan Misteri Arsip Kentang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.308834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-berkeringat.md",
+      "title": "Arsip Rahasia dan Sweatshirt yang Menyebalkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.309236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-berlari.md",
+      "title": "Arsip Rahasia dan Pelari Tercepat Kantor Wilayah Barat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.309236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bernyanyi.md",
+      "title": "Harmoni Arsip yang Terselip di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.310376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bersih-bersih-mingguan.md",
+      "title": "Arsip Rahasia dan Lembaran Debu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.310376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bersin.md",
+      "title": "Arsip Rahasia dan Sindrom Bersin yang Mematikan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.311356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-beruang.md",
+      "title": "Arsip Rahasia dan Seekor Beruang Bernama Barry",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.311356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bicara-cepat.md",
+      "title": "Arsip Rahasia di Gudang 17",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.312284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bintang-jatuh.md",
+      "title": "Arsip Rahasia dan Bintang Jatuh yang Salah Sasaran",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.312284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bintang-laut.md",
+      "title": "Operasi Rahasia dan Bintang Laut yang Tidak Mau Diam di Tempat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.313325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-biografi.md",
+      "title": "Arsip Rahasia dan Kucing Bernama Biografi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.313325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bioluminescence.md",
+      "title": "Misteri Arsip Rahasia dan Udang yang Bersinar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.314402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-biskuit.md",
+      "title": "Arsip Rahasia dan Masalah Biskuit yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.314402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bisnis-kripto-abal-abal.md",
+      "title": "Arsip Rahasia dan Skema Kripto Paling Nyeleneh di Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.314402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bola-plastik.md",
+      "title": "Bola Plastik dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.326682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.329001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-buah-ara.md",
+      "title": "Misteri Arsip Rahasia Dan Konspirasi Buah Ara Yang Mengguncang Desa Jerukpahit",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.330041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-buah-labu.md",
+      "title": "Misteri Arsip Rahasia dan Klub Labu Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.331058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-buah-segar.md",
+      "title": "Operasi Rahasia Pisang Tropis",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.331058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-budaya-amerika-americana.md",
+      "title": "Misteri Arsip Rahasia di Balik Truk Penjual Donat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.332124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-budaya-jepang.md",
+      "title": "Misteri Arsip Sushi Fukushima",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.332734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-budaya-mesir-kuno.md",
+      "title": "Pustakawan, Mumi, dan Rahasia yang Tidak Begitu Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.333349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-budaya-mesopotamia-kuno.md",
+      "title": "Arsip Rahasia dan Kode Mesopotamia yang Tidak Sengaja Jadi Panduan Diet",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.333349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-budaya-viking.md",
+      "title": "Rahasia Besar di Balik Helm Viking",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.334351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pemula untuk Membuat Hidup Lebih Rumit",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.334776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-bulan-purnama.md",
+      "title": "Arsip Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.334776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-burung-bangau.md",
+      "title": "Arsip Rahasia dan Burung Bangau yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.335777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-burung-merak.md",
+      "title": "Burung Merak dan Arsip Rahasia yang Tak Sengaja Jadi Masalah Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.335777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-burung-merpati-pos.md",
+      "title": "Misteri Burung Merpati Pos dan Arsip Rahasia yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.337034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-burung-pemakan-bangkai.md",
+      "title": "Arsip Rahasia dan Burung-Burung Berjas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.337608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-burung-unta.md",
+      "title": "Misteri Arsip Rahasia dan Konspirasi Burung Unta",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.338192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-cabai.md",
+      "title": "Arsip Rahasia dan Misteri Cabai Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.338192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-catatan-kecil.md",
+      "title": "Arsip Rahasia dan Catatan Kecil yang Mengubah Hidup Tukang Fotokopi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.339134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-cegukan.md",
+      "title": "Arsip Rahasia dan Fenomena Cegukan Abadi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.339134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Gandalf Menjadi Pegawai Arsip Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.339134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-cerita-pendek.md",
+      "title": "Arsip Rahasia di Balik Klub Cerita Pendek",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.340539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Arsip yang Hilang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.340539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu dan Arsip Rahasia Kementerian Pangan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.340539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-danau.md",
+      "title": "Misteri Arsip Rahasia di Danau Serba Salah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.341970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-daur-ulang.md",
+      "title": "Arsip Rahasia dan Sekte Daur Ulang yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.342616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-desain-font.md",
+      "title": "Arsip Rahasia dan Font yang Terlalu Serius",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.342616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-desain-logo.md",
+      "title": "Ketika Logo Menjadi Simbol Kejahatan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.343606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-dinding-tembok.md",
+      "title": "Misteri Tembok dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.344139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-donasisumbangan.md",
+      "title": "Donasi Misterius dan Arsip Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.344638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-dosen-filsafat.md",
+      "title": "Dosen Filsafat, Arsip Rahasia, dan Misteri Kantin Fakultas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.344638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-drama-berseri.md",
+      "title": "Arsip Rahasia dan Serial Drama Sangat Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.345640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-drama-sekolah.md",
+      "title": "Rahasia Terbesar Klub Dokumentasi SMAN 87",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.345640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-drum-alat-musik.md",
+      "title": "Konspirasi Drum dan Arsip Rahasia yang Tak Tertabuh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.347134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ekonomi-global.md",
+      "title": "Arsip Rahasia yang Membeli Kopi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.347641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ensiklopedia.md",
+      "title": "Arsip Rahasia dan Ensiklopedia: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.348192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-es-krim.md",
+      "title": "Arsip Rahasia yang Selalu Meleleh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.348767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-es-teh.md",
+      "title": "Arsip Rahasia dan Es Teh yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.349294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-etalase-toko.md",
+      "title": "Misteri Arsip Rahasia di Balik Etalase Toko Kuno",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.349842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-fairytaledongeng.md",
+      "title": "Arsip Rahasia Pangeran yang Sebenarnya Tukang Kebun",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.349842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-fans-club.md",
+      "title": "Klub Penggemar yang Tersandung Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.349842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-fenomena-pasang-surut.md",
+      "title": "Arsip Rahasia dan Gelombang Pasang Keanehan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.351485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-film-berbiaya-murah.md",
+      "title": "Arsip Rahasia dan Kamera yang Meleleh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.352048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-film-kartun.md",
+      "title": "Arsip Rahasia Film Kartun yang Tak Sengaja Membongkar Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.352608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-firaun-mesir.md",
+      "title": "Arsip Rahasia dan Firaun yang Suka Kue Tar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.353122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-fosil.md",
+      "title": "Misteri Fosil Dinosaurus dengan Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.353637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-funitur-jenis-baru.md",
+      "title": "Arsip Rahasia Kursi Serbaguna",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.353637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-galaksi-bintang.md",
+      "title": "Arsip Rahasia dan Konspirasi Bintang-Bintang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.353637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-game-komputer.md",
+      "title": "Konspirasi Pixel dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.355040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gang-kecil.md",
+      "title": "Misteri Arsip Rahasia di Gang Lupa Nama",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.355040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-garam-himalaya.md",
+      "title": "Arsip Rahasia dan Garam Himalaya: Sebuah Konspirasi yang Terlalu Asin",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.356256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-gas-mulia.md",
+      "title": "Konspirasi Helium dan Arsip yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.357276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gaun-malam.md",
+      "title": "Gaun Malam, Arsip Rahasia, dan Konspirasi Klub Ping-Pong",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.357774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-gaya-hidup-alternatif.md",
+      "title": "Lembaga Arsip Rahasia dan Klub Yoga Kometik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.358366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut dan Arsip yang Menggelitik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.358947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gedung-bertingkat.md",
+      "title": "Arsip Rahasia di Lantai Ke-37",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.358947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gelembung-sabun.md",
+      "title": "Kasus Gelembung Sabun yang Menghapus Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.358947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-geografi.md",
+      "title": "Arsip Rahasia dan Misteri Peta yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.360716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gerakan-lambat.md",
+      "title": "Arsip Rahasia dan Kecepatan Siput",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.360716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gerhana-bulan.md",
+      "title": "Konspirasi Gerhana dan Arsip Rahasia yang Tidak Terlalu Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.361798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-gerimis.md",
+      "title": "Arsip Rahasia dan Hujan yang Selalu Datang Terlambat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.361798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gitar.md",
+      "title": "Arsip Rahasia dan Gitar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.362816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Arsip Rahasia yang Terlalu Penting untuk Tidak Konyol",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.362816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-gosip-selebriti.md",
+      "title": "Arsip Rahasia di Balik Skandal Topeng",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.362816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-gunung-berapi.md",
+      "title": "Arsip Rahasia dan Misteri Gunung Berapi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.364434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-halilintar.md",
+      "title": "Arsip Rahasia dan Dendam Halilintar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.364434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-halte-bus.md",
+      "title": "Konspirasi di Halte Bus Nomor Empat Belas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.365436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-hantu.md",
+      "title": "Arsip Rahasia dan Hantu Pencinta Administrasi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.366011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-harapan.md",
+      "title": "Arsip Rahasia dan Harapan yang Terselip di Rak Ketiga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.366011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-harmonika.md",
+      "title": "Misteri Harmonika di Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.367014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-harta-karun.md",
+      "title": "Petualangan Dalam Arsip Kesalahan Tata Usaha",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.367381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-helm.md",
+      "title": "Helm Misterius dan Arsip yang Menyimpan Segalanya",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.367909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-hewan-purba.md",
+      "title": "Fosil Rahasia dan Konspirasi Tukang Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.367909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-hujan-es.md",
+      "title": "Arsip Rahasia yang Membeku di Tengah Hujan Es",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.367909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-hukum-fisika.md",
+      "title": "Kejadian Misterius di Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.369359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-huruf-huruf-baru-di-alfabet.md",
+      "title": "Arsip Rahasia dan Huruf-Huruf yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.369359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-hutan-lebat.md",
+      "title": "Arsip Rahasia dan Hutan yang Membenci GPS",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.370438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-hutan-yang-lebat.md",
+      "title": "Arsip Rahasia di Tengah Hutan Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.371037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ikan-asin.md",
+      "title": "Arsip Rahasia dan Konspirasi Ikan Asin",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.371617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ikan-hias.md",
+      "title": "Arsip Rahasia dan Misteri Akuarium Kantor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.372197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ikan-hiu.md",
+      "title": "Arsip Rahasia dan Hiu yang Tertukar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.372702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ikan-mas.md",
+      "title": "Misteri Arsip Rahasia dan Ikan Mas yang Mencurigakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.373214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-isi-dompet.md",
+      "title": "Misteri Dompet dan Arsip Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.373214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-isi-kulkas.md",
+      "title": "Arsip Rahasia dan Keju Kedaluwarsa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.373214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-isyarat-tangan.md",
+      "title": "Arsip Rahasia dan Gerakan Tangan yang Menyesatkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.374688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-iuran-warga.md",
+      "title": "Arsip Rahasia yang Membawa Malapetaka Iuran",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.374688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-jalan-buntu.md",
+      "title": "Misteri Sepatu Tiga Puluh Enam di Ruang Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.375707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-jasa-pencucian.md",
+      "title": "Operasi Sabun Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.375707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-jejak-kaki.md",
+      "title": "Arsip Rahasia Jejak Kaki di Karpet Kantor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.376817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-joged-dangdut.md",
+      "title": "Arsip Rahasia dan Joged Dangdut di Balik Layar Pemerintahan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.377389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-junk-food.md",
+      "title": "Arsip Rahasia dan Misteri Burger yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.377981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kabut-tebal.md",
+      "title": "Hari yang Berkabut dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.378542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kacamata-baca.md",
+      "title": "Misteri Arsip Rahasia dan Kacamata Baca Berlapis-lapis",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.378542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kacamata.md",
+      "title": "Konspirasi Kacamata dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.379711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kaligrafi.md",
+      "title": "Misteri Kaligrafi dan Arsip Rahasia di Ruang Bawah Tanah Kantor Pos",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.379711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kamus.md",
+      "title": "Kamus Rahasia yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.379711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kantin-sekolah.md",
+      "title": "Arsip Rahasia di Balik Sambal Kantin",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.381033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kantong-baju.md",
+      "title": "Arsip Rahasia dan Kantong Baju yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.381588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.382094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Arsip Rahasia yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.382704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kapal-selam.md",
+      "title": "Operasi Rahasia di Kedalaman Laut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.382704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-karakter-NPC.md",
+      "title": "Arsip Rahasia dan NPC yang Tak Mau Diabaikan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.383715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kaset-pita.md",
+      "title": "Kaset Pita dan Arsip Rahasia yang Mengecoh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.383715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-keadaan-distopia.md",
+      "title": "Arsip Rahasia dan Kafein Kewarganegaraan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.383715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-keadaan-utopia.md",
+      "title": "Arsip Ketawa dan Utopia yang Membosankan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.385045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kebahagiaan.md",
+      "title": "Arsip Kebahagiaan yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.385045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kebijakan-pajak-baru.md",
+      "title": "Arsip Rahasia dan Pajak Tertawa Berkelanjutan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.386017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kebingungan.md",
+      "title": "Arsip Rahasia dan Misteri Ketidakpahaman Kolektif",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.386559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kebosanan.md",
+      "title": "Arsip Rahasia Kantor yang Membosankan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.387101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kebun-sayur.md",
+      "title": "Misteri Wortel dan Arsip Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.387101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kecambah.md",
+      "title": "Arsip Rahasia dan Kecambah yang Mengguncang Kebijakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.388083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kedinginan.md",
+      "title": "Arsip Rahasia dan Mesin Penghangat yang Menganggur",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.388083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kegalauan.md",
+      "title": "Arsip Rahasia dan Kegalauan di Ruang Arsip Bawah Tanah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.388083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kegiatan-merambah-pantai.md",
+      "title": "Misteri Arsip Rahasia di Bawah Pasir Pantai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.389756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kehabisan-persediaan.md",
+      "title": "Arsip Rahasia dan Skenario Mie Instan Terakhir",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.389756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kehausan.md",
+      "title": "Arsip Rahasia dan Petualangan Haus yang Aneh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.390762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kehidupan-santai.md",
+      "title": "Arsip Rahasia yang Tersimpan di Kulkas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.391356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kekenyangan.md",
+      "title": "Arsip Rahasia dan Bahaya Kekenyangan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.391356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kelaparan.md",
+      "title": "Arsip Rahasia yang Membuat Lapar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.391356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kelelawar.md",
+      "title": "Arsip Kelelawar dan Rahasia Luar Biasa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.392835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.392835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kendang-alat-musik.md",
+      "title": "Arsip Rahasia dan Kendang yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.394009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kepanasan.md",
+      "title": "Arsip Rahasia dan Misteri Mesin Pendingin Kantor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.394666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kepiting.md",
+      "title": "Arsip Rahasia Kepiting dan Kebohongan di Kantor Pemerintah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.395263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Operasi Rahasia Kerang Klandestin",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.395857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-keripik.md",
+      "title": "Operasi Rahasia dan Sekantong Keripik yang Terlalu Paham Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.396426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kerupuk.md",
+      "title": "Arsip Rahasia Kerupuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.396944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kesepian.md",
+      "title": "Arsip Kesepian di Lantai Ke-13",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.396944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kisah-petualangan.md",
+      "title": "Arsip Rahasia dan Klub Petualang Sore Hari",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.398012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kliping-berita.md",
+      "title": "Arsip Rahasia dan Kliping Berita yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.398475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-koboi.md",
+      "title": "Koboi yang Terlalu Berpendidikan untuk Menjaga Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.398988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-koleksi-perangko.md",
+      "title": "Misteri Perangko Yang Tidak Boleh Dicium",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.399582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kombinasi-warna.md",
+      "title": "Misteri Kode Warna dan Arsip Rahasia di Balik Kantor Kecil",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.400150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-komputer-kuantum.md",
+      "title": "Arsip Rahasia dan Komputer Kuantum dalam Kekacauan yang Tidak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.400736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kopi-instan.md",
+      "title": "Arsip Rahasia dan Misteri Kantor Kopi Instan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.400736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kosmetik.md",
+      "title": "Rahasia Lipstik dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.400736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kota-bawah-tanah.md",
+      "title": "Arsip Rahasia yang Nyaris Menghancurkan Peradaban",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.402015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kriteria-barang-mewah.md",
+      "title": "Arsip Rahasia dan Kursi dengan Sertifikasi Kemewahan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.402015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kuda-terbang.md",
+      "title": "Arsip Rahasia dan Misteri Kuda Terbang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.403262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kuliner-ekstrim.md",
+      "title": "Arsip Rahasia dan Sup Telinga Flamingo",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.403811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kunang-kunang.md",
+      "title": "Operasi Kunang-Kunang Malam",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.403811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-kura-kura.md",
+      "title": "Arsip Rahasia dan Kura-Kura Kecepatan Tinggi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.404813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-kursi-yg-nyaman.md",
+      "title": "Arsip Rahasia dan Kursi yang Mengubah Nasib",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.404813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lagu-pengantar-tidur.md",
+      "title": "Kantor Arsip Rahasia yang Mengantuk",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.404813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lampu-hemat-energi.md",
+      "title": "Operasi Lampu Neon dan Arsip Berlapis Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.405813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lapangan-kosong.md",
+      "title": "Arsip Rahasia Lapangan Kosong",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.406972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lauk-pauk.md",
+      "title": "Arsip Rahasia dan Mangkuk Soto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.406972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-laut-dalam.md",
+      "title": "Arsip Rahasia dan Pertemuan dengan Tim Penyelam Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.407976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-lelucon.md",
+      "title": "Arsip Rahasia dan Pembobol Ketawa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.407976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lemari-besi.md",
+      "title": "Arsip Rahasia dan Konspirasi Lemari Besi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.409476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-libur-panjang.md",
+      "title": "Arsip Rahasia dan Libur Panjang di Kantor Berpendingin Dingin",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.409476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lorong-bawah-tanah.md",
+      "title": "Konspirasi Kertas dan Sepatu Bot di Bawah Tanah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.410660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lukisan-abstrak.md",
+      "title": "Misteri Arsip Rahasia dan Keagungan Lukisan yang Tak Dimengerti",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.410660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lukisan-gua.md",
+      "title": "Lukisan Gua yang Mengungkap Rahasia Katering Pemerintah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.411797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba dan Sekretaris Arsip Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.411797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-lupa.md",
+      "title": "Arsip Rahasia dan Lupa yang Benar-Benar Terlalu Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.413010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-makan.md",
+      "title": "Rahasia Hidangan Terlarang di Birokrasi Makan Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.413010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-makanan-fermentasi.md",
+      "title": "Rahasia Mikroba di Balik Arsip Terkunci",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.414126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mandi.md",
+      "title": "Ketika Arsip Rahasia Bertemu Sabun Lavender",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.414126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-manusia-masa-depan.md",
+      "title": "Misteri Arsip Rahasia dan Kesalahan Panduan Masa Depan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.415402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-manusia-purba.md",
+      "title": "Arsip Rahasia dan Misteri Leluhur yang Tidak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.415402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-marketing.md",
+      "title": "Ketika Arsip Rahasia Menjadi Kampanye Marketing",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.416678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-martabak.md",
+      "title": "Arsip Rahasia dan Konspirasi Martabak Lapis Tujuh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.416678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mata-uang-kuno.md",
+      "title": "Misteri di Balik Arsip Koin Kuno dan Pekerjaan Magang yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.416678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-matahari-terbenam.md",
+      "title": "Arsip Rahasia dan Matahari Terbenam yang Mencurigakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.418135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-matahari-terbit.md",
+      "title": "Arsip Rahasia di Balik Cahaya Pagi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.418135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-matematika.md",
+      "title": "Matematika Rahasia dan Arsip Kacau",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.418135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-memasak.md",
+      "title": "Resep Rahasia di Gudang Arsip Pemerintah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.419536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-membaca-terbalik.md",
+      "title": "Misteri Arsip Rahasia yang Terbalik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.419536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-membaca.md",
+      "title": "Misteri Arsip Rahasia di Perpustakaan Pinggiran Kota",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.420605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mengantuk.md",
+      "title": "Arsip Mengantuk dan Misteri Kopi Beku",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.421829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mengetik.md",
+      "title": "Ketik Misteri: Arsip Rahasia yang Tak Mau Terbuka",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.421829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-menguap-ngantuk.md",
+      "title": "Arsip Rahasia yang Membuat Kantor Menguap",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.422866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mental-baja.md",
+      "title": "Arsip Rahasia dan Teh yang Hampir Membunuh Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.422866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mikroskop.md",
+      "title": "Proyek Rahasia dan Mikroskop yang Terlalu Berkekuatan Tinggi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.424047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mimpi-buruk.md",
+      "title": "Arsip Rahasia dan Keberadaan Celana yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.424047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-mimpi.md",
+      "title": "Arsip Rahasia yang Menuntut Istirahat Siang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.424047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-miniatur-hewan-plastik.md",
+      "title": "Misteri Miniatur yang Memusingkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.425505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-minuman-non-alkohol.md",
+      "title": "Arsip Rahasia dan Lemonade yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.425505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-minuman-soda.md",
+      "title": "Konspirasi Soda dan Arsip yang Menggelegak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.426554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-minyak-angin.md",
+      "title": "Arsip Rahasia dan Minyak Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.426554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-monitor-CRT-hitam-putih.md",
+      "title": "Arsip Rahasia dan Monitor CRT yang Lebih Dramatis dari Opera Sabun",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.427887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-msg-monosodium-glutamat.md",
+      "title": "Arsip Rahasia dan MSG: Misteri Sepiring Penuh Bumbu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.428463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-mumi-mesir.md",
+      "title": "Arsip Rahasia dan Mumi yang Terlalu Tertib",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.429001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-musik-instrumental.md",
+      "title": "Simfoni Ganjil di Ruang Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.429527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-musim-gugur.md",
+      "title": "Arsip Rahasia Pohon Maple di Musim Gugur",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.429527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-nada-musik.md",
+      "title": "Konspirasi Nada di Balik Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.430530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-nafsu-makan.md",
+      "title": "Arsip Rahasia dan Pesta Kudapan yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.430530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-nasi.md",
+      "title": "Arsip Rahasia dan Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.430530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-naskah-kuno.md",
+      "title": "Arsip Rahasia dan Rahasia Kuno Klub Penggemar Sandwich",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.431870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-nelayan.md",
+      "title": "Misteri Arsip Rahasia di Tengah Laut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.432432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-nostalgia.md",
+      "title": "Arsip Rahasia tentang Sandal Jepit dan Kenangan Masa Lalu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.432939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-novel-klasik.md",
+      "title": "Arsip Rahasia yang Mengungkap Rahasia Jane Austen",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.433463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Arsip yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.434026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-obat-nyamuk.md",
+      "title": "Arsip Rahasia Obat Nyamuk, dan Kacau Balau yang Elegan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.434580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-olahraga-tinju.md",
+      "title": "Klub Tinju dan Arsip yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.434580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-otak-yang-cerdas.md",
+      "title": "Arsip Rahasia Dan Satu Kepala yang Terlalu Pintar untuk Kebaikan Sendiri",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.435873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Rahasia di Balik Arsip Kebingungan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.436323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-papan-reklame.md",
+      "title": "Konspirasi Papan Reklame dan Arsip Tersembunyi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.436323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-paracetamol.md",
+      "title": "Arsip Rahasia dan Misteri Paracetamol Terlarang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.437328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pasar-tradisional.md",
+      "title": "Arsip Rahasia di Balik Bau Ikan Pasar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.437328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pedang-plastik.md",
+      "title": "Pedang Plastik Paling Rahasia Sedunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.438129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-pejalan-kaki.md",
+      "title": "Arsip Rahasia Dan Sepatu Licin Pejalan Kaki",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.438695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pelangi-sore.md",
+      "title": "Arsip Rahasia dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.438695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pembaca-berita.md",
+      "title": "Arsip Rahasia dan Siaran Berita Jam Tujuh",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.439698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-penemuan-bersejarah.md",
+      "title": "Misteri Resep Rahasia dan Raja yang Malas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.439698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pengetahuan-trivia.md",
+      "title": "Arsip Rahasia dan Misteri Dunia Trivia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.439698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-penggemukan-ternak.md",
+      "title": "Daging Rahasia di Balik Pintu Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.441194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-penghuni-apartemen.md",
+      "title": "Arsip Rahasia dan Misteri Bau Kari di Lantai Lima",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.441758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-penghuni-gua.md",
+      "title": "Arsip Rahasia dan Klub Gua Santai",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.442278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-penjual-kaki-lima.md",
+      "title": "Arsip Rahasia dan Kejadian Kacau di Lapak Gorengan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.442822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-penyakit-karangan.md",
+      "title": "Arsip Rahasia dan Sindrom Mencangkul Sambil Mundur",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.443399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-penyu.md",
+      "title": "Operasi Rahasia Penyu dan Arsip yang Hilang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.443399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perang-makanan.md",
+      "title": "Arsip Rahasia dan Insiden Perang Saus Tomat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.444513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.444513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perbaikan-jalan.md",
+      "title": "Proyek Rekayasa Lubang dengan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.444513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perbaikan-rumah.md",
+      "title": "Arsip Rahasia dan Paku Berkarat",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.445838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Percabangan dan Keajaiban Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.446523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-perikanan.md",
+      "title": "Misteri Arsip Rahasia dan Ikan Mas Berukuran Jumbo",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.447040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perisa-makanan-buatan.md",
+      "title": "Arsip Rahasia dan Revolusi Rasa Rujak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.447040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perjalaman-antariksa.md",
+      "title": "Arsip Rahasia dan Perjalanan yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.447991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-perjalanan-darat.md",
+      "title": "Misi Arsip Rahasia dan Perjalanan Darat Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.448526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perjalanan-laut.md",
+      "title": "Kapal dan Arsip yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.448526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-perjalanan-udara.md",
+      "title": "Rahasia Arsip dan Penerbangan Paling Membingungkan Sepanjang Sejarah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.449844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-permainan-kartu.md",
+      "title": "Konspirasi Kartu dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.449844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-permainan-sulap.md",
+      "title": "Arsip Rahasia dan Trik Sulap yang Keliru",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.449844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-permainan-ular-tangga.md",
+      "title": "Arsip Rahasia dan Ular Tangga Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.451521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-permen-coklat.md",
+      "title": "Operasi Coklat Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.452068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-permen-rasa-baru.md",
+      "title": "Arsip Rahasia dan Permen Rasa Pizza Tiga Dimensi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.452631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-persaingan-antar-kementrian.md",
+      "title": "Arsip Rahasia dan Kementerian yang (Tidak) Kompeten",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.452631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Rahasia Dan Kelinci Burung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.453606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Sekolah Rahasia untuk Botani Eksperimental",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.454173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pesawat-antik.md",
+      "title": "Konspirasi Arsip Dan Pesawat yang Mengudara di Dalam Hanggar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.454173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-pesta-tidak-jelas.md",
+      "title": "Arsip Rahasia dan Pesta Paling Membingungkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.455181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-peta-dunia.md",
+      "title": "Konspirasi Peta Dunia dan Arsip Rahasia yang Mengejutkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.455181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-petir-menyambar.md",
+      "title": "Arsip Rahasia dan Kejadian Petir yang Mencurigakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.456291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-piano.md",
+      "title": "Arsip Rahasia di Balik Tuts Piano",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.456893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pikiran.md",
+      "title": "Arsip Rahasia dan Teka-Teki Pikiran",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.456893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-pintu-gerbang.md",
+      "title": "Arsip Rahasia dan Pintu Gerbang dengan Humor Absurd",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.457868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-piring-terbang.md",
+      "title": "Arsip Rahasia dan Kebohongan Piring Terbang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.458496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pisau.md",
+      "title": "Konspirasi Pisau dan Arsip yang Tak Diperhatikan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.458496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pistol-air.md",
+      "title": "Operasi H2O: Rahasia Basah yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.458496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pizza.md",
+      "title": "Operasi Pizza dan Arsip yang Terlupakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.459906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-plester-luka.md",
+      "title": "Operasi Rahasia dan Plester Luka yang Tak Mau Lepas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.459906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pohon-tertinggi.md",
+      "title": "Arsip Rahasia di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.460950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-politik-nasional.md",
+      "title": "Arsip Rahasia dan Kacang Pistachio yang Mengguncang Politik Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.460950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-pomade.md",
+      "title": "Operasi Pomade Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.461952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.462562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-printer-makanan-3D.md",
+      "title": "Rahasia Kuliner di Bawah Arsip Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.463147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-procrastination.md",
+      "title": "Arsip Rahasia yang Tersembunyi di Balik Tumpukan Laundry",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.463724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-protein-shake.md",
+      "title": "Arsip Rahasia dan Protein Shake Pengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.463724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-pupuk-kandang.md",
+      "title": "Konspirasi Kotoran: Misteri di Balik Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.463724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-putri-duyung.md",
+      "title": "Arsip Rahasia dan Sirip yang Tercecer",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.464953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rakit.md",
+      "title": "Misteri Arsip Rahasia di Atas Rakit",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.464953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-rambu-lalu-lintas-baru.md",
+      "title": "Proyek Mega Rahasia dan Lampu Hijau untuk Keabadian",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.466514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-rambut-palsu.md",
+      "title": "Operasi Rahasia di Balik Salon Wig Bintang Lima",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.467104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ramuan-minuman.md",
+      "title": "Ramuan Rahasia Kantor Arsip dan Misteri Teh Sabtu Pagi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.467628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-ransum-makanan.md",
+      "title": "Misi Rahasia Sup Kalengan di Gudang Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.468223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-rasa-malas.md",
+      "title": "Arsip Rahasia Serta Kursi Kantor yang Menolak Bergerak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.468223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rasa-penasaran.md",
+      "title": "Arsip Rahasia Kantor Pemutih Gigi dan Misteri Kalender Kuno",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.469225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rasi-bintang.md",
+      "title": "Arsip Rahasia dan Perburuan Rasi Bintang yang Hilang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.469225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-rawa-yang-seram.md",
+      "title": "Arsip Rahasia di Tengah Kepungan Kodok Rawa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.469225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Balik Loker Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.470631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-reklamasi-pantai.md",
+      "title": "Misteri Arsip Rahasia dan Keajaiban Pasir",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.470631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rempah-rempah.md",
+      "title": "Aroma Misterius di Ruang Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.471635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rental-kendaraan-aneh.md",
+      "title": "Kejadian Aneh di Balik Gudang Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.471635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-resep-nenek.md",
+      "title": "Arsip Rahasia dan Resep Nenek yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.472637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-restoran.md",
+      "title": "Arsip Rahasia Dalam Sup Hari Rabu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.472637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-ribuan-akun-gmail.md",
+      "title": "Operasi Pengarsipan Rahasia Gmail yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.473422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-robot.md",
+      "title": "Robot yang Terlalu Penuh Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.473422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rumah-kosong.md",
+      "title": "Rumah Arsip dan Misteri Logistik yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.473422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-rusa.md",
+      "title": "Rusa yang Tidak Sengaja Menjadi Mata-Mata",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.474634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sambal-pedas.md",
+      "title": "Arsip Rahasia Sambal Pedas dan Konspirasi Meletup-letup",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.474634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja Arsip yang Tersandung Konspirasi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.476077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sarung-tangan.md",
+      "title": "Misteri Arsip Rahasia dan Sarung Tangan yang Tidak Pernah Pas",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.476077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-science-fiction.md",
+      "title": "Arsip Rahasia Kancil Kecerdasan Buatan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.477079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sejarah.md",
+      "title": "Misteri Kode Rahasia di Bawah Kantor Pos",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.477516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sekolah-bagi-calon-supervillain.md",
+      "title": "Arsip Rahasia dan Sekolah Supervillain",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.477516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-selfie.md",
+      "title": "Selfie Rahasia dan Kode Arsip yang Tersembunyi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.478518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-semak-belukar.md",
+      "title": "Misteri Arsip Rahasia di Balik Semak Belukar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.478518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-semboyan-perusahaan.md",
+      "title": "Arsip Rahasia dan Semboyan Perusahaan yang Membawa Petaka",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.478518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-senapan-mainan.md",
+      "title": "Arsip Rahasia dan Senapan Mainan di Tangan Orang Salah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.479995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-seniman-jalanan.md",
+      "title": "Arsip Rahasia dan Graffiti yang Mengubah Nasib Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.479995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sepatu-berhak-tinggi.md",
+      "title": "Rahasia Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.480929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sepatu-roda.md",
+      "title": "Sepatu Roda dan Arsip Rahasia yang Membuat Kepala Berdenyut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.481465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sepeda-onthel.md",
+      "title": "Arsip Rahasia dan Sepeda Onthel yang Tidak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.481465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-serangan-hama.md",
+      "title": "Pengarsipan Terlarang dan Koloni Tikus Revolusioner",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.481465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-serangga.md",
+      "title": "Arsip Rahasia dan Perjalanan Kecoak Bermantel",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.482909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-siaran-radio.md",
+      "title": "Suara Misterius dari Arsip yang Terkunci",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.482909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sinar-laser.md",
+      "title": "Operasi Sandwich Rahasia di Balik Arsip Laser",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.483912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-singkongubi.md",
+      "title": "Putri Singkong dan Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.483912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sinyal-asap.md",
+      "title": "Arsip Rahasia dan Seni Menyampaikan Pesan Asap yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.483912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sirkus.md",
+      "title": "Arsip Rahasia dan Sirkus Rahasia yang Lebih Rahasia Lagi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.485249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sistem-operasi-DOS.md",
+      "title": "Arsip Rahasia dan DOS yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.485249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sketsa-wajah.md",
+      "title": "Misteri Arsip Rahasia dan Wajah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.485249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-skripsi-mahasiswa.md",
+      "title": "Arsip Rahasia dan Skripsi yang Tak Pernah Lulus",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.486655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-soto-jenis-baru.md",
+      "title": "Rahasia Soto yang Mengguncang Dunia Arsip",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.487201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sound-effects.md",
+      "title": "Arsip Rahasia dan Simfoni Ketidakmungkinan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.487201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-spidol-warna.md",
+      "title": "Arsip Rahasia dan Spidol Warna yang Mengacaukan Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.488102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-studi-tur-murid-murid-SD.md",
+      "title": "Tur SD dan Arsip Rahasia yang Tidak Begitu Rahasia Lagi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.488102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir dan Arsip Rahasia yang Terselip di Balik Tumpukan Faktur Kantor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.489252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-suara-bising.md",
+      "title": "Arsip Rahasia dan Misteri Mesin Fotokopi",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.489252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-suara-jangkrik.md",
+      "title": "Arsip Rahasia dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.489252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sumber-energi.md",
+      "title": "Misteri Arsip Rahasia dan Sumber Energi yang Terlupakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.490733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-sumpit.md",
+      "title": "Misteri Arsip Rahasia dan Sumpit Legendaris",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.491317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sungai.md",
+      "title": "Misteri Arsip Rahasia dan Sungai yang Terlupakan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.491832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-sunyi-senyap.md",
+      "title": "Arsip Rahasia Dan Kursi yang Tersandung",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.491832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-supermarket.md",
+      "title": "Konspirasi Rahasia di Lorong Deterjen",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.492804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-supernova-bintang.md",
+      "title": "Arsip Rahasia dan Supernova yang Nyaris Tidak Sengaja",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.493325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-surat-dalam-botol.md",
+      "title": "Misteri Surat Rahasia dalam Botol Kesasar",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.493325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-surplus-panen.md",
+      "title": "Misteri Panen Rahasia dan Arsip Sapi Pemerintah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.493325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas yang Tak Terduga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.494537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-taman-bunga-liar.md",
+      "title": "Arsip Rahasia dan Taman Bunga Liar yang Terlalu Tertata",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.495333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tambak-ikan.md",
+      "title": "Misteri Arsip Rahasia dan Koi yang Penuh Intrik",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.495935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tanaman-karnivora.md",
+      "title": "Anggrek Rahasia dan Arsip yang Terlalu Dijaga",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.496511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tanaman-langka.md",
+      "title": "Misteri Arsip Rahasia dan Tanaman yang Tidak Bisa Dipahami",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.497081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Arsip Rahasia dan Kacang Polong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.497081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-tanda-baca-tambahan.md",
+      "title": "Arsip Rahasia dan Tanda Baca yang Mengubah Nasib",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.497081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tanda-tangan.md",
+      "title": "Arsip Rahasia di Balik Tanda Tangan yang Tak Terbaca",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.498540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tarian-hujan.md",
+      "title": "Arsip Rahasia dan Konspirasi Tarian Hujan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.498540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tas-belanja.md",
+      "title": "Arsip Rahasia dan Misteri Tas Belanja",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.499990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tata-bahasa.md",
+      "title": "Arsip Rahasia yang Tata Bahasanya Membuat Kepala Meledak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.499990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-teka-teki.md",
+      "title": "Arsip Rahasia yang Tersandung Sandwich Ayam",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.500991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-telegram.md",
+      "title": "Arsip Rahasia Telegram dan Misteri Sandi Kacau",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.502063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-telepati.md",
+      "title": "Arsip Rahasia dan Klub Telepati yang Nyaris Berbahaya",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.502063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-telur-mata-sapi.md",
+      "title": "Operasi Telur Mata Sapi Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.503064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-tenaga-nuklir.md",
+      "title": "Arsip Rahasia dan Kemanusiaan yang Hampir Meledak",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.503064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-teropong.md",
+      "title": "Arsip Rahasia dan Teropong yang Bikin Kepala Berdenyut",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.504140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tersandung.md",
+      "title": "Arsip Rahasia dan Insiden Paling Tidak Elegan di Kantor",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.505371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tidur.md",
+      "title": "Arsip Rahasia dan Konspirasi Tidur Siang",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.506007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-toko-buku-loak.md",
+      "title": "Misteri Arsip yang Tersembunyi di Balik Rak Novel Romansa",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.506007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-tokoh-figuran.md",
+      "title": "Konspirasi Arsip Rahasia dan Tukang Parkir dengan Cita-Cita",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.507025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Arsip Rahasia dan Tombol Setuju",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.508024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-traktiran.md",
+      "title": "Arsip Rahasia dan Traktiran yang Salah Kaprah",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.508024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-traktor.md",
+      "title": "Arsip Rahasia dan Traktor yang Terlalu Serius",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.509025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-trenggiling.md",
+      "title": "Trenggiling dan Arsip Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.510025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-tulisan-sandi.md",
+      "title": "Arsip Rahasia di Balik Laci Kacau",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.510641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-turis-dari-planet-lain.md",
+      "title": "Turis Antargalaksi dan Arsip Rahasia yang Menghebohkan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.511226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-udara-pegunungan.md",
+      "title": "Arsip Rahasia di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.511747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-ukiran-tangan.md",
+      "title": "Misteri Arsip Rahasia dan Ukiran di Punggung Bangku Taman",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.511747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-vampir.md",
+      "title": "Arsip Rahasia Vampir dan Pemuda yang Terjebak di Ruang Mikrofilm",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.512732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-vitamin-C.md",
+      "title": "Arsip Rahasia dan Vitamin C yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.512732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-waktu.md",
+      "title": "Selipkan Arsip Rahasia di Dalam Kertas Tisu Toilet",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.512732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "arsip-rahasia-warung-pojok.md",
+      "title": "Arsip Rahasia dan Mi Rebus Warung Pojok",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.514028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Arsip Rahasia dan Sekretaris yang Licin Berbulu",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.514786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-wisata-alam.md",
+      "title": "Arsip Rahasia di Taman Nasional Ketidakjelasan",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.515403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-wisata-kota.md",
+      "title": "Tur Misterius ke Gedung Arsip Berlapis Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.515978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-zebra.md",
+      "title": "Zebra di Ruang Arsip Rahasia",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.515978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "arsip-rahasia-zombie.md",
+      "title": "Arsip Rahasia dan Zombie di Kantor Pengarsipan Nasional",
+      "path": "chatgpt/benda/Arsip Rahasia/arsip-rahasia-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:03.515978+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1863,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1863,
+  "lastUpdated": "2025-05-09T03:20:28.107322+00:00"
+}

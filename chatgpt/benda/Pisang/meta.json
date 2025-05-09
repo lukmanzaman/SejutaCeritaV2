@@ -1,0 +1,3526 @@
+{
+  "name": "Pisang",
+  "path": "chatgpt/benda/Pisang",
+  "files": [
+    {
+      "name": "Pisang-Ayam.md",
+      "title": "Pisang, Ayam, dan Misteri Restoran Tanpa Nama",
+      "path": "chatgpt/benda/Pisang/Pisang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.315515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Balon-Udara.md",
+      "title": "Balon Udara Pisang dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.316673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Ban-Bekas.md",
+      "title": "Pisang yang Selalu Berbelok Kanan",
+      "path": "chatgpt/benda/Pisang/Pisang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.316673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Bantal-Guling.md",
+      "title": "Pisang dan Bantal Guling dalam Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Pisang/Pisang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.318249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Batu-Bata.md",
+      "title": "Kompetisi Pisang dan Batu Bata Terbesar di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.318249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Bawang-Putih.md",
+      "title": "Operasi Rahasia Pisang dan Bawang Putih",
+      "path": "chatgpt/benda/Pisang/Pisang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.319268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Bebek.md",
+      "title": "Misteri Pisang Melarikan Diri dan Bebek yang Terlalu Bijak",
+      "path": "chatgpt/benda/Pisang/Pisang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.319268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Beras.md",
+      "title": "Pisang dan Beras dalam Kasus Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.319268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Botol-Kaca.md",
+      "title": "Misteri Pisang dan Botol Kaca di Toko Kelontong Pak Endut",
+      "path": "chatgpt/benda/Pisang/Pisang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.320292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Buku-Catatan.md",
+      "title": "Konspirasi Pisang dan Buku Catatan",
+      "path": "chatgpt/benda/Pisang/Pisang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.320292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Bunga-Mawar.md",
+      "title": "Misteri Pisang dan Mawar di Taman Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.321317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Cendol.md",
+      "title": "Sepiring Pisang dan Segelas Cendol yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.321689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Cermin.md",
+      "title": "Pisang di Depan Cermin dan Misteri yang Memantul",
+      "path": "chatgpt/benda/Pisang/Pisang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.321689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Cokelat-Batangan.md",
+      "title": "Musyawarah Pisang dan Cokelat di Kantor Serikat Sarapan",
+      "path": "chatgpt/benda/Pisang/Pisang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.321689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Daftar-belanja.md",
+      "title": "Pisang dan Seni Menyelamatkan Dunia dari Daftar Belanja",
+      "path": "chatgpt/benda/Pisang/Pisang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.322691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Dasi-Kupu-kupu.md",
+      "title": "Konferensi Pisang dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Pisang/Pisang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.323451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Donat.md",
+      "title": "Operasi Pisang Donat di Hari Jumat",
+      "path": "chatgpt/benda/Pisang/Pisang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.323451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Drama-Radio.md",
+      "title": "Pisang di Tengah Drama Radio",
+      "path": "chatgpt/benda/Pisang/Pisang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.323451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Ember-air.md",
+      "title": "Misteri Pisang dan Ember di Hari Minggu",
+      "path": "chatgpt/benda/Pisang/Pisang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.324825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Gamelan.md",
+      "title": "Pisang dan Gamelan dalam Orkestra Bencana",
+      "path": "chatgpt/benda/Pisang/Pisang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.324825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Gelas.md",
+      "title": "Kompetisi Minum Pisang Tercepat",
+      "path": "chatgpt/benda/Pisang/Pisang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.324825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Gudang.md",
+      "title": "Pisang dan Gudang Operasi Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.326160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Halaman-rumah.md",
+      "title": "Misteri Pisang di Halaman Rumah",
+      "path": "chatgpt/benda/Pisang/Pisang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.326160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Ikan-tuna.md",
+      "title": "Pisang dan Tuna dalam Misi Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.326997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Jalan-Setapak.md",
+      "title": "Pisang di Persimpangan Takdir",
+      "path": "chatgpt/benda/Pisang/Pisang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.326997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Jam-Dinding.md",
+      "title": "Revolusi Pisang di Negeri Jam Dinding",
+      "path": "chatgpt/benda/Pisang/Pisang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.326997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Jendela.md",
+      "title": "Pisang Pisang di Balik Jendela",
+      "path": "chatgpt/benda/Pisang/Pisang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.327999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Jeruk.md",
+      "title": "Jeruk dan Pisang di Balik Persekongkolan Vitamin C",
+      "path": "chatgpt/benda/Pisang/Pisang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.328734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kacang.md",
+      "title": "Pisang, Kacang, dan Kompetisi Memasak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.328734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kalkulator.md",
+      "title": "Pisang, Kalkulator, dan Rahasia Matematika Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.328734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kambing.md",
+      "title": "Pisang, Kambing, dan Kejadian di Desa Lontar",
+      "path": "chatgpt/benda/Pisang/Pisang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.328734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kasur.md",
+      "title": "Konspirasi Pisang di Balik Kasur",
+      "path": "chatgpt/benda/Pisang/Pisang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.330419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kebun-binatang.md",
+      "title": "Pisang Pemberontak dan Revolusi Kebun Binatang",
+      "path": "chatgpt/benda/Pisang/Pisang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.330419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Keju.md",
+      "title": "Konspirasi Pisang Keju di Kota Kecil",
+      "path": "chatgpt/benda/Pisang/Pisang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.330419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kendi-Tanah-Liat.md",
+      "title": "Misteri Pisang yang Tak Pernah Masuk Kendi",
+      "path": "chatgpt/benda/Pisang/Pisang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.331439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kentang-Goreng.md",
+      "title": "Pisang dan Kentang Goreng dalam Misi Penyelamatan Festival Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.332430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kerajinan-tangan.md",
+      "title": "Klub Pisang dan Seni Origami yang Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.332430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Keranjang.md",
+      "title": "Pisang, Keranjang, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Pisang/Pisang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.333513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kereta-Api.md",
+      "title": "Operasi Pisang Ekspres",
+      "path": "chatgpt/benda/Pisang/Pisang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.333513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kertas.md",
+      "title": "Pisang, Kertas, dan Konferensi Ilmiah yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.333513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kipas-Angin.md",
+      "title": "Konspirasi Pisang dan Kipas Angin di Tengah Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.334521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Kopi-Bubuk.md",
+      "title": "Pisang, Kopi Bubuk, dan Misteri Klub Sarapan",
+      "path": "chatgpt/benda/Pisang/Pisang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.334521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Korek-Api.md",
+      "title": "Pisang dan Korek Api di Balik Misteri Konspirasi Kantin Sekolah",
+      "path": "chatgpt/benda/Pisang/Pisang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.335526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kue-lebaran.md",
+      "title": "Pisang dan Kue Lebaran dalam Konspirasi Epik Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.335986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Kunci-Gembok.md",
+      "title": "Pisang, Kunci Gembok, dan Sekelumit Kekacauan di Kantor",
+      "path": "chatgpt/benda/Pisang/Pisang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.335986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Lampu-Minyak.md",
+      "title": "Konferensi Pisang dan Lampu Minyak di Desa Tertinggal",
+      "path": "chatgpt/benda/Pisang/Pisang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.335986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Lem-Uhu.md",
+      "title": "Pisang, Lem Uhu, dan Misteri di Balik Kompetisi Seni Tempel Nasional",
+      "path": "chatgpt/benda/Pisang/Pisang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.336989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Lilin.md",
+      "title": "Konspirasi Pisang dan Lilin di Balik Acara Pernikahan",
+      "path": "chatgpt/benda/Pisang/Pisang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.336989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Lonceng.md",
+      "title": "Pisang dan Lonceng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.336989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Madu-Murni.md",
+      "title": "Pisang Konspirasi dan Madu Murni",
+      "path": "chatgpt/benda/Pisang/Pisang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.338234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Mainan-Anak-anak.md",
+      "title": "Pisang Konspirasi dan Revolusi Mainan",
+      "path": "chatgpt/benda/Pisang/Pisang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.338234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Mangga.md",
+      "title": "Pisang Mangga dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Pisang/Pisang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.339553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Meja.md",
+      "title": "Konspirasi Pisang di Meja Konferensi",
+      "path": "chatgpt/benda/Pisang/Pisang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.340090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Menu-sarapan.md",
+      "title": "Pancake Pisang dan Konspirasi Global",
+      "path": "chatgpt/benda/Pisang/Pisang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.340090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Mie-Instan.md",
+      "title": "Pisang dan Mie Instan di Tengah Revolusi Kuliner Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.340090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Nanas-Kaleng.md",
+      "title": "Hari Panjang di Pasar Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.341092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Nyamuk.md",
+      "title": "Petualangan Pisang dan Nyamuk di Tengah Komunitas yang Bingung",
+      "path": "chatgpt/benda/Pisang/Pisang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.341886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Obeng.md",
+      "title": "Pisang di Balik Obeng",
+      "path": "chatgpt/benda/Pisang/Pisang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.341886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Oreo.md",
+      "title": "Pisang dan Oreo dalam Kompetisi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.341886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Pakan-Ternak.md",
+      "title": "Pisang Pisang Revolusioner di Ladang Ternak",
+      "path": "chatgpt/benda/Pisang/Pisang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.342888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Paku.md",
+      "title": "Pisang dan Paku dalam Perseteruan Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.342888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Panci.md",
+      "title": "Pisang, Panci, dan Penyelesaian Masalah yang Tidak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.344151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Patung.md",
+      "title": "Pisang dan Patung yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pisang/Pisang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.344151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Pelelangan.md",
+      "title": "Lelang Pisang Termahal di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.344980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Permen-Karet.md",
+      "title": "Revolusi Pisang dan Permen Karet di Balik Dapur",
+      "path": "chatgpt/benda/Pisang/Pisang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.344980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Piring.md",
+      "title": "Pisang di Piring Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.344980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Pohon-kelapa.md",
+      "title": "Kompetisi Pisang vs Pohon Kelapa di Kejuaraan Buah Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.346340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Roti-Bakar.md",
+      "title": "Pisang yang Tertuduh dan Roti Bakar yang Mengintai",
+      "path": "chatgpt/benda/Pisang/Pisang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.346855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Roti-Tawar.md",
+      "title": "Pisang, Roti Tawar, dan Kompetisi Kuliner Terabsurd",
+      "path": "chatgpt/benda/Pisang/Pisang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.346855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sabun.md",
+      "title": "Detektif Pisang dan Operasi Sabun Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.346855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sandal-Jepit.md",
+      "title": "Pisang dan Sandal Jepit dalam Sebuah Revolusi",
+      "path": "chatgpt/benda/Pisang/Pisang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.348154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Sapi.md",
+      "title": "Pisang Pisang dan Sapi yang Salah Paham",
+      "path": "chatgpt/benda/Pisang/Pisang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.348154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sapu-Lidi.md",
+      "title": "Pisang, Sapu Lidi, dan Misteri Kompetisi Kebersihan",
+      "path": "chatgpt/benda/Pisang/Pisang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.349157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Selai-Kacang.md",
+      "title": "Kompetisi Pisang vs Selai Kacang di Pusat Kebugaran Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.349157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Selang-Air.md",
+      "title": "Kompetisi Pisang Air Tercepat di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.349157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Semangka.md",
+      "title": "Konspirasi Pisang dan Semangka di Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.350454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sendok-garpu.md",
+      "title": "Seminar Pisang dan Revolusi Sendok Garpu",
+      "path": "chatgpt/benda/Pisang/Pisang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.350454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sepatu.md",
+      "title": "Pisang dan Sepatu dalam Kasus Kriminal Pasar Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.350454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sepeda.md",
+      "title": "Klub Pisang Sepeda dan Misteri Kulit yang Hilang",
+      "path": "chatgpt/benda/Pisang/Pisang-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.351455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Setrika.md",
+      "title": "Pisang Setrika Dan Konspirasi Baju Kerut",
+      "path": "chatgpt/benda/Pisang/Pisang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.352165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sikat-Gigi.md",
+      "title": "Pisang dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Pisang/Pisang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.352165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sisir.md",
+      "title": "Pisang Revolusioner dan Sisir Ambisius",
+      "path": "chatgpt/benda/Pisang/Pisang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.352165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sofa.md",
+      "title": "Pisang dan Sofa",
+      "path": "chatgpt/benda/Pisang/Pisang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.353167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Sosis.md",
+      "title": "Klub Rahasia Pisang dan Sosis",
+      "path": "chatgpt/benda/Pisang/Pisang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.353167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Sprei.md",
+      "title": "Pisang, Sprei, dan Konspirasi Pengiriman Laundry",
+      "path": "chatgpt/benda/Pisang/Pisang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.354367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Susu-Kaleng.md",
+      "title": "Pertemuan Rahasia Klub Pisang dan Susu Kaleng",
+      "path": "chatgpt/benda/Pisang/Pisang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.354367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Tanaman-hias.md",
+      "title": "Misteri Pisang yang Hilang di Kebun Tanaman Hias",
+      "path": "chatgpt/benda/Pisang/Pisang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.355450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Tas-Sekolah.md",
+      "title": "Pisang dan Tas Sekolah yang Mengubah Dunia Pendidikan",
+      "path": "chatgpt/benda/Pisang/Pisang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.356023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Teh-Hijau.md",
+      "title": "Pisang dalam Cangkir dan Misteri Teh Hijau",
+      "path": "chatgpt/benda/Pisang/Pisang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.356023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Telur-Asin.md",
+      "title": "Kompetisi Pisang dan Telur Asin Terhebat di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.356023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Tempe-Bacem.md",
+      "title": "Klub Pisang Tempe Bacem dan Rahasia Resep Abadi",
+      "path": "chatgpt/benda/Pisang/Pisang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.357170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Terompet.md",
+      "title": "Kompetisi Pisang-Terompet Nasional",
+      "path": "chatgpt/benda/Pisang/Pisang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.357170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Topi-Jerami.md",
+      "title": "Pisang, Topi Jerami, dan Rahasia Besar di Pasar Buah",
+      "path": "chatgpt/benda/Pisang/Pisang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.358213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Uang-receh.md",
+      "title": "Pisang, Uang Receh, dan Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.358213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Udang-Goreng.md",
+      "title": "Warung Pisang Udang Revolusioner",
+      "path": "chatgpt/benda/Pisang/Pisang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.358213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Wortel.md",
+      "title": "Insiden Pisang dan Wortel yang Tak Terduga di Seminar Nutrisi",
+      "path": "chatgpt/benda/Pisang/Pisang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.359421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-Yoghurt.md",
+      "title": "Pertarungan Pisang dan Yoghurt di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.359421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-action-figure.md",
+      "title": "Operasi Pisang: Misi Rahasia di Supermarket",
+      "path": "chatgpt/benda/Pisang/Pisang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.359421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-akrobat.md",
+      "title": "Sirkus Pisang di Atas Tali",
+      "path": "chatgpt/benda/Pisang/Pisang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.360422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-akuarium.md",
+      "title": "Pisang, Akuarium, dan Kecerdasan yang Dipertanyakan",
+      "path": "chatgpt/benda/Pisang/Pisang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.361185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-album-foto.md",
+      "title": "Klub Pisang dan Album yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.361185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-alien-miskroskopis.md",
+      "title": "Pisang Penyelamat dan Alien Mikroskopis yang Sangat Tekun",
+      "path": "chatgpt/benda/Pisang/Pisang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.361185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-alternatif-dari-internet.md",
+      "title": "Pisang Cerdas dan Alternatif Internet yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.362216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-alun-alun.md",
+      "title": "Festival Pisang dan Misteri di Alun-Alun Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.362914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-alur-cerita.md",
+      "title": "Konspirasi Pisang dan Kantor Pos yang Tak Beres",
+      "path": "chatgpt/benda/Pisang/Pisang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.362914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-anggota-DPR.md",
+      "title": "Konspirasi Pisang di Balik Rapat Anggota DPR",
+      "path": "chatgpt/benda/Pisang/Pisang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.362914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-angin-ribut.md",
+      "title": "Klub Pisang yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Pisang/Pisang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.363916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-angin.md",
+      "title": "Pisang yang Tertiup Angin dan Teori Konspirasi Luar Biasa",
+      "path": "chatgpt/benda/Pisang/Pisang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.364579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-anjing-laut.md",
+      "title": "Konspirasi Pisang dan Anjing Laut di Pantai Berpasir",
+      "path": "chatgpt/benda/Pisang/Pisang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.364579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-arsip-digital.md",
+      "title": "Konspirasi Pisang Digital Yang Mengguncang Arsip Nasional",
+      "path": "chatgpt/benda/Pisang/Pisang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.364579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-arsip-rahasia.md",
+      "title": "Konspirasi Pisang dan Arsip yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Pisang/Pisang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.365581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-asam-cuka.md",
+      "title": "Revolusi Salad Buah di Desa Pinggir Jeram",
+      "path": "chatgpt/benda/Pisang/Pisang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.365581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-asuransi-yang-tidak-umum.md",
+      "title": "Pisang Premium dan Ancaman Asuransi Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.366873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-audisi-superhero.md",
+      "title": "Audisi Superhero dan Pisang yang Tidak Sengaja Terlibat",
+      "path": "chatgpt/benda/Pisang/Pisang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.366873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-awan-mendung.md",
+      "title": "Pisang yang Membawa Awan Mendung ke Pesta Pernikahan",
+      "path": "chatgpt/benda/Pisang/Pisang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.366873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ayam-goreng.md",
+      "title": "Pisang Goreng Ayam dan Revolusi Dapur",
+      "path": "chatgpt/benda/Pisang/Pisang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.368272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-badai-salju.md",
+      "title": "Pisang dan Badai Salju di Tengah Seminar Gizi",
+      "path": "chatgpt/benda/Pisang/Pisang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.368272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bajak-laut.md",
+      "title": "Pisang Kapten Dufus dan Rahasia Pulau Vitamin C",
+      "path": "chatgpt/benda/Pisang/Pisang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.368272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-baju-baru.md",
+      "title": "Pisang dan Baju Baru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.369274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-baju-bekas.md",
+      "title": "Revolusi Pisang dan Baju Bekas",
+      "path": "chatgpt/benda/Pisang/Pisang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.369274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-baju-hazmat.md",
+      "title": "Operasi Pisang Radioaktif di Balik Tirai Plastik",
+      "path": "chatgpt/benda/Pisang/Pisang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.370430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-bakso.md",
+      "title": "Pisang Bakso dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.370430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-balsem-gosok.md",
+      "title": "Pisang, Balsem Gosok, dan Kompetisi Pelari Tersantai",
+      "path": "chatgpt/benda/Pisang/Pisang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.371584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-banjir.md",
+      "title": "Pisang yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.371584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pisang dan Gelas Pengukur untuk Seekor Kucing",
+      "path": "chatgpt/benda/Pisang/Pisang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.371584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-barang-retro.md",
+      "title": "Konspirasi Klub Pisang dan Barang Retro",
+      "path": "chatgpt/benda/Pisang/Pisang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.372586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-barang-teraneh-yang-dijual-online.md",
+      "title": "Pisang, Sarung Tangan untuk Semangka, dan Mimpi yang Terlalu Jauh",
+      "path": "chatgpt/benda/Pisang/Pisang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.373295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bayangan.md",
+      "title": "Konspirasi Pisang dan Bayangannya",
+      "path": "chatgpt/benda/Pisang/Pisang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.373793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bedak-talkum.md",
+      "title": "Pisang Detektif dan Kasus Bedak Talkum Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.373793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-bekal-makanan.md",
+      "title": "Pisang dalam Tas: Sebuah Drama Komedi Kantin",
+      "path": "chatgpt/benda/Pisang/Pisang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.373793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-bekal-piknik.md",
+      "title": "Piknik Pisang dan Misteri Tas Berlubang",
+      "path": "chatgpt/benda/Pisang/Pisang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.374794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-belalang.md",
+      "title": "Pisang, Belalang, dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.374794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-belanja-bulanan.md",
+      "title": "Strategi Pisang dan Belanja Bulanan yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.375984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-benda-luar-angkasa-supermassive.md",
+      "title": "Pisang yang Mengubah Gravitasi",
+      "path": "chatgpt/benda/Pisang/Pisang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.375984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berenang.md",
+      "title": "Klub Renang Pisang Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.377307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berita-dunia.md",
+      "title": "Pisang dan Konferensi Pers yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.377307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-berjalan-mundur.md",
+      "title": "Pisang Itu Berbahaya",
+      "path": "chatgpt/benda/Pisang/Pisang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.377307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berkedip.md",
+      "title": "Operasi Pisang Anti-Kedip",
+      "path": "chatgpt/benda/Pisang/Pisang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.378624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berkemah.md",
+      "title": "Pisang Terakhir di Hutan Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.379626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berkeringat.md",
+      "title": "Kompetisi Pisang Tercepat di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.379626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-berlari.md",
+      "title": "Lomba Lari Pisang Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.379626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bernyanyi.md",
+      "title": "Festival Pisang dan Nyanyian di Desa Tropisia",
+      "path": "chatgpt/benda/Pisang/Pisang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.380867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-bersih-bersih-mingguan.md",
+      "title": "Pisang Pisau dan Kebersihan yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Pisang/Pisang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.380867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bersin.md",
+      "title": "Misteri Pisang yang Membuat Bersin",
+      "path": "chatgpt/benda/Pisang/Pisang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.381831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-beruang.md",
+      "title": "Strategi Pisang dan Beruang",
+      "path": "chatgpt/benda/Pisang/Pisang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.381831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bicara-cepat.md",
+      "title": "Klub Pisang Cepat dan Misteri Kabur",
+      "path": "chatgpt/benda/Pisang/Pisang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.381831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bintang-jatuh.md",
+      "title": "Klub Pisang dan Kejatuhan Kosmik",
+      "path": "chatgpt/benda/Pisang/Pisang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.382833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bintang-laut.md",
+      "title": "Pisang Detektif dan Konspirasi Bintang Laut",
+      "path": "chatgpt/benda/Pisang/Pisang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.383641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-biografi.md",
+      "title": "Biografi Seorang Peneliti Pisang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.383641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bioluminescence.md",
+      "title": "Pisang yang Bersinar Lebih Terang di Tengah Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.383641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-biskuit.md",
+      "title": "Pisang dan Biskuit yang Menyebabkan Perang Sarapan",
+      "path": "chatgpt/benda/Pisang/Pisang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.384871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bisnis-kripto-abal-abal.md",
+      "title": "PisangCoin dan Dunia yang Tergelincir",
+      "path": "chatgpt/benda/Pisang/Pisang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.384871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bola-plastik.md",
+      "title": "Kursus Rahasia Pisang dan Bola Plastik",
+      "path": "chatgpt/benda/Pisang/Pisang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.386002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-bonus-pembelian.md",
+      "title": "Supermarket Pisang dan Bonus Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.386495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-buah-ara.md",
+      "title": "Konferensi Pisang dan Buah Ara: Diplomasi di Tengah Kebun",
+      "path": "chatgpt/benda/Pisang/Pisang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.386993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-buah-labu.md",
+      "title": "Kompetisi Pisang dan Labu di Festival Panen",
+      "path": "chatgpt/benda/Pisang/Pisang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.386993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-buah-segar.md",
+      "title": "Konferensi Pisang dan Buah Segar Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.387995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-budaya-amerika-americana.md",
+      "title": "Pisang dan Misteri Festival Pancake Kentucky",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.387995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-budaya-jepang.md",
+      "title": "Klub Pisang Rahasia di Kyoto",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.387995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-budaya-mesir-kuno.md",
+      "title": "Firaun Pisang dan Misteri Piramida Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.389319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-budaya-mesopotamia-kuno.md",
+      "title": "Pisang dan Rahasia Perpustakaan Mesopotamia",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.389319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-budaya-mseopotamia-kuno.md",
+      "title": "Pisang dan Tablet Tanah Liat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.390343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-budaya-viking.md",
+      "title": "Pisang dan Saga Perahu Viking yang Terkutuk",
+      "path": "chatgpt/benda/Pisang/Pisang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.390748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Revolusi Pisang: Sebuah Manual yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.390748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-bulan-purnama.md",
+      "title": "Malam Pisang dan Misteri Cahaya Bulan",
+      "path": "chatgpt/benda/Pisang/Pisang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.390748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-burung-bangau.md",
+      "title": "Pisang Sang Visioner dan Klub Burung Bangau Pagi",
+      "path": "chatgpt/benda/Pisang/Pisang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.392128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-burung-merak.md",
+      "title": "Pisang Merak dan Kuis Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.392128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-burung-merpati-pos.md",
+      "title": "Konspirasi Pisang dan Merpati Pos",
+      "path": "chatgpt/benda/Pisang/Pisang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.392128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-burung-pemakan-bangkai.md",
+      "title": "Pisang, Burung Pemakan Bangkai, dan Konspirasi di Pasar Buah",
+      "path": "chatgpt/benda/Pisang/Pisang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.393130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-burung-unta.md",
+      "title": "Klub Pisang dan Burung Unta",
+      "path": "chatgpt/benda/Pisang/Pisang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.393130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-cabai.md",
+      "title": "Perang Pisang dan Cabai di Pasar Lemper",
+      "path": "chatgpt/benda/Pisang/Pisang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.394130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-catatan-kecil.md",
+      "title": "Misteri Pisang dan Catatan Kecil yang Tidak Sengaja Disengaja",
+      "path": "chatgpt/benda/Pisang/Pisang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.394130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-cegukan.md",
+      "title": "Pisang Bercegukan di Tengah Simposium Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.395214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Pisang Terakhir",
+      "path": "chatgpt/benda/Pisang/Pisang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.395651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-cerita-pendek.md",
+      "title": "Pisang Terakhir di Bumi",
+      "path": "chatgpt/benda/Pisang/Pisang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.395651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-cerobong-asap.md",
+      "title": "Misteri Pisang di Puncak Cerobong",
+      "path": "chatgpt/benda/Pisang/Pisang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.396616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-daging-sapi-wagyu-termahal.md",
+      "title": "Pisang Wagyu dan Revolusi Restoran Satu Menu",
+      "path": "chatgpt/benda/Pisang/Pisang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.397114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-danau.md",
+      "title": "Konspirasi Pisang di Danau Biru",
+      "path": "chatgpt/benda/Pisang/Pisang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.397114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-daur-ulang.md",
+      "title": "Pisang, Reaktor Daur Ulang, dan Masalah Manusia Modern",
+      "path": "chatgpt/benda/Pisang/Pisang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.397114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-desain-font.md",
+      "title": "Pisang Helvetica dan Misteri Tipografi",
+      "path": "chatgpt/benda/Pisang/Pisang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.398116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-desain-logo.md",
+      "title": "Pisang dan Keajaiban Branding yang Tidak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.398116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-dinding-tembok.md",
+      "title": "Pisang, Tembok, dan Teori Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.398116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-donasisumbangan.md",
+      "title": "Pisang Solidaritas di Hari Minggu",
+      "path": "chatgpt/benda/Pisang/Pisang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.399765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-dosen-filsafat.md",
+      "title": "Pisang, Dosen Filsafat, dan Sebuah Eksperimen yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Pisang/Pisang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.399765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-drama-berseri.md",
+      "title": "Drama Pisang di Tengah Panggung Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.399765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-drama-sekolah.md",
+      "title": "Pisang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pisang/Pisang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.400767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-drum-alat-musik.md",
+      "title": "Kompetisi Pisang dan Drum Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Pisang/Pisang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.400767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-ekonomi-global.md",
+      "title": "Pisang Kapitalisme dan Kejayaan yang Tergelincir",
+      "path": "chatgpt/benda/Pisang/Pisang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.402091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ensiklopedia.md",
+      "title": "Ensiklopedia Pisang dan Konspirasi Besar Vitamin B6",
+      "path": "chatgpt/benda/Pisang/Pisang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.402091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-es-krim.md",
+      "title": "Sekumpulan Pisang dan Misteri Es Krim",
+      "path": "chatgpt/benda/Pisang/Pisang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.402091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-es-teh.md",
+      "title": "Konspirasi Pisang dan Es Teh di Warung Pak Darto",
+      "path": "chatgpt/benda/Pisang/Pisang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.403591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-etalase-toko.md",
+      "title": "Pisang dan Etalase Toko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.403591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-fairytaledongeng.md",
+      "title": "Kerajaan Pisang dan Keanehan Sang Pangeran",
+      "path": "chatgpt/benda/Pisang/Pisang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.405084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-fans-club.md",
+      "title": "Klub Pisang dan Konspirasi yang Mengupas Segalanya",
+      "path": "chatgpt/benda/Pisang/Pisang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.406365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-fenomena-pasang-surut.md",
+      "title": "Gelombang Pisang dan Fenomena Pasang Surut",
+      "path": "chatgpt/benda/Pisang/Pisang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.407365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-film-berbiaya-murah.md",
+      "title": "Pisang dan Revolusi Sinema Murah",
+      "path": "chatgpt/benda/Pisang/Pisang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.407365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-film-kartun.md",
+      "title": "Pisang dan Film Kartun dalam Kejadian yang Tak Terlupakan",
+      "path": "chatgpt/benda/Pisang/Pisang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.408655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-firaun-mesir.md",
+      "title": "Pisang Paling Berpengaruh dalam Sejarah Firaun",
+      "path": "chatgpt/benda/Pisang/Pisang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.408655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-fosil.md",
+      "title": "Pisang Fosil dan Rahasia Kampung Kerupuk",
+      "path": "chatgpt/benda/Pisang/Pisang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.409785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-funitur-jenis-baru.md",
+      "title": "Revolusi Pisang dan Furnitur Multifungsi",
+      "path": "chatgpt/benda/Pisang/Pisang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.409785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-galaksi-bintang.md",
+      "title": "Pisang Terakhir di Tepi Galaksi",
+      "path": "chatgpt/benda/Pisang/Pisang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.410629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-game-komputer.md",
+      "title": "Pisang Pixel dan Komplotan Turnamen Dunia Virtual",
+      "path": "chatgpt/benda/Pisang/Pisang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.411144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gang-kecil.md",
+      "title": "Gang Pisang Terlarang",
+      "path": "chatgpt/benda/Pisang/Pisang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.411144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-garam-himalaya.md",
+      "title": "Misteri Pisang dan Garam Himalaya di Warung Pak Anto",
+      "path": "chatgpt/benda/Pisang/Pisang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.411144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gas-mulia.md",
+      "title": "Pisang, Gas Mulia, dan Konferensi Ilmiah yang Ambyar",
+      "path": "chatgpt/benda/Pisang/Pisang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.412433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-gaun-malam.md",
+      "title": "Konferensi Pisang dan Gaun Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.412433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gaya-hidup-alternatif.md",
+      "title": "Pisang dan Klub Alternatif Hidup Sehat: Sebuah Drama Penuh Serat",
+      "path": "chatgpt/benda/Pisang/Pisang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.413435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gaya-potongan-rambut.md",
+      "title": "Klub Pisang dan Potongan Rambut",
+      "path": "chatgpt/benda/Pisang/Pisang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.413435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gedung-bertingkat.md",
+      "title": "Gedung Pisang di Tengah Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.413435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gelembung-sabun.md",
+      "title": "Pisang Sabun dan Rahasia Detergen",
+      "path": "chatgpt/benda/Pisang/Pisang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.414758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-geografi.md",
+      "title": "Misteri Pisang Garis Bujur ke-108",
+      "path": "chatgpt/benda/Pisang/Pisang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.414758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gerakan-lambat.md",
+      "title": "Pisang, Gerakan Lambat, dan Kompetisi Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.414758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gerhana-bulan.md",
+      "title": "Pisang dan Gerhana Bulan: Sebuah Malam yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Pisang/Pisang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.416115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-gerimis.md",
+      "title": "Misteri Pisang Basah di Taman Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.416115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gitar.md",
+      "title": "Kompetisi Pisang Akustik di Balik Bukit",
+      "path": "chatgpt/benda/Pisang/Pisang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.417117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Pisang dan Klub Golf yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.417117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-gosip-selebriti.md",
+      "title": "Skandal Pisang di Balik Red Carpet",
+      "path": "chatgpt/benda/Pisang/Pisang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.417117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-gunung-berapi.md",
+      "title": "Pisang Vulkanik Rahasia Desa Pisangratu",
+      "path": "chatgpt/benda/Pisang/Pisang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.418117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-halilintar.md",
+      "title": "Pisang dan Konspirasi Halilintar di Desa Petir Jaya",
+      "path": "chatgpt/benda/Pisang/Pisang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.419318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-halte-bus.md",
+      "title": "Filosofi Pisang di Halte Bus",
+      "path": "chatgpt/benda/Pisang/Pisang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.419318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-hantu.md",
+      "title": "Misteri Pisang dan Hantu di Warung Bu Tani",
+      "path": "chatgpt/benda/Pisang/Pisang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.420326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-harapan.md",
+      "title": "Pisang di Tengah Festival Harapan",
+      "path": "chatgpt/benda/Pisang/Pisang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.420326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-harmonika.md",
+      "title": "Pisang, Harmonika, dan Konspirasi di Pasar Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.421459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-harta-karun.md",
+      "title": "Pisang Emas dan Misteri Peta Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.421459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-helm.md",
+      "title": "Revolusi Pisang dan Helm Berbahan Dasar Keju",
+      "path": "chatgpt/benda/Pisang/Pisang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.421459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-hewan-purba.md",
+      "title": "Konferensi Pisang dan Dinosaurus: Sebuah Proyek Evolusioner yang Salah Kaprah",
+      "path": "chatgpt/benda/Pisang/Pisang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.422962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-hujan-es.md",
+      "title": "Bencana Pisang dan Hujan Es",
+      "path": "chatgpt/benda/Pisang/Pisang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.422962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-hukum-fisika.md",
+      "title": "Pisang Gravitasi Negatif dan Masalah Besar di Laboratorium",
+      "path": "chatgpt/benda/Pisang/Pisang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.423965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Pisang dan Alfabet Baru",
+      "path": "chatgpt/benda/Pisang/Pisang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.423965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-hutan-lebat.md",
+      "title": "Misi Pisang Terakhir di Hutan Lebat",
+      "path": "chatgpt/benda/Pisang/Pisang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.424965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-hutan-yang-lebat.md",
+      "title": "Pisang yang Menentukan Takdir",
+      "path": "chatgpt/benda/Pisang/Pisang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.424965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ikan-asin.md",
+      "title": "Konspirasi Besar Pisang dan Ikan Asin",
+      "path": "chatgpt/benda/Pisang/Pisang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.426010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-ikan-hias.md",
+      "title": "Sekilas Tentang Pisang dan Ikan Hias dalam Konflik Antar Kafe",
+      "path": "chatgpt/benda/Pisang/Pisang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.426422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ikan-hiu.md",
+      "title": "Persekongkolan Pisang dan Hiu di Pantai Muram",
+      "path": "chatgpt/benda/Pisang/Pisang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.426422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-ikan-mas.md",
+      "title": "Kompetisi Pisang dan Ikan Mas di Desa Tepi Kolam",
+      "path": "chatgpt/benda/Pisang/Pisang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.426422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-isi-dompet.md",
+      "title": "Pisang dan Dompet yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Pisang/Pisang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.427423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-isi-kulkas.md",
+      "title": "Strategi Pisang dan Rahasia Kulkas",
+      "path": "chatgpt/benda/Pisang/Pisang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.427423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-isyarat-tangan.md",
+      "title": "Pisang Diplomatik dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.428704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-iuran-warga.md",
+      "title": "Pisang, Iuran Warga, dan Misteri di Balik Lumbung Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.429264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-jalan-buntu.md",
+      "title": "Klub Pisang dan Insiden Jalan Buntu",
+      "path": "chatgpt/benda/Pisang/Pisang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.429822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-jasa-pencucian.md",
+      "title": "Pisang Bersih Tanpa Cela",
+      "path": "chatgpt/benda/Pisang/Pisang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.429822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-jejak-kaki.md",
+      "title": "Detektif Pisang dan Misteri Jejak Kaki yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.430763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-joged-dangdut.md",
+      "title": "Pisang Misterius dan Kontes Joged Dangdut Akbar",
+      "path": "chatgpt/benda/Pisang/Pisang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.430763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-junk-food.md",
+      "title": "Pisang, Junk Food, dan Revolusi Kuliner yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Pisang/Pisang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.431715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kabut-tebal.md",
+      "title": "Misteri Pisang dalam Kabut",
+      "path": "chatgpt/benda/Pisang/Pisang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.431715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kacamata-baca.md",
+      "title": "Klub Detektif Pisang dan Kacamata Baca",
+      "path": "chatgpt/benda/Pisang/Pisang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.431715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kacamata.md",
+      "title": "Pisang di Balik Kacamata",
+      "path": "chatgpt/benda/Pisang/Pisang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.432717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kaligrafi.md",
+      "title": "Pisang Kaligrafi dan Kompetisi Teraneh Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.432717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kamus.md",
+      "title": "Pisang Hilang dan Kamus yang Menentukan Nasib",
+      "path": "chatgpt/benda/Pisang/Pisang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.433947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kantin-sekolah.md",
+      "title": "Pisang dan Revolusi Kantin Sekolah",
+      "path": "chatgpt/benda/Pisang/Pisang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.434825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kantong-baju.md",
+      "title": "Pisang dan Kantong Baju sebagai Solusi Revolusi Kaum Perencana",
+      "path": "chatgpt/benda/Pisang/Pisang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.434825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kapal-karam.md",
+      "title": "Pisang Pisang Titanic",
+      "path": "chatgpt/benda/Pisang/Pisang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.435731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kapal-pesiar.md",
+      "title": "Konspirasi Pisang di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Pisang/Pisang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.435731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kapal-selam.md",
+      "title": "Misteri Pisang Dalam Kapal Selam",
+      "path": "chatgpt/benda/Pisang/Pisang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.435731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-karakter-NPC.md",
+      "title": "Pisang di Balik Konspirasi NPC",
+      "path": "chatgpt/benda/Pisang/Pisang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.437200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kaset-pita.md",
+      "title": "Pisang, Kaset Pita, dan Konspirasi Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Pisang/Pisang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.437200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-keadaan-distopia.md",
+      "title": "Pisang Terakhir di Dunia yang Mengatur Segalanya",
+      "path": "chatgpt/benda/Pisang/Pisang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.438089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-keadaan-utopia.md",
+      "title": "Republik Pisang dan Misteri Kesempurnaan",
+      "path": "chatgpt/benda/Pisang/Pisang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.438089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kebahagiaan.md",
+      "title": "Pisang dan Rahasia Senyum Abadi",
+      "path": "chatgpt/benda/Pisang/Pisang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.438089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kebijakan-pajak-baru.md",
+      "title": "Pisang Pajak dan Kebijakan yang Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.439471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kebingungan.md",
+      "title": "Pisang dan Konspirasi Sarapan Terselubung",
+      "path": "chatgpt/benda/Pisang/Pisang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.439471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kebosanan.md",
+      "title": "Pisang Pisang Klub dan Kebosanan yang Tak Berujung",
+      "path": "chatgpt/benda/Pisang/Pisang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.440473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kebun-sayur.md",
+      "title": "Pisang yang Membawa Revolusi di Kebun Sayur",
+      "path": "chatgpt/benda/Pisang/Pisang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.440473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kecambah.md",
+      "title": "Misteri Kompetisi Pisang dan Kecambah Terlangka di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.440473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kedinginan.md",
+      "title": "Pisang Beku dan Teori Konspirasi Kulkas",
+      "path": "chatgpt/benda/Pisang/Pisang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.441890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kegalauan.md",
+      "title": "Pisang dan Kegalauan di Tengah Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Pisang/Pisang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.442344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Pisang Terakhir di Pantai Pasir Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.442904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kehabisan-persediaan.md",
+      "title": "Pisang Terakhir di Dunia dan Dilema Sarapan",
+      "path": "chatgpt/benda/Pisang/Pisang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.442904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kehausan.md",
+      "title": "Pisang di Tengah Kekeringan",
+      "path": "chatgpt/benda/Pisang/Pisang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.443847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kehidupan-santai.md",
+      "title": "Misteri Pisang di Desa Santai",
+      "path": "chatgpt/benda/Pisang/Pisang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.443847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kekenyangan.md",
+      "title": "Klub Pisang Rabu Pagi",
+      "path": "chatgpt/benda/Pisang/Pisang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.444849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kelaparan.md",
+      "title": "Pisang Pisang Revolusi",
+      "path": "chatgpt/benda/Pisang/Pisang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.444849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kelelawar.md",
+      "title": "Pisang, Kelelawar, dan Misteri Supermarket Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.444849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kelomanghermit-crab.md",
+      "title": "Misteri Pisang dan Kelomang Lari Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.446239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kendang-alat-musik.md",
+      "title": "Konser Pisang dan Kendang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.446906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kepanasan.md",
+      "title": "Pisang Panas dan Konspirasi Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.446906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kepiting.md",
+      "title": "Konvensi Pisang dan Kepiting yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.447870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang, Pisang, dan Konspirasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.447870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-keripik.md",
+      "title": "Misteri Pisang yang Sangat Serius",
+      "path": "chatgpt/benda/Pisang/Pisang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.447870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kerupuk.md",
+      "title": "Klub Pisang dan Kerupuk yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.449251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kesepian.md",
+      "title": "Pisang di Tengah Kesunyian Hari Rabu",
+      "path": "chatgpt/benda/Pisang/Pisang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.449251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kisah-petualangan.md",
+      "title": "Misi Pisang Terakhir di Desa Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.449251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kliping-berita.md",
+      "title": "Konspirasi Pisang dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.450943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-koboi.md",
+      "title": "Pisang dan Masalah Koboi di Bar Terpencil",
+      "path": "chatgpt/benda/Pisang/Pisang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.450943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-koleksi-perangko.md",
+      "title": "Misteri Pisang Berperangko",
+      "path": "chatgpt/benda/Pisang/Pisang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.451946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kombinasi-warna.md",
+      "title": "Pisang Biru dan Drama Cat Dapur",
+      "path": "chatgpt/benda/Pisang/Pisang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.452371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-komputer-kuantum.md",
+      "title": "Pisang, Komputer Kuantum, dan Rencana Revolusi Teknologi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Pisang/Pisang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.452371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kopi-instan.md",
+      "title": "Pisang dan Kopi Instan Dalam Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.452371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kosmetik.md",
+      "title": "Rahasia Pisang dalam Formula Kecantikan",
+      "path": "chatgpt/benda/Pisang/Pisang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.453700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kota-bawah-tanah.md",
+      "title": "Pisang dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Pisang/Pisang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.453700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kriteria-barang-mewah.md",
+      "title": "Pisang dan Status Sosial: Revolusi Kulit Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.454682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kuda-terbang.md",
+      "title": "Balapan Pisang Mengudara",
+      "path": "chatgpt/benda/Pisang/Pisang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.455222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kuliner-ekstrim.md",
+      "title": "Pisang Menjerit: Kompetisi Kuliner Ekstrim Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.455719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kunang-kunang.md",
+      "title": "Pisang Cerdas dan Rahasia Cahaya di Malam Hari",
+      "path": "chatgpt/benda/Pisang/Pisang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.455719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kura-kura.md",
+      "title": "Pisang, Kura-Kura, dan Sebuah Kompetisi Masak yang Luar Biasa",
+      "path": "chatgpt/benda/Pisang/Pisang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.456707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Pisang yang Melawan Logika",
+      "path": "chatgpt/benda/Pisang/Pisang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.456707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lagu-pengantar-tidur.md",
+      "title": "Konser Pisang dan Lullabies di Tengah Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.457709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lampu-hemat-energi.md",
+      "title": "Konspirasi Pisang dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Pisang/Pisang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.457709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lapangan-kosong.md",
+      "title": "Misteri Pisang di Lapangan Kosong",
+      "path": "chatgpt/benda/Pisang/Pisang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.457709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-lauk-pauk.md",
+      "title": "Pisang dan Lauk Pauk dalam Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.458941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-laut-dalam.md",
+      "title": "Pisang Penyelamat di Dasar Laut",
+      "path": "chatgpt/benda/Pisang/Pisang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.458941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-lelucon.md",
+      "title": "Pisang dan Kekacauan Humoris di Lomba Komedi",
+      "path": "chatgpt/benda/Pisang/Pisang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.460062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lemari-besi.md",
+      "title": "Pisang dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Pisang/Pisang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.460630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-libur-panjang.md",
+      "title": "Pisang Strategis dan Libur Panjang yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Pisang/Pisang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.461135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-lorong-bawah-tanah.md",
+      "title": "Misi Rahasia Pisang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Pisang/Pisang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.461652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lukisan-abstrak.md",
+      "title": "Pisang yang Mengubah Seni Modern Selamanya",
+      "path": "chatgpt/benda/Pisang/Pisang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.461652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-lukisan-gua.md",
+      "title": "Pisang, Lukisan Gua, dan Rekonstruksi Sejarah yang Luar Biasa",
+      "path": "chatgpt/benda/Pisang/Pisang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.461652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-lumba-lumba.md",
+      "title": "Pisang Diplomatik dan Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pisang/Pisang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.463299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-lupa.md",
+      "title": "Misteri Pisang yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Pisang/Pisang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.463299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-makan.md",
+      "title": "Konspirasi Pisang di Kantin Kampus",
+      "path": "chatgpt/benda/Pisang/Pisang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.464303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-makanan-fermentasi.md",
+      "title": "Revolusi Pisang Fermentasi di Desa Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.464303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-mandi.md",
+      "title": "Misteri Pisang yang Selalu Hilang di Kamar Mandi",
+      "path": "chatgpt/benda/Pisang/Pisang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.465544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-manusia-masa-depan.md",
+      "title": "Pisang dan Revolusi Nutrisi Masa Depan",
+      "path": "chatgpt/benda/Pisang/Pisang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.466053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-manusia-purba.md",
+      "title": "Pisang Penyelamat Peradaban",
+      "path": "chatgpt/benda/Pisang/Pisang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.466053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-marketing.md",
+      "title": "Pisang dan Seni Menjual yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.466053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-martabak.md",
+      "title": "Persekongkolan Pisang dan Martabak di Festival Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.467494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-mata-uang-kuno.md",
+      "title": "Pisang dan Koin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.467494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-matahari-terbenam.md",
+      "title": "Pisang Terakhir di Dunia dan Misteri Matahari Terbenam",
+      "path": "chatgpt/benda/Pisang/Pisang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.468514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-matahari-terbit.md",
+      "title": "Pisang yang Berbicara dalam Sinar Matahari (Tapi Tidak Secara Harfiah)",
+      "path": "chatgpt/benda/Pisang/Pisang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.468514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-matematika.md",
+      "title": "Konspirasi Pisang Pythagoras",
+      "path": "chatgpt/benda/Pisang/Pisang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.469321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-memasak.md",
+      "title": "Pisang dalam Kelas Master Memasak Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.469321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-membaca-terbalik.md",
+      "title": "Detektif Pisang dan Misteri Membaca Terbalik",
+      "path": "chatgpt/benda/Pisang/Pisang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.470333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-membaca.md",
+      "title": "Perpustakaan Pisang dan Dilema Genggamannya",
+      "path": "chatgpt/benda/Pisang/Pisang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.470333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-mengantuk.md",
+      "title": "Pisang Insomnia dan Kafein Alami",
+      "path": "chatgpt/benda/Pisang/Pisang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.470333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-mengetik.md",
+      "title": "Klub Pengetik Pisang dan Misteri Keyboard yang Hilang",
+      "path": "chatgpt/benda/Pisang/Pisang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.471630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-menguap-ngantuk.md",
+      "title": "Klub Pisang dan Dilema Kantuk Tengah Hari",
+      "path": "chatgpt/benda/Pisang/Pisang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.472186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-mental-baja.md",
+      "title": "Pisang sebagai Filosofi Mental Baja",
+      "path": "chatgpt/benda/Pisang/Pisang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.472716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-mikroskop.md",
+      "title": "Misteri Pisang Terkecil di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.473431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-mimpi-buruk.md",
+      "title": "Misteri Pisang di Tengah Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.473431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-mimpi.md",
+      "title": "Pisang Pisang di Tengah Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.474321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-miniatur-hewan-plastik.md",
+      "title": "Pisang Konspirasi dan Pasukan Plastik Miniatur",
+      "path": "chatgpt/benda/Pisang/Pisang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.474321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-minuman-non-alkohol.md",
+      "title": "Kompetisi Pisang dan Soda Terbesar Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.474321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-minuman-soda.md",
+      "title": "Pisang Soda dan Kompetisi Mixologi Teraneh di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.475971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-minyak-angin.md",
+      "title": "Pisang Insomnia dan Teori Konspirasi Minyak Angin",
+      "path": "chatgpt/benda/Pisang/Pisang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.476496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Pisang dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Pisang/Pisang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.476996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-msg-monosodium-glutamat.md",
+      "title": "Persekongkolan Pisang dan MSG yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Pisang/Pisang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.476996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-mumi-mesir.md",
+      "title": "Pisang, Mumi, dan Misteri di Balik Piramida",
+      "path": "chatgpt/benda/Pisang/Pisang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.476996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-musik-instrumental.md",
+      "title": "Konser Pisang Sonata di Kota Senandung",
+      "path": "chatgpt/benda/Pisang/Pisang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.478391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-musim-gugur.md",
+      "title": "Pisang yang Jatuh di Musim Gugur",
+      "path": "chatgpt/benda/Pisang/Pisang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.478391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-nada-musik.md",
+      "title": "Kecelakaan Pisang Musik yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.479393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-nafsu-makan.md",
+      "title": "Misteri Pisang yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Pisang/Pisang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.479393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-nasi.md",
+      "title": "Pisang dan Nasi dalam Sebuah Konferensi Takdir Perpaduan Makanan",
+      "path": "chatgpt/benda/Pisang/Pisang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.479393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-naskah-kuno.md",
+      "title": "Misteri Pisang Dalam Naskah Kuno",
+      "path": "chatgpt/benda/Pisang/Pisang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.481081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-nelayan.md",
+      "title": "Misteri Pisang yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Pisang/Pisang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.482102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-nostalgia.md",
+      "title": "Pisang Terakhir di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.482102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-novel-klasik.md",
+      "title": "Misteri Pisang Tersesat dan Klub Pembaca Buku yang Terlalu Serius",
+      "path": "chatgpt/benda/Pisang/Pisang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.483266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-obat-batuk-sirup.md",
+      "title": "Pisang Sirup dan Konspirasi Kedai Jus",
+      "path": "chatgpt/benda/Pisang/Pisang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.483838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-obat-nyamuk.md",
+      "title": "Pisang dan Obat Nyamuk yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.483838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-olahraga-tinju.md",
+      "title": "Misteri Pisang Knockout dan Klub Tinju Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.483838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-otak-yang-cerdas.md",
+      "title": "Pisang Pisang dan Konferensi Otak Terhebat",
+      "path": "chatgpt/benda/Pisang/Pisang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.485085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Pisang dan Keledai Laut: Sebuah Fenomena Lokal yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.485810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-papan-reklame.md",
+      "title": "Pisang Pisang Papan yang Tidak Pernah Salah Sasaran",
+      "path": "chatgpt/benda/Pisang/Pisang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.485810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-paracetamol.md",
+      "title": "Konspirasi Pisang dan Paracetamol dalam Dunia Farmakologi",
+      "path": "chatgpt/benda/Pisang/Pisang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.487023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pasar-tradisional.md",
+      "title": "Pisang dan Perdebatan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.487023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pedang-plastik.md",
+      "title": "Duel Agung di Pasar Pisang",
+      "path": "chatgpt/benda/Pisang/Pisang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.487984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pejalan-kaki.md",
+      "title": "Pisang Pisang dan Pejalan Kaki yang Memicu Perubahan Sosial",
+      "path": "chatgpt/benda/Pisang/Pisang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.487984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pelangi-sore.md",
+      "title": "Pisang Pisang dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Pisang/Pisang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.487984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pembaca-berita.md",
+      "title": "Pisang, Pembaca Berita, dan Misteri di Balik Studio TV",
+      "path": "chatgpt/benda/Pisang/Pisang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.489088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penemuan-bersejarah.md",
+      "title": "Misteri Pisang Raksasa dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.489088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pengetahuan-trivia.md",
+      "title": "Pisang dan Konspirasi Pengetahuan Trivia di Balik Layar",
+      "path": "chatgpt/benda/Pisang/Pisang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.490201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penggemukan-ternak.md",
+      "title": "Strategi Pisang dan Misteri Bobot Sapi",
+      "path": "chatgpt/benda/Pisang/Pisang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.490201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penghuni-apartemen.md",
+      "title": "Pisang Pisang yang Menguasai Apartemen",
+      "path": "chatgpt/benda/Pisang/Pisang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.491238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penghuni-gua.md",
+      "title": "Penemuan Pisang yang Mengubah Peradaban Gua",
+      "path": "chatgpt/benda/Pisang/Pisang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.491238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penjual-kaki-lima.md",
+      "title": "Pisang Misterius dan Konspirasi Pasar Kaki Lima",
+      "path": "chatgpt/benda/Pisang/Pisang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.492170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-penyakit-karangan.md",
+      "title": "Klinik Pisang dan Keajaiban Ilmu Kesehatan Modern",
+      "path": "chatgpt/benda/Pisang/Pisang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.492716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-penyu.md",
+      "title": "Klub Rahasia Pisang dan Penyu",
+      "path": "chatgpt/benda/Pisang/Pisang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.493276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perang-makanan.md",
+      "title": "Kejadian Besar Perang Pisang di Kantin SMA",
+      "path": "chatgpt/benda/Pisang/Pisang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.493276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perayaan-tahun-baru.md",
+      "title": "Pisang dan Jam Tangan yang Mengubah Malam Tahun Baru",
+      "path": "chatgpt/benda/Pisang/Pisang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.493276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Konspirasi Pisang",
+      "path": "chatgpt/benda/Pisang/Pisang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.494667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perbaikan-rumah.md",
+      "title": "Pisang dan Renovasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.494667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Pisang yang Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.495668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perikanan.md",
+      "title": "Konspirasi Pisang di Laut Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.495668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-perisa-makanan-buatan.md",
+      "title": "Pisang Rasa Stroberi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.495668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perjalaman-antariksa.md",
+      "title": "Pisang Ketakutan dan Koloni di Orbit Jupiter",
+      "path": "chatgpt/benda/Pisang/Pisang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.497114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perjalanan-darat.md",
+      "title": "Pisang Eksklusif dan Rahasia Besar di Tengah Perjalanan Darat",
+      "path": "chatgpt/benda/Pisang/Pisang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.497114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-perjalanan-laut.md",
+      "title": "Bisnis Pisang Selama Badai Laut",
+      "path": "chatgpt/benda/Pisang/Pisang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.498324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-perjalanan-udara.md",
+      "title": "Pisang yang Menyelamatkan Penerbangan 827",
+      "path": "chatgpt/benda/Pisang/Pisang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.498324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-permainan-kartu.md",
+      "title": "Persekongkolan Pisang dan Poker di Desa Sunyi",
+      "path": "chatgpt/benda/Pisang/Pisang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.499328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-permainan-sulap.md",
+      "title": "Pisang Hilang di Tengah Pertunjukan",
+      "path": "chatgpt/benda/Pisang/Pisang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.500106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-permainan-ular-tangga.md",
+      "title": "Pisang, Ular Tangga, dan Turnamen Teraneh Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.500571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-permen-coklat.md",
+      "title": "Pisang, Permen Coklat, dan Kebijakan Kantor yang Aneh",
+      "path": "chatgpt/benda/Pisang/Pisang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.501238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-permen-rasa-baru.md",
+      "title": "Pisang Elegan dan Permen Rasa Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.501238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-persaingan-antar-kementrian.md",
+      "title": "Pisang dan Konspirasi Antar Kementerian",
+      "path": "chatgpt/benda/Pisang/Pisang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.501238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-persilangan-hewan-antar-spesies.md",
+      "title": "Masalah Pisang dan Proyek Rahasia di Sebuah Lembaga Sains",
+      "path": "chatgpt/benda/Pisang/Pisang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.502240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pisang Mutan dan Teori Konspirasi Botani",
+      "path": "chatgpt/benda/Pisang/Pisang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.502240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pesawat-antik.md",
+      "title": "Misteri Pisang yang Mengubah Sejarah Penerbangan",
+      "path": "chatgpt/benda/Pisang/Pisang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.503722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pesta-tidak-jelas.md",
+      "title": "Konspirasi Pisang di Balik Pesta yang Tak Pasti",
+      "path": "chatgpt/benda/Pisang/Pisang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.503722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-peta-dunia.md",
+      "title": "Pisang Kartograf dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.503722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-petir-menyambar.md",
+      "title": "Pisang dan Petir Sebuah Kesalahpahaman yang Mencerahkan",
+      "path": "chatgpt/benda/Pisang/Pisang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.504724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-piano.md",
+      "title": "Kompetisi Pisang dan Piano yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.505485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pikiran.md",
+      "title": "Pisang dan Pikiran di Balik Terapi Revolusioner",
+      "path": "chatgpt/benda/Pisang/Pisang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.505485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pintu-gerbang.md",
+      "title": "Pisang Rahasia dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.506739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-piring-terbang.md",
+      "title": "Pisang Terbang dan Seminar UFO",
+      "path": "chatgpt/benda/Pisang/Pisang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.507724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pisau.md",
+      "title": "Pisang Pisau dan Seminar Keamanan Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.508248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pistol-air.md",
+      "title": "Pisang dan Pistol Air yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.508248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pizza.md",
+      "title": "Peristiwa Pisang dan Pizza yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pisang/Pisang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.509232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-plester-luka.md",
+      "title": "Konspirasi Pisang dan Plester Luka",
+      "path": "chatgpt/benda/Pisang/Pisang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.509232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-pohon-tertinggi.md",
+      "title": "Misteri Pisang yang Tak Terjangkau",
+      "path": "chatgpt/benda/Pisang/Pisang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.510137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-politik-nasional.md",
+      "title": "Kudeta Pisang dan Drama Nasional",
+      "path": "chatgpt/benda/Pisang/Pisang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.510137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pomade.md",
+      "title": "Lomba Paduan Suara Pisang dan Pomade",
+      "path": "chatgpt/benda/Pisang/Pisang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.510137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-poster-pengumuman.md",
+      "title": "Misteri Pisang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Pisang/Pisang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.511559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-printer-makanan-3D.md",
+      "title": "Revolusi Pisang dan Printer 3D yang Tidak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.511559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-procrastination.md",
+      "title": "Pisang yang Menunggu Hari Esok",
+      "path": "chatgpt/benda/Pisang/Pisang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.511559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-protein-shake.md",
+      "title": "Pisang, Protein Shake, dan Sebuah Konspirasi Gym yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.513239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-pupuk-kandang.md",
+      "title": "Pisang Pupuk dan Konspirasi di Desa Pisang Harum",
+      "path": "chatgpt/benda/Pisang/Pisang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.513239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-putri-duyung.md",
+      "title": "Pisang dan Putri Duyung di Tengah Perundingan Laut Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.514293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rakit.md",
+      "title": "Sebuah Pisang dan Rakit yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.514820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-rambu-lalu-lintas-baru.md",
+      "title": "Pisang Pisang dan Kode Jalan Baru",
+      "path": "chatgpt/benda/Pisang/Pisang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.515403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-rambut-palsu.md",
+      "title": "Misteri Pisang dan Rambut Palsu di Salon Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.515982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ramuan-minuman.md",
+      "title": "Konspirasi Pisang dan Ramuan Energi Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.515982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ransum-makanan.md",
+      "title": "Pisang dan Ransum Misterius di Tengah Latihan Survival",
+      "path": "chatgpt/benda/Pisang/Pisang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.515982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-rasa-malas.md",
+      "title": "Pisang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pisang/Pisang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.517243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rasa-penasaran.md",
+      "title": "Misteri Pisang dengan Rasa Penasaran yang Tak Tertahankan",
+      "path": "chatgpt/benda/Pisang/Pisang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.517243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rasi-bintang.md",
+      "title": "Misteri Pisang yang Mengatur Langit Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.518509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rawa-yang-seram.md",
+      "title": "Misteri Pisang dan Rawa Berkabut",
+      "path": "chatgpt/benda/Pisang/Pisang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.519024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-rejeki-nomplok.md",
+      "title": "Pisang dan Rejeki Nomplok: Sebuah Komedi Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.519024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-reklamasi-pantai.md",
+      "title": "Pisang, Pantai, dan Sebuah Rencana yang Terlalu Matang",
+      "path": "chatgpt/benda/Pisang/Pisang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.520026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rempah-rempah.md",
+      "title": "Pisang dan Rempah Salah Paham di Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.520026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rental-kendaraan-aneh.md",
+      "title": "Ketika Pisang Menentukan Nasib Transportasi",
+      "path": "chatgpt/benda/Pisang/Pisang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.520823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-resep-nenek.md",
+      "title": "Rahasia Pisang Sempurna yang Ternyata Mengubah Hidup",
+      "path": "chatgpt/benda/Pisang/Pisang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.520823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-restoran.md",
+      "title": "Pisang Misterius dan Restoran dengan Ambisi Besar",
+      "path": "chatgpt/benda/Pisang/Pisang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.520823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ribuan-akun-gmail.md",
+      "title": "Konspirasi Pisang dan Gmail",
+      "path": "chatgpt/benda/Pisang/Pisang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.521825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-robot.md",
+      "title": "Pisang, Robot, dan Konspirasi Potasium Internasional",
+      "path": "chatgpt/benda/Pisang/Pisang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.521825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-rumah-kosong.md",
+      "title": "Misteri Pisang dan Rumah Kosong di Jalan Jambu",
+      "path": "chatgpt/benda/Pisang/Pisang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.523232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-rusa.md",
+      "title": "Pisang dan Rusa: Konspirasi di Hutan Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.523745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sambal-pedas.md",
+      "title": "Pisang Sambal Pedas dan Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.524249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Pisang di Kota Samurai",
+      "path": "chatgpt/benda/Pisang/Pisang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.524249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sarung-tangan.md",
+      "title": "Pisang Sarung Tangan dan Misteri di Pasar Pagi",
+      "path": "chatgpt/benda/Pisang/Pisang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.525251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-science-fiction.md",
+      "title": "Pisang Dan Prototipe Mesin Waktu Yang Tidak Sengaja",
+      "path": "chatgpt/benda/Pisang/Pisang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.525703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sejarah.md",
+      "title": "Misteri Pisang Pertama dalam Sejarah Peradaban",
+      "path": "chatgpt/benda/Pisang/Pisang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.525703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Pisang Jahat Internasional",
+      "path": "chatgpt/benda/Pisang/Pisang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.525703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-selfie.md",
+      "title": "Pisang Selfie Club dan Misteri Tertutupnya Kafe Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.526705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-semak-belukar.md",
+      "title": "Pisang di Balik Semak Belukar",
+      "path": "chatgpt/benda/Pisang/Pisang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.526705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-semboyan-perusahaan.md",
+      "title": "Pisang dalam Pusaran Slogan Korporat",
+      "path": "chatgpt/benda/Pisang/Pisang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.527910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-senapan-mainan.md",
+      "title": "Kompetisi Pisang Terakhir di Bawah Hujan Nerf",
+      "path": "chatgpt/benda/Pisang/Pisang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.527910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-seniman-jalanan.md",
+      "title": "Pisang Pisang di Tengah Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.527910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sepatu-berhak-tinggi.md",
+      "title": "Pisang, Sepatu Hak Tinggi, dan Klub Diskusi yang Aneh",
+      "path": "chatgpt/benda/Pisang/Pisang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.529291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sepatu-roda.md",
+      "title": "Pisang Sepatu Roda dan Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.529984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sepeda-onthel.md",
+      "title": "Pisang, Sepeda Onthel, dan Kompetisi yang Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.530545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-serangan-hama.md",
+      "title": "Pisang Revolusi dan Hama Pemberontak",
+      "path": "chatgpt/benda/Pisang/Pisang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.531104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-serangga.md",
+      "title": "Konspirasi Pisang dan Serangga di Balik Pasar Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.531104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-siaran-radio.md",
+      "title": "Pisang FM dan Misteri Frekuensi Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.531104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sinar-laser.md",
+      "title": "Revolusi Pisang Laser dan Konspirasi Sarung Tangan Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.532464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-singkongubi.md",
+      "title": "Konspirasi Pisang dan Ubi: Sebuah Misteri di Pasar Tradisional",
+      "path": "chatgpt/benda/Pisang/Pisang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.532464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sinyal-asap.md",
+      "title": "Pisang dan Sinyal Asap di Tengah Konspirasi Desa",
+      "path": "chatgpt/benda/Pisang/Pisang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.532464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sirkus.md",
+      "title": "Pisang Terakhir di Sirkus",
+      "path": "chatgpt/benda/Pisang/Pisang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.533466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sistem-operasi-DOS.md",
+      "title": "Pisang, DOS, dan Revolusi Juru Ketik di Kantor Kecil",
+      "path": "chatgpt/benda/Pisang/Pisang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.534174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sketsa-wajah.md",
+      "title": "Pisang, Wajah, dan Misteri di Tengah Pasar",
+      "path": "chatgpt/benda/Pisang/Pisang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.534174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-skripsi-mahasiswa.md",
+      "title": "Skripsi Pisang dan Teori Konspirasi Tropikal",
+      "path": "chatgpt/benda/Pisang/Pisang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.534174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-soto-jenis-baru.md",
+      "title": "Pisang Soto dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.535176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sound-effects.md",
+      "title": "Konferensi Pisang dan Simfoni Efek Suara",
+      "path": "chatgpt/benda/Pisang/Pisang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.535176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-spidol-warna.md",
+      "title": "Pisang, Spidol Warna, dan Revolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.536666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pisang dalam Studi Tur ke Kebun Buah",
+      "path": "chatgpt/benda/Pisang/Pisang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.536666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-suara-atau-jejak-hewan.md",
+      "title": "Pisang, Jejak Misterius, dan Penyelidik yang Nyaris Kompeten",
+      "path": "chatgpt/benda/Pisang/Pisang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.537668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-suara-bising.md",
+      "title": "Pisang, Panci, dan Konser Terbesar di Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.538024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-suara-jangkrik.md",
+      "title": "Pisang, Jangkrik, dan Kompetisi Misterius",
+      "path": "chatgpt/benda/Pisang/Pisang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.538024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sumber-energi.md",
+      "title": "Revolusi Pisang dan Teori Energi Pisangetik",
+      "path": "chatgpt/benda/Pisang/Pisang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.538024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sumpit.md",
+      "title": "Pisang, Sumpit, dan Kompetisi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Pisang/Pisang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.539026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-sungai.md",
+      "title": "Pisang Sungai dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.539026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-sunyi-senyap.md",
+      "title": "Pisang dalam Sunyi yang Tak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.540216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-supermarket.md",
+      "title": "Misteri Pisang dan Harga Diskon yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.540216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-supernova-bintang.md",
+      "title": "Pisang Terakhir di Tepi Supernova",
+      "path": "chatgpt/benda/Pisang/Pisang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.541221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-surat-dalam-botol.md",
+      "title": "Misteri Pisang dan Botol Kaca",
+      "path": "chatgpt/benda/Pisang/Pisang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.541634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-surplus-panen.md",
+      "title": "Panen Pisang dan Revolusi Ekonomi Desa Paling Absurd",
+      "path": "chatgpt/benda/Pisang/Pisang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.541634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-suvenir-wisata.md",
+      "title": "Misteri Pisang Terlaris di Toko Suvenir",
+      "path": "chatgpt/benda/Pisang/Pisang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.541634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-taman-bunga-liar.md",
+      "title": "Pisang yang Tertukar di Taman Bunga Liar",
+      "path": "chatgpt/benda/Pisang/Pisang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.542636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tambak-ikan.md",
+      "title": "Misteri Pisang yang Memancing di Tambak",
+      "path": "chatgpt/benda/Pisang/Pisang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.543386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tanaman-karnivora.md",
+      "title": "Pisang, Karnivora, dan Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Pisang/Pisang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.543386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tanaman-langka.md",
+      "title": "Konspirasi Pisang dan Tanaman Langka di Kebun Botani",
+      "path": "chatgpt/benda/Pisang/Pisang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.543386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pisang Pintar dan Kompetisi Tanaman Super",
+      "path": "chatgpt/benda/Pisang/Pisang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.544639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tanda-baca-tambahan.md",
+      "title": "Pisang dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.544639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tanda-tangan.md",
+      "title": "Pisang yang Menandatangani Perdamaian",
+      "path": "chatgpt/benda/Pisang/Pisang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.545723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tarian-hujan.md",
+      "title": "Konspirasi Pisang Tropis dan Klub Tari Hujan",
+      "path": "chatgpt/benda/Pisang/Pisang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.546244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tas-belanja.md",
+      "title": "Konspirasi Pisang dan Tas Belanja di Supermarket Pinggiran Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.546749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tata-bahasa.md",
+      "title": "Pisang Insiden dan Tata Bahasa yang Memusingkan",
+      "path": "chatgpt/benda/Pisang/Pisang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.547298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-teka-teki.md",
+      "title": "Misteri Pisang Hilang di Kompleks Tropika",
+      "path": "chatgpt/benda/Pisang/Pisang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.547883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-telegram.md",
+      "title": "Pisang Dan Telegram Terakhir di Jalan Mawar",
+      "path": "chatgpt/benda/Pisang/Pisang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.548444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-telepati.md",
+      "title": "Pisang, Telepati, dan Kebijakan Kantin yang Mengguncang",
+      "path": "chatgpt/benda/Pisang/Pisang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.548444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-telur-mata-sapi.md",
+      "title": "Operasi Pisang dan Telur Mata Sapi yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.548444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tenaga-nuklir.md",
+      "title": "Pisang dan Reaktor Nuklir: Sebuah Petualangan Penuh Kalium",
+      "path": "chatgpt/benda/Pisang/Pisang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.549932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-teropong.md",
+      "title": "Pisang dan Teropong di Balik Konspirasi Supermarket",
+      "path": "chatgpt/benda/Pisang/Pisang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.550451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tersandung.md",
+      "title": "Misteri Pisang dan Sepatu Licin di Taman Kota",
+      "path": "chatgpt/benda/Pisang/Pisang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.550451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tidur.md",
+      "title": "Kompetisi Tidur Pisang Internasional",
+      "path": "chatgpt/benda/Pisang/Pisang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.550451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-toko-buku-loak.md",
+      "title": "Misteri Pisang Emas di Toko Buku Loak",
+      "path": "chatgpt/benda/Pisang/Pisang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.551874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tokoh-figuran.md",
+      "title": "Strategi Pisang dan Figuran",
+      "path": "chatgpt/benda/Pisang/Pisang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.552427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pisang dan Tombol Setuju yang Mengubah Takdir",
+      "path": "chatgpt/benda/Pisang/Pisang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.552427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-traktiran.md",
+      "title": "Pisang Traktir dan Dilema Sosial di Kantin Kantor",
+      "path": "chatgpt/benda/Pisang/Pisang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.552427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-traktor.md",
+      "title": "Pisang yang Mengubah Sejarah Pertanian",
+      "path": "chatgpt/benda/Pisang/Pisang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.553430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-trenggiling.md",
+      "title": "Pisang dan Trenggiling di Tengah Kekacauan Festival Buah",
+      "path": "chatgpt/benda/Pisang/Pisang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.553430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-tulisan-sandi.md",
+      "title": "Misteri Pisang dan Kode Rahasia",
+      "path": "chatgpt/benda/Pisang/Pisang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.554605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-turis-dari-planet-lain.md",
+      "title": "Kisah Pisang yang Mengubah Wisata Antarplanet",
+      "path": "chatgpt/benda/Pisang/Pisang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.555085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-udara-pegunungan.md",
+      "title": "Pisang, Udara Pegunungan, dan Misteri Akademi Kuning",
+      "path": "chatgpt/benda/Pisang/Pisang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.555593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-ukiran-tangan.md",
+      "title": "Pisang dan Seni Ukir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pisang/Pisang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.556150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-vampir.md",
+      "title": "Kesempatan Kedua Seorang Vampir dan Pisang yang Tidak Bersalah",
+      "path": "chatgpt/benda/Pisang/Pisang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.556657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-vitamin-C.md",
+      "title": "Kompetisi Pisang Vitamin C dan Dilema Kejujuran Tropis",
+      "path": "chatgpt/benda/Pisang/Pisang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.557169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-waktu.md",
+      "title": "Misteri Pisang yang Selalu Tiba Tepat Waktu",
+      "path": "chatgpt/benda/Pisang/Pisang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.557169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-warung-pojok.md",
+      "title": "Misteri Pisang Warung Pojok",
+      "path": "chatgpt/benda/Pisang/Pisang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.557169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Pisang Tengah Malam",
+      "path": "chatgpt/benda/Pisang/Pisang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.558641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-wisata-alam.md",
+      "title": "Misteri Pisang dan Panduan Wisata Alam yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Pisang/Pisang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.558641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-wisata-kota.md",
+      "title": "Wisata Kota Pisang Megah dan Misteri Kulit Meluncur",
+      "path": "chatgpt/benda/Pisang/Pisang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.559643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-zebra.md",
+      "title": "Safari Pisang dan Zebra yang Tidak Diharapkan",
+      "path": "chatgpt/benda/Pisang/Pisang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.559643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-zombie.md",
+      "title": "Pisang Terakhir di Dunia yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Pisang/Pisang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.560663+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1666,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1666,
+  "lastUpdated": "2025-05-09T03:23:26.175597+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Gedung Bertingkat",
+  "path": "chatgpt/benda/Gedung Bertingkat",
+  "files": [
+    {
+      "name": "gedung-bertingkat-Ayam.md",
+      "title": "Ayam di Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.350897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Balon-Udara.md",
+      "title": "Balon Udara dan Gedung Bertingkat yang Tak Saling Mengerti",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.350897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Lantai Tiga Puluh Tujuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.352154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Bantal-Guling.md",
+      "title": "Misteri Gedung Bertingkat dan Revolusi Bantal Guling",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.352154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Batu-Bata.md",
+      "title": "Batu Bata yang Jatuh dengan Elegan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.353233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Bawang-Putih.md",
+      "title": "Misteri Gedung Bertingkat yang Bau Bawang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.353687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Bebek.md",
+      "title": "Bebek, Gedung, dan Keajaiban Lift yang Tertunda",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.353687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Beras.md",
+      "title": "Pertemuan Rahasia di Lantai 54",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.354575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Botol-Kaca.md",
+      "title": "Botol Kaca dan Gedung Bertingkat yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.355067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Buku-Catatan.md",
+      "title": "Gedung Bertingkat dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.355067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Bunga-Mawar.md",
+      "title": "Gedung Bertingkat dan Bunga Mawar yang Misterius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.355067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Cendol.md",
+      "title": "Gedung Bertingkat dan Cendol Terbesar di Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.356069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Cermin.md",
+      "title": "Refleksi Gedung Bertingkat yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.356069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Cokelat-Batangan.md",
+      "title": "Misteri Batang Cokelat di Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.357363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Daftar-belanja.md",
+      "title": "Gedung Bertingkat dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.357363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Lantai 43",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.358157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Donat.md",
+      "title": "Donat Hilang di Lantai 87",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.359308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Drama-Radio.md",
+      "title": "Masalah Lift yang Terjebak di Drama Radio",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.359308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Ember-air.md",
+      "title": "Persekongkolan Ember di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.359308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Gamelan.md",
+      "title": "Konser Gamelan di Lantai 108",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.360403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Gelas.md",
+      "title": "Misteri Gelas dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.360403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Gudang.md",
+      "title": "Misteri Elevator dan Gudang yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.361435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Halaman-rumah.md",
+      "title": "Kompetisi Parkir di Atap Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.361435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Ikan-tuna.md",
+      "title": "Gedung Bertingkat dan Tuna yang Terjebak dalam Konferensi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.362465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Jalan-Setapak.md",
+      "title": "Misteri Tangga Spiral yang Tidak Menuju Ke Mana-Mana",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.362465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Jam-Dinding.md",
+      "title": "Jam Dinding di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.362465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Jendela.md",
+      "title": "Misteri Jendela Tak Terbuka di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.363495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Jeruk.md",
+      "title": "Gedung Bertingkat dan Jeruk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.363495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kacang.md",
+      "title": "Misteri Kacang di Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.364520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kalkulator.md",
+      "title": "Kalkulator yang Menentukan Nasib Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.364520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kambing.md",
+      "title": "Kambing di Lantai Ke-42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.365544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kasur.md",
+      "title": "Kasur di Ketinggian Tak Masuk Akal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.365544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kebun-binatang.md",
+      "title": "Rencana Akbar Menggabungkan Gajah dan Lift",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.366587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Keju.md",
+      "title": "Misteri Gedung Keju dan Insinyur yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.366587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kendi-Tanah-Liat.md",
+      "title": "Gedung Bertingkat dan Kendi Tanah Liat dalam Insiden Kompetisi Arsitektur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.366587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Lantai 87",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.367617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kerajinan-tangan.md",
+      "title": "Misteri Gedung Bertingkat dengan Klub Kerajinan Tangan Rahasia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.367617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Keranjang.md",
+      "title": "Misi Keranjang Terbang di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.368642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kereta-Api.md",
+      "title": "Stasiun di Puncak Gedung dan Misteri Jalur 32",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.368642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kertas.md",
+      "title": "Misteri Kertas yang Mengendalikan Lift Gedung 150 Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.369721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kipas-Angin.md",
+      "title": "Pengusaha Kipas Angin yang Menantang Gravitasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.369721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk di Lantai Dua Puluh Tujuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.371050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Korek-Api.md",
+      "title": "Gedung Bertingkat dan Korek Api yang Membawa Nasib",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.371524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Kue-lebaran.md",
+      "title": "Kue Lebaran yang Membuat Gedung Bertingkat Pusing",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.371524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.372549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Lampu-Minyak.md",
+      "title": "Gedung Bertingkat dan Keajaiban Lampu Minyak",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.373045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Lem-Uhu.md",
+      "title": "Gedung 88 dan Lem Uhu yang Mengubah Takdir",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.374198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Lilin.md",
+      "title": "Misteri Lilin di Lantai Ketigabelas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.374198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Lonceng.md",
+      "title": "Kompetisi Lonceng Gedung Bertingkat Internasional yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.374198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Madu-Murni.md",
+      "title": "Petualangan Manajer Gedung dan Upaya Licik Sang Lebah Korporat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.375666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Mainan-Anak-anak.md",
+      "title": "Gedung Bertingkat dan Mainan Anak-Anak: Sebuah Komedi Serius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.376127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Mangga.md",
+      "title": "Gedung Bertingkat dan Mangga Misterius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.376127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Meja.md",
+      "title": "Konferensi Meja yang Tak Ada Habisnya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.377024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Menu-sarapan.md",
+      "title": "Sarapan di Puncak Gedung yang Salah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.377024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Mie-Instan.md",
+      "title": "Konspirasi Mie Instan di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.377912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.378415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Nyamuk.md",
+      "title": "Nyamuk, Gedung, dan Teori Gravitasi yang Salah Kaprah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.378415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Obeng.md",
+      "title": "Konspirasi Obeng dalam Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.378415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Oreo.md",
+      "title": "Misteri Oreo di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.379669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Pakan-Ternak.md",
+      "title": "Rencana Revolusi Kandang Bertingkat Ternak Modern",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.379669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Paku.md",
+      "title": "Ketika Gedung Bertingkat Butuh Paku",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.380727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Panci.md",
+      "title": "Misteri Panci Terbang di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.380727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Patung.md",
+      "title": "Patung di Lantai 37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.381589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Pelelangan.md",
+      "title": "Pelelangan Gedung Bertingkat dan Misteri Tangga yang Lupa Tugasnya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.382077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Permen-Karet.md",
+      "title": "Misteri Permen Karet dan Lift yang Berhenti di Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.382556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Piring.md",
+      "title": "Misteri Piring di Lantai 88",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.382556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Pisang.md",
+      "title": "Ketika Pisang dan Gedung Bertingkat Bertabrakan dengan Logika",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.383554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Pohon-kelapa.md",
+      "title": "Di Balik Gedung dan Kelapa",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.383554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar di Puncak Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.384837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Roti-Tawar.md",
+      "title": "Kompetisi Gedung Bertingkat Tertinggi dan Roti Tawar Terlembut",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.385898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sabun.md",
+      "title": "Konspirasi Sabun di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.386902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sandal-Jepit.md",
+      "title": "Sandal Jepit dalam Konspirasi Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.386902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sapi.md",
+      "title": "Misteri Sapi di Gedung Korporat 88 Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.387882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Gedung Bertingkat yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.387882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Selai-Kacang.md",
+      "title": "Ketika Gedung Bertingkat dan Selai Kacang Berkolaborasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.387882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Selang-Air.md",
+      "title": "Selang Air dan Gedung Bertingkat: Sebuah Konspirasi Tingkat Tinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.388885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Semangka.md",
+      "title": "Gedung Bertingkat dan Semangka dalam Konspirasi Lantai 37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.389680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu Raksasa di Atap Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.389680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sepatu.md",
+      "title": "Sepatu, Gedung Bertingkat, dan Konspirasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.390587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Setrika.md",
+      "title": "Setrika yang Menyegel Nasib Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.390587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Sikat-Gigi.md",
+      "title": "Lomba Sikat Gigi Terpanjang di Gedung Plaza 108",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.391563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sisir.md",
+      "title": "Misteri Sisir Terbang di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.391563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sofa.md",
+      "title": "Sofa Terbang di Gedung Penuh Kejutan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.391563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sosis.md",
+      "title": "Misteri Gedung Bertingkat dan Sosis yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.393085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Sprei.md",
+      "title": "Sprei Konspirasi di Lantai Empat Puluh Tiga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.393085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Susu-Kaleng.md",
+      "title": "Lomba Susu Kaleng Lintas Gedung",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.393085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Tanaman-hias.md",
+      "title": "Kompetisi Tanaman Hias di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.394344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Tas-Sekolah.md",
+      "title": "Bangunan Tertinggi dan Tas Sekolah Ajaib yang Salah Alamat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.394344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Teh-Hijau.md",
+      "title": "Teh Hijau dan Misteri Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.395434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Lantai Tiga Puluh Tujuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.395434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Tempe-Bacem.md",
+      "title": "Misteri Aroma Tempe Bacem di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.395434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Terompet.md",
+      "title": "Gedung Bertingkat dan Konspirasi Terompet",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.396478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Topi-Jerami.md",
+      "title": "Misteri Gedung Bertingkat dan Revolusi Topi Jerami",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.396478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-Uang-receh.md",
+      "title": "Gedung Bertingkat Uang Receh dan Kegilaan Lift Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.397502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.398527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Wortel.md",
+      "title": "Misteri Gedung Bertingkat dan Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.399034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-Yoghurt.md",
+      "title": "Revolusi Yoghurt Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.399034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-action-figure.md",
+      "title": "Pertempuran Di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.399034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-akrobat.md",
+      "title": "Gedung Bertingkat, Akrobat, dan Kompetisi yang Lupa Logika",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.400059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-akuarium.md",
+      "title": "Konspirasi Akuarium di Lantai Ke-47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.400829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-album-foto.md",
+      "title": "Misteri Gedung Bertingkat dan Album Foto Kakek Farhan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.400829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-alien-miskroskopis.md",
+      "title": "Apartemen Mikro dan Invasi Nano",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.401831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-alternatif-dari-internet.md",
+      "title": "Wi-Fi dari Lantai 147",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.401831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-alun-alun.md",
+      "title": "Alun-Alun yang Terkelupas dan Gedung yang Bersikap Angkuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.401831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-alur-cerita.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.403177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-anggota-DPR.md",
+      "title": "Gedung Bertingkat dan Konspirasi Lift DPR",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.403647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-angin-ribut.md",
+      "title": "Gedung Bertingkat dan Angin Ribut yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.404133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-angin.md",
+      "title": "Misteri Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.404631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-anjing-laut.md",
+      "title": "Anjing Laut di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.404631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-arsip-digital.md",
+      "title": "Arsip Digital, Lift Pemberontak, dan Gedung Bertingkat yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.405587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Lift yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.406153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-asam-cuka.md",
+      "title": "Gedung Bertingkat dan Keajaiban Asam Cuka",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.406153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-asuransi-yang-tidak-umum.md",
+      "title": "Gedung Bertingkat yang Terlalu Dipikirkan dan Asuransi yang Terlalu Aneh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.407181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.408185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-awan-mendung.md",
+      "title": "Awan Mendung dan Rapat Tahunan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.408185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ayam-goreng.md",
+      "title": "Misteri Gedung Bertingkat dan Ayam Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.409185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-badai-salju.md",
+      "title": "Menara Salju yang Tak Pernah Mencair",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.409185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bajak-laut.md",
+      "title": "Bajak Laut di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.410185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-baju-baru.md",
+      "title": "Pakaian Formal untuk Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.411185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-baju-bekas.md",
+      "title": "Celana Corduroy dan Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.412185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-baju-hazmat.md",
+      "title": "Konspirasi Asap Misterius di Lantai 73",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.412185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bakso.md",
+      "title": "Konspirasi Bakso di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.413186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-balsem-gosok.md",
+      "title": "Misteri Gedung Bertingkat dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.414100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-banjir.md",
+      "title": "Kompetisi Renang Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.414100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kejatuhan Empat Puluh Tujuh Penghapus Pelangi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.415131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-barang-retro.md",
+      "title": "Gedung Bertingkat yang Memiliki Museum Benda Retro di Lantai Ke-37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.415131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-barang-teraneh-yang-dijual-online.md",
+      "title": "Gedung Bertingkat dan Misteri Celana Anti-Gravitasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.416147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bayangan.md",
+      "title": "Bayangan Gedung yang Suka Membuat Keputusan Sendiri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.417216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bedak-talkum.md",
+      "title": "Bedak Talkum dan Gedung Bertingkat yang Menjadi Saksi Revolusi Kantoran",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.417216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bekal-makanan.md",
+      "title": "Misteri Bekal Makan Siang di Gedung Seribu Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.418302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bekal-piknik.md",
+      "title": "Piknik di Puncak Gedung yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.418302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-belalang.md",
+      "title": "Belalang dan Gedung Bertingkat yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.419326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-belanja-bulanan.md",
+      "title": "Supermarket di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.419326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-benda-luar-angkasa-supermassive.md",
+      "title": "Konferensi Luar Angkasa di Lantai 138",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.420354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-berenang.md",
+      "title": "Towering Kedalaman: Kisah Gedung Bertingkat yang Menyelami Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.420354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-berita-dunia.md",
+      "title": "Gedung Bertingkat yang Menuntut Hak Siar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.420354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-berjalan-mundur.md",
+      "title": "Gedung Bertingkat yang Melangkah Mundur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.421381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-berkedip.md",
+      "title": "Gedung Berkedip dan Konspirasi Lampu Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.421381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-berkemah.md",
+      "title": "Ketika Berkemah di Atas Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.422416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-berkeringat.md",
+      "title": "Gedung Bertingkat yang Berkeringat dan Rahasia di Balik Pendingin Ruangan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.422416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-berlari.md",
+      "title": "Gedung Bertingkat yang Berlari di Tengah Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.423444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara Gedung-Gedung Tinggi Kota Megapolitan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.423444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bersih-bersih-mingguan.md",
+      "title": "Operasi Bersih-Bersih Tingkat Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.424472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bersin.md",
+      "title": "Gedung Batuk dan Misteri Penyakit Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.424472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-beruang.md",
+      "title": "Beruang, Lift, dan Gedung yang Lupa Cara Berdiri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.425500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bicara-cepat.md",
+      "title": "Gedung Bertingkat dan Kecepatan Bicara yang Memusingkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.425500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bintang-jatuh.md",
+      "title": "Gedung Bertingkat dan Bintang Jatuh: Sebuah Kisah Eksekutif yang Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.426556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bintang-laut.md",
+      "title": "Gedung Bertingkat dan Misteri Konferensi Bintang Laut Tidak Direncanakan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.426556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-biografi.md",
+      "title": "Biografi Seorang Manusia dan Arsitektur yang Tidak Sengaja Jenius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.426556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bioluminescence.md",
+      "title": "Kompetisi Lampu Gedung dan Misteri Cahaya Fosfor Biru",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.427584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-biskuit.md",
+      "title": "Misteri Biskuit di Lantai Ketujuh Belas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.427584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-bisnis-kripto-abal-abal.md",
+      "title": "Gedung Pencakar Langit dan Tawaran Kripto dari Surga Lantai 129",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.428613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bola-plastik.md",
+      "title": "Bola Plastik yang Menyelamatkan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.428613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bonus-pembelian.md",
+      "title": "Gedung Bertingkat dan Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.429641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-buah-ara.md",
+      "title": "Keajaiban Buah Ara di Lantai Ke-27",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.430680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-buah-labu.md",
+      "title": "Misteri Gedung Bertingkat dan Klub Pecinta Labu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.430680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-buah-segar.md",
+      "title": "Gedung Bertingkat dan Mimpi Buah Segar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.431706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-budaya-amerika-americana.md",
+      "title": "Lantai 13 dan Misteri Mesin Penjual Soda",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.431706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-budaya-jepang.md",
+      "title": "Samurai Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.431706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-budaya-mesir-kuno.md",
+      "title": "Misteri Piramika Tower dan Lift Firaun yang Bandel",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.432809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Lift Babel dan Insinyur yang Kebingungan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.433832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-budaya-viking.md",
+      "title": "Kejayaan Viking di Tengah Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.433832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Keselamatan dan Gedung Bertingkat yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.433832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-bulan-purnama.md",
+      "title": "Lobi Gedung dan Konspirasi Cahaya Bulan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.434864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-burung-bangau.md",
+      "title": "Menara Bangau dan Konferensi yang Hampir Gagal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.435908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-burung-merak.md",
+      "title": "Burung Merak dan Lift Gedung 89 Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.435908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Gedung Bertingkat yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.437405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Gedung Tinggi yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.437405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-burung-unta.md",
+      "title": "Gedung Bertingkat dan Burung Unta yang Terjebak dalam Logika",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.438761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-cabai.md",
+      "title": "Misteri Gedung Bertingkat dan Cabai Paling Pedas Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.438761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Lift yang Selalu Penuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.439774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-cegukan.md",
+      "title": "Fenomena Gedung Bertingkat dan Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.440804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sekretaris Gedung dan Kontrak Cincin",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.440804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-cerita-pendek.md",
+      "title": "Gedung Bertingkat dan Insiden Lift yang Memusingkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.441860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.441860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-daging-sapi-wagyu-termahal.md",
+      "title": "Lift Wagyu dan Konspirasi di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.442887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-danau.md",
+      "title": "Danau dan Gedung Bertingkat yang Tidak Pernah Akur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.442887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-daur-ulang.md",
+      "title": "Gedung Bertingkat dan Misteri Sampah yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.443922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-desain-font.md",
+      "title": "Sebuah Kompetisi Font di Gedung Tertinggi Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.443922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-desain-logo.md",
+      "title": "Seminar Satu Hari Tentang Filosofi Logo di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.443922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-dinding-tembok.md",
+      "title": "Menara yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.444950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-donasisumbangan.md",
+      "title": "Lomba Donasi di Gedung Bertingkat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.444950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-dosen-filsafat.md",
+      "title": "Dosen Filsafat, Lift yang Tak Berfungsi, dan Keheningan di Lantai 37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.445976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-drama-berseri.md",
+      "title": "Lift yang Tak Pernah Sampai Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.445976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-drama-sekolah.md",
+      "title": "Kompetisi Teater di Gedung Bertingkat Paling Tinggi di Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.447003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-drum-alat-musik.md",
+      "title": "Sebuah Kompetisi Drum di Puncak Gedung",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.447003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ekonomi-global.md",
+      "title": "Ekonomi Global dan Lift yang Terjebak di Lantai Empat Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.448115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ensiklopedia.md",
+      "title": "Gedung Bertingkat dan Ensiklopedia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.448115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-es-krim.md",
+      "title": "Penthouse Es Krim dan Risiko Kejatuhan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.449142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-es-teh.md",
+      "title": "Kompetisi Es Teh Tercepat di Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.449142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-etalase-toko.md",
+      "title": "Misteri di Balik Gedung Bertingkat dan Etalase Toko yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.449142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-fairytaledongeng.md",
+      "title": "Kerajaan di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.450168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-fans-club.md",
+      "title": "Klub Fans Paling Berisik di Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.450168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-fenomena-pasang-surut.md",
+      "title": "Konspirasi Pasang Surut dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.451194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-film-berbiaya-murah.md",
+      "title": "Produksi Film Terburuk Sepanjang Masa di Gedung Tertinggi Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.451194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-film-kartun.md",
+      "title": "Gedung Bertingkat dan Film Kartun dalam Skema Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.452609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-firaun-mesir.md",
+      "title": "Gedung Bertingkat yang Tiba-Tiba Menjadi Piramida",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.452609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-fosil.md",
+      "title": "Gedung Bertingkat dan Fosil yang Terlupakan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.453622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-funitur-jenis-baru.md",
+      "title": "Gedung Bertingkat dan Revolusi Furnitur yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.453622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-galaksi-bintang.md",
+      "title": "Gedung Pencakar Langit yang Berambisi Menjadi Observatorium",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.453622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-game-komputer.md",
+      "title": "Level 99 di Gedung Paling Aneh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.455056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gang-kecil.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.455056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-garam-himalaya.md",
+      "title": "Gedung Bertingkat dan Krisis Garam Himalaya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.455056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-gas-mulia.md",
+      "title": "Gedung Bertingkat dan Gas Mulia dalam Skenario yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.456447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gaun-malam.md",
+      "title": "Perjamuan Malam di Lantai 179",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.456447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gaya-hidup-alternatif.md",
+      "title": "Komunitas Vertikal dan Misteri Lantai 37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.457394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut yang Mengubah Pemandangan Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.457898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-gelembung-sabun.md",
+      "title": "Gedung Bertingkat yang Licin dan Terobsesi Sabun",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.457898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-geografi.md",
+      "title": "Misteri Peta Lantai Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.458900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-gerakan-lambat.md",
+      "title": "Penghuni Lantai 47 dan Misteri Gerakan Lambat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.458900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-gerhana-bulan.md",
+      "title": "Gedung Bertingkat dan Gerhana Bulan yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.458900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gerimis.md",
+      "title": "Konspirasi Tetesan Hujan di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.459900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gitar.md",
+      "title": "Konser di Tengah Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.459900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Langit di Gedung Pengusaha",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.461091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gosip-selebriti.md",
+      "title": "Party di Lantai Tujuh Belas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.461091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-gunung-berapi.md",
+      "title": "Gedung Bertingkat dengan Pemandangan Lava",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.461091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-halilintar.md",
+      "title": "Gedung Bertingkat dan Halilintar yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.462464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-halte-bus.md",
+      "title": "Misteri Lift yang Selalu Salah Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.462464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-hantu.md",
+      "title": "Lift yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.463467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-harapan.md",
+      "title": "Menara Harapan yang Penuh Desas-Desus",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.463467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-harmonika.md",
+      "title": "Konser Harmonika di Tengah Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.464437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-harta-karun.md",
+      "title": "Misteri Lift Gedung dan Harta Karun yang Terlupakan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.464437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-helm.md",
+      "title": "Helm Keselamatan dan Gedung yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.465469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-hewan-purba.md",
+      "title": "Ketika Brontosaurus Menjadi Juru Parkir Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.466218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-hujan-es.md",
+      "title": "Konstruksi Hujan Es dan Rahasia di Lantai Ke-47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.466218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-hukum-fisika.md",
+      "title": "Lift yang Menantang Gravitasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.467220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-huruf-huruf-baru-di-alfabet.md",
+      "title": "Gedung Bertingkat dan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.467220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-hutan-lebat.md",
+      "title": "Gedung Bertingkat yang Menghuni Hutan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.467992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-hutan-yang-lebat.md",
+      "title": "Hutan Beton dan Hutan Belantara",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.467992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ikan-asin.md",
+      "title": "Ikan Asin di Lantai 88",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.467992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-ikan-hias.md",
+      "title": "Kompetisi Akuarium Udara di Gedung Tertinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.469473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-ikan-hiu.md",
+      "title": "Ikan Hiu di Lantai Empat Puluh Tujuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.469473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ikan-mas.md",
+      "title": "Misteri Lift dan Ikan Mas di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.470295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-isi-dompet.md",
+      "title": "Menara Dompet dan Kebijakan Lift yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.470295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-isi-kulkas.md",
+      "title": "Kejadian Aneh di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.471298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-isyarat-tangan.md",
+      "title": "Misteri Gedung Bertingkat dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.471823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-iuran-warga.md",
+      "title": "Komedi Iuran Warga dan Misteri Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.471823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-jalan-buntu.md",
+      "title": "Menara yang Tak Berujung dan Jalan yang Tak Bertujuan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.471823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-jasa-pencucian.md",
+      "title": "Misteri Bisnis Cuci Gedung Paling Bersih Sedunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.472825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.472825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-joged-dangdut.md",
+      "title": "Misteri Gedung Bertingkat dan Fenomena Joged Dangdut",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.474138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-junk-food.md",
+      "title": "Menara Burger Super Deluxe: Kisah Seorang Visioner dan Mimpi Makanannya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.474138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kabut-tebal.md",
+      "title": "Misteri Kabut dan Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.475046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kacamata-baca.md",
+      "title": "Misteri di Lantai Empat Puluh Sembilan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.475046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kacamata.md",
+      "title": "Lift yang Selalu Lambat dan Kacamata Misterius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.475961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kaligrafi.md",
+      "title": "Kaligrafi Misterius di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.475961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kamus.md",
+      "title": "Kamus, Lift, dan Konspirasi Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.476942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kantin-sekolah.md",
+      "title": "Gedung Bertingkat dan Kantin Rahasia yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.476942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Tuan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.477944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kapal-karam.md",
+      "title": "Kapal Karam di Lantai 43",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.477944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kapal-pesiar.md",
+      "title": "Kapal Pesiar di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.479020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kapal-selam.md",
+      "title": "Gedung Bertingkat dan Kapal Selam yang Tidak Pernah Bersua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.479020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-karakter-NPC.md",
+      "title": "Lift yang Tak Pernah Sampai ke Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.479804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kaset-pita.md",
+      "title": "Misteri Gedung Bertingkat dan Kaset Pita yang Tidak Pernah Diputar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.479804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-keadaan-distopia.md",
+      "title": "Menara Dystopia dan Klub Elite Lift Ke-13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.480806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-keadaan-utopia.md",
+      "title": "Menara Harmoni dan Revolusi Lift",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.480806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kebahagiaan.md",
+      "title": "Kebahagiaan Lantai ke-27",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.481592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kebijakan-pajak-baru.md",
+      "title": "Menara Pajak yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.481592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kebingungan.md",
+      "title": "Gedung Bertingkat dan Misteri Lift Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.481592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kebosanan.md",
+      "title": "Gedung Bertingkat Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.483024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kebun-sayur.md",
+      "title": "Kebun Sayur di Lantai 55",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.483387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kecambah.md",
+      "title": "Misteri Kecambah di Lantai 87",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.483387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kedinginan.md",
+      "title": "Hypothermia dan Lift yang Berkata Tidak",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.484389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kegalauan.md",
+      "title": "Sekelompok Insinyur dan Lift yang Tidak Pernah Sampai ke Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.484389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kegiatan-merambah-pantai.md",
+      "title": "Ketika Gedung Bertingkat Jadi Penjaga Pantai yang Tidak Resmi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.485176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kehabisan-persediaan.md",
+      "title": "Gedung Bertingkat dan Krisis Persediaan yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.485176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kehausan.md",
+      "title": "Di Antara Lift yang Haus dan Tangga yang Mengejek",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.486178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kehidupan-santai.md",
+      "title": "Hari Libur yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.486178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kekenyangan.md",
+      "title": "Lift yang Mengatur Diet",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.486178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kelaparan.md",
+      "title": "Lift yang Mengatur Diet",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.487516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kelelawar.md",
+      "title": "Gedung Bertingkat dan Kelelawar yang Tak Mengenal Ketinggian",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.487516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kelomanghermit-crab.md",
+      "title": "Misteri Gedung Bertingkat dan Koloni Kelomang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.487516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kendang-alat-musik.md",
+      "title": "Konduktor Gedung Bertingkat dan Simfoni Kendang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.489062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kepanasan.md",
+      "title": "Gedung Bertingkat dan Misteri Pendingin Ruangan yang Menolak Dingin",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.489062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kepiting.md",
+      "title": "Misteri di Gedung Bertingkat dan Kepiting yang Teramat Sibuk",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.490064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang di Puncak Menara",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.490064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-keripik.md",
+      "title": "Misteri Gedung Bertingkat dan Keripik Rasa Dendam",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.490064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kerupuk.md",
+      "title": "Misteri Gedung Bertingkat dan Kerupuk yang Tidak Pernah Hancur",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.491399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kesepian.md",
+      "title": "Ketinggian dan Keheningan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.491399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kisah-petualangan.md",
+      "title": "Menara Petualangan dan Keajaiban Lift yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.491399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kliping-berita.md",
+      "title": "Misteri Lift yang Selalu Menuju Lantai 17",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.492401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-koboi.md",
+      "title": "Duel di Puncak Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.492401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-koleksi-perangko.md",
+      "title": "Perangko yang Mengubah Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.493708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kombinasi-warna.md",
+      "title": "Gedung Bertingkat dengan Sistem Warna Revolusioner",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.493708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-komputer-kuantum.md",
+      "title": "Gedung Bertingkat yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.494710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kopi-instan.md",
+      "title": "Kopi Instan dan Tangga Tak Berujung",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.495894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kosmetik.md",
+      "title": "Kosmetik di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.495894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kota-bawah-tanah.md",
+      "title": "Gedung Bertingkat yang Tak Sengaja Menjadi Pintu Kota Bawah Tanah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.496897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kriteria-barang-mewah.md",
+      "title": "Penthouse Paling Mahal yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.497459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kuda-terbang.md",
+      "title": "Kuda Terbang yang Terjebak Perizinan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.497459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kuliner-ekstrim.md",
+      "title": "Kompetisi Kuliner Lantai 88",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.498492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kunang-kunang.md",
+      "title": "Kunang-Kunang di Gedung Lapis Tiga Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.498492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-kura-kura.md",
+      "title": "Gedung Bertingkat dan Kura-Kura yang Terjebak dalam Kesalahpahaman Arsitektural",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.499519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.499519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lagu-pengantar-tidur.md",
+      "title": "Teknologi Tidur Gedung Bertingkat: Sebuah Revolusi yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.500546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lampu-hemat-energi.md",
+      "title": "Gedung Bertingkat yang Kehilangan Cahaya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.500546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lapangan-kosong.md",
+      "title": "Perayaan yang Terlupakan di Tengah Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.501593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lauk-pauk.md",
+      "title": "Keajaiban Tiga Belas Tingkat dan Orkestra Sup Ayam",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.501593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-laut-dalam.md",
+      "title": "Gedung Bertingkat yang Tenggelam dengan Anggun",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.502556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lelucon.md",
+      "title": "Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.503215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-lemari-besi.md",
+      "title": "Misteri Lemari Besi di Lantai 127",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.503215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-libur-panjang.md",
+      "title": "Lift Terakhir Menuju Nirwana Karyawan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.503215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lorong-bawah-tanah.md",
+      "title": "Kisah Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.504217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lukisan-abstrak.md",
+      "title": "Gedung Bertingkat dan Lukisan yang Tidak Sengaja Mengubah Sejarah Seni",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.504217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-lukisan-gua.md",
+      "title": "Misteri Lift yang Menuju Masa Lalu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.505217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-lumba-lumba.md",
+      "title": "Gedung Bertingkat dan Lumba-Lumba yang Melarikan Diri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.505217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-lupa.md",
+      "title": "Misteri Lupa Gedung 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.506243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-makan.md",
+      "title": "Gedung Bertingkat dan Revolusi Nasi Goreng Lantai 27",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.506243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-makanan-fermentasi.md",
+      "title": "Misteri Bau Aneh di Lantai Empat Belas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.507203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mandi.md",
+      "title": "Drama Mandi di Lantai 87",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.507203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-manusia-masa-depan.md",
+      "title": "Lift Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.507203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-manusia-purba.md",
+      "title": "Lift yang Mencetak Rekor Evolusi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.508205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-marketing.md",
+      "title": "Gedung Paling Tinggi dengan Iklan Paling Aneh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.508205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-martabak.md",
+      "title": "Sekolah Tinggi Martabak Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.509444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-mata-uang-kuno.md",
+      "title": "Misteri Mata Uang Kuno di Lantai Ke-29",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.509444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-matahari-terbenam.md",
+      "title": "Menara Matahari dan Mimpi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.510447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-matahari-terbit.md",
+      "title": "Gedung Bertingkat yang Menantang Matahari",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.510971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-matematika.md",
+      "title": "Gedung Bertingkat dan Persamaan Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.510971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-memasak.md",
+      "title": "Resep Rahasia di Lantai Ke-47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.511973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-membaca-terbalik.md",
+      "title": "Lantai Dua Belas Setengah dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.511973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-membaca.md",
+      "title": "Perpustakaan di Lantai ke-27",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.512762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mengantuk.md",
+      "title": "Tingkat Ketujuh Belas dan Rahasia Kantor Malam Hari",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.513258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mengetik.md",
+      "title": "Gedung Bertingkat dan Dilema Pengetikan yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.513258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-menguap-ngantuk.md",
+      "title": "Gedung Bertingkat yang Selalu Mengantuk",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.514259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mental-baja.md",
+      "title": "Gedung Bertingkat dan Mental Baja Penghuni Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.514259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mikroskop.md",
+      "title": "Misteri Mikroskop dan Lift yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.514259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mimpi-buruk.md",
+      "title": "Lift yang Selalu Berhenti di Lantai Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.515555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-mimpi.md",
+      "title": "Gedung Bertingkat dan Seni Mimpi yang Tak Sengaja",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.516237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-miniatur-hewan-plastik.md",
+      "title": "Misteri Gedung Bertingkat dan Kumpulan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.516752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-minuman-non-alkohol.md",
+      "title": "Pertarungan Minuman Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.516752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-minuman-soda.md",
+      "title": "Soda Tower dan Perseteruan Lift Tanpa Akhir",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.517754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-minyak-angin.md",
+      "title": "Minyak Angin di Puncak Gedung Tak Bertuan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.518094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-monitor-CRT-hitam-putih.md",
+      "title": "Petualangan di Gedung Kantor Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.518094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-msg-monosodium-glutamat.md",
+      "title": "MSG dan Misteri Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.519097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-mumi-mesir.md",
+      "title": "Mumi di Lantai Tiga Puluh Satu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.519097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-musik-instrumental.md",
+      "title": "Simfoni di Tangga Darurat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.519097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-musim-gugur.md",
+      "title": "Musim Gugur dan Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.520432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-nada-musik.md",
+      "title": "Simfoni di Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.520432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-nafsu-makan.md",
+      "title": "Lift dan Kafe Tersembunyi di Lantai 243",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.521434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-nasi.md",
+      "title": "Misteri Nasi di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.521434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-naskah-kuno.md",
+      "title": "Misteri Lift yang Tidak Menuju ke Mana-Mana",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.522182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-nelayan.md",
+      "title": "Gedung Bertingkat dan Nelayan yang Kelewat Kompetitif",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.522182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-nostalgia.md",
+      "title": "Menara Kenangan yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.522182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-novel-klasik.md",
+      "title": "Misteri Lift yang Tak Pernah Sampai ke Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.523184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-obat-batuk-sirup.md",
+      "title": "Gedung Bertingkat yang Batuk-Batuk",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.523184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-obat-nyamuk.md",
+      "title": "Serangan Obat Nyamuk di Lantai Tiga Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.524561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-olahraga-tinju.md",
+      "title": "Pertarungan Tinju di Lantai Ke-42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.524561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-otak-yang-cerdas.md",
+      "title": "Otak Cerdas di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.524561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Unik di Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.526056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-papan-reklame.md",
+      "title": "Mimpi Gedung Bertingkat yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.526056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-paracetamol.md",
+      "title": "Misteri Gedung Bertingkat dan Keajaiban Paracetamol",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.527236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-pasar-tradisional.md",
+      "title": "Antara Lift yang Tak Pernah Kembali dan Pasar yang Selalu Ada",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.527236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-pedang-plastik.md",
+      "title": "Pertarungan Akbar di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.527236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pejalan-kaki.md",
+      "title": "Kebingungan di Antara Gedung dan Jalan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.528515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-pelangi-sore.md",
+      "title": "Konspirasi Pelangi di Atas Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.528515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pembaca-berita.md",
+      "title": "Drama Kaca Pecah dan Pembaca Berita yang Terjebak",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.528515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-penemuan-bersejarah.md",
+      "title": "Misteri Lift ke Lantai 119",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.529933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pengetahuan-trivia.md",
+      "title": "Misteri Lift Gedung Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.529933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-penggemukan-ternak.md",
+      "title": "Gedung Bertingkat dan Revolusi Penggemukan Ternak",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.530826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-penghuni-apartemen.md",
+      "title": "Misteri Lift Tujuh Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.531327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-penghuni-gua.md",
+      "title": "Gedung Bertingkat dan Klub Gua Modern",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.531327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-penjual-kaki-lima.md",
+      "title": "Konflik Penjual Kaki Lima dan Gedung Bertingkat yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.532245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-penyakit-karangan.md",
+      "title": "Teka-teki Gedung Bertingkat dan Epidemi Karangan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.532245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-penyu.md",
+      "title": "Penyu di Tengah Kota dan Misteri Lift yang Tidak Menuju ke Mana-Mana",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.532245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-perang-makanan.md",
+      "title": "Perang Makanan di Gedung Bertingkat dengan Aturan yang Tidak Bisa Dipahami",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.533676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Lift Paling Sial di Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.533676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-perbaikan-jalan.md",
+      "title": "Gedung Bertingkat yang Hampir Lulus Kursus Perbaikan Jalan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.534704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-perbaikan-rumah.md",
+      "title": "Misteri Tangga yang Tak Menuju Ke Mana-Mana",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.534704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Beton dan Lift yang Tidak Bisa Diandalkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.534704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-perikanan.md",
+      "title": "Lift ke 23 dan Sekotak Ikan Sardin",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.536017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-perisa-makanan-buatan.md",
+      "title": "Rasa Buatan di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.536017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-perjalaman-antariksa.md",
+      "title": "Lift yang Mengantar ke Bulan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.536017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-perjalanan-darat.md",
+      "title": "Lift Misterius dan Bus Tak Berhenti",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.537019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-perjalanan-laut.md",
+      "title": "Misteri Lift yang Selalu Menuju Samudra",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.537019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-perjalanan-udara.md",
+      "title": "Konspirasi Lift dan Maskapai Bertarif Murah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.538246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-permainan-kartu.md",
+      "title": "Kasino Langit di Lantai Empat Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.538246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-permainan-sulap.md",
+      "title": "Trik Sulap di Gedung yang Tidak Pernah Selesai Dibangun",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.538246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-permainan-ular-tangga.md",
+      "title": "Tangga Menuju Kekalutan di Gedung 72 Lantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.540001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-permen-coklat.md",
+      "title": "Misteri Lantai Dua Puluh Enam",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.540001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru yang Mengubah Nasib Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.541003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Tangga Darurat antar Kementerian",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.541003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-persilangan-hewan-antar-spesies.md",
+      "title": "Gedung Bertingkat dan Kucing-Bebek yang Berbisnis Properti",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.541003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan yang Berantakan dan Gedung yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.542270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pesawat-antik.md",
+      "title": "Gedung Bertingkat dan Pesawat Antik: Sebuah Komedi Ketinggian",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.542270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pesta-tidak-jelas.md",
+      "title": "Pesta di Lantai Tiga Puluh Satu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.543273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-peta-dunia.md",
+      "title": "Rahasia di Lantai 83 dan Insiden Peta Dunia Terbuka",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.543273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-petir-menyambar.md",
+      "title": "Petir, Gedung Bertingkat, dan Sekelompok Ahli yang Terlalu Pintar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.543273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-piano.md",
+      "title": "Konspirasi Lift dan Piano yang Salah Tempat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.544637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pikiran.md",
+      "title": "Pikiran Yang Berputar di Lantai Dua Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.544637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pintu-gerbang.md",
+      "title": "Misteri Lift dan Gerbang yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.544637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-piring-terbang.md",
+      "title": "Menara Kantor dan Piring Terbang yang Salah Parkir",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.545951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-pisau.md",
+      "title": "Pisau, Gedung Bertingkat, dan Pemotong Kue Terbaik di Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.545951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pistol-air.md",
+      "title": "Kehebohan Di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.546953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pizza.md",
+      "title": "Misteri Pizza Tertinggi di Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.547284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-plester-luka.md",
+      "title": "Lift yang Bingung dan Plester Luka yang Berbicara Diam-diam",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.547284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pohon-tertinggi.md",
+      "title": "Persaingan Absurditas Gedung Bertingkat dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.548285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-politik-nasional.md",
+      "title": "Gedung Bertingkat yang Menyusun Kabinet",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.548285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-pomade.md",
+      "title": "Misteri Pomade di Lantai Ke-27",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.549286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Gedung Bertingkat dengan Masalah yang Tidak Diduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.549650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-printer-makanan-3D.md",
+      "title": "Gedung Bertingkat dan Masalah Serius Printer Makanan 3D",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.549650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-procrastination.md",
+      "title": "Lift Menuju Puncak Penundaan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.550652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-protein-shake.md",
+      "title": "Misteri Gedung Bertingkat dan Protein Shake yang Tidak Seimbang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.550652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-pupuk-kandang.md",
+      "title": "Gedung Bertingkat dengan Aroma Revolusi Pertanian",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.551838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-putri-duyung.md",
+      "title": "Ketika Putri Duyung Menyewa Penthouse",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.552770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-rakit.md",
+      "title": "Rakit di Lantai Tiga Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.552770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rambu-lalu-lintas-baru.md",
+      "title": "Kaca Gedung dan Rambu Ajaib yang Mengubah Lalu Lintas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.552770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-rambut-palsu.md",
+      "title": "Konspirasi Rambut Palsu di Lantai Empat Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.554098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-ramuan-minuman.md",
+      "title": "Kompetisi Minuman Rahasia di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.554098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-ransum-makanan.md",
+      "title": "Menara Ransum dan Rahasia di Lantai Ketigabelas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.555099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rasa-malas.md",
+      "title": "Sebuah Gedung Bertingkat dan Rapuhnya Komitmen Manusia Modern",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.555099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-rasa-penasaran.md",
+      "title": "Misteri Lift yang Selalu Naik",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.556008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rasi-bintang.md",
+      "title": "Observatorium Rahasia di Lantai 67",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.556008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rawa-yang-seram.md",
+      "title": "Gedung Bertingkat di Tengah Rawa dan Masalah Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.556008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-rejeki-nomplok.md",
+      "title": "Lift Terkutuk dan Rejeki yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.557010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-reklamasi-pantai.md",
+      "title": "Gedung Bertingkat yang Berpikir Bahwa Ia Adalah Pantai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.557010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rempah-rempah.md",
+      "title": "Aroma Misteri di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.558236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rental-kendaraan-aneh.md",
+      "title": "Keajaiban Lift yang Lebih Cepat dari Pikiran",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.558715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-resep-nenek.md",
+      "title": "Masakan Tingkat Kesebelas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.558715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-restoran.md",
+      "title": "Restoran di Puncak yang Harus Selalu Tegak Lurus",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.559717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-ribuan-akun-gmail.md",
+      "title": "Operasi Gedung Gmail",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.560062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-robot.md",
+      "title": "Robot Lift yang Tidak Pernah Lelah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.560558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rumah-kosong.md",
+      "title": "Misteri Lift yang Selalu Sampai di Rumah Kosong",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.560558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-rusa.md",
+      "title": "Rusa di Lantai 78",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.561560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sambal-pedas.md",
+      "title": "Sambal Pedas dan Gedung Bertingkat: Sebuah Insiden Tak Terduga di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.561560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai di Tengah Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.561560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sarung-tangan.md",
+      "title": "Misteri Gedung Bertingkat dan Sarung Tangan yang Melarikan Diri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.562984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-science-fiction.md",
+      "title": "Gedung Pencakar Langit yang Memiliki Lift Menuju Ke Mana Saja",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.562984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sejarah.md",
+      "title": "Gedung Tua dan Konspirasi Elevator yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.562984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sekolah-bagi-calon-supervillain.md",
+      "title": "Gedung Bertingkat yang Tidak Pernah Siap untuk Sekolah Calon Supervillain",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.564591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-selfie.md",
+      "title": "Selfie Terhebat Yang Hampir Menghancurkan Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.564591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-semak-belukar.md",
+      "title": "Misteri Semak Belukar di Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.565520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-semboyan-perusahaan.md",
+      "title": "Filosofi Lift dan Pertarungan Semboyan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.565520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-senapan-mainan.md",
+      "title": "Perang Sepatu di Lantai Dua Puluh Tujuh",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.565520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-seniman-jalanan.md",
+      "title": "Sebuah Gedung, Seorang Seniman, dan Seribu Tangga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.566988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sepatu-berhak-tinggi.md",
+      "title": "Gedung Bertingkat dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.566988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Gedung Bertingkat Nasional",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.567806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sepeda-onthel.md",
+      "title": "Kejadian Aneh di Lantai 37 dengan Sepeda Onthel",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.568323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-serangan-hama.md",
+      "title": "Perang Semut dan Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.568323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-serangga.md",
+      "title": "Gedung Pencakar Langit yang Menyimpan Rahasia Lebah Kantoran",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.569326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-siaran-radio.md",
+      "title": "Gedung Bertingkat dengan Siaran Radio yang Membingungkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.569690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sinar-laser.md",
+      "title": "Menara Laser dan Konspirasi Lift Tak Berujung",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.569690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-singkongubi.md",
+      "title": "Menara Singkong yang Nyaris Menaklukkan Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.570693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sinyal-asap.md",
+      "title": "Gedung Bertingkat dan Diplomasi Sinyal Asap",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.570693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sirkus.md",
+      "title": "Sirkus di Langit Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.570693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sistem-operasi-DOS.md",
+      "title": "Operasi DOS di Lantai Ke-37",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.572036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sketsa-wajah.md",
+      "title": "Investigasi Tingkat Tinggi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.572036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-skripsi-mahasiswa.md",
+      "title": "Gedung Bertingkat dan Skripsi yang Tak Berujung",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.572036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Gedung Bertingkat yang Tidak Sengaja",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.573368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sound-effects.md",
+      "title": "Misteri Gedung Bertingkat dan Simfoni Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.573886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-spidol-warna.md",
+      "title": "Kejadian Aneh di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.574433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Lift Gedung Bertingkat dan Studi Tur yang Tidak Pernah Sampai ke Lantai Atas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.574966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kambing di Lantai 47",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.574966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-suara-bising.md",
+      "title": "Gedung Bertingkat dan Konspirasi Suara Bising",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.576039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-suara-jangkrik.md",
+      "title": "Gedung Bertingkat dan Sonata Jangkrik yang Mengganggu",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.576605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sumber-energi.md",
+      "title": "Energi Langit dan Gedung yang Tak Mau Duduk",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.576605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sumpit.md",
+      "title": "Gedung Bertingkat, Sumpit, dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.578130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-sungai.md",
+      "title": "Misteri Lift Tersesat dan Sungai yang Salah Arah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.578654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-sunyi-senyap.md",
+      "title": "Gedung Bertingkat yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.578654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-supermarket.md",
+      "title": "Ketika Gedung Bertingkat dan Supermarket Menjadi Rival",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.578654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-supernova-bintang.md",
+      "title": "Ledakan Bintang dan Layanan Parkir Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.580043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-surat-dalam-botol.md",
+      "title": "Gedung Bertingkat dan Rahasia Surat dalam Botol",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.580043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-surplus-panen.md",
+      "title": "Revolusi Kubis di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.581061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-suvenir-wisata.md",
+      "title": "Gedung Bertingkat yang Sedang Jualan Gantungan Kunci",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.581549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-taman-bunga-liar.md",
+      "title": "Kebenaran di Balik Gedung Bertingkat dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.581549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tambak-ikan.md",
+      "title": "Gedung Bertingkat dengan Tambak Ikan di Lantai Empat Belas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.582503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tanaman-karnivora.md",
+      "title": "Kebun Vertikal dan Misteri Lift yang Hilang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.582503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tanaman-langka.md",
+      "title": "Pertemuan Rahasia di Lantai 138",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.583505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Gedung Bertingkat dan Ambisi Genetik yang Mengakar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.583856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tanda-baca-tambahan.md",
+      "title": "Gedung Bertingkat dan Tanda Baca yang Salah Kaprah",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.583856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tanda-tangan.md",
+      "title": "Gedung Bertingkat dan Tanda Tangan yang Mengubah Karier",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.584858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tarian-hujan.md",
+      "title": "Tarian Hujan di Atap Menara Pelangi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.584858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Gedung Bertingkat yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.585873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tata-bahasa.md",
+      "title": "Seminar Tata Bahasa dan Lift yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.585873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-teka-teki.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai ke Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.586790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-telegram.md",
+      "title": "Misteri Telegram dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.586790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-telepati.md",
+      "title": "Konspirasi Lift yang Tak Terdengar",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.586790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-telur-mata-sapi.md",
+      "title": "Keajaiban Sarapan di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.588201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tenaga-nuklir.md",
+      "title": "Menara Energi Atomik dan Kehebohan Lantai 42",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.588201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-teropong.md",
+      "title": "Teropong, Gedung, dan Pria yang Selalu Mengenakan Helm Sepeda",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.588201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tersandung.md",
+      "title": "Gedung Bertingkat yang Mencari Sepatu yang Pas",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.589685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tidur.md",
+      "title": "Tidur di Lantai Tiga Puluh Dua",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.589685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-toko-buku-loak.md",
+      "title": "Misteri Lift yang Tak Pernah Sampai ke Lantai Toko Buku",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.589685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tokoh-figuran.md",
+      "title": "Lift yang Menolak Tujuan Akhir",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.591004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Gedung Bertingkat Memutuskan Nasibmu di Aplikasi",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.591762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-traktiran.md",
+      "title": "Traktiran di Gedung Bertingkat dan Misteri Lift yang Membandel",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.591762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-traktor.md",
+      "title": "Traktor Itu Tidak Pernah Berencana Naik Lift",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.591762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-trenggiling.md",
+      "title": "Trenggiling di Tengah Kota dan Misteri Lift yang Menghilang",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.593101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-tulisan-sandi.md",
+      "title": "Misteri Lantai Ke-13 yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.593101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-turis-dari-planet-lain.md",
+      "title": "Turis Galaksi dan Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.593101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-udara-pegunungan.md",
+      "title": "Menara Angin yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.594103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-ukiran-tangan.md",
+      "title": "Misteri Gedung Bertingkat dengan Ukiran Tangan yang Memusingkan",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.594103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-vampir.md",
+      "title": "Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.595424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-vitamin-C.md",
+      "title": "Gedung Bertingkat yang Memburu Vitamin C",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.595424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-waktu.md",
+      "title": "Gedung Bertingkat yang Memiliki Jamnya Sendiri",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.595424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-warung-pojok.md",
+      "title": "Misteri Lift dan Warung Pojok",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.596643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai ke Lantai 13",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.597150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-wisata-alam.md",
+      "title": "Petualangan Naik Tangga Menuju Gunung di Tengah Kota",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.597150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-wisata-kota.md",
+      "title": "Tur Misterius di Gedung Bertingkat",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.598152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gedung-bertingkat-zebra.md",
+      "title": "Zebra di Lantai 87",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.598152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gedung-bertingkat-zombie.md",
+      "title": "Zombie di Gedung Bertingkat dengan Ambisi Corporate Ladder",
+      "path": "chatgpt/benda/Gedung Bertingkat/gedung-bertingkat-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.598152+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1794,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1794,
+  "lastUpdated": "2025-05-09T03:21:27.738854+00:00"
+}

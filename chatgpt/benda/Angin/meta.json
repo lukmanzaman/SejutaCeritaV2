@@ -1,0 +1,3512 @@
+{
+  "name": "Angin",
+  "path": "chatgpt/benda/Angin",
+  "files": [
+    {
+      "name": "angin-Ayam.md",
+      "title": "Angin Ayam dan Kompetisi Terkonyol di Dunia",
+      "path": "chatgpt/benda/Angin/angin-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.453921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Balon-Udara.md",
+      "title": "Misteri Angin dan Balon Udara di Festival Udara Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.455132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Ban-Bekas.md",
+      "title": "Misteri Angin Kencang di Tepi Tumpukan Ban Bekas",
+      "path": "chatgpt/benda/Angin/angin-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.455132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Bantal-Guling.md",
+      "title": "Angin Bantal Guling dan Konspirasi Tidur Nasional",
+      "path": "chatgpt/benda/Angin/angin-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.456188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Batu-Bata.md",
+      "title": "Sebuah Batu Bata dan Angin yang Salah Paham",
+      "path": "chatgpt/benda/Angin/angin-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.456188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Bawang-Putih.md",
+      "title": "Kompetisi Angin dan Bawang Putih",
+      "path": "chatgpt/benda/Angin/angin-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.457088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Bebek.md",
+      "title": "Konspirasi Angin dan Bebek dalam Festival Layang-Layang",
+      "path": "chatgpt/benda/Angin/angin-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.457585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Beras.md",
+      "title": "Seminar Beras dan Angin yang Kacau",
+      "path": "chatgpt/benda/Angin/angin-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.457585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Botol-Kaca.md",
+      "title": "Botol yang Menangkap Angin",
+      "path": "chatgpt/benda/Angin/angin-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.458490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Tertiup Angin",
+      "path": "chatgpt/benda/Angin/angin-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.458966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Bunga-Mawar.md",
+      "title": "Ketika Angin dan Mawar Bertarung di Tengah Kota",
+      "path": "chatgpt/benda/Angin/angin-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.458966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Cendol.md",
+      "title": "Angin yang Mengintimidasi dan Cendol yang Menginspirasi",
+      "path": "chatgpt/benda/Angin/angin-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.459970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Cermin.md",
+      "title": "Angin yang Tidak Mau Kerja Sama dan Cermin yang Terlalu Jujur",
+      "path": "chatgpt/benda/Angin/angin-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.459970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Cokelat-Batangan.md",
+      "title": "Angin dan Cokelat: Sebuah Drama Penuh Gula dan Gugatan Hukum",
+      "path": "chatgpt/benda/Angin/angin-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.461024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Daftar-belanja.md",
+      "title": "Perihal Angin yang Membenci Daftar Belanja",
+      "path": "chatgpt/benda/Angin/angin-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.461564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Dasi-Kupu-kupu.md",
+      "title": "Seminar Angin dan Revolusi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Angin/angin-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.461564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Donat.md",
+      "title": "Rahasia Angin Donat di Kampung Angin Mutlak",
+      "path": "chatgpt/benda/Angin/angin-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.461564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Drama-Radio.md",
+      "title": "Siaran Angin dan Misteri Penyiar yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.463368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Ember-air.md",
+      "title": "Strategi Ember dan Angin yang Membingungkan",
+      "path": "chatgpt/benda/Angin/angin-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.463368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Gamelan.md",
+      "title": "Angin yang Berdansa di Tengah Gamelan",
+      "path": "chatgpt/benda/Angin/angin-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.463368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Gelas.md",
+      "title": "Angin yang Terobsesi dengan Koleksi Gelas",
+      "path": "chatgpt/benda/Angin/angin-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.464388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Gudang.md",
+      "title": "Gudang yang Menghantui Angin",
+      "path": "chatgpt/benda/Angin/angin-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.464388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Halaman-rumah.md",
+      "title": "Angin yang Tahu Segalanya",
+      "path": "chatgpt/benda/Angin/angin-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.465413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Ikan-tuna.md",
+      "title": "Angin yang Terlalu Penasaran dan Ikan Tuna yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Angin/angin-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.465413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Jalan-Setapak.md",
+      "title": "Angin dan Jalan Setapak yang Mengubah Takdir",
+      "path": "chatgpt/benda/Angin/angin-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.466445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Jam-Dinding.md",
+      "title": "Angin yang Menyabotase Jadwal Ketepatan Waktu",
+      "path": "chatgpt/benda/Angin/angin-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.466445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Jendela.md",
+      "title": "Strategi Jendela dan Angin yang Gagal Elegan",
+      "path": "chatgpt/benda/Angin/angin-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.467553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Jeruk.md",
+      "title": "Misteri Angin Jeruk di Desa Cikrak",
+      "path": "chatgpt/benda/Angin/angin-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.468028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kacang.md",
+      "title": "Misteri Kacang yang Tertiup Angin",
+      "path": "chatgpt/benda/Angin/angin-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.468028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kalkulator.md",
+      "title": "Angin, Kalkulator, dan Kompetisi yang Tidak Disangka",
+      "path": "chatgpt/benda/Angin/angin-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.469030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kambing.md",
+      "title": "Angin, Kambing, dan Masalah Kecil Bernama Logika",
+      "path": "chatgpt/benda/Angin/angin-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.469030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kasur.md",
+      "title": "Teori Konspirasi Angin dan Kasur",
+      "path": "chatgpt/benda/Angin/angin-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.469030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kebun-binatang.md",
+      "title": "Kebun Binatang Angin dan Misteri Bulu yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.470251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Keju.md",
+      "title": "Keju yang Tertiup Angin dan Kompetisi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Angin/angin-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.470816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kendi-Tanah-Liat.md",
+      "title": "Rahasia Angin dan Kendi di Desa Pelintir",
+      "path": "chatgpt/benda/Angin/angin-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.470816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kentang-Goreng.md",
+      "title": "Strategi Kentang Goreng Anti Angin",
+      "path": "chatgpt/benda/Angin/angin-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.471850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kerajinan-tangan.md",
+      "title": "Kompetisi Rajutan Angin di Desa Tertidur",
+      "path": "chatgpt/benda/Angin/angin-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.472349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Keranjang.md",
+      "title": "Keranjang Dan Angin Yang Membawa Bencana Piknik",
+      "path": "chatgpt/benda/Angin/angin-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.472349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kereta-Api.md",
+      "title": "Kereta Api, Angin, dan Keberuntungan yang Tersesat",
+      "path": "chatgpt/benda/Angin/angin-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.473217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Kertas.md",
+      "title": "Angin dan Kertas yang Mengubah Nasib",
+      "path": "chatgpt/benda/Angin/angin-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.473217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kipas-Angin.md",
+      "title": "Konspirasi Angin Liar di Balik Kipas Angin",
+      "path": "chatgpt/benda/Angin/angin-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.474446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kopi-Bubuk.md",
+      "title": "Angin Kencang dan Konspirasi Kopi Bubuk",
+      "path": "chatgpt/benda/Angin/angin-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.474446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Korek-Api.md",
+      "title": "Korek Api yang Hilang di Tengah Angin Kencang",
+      "path": "chatgpt/benda/Angin/angin-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.474446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kue-lebaran.md",
+      "title": "Strategi Angin Lebaran dan Kue yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Angin/angin-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.475465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Kunci-Gembok.md",
+      "title": "Misteri Angin dan Gembok yang Membandel",
+      "path": "chatgpt/benda/Angin/angin-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.476333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Lampu-Minyak.md",
+      "title": "Konferensi Angin dan Lampu Minyak",
+      "path": "chatgpt/benda/Angin/angin-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.476833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Lem-Uhu.md",
+      "title": "Petualangan Angin dan Lem Uhu di Seminar Teknologi Ramah Lingkungan",
+      "path": "chatgpt/benda/Angin/angin-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.477374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Lilin.md",
+      "title": "Malam Misterius di Desa Angin Kencang",
+      "path": "chatgpt/benda/Angin/angin-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.477374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Lonceng.md",
+      "title": "Konspirasi Lonceng dan Angin di Desa Berisik",
+      "path": "chatgpt/benda/Angin/angin-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.477374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Madu-Murni.md",
+      "title": "Berburu Resep Rahasia Angin dan Madu Murni",
+      "path": "chatgpt/benda/Angin/angin-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.478450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Mainan-Anak-anak.md",
+      "title": "Angin, Mainan, dan Sebuah Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Angin/angin-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.479221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Mangga.md",
+      "title": "Angin yang Membenci Mangga di Perkebunan Pak Darno",
+      "path": "chatgpt/benda/Angin/angin-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.479784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Meja.md",
+      "title": "Konspirasi Meja dan Angin di Kantor Pusat",
+      "path": "chatgpt/benda/Angin/angin-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.480416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Menu-sarapan.md",
+      "title": "Sarapan Angin di Desa Kipas Kencang",
+      "path": "chatgpt/benda/Angin/angin-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.480416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Mie-Instan.md",
+      "title": "Angin Kencang dan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Angin/angin-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.481418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Nanas-Kaleng.md",
+      "title": "Misteri di Balik Kompetisi Angin dan Nanas Kaleng",
+      "path": "chatgpt/benda/Angin/angin-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.481418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Nyamuk.md",
+      "title": "Angin Versus Nyamuk: Sebuah Perang yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.481418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Obeng.md",
+      "title": "Misteri Obeng dan Angin yang Pemarah",
+      "path": "chatgpt/benda/Angin/angin-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.481418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Oreo.md",
+      "title": "Misteri Angin Oreo di Desa Angin Sejuk",
+      "path": "chatgpt/benda/Angin/angin-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.482744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Pakan-Ternak.md",
+      "title": "Rahasia Angin dan Ransum Ayam yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Angin/angin-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.483680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Paku.md",
+      "title": "Paku, Angin, dan Misteri dalam Lomba Layang-Layang",
+      "path": "chatgpt/benda/Angin/angin-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.483680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Panci.md",
+      "title": "Panci yang Mengejar Angin: Sebuah Karya dalam Absurdisme Logis",
+      "path": "chatgpt/benda/Angin/angin-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.484564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Patung.md",
+      "title": "Patung dan Angin yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Angin/angin-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.485054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Pelelangan.md",
+      "title": "Lelang Angin dan Rahasia Kebahagiaan yang Tertiup",
+      "path": "chatgpt/benda/Angin/angin-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.485054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Permen-Karet.md",
+      "title": "Angin yang Membenci Permen Karet",
+      "path": "chatgpt/benda/Angin/angin-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.486056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Piring.md",
+      "title": "Angin Sepoi dan Piring Terbang di Desa Angin-Anginan",
+      "path": "chatgpt/benda/Angin/angin-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.486056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Pisang.md",
+      "title": "Operasi Pisang dan Angin Puyuh yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.487533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Pohon-kelapa.md",
+      "title": "Angin dan Pohon Kelapa yang Tak Punya Waktu untuk Drama",
+      "path": "chatgpt/benda/Angin/angin-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.487533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Roti-Bakar.md",
+      "title": "Angin Roti dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Angin/angin-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.488552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Roti-Tawar.md",
+      "title": "Konspirasi Angin dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Angin/angin-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.488552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Sabun.md",
+      "title": "Angin Sabun dan Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.489727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Konspirasi Angin di Pasar Minggu",
+      "path": "chatgpt/benda/Angin/angin-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.489727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sapi.md",
+      "title": "Misteri Angin yang Benci Sapi",
+      "path": "chatgpt/benda/Angin/angin-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.490729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Sapu-Lidi.md",
+      "title": "Kompetisi Nasional Menyapu Angin",
+      "path": "chatgpt/benda/Angin/angin-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.490729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Selai-Kacang.md",
+      "title": "Misteri Angin dan Selai Kacang di Tengah Padang Rumput",
+      "path": "chatgpt/benda/Angin/angin-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.490729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Selang-Air.md",
+      "title": "Ketika Angin dan Selang Air Bersekongkol di Kebun Pak Jono",
+      "path": "chatgpt/benda/Angin/angin-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.492139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Semangka.md",
+      "title": "Semangka, Angin, dan Misteri Kecepatan Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.492604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sendok-garpu.md",
+      "title": "Angin yang Mencuri Sendok Garpu",
+      "path": "chatgpt/benda/Angin/angin-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.492604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sepatu.md",
+      "title": "Angin dan Sepatu di Tengah Konspirasi Kompetisi Lari",
+      "path": "chatgpt/benda/Angin/angin-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.492604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Setrika.md",
+      "title": "Desain Ulang Peradaban dengan Angin dan Setrika",
+      "path": "chatgpt/benda/Angin/angin-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.493876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sikat-Gigi.md",
+      "title": "Angin dan Sikat Gigi: Sebuah Insiden yang Tak Terelakkan",
+      "path": "chatgpt/benda/Angin/angin-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.493876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sisir.md",
+      "title": "Angin Berkencan dengan Sisir di Kota Pelintir",
+      "path": "chatgpt/benda/Angin/angin-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.494824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Sofa.md",
+      "title": "Angin dan Sofa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Angin/angin-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.494824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Sosis.md",
+      "title": "Angin Sosis dan Misteri Festival Barbekyu",
+      "path": "chatgpt/benda/Angin/angin-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.494824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Sprei.md",
+      "title": "Sprei yang Terbang ke Langit dan Misteri Angin Timur",
+      "path": "chatgpt/benda/Angin/angin-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.496142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Susu-Kaleng.md",
+      "title": "Petualangan Angin dan Susu Kaleng di Desa Angin Ribut",
+      "path": "chatgpt/benda/Angin/angin-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.496854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Tanaman-hias.md",
+      "title": "Persekongkolan Rahasia Angin dan Tanaman Hias",
+      "path": "chatgpt/benda/Angin/angin-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.496854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Tas-Sekolah.md",
+      "title": "Angin, Tas Sekolah, dan Kompetisi Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin/angin-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.497855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Teh-Hijau.md",
+      "title": "Teh Hijau, Angin, dan Konspirasi di Bukit Sersan",
+      "path": "chatgpt/benda/Angin/angin-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.497855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-Telur-Asin.md",
+      "title": "Angin, Telur Asin, dan Rahasia Kompetisi Musiman di Desa Bayu",
+      "path": "chatgpt/benda/Angin/angin-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.497855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Tempe-Bacem.md",
+      "title": "Angin dan Tempe Bacem dalam Misteri Kuliner Desa Geblusuk",
+      "path": "chatgpt/benda/Angin/angin-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.499451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Terompet.md",
+      "title": "Misteri Angin dan Terompet yang Mengubah Hidup",
+      "path": "chatgpt/benda/Angin/angin-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.499451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Topi-Jerami.md",
+      "title": "Angin yang Tidak Pernah Belajar Etika",
+      "path": "chatgpt/benda/Angin/angin-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.499451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Uang-receh.md",
+      "title": "Angin Kencang dan Uang Receh yang Mengubah Nasib",
+      "path": "chatgpt/benda/Angin/angin-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.501180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Udang-Goreng.md",
+      "title": "Udang Goreng dan Angin, Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.501180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Wortel.md",
+      "title": "Konspirasi Angin dan Wortel di Ladang Pak Totok",
+      "path": "chatgpt/benda/Angin/angin-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.502143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-Yoghurt.md",
+      "title": "Angin dan Yoghurt dalam Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Angin/angin-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.502625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-action-figure.md",
+      "title": "Angin yang Berkonspirasi di Toko Mainan",
+      "path": "chatgpt/benda/Angin/angin-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.502625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-akrobat.md",
+      "title": "Pertunjukan Akrobatik Angin Paling Nyeleneh di Dunia",
+      "path": "chatgpt/benda/Angin/angin-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.502625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-akuarium.md",
+      "title": "Misteri Angin yang Membenci Akuarium",
+      "path": "chatgpt/benda/Angin/angin-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.503627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-album-foto.md",
+      "title": "Angin yang Mengungkap Rahasia Album Foto Keluarga",
+      "path": "chatgpt/benda/Angin/angin-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.503627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-alien-miskroskopis.md",
+      "title": "Revolusi Mikroskopis di Tengah Angin Kencang",
+      "path": "chatgpt/benda/Angin/angin-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.504627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-alternatif-dari-internet.md",
+      "title": "Solusi Angin Digital untuk Dunia Nyata",
+      "path": "chatgpt/benda/Angin/angin-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.505802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-alun-alun.md",
+      "title": "Misteri Angin yang Tak Mau Berunding di Alun-Alun",
+      "path": "chatgpt/benda/Angin/angin-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.506284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-alur-cerita.md",
+      "title": "Angin yang Menolak Berhembus di Kota Angka Empat",
+      "path": "chatgpt/benda/Angin/angin-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.506779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-anggota-DPR.md",
+      "title": "Angin Kebijakan dan Anggota DPR yang Tersapu Logika",
+      "path": "chatgpt/benda/Angin/angin-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.506779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-angin-ribut.md",
+      "title": "Rahasia di Balik Angin Ribut dan Tukang Cukur yang Lari Pagi",
+      "path": "chatgpt/benda/Angin/angin-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.507654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-anjing-laut.md",
+      "title": "Petualangan Angin dan Anjing Laut",
+      "path": "chatgpt/benda/Angin/angin-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.508176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-arsip-digital.md",
+      "title": "Arsip Digital dan Angin yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Angin/angin-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.508638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Terbang Bersama Angin",
+      "path": "chatgpt/benda/Angin/angin-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.508638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-asam-cuka.md",
+      "title": "Angin dan Asam Cuka Menyelamatkan Hari",
+      "path": "chatgpt/benda/Angin/angin-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.509640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-asuransi-yang-tidak-umum.md",
+      "title": "Angin dan Polis Asuransi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Angin/angin-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.509640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-audisi-superhero.md",
+      "title": "Angin Berhembus di Audisi Paling Kacau",
+      "path": "chatgpt/benda/Angin/angin-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.509640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-awan-mendung.md",
+      "title": "Angin, Awan Mendung, dan Misteri Kartu Nama yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.510640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ayam-goreng.md",
+      "title": "Ayam Goreng yang Diterbangkan Angin dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Angin/angin-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.510640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-badai-salju.md",
+      "title": "Angin yang Memiliki Agenda Rahasia",
+      "path": "chatgpt/benda/Angin/angin-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.510640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bajak-laut.md",
+      "title": "Bajak Laut dan Angin yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin/angin-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.512175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-baju-baru.md",
+      "title": "Misteri Angin dan Baju Baru",
+      "path": "chatgpt/benda/Angin/angin-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.512175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-baju-bekas.md",
+      "title": "Angin, Baju Bekas, dan Misteri di Balik Perburuan Diskon",
+      "path": "chatgpt/benda/Angin/angin-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.512175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-baju-hazmat.md",
+      "title": "Konferensi Angin dan Baju Hazmat di Pelabuhan Angin Kencang",
+      "path": "chatgpt/benda/Angin/angin-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.513177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bakso.md",
+      "title": "Bakso Angin dan Rahasia Kompetisi Kuliner",
+      "path": "chatgpt/benda/Angin/angin-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.513177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-balsem-gosok.md",
+      "title": "Perang Dingin antara Angin dan Balsem Gosok",
+      "path": "chatgpt/benda/Angin/angin-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.514339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-banjir.md",
+      "title": "Seminar Nasional Angin dan Banjir: Sebuah Kesalahan Alam",
+      "path": "chatgpt/benda/Angin/angin-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.514339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pernak-Pernik Angin dan Kebingungan Barang Online",
+      "path": "chatgpt/benda/Angin/angin-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.515568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-barang-retro.md",
+      "title": "Pemberontakan Kipas Angin Retro di Kota Angin Abadi",
+      "path": "chatgpt/benda/Angin/angin-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.516099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-barang-teraneh-yang-dijual-online.md",
+      "title": "Angin, Barang Aneh, dan Keajaiban yang Dipasarkan",
+      "path": "chatgpt/benda/Angin/angin-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.516099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bayangan.md",
+      "title": "Misteri Kompetisi Angin dan Bayangan",
+      "path": "chatgpt/benda/Angin/angin-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.517102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bedak-talkum.md",
+      "title": "Misteri Angin Bedak dan Kompetisi Kosmetik Terhebat",
+      "path": "chatgpt/benda/Angin/angin-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.517437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bekal-makanan.md",
+      "title": "Piknik di Bukit Angin",
+      "path": "chatgpt/benda/Angin/angin-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.517959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bekal-piknik.md",
+      "title": "Piknik di Tengah Angin yang Punya Agenda Sendiri",
+      "path": "chatgpt/benda/Angin/angin-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.517959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-belalang.md",
+      "title": "Petualangan Belalang dan Angin di Ladang Jagung",
+      "path": "chatgpt/benda/Angin/angin-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.517959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-belanja-bulanan.md",
+      "title": "Angin yang Membenci Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Angin/angin-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.518961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-benda-luar-angkasa-supermassive.md",
+      "title": "Penemuan Angin yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin/angin-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.518961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berenang.md",
+      "title": "Klub Renang dan Angin Poyang",
+      "path": "chatgpt/benda/Angin/angin-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.520252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-berita-dunia.md",
+      "title": "Angin yang Menerjemahkan Berita Dunia",
+      "path": "chatgpt/benda/Angin/angin-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.520252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berjalan-mundur.md",
+      "title": "Parade Angin dan Langkah Mundur",
+      "path": "chatgpt/benda/Angin/angin-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.521253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berkedip.md",
+      "title": "Angin Berkedip dan Misteri yang Mengudara",
+      "path": "chatgpt/benda/Angin/angin-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.521253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berkemah.md",
+      "title": "Perkemahan dan Angin Berkepribadian yang Terlalu Serius",
+      "path": "chatgpt/benda/Angin/angin-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.522183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berkeringat.md",
+      "title": "Angin Kencang dan Keringat yang Membingungkan",
+      "path": "chatgpt/benda/Angin/angin-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.522183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-berlari.md",
+      "title": "Lomba Lari Melawan Angin Takdir",
+      "path": "chatgpt/benda/Angin/angin-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.523245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bernyanyi.md",
+      "title": "Konser Angin Timur di Bukit Tertinggi",
+      "path": "chatgpt/benda/Angin/angin-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.523245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bersih-bersih-mingguan.md",
+      "title": "Angin Rabu dan Konspirasi Debu",
+      "path": "chatgpt/benda/Angin/angin-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.524346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bersin.md",
+      "title": "Konspirasi Angin dan Bersin di Desa Lempoh",
+      "path": "chatgpt/benda/Angin/angin-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.524346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-beruang.md",
+      "title": "Angin Berulah dan Beruang yang Tersinggung",
+      "path": "chatgpt/benda/Angin/angin-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.525348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bicara-cepat.md",
+      "title": "Rahasia Angin yang Selalu Tahu Lebih Dulu",
+      "path": "chatgpt/benda/Angin/angin-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.525695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bintang-jatuh.md",
+      "title": "Strategi Angin dan Bintang Jatuh untuk Menangkap Keabadian",
+      "path": "chatgpt/benda/Angin/angin-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.525695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bintang-laut.md",
+      "title": "Angin yang Bercanda dan Konferensi Bintang Laut",
+      "path": "chatgpt/benda/Angin/angin-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.525695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-biografi.md",
+      "title": "Angin yang Membongkar Biografi",
+      "path": "chatgpt/benda/Angin/angin-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.526956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bioluminescence.md",
+      "title": "Misteri Angin Berbisik dan Cahaya Alam Ajaib",
+      "path": "chatgpt/benda/Angin/angin-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.527649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-biskuit.md",
+      "title": "Kompetisi Biskuit dan Angin yang Membingungkan",
+      "path": "chatgpt/benda/Angin/angin-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.528159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bisnis-kripto-abal-abal.md",
+      "title": "Angin dan Kejatuhan Kripto AnginCoin",
+      "path": "chatgpt/benda/Angin/angin-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.528159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bola-plastik.md",
+      "title": "Kejadian Bola Plastik dan Angin yang Memusingkan",
+      "path": "chatgpt/benda/Angin/angin-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.528159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-bonus-pembelian.md",
+      "title": "Bonus Angin di Toko Serba Ada",
+      "path": "chatgpt/benda/Angin/angin-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.529739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-buah-ara.md",
+      "title": "Konspirasi Angin dan Buah Ara di Desa Tumbang Lalang",
+      "path": "chatgpt/benda/Angin/angin-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.529739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-buah-labu.md",
+      "title": "Misteri Angin dan Labu Raksasa",
+      "path": "chatgpt/benda/Angin/angin-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.530713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-buah-segar.md",
+      "title": "Misteri Buah Segar dan Angin yang Berbisik",
+      "path": "chatgpt/benda/Angin/angin-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.531197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-budaya-amerika-americana.md",
+      "title": "Angin yang Membawa Pemilu ke Tennessee",
+      "path": "chatgpt/benda/Angin/angin-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.531670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-budaya-jepang.md",
+      "title": "Festival Layangan dan Samurai Angin",
+      "path": "chatgpt/benda/Angin/angin-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.532239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-budaya-mesir-kuno.md",
+      "title": "Kompetisi Layang-Layang di Kuil Angin Ra",
+      "path": "chatgpt/benda/Angin/angin-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.532886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-budaya-mesopotamia-kuno.md",
+      "title": "Angin Kuno dari Lembah Eufrat",
+      "path": "chatgpt/benda/Angin/angin-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.532886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-budaya-viking.md",
+      "title": "Rahasia Angin Utara dan Helm Viking yang Terbang",
+      "path": "chatgpt/benda/Angin/angin-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.533903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengalahkan Angin yang Selalu Berkonspirasi",
+      "path": "chatgpt/benda/Angin/angin-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.533903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-bulan-purnama.md",
+      "title": "Angin yang Tahu Segalanya di Bawah Terang Bulan",
+      "path": "chatgpt/benda/Angin/angin-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.534896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-burung-bangau.md",
+      "title": "Pertemuan Angin dan Bangau di Tanjung Kegalauan",
+      "path": "chatgpt/benda/Angin/angin-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.535399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-burung-merak.md",
+      "title": "Klub Merak dan Filosofi Angin",
+      "path": "chatgpt/benda/Angin/angin-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.535876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Angin yang Berkonspirasi",
+      "path": "chatgpt/benda/Angin/angin-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.535876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-burung-pemakan-bangkai.md",
+      "title": "Konferensi Angin dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Angin/angin-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.536808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-burung-unta.md",
+      "title": "Burung Unta, Angin, dan Misteri Hari yang Sangat Ribut",
+      "path": "chatgpt/benda/Angin/angin-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.536808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-cabai.md",
+      "title": "Angin Pedas yang Menciptakan Kekacauan di Desa Kalengkung",
+      "path": "chatgpt/benda/Angin/angin-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.536808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-catatan-kecil.md",
+      "title": "Angin dan Konspirasi Catatan Kecil di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Angin/angin-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.537907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-cegukan.md",
+      "title": "Angin dan Cegukan di Tengah Konspirasi Kota Angin",
+      "path": "chatgpt/benda/Angin/angin-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.538730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Angin dan Tugas yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Angin/angin-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.539285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-cerita-pendek.md",
+      "title": "Angin yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin/angin-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.539285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-cerobong-asap.md",
+      "title": "Angin dan Cerobong Asap di Balik Kompetisi Kue Terbang",
+      "path": "chatgpt/benda/Angin/angin-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.540168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Angin Misterius di Festival Kuliner",
+      "path": "chatgpt/benda/Angin/angin-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.540529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-danau.md",
+      "title": "Misteri Angin yang Tersinggung di Tepi Danau",
+      "path": "chatgpt/benda/Angin/angin-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.540529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-daur-ulang.md",
+      "title": "Angin yang Jual Mahal dan Masalah Sampah Plastik",
+      "path": "chatgpt/benda/Angin/angin-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.541532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-desain-font.md",
+      "title": "Tipografi Angin dan Pemberontakan Huruf Miring",
+      "path": "chatgpt/benda/Angin/angin-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.541532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-desain-logo.md",
+      "title": "Angin, Logo, dan Pertemuan Tak Terduga di Festival Desain",
+      "path": "chatgpt/benda/Angin/angin-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.542764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-dinding-tembok.md",
+      "title": "Ketika Angin dan Dinding Tembok Beradu Argumen",
+      "path": "chatgpt/benda/Angin/angin-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.543354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-donasisumbangan.md",
+      "title": "Angin Amal dan Lelang Rambut",
+      "path": "chatgpt/benda/Angin/angin-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.543354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-dosen-filsafat.md",
+      "title": "Paradoks Angin di Tepi Jendela Kelas",
+      "path": "chatgpt/benda/Angin/angin-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.543354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-drama-berseri.md",
+      "title": "Angin yang Menggagalkan Segalanya",
+      "path": "chatgpt/benda/Angin/angin-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.544766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-drama-sekolah.md",
+      "title": "Badai Angin dan Kompetisi Drama Paling Absurd di Sekolah",
+      "path": "chatgpt/benda/Angin/angin-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.544766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-drum-alat-musik.md",
+      "title": "Kompetisi Drum Angin Nasional",
+      "path": "chatgpt/benda/Angin/angin-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.544766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ekonomi-global.md",
+      "title": "Perang Angin dan Ekonomi Dunia",
+      "path": "chatgpt/benda/Angin/angin-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.546153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ensiklopedia.md",
+      "title": "Enigma Angin dan Ensiklopedia",
+      "path": "chatgpt/benda/Angin/angin-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.546153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-es-krim.md",
+      "title": "Angin, Es Krim, dan Teori Konspirasi di Tepi Pantai",
+      "path": "chatgpt/benda/Angin/angin-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.547217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-es-teh.md",
+      "title": "Misteri Angin dan Es Teh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Angin/angin-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.547217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-etalase-toko.md",
+      "title": "Angin dan Strategi Marketing yang Tersesat",
+      "path": "chatgpt/benda/Angin/angin-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.548280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-fairytaledongeng.md",
+      "title": "Sang Raja Angin dan Dongeng Paling Tidak Praktis di Dunia",
+      "path": "chatgpt/benda/Angin/angin-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.549261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-fans-club.md",
+      "title": "Klub Penggemar dan Angin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.549726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-fenomena-pasang-surut.md",
+      "title": "Angin Pasang Surut dan Teka-Teki Kue Pai Misterius",
+      "path": "chatgpt/benda/Angin/angin-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.549726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-film-berbiaya-murah.md",
+      "title": "Produksi Angin dan Rahasia di Balik Film Murah",
+      "path": "chatgpt/benda/Angin/angin-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.550728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-film-kartun.md",
+      "title": "Angin Kencang dan Sutradara Kartun yang Salah Paham",
+      "path": "chatgpt/benda/Angin/angin-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.550728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-firaun-mesir.md",
+      "title": "Angin yang Terlalu Banyak Bicara di Padang Pasir",
+      "path": "chatgpt/benda/Angin/angin-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.550728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-fosil.md",
+      "title": "Fosil Angin dan Konspirasi Prasejarah Modern",
+      "path": "chatgpt/benda/Angin/angin-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.552194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi Angin Dinamis",
+      "path": "chatgpt/benda/Angin/angin-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.552194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-galaksi-bintang.md",
+      "title": "Angin yang Membisikkan Strategi Galaksi",
+      "path": "chatgpt/benda/Angin/angin-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.553193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-game-komputer.md",
+      "title": "Angin yang Memenangkan Turnamen Game Komputer",
+      "path": "chatgpt/benda/Angin/angin-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.553559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gang-kecil.md",
+      "title": "Angin yang Melewati Gang Kecil",
+      "path": "chatgpt/benda/Angin/angin-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.553559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-garam-himalaya.md",
+      "title": "Misteri Angin dan Garam Himalaya yang Mengubah Hidup",
+      "path": "chatgpt/benda/Angin/angin-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.554766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gas-mulia.md",
+      "title": "Persekutuan Rahasia Para Peniup Angin dan Gas Mulia",
+      "path": "chatgpt/benda/Angin/angin-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.554766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Angin yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Angin/angin-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.555768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gaya-hidup-alternatif.md",
+      "title": "Klub Angin dan Keputusan Radikal",
+      "path": "chatgpt/benda/Angin/angin-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.556823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gaya-potongan-rambut.md",
+      "title": "Salon Angin dan Potongan Rambut Sensasional",
+      "path": "chatgpt/benda/Angin/angin-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.557313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gedung-bertingkat.md",
+      "title": "Angin yang Memiliki Gelar Master dalam Arsitektur Perkotaan",
+      "path": "chatgpt/benda/Angin/angin-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.557313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gelembung-sabun.md",
+      "title": "Lomba Gelembung Sabun dan Angin yang Tak Pernah Diundang",
+      "path": "chatgpt/benda/Angin/angin-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.557313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-geografi.md",
+      "title": "Misteri Angin yang Selalu Berhembus dari Timur",
+      "path": "chatgpt/benda/Angin/angin-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.558595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gerakan-lambat.md",
+      "title": "Kecepatan Angin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Angin/angin-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.558595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gerhana-bulan.md",
+      "title": "Angin Malam dan Gerhana yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Angin/angin-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.559597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gerimis.md",
+      "title": "Hari Ketika Angin dan Gerimis Bersepakat",
+      "path": "chatgpt/benda/Angin/angin-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.559597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gitar.md",
+      "title": "Angin, Gitar, dan Kompetisi Paling Tidak Masuk Akal di Desa Tepi Bukit",
+      "path": "chatgpt/benda/Angin/angin-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.559597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-golf-atau-olahraga-mahal-lain.md",
+      "title": "Angin, Golf, dan Konspirasi Topi Panama",
+      "path": "chatgpt/benda/Angin/angin-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.560936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-gosip-selebriti.md",
+      "title": "Angin yang Membawa Rahasia",
+      "path": "chatgpt/benda/Angin/angin-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.561524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-gunung-berapi.md",
+      "title": "Misteri Angin yang Jatuh Cinta pada Gunung Berapi",
+      "path": "chatgpt/benda/Angin/angin-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.562033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-halilintar.md",
+      "title": "Klub Sains Angin Berhalilintar",
+      "path": "chatgpt/benda/Angin/angin-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.562033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-halte-bus.md",
+      "title": "Angin, Halte Bus, dan Misteri Kursi yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.562033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-hantu.md",
+      "title": "Rahasia Angin yang Berbisik di Bukit Hantu",
+      "path": "chatgpt/benda/Angin/angin-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.563317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-harapan.md",
+      "title": "Angin dan Harapan di Tengah Kota yang Sibuk",
+      "path": "chatgpt/benda/Angin/angin-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.563787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-harmonika.md",
+      "title": "Konser Angin Terbesar di Dunia",
+      "path": "chatgpt/benda/Angin/angin-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.563787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-harta-karun.md",
+      "title": "Peta Harta dan Angin yang Sombong",
+      "path": "chatgpt/benda/Angin/angin-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.563787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-helm.md",
+      "title": "Helm dan Angin yang Tidak Mau Kompromi",
+      "path": "chatgpt/benda/Angin/angin-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.565118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-hewan-purba.md",
+      "title": "Angin, Awan, dan Dinosaurus yang Melawan Takdir",
+      "path": "chatgpt/benda/Angin/angin-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.565587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-hujan-es.md",
+      "title": "Misteri Angin dan Hujan Es di Kampung Gerimis",
+      "path": "chatgpt/benda/Angin/angin-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.566050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-hukum-fisika.md",
+      "title": "Angin yang Memilih Sisi dan Fisika yang Tersinggung",
+      "path": "chatgpt/benda/Angin/angin-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.566522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-huruf-huruf-baru-di-alfabet.md",
+      "title": "Semesta Huruf-Huruf Angin",
+      "path": "chatgpt/benda/Angin/angin-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.567012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-hutan-lebat.md",
+      "title": "Angin yang Bersuara dan Kejadian di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Angin/angin-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.567012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-hutan-yang-lebat.md",
+      "title": "Hutan Berbisik dengan Angin yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Angin/angin-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.568244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ikan-asin.md",
+      "title": "Petualangan Angin dan Ikan Asin di Desa Tersesat",
+      "path": "chatgpt/benda/Angin/angin-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.569123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ikan-hias.md",
+      "title": "Angin dan Konferensi Ikan Hias",
+      "path": "chatgpt/benda/Angin/angin-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.569123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ikan-hiu.md",
+      "title": "Angin Kencang dan Hiu yang Salah Paham",
+      "path": "chatgpt/benda/Angin/angin-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.571073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ikan-mas.md",
+      "title": "Angin dan Ikan Mas dalam Kompetisi Memancing yang Penuh Drama",
+      "path": "chatgpt/benda/Angin/angin-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.571556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-isi-dompet.md",
+      "title": "Dompet yang Terbang oleh Sebab Angin",
+      "path": "chatgpt/benda/Angin/angin-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.572078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-isi-kulkas.md",
+      "title": "Angin yang Membuka Rahasia Kulkas",
+      "path": "chatgpt/benda/Angin/angin-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.572561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-isyarat-tangan.md",
+      "title": "Seminar Angin dan Isyarat Tangan yang Penuh Drama",
+      "path": "chatgpt/benda/Angin/angin-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.572561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-iuran-warga.md",
+      "title": "Komite Angin Desa dan Misteri Iuran yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.573551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-jalan-buntu.md",
+      "title": "Jalan Buntu dan Angin yang Berbisik",
+      "path": "chatgpt/benda/Angin/angin-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.573551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-jasa-pencucian.md",
+      "title": "Angin Berbisik dan Mesin Cuci yang Membingungkan",
+      "path": "chatgpt/benda/Angin/angin-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.574609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-jejak-kaki.md",
+      "title": "Jejak Misterius di Tengah Angin yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Angin/angin-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.574609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-joged-dangdut.md",
+      "title": "Fenomena Joged Dangdut Angin Timur",
+      "path": "chatgpt/benda/Angin/angin-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.575610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-junk-food.md",
+      "title": "Angin yang Memburu Donat",
+      "path": "chatgpt/benda/Angin/angin-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.575610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kabut-tebal.md",
+      "title": "Kompetisi Lari Marathon di Tengah Kabut Tebal",
+      "path": "chatgpt/benda/Angin/angin-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.575610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kacamata-baca.md",
+      "title": "Misteri Angin yang Terlalu Pintar",
+      "path": "chatgpt/benda/Angin/angin-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.576984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kacamata.md",
+      "title": "Klub Rahasia Para Pemakai Kacamata",
+      "path": "chatgpt/benda/Angin/angin-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.577488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Terhebat yang Pernah Ditiup Angin",
+      "path": "chatgpt/benda/Angin/angin-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.577488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kamus.md",
+      "title": "Angin dan Kamus yang Menyusahkan Kota Kecil",
+      "path": "chatgpt/benda/Angin/angin-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.578614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kantin-sekolah.md",
+      "title": "Misteri Angin Kencang dan Koki Kantin yang Filosofis",
+      "path": "chatgpt/benda/Angin/angin-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.578614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kantong-baju.md",
+      "title": "Angin dan Kantong Baju yang Jadi Biang Kerok",
+      "path": "chatgpt/benda/Angin/angin-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.579470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kapal-karam.md",
+      "title": "Angin Yang Merasa Tak Pernah Diundang",
+      "path": "chatgpt/benda/Angin/angin-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.579955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kapal-pesiar.md",
+      "title": "Angin Dan Kapal Pesiar Yang Melawan Logika",
+      "path": "chatgpt/benda/Angin/angin-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.580453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kapal-selam.md",
+      "title": "Kapal Selam yang Terjebak Angin Darat",
+      "path": "chatgpt/benda/Angin/angin-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.581051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-karakter-NPC.md",
+      "title": "Angin, NPC, dan Konspirasi Kipas Angin Listrik",
+      "path": "chatgpt/benda/Angin/angin-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.581619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kaset-pita.md",
+      "title": "Angin dan Kaset Pita di Desa Terselip di Punggung Gunung",
+      "path": "chatgpt/benda/Angin/angin-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.581619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-keadaan-distopia.md",
+      "title": "Angin yang Tertawa dan Kota yang Selalu Berbunyi",
+      "path": "chatgpt/benda/Angin/angin-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.581619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-keadaan-utopia.md",
+      "title": "Petualangan Angin di Negeri Tanpa Kesalahan",
+      "path": "chatgpt/benda/Angin/angin-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.583419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kebahagiaan.md",
+      "title": "Kebahagiaan yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin/angin-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.584036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kebijakan-pajak-baru.md",
+      "title": "Angin Pajak dan Kebijakan yang Bertiup Terlalu Kencang",
+      "path": "chatgpt/benda/Angin/angin-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.584036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kebingungan.md",
+      "title": "Angin Misterius yang Mengacaukan Pemilu Desa",
+      "path": "chatgpt/benda/Angin/angin-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.584036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kebosanan.md",
+      "title": "Angin yang Berkonspirasi dengan Kebosanan",
+      "path": "chatgpt/benda/Angin/angin-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.585360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kebun-sayur.md",
+      "title": "Semilir Misteri di Kebun Pak Kadim",
+      "path": "chatgpt/benda/Angin/angin-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.585360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kecambah.md",
+      "title": "Misteri Kecambah yang Melawan Angin",
+      "path": "chatgpt/benda/Angin/angin-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.585360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kedinginan.md",
+      "title": "Ketika Angin Menjadi Alasan untuk Segalanya",
+      "path": "chatgpt/benda/Angin/angin-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.586362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kegalauan.md",
+      "title": "Angin Galau dan Rahasia di Bukit Lembayung",
+      "path": "chatgpt/benda/Angin/angin-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.586362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kegiatan-merambah-pantai.md",
+      "title": "Angin, Pasir, dan Dilema Sepatu Pantai",
+      "path": "chatgpt/benda/Angin/angin-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.587626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kehabisan-persediaan.md",
+      "title": "Angin di Tengah Kehancuran Logistik",
+      "path": "chatgpt/benda/Angin/angin-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.588130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kehausan.md",
+      "title": "Angin yang Haus dan Manusia yang Bingung",
+      "path": "chatgpt/benda/Angin/angin-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.588775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kehidupan-santai.md",
+      "title": "Angin yang Tidak Bisa Diajak Santai",
+      "path": "chatgpt/benda/Angin/angin-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.588775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kekenyangan.md",
+      "title": "Restoran Angin dan Tamu yang Kekenyangan",
+      "path": "chatgpt/benda/Angin/angin-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.589697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kelaparan.md",
+      "title": "Angin Lapar di Desa Angin-Anginan",
+      "path": "chatgpt/benda/Angin/angin-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.590223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kelelawar.md",
+      "title": "Konferensi Angin dan Perjanjian Kelelawar",
+      "path": "chatgpt/benda/Angin/angin-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.590223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang yang Tersapu Angin di Pantai Utara",
+      "path": "chatgpt/benda/Angin/angin-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.590223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kendang-alat-musik.md",
+      "title": "Kompetisi Angin dan Kendang Terbesar di Dunia",
+      "path": "chatgpt/benda/Angin/angin-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.591630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kepanasan.md",
+      "title": "Angin Panas yang Membawa Bencana",
+      "path": "chatgpt/benda/Angin/angin-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.591630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kepiting.md",
+      "title": "Kepiting dan Angin yang Membawa Petualangan",
+      "path": "chatgpt/benda/Angin/angin-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.591630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Petualangan Kerang yang Tak Pernah Menyerah",
+      "path": "chatgpt/benda/Angin/angin-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.593015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-keripik.md",
+      "title": "Misteri Keripik yang Hilang di Tengah Badai Angin",
+      "path": "chatgpt/benda/Angin/angin-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.594224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kerupuk.md",
+      "title": "Angin Kerupuk dan Kompetisi Tanpa Logika",
+      "path": "chatgpt/benda/Angin/angin-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.594224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kesepian.md",
+      "title": "Angin yang Terjebak di Tengah Sepi",
+      "path": "chatgpt/benda/Angin/angin-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.595236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kisah-petualangan.md",
+      "title": "Petualangan di Balik Angin Timur Laut",
+      "path": "chatgpt/benda/Angin/angin-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.595236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kliping-berita.md",
+      "title": "Angin yang Membaca Berita dan Misteri Kliping yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.596263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-koboi.md",
+      "title": "Seorang Koboi dan Angin yang Tak Pernah Mau Diam",
+      "path": "chatgpt/benda/Angin/angin-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.596677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-koleksi-perangko.md",
+      "title": "Angin yang Menari di Antara Perangko",
+      "path": "chatgpt/benda/Angin/angin-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.597136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kombinasi-warna.md",
+      "title": "Klub Angin dan Perkara Pelangi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Angin/angin-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.597830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-komputer-kuantum.md",
+      "title": "Komputer Kuantum Berangin dan Kompetisi Tiupan Tercepat",
+      "path": "chatgpt/benda/Angin/angin-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.598372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kopi-instan.md",
+      "title": "Seminar Kopi Instan dan Misteri Angin Barokah",
+      "path": "chatgpt/benda/Angin/angin-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.598923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kosmetik.md",
+      "title": "Rahasia Angin dan Lipstik yang Tidak Pernah Luntur",
+      "path": "chatgpt/benda/Angin/angin-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.598923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kota-bawah-tanah.md",
+      "title": "Kota di Bawah Tanah dan Angin yang Tak Berhenti",
+      "path": "chatgpt/benda/Angin/angin-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.598923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kriteria-barang-mewah.md",
+      "title": "Peluang Bisnis Angin Premium dan Kegalauan Para Konglomerat",
+      "path": "chatgpt/benda/Angin/angin-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.600482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kuda-terbang.md",
+      "title": "Penerbangan Perdana Klub Angin Berkuda",
+      "path": "chatgpt/benda/Angin/angin-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.601036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kuliner-ekstrim.md",
+      "title": "Kompetisi Kuliner Angin Terbesar di Desa Anginanginan",
+      "path": "chatgpt/benda/Angin/angin-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.601550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kunang-kunang.md",
+      "title": "Misteri Angin yang Membenci Kunang-Kunang",
+      "path": "chatgpt/benda/Angin/angin-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.602035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kura-kura.md",
+      "title": "Kura-Kura dan Angin yang Memutuskan Segalanya",
+      "path": "chatgpt/benda/Angin/angin-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.602523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-kursi-yg-nyaman.md",
+      "title": "Kompetisi Kursi Nyaman dan Angin Terbaik Seantero Desa",
+      "path": "chatgpt/benda/Angin/angin-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.602523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lagu-pengantar-tidur.md",
+      "title": "Lembaga Sertifikasi Angin Nasional dan Skandal Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Angin/angin-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.602523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-lampu-hemat-energi.md",
+      "title": "Teori Konspirasi Angin dan Lampu Hemat Energi di Kota Mersik",
+      "path": "chatgpt/benda/Angin/angin-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.603525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Angin yang Pandai Bernegosiasi",
+      "path": "chatgpt/benda/Angin/angin-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.603525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lauk-pauk.md",
+      "title": "Restoran Angin dan Sebuah Insiden Sarden",
+      "path": "chatgpt/benda/Angin/angin-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.604811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-laut-dalam.md",
+      "title": "Rahasia Angin yang Mengambang di Atas Laut Dalam",
+      "path": "chatgpt/benda/Angin/angin-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.605281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-lelucon.md",
+      "title": "Angin yang Terjebak dalam Kompetisi Lelucon",
+      "path": "chatgpt/benda/Angin/angin-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.605763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lemari-besi.md",
+      "title": "Konspirasi Angin di Balik Lemari Besi",
+      "path": "chatgpt/benda/Angin/angin-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.605763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-libur-panjang.md",
+      "title": "Libur Panjang Dan Angin Yang Selalu Salah",
+      "path": "chatgpt/benda/Angin/angin-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.607019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-lorong-bawah-tanah.md",
+      "title": "Angin yang Tidak Mau Diam di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Angin/angin-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.607019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lukisan-abstrak.md",
+      "title": "Galeri yang Berangin",
+      "path": "chatgpt/benda/Angin/angin-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.608021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lukisan-gua.md",
+      "title": "Angin yang Mengintip Lukisan Gua",
+      "path": "chatgpt/benda/Angin/angin-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.608021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lumba-lumba.md",
+      "title": "Angin dan Lumba-Lumba yang Salah Paham Besar",
+      "path": "chatgpt/benda/Angin/angin-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.608021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-lupa.md",
+      "title": "Angin yang Melupakan Segalanya",
+      "path": "chatgpt/benda/Angin/angin-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.608021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-makan.md",
+      "title": "Restoran Angin Segar",
+      "path": "chatgpt/benda/Angin/angin-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.609354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-makanan-fermentasi.md",
+      "title": "Rapat Darurat di Desa Angin Timur",
+      "path": "chatgpt/benda/Angin/angin-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.609354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-mandi.md",
+      "title": "Mandi yang Tertunda oleh Angin yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin/angin-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.610354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-manusia-masa-depan.md",
+      "title": "Konferensi Angin dan Kesalahpahaman Masa Depan",
+      "path": "chatgpt/benda/Angin/angin-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.610354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-manusia-purba.md",
+      "title": "Persekutuan Angin dan Klan Batu",
+      "path": "chatgpt/benda/Angin/angin-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.611554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-marketing.md",
+      "title": "Strategi Angin untuk Sukses Marketing",
+      "path": "chatgpt/benda/Angin/angin-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.611554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-martabak.md",
+      "title": "Angin Martabak dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Angin/angin-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.612554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Angin yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Angin/angin-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.612554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-matahari-terbenam.md",
+      "title": "Angin dan Matahari Terbenam yang Terlalu Kompetitif",
+      "path": "chatgpt/benda/Angin/angin-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.613680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-matahari-terbit.md",
+      "title": "Pertemuan Angin dan Matahari di Bukit Paling Tidak Strategis",
+      "path": "chatgpt/benda/Angin/angin-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.613680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-matematika.md",
+      "title": "Teorema Angin dan Misteri Perhitungan Arah",
+      "path": "chatgpt/benda/Angin/angin-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.614696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-memasak.md",
+      "title": "Rahasia Resep Rahang Angin",
+      "path": "chatgpt/benda/Angin/angin-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.614696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-membaca-terbalik.md",
+      "title": "Klub Angin dan Kegeniusan Membaca Terbalik",
+      "path": "chatgpt/benda/Angin/angin-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.615735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-membaca.md",
+      "title": "Klub Membaca yang Ditiup Angin",
+      "path": "chatgpt/benda/Angin/angin-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.615735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-mengantuk.md",
+      "title": "Konspirasi Angin Siesta di Desa Pulas",
+      "path": "chatgpt/benda/Angin/angin-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.616787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-mengetik.md",
+      "title": "Angin yang Mengedit Laporan",
+      "path": "chatgpt/benda/Angin/angin-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.616787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-menguap-ngantuk.md",
+      "title": "Misteri Angin yang Mengantuk",
+      "path": "chatgpt/benda/Angin/angin-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.617790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-mental-baja.md",
+      "title": "Angin Kencang di Hari Lomba Mental Baja",
+      "path": "chatgpt/benda/Angin/angin-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.617790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-mikroskop.md",
+      "title": "Misteri Angin yang Terperangkap di Mikroskop",
+      "path": "chatgpt/benda/Angin/angin-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.617790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-mimpi-buruk.md",
+      "title": "Angin yang Memahami Mimpi Buruk",
+      "path": "chatgpt/benda/Angin/angin-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.619259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-mimpi.md",
+      "title": "Angin Malam dan Mimpi yang Terbang ke Selatan",
+      "path": "chatgpt/benda/Angin/angin-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.619259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Angin dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Angin/angin-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.619259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-minuman-non-alkohol.md",
+      "title": "Angin yang Memesan Jus Jeruk",
+      "path": "chatgpt/benda/Angin/angin-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.620686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-minuman-soda.md",
+      "title": "Kompetisi Angin dan Soda: Sebuah Kegilaan Berbusa di Bukit Merah",
+      "path": "chatgpt/benda/Angin/angin-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.620686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-minyak-angin.md",
+      "title": "Ketika Angin Menyusup dan Minyak Angin Mencurigakan",
+      "path": "chatgpt/benda/Angin/angin-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.621689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-monitor-CRT-hitam-putih.md",
+      "title": "Angin Misterius di Balik Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Angin/angin-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.621689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-msg-monosodium-glutamat.md",
+      "title": "Kisah Angin yang Membawa Rasa Umami",
+      "path": "chatgpt/benda/Angin/angin-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.621689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-mumi-mesir.md",
+      "title": "Pelarian Angin dan Mumi yang Menggelikan",
+      "path": "chatgpt/benda/Angin/angin-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.623133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-musik-instrumental.md",
+      "title": "Orkestra Angin dan Simfoni yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.623133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-musim-gugur.md",
+      "title": "Musim Gugur dan Angin yang Terlalu Drama",
+      "path": "chatgpt/benda/Angin/angin-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.624168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-nada-musik.md",
+      "title": "Konser Angin yang Melahirkan Kekacauan Harmonis",
+      "path": "chatgpt/benda/Angin/angin-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.624168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-nafsu-makan.md",
+      "title": "Angin, Nafsu Makan, dan Dilema Sebuah Roti Lapis",
+      "path": "chatgpt/benda/Angin/angin-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.625219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-nasi.md",
+      "title": "Akademi Angin dan Nasi: Revolusi Kuliner yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/benda/Angin/angin-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.625219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-naskah-kuno.md",
+      "title": "Naskah Kuno yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin/angin-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.626128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-nelayan.md",
+      "title": "Angin yang Licik dan Nelayan yang Hampir Menyerah",
+      "path": "chatgpt/benda/Angin/angin-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.626128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-nostalgia.md",
+      "title": "Angin dan Kenangan di Tengah Ketidakmasukakalan",
+      "path": "chatgpt/benda/Angin/angin-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.627321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-novel-klasik.md",
+      "title": "Angin yang Membaca dan Mencuri Waktu",
+      "path": "chatgpt/benda/Angin/angin-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.627321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-obat-batuk-sirup.md",
+      "title": "Konspirasi Angin dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Angin/angin-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.628225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-obat-nyamuk.md",
+      "title": "Satu Malam Bersama Angin dan Obat Nyamuk",
+      "path": "chatgpt/benda/Angin/angin-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.628795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-olahraga-tinju.md",
+      "title": "Kejuaraan Tinju Angin dan Misteri di Balik Sarung Tangan Menggantung",
+      "path": "chatgpt/benda/Angin/angin-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.629287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-otak-yang-cerdas.md",
+      "title": "Rahasia Angin yang Terlalu Pintar",
+      "path": "chatgpt/benda/Angin/angin-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.629287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Angin Cepat dan Pacuan Bekicot Super",
+      "path": "chatgpt/benda/Angin/angin-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.630229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-papan-reklame.md",
+      "title": "Angin, Papan Reklame, dan Teori Konspirasi Paru-Paru",
+      "path": "chatgpt/benda/Angin/angin-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.630229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-paracetamol.md",
+      "title": "Angin di Bukit Paracetamol",
+      "path": "chatgpt/benda/Angin/angin-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.631325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pasar-tradisional.md",
+      "title": "Angin Pintar dan Pasar Tradisional yang Tersesat",
+      "path": "chatgpt/benda/Angin/angin-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.631325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pedang-plastik.md",
+      "title": "Duel Epik di Tengah Angin Kencang",
+      "path": "chatgpt/benda/Angin/angin-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.631325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pejalan-kaki.md",
+      "title": "Misteri Rute Angin dan Pejalan Kaki yang Terobsesi",
+      "path": "chatgpt/benda/Angin/angin-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.632737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pelangi-sore.md",
+      "title": "Kejadian Lelang Aneh di Bukit Pelangi",
+      "path": "chatgpt/benda/Angin/angin-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.632737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pembaca-berita.md",
+      "title": "Laporan Cuaca Angin yang Membangkang",
+      "path": "chatgpt/benda/Angin/angin-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.634049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-penemuan-bersejarah.md",
+      "title": "Rahasia Lenyapnya Sepeda Terbang Angin Pak Sarwono",
+      "path": "chatgpt/benda/Angin/angin-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.634626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pengetahuan-trivia.md",
+      "title": "Klub Trivia Angin dan Efek Samping yang Tidak Terduga",
+      "path": "chatgpt/benda/Angin/angin-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.635130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-penggemukan-ternak.md",
+      "title": "Revolusi Angin dan Sapi Gemuk",
+      "path": "chatgpt/benda/Angin/angin-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.635621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-penghuni-apartemen.md",
+      "title": "Angin yang Menolak Pergi dan Apartemen yang Penuh Drama",
+      "path": "chatgpt/benda/Angin/angin-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.635621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-penghuni-gua.md",
+      "title": "Angin yang Berbisik dan Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Angin/angin-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.636623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-penjual-kaki-lima.md",
+      "title": "Angin yang Terlalu Ambisius dan Pedagang Cilok Terpinggirkan",
+      "path": "chatgpt/benda/Angin/angin-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.636623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-penyakit-karangan.md",
+      "title": "Angin dan Epidemik Karangan yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.636623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-penyu.md",
+      "title": "Penyu yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin/angin-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.638365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-perang-makanan.md",
+      "title": "Festival Angin dan Perang Makanan di Desa Puyuh Kencang",
+      "path": "chatgpt/benda/Angin/angin-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.638365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perayaan-tahun-baru.md",
+      "title": "Angin Tahun Baru yang Tidak Mau Kerja Sama",
+      "path": "chatgpt/benda/Angin/angin-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.639380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-perbaikan-jalan.md",
+      "title": "Angin Kencang dan Jalan yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Angin/angin-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.639380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perbaikan-rumah.md",
+      "title": "Angin yang Selalu Menghalangi Tukang Kayu",
+      "path": "chatgpt/benda/Angin/angin-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.640412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Angin dan Jalan yang Bingung",
+      "path": "chatgpt/benda/Angin/angin-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.640412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perikanan.md",
+      "title": "Perikanan Angin dan Misteri Ombak yang Salah Arah",
+      "path": "chatgpt/benda/Angin/angin-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.641529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-perisa-makanan-buatan.md",
+      "title": "Restoran Angin dan Aroma: Sebuah Kisah Kuliner yang Tak Terlihat",
+      "path": "chatgpt/benda/Angin/angin-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.643125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perjalaman-antariksa.md",
+      "title": "Angin dan Keajaiban Komedi Luar Angkasa",
+      "path": "chatgpt/benda/Angin/angin-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.643706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perjalanan-darat.md",
+      "title": "Petualangan Kipas Angin di Jalan Raya",
+      "path": "chatgpt/benda/Angin/angin-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.643706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-perjalanan-laut.md",
+      "title": "Angin dan Petualangan Laut yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Angin/angin-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.644782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-perjalanan-udara.md",
+      "title": "Seminar Angin dan Burung-Burung yang Tersesat",
+      "path": "chatgpt/benda/Angin/angin-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.645283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-permainan-kartu.md",
+      "title": "Turnamen Kartu di Desa Paling Berangin di Dunia",
+      "path": "chatgpt/benda/Angin/angin-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.645283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-permainan-sulap.md",
+      "title": "Angin Berbisik dan Kartu yang Hilang",
+      "path": "chatgpt/benda/Angin/angin-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.645283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-permainan-ular-tangga.md",
+      "title": "Angin yang Tak Pernah Paham Aturan Permainan",
+      "path": "chatgpt/benda/Angin/angin-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.646747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-permen-coklat.md",
+      "title": "Angin dan Permen Coklat dalam Kompetisi Paling Konyol di Kota",
+      "path": "chatgpt/benda/Angin/angin-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.647257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-permen-rasa-baru.md",
+      "title": "Angin Malam dan Permen Rasa Kegagalan",
+      "path": "chatgpt/benda/Angin/angin-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.647814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-persaingan-antar-kementrian.md",
+      "title": "Angin di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Angin/angin-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.648370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-persilangan-hewan-antar-spesies.md",
+      "title": "Angin dan Seekor Ayam Setengah Kura-Kura yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Angin/angin-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.648926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pesan Angin dan Cinta Pohon Kiwi",
+      "path": "chatgpt/benda/Angin/angin-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.649482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pesawat-antik.md",
+      "title": "Angin di Balik Baling-Baling",
+      "path": "chatgpt/benda/Angin/angin-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.649482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pesta-tidak-jelas.md",
+      "title": "Angin yang Merusak Pesta Teh Tak Bernama",
+      "path": "chatgpt/benda/Angin/angin-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.649482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-peta-dunia.md",
+      "title": "Peta Dunia dan Angin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.651005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-petir-menyambar.md",
+      "title": "Klub Diskusi Cuaca dan Keajaiban Rejeki",
+      "path": "chatgpt/benda/Angin/angin-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.651581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-piano.md",
+      "title": "Konser Piano yang Terkoyak Angin",
+      "path": "chatgpt/benda/Angin/angin-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.652082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pikiran.md",
+      "title": "Pikiran yang Tertiup Angin",
+      "path": "chatgpt/benda/Angin/angin-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.652082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pintu-gerbang.md",
+      "title": "Angin Berhembus dan Pintu Gerbang yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Angin/angin-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.653082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-piring-terbang.md",
+      "title": "Piring Terbang dan Teori Angin-Gelombang di Desa Paling Berangin",
+      "path": "chatgpt/benda/Angin/angin-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.653568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pisau.md",
+      "title": "Konspirasi Angin dan Pisau di Festival Layang-Layang",
+      "path": "chatgpt/benda/Angin/angin-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.654029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pistol-air.md",
+      "title": "Seminar Ilmiah dan Insiden Angin Konyol",
+      "path": "chatgpt/benda/Angin/angin-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.654029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pizza.md",
+      "title": "Angin dan Pizza dalam Perseteruan Terhebat Kota Dangkalan",
+      "path": "chatgpt/benda/Angin/angin-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.655236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-plester-luka.md",
+      "title": "Angin, Plester Luka, dan Konspirasi di Lapangan Golf",
+      "path": "chatgpt/benda/Angin/angin-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.655236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pohon-tertinggi.md",
+      "title": "Pohon yang Ingin Pensiun",
+      "path": "chatgpt/benda/Angin/angin-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.655236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-politik-nasional.md",
+      "title": "Partai Angin dan Revolusi Udara",
+      "path": "chatgpt/benda/Angin/angin-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.656708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-pomade.md",
+      "title": "Kisah Angin yang Menghantui Pomade",
+      "path": "chatgpt/benda/Angin/angin-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.656708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-poster-pengumuman.md",
+      "title": "Angin dan Poster Pengumuman yang Tak Pernah Mau Bekerja Sama",
+      "path": "chatgpt/benda/Angin/angin-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.657779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-printer-makanan-3D.md",
+      "title": "Pertemuan Angin Absurditas dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Angin/angin-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.657779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-procrastination.md",
+      "title": "Ketika Angin Menunda Segalanya",
+      "path": "chatgpt/benda/Angin/angin-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.658854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-protein-shake.md",
+      "title": "Rahasia Protein Shake dan Angin yang Melawan Logika",
+      "path": "chatgpt/benda/Angin/angin-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.658854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-pupuk-kandang.md",
+      "title": "Strategi Angin dan Pupuk Kandang",
+      "path": "chatgpt/benda/Angin/angin-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.660135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-putri-duyung.md",
+      "title": "Angin yang Mencuri Suara Laut",
+      "path": "chatgpt/benda/Angin/angin-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.660624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-rakit.md",
+      "title": "Sebuah Rakitan Angin yang Berakhir di Tengah Perdebatan Filosofis",
+      "path": "chatgpt/benda/Angin/angin-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.661174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Seminar Angin",
+      "path": "chatgpt/benda/Angin/angin-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.661716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rambut-palsu.md",
+      "title": "Perburuan Rambut Palsu di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin/angin-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.662201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ramuan-minuman.md",
+      "title": "Angin Berbisik di Kafe Angan",
+      "path": "chatgpt/benda/Angin/angin-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.662201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ransum-makanan.md",
+      "title": "Ransum Berterbangan dan Angin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.663203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rasa-malas.md",
+      "title": "Angin Malas dan Misteri Lintasan Layang-Layang",
+      "path": "chatgpt/benda/Angin/angin-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.663203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-rasa-penasaran.md",
+      "title": "Perang Dingin di Kampung Angin",
+      "path": "chatgpt/benda/Angin/angin-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.663203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rasi-bintang.md",
+      "title": "Kompetisi Lari Melawan Angin di Bawah Rasi Bintang",
+      "path": "chatgpt/benda/Angin/angin-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.664649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-rawa-yang-seram.md",
+      "title": "Misteri Angin Rawa dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Angin/angin-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.664649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rejeki-nomplok.md",
+      "title": "Angin Tengah Kota dan Uang yang Datang Sendiri",
+      "path": "chatgpt/benda/Angin/angin-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.664649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-reklamasi-pantai.md",
+      "title": "Angin yang Menolak Reklamasi",
+      "path": "chatgpt/benda/Angin/angin-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.665915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rempah-rempah.md",
+      "title": "Angin Berbumbu dan Misteri Seorang Tukang Masak",
+      "path": "chatgpt/benda/Angin/angin-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.665915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rental-kendaraan-aneh.md",
+      "title": "Angin, Kendaraan Aneh, dan Sebuah Kesepakatan yang Tertiup Pergi",
+      "path": "chatgpt/benda/Angin/angin-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.666998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-resep-nenek.md",
+      "title": "Rahasia Angin dan Resep Nenek di Balik Puding Terbang",
+      "path": "chatgpt/benda/Angin/angin-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.666998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-restoran.md",
+      "title": "Restoran Angin Sejuk dan Menu yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Angin/angin-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.668033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribuan-akun-gmail.md",
+      "title": "Konspirasi Angin dan Ribuan Gmail",
+      "path": "chatgpt/benda/Angin/angin-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.668033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-robot.md",
+      "title": "Angin dan Robot di Tengah Krisis Eolokinetik Nasional",
+      "path": "chatgpt/benda/Angin/angin-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.669059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-rumah-kosong.md",
+      "title": "Rumah Kosong yang Selalu Berangin",
+      "path": "chatgpt/benda/Angin/angin-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.669577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-rusa.md",
+      "title": "Angin dan Rusa dalam Persidangan Meteorologi",
+      "path": "chatgpt/benda/Angin/angin-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.670066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sambal-pedas.md",
+      "title": "Kompetisi Angin Sambal Tahunan Desa Melodak",
+      "path": "chatgpt/benda/Angin/angin-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.670890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Angin dan Ninja di Tengah Polemik Festival Layang-Layang",
+      "path": "chatgpt/benda/Angin/angin-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.670890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sarung-tangan.md",
+      "title": "Angin dan Sarung Tangan: Investigasi yang Tertiup Logika",
+      "path": "chatgpt/benda/Angin/angin-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.671892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-science-fiction.md",
+      "title": "Angin yang Menolak Berkompromi",
+      "path": "chatgpt/benda/Angin/angin-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.671892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sejarah.md",
+      "title": "Rahasia Angin dan Sejarah yang Tak Tercatat",
+      "path": "chatgpt/benda/Angin/angin-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.673285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Angin dan Ambisi Jahat",
+      "path": "chatgpt/benda/Angin/angin-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.673793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-selfie.md",
+      "title": "Angin Selfie dan Misteri di Bukit Kembar",
+      "path": "chatgpt/benda/Angin/angin-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.674299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-semak-belukar.md",
+      "title": "Angin dan Semak Belukar yang Menyusun Strategi",
+      "path": "chatgpt/benda/Angin/angin-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.674862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-semboyan-perusahaan.md",
+      "title": "Angin Perubahan dan Semboyan yang Tak Berdaya",
+      "path": "chatgpt/benda/Angin/angin-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.675411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-senapan-mainan.md",
+      "title": "Duel Agung di Bukit Angin",
+      "path": "chatgpt/benda/Angin/angin-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.675973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-seniman-jalanan.md",
+      "title": "Angin dan Seniman Jalanan yang Terjebak dalam Kekacauan",
+      "path": "chatgpt/benda/Angin/angin-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.675973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Angin yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.675973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sepatu-roda.md",
+      "title": "Sepatu Roda, Angin, dan Revolusi Aerodinamis",
+      "path": "chatgpt/benda/Angin/angin-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.677388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Angin, dan Strategi Logistik yang Memutarbalikkan Akal",
+      "path": "chatgpt/benda/Angin/angin-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.677931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-serangan-hama.md",
+      "title": "Angin yang Membawa Kiamat Kecil",
+      "path": "chatgpt/benda/Angin/angin-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.678469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-serangga.md",
+      "title": "Angin Menyusahkan dan Serangga yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.678966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-siaran-radio.md",
+      "title": "Angin Misterius dan Siaran Radio yang Mengguncang Desa",
+      "path": "chatgpt/benda/Angin/angin-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.679463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-sinar-laser.md",
+      "title": "Operasi Rahasia Angin dan Sinar Laser di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Angin/angin-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.679999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-singkongubi.md",
+      "title": "Angin dan Singkong dalam Pertarungan Kuliner Terbesar di Desa Angin Ribut",
+      "path": "chatgpt/benda/Angin/angin-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.679999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sinyal-asap.md",
+      "title": "Angin Yang Terlalu Kekanak-kanakan dan Sinyal Asap Yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin/angin-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.679999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sirkus.md",
+      "title": "Sirkus Angin dan Tuan Pori-Pori",
+      "path": "chatgpt/benda/Angin/angin-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.681392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sistem-operasi-DOS.md",
+      "title": "Angin, DOS, dan Keajaiban yang Tidak Terduga di Gunung Seruni",
+      "path": "chatgpt/benda/Angin/angin-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.681782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-sketsa-wajah.md",
+      "title": "Angin yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Angin/angin-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.682531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-skripsi-mahasiswa.md",
+      "title": "Angin yang Menghapus Bab Tiga",
+      "path": "chatgpt/benda/Angin/angin-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.683060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-soto-jenis-baru.md",
+      "title": "Soto Angin dan Revolusi Kuliner di Warung Pak Juwari",
+      "path": "chatgpt/benda/Angin/angin-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.683637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sound-effects.md",
+      "title": "Angin Berbisik di Balik Ruang Rapat",
+      "path": "chatgpt/benda/Angin/angin-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.684206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-spidol-warna.md",
+      "title": "Klub Angin dan Spidol Warna",
+      "path": "chatgpt/benda/Angin/angin-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.684206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Angin dan Studi Tur yang Tidak Pernah Terlupakan",
+      "path": "chatgpt/benda/Angin/angin-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.684206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius dan Angin yang Berbisik",
+      "path": "chatgpt/benda/Angin/angin-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.685396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-suara-bising.md",
+      "title": "Angin yang Berisik dan Misteri Tiupan Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.685396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-suara-jangkrik.md",
+      "title": "Klub Angin dan Orkestra Jangkrik yang Terlalu Serius",
+      "path": "chatgpt/benda/Angin/angin-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.686692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-sumber-energi.md",
+      "title": "Revolusi Angin dan Rencana Tak Terduga Pak Gunarto",
+      "path": "chatgpt/benda/Angin/angin-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.686692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sumpit.md",
+      "title": "Kompetisi Sumpit Terbang dan Angin yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Angin/angin-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.686692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-sungai.md",
+      "title": "Misteri Angin yang Tersinggung dan Sungai yang Lupa Aliran",
+      "path": "chatgpt/benda/Angin/angin-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.688032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-sunyi-senyap.md",
+      "title": "Bisikan Angin di Tengah Keheningan",
+      "path": "chatgpt/benda/Angin/angin-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.688032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-supermarket.md",
+      "title": "Supermarket Angin dan Misteri Rak 17",
+      "path": "chatgpt/benda/Angin/angin-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.689033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-supernova-bintang.md",
+      "title": "Percikan Bintang dan Rahasia Angin yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Angin/angin-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.689033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Angin yang Kecewa",
+      "path": "chatgpt/benda/Angin/angin-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.689033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-surplus-panen.md",
+      "title": "Angin, Panen, dan Kekacauan di Desa Seribu Gabah",
+      "path": "chatgpt/benda/Angin/angin-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.690486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-suvenir-wisata.md",
+      "title": "Suvenir Angin dari Bukit Kembar",
+      "path": "chatgpt/benda/Angin/angin-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.691032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-taman-bunga-liar.md",
+      "title": "Angin Sejuta Janji di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Angin/angin-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.691540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tambak-ikan.md",
+      "title": "Misteri Angin yang Tidak Mau Berhenti di Tambak Ikan",
+      "path": "chatgpt/benda/Angin/angin-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.692057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tanaman-karnivora.md",
+      "title": "Taman Angin dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Angin/angin-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.692617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tanaman-langka.md",
+      "title": "Tanaman yang Membenci Angin dan Masalah yang Mengikutinya",
+      "path": "chatgpt/benda/Angin/angin-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.692617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Penemuan Angin yang Terlalu Pintar",
+      "path": "chatgpt/benda/Angin/angin-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.692617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tanda-baca-tambahan.md",
+      "title": "Hembusan Angin dan Koma yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Angin/angin-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.694066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tanda-tangan.md",
+      "title": "Tanda Tangan Angin yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Angin/angin-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.694066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tarian-hujan.md",
+      "title": "Tarian Hujan dan Angin yang Berbisik",
+      "path": "chatgpt/benda/Angin/angin-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.695070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tas-belanja.md",
+      "title": "Tas Belanja dan Konspirasi Angin di Taman Kota",
+      "path": "chatgpt/benda/Angin/angin-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.695573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tata-bahasa.md",
+      "title": "Angin yang Fasih Berbahasa",
+      "path": "chatgpt/benda/Angin/angin-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.696156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-teka-teki.md",
+      "title": "Misteri Angin yang Tidak Menentu",
+      "path": "chatgpt/benda/Angin/angin-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.696668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-telegram.md",
+      "title": "Telegram Rahasia dan Angin yang Tak Mau Diam",
+      "path": "chatgpt/benda/Angin/angin-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.697166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-telepati.md",
+      "title": "Kontraktor Angin dan Para Pembisik Pikiran",
+      "path": "chatgpt/benda/Angin/angin-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.697166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-telur-mata-sapi.md",
+      "title": "Kejadian Aneh di Festival Angin dan Sarapan Pagi",
+      "path": "chatgpt/benda/Angin/angin-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.698171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tenaga-nuklir.md",
+      "title": "Angin Nuklir dan Konspirasi yang Tertiup",
+      "path": "chatgpt/benda/Angin/angin-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.698171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-teropong.md",
+      "title": "Angin yang Tak Terlihat dan Teropong yang Terlalu Jujur",
+      "path": "chatgpt/benda/Angin/angin-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.698171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-tersandung.md",
+      "title": "Angin Pemarah dan Konspirasi Trotoar Licin",
+      "path": "chatgpt/benda/Angin/angin-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.699835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tidur.md",
+      "title": "Mimpi Angin Malam",
+      "path": "chatgpt/benda/Angin/angin-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.700323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-toko-buku-loak.md",
+      "title": "Angin dan Toko Buku Loak yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.700323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-tokoh-figuran.md",
+      "title": "Figuran yang Tertiup Angin",
+      "path": "chatgpt/benda/Angin/angin-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.701229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Membawa Angin Perubahan",
+      "path": "chatgpt/benda/Angin/angin-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.701229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-traktiran.md",
+      "title": "Angin Traktiran di Hari yang Salah",
+      "path": "chatgpt/benda/Angin/angin-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.702240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-traktor.md",
+      "title": "Angin yang Membenci Pertanian",
+      "path": "chatgpt/benda/Angin/angin-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.702240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-trenggiling.md",
+      "title": "Trenggiling yang Menantang Angin",
+      "path": "chatgpt/benda/Angin/angin-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.703253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-tulisan-sandi.md",
+      "title": "Misteri Angin dan Sandi Tersembunyi di Perbukitan",
+      "path": "chatgpt/benda/Angin/angin-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.703253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-turis-dari-planet-lain.md",
+      "title": "Misteri Angin Berbisik dan Turis yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Angin/angin-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.704344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-udara-pegunungan.md",
+      "title": "Kompetisi Lari Menanjak Melawan Angin",
+      "path": "chatgpt/benda/Angin/angin-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.704344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ukiran-tangan.md",
+      "title": "Ukiran Angin dan Filosofi Sendok Kayu",
+      "path": "chatgpt/benda/Angin/angin-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.705391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-vampir.md",
+      "title": "Angin yang Membawa Gigitan",
+      "path": "chatgpt/benda/Angin/angin-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.705391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-vitamin-C.md",
+      "title": "Konspirasi Angin Jeruk di Bukit Lembayung",
+      "path": "chatgpt/benda/Angin/angin-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.706376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-waktu.md",
+      "title": "Ketika Angin Membuat Janji dengan Waktu",
+      "path": "chatgpt/benda/Angin/angin-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.706376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-warung-pojok.md",
+      "title": "Warung Pojok dan Konspirasi Angin Liar",
+      "path": "chatgpt/benda/Angin/angin-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.707269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Angin yang Membenci Perubahan Cuaca",
+      "path": "chatgpt/benda/Angin/angin-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.707269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-wisata-alam.md",
+      "title": "Liburan Angin yang Tak Terduga",
+      "path": "chatgpt/benda/Angin/angin-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.708347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-wisata-kota.md",
+      "title": "Wisata Kota dan Angin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin/angin-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.709044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-zebra.md",
+      "title": "Zebra yang Terperangkap dalam Seminar Angin",
+      "path": "chatgpt/benda/Angin/angin-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.709044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-zombie.md",
+      "title": "Angin, Zombie, dan Kesalahan Logistik di Tengah Kota",
+      "path": "chatgpt/benda/Angin/angin-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.710051+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1704,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1704,
+  "lastUpdated": "2025-05-09T03:20:26.045625+00:00"
+}

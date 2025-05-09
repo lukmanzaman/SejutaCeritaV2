@@ -1,0 +1,3512 @@
+{
+  "name": "Suara Bising",
+  "path": "chatgpt/benda/Suara Bising",
+  "files": [
+    {
+      "name": "suara-bising-Ayam.md",
+      "title": "Ayam, Suara Bising, dan Konser yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.882094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Balon-Udara.md",
+      "title": "Festival Kebisingan dan Balon Udara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.883345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Ban-Bekas.md",
+      "title": "Kompetisi Ban Bekas Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.884109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Bantal-Guling.md",
+      "title": "Konspirasi Bantal Guling dan Festival Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.884606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Batu-Bata.md",
+      "title": "Rahasia Tersembunyi di Balik Batu Bata dan Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.884606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Bawang-Putih.md",
+      "title": "Ketika Bawang Putih dan Kebisingan Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.885608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Bebek.md",
+      "title": "Konspirasi Bebek di Kota Paling Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.885608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Beras.md",
+      "title": "Misteri Mesin Penanak Beras dan Orkestra Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.885608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Botol-Kaca.md",
+      "title": "Klub Rahasia Penghancur Ketenangan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.886608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Buku-Catatan.md",
+      "title": "Kenapa Suara Bising Selalu Menang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.886608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Bunga-Mawar.md",
+      "title": "Simfoni Bunga Mawar dan Misteri Mesin Peredam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.887774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Cendol.md",
+      "title": "Misteri Suara Bising di Festival Cendol",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.887774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Cermin.md",
+      "title": "Misteri Salon Tukang Cukur dengan Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.888936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Cokelat-Batangan.md",
+      "title": "Koperasi Berisik dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.888936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Sebuah Konspirasi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.888936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Bising dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.890238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Donat.md",
+      "title": "Operasi Donat dan Kiamat Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.891240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Drama-Radio.md",
+      "title": "Kekacauan Frekuensi di Studio Radio",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.891240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Ember-air.md",
+      "title": "Kompetisi Ember Air dan Orkestra Bising di Desa Tersepi di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.891240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Gamelan.md",
+      "title": "Orkestra Bising dan Rahasia Gamelan Batu Bata",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.892621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Gelas.md",
+      "title": "Gelas-Gelas yang Menghantui Kejuaraan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.892621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Gudang.md",
+      "title": "Gudang yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.892621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Halaman-rumah.md",
+      "title": "Misteri Mesin Pemotong Rumput yang Tak Pernah Mati",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.893622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Ikan-tuna.md",
+      "title": "Kebisingan Tuna dan Konspirasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.894278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Simfoni Panci Berdering",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.894278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Jam-Dinding.md",
+      "title": "Sebuah Jam Dinding dan Kekuatan Suara Bising di Balik Rapat RT Paling Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.895280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Jendela.md",
+      "title": "Suara Bising Dan Misteri Jendela Yang Selalu Terbuka",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.895280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Jeruk.md",
+      "title": "Jeruk, Suara Bising, dan Misteri di Balik Pabrik Jus",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.895280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kacang.md",
+      "title": "Perdebatan Kacang dan Orkestra Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.896700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kalkulator.md",
+      "title": "Klub Kalkulasi dan Akustik di Balai Kota Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.896700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Kambing.md",
+      "title": "Kompetisi Kambing dengan Suara Paling Mengganggu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.897561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kasur.md",
+      "title": "Kasur Berderit dan Orkestra Keberisikan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.897561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Kebun-binatang.md",
+      "title": "Misteri Kebun Binatang dengan Konser Tak Sengaja",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.897561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Keju.md",
+      "title": "Simfoni Sumbang Keju Mozarella",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.898834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kendi-Tanah-Liat.md",
+      "title": "Misteri Klub Kendi dan Orkestra Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.898834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kentang-Goreng.md",
+      "title": "Kompetisi Kentang Goreng dan Simfoni Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.898834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kerajinan-tangan.md",
+      "title": "Workshop Kertas Origami dan Orkestra Panci: Kisah Seni yang Menggelegar",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.899836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Keranjang.md",
+      "title": "Keranjang dan Simfoni Kota yang Hilang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.899836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kereta-Api.md",
+      "title": "Konduktor Peluit yang Selalu Salah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.899836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kertas.md",
+      "title": "Sekolah Pelatihan Manajemen Suara Bising dan Kertas",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.901103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kipas-Angin.md",
+      "title": "Festival Kipas Angin dan Orchestra Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.901103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kopi-Bubuk.md",
+      "title": "Kafe Kopi dan Kebisingan Paling Terkenal di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.902300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Korek-Api.md",
+      "title": "Suara Bising dan Korek Api yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.902300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kue-lebaran.md",
+      "title": "Festival Kue Lebaran dan Simfoni Bising yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.903504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Bisa Membuat Tuli",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.903504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Lampu-Minyak.md",
+      "title": "Festival Keheningan yang Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.903504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Lem-Uhu.md",
+      "title": "Lem Uhu dan Simfoni Keberisikan di Ruang Rapat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.904505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Lilin.md",
+      "title": "Kompetisi Lilin Paling Hening di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.904505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Lonceng.md",
+      "title": "Misteri Lonceng yang Berdenting di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.905705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Madu-Murni.md",
+      "title": "Festival Lebah dan Simfoni Panci Tekanan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.905705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Mainan-Anak-anak.md",
+      "title": "Kekacauan Akustik di Taman Bermain",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.905705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Mangga.md",
+      "title": "Misteri Suara Bising dari Kebun Mangga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.907008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Meja.md",
+      "title": "Konferensi Suara dan Meja yang Penuh Drama",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.907008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Menu-sarapan.md",
+      "title": "Misteri Mesin Kopi dan Simfoni Sarapan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.907008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Mie-Instan.md",
+      "title": "Kebisingan Epik di Balik Panci Mie Instan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.908010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Nanas-Kaleng.md",
+      "title": "Misteri Kompetisi Nanas Kaleng Paling Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.908857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Nyamuk.md",
+      "title": "Nyamuk Operasional dan Suara Bising yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.908857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Obeng.md",
+      "title": "Kegaduhan Obeng dan Lomba Ketukan Misterius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.909870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Oreo.md",
+      "title": "Strategi Senyap di Tengah Kekacauan Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.909870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Pakan-Ternak.md",
+      "title": "Konser Akbar dalam Gudang Pakan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.911025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Paku.md",
+      "title": "Rencana Hebat yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.911025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Panci.md",
+      "title": "Konser Panci dan Misteri di Balik Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.912026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Patung.md",
+      "title": "Misteri Patung Telinga dan Konser Pagi Buta",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.912026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Pelelangan.md",
+      "title": "Lelang Panci Berisik di Balai Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.912802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Permen-Karet.md",
+      "title": "Kompetisi Permen Karet dan Simfoni yang Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.912802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Piring.md",
+      "title": "Hari yang Terlalu Berisik di Restoran Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.912802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Pisang.md",
+      "title": "Pisang, Bising, dan Kompetisi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.913804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Pohon-kelapa.md",
+      "title": "Misteri Suara Bising di Kebun Kelapa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.913804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Roti-Bakar.md",
+      "title": "Simfoni Roti Bakar dan Orkestra Kompor Gas",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.915097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Roti-Tawar.md",
+      "title": "Lomba Roti Tawar Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.915567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sabun.md",
+      "title": "Kompetisi Sabun dan Simfoni di Pasar Minggu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.915567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Sandal-Jepit.md",
+      "title": "Kompetisi Sandal Jepit Terbising Sejagat Raya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.915567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sapi.md",
+      "title": "Sapi Bermeditasi di Tengah Keributan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.916570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Suara Bising Tak Terjelaskan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.916570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Selai-Kacang.md",
+      "title": "Festival Suara Bising dan Selai Kacang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.917773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Selang-Air.md",
+      "title": "Pesta Kebisingan di Taman Belakang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.917773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Semangka.md",
+      "title": "Festival Semangka dan Orkestra Panci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.917773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sendok-garpu.md",
+      "title": "Kompetisi Makan Malam Paling Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.918775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Sepatu.md",
+      "title": "Misteri Sepatu yang Menciptakan Simfoni Kehancuran",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.918775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Setrika.md",
+      "title": "Kehebohan Setrika dan Orkestra Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.920067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sikat-Gigi.md",
+      "title": "Keributan di Balik Kompetisi Sikat Gigi Paling Hening",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.920067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sisir.md",
+      "title": "Konspirasi Sisir Berisik di Kota Seribu Gemuruh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.921004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Sofa.md",
+      "title": "Sofa yang Mengatur Nasib Suara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.921004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Sosis.md",
+      "title": "Sosis dan Orkestra Bising: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.921004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Sprei.md",
+      "title": "Sprei dan Simfoni Malam yang Tak Tertahankan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.922006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Susu-Kaleng.md",
+      "title": "Konser Akbar Susu Kaleng",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.922713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Tanaman-hias.md",
+      "title": "Konspirasi Tanaman Hias dan Orkestra Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.922713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Tas-Sekolah.md",
+      "title": "Kisah Tas Sekolah dan Simfoni Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.922713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Teh-Hijau.md",
+      "title": "Kompetisi Teh Hijau dan Orkestra Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.924072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Telur-Asin.md",
+      "title": "Revolusi Telur Asin dan Simfoni Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.924474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Tempe-Bacem.md",
+      "title": "Misteri Suara Bising di Balik Warung Tempe Bacem",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.924474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Terompet.md",
+      "title": "Konser Akbar di Balik Pasar",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.925369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Topi-Jerami.md",
+      "title": "Kompetisi Topi Jerami dan Simfoni Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.925369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Uang-receh.md",
+      "title": "Pasar Malam dan Rahasia Uang Receh Bersuara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.926372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-Udang-Goreng.md",
+      "title": "Festival Udang Goreng Dan Keributan Misterius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.926372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Wortel.md",
+      "title": "Persekutuan Wortel dan Konser Panci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.926372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-Yoghurt.md",
+      "title": "Misteri Di Balik Festival Yoghurt dan Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.927624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-action-figure.md",
+      "title": "Operasi Rahasia di Balik Rak Mainan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.927624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-akrobat.md",
+      "title": "Sirkus Diam yang Terlalu Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.927624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-akuarium.md",
+      "title": "Perang Frequensi dan Gurita yang Malu-malu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.928626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-album-foto.md",
+      "title": "Rapat Keluarga Dan Simfoni Mesin Fotokopi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.928626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-alien-miskroskopis.md",
+      "title": "Misteri Kebisingan di Taman Mikroba",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.928626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-alternatif-dari-internet.md",
+      "title": "Konspirasi Telinga Digital dan Kafe Hipster",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.929849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-alun-alun.md",
+      "title": "Misteri Akustik di Alun-alun",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.930575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-alur-cerita.md",
+      "title": "Simfoni Kegaduhan di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.930575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-anggota-DPR.md",
+      "title": "Rapat Heboh dan Misteri Mesin Suara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.931489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-angin-ribut.md",
+      "title": "Kompetisi Angin Ribut dan Simfoni Jalan Raya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.931489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-angin.md",
+      "title": "Festival Angin dan Simfoni Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.931489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-anjing-laut.md",
+      "title": "Ketika Anjing Laut Jadi Pakar Akustik Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.932630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-arsip-digital.md",
+      "title": "Suara Bising Terlarang di Kantor Arsip Digital",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.932630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-arsip-rahasia.md",
+      "title": "Konspirasi Telinga dan Arsip Bisik-bisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.933633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-asam-cuka.md",
+      "title": "Kompetisi Suara dan Aroma: Revolusi dalam Dunia Kuliner",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.933633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi untuk Kebisingan Tak Terduga yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.934755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-audisi-superhero.md",
+      "title": "Audisi Superhero Terbising di Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.934755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-awan-mendung.md",
+      "title": "Festival Langit Mendung dan Misteri Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.935550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ayam-goreng.md",
+      "title": "Festival Ayam Goreng dan Simfoni Bising di Pasar Pinggir Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.935550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-badai-salju.md",
+      "title": "Konspirasi Klub Penyuka Kebisingan di Tengah Badai Salju",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.935550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bajak-laut.md",
+      "title": "Bajak Laut, Telinga Berdenging, dan Kapten yang Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.936552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-baju-baru.md",
+      "title": "Hari yang Terlalu Berisik di Toko Baju Baru",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.936552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-baju-bekas.md",
+      "title": "Pasar Bising dan Misteri Baju Bekas yang Berbisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.937839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-baju-hazmat.md",
+      "title": "Konspirasi di Balik Suara Bising dan Baju Hazmat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.938298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bakso.md",
+      "title": "Bakso Kebisingan: Revolusi Rasa dan Telinga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.938298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-balsem-gosok.md",
+      "title": "Misteri Suara Bising dan Aroma Mentol yang Mengguncang Desa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.939299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-banjir.md",
+      "title": "Konferensi Peredam Suara di Tengah Banjir",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.939299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Konspirasi Toko Online dan Komplotan Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.939299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-barang-retro.md",
+      "title": "Klub Gramofon yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.940302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-barang-teraneh-yang-dijual-online.md",
+      "title": "Festival Bising dan Toko Online Paling Nyeleneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.940302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bayangan.md",
+      "title": "Misteri Bayangan dan Orkestra Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.941533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Sirkus Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.941533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bekal-makanan.md",
+      "title": "Bekal Makanan yang Menyebabkan Kekacauan Akustik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.941533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bekal-piknik.md",
+      "title": "Piknik Sabtu yang Terlalu Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.942929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-belalang.md",
+      "title": "Festival Hening yang Terganggu oleh Belalang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.942929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-belanja-bulanan.md",
+      "title": "Sebuah Konspirasi di Supermarket dengan Orkestra Tak Kasat Mata",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.943774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Akustik di Tengah Galaksi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.943774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-berenang.md",
+      "title": "Festival Renang dan Simfoni Terlalu Nyaring",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.944776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-berita-dunia.md",
+      "title": "Kabar Gemuruh di Pusat Berita",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.945136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-berjalan-mundur.md",
+      "title": "Misteri Mesin Kopi yang Berbisik Keras",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.945136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-berkedip.md",
+      "title": "Klub Kebisingan dan Misteri Lampu Berkedip",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.945136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-berkemah.md",
+      "title": "Tenda Bising dan Misteri Malam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.946137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-berkeringat.md",
+      "title": "Kompetisi Kebisingan dan Keringat Nasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.946137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-berlari.md",
+      "title": "Balapan Suara yang Menghancurkan Ketelingaan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.947337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bernyanyi.md",
+      "title": "Konser Khusus Penikmat Mesin Cuci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.947337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bersih-bersih-mingguan.md",
+      "title": "Hari Sabtu, Debu, dan Orkestra Panci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.947337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bersin.md",
+      "title": "Hari Dimana Suara Bising dan Bersin Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.948663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-beruang.md",
+      "title": "Konser Bising di Taman Nasional Beruang Ceria",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.948663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bicara-cepat.md",
+      "title": "Konferensi Rahasia di Kafe Paling Ribut Sedunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.948663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bintang-jatuh.md",
+      "title": "Konser Kosmik di Tepian Desa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.949666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bintang-laut.md",
+      "title": "Bintang Laut dan Konferensi Akustik Nasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.949666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-biografi.md",
+      "title": "Biografi Seorang Maestro Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.950945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bioluminescence.md",
+      "title": "Cahaya Ikan dan Simfoni Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.950945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-biskuit.md",
+      "title": "Kompetisi Biskuit Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.950945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Bisnis Kripto dan Gong Raksasa yang Mengganggu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.952316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bola-plastik.md",
+      "title": "Klub Bola Plastik dan Misteri Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.952316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Misteri Luar Biasa di Supermarket",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.952316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-buah-ara.md",
+      "title": "Kompetisi Suara Bising dan Buah Ara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.953585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-buah-labu.md",
+      "title": "Misteri Festival Labu dan Kebisingan yang Membahana",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.953585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-buah-segar.md",
+      "title": "Kompetisi Jeruk Hening di Pasar Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.954586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-budaya-amerika-americana.md",
+      "title": "Simfoni Mesin Pemotong Rumput di Kota Kecil Amerika",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.954586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-budaya-jepang.md",
+      "title": "Kompetisi Karaoke Terberisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.954586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-budaya-mesir-kuno.md",
+      "title": "Simfoni Firaun yang Membingungkan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.955838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-budaya-mesopotamia-kuno.md",
+      "title": "Konferensi Kebisingan dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.955838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-budaya-viking.md",
+      "title": "Konser Kegaduhan di Balik Helm Viking",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.955838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai Mesin Penghilang Kebisingan yang Malah Membuatnya Lebih Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.957183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-bulan-purnama.md",
+      "title": "Konspirasi Bising di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.957183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-burung-bangau.md",
+      "title": "Bangau, Bising, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.958061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-burung-merak.md",
+      "title": "Misteri Kebisingan di Balik Kebun Burung Merak",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.958061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-burung-merpati-pos.md",
+      "title": "Revolusi Merpati yang Bising di Kota Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.958061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Kafe Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.959064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-burung-unta.md",
+      "title": "Burung Unta, Suara Bising, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.959793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-cabai.md",
+      "title": "Festival Cabai dan Misteri Mesin Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.959793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-catatan-kecil.md",
+      "title": "Misteri Suara Bising di Kantor dan Catatan Kecil yang Menggila",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.959793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-cegukan.md",
+      "title": "Konser di Tengah Kekacauan Akustik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.959793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sang Pahlawan yang Terganggu Oleh Mesin Cuci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.961187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-cerita-pendek.md",
+      "title": "Hari Ketika Suara Bising Menjadi Seni",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.961187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-cerobong-asap.md",
+      "title": "Pabrik Tertawa dan Misteri Asap Berirama",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.962513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-daging-sapi-wagyu-termahal.md",
+      "title": "Konser Sapi Wagyu dan Simfoni Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.962900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-danau.md",
+      "title": "Danau Terlalu Ramai untuk Seekor Bebek",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.963692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-daur-ulang.md",
+      "title": "Reuni Para Ahli Daur Ulang dan Orkestra Tut Tut",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.963692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-desain-font.md",
+      "title": "Kekacauan Tipografi dan Simfoni Mesin Fotokopi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.964712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-desain-logo.md",
+      "title": "Konspirasi Desain Logo yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.965737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok dan Orkestra Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.965737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-donasisumbangan.md",
+      "title": "Hari Ketika Suara Bising Menjadi Bisnis Amal Terbesar di Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.966823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Mesin Fotokopi yang Tak Mau Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.966823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-drama-berseri.md",
+      "title": "Simfoni Kekacauan di Gedung Apartemen",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.967861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-drama-sekolah.md",
+      "title": "Suara Bising di Balik Drama Panggung Sekolah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.967861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-drum-alat-musik.md",
+      "title": "Kompetisi Drum dan Kecerdasan Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.968880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ekonomi-global.md",
+      "title": "Debat Telinga Kanan dan Perdagangan Internasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.968880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ensiklopedia.md",
+      "title": "Ensiklopedia dan Simfoni Kacau di Perpustakaan Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.968880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-es-krim.md",
+      "title": "Festival Es Krim dan Simfoni Mesin Pemotong Rumput",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.969901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-es-teh.md",
+      "title": "Konspirasi Es Teh dan Suara Bising di Warung Pak Toha",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.969901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-etalase-toko.md",
+      "title": "Toko Sunyi dan Simfoni yang Tak Diundang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.970925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-fairytaledongeng.md",
+      "title": "Kisah Raja Dering dan Kerajaan Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.970925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-fans-club.md",
+      "title": "Klub Penggemar Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.971956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-fenomena-pasang-surut.md",
+      "title": "Klub Pasang Surut dan Misteri Mesin Pemotong Rumput",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.971956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-film-berbiaya-murah.md",
+      "title": "Sutradara, Kipas Angin, dan Rahasia Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.973168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-film-kartun.md",
+      "title": "Klub Gosip Sonic dan Acara Kartun yang Tak Sengaja",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.973773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-firaun-mesir.md",
+      "title": "Firaun yang Terganggu Tukang Las",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.973773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-fosil.md",
+      "title": "Misteri Fosil dan Kericuhan yang Menggelegar",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.974929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-funitur-jenis-baru.md",
+      "title": "Kursi Krusus dan Suara Tak Berbasis",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.975305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-galaksi-bintang.md",
+      "title": "Konser Akbar di Jantung Galaksi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.975855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-game-komputer.md",
+      "title": "Simfoni Kekacauan di Warung Game",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.975855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gang-kecil.md",
+      "title": "Misteri Gang Kecil dan Orkestra Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.976838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-garam-himalaya.md",
+      "title": "Destinasi Rahasia Spa Himalaya dan Konspirasi Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.977425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gas-mulia.md",
+      "title": "Konspirasi Gas Mulia dan Simfoni Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.977425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gaun-malam.md",
+      "title": "Gaun Malam dan Mesin Penghancur Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.977425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gaya-hidup-alternatif.md",
+      "title": "Klub Eksentrik Penggemar Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.978842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-gaya-potongan-rambut.md",
+      "title": "Salon Potongan Rambut dengan Efek Suara Surround",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.978842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gedung-bertingkat.md",
+      "title": "Suara Suara yang Membentuk Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.979929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gelembung-sabun.md",
+      "title": "Festival Gelembung Penuh Skandal",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.979929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-geografi.md",
+      "title": "Geografi Bising dan Misteri Bunyi Tak Mau Pergi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.979929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gerakan-lambat.md",
+      "title": "Konser Mesin Cuci dan Sepatu Roda",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.981323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-gerhana-bulan.md",
+      "title": "Konspirasi Telinga Berdenging di Malam Bulan Merah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.981323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gerimis.md",
+      "title": "Konvensi Payung Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.982365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-gitar.md",
+      "title": "Konser Akbar Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.982365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Misteri Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.983495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-gosip-selebriti.md",
+      "title": "Festival Kebisingan dan Gosip Selebriti di Kota Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.983495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-gunung-berapi.md",
+      "title": "Seminar Gunung Berapi dan Orkestra Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.984777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-halilintar.md",
+      "title": "Konspirasi Besar di Balik Kompetisi Terompet Halilintar",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.985292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-halte-bus.md",
+      "title": "Halte Bus Paling Berisik di Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.985849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-hantu.md",
+      "title": "Malam Yang Sunyi Tapi Terlalu Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.986416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-harapan.md",
+      "title": "Kompetisi Teriakan Terbesar di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.986416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-harmonika.md",
+      "title": "Harmoni Kacau di Desa Aman Sentosa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.987431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-harta-karun.md",
+      "title": "Misteri Mesin Dingin dan Harta Karun di Gudang Lama",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.987431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-helm.md",
+      "title": "Helm Anti Kebisingan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.987431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-hewan-purba.md",
+      "title": "Suara Bising di Tengah Ladang Fosil",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.988846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-hujan-es.md",
+      "title": "Bencana Konferensi Antar-Kampung",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.989363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-hukum-fisika.md",
+      "title": "Misteri Cerek Peluit dan Teori Keberisikannya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.989868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Suara Bising Melahirkan Huruf Baru",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.989868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-hutan-lebat.md",
+      "title": "Konser Terheboh di Tengah Hutan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.990904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-hutan-yang-lebat.md",
+      "title": "Hutan yang Bersuara Lebih Nyaring dari Konser Rock",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.991415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-ikan-asin.md",
+      "title": "Suara Berisik di Balik Pasar Ikan Tua",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.991415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-ikan-hias.md",
+      "title": "Kompetisi Akustik Akuarium",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.992551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ikan-hiu.md",
+      "title": "Seminar Akbar Hiu dan Kebisingan: Sebuah Tragedi Akustik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.992551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ikan-mas.md",
+      "title": "Misteri Suara Bising dan Revolusi Ikan Mas di Kolam Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.992551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-isi-dompet.md",
+      "title": "Konser Uang Kertas dan Orkestra Ketidakmasukakalan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.993806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-isi-kulkas.md",
+      "title": "Kulkas dan Konser Heavy Metal yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.994420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-isyarat-tangan.md",
+      "title": "Simfoni Kekacauan dan Tarian Tangan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.994987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-iuran-warga.md",
+      "title": "Rapat RT yang Meledak di Tengah Kebisingan Misterius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.995492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-jalan-buntu.md",
+      "title": "Petualangan di Lorong Buntu Paling Bising Sedunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.995492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-jasa-pencucian.md",
+      "title": "Keheningan yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.996980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Tengah Kesunyian Desa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.996980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-joged-dangdut.md",
+      "title": "Konser Dangdut di Tengah Perang Suara Panci dan Wajan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.998175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-junk-food.md",
+      "title": "Kompetisi Gorengan Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.998706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kabut-tebal.md",
+      "title": "Misteri Suara Mesin Pemotong Rumput di Tengah Kabut",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.999208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kacamata-baca.md",
+      "title": "Misteri Suara Bising di Perpustakaan Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:58.999208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kacamata.md",
+      "title": "Penemuan Revolusioner yang Mengubah Dunia (dan Membuatnya Lebih Bising)",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.000132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kaligrafi.md",
+      "title": "Seni Heboh di Ruang Hening",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.000132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kamus.md",
+      "title": "Ketika Suara Bising Memaksa Kamus Jadi Senjata",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.001047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kantin-sekolah.md",
+      "title": "Misteri Akustik Kantin Sekolah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.001047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Menolak Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.002179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kapal-karam.md",
+      "title": "Misteri Berisik di Lautan Tenang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.002179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kapal-pesiar.md",
+      "title": "Kehebohan Akustik di Atas Lautan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.002946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kapal-selam.md",
+      "title": "Kompetisi Suara Paling Bising di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.003454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-karakter-NPC.md",
+      "title": "Simfoni Kegagalan di Toko Elektronik Pak Jono",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.003943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita dan Suara Bising Misterius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.003943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-keadaan-distopia.md",
+      "title": "Kota Tanpa Hening",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.004897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-keadaan-utopia.md",
+      "title": "Harmoni di Tengah Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.004897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kebahagiaan.md",
+      "title": "Festival Bising dan Kebahagiaan Terencana",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.004897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kebijakan-pajak-baru.md",
+      "title": "Persekongkolan Bising di Balik Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.006182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kebingungan.md",
+      "title": "Konser yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.007489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kebosanan.md",
+      "title": "Kafe Tersunyi yang Tidak Pernah Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.007867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kebun-sayur.md",
+      "title": "Orkestra Daun Selada dan Bisingnya Desa Tani",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.008357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kecambah.md",
+      "title": "Kehebohan di Balik Kecambah yang Tumbuh Tergesa-Gesa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.008357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kedinginan.md",
+      "title": "Konspirasi Di Balik Kantor Paling Dingin dan Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.009278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kegalauan.md",
+      "title": "Konser Keputusasaan di Kafe Paling Berisik di Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.009278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kegiatan-merambah-pantai.md",
+      "title": "Rahasia Pasir yang Tidak Pernah Tenang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.010214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kehabisan-persediaan.md",
+      "title": "Malapetaka Kopi dan Kiamat Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.010214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kehausan.md",
+      "title": "Cafe Sunyi di Tengah Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.010214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kehidupan-santai.md",
+      "title": "Kompetisi Senyap di Tengah Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.011494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kekenyangan.md",
+      "title": "Restoran Paling Ribut di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.011494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kelaparan.md",
+      "title": "Dapur Bising dan Kelaparan di Desa Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.012765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kelelawar.md",
+      "title": "Malam di Konferensi Akustik Internasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.012765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kelomanghermit-crab.md",
+      "title": "Festival Kelomang dan Orkestra Kerang yang Menggelegar",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.013818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Terbising di Desa Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.014302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kepanasan.md",
+      "title": "Konspirasi di Balik Kompor Supernova",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.014302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kepiting.md",
+      "title": "Kepiting Konser dan Misteri Suara Teror",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.015304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang, Konferensi, dan Krisis Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.015304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-keripik.md",
+      "title": "Misi Rahasia di Balik Suara Bising dan Keripik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.015304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kerupuk.md",
+      "title": "Kompetisi Kerupuk dan Simfoni Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.016820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kesepian.md",
+      "title": "Suara Mesin Pabrik dan Kesunyian Paling Nyaring",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.017319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kisah-petualangan.md",
+      "title": "Suara Misterius di Lembah Guntur",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.017319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kliping-berita.md",
+      "title": "Kejadian Aneh di Ruang Arsip Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.018246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-koboi.md",
+      "title": "Koboi dan Konferensi Kebisingan Internasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.018751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Suara Bor Gergaji",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.018751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kombinasi-warna.md",
+      "title": "Kompetisi Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.019669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-komputer-kuantum.md",
+      "title": "Kejadian Aneh di Laboratorium Komputer Kuantum",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.019669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kopi-instan.md",
+      "title": "Konspirasi Kopi Instan dan Simfoni Mesin Fotokopi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.019669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kosmetik.md",
+      "title": "Kekacauan Salon dan Kompetisi Suara Terbising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.020823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Terlalu Bising untuk Dipahami",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.021544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kriteria-barang-mewah.md",
+      "title": "Kompetisi Satu-satunya Barang Mewah yang Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.022041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kuda-terbang.md",
+      "title": "Rahasia Dibalik Kompetisi Bisik-Bising dan Kuda Pegasus yang Gelisah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.022543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kuliner-ekstrim.md",
+      "title": "Festival Ramen Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.023080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kunang-kunang.md",
+      "title": "Malam Bising di Desa Kunang-Kunang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.023577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-kura-kura.md",
+      "title": "Strategi Kura-Kura dan Perang Melawan Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.023577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Tengah Kekacauan Akustik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.024579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lagu-pengantar-tidur.md",
+      "title": "Simfoni Dengkuran dan Lullaby Lintas Zona Waktu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.024579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lampu-hemat-energi.md",
+      "title": "Kerumitan Energi dan Decibel di Balik Seminar Lingkungan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.024579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lapangan-kosong.md",
+      "title": "Suara Misterius di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.026059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-lauk-pauk.md",
+      "title": "Restoran Sempurna dengan Kebisingan Tidak Sempurna",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.026588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-laut-dalam.md",
+      "title": "Misteri Perangkap Suara di Laut Dalam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.026588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lelucon.md",
+      "title": "Kompetisi Menghadapi Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.026588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lemari-besi.md",
+      "title": "Operasi Lemari Besi dan Konser Tanpa Tiket",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.028063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-libur-panjang.md",
+      "title": "Libur Panjang dan Konser Abadi Tukang Bor",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.028549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-lorong-bawah-tanah.md",
+      "title": "Konser Terlarang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.029551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-lukisan-abstrak.md",
+      "title": "Galeri Bising dan Warna yang Berteriak",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.030551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-lukisan-gua.md",
+      "title": "Misteri Suara Bising di Gua Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.031592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba dan Kebisingan Tertinggi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.031592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-lupa.md",
+      "title": "Misteri Lupa Akut di Tengah Kebisingan Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.032593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-makan.md",
+      "title": "Restoran Sunyi yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.032593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-makanan-fermentasi.md",
+      "title": "Festival Kecap yang Hampir Memekakkan Telinga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.033425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-mandi.md",
+      "title": "Suara Misterius di Kamar Mandi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.033425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-manusia-masa-depan.md",
+      "title": "Misi Rahasia Pemadam Suara Bising di Masa Depan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.034554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-manusia-purba.md",
+      "title": "Sebuah Lomba, Sebuah Gong, dan Sebuah Kesalahan Sejarah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.034554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-marketing.md",
+      "title": "Bisnis Panci dengan Teknologi Hening Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.034554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-martabak.md",
+      "title": "Misteri Martabak dan Simfoni Bor Listrik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.035748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Mesin Cuci Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.035748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-matahari-terbenam.md",
+      "title": "Ketika Matahari Terbenam Menjadi Alasan untuk Telinga Berdenging",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.036661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-matahari-terbit.md",
+      "title": "Pagi yang Terlalu Ramai untuk Matahari",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.036661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-matematika.md",
+      "title": "Konser Paling Tidak Sinkron dalam Sejarah Matematika",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.036661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-memasak.md",
+      "title": "Restoran Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.037664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-membaca-terbalik.md",
+      "title": "Klub Literasi dan Misteri Mesin Kopi Usang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.037664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-membaca.md",
+      "title": "Misteri Perpustakaan dengan Aturan Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.038991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-mengantuk.md",
+      "title": "Simfoni Mengantuk di Tengah Kebisingan Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.039484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-mengetik.md",
+      "title": "Keajaiban Kantor dengan Simfoni Mesin Ketik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.040559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-menguap-ngantuk.md",
+      "title": "Konspirasi Kantor Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.041061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-mental-baja.md",
+      "title": "Klub Senyap yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.041552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-mikroskop.md",
+      "title": "Penemuan Hebat yang Ternyata Tidak Penting Sama Sekali",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.041552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-mimpi-buruk.md",
+      "title": "Konspirasi di Balik Tukang Bor dan Mimpi Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.042555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-mimpi.md",
+      "title": "Simfoni Bising di Tengah Mimpi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.042555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Miniatur Hewan Plastik dan Simfoni Tidak Sengaja",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.042555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman Hingar-Bingar di Balik Cafe",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.044061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-minuman-soda.md",
+      "title": "Festival Soda dan Orkestra Suara Paling Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.044061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-minyak-angin.md",
+      "title": "Klub Hening dan Aroma Kemenangan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.045020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-monitor-CRT-hitam-putih.md",
+      "title": "Suara Misterius dan Monitor CRT di Kantor Layanan Pelanggan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.045020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-msg-monosodium-glutamat.md",
+      "title": "Kebisingan, MSG, dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.045948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-mumi-mesir.md",
+      "title": "Misteri Mumi yang Enggan Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.045948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-musik-instrumental.md",
+      "title": "Konser Akbar di Pusat Perbaikan Knalpot",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.046950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-musim-gugur.md",
+      "title": "Festival Daun Gugur yang Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.046950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-nada-musik.md",
+      "title": "Konser Akustik di Tengah Pabrik Penggilingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.046950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-nafsu-makan.md",
+      "title": "Operasi Seribu Wajan dan Perut yang Tak Kenal Ampun",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.048294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-nasi.md",
+      "title": "Kompetisi Nasi dan Simfoni Piringan Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.048697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-naskah-kuno.md",
+      "title": "Misteri Suara Bising dan Kitab Kuno yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.049200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-nelayan.md",
+      "title": "Pertemuan Nelayan dan Simfoni Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.049200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-nostalgia.md",
+      "title": "Mesin Fotokopi dan Simfoni Masa Lalu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.050140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-novel-klasik.md",
+      "title": "Misteri Nyaring di Perpustakaan Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.050140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-obat-batuk-sirup.md",
+      "title": "Ramuan Batuk dan Orkestra Paling Tidak Harmonis di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.051133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-obat-nyamuk.md",
+      "title": "Konspirasi Nyamuk dan Simfoni Tak Sengaja",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.051133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-olahraga-tinju.md",
+      "title": "Laga Tinju Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.051133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-otak-yang-cerdas.md",
+      "title": "Konser untuk Kecerdasan Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.052298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput dan Konser Panci di Tengah Lembah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.052298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-papan-reklame.md",
+      "title": "Promosi di Tengah Kebisingan yang Tak Tertahankan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.053546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-paracetamol.md",
+      "title": "Konser Paling Berisik dalam Sejarah Kedokteran",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.054036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pasar-tradisional.md",
+      "title": "Ketika Pedagang Pasar Menciptakan Simfoni Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.054525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pedang-plastik.md",
+      "title": "Duel di Balik Gudang: Pedang Plastik dan Keheningan yang Hilang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.054525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pejalan-kaki.md",
+      "title": "Konser Semesta di Zebra Cross",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.055442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pelangi-sore.md",
+      "title": "Festival Bising dan Fenomena Pelangi yang Salah Paham",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.055442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pembaca-berita.md",
+      "title": "Siaran Berita yang Tersabotase oleh Mesin Cuci",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.056362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-penemuan-bersejarah.md",
+      "title": "Penemuan Paling Berisik dalam Sejarah Umat Manusia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.056362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Misteri Mesin Kopi Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.056362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-penggemukan-ternak.md",
+      "title": "Penggemukan Sapi dan Misteri Pabrik Peredam Suara",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.057874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-penghuni-apartemen.md",
+      "title": "Masalah Kebisingan dan Konspirasi Kulkas di Apartemen 47B",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.057874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-penghuni-gua.md",
+      "title": "Lomba Suara Bising di Lembah Gua Berdengung",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.058875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-penjual-kaki-lima.md",
+      "title": "Kericuhan Filosofis di Pasar Tepi Jalan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.059423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-penyakit-karangan.md",
+      "title": "Klinik Kebisingan dan Sindrom Gong Misterius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.059912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-penyu.md",
+      "title": "Penyu, Panci, dan Misteri Suara Paling Menggangu di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.059912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perang-makanan.md",
+      "title": "Festival Sumbang Suara dan Perang Kuliner",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.060914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perayaan-tahun-baru.md",
+      "title": "Sore yang Mendidih di Tengah Malam Tahun Baru",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.060914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perbaikan-jalan.md",
+      "title": "Ledakan Aspal dan Misteri Tukang Jalanan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.060914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perbaikan-rumah.md",
+      "title": "Renovasi yang Menggetarkan Jiwa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.062321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Jalan Raya dan Simfoni Tak Sengaja",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.062742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perikanan.md",
+      "title": "Misteri Mesin Pemanggil Ikan dan Orkestra Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.063255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-perisa-makanan-buatan.md",
+      "title": "Restoran Rasa dan Raung",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.063745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perjalaman-antariksa.md",
+      "title": "Astronot dan Misteri Mesin Kopi yang Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.063745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-perjalanan-darat.md",
+      "title": "Jalan Raya, Kucing, dan Orkestra Tersembunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.064748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-perjalanan-laut.md",
+      "title": "Konser Laut Dalam dan Misteri Mesin Kopi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.065084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-perjalanan-udara.md",
+      "title": "Penerbangan Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.065084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Simfoni Penghancur Telinga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.066086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-permainan-sulap.md",
+      "title": "Mengungkap Rahasia Ilusi dan Mesin Kopi Berisik di Festival Desa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.066086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga dan Simfoni Panci Penggorengan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.066086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-permen-coklat.md",
+      "title": "Kota yang Terjebak dalam Simfoni Coklat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.067521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-permen-rasa-baru.md",
+      "title": "Festival Permen dan Orkestra Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.067922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Bising Kementerian",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.068485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-persilangan-hewan-antar-spesies.md",
+      "title": "Kebun Eksperimen dan Simfoni Kacau",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.068485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Laboratorium Kebisingan dan Tumbuhan Salsa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.069491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pesawat-antik.md",
+      "title": "Museum Keanehan Suara dan Mesin Terbang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.070047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pesta-tidak-jelas.md",
+      "title": "Kebisingan Tak Berujung dan Misteri Undangan Pesta",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.070047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-peta-dunia.md",
+      "title": "Kartografi dan Orkestra di Tengah Kekacauan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.070047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-petir-menyambar.md",
+      "title": "Konser Terhebat yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.071709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-piano.md",
+      "title": "Kompetisi Piano dengan Latar Suara Paling Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.071709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pikiran.md",
+      "title": "Pikiran-Pikiran Berisik di Kota Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.072714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pintu-gerbang.md",
+      "title": "Simfoni Pintu Gerbang dan Kompetisi Bising Nasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.072714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-piring-terbang.md",
+      "title": "Konspirasi Piring Terbang dan Tukang Ketoprak",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.072714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pisau.md",
+      "title": "Seminar Pisau dan Simfoni Kebisingan di Balai Desa",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.074198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-pistol-air.md",
+      "title": "Kompetisi Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.075263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pizza.md",
+      "title": "Suara Bising dan Rahasia di Balik Pizzaria",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.075263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-plester-luka.md",
+      "title": "Konspirasi Besar di Balik Pabrik Plester dan Simfoni Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.076267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pohon-tertinggi.md",
+      "title": "Misteri Si Pohon Berisik di Tengah Hutan Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.077271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-politik-nasional.md",
+      "title": "Ketika Klakson Becak Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.077771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pomade.md",
+      "title": "Salon Misterius dan Kompetisi Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.078330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-poster-pengumuman.md",
+      "title": "Ketika Suara Bising Menjadi Pengumuman",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.078905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-printer-makanan-3D.md",
+      "title": "Revolusi Printer Makanan dan Misteri Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.079451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-procrastination.md",
+      "title": "Kegemparan di Kantor Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.080007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-protein-shake.md",
+      "title": "Seminar Protein Shake Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.080007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-pupuk-kandang.md",
+      "title": "Kompetisi Pupuk Kandang Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.080007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-putri-duyung.md",
+      "title": "Misteri di Balik Konser Bising di Teluk Sirena",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.081275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-rakit.md",
+      "title": "Rakit Kebisingan di Danau Hening",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.082001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Orkestra Jalan Raya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.082505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rambut-palsu.md",
+      "title": "Klub Kebisingan dan Perburuan Rambut Palsu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.083015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-ramuan-minuman.md",
+      "title": "Ramuan Minuman Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.083538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ransum-makanan.md",
+      "title": "Keajaiban Ransum dan Suara Bising di Kamp Latihan Paling Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.083538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-rasa-malas.md",
+      "title": "Suara Bising dan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.083538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rasa-penasaran.md",
+      "title": "Misteri Pabrik Donat dan Suara Bising yang Membuat Gila",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.084949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-rasi-bintang.md",
+      "title": "Misteri Konser Kosmik yang Tak Tertahankan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.084949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rawa-yang-seram.md",
+      "title": "Ketika Rawa Bernyanyi Penuh Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.086075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rejeki-nomplok.md",
+      "title": "Keajaiban Tak Terduga di Toko Alat Musik Bekas",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.086075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-reklamasi-pantai.md",
+      "title": "Operasi Pantai Hening yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.087101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rempah-rempah.md",
+      "title": "Kompetisi Masak Paling Berisik Sedunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.087607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rental-kendaraan-aneh.md",
+      "title": "Kereta Penyedot Debu dan Simfoni Jalan Raya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.088171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-resep-nenek.md",
+      "title": "Rahasia Resep Nenek dan Mesin Cuci yang Terlalu Semangat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.088732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-restoran.md",
+      "title": "Restoran Dengan Menu Suara Paling Menggelegar di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.088732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ribuan-akun-gmail.md",
+      "title": "Konser Akbar untuk Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.088732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-robot.md",
+      "title": "Ketika Robot Tukang Ledeng Membuat Dunia Lebih Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.090159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-rumah-kosong.md",
+      "title": "Misteri Renovasi Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.091274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-rusa.md",
+      "title": "Rusa dan Kegaduhan Agung di Hutan Pinus",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.091274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sambal-pedas.md",
+      "title": "Kompetisi Makan Pedas Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.092281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Menghadapi Simfoni Bising Perkotaan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.092281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sarung-tangan.md",
+      "title": "Sarung Tangan dan Konser Keheningan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.093291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-science-fiction.md",
+      "title": "Kebisingan Luar Biasa dan Keselamatan Planet",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.094301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sejarah.md",
+      "title": "Konspirasi Sejarah dan Orkestra Ketok Paku",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.094301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kekacauan Suara dan Seni Supervillain Modern",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.095316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-selfie.md",
+      "title": "Selfie dan Simfoni Kekacauan di Tengah Mall",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.096298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-semak-belukar.md",
+      "title": "Misteri Semak Belukar dengan Suara Bising yang Mengganggu",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.096963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-semboyan-perusahaan.md",
+      "title": "Bising dan Semboyan: Revolusi di Ruang Rapat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.096963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-senapan-mainan.md",
+      "title": "Kompetisi Senapan Mainan dan Misteri Mesin Kopi Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.097967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-seniman-jalanan.md",
+      "title": "Kompetisi Simfoni Jalanan dan Kontroversi Telinga Tertutup",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.097967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sepatu-berhak-tinggi.md",
+      "title": "Masalah Akustik di Kelas Yoga Tingkat Lanjut",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.097967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sepatu-roda.md",
+      "title": "Klub Roller dan Simfoni Suara Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.099319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sepeda-onthel.md",
+      "title": "Misteri Suara Bising di Balik Sepeda Onthel",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.100053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-serangan-hama.md",
+      "title": "Eksperimen Akustik dan Kecoak Filosofis",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.100659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-serangga.md",
+      "title": "Simfoni Kepanikan di Tengah Lahan Jagung",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.101167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-siaran-radio.md",
+      "title": "Stasiun Radio yang Mengganggu Ketenangan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.101717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sinar-laser.md",
+      "title": "Kompetisi Karaoke dan Laser Paling Gila di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.102325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-singkongubi.md",
+      "title": "Festival Ubi dan Bising yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.102325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sinyal-asap.md",
+      "title": "Festival Asap dan Suara Berisik yang Terlalu Serius",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.102325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sirkus.md",
+      "title": "Sirkus Sunyi dan Misteri Klakson yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.104002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sistem-operasi-DOS.md",
+      "title": "Perang Bising di Ruang Server",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.104002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Terlalu Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.105083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-skripsi-mahasiswa.md",
+      "title": "Skripsi Tentang Suara Bising yang Mengguncang Fakultas",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.105083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Simfoni Kelembapan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.105083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sound-effects.md",
+      "title": "Kompetisi Nasional \"Dirigen Suara Bising\"",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.106508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-spidol-warna.md",
+      "title": "Seminar Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.106508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur dan Misteri Pabrik Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.107510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kebisingan di Taman Tepi Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.107510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-suara-jangkrik.md",
+      "title": "Ketika Suara Bising dan Jangkrik Menjadi Alat Penyelesaian Masalah",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.108807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-sumber-energi.md",
+      "title": "Revolusi Energi dan Band Rock Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.109346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sumpit.md",
+      "title": "Kompetisi Sumpit Terbising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.109913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sungai.md",
+      "title": "Sungai yang Tidak Pernah Tenang",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.110471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-sunyi-senyap.md",
+      "title": "Konser Akbar di Desa Hening Raya",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.111238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-supermarket.md",
+      "title": "Festival Akustik di Aisle Lima",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.111238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-supernova-bintang.md",
+      "title": "Ketika Suara Bising Menyebabkan Supernova",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.111238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-surat-dalam-botol.md",
+      "title": "Surat Dalam Botol dan Suara Misterius di Pantai Sunyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.112653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-surplus-panen.md",
+      "title": "Desa yang Tenggelam dalam Kebisingan Jagung",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.113512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-suvenir-wisata.md",
+      "title": "Misteri Mesin Kopi Menjerit di Pusat Oleh-Oleh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.114015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-taman-bunga-liar.md",
+      "title": "Orkestra Botani di Taman Bunga Berisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.114549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tambak-ikan.md",
+      "title": "Rahasia Tambak Ikan dan Orkestra Bising Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.115108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tanaman-karnivora.md",
+      "title": "Kompetisi Piala Tanaman Pemangsa dan Konser Metalik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.115641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tanaman-langka.md",
+      "title": "Kebun Botani dan Misteri Mesin Pemanggil Tupai",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.115641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Suara Bising di Ladang Tanaman Super",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.116776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tanda-baca-tambahan.md",
+      "title": "Seminar Bising dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.116776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tanda-tangan.md",
+      "title": "Misteri Suara Mesin Fotokopi dan Tanda Tangan Aneh",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.117952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tarian-hujan.md",
+      "title": "Ketika Hujan dan Suara Bising Bertemu di Festival Desa Tersepi di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.118461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tas-belanja.md",
+      "title": "Tas Belanja dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.118461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tata-bahasa.md",
+      "title": "Konspirasi Tatabahasa dan Kehebohan di Kelas Linguistik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.119500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-teka-teki.md",
+      "title": "Misteri Mesin Fotokopi yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.120052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-telegram.md",
+      "title": "Misteri Telegram di Balik Kebisingan Ketel Uap",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.120052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-telepati.md",
+      "title": "Kebisingan Pikiran di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.120052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-telur-mata-sapi.md",
+      "title": "Selamat Datang di Festival Telur dan Kebisingan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.121503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tenaga-nuklir.md",
+      "title": "Kebisingan yang Meledak di Desa Nukliro",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.121503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-teropong.md",
+      "title": "Teropong Kebisingan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.122964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tersandung.md",
+      "title": "Ketika Suara Bising Menjadi Detektif",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.123606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-tidur.md",
+      "title": "Insomnia Akibat Kompetisi Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.124169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-toko-buku-loak.md",
+      "title": "Misteri Mesin Kopi dan Buku yang Berbisik",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.124726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tokoh-figuran.md",
+      "title": "Kehebohan Paduan Suara Tukang Ledeng",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.125284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Terbising di Alam Semesta (yang Mungkin Tidak Anda Butuhkan)",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.125284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-traktiran.md",
+      "title": "Festival Traktiran dan Simfoni Bising di Desa Tangkrep",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.125284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-traktor.md",
+      "title": "Festival Panen dan Traktor Bernyanyi",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.126785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-trenggiling.md",
+      "title": "Ketika Trenggiling Menghadapi Konser Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.126785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-tulisan-sandi.md",
+      "title": "Konspirasi Mesin Fotokopi Kantor",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.128067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-turis-dari-planet-lain.md",
+      "title": "Kekacauan Akustik di Taman Kota",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.128641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-udara-pegunungan.md",
+      "title": "Kebisingan yang Mengguncang Pegunungan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.129193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-ukiran-tangan.md",
+      "title": "Konspirasi Ukiran dan Simfoni Tukang Bangunan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.129752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-vampir.md",
+      "title": "Konser Malam dan Vampir dengan Telinga Sensitif",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.130254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Konser Suara Paling Bising di Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.130763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-waktu.md",
+      "title": "Perjalanan Penuh Bising Menuju Jam yang Tepat",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.130763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-warung-pojok.md",
+      "title": "Warung Pojok dan Simfoni Mesin Blender",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.132071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Ketika Suara Blender Menyebabkan Perubahan Tak Terduga",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.132071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-bising-wisata-alam.md",
+      "title": "Wisata Alam dan Simfoni Panci Tekanan",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.132945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-wisata-kota.md",
+      "title": "Ketika Tur Kota Bertemu dengan Orkestra Bunyi Bising",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.133491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-zebra.md",
+      "title": "Zebra dan Simfoni Lalu Lintas",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.133988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-bising-zombie.md",
+      "title": "Suara Bising yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suara Bising/suara-bising-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.133988+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1732,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1732,
+  "lastUpdated": "2025-05-09T03:24:11.444565+00:00"
+}

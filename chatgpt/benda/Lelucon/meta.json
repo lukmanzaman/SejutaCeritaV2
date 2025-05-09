@@ -1,0 +1,3512 @@
+{
+  "name": "Lelucon",
+  "path": "chatgpt/benda/Lelucon",
+  "files": [
+    {
+      "name": "lelucon-Ayam.md",
+      "title": "Ayam, Lelucon, dan Misteri di Balik Kompetisi Terbesar Desa Kembang Reban",
+      "path": "chatgpt/benda/Lelucon/lelucon-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.013391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Balon-Udara.md",
+      "title": "Balon Udara dan Rahasia di Atas Angin",
+      "path": "chatgpt/benda/Lelucon/lelucon-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.014373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Ban-Bekas.md",
+      "title": "Misteri Klub Ban Bekas",
+      "path": "chatgpt/benda/Lelucon/lelucon-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.014373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Bantal-Guling.md",
+      "title": "Kompetisi Bantal Guling Nasional dan Insiden yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.015551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Batu-Bata.md",
+      "title": "Klub Batu Bata dan Teori Konspirasi Terumbu Karang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.015551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Bawang-Putih.md",
+      "title": "Konspirasi Rahasia Bawang Putih di Balik Festival Kuliner",
+      "path": "chatgpt/benda/Lelucon/lelucon-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.015551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Bebek.md",
+      "title": "Bebek Bebek di Balik Insiden Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Lelucon/lelucon-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.017031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Beras.md",
+      "title": "Petualangan Konyol Lelucon dan Beras",
+      "path": "chatgpt/benda/Lelucon/lelucon-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.017031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Botol-Kaca.md",
+      "title": "Botol yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Lelucon/lelucon-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.017031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Buku-Catatan.md",
+      "title": "Buku Catatan dan Misteri Kursi yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.018208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Bunga-Mawar.md",
+      "title": "Mawar-Mawar yang Terjebak di Seminar Motivasi",
+      "path": "chatgpt/benda/Lelucon/lelucon-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.018208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Cendol.md",
+      "title": "Konspirasi Cendol di Balik Festival Kuliner",
+      "path": "chatgpt/benda/Lelucon/lelucon-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.018208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Cermin.md",
+      "title": "Refleksi yang Tidak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.019210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Cokelat-Batangan.md",
+      "title": "Kejadian Aneh di Pabrik Cokelat Pak Jono",
+      "path": "chatgpt/benda/Lelucon/lelucon-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.019830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Daftar-belanja.md",
+      "title": "Belanja Mingguan yang Hampir Menghancurkan Kehidupan",
+      "path": "chatgpt/benda/Lelucon/lelucon-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.019830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.019830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Donat.md",
+      "title": "Donat dan Kasus Humor Tak Terpecahkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.021178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Drama-Radio.md",
+      "title": "Ketika Drama Radio Berhenti di Tengah Dialog",
+      "path": "chatgpt/benda/Lelucon/lelucon-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.021775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Ember-air.md",
+      "title": "Rahasia Ember Air dan Klub Filosofi Basah",
+      "path": "chatgpt/benda/Lelucon/lelucon-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.022326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Gamelan.md",
+      "title": "Kompetisi Gamelan dan Misteri Wajan Terbakar",
+      "path": "chatgpt/benda/Lelucon/lelucon-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.023211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Gelas.md",
+      "title": "Gelas-Gelas dan Lelucon di Balik Kompetisi Barista Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.023700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Gudang.md",
+      "title": "Gudang Tertawa dan Misteri Waktu Minum Kopi",
+      "path": "chatgpt/benda/Lelucon/lelucon-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.023700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Halaman-rumah.md",
+      "title": "Misteri Pancuran Air dan Kursi Taman yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Lelucon/lelucon-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.024703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Ikan-tuna.md",
+      "title": "Konferensi Tuna dan Kekeliruan Duta Besar",
+      "path": "chatgpt/benda/Lelucon/lelucon-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.024703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Lelucon/lelucon-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.024703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Jam-Dinding.md",
+      "title": "Tawa di Antara Detik",
+      "path": "chatgpt/benda/Lelucon/lelucon-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.026175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Jendela.md",
+      "title": "Jendela dan Lelucon yang Membuat Tetangga Bertanya-tanya",
+      "path": "chatgpt/benda/Lelucon/lelucon-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.026613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Jeruk.md",
+      "title": "Jeruk yang Tersesat di Dunia Kompetisi Kuliner",
+      "path": "chatgpt/benda/Lelucon/lelucon-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.027073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kacang.md",
+      "title": "Penyelidikan Kacang yang Menghancurkan Pesta Perusahaan",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.027843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kalkulator.md",
+      "title": "Kalkulator dan Misteri Angka-Angka Tak Masuk Akal",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.028405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kambing.md",
+      "title": "Kambing yang Hampir Membocorkan Rahasia Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.029333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Kasur.md",
+      "title": "Pengadilan Kasur dan Lelucon yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.029333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kebun-binatang.md",
+      "title": "Misteri Panda yang Tidak Pandai Memanjat",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.029333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Keju.md",
+      "title": "Keju dan Konspirasi di Balik Tirai Pasar Malam",
+      "path": "chatgpt/benda/Lelucon/lelucon-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.030813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Balik Lelucon Tertua Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.031256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kentang-Goreng.md",
+      "title": "Lomba Nasional Kentang Goreng Terbang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.031256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kerajinan-tangan.md",
+      "title": "Klub Seni Rupa dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.032244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Keranjang.md",
+      "title": "Keranjang Kejujuran di Balai Kota Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.032711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kereta-Api.md",
+      "title": "Kereta Api dan Kebijakan Jam Karet Nasional",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.033411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Kertas.md",
+      "title": "Rahasia Kantor Fotokopi dan Perang Kertas",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.033411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kipas-Angin.md",
+      "title": "Konspirasi Angin Sejuk di Balik Pintu Kantor",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.033411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.034817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Korek-Api.md",
+      "title": "Korek Api dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.034817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kue-lebaran.md",
+      "title": "Keajaiban Kue Nastar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.034817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Tidak Kompeten",
+      "path": "chatgpt/benda/Lelucon/lelucon-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.036120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Lampu-Minyak.md",
+      "title": "Lampu Minyak di Tengah Konferensi Lelucon Nasional",
+      "path": "chatgpt/benda/Lelucon/lelucon-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.036608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Lem-Uhu.md",
+      "title": "Misteri Lembaga Penelitian Lem Uhu",
+      "path": "chatgpt/benda/Lelucon/lelucon-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.036608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Lilin.md",
+      "title": "Misteri Lilin dan Klub Komedi Tengah Malam",
+      "path": "chatgpt/benda/Lelucon/lelucon-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.036608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Lonceng.md",
+      "title": "Lonceng Misterius dan Klub Humor Lokal",
+      "path": "chatgpt/benda/Lelucon/lelucon-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.037894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Madu-Murni.md",
+      "title": "Rencana Hebat yang Terjebak di Toko Madu",
+      "path": "chatgpt/benda/Lelucon/lelucon-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.038427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Balon dan Lego di Taman Bermain",
+      "path": "chatgpt/benda/Lelucon/lelucon-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.038922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Mangga.md",
+      "title": "Misteri Mangga di Balik Pintu Kulkas",
+      "path": "chatgpt/benda/Lelucon/lelucon-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.038922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Meja.md",
+      "title": "Meja Konferensi dan Lelucon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.039923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Menu-sarapan.md",
+      "title": "Restoran Pagi dan Misteri Telur Goreng yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.039923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Mie-Instan.md",
+      "title": "Sekte Mie Instan dan Rahasia Kuah Abadi",
+      "path": "chatgpt/benda/Lelucon/lelucon-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.041864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Nanas Kaleng dan Lelucon yang Gagal",
+      "path": "chatgpt/benda/Lelucon/lelucon-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.042872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Nyamuk.md",
+      "title": "Klub Nyamuk dan Filosofi Gigitan",
+      "path": "chatgpt/benda/Lelucon/lelucon-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.048188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Obeng.md",
+      "title": "Kongres Nasional Obeng dan Lelucon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.049192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Oreo.md",
+      "title": "Klub Diskusi Oreo dan Misteri Terselubung",
+      "path": "chatgpt/benda/Lelucon/lelucon-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.050491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Pakan-Ternak.md",
+      "title": "Kompetisi Pakan Ternak Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.051407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Paku.md",
+      "title": "Paku, Kebijaksanaan, dan Sebuah Kursi yang Terlalu Jujur",
+      "path": "chatgpt/benda/Lelucon/lelucon-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.052299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Panci.md",
+      "title": "Panci Pemimpin Revolusi: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.053593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Patung.md",
+      "title": "Rahasia Patung yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Lelucon/lelucon-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.054496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Pelelangan.md",
+      "title": "Lelang Misterius dan Humor Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.055527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Permen-Karet.md",
+      "title": "Misteri Permen Karet yang Tidak Pernah Kehilangan Rasa",
+      "path": "chatgpt/benda/Lelucon/lelucon-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.055527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Piring.md",
+      "title": "Kompetisi Piring Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.057448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Pisang.md",
+      "title": "Pisang dan Lelucon di Balik Konspirasi Kebun Tropis",
+      "path": "chatgpt/benda/Lelucon/lelucon-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.058566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Konser Gagal di Pantai Waku-Waku",
+      "path": "chatgpt/benda/Lelucon/lelucon-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.065416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Roti-Bakar.md",
+      "title": "Klub Rahasia Penikmat Roti Bakar",
+      "path": "chatgpt/benda/Lelucon/lelucon-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.066838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Roti-Tawar.md",
+      "title": "Pertemuan Rahasia Klub Roti Tawar",
+      "path": "chatgpt/benda/Lelucon/lelucon-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.067573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sabun.md",
+      "title": "Sabun Misterius dan Lelucon Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.067573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.069021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Sapi.md",
+      "title": "Sekolah Tinggi Ilmu Sapi dan Paradoks Pakan Hijau",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.070033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Sapu-Lidi.md",
+      "title": "Klub Rahasia Penjaga Sapu Lidi",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.070033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Selai-Kacang.md",
+      "title": "Persekutuan Rahasia Selai Kacang dan Dilema Terselubung",
+      "path": "chatgpt/benda/Lelucon/lelucon-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.071490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Selang-Air.md",
+      "title": "Petualangan Basah di Balik Taman",
+      "path": "chatgpt/benda/Lelucon/lelucon-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.071490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Semangka.md",
+      "title": "Misteri Semangka dan Lelucon Yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Lelucon/lelucon-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.072743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sendok-garpu.md",
+      "title": "Misteri Besar di Balik Sendok dan Garpu yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.072743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sepatu.md",
+      "title": "Sepatu dan Lelucon yang Runtuh Dalam Sebuah Toko Butik",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.073746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Setrika.md",
+      "title": "Kehidupan Rahasia Klub Penyetrika",
+      "path": "chatgpt/benda/Lelucon/lelucon-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.074751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Kompetisi Tertawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.075585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Sisir.md",
+      "title": "Misteri Sisir yang Tak Pernah Tumbuh Rambut",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.076198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sofa.md",
+      "title": "Perang Dingin di Ruang Tamu",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.077200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sosis.md",
+      "title": "Misteri Sosis dan Seminar Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.078233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Sprei.md",
+      "title": "Misteri Sprei yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Lelucon/lelucon-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.078233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Susu-Kaleng.md",
+      "title": "Klub Susu Kaleng dan Kompetisi Lelucon Terhebat",
+      "path": "chatgpt/benda/Lelucon/lelucon-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.079705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Tanaman-hias.md",
+      "title": "Klub Tanaman Hias dan Misteri Pot Bonsai",
+      "path": "chatgpt/benda/Lelucon/lelucon-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.080387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Lelucon yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.081362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Teh-Hijau.md",
+      "title": "Sebuah Konferensi Teh Hijau yang Terlalu Serius untuk Hidup",
+      "path": "chatgpt/benda/Lelucon/lelucon-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.082031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Telur-Asin.md",
+      "title": "Misi Rahasia Telur Asin di Balik Layar Kantin Kantor",
+      "path": "chatgpt/benda/Lelucon/lelucon-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.082031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Tempe-Bacem.md",
+      "title": "Konspirasi Tempe Bacem di Balik Lomba Masak Nasional",
+      "path": "chatgpt/benda/Lelucon/lelucon-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.083033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Terompet.md",
+      "title": "Klub Terompet dan Misteri Kotak Tak Terdengar",
+      "path": "chatgpt/benda/Lelucon/lelucon-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.083033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Topi-Jerami.md",
+      "title": "Kompetisi Topi Jerami Terbesar di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.084780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Uang-receh.md",
+      "title": "Klub Uang Receh dan Misteri Koin yang Menghilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.085782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-Udang-Goreng.md",
+      "title": "Kompetisi Udang Goreng Paling Serius Sedunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.085782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Wortel.md",
+      "title": "Misteri Wortel yang Selalu Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.086787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-Yoghurt.md",
+      "title": "Yoghurt dan Lelucon di Balik Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Lelucon/lelucon-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.087837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-action-figure.md",
+      "title": "Lelucon di Tengah Perang Action Figure",
+      "path": "chatgpt/benda/Lelucon/lelucon-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.087837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-akrobat.md",
+      "title": "Sirkus Kacau dan Misteri Pita Merah",
+      "path": "chatgpt/benda/Lelucon/lelucon-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.088842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-akuarium.md",
+      "title": "Ketika Akuarium Jadi Pusat Pelatihan Humor",
+      "path": "chatgpt/benda/Lelucon/lelucon-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.088842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-album-foto.md",
+      "title": "Misteri Album Foto yang Tidak Tepat Guna",
+      "path": "chatgpt/benda/Lelucon/lelucon-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.090246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-alien-miskroskopis.md",
+      "title": "Konspirasi Alien Mikroskopis dan Festival Kacang Tanah",
+      "path": "chatgpt/benda/Lelucon/lelucon-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.090909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-alternatif-dari-internet.md",
+      "title": "Konspirasi Kaus Kaki Hilang dan Klub Alternatif Internet",
+      "path": "chatgpt/benda/Lelucon/lelucon-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.091565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-alun-alun.md",
+      "title": "Alun-Alun dan Misteri Kursi yang Selalu Basah",
+      "path": "chatgpt/benda/Lelucon/lelucon-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.091565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-alur-cerita.md",
+      "title": "Satu Hari yang Biasa di Kota dengan Peraturan Tak Biasa",
+      "path": "chatgpt/benda/Lelucon/lelucon-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.092846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-anggota-DPR.md",
+      "title": "Kacang Polong dan Sidang DPR yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.092846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-angin-ribut.md",
+      "title": "Pertemuan Rahasia Klub Payung di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Lelucon/lelucon-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.094218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-angin.md",
+      "title": "Klub Angin dan Lelucon yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Lelucon/lelucon-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.095260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-anjing-laut.md",
+      "title": "Seminar Anjing Laut dan Lelucon yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.095967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-arsip-digital.md",
+      "title": "Arsip Digital dan Kode Rahasia yang Tak Sengaja Mengungkap Kafe Bersejarah",
+      "path": "chatgpt/benda/Lelucon/lelucon-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.095967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Terselip di Laci Kantor Fotokopi",
+      "path": "chatgpt/benda/Lelucon/lelucon-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.096968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-asam-cuka.md",
+      "title": "Kompetisi Memasak dengan Bumbu Asam Cuka dan Humor",
+      "path": "chatgpt/benda/Lelucon/lelucon-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.097979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-asuransi-yang-tidak-umum.md",
+      "title": "Agen Asuransi dan Kasus Ayam yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.098573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-audisi-superhero.md",
+      "title": "Audisi Superhero dan Pahlawan Tanpa Nama",
+      "path": "chatgpt/benda/Lelucon/lelucon-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.098573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-awan-mendung.md",
+      "title": "Klub Awan Mendung dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Lelucon/lelucon-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.099893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ayam-goreng.md",
+      "title": "Ayam Goreng dan Rahasia Karyawan Restoran Cepat Saji",
+      "path": "chatgpt/benda/Lelucon/lelucon-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.100569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-badai-salju.md",
+      "title": "Pertemuan Tak Terduga di Pertigaan Badai Salju",
+      "path": "chatgpt/benda/Lelucon/lelucon-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.101571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bajak-laut.md",
+      "title": "Kapten Bajak Laut dan Misteri Pulau Sempit",
+      "path": "chatgpt/benda/Lelucon/lelucon-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.101571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-baju-baru.md",
+      "title": "Baju Baru Sang Manajer Kafe",
+      "path": "chatgpt/benda/Lelucon/lelucon-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.101571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-baju-bekas.md",
+      "title": "Lelang Baju Bekas Paling Dramatis dalam Sejarah Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.103363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-baju-hazmat.md",
+      "title": "Operasi Hazmat di Toko Roti",
+      "path": "chatgpt/benda/Lelucon/lelucon-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.103363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bakso.md",
+      "title": "Klub Bakso Misterius dan Kompetisi Tertawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.104551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-balsem-gosok.md",
+      "title": "Klub Balsem Gosok dan Misteri Bau yang Menggelitik",
+      "path": "chatgpt/benda/Lelucon/lelucon-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.104551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-banjir.md",
+      "title": "Banjir yang Mengungkapkan Rahasia Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.105998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kursi Lipat Tanpa Dudukan dan Kisah Si Penjual Yang Tak Terbendung",
+      "path": "chatgpt/benda/Lelucon/lelucon-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.105998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-barang-retro.md",
+      "title": "Karaoke Mesin Ketik dan Misteri Kaset Polaroid",
+      "path": "chatgpt/benda/Lelucon/lelucon-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.107580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-barang-teraneh-yang-dijual-online.md",
+      "title": "Seminar Ajaib dan Penemuan Kursi Melayang",
+      "path": "chatgpt/benda/Lelucon/lelucon-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.108677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bayangan.md",
+      "title": "Bayangan Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.109453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum di Tengah Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.110503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bekal-makanan.md",
+      "title": "Kantin Terkutuk dan Bekal Penuh Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.111508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bekal-piknik.md",
+      "title": "Piknik Terbesar yang Gagal Total",
+      "path": "chatgpt/benda/Lelucon/lelucon-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.112053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-belalang.md",
+      "title": "Klub Diskusi Filsafat Belalang di Desa Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.112710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-belanja-bulanan.md",
+      "title": "Pasar Super dan Konspirasi Lemari Es",
+      "path": "chatgpt/benda/Lelucon/lelucon-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.113409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Astronomi dan Lubang Hitam yang Malu-Malu",
+      "path": "chatgpt/benda/Lelucon/lelucon-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.114102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-berenang.md",
+      "title": "Klub Renang dengan Filosofi yang Membingungkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.115104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-berita-dunia.md",
+      "title": "Berita Tak Biasa dari Kota Sempit",
+      "path": "chatgpt/benda/Lelucon/lelucon-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.116107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-berjalan-mundur.md",
+      "title": "Misteri Sepatu Terbalik di Kota Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.116948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-berkedip.md",
+      "title": "Berkedip Dua Kali untuk Lelucon yang Salah Paham",
+      "path": "chatgpt/benda/Lelucon/lelucon-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.116948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-berkemah.md",
+      "title": "Kemah di Tengah Kekacauan Kuliner",
+      "path": "chatgpt/benda/Lelucon/lelucon-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.117960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-berkeringat.md",
+      "title": "Sauna Hari Sabtu yang Paling Membingungkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.117960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-berlari.md",
+      "title": "Perlombaan Lari Pagi dengan Sepatu yang Membenci Asumsi",
+      "path": "chatgpt/benda/Lelucon/lelucon-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.119032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bernyanyi.md",
+      "title": "Klub Karaoke Rahasia di Balik Depot Ayam Goreng",
+      "path": "chatgpt/benda/Lelucon/lelucon-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.120072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.120072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bersin.md",
+      "title": "Klub Bersin dan Misteri yang Terlalu Banyak Tertawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.121343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-beruang.md",
+      "title": "Beruang di Kantor Pajak dan Lelucon yang Membingungkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.121842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bicara-cepat.md",
+      "title": "Kafe Mesin Waktu yang Tidak Pernah Menghidangkan Kopi",
+      "path": "chatgpt/benda/Lelucon/lelucon-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.122354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bintang-jatuh.md",
+      "title": "Ketika Bintang Jatuh Memutuskan untuk Berbagi Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.122905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bintang-laut.md",
+      "title": "Misteri Kopi Asin dan Bintang Laut yang Licik",
+      "path": "chatgpt/benda/Lelucon/lelucon-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.123496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-biografi.md",
+      "title": "Biografi Lelaki yang Selalu Kehilangan Sepatu Kanan",
+      "path": "chatgpt/benda/Lelucon/lelucon-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.123496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bioluminescence.md",
+      "title": "Cahaya Neon di Tengah Hutan dan Masalah Pidato Formal",
+      "path": "chatgpt/benda/Lelucon/lelucon-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.123496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-biskuit.md",
+      "title": "Masalah Biskuit Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.124906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bisnis-kripto-abal-abal.md",
+      "title": "Penipuan Kripto dan Kafe dengan Menu yang Berbahaya",
+      "path": "chatgpt/benda/Lelucon/lelucon-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.124906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bola-plastik.md",
+      "title": "Klub Bola Plastik dan Misteri Tertutup",
+      "path": "chatgpt/benda/Lelucon/lelucon-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.124906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lelucon/lelucon-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.126300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-buah-ara.md",
+      "title": "Kafe Buah Ara dan Lelucon yang Tak Pernah Garing",
+      "path": "chatgpt/benda/Lelucon/lelucon-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.126899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-buah-labu.md",
+      "title": "Misteri Besar Festival Labu",
+      "path": "chatgpt/benda/Lelucon/lelucon-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.127383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-buah-segar.md",
+      "title": "Klub Rahasia Pengupas Pisang",
+      "path": "chatgpt/benda/Lelucon/lelucon-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.127919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-budaya-amerika-americana.md",
+      "title": "Kehidupan Rahasia di Balik Restoran Ayam Goreng Pinggir Jalan",
+      "path": "chatgpt/benda/Lelucon/lelucon-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.127919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-budaya-jepang.md",
+      "title": "Samurai Sushi dan Kompetisi Wasabi Terlarang",
+      "path": "chatgpt/benda/Lelucon/lelucon-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.127919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-budaya-mesir-kuno.md",
+      "title": "Misteri di Balik Kuil Kalender Kucing",
+      "path": "chatgpt/benda/Lelucon/lelucon-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.129238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Pizza dari Sumeria",
+      "path": "chatgpt/benda/Lelucon/lelucon-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.129238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-budaya-viking.md",
+      "title": "Pertemuan Rahasia di Balik Restoran Viking",
+      "path": "chatgpt/benda/Lelucon/lelucon-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.130303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membuka Payung di Hari Berawan",
+      "path": "chatgpt/benda/Lelucon/lelucon-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.130303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-bulan-purnama.md",
+      "title": "Bulan Purnama dan Lelucon yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lelucon/lelucon-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.131499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-burung-bangau.md",
+      "title": "Bangau, Lelucon, dan Filosofi Kocak di Tepi Tambak",
+      "path": "chatgpt/benda/Lelucon/lelucon-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.132004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-burung-merak.md",
+      "title": "Burung Merak yang Tersesat di Pasar Malam",
+      "path": "chatgpt/benda/Lelucon/lelucon-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.132542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos yang Mengupas Lelucon",
+      "path": "chatgpt/benda/Lelucon/lelucon-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.133096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-burung-pemakan-bangkai.md",
+      "title": "Konferensi Akbar Kebangkitan Kuliner Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Lelucon/lelucon-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.133638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-burung-unta.md",
+      "title": "Komunitas Burung Unta dan Proyek Rahasia Kacamata Hitam",
+      "path": "chatgpt/benda/Lelucon/lelucon-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.133638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-cabai.md",
+      "title": "Misteri Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.133638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-catatan-kecil.md",
+      "title": "Konspirasi Kecil di Balik Mesin Fotokopi Kantor",
+      "path": "chatgpt/benda/Lelucon/lelucon-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.135107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-cegukan.md",
+      "title": "Klub Cegukan dan Misteri Angka Kematian",
+      "path": "chatgpt/benda/Lelucon/lelucon-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.135107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pertemuan Rahasia di Warung Lembah Shire",
+      "path": "chatgpt/benda/Lelucon/lelucon-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.136535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-cerita-pendek.md",
+      "title": "Teka-Teki Kursi yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.136535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-cerobong-asap.md",
+      "title": "Cerobong Asap dan Misteri Bau yang Tidak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.137624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Lelucon, dan Konspirasi Bumbu Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.137624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-danau.md",
+      "title": "Tawa di Tepi Danau",
+      "path": "chatgpt/benda/Lelucon/lelucon-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.138626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-daur-ulang.md",
+      "title": "Klub Sepeda yang Tidak Pernah Bersepeda",
+      "path": "chatgpt/benda/Lelucon/lelucon-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.138626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-desain-font.md",
+      "title": "Tipografi Rahasia dan Misteri di Balik Huruf Comic Sans",
+      "path": "chatgpt/benda/Lelucon/lelucon-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.138626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-desain-logo.md",
+      "title": "Kompetisi Logo Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.138626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-dinding-tembok.md",
+      "title": "Dinding Tembok yang Mengerti Privasi Lebih Baik dari Manusia",
+      "path": "chatgpt/benda/Lelucon/lelucon-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.140003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-donasisumbangan.md",
+      "title": "Donasi untuk Masalah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Lelucon/lelucon-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.140003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Keberadaan Kucing Separuh Tak Terlihat",
+      "path": "chatgpt/benda/Lelucon/lelucon-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.141225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-drama-berseri.md",
+      "title": "Keajaiban Kursus Renang untuk Kucing",
+      "path": "chatgpt/benda/Lelucon/lelucon-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.141225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-drama-sekolah.md",
+      "title": "Hari Ketika Lomba Debat Jadi Kompetisi Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.141225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-drum-alat-musik.md",
+      "title": "Kompetisi Drum Paling Absurd di Kota Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.142227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ekonomi-global.md",
+      "title": "Ketika Ekonomi Global Dipengaruhi oleh Klub Lelucon Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.142227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ensiklopedia.md",
+      "title": "Ensiklopedia Misterius dan Klub Lelucon Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.143535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-es-krim.md",
+      "title": "Misteri Es Krim dengan Tawa yang Membeku",
+      "path": "chatgpt/benda/Lelucon/lelucon-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.143535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-es-teh.md",
+      "title": "Festival Es Teh yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.144538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-etalase-toko.md",
+      "title": "Toko Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.144538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-fairytaledongeng.md",
+      "title": "Laba-Laba, Tukang Kebun, dan Sepatu Emas",
+      "path": "chatgpt/benda/Lelucon/lelucon-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.145647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-fans-club.md",
+      "title": "Klub Penggemar dan Sandal Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.145647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Lelucon/lelucon-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.145647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-film-berbiaya-murah.md",
+      "title": "Film yang Terlalu Murah untuk Gagal",
+      "path": "chatgpt/benda/Lelucon/lelucon-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.146972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-film-kartun.md",
+      "title": "Klub Film Kartun Rahasia di Balik Bengkel Mobil",
+      "path": "chatgpt/benda/Lelucon/lelucon-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.146972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-firaun-mesir.md",
+      "title": "Klub Peminat Piramida dan Kasus Celakanya Sandal Firaun",
+      "path": "chatgpt/benda/Lelucon/lelucon-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.146972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-fosil.md",
+      "title": "Klub Fosil dan Misteri Dinosaurus yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lelucon/lelucon-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.148353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-funitur-jenis-baru.md",
+      "title": "Meja Kopi Pintar yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Lelucon/lelucon-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.148353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-galaksi-bintang.md",
+      "title": "Klub Astronomi dan Donat Berlubang di Tengah",
+      "path": "chatgpt/benda/Lelucon/lelucon-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.149354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-game-komputer.md",
+      "title": "Turnamen Game Komputer Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.149354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gang-kecil.md",
+      "title": "Petualangan Gang Kecil dalam Pesta Kejutan yang Absurd",
+      "path": "chatgpt/benda/Lelucon/lelucon-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.149354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-garam-himalaya.md",
+      "title": "Garam Himalaya Dan Konspirasi Restoran Terbaik Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.150723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gas-mulia.md",
+      "title": "Penemuan Gas Mulia dan Seminar yang Tidak Mulia",
+      "path": "chatgpt/benda/Lelucon/lelucon-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.150723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gaun-malam.md",
+      "title": "Gaun Malam yang Hampir Merevolusi Dunia Fashion (Tapi Tidak Jadi)",
+      "path": "chatgpt/benda/Lelucon/lelucon-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.151823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gaya-hidup-alternatif.md",
+      "title": "Klub Sepatu Tangan dan Revolusi Sandal Kiri",
+      "path": "chatgpt/benda/Lelucon/lelucon-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.152631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gaya-potongan-rambut.md",
+      "title": "Salon Sirkuit Rambut dan Rahasia Klien",
+      "path": "chatgpt/benda/Lelucon/lelucon-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.152631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gedung-bertingkat.md",
+      "title": "Lift Ekspres Menuju Kekacauan",
+      "path": "chatgpt/benda/Lelucon/lelucon-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.153825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gelembung-sabun.md",
+      "title": "Kompetisi Sabun Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.153825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-geografi.md",
+      "title": "Peta Dunia yang Tersesat",
+      "path": "chatgpt/benda/Lelucon/lelucon-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.155025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gerakan-lambat.md",
+      "title": "Misteri Teh yang Mendingin Pelan-Pelan",
+      "path": "chatgpt/benda/Lelucon/lelucon-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.155427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gerhana-bulan.md",
+      "title": "Klub Bulan Purnama dan Kebetulan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lelucon/lelucon-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.155911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gerimis.md",
+      "title": "Ketika Lelucon dan Gerimis Menjadi Permasalahan Filosofis",
+      "path": "chatgpt/benda/Lelucon/lelucon-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.156976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-gitar.md",
+      "title": "Gitar yang Membawa Kesalahpahaman",
+      "path": "chatgpt/benda/Lelucon/lelucon-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.156976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kejuaraan Golf dan Misteri Bola Tak Pernah Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.157844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gosip-selebriti.md",
+      "title": "Konspirasi Kue Ulang Tahun dan Selebriti di Balik Layar",
+      "path": "chatgpt/benda/Lelucon/lelucon-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.157844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-gunung-berapi.md",
+      "title": "Klub Pendaki Gunung Berapi dan Misteri Tukang Es Krim",
+      "path": "chatgpt/benda/Lelucon/lelucon-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.159028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-halilintar.md",
+      "title": "Konferensi Halilintar dan Lelucon Sejagad",
+      "path": "chatgpt/benda/Lelucon/lelucon-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.159028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-halte-bus.md",
+      "title": "Halte Bus dan Seni Mempermalukan Diri Sendiri dengan Elegan",
+      "path": "chatgpt/benda/Lelucon/lelucon-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.159894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-hantu.md",
+      "title": "Klub Komedi Sang Hantu",
+      "path": "chatgpt/benda/Lelucon/lelucon-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.159894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-harapan.md",
+      "title": "Ketika Sepatu Kanan Memilih Untuk Menghilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.160896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-harmonika.md",
+      "title": "Simfoni Misteri di Balai Kota Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.161270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-harta-karun.md",
+      "title": "Rahasia Harta Karun di Balik Kantor Pos",
+      "path": "chatgpt/benda/Lelucon/lelucon-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.161270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-helm.md",
+      "title": "Klub Helm dan Rahasia Pelindung Kepala",
+      "path": "chatgpt/benda/Lelucon/lelucon-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.162272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-hewan-purba.md",
+      "title": "Kebun Binatang Purba dan Misteri Kandang Kosong",
+      "path": "chatgpt/benda/Lelucon/lelucon-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.162272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-hujan-es.md",
+      "title": "Badai Lelucon yang Menghujani Desa Kacau",
+      "path": "chatgpt/benda/Lelucon/lelucon-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.162272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-hukum-fisika.md",
+      "title": "Fisika, Teh, dan Kucing yang Lompat-Lompat",
+      "path": "chatgpt/benda/Lelucon/lelucon-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.163647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-huruf-huruf-baru-di-alfabet.md",
+      "title": "Penemuan Huruf Zog dan Bencana Tata Bahasa Global",
+      "path": "chatgpt/benda/Lelucon/lelucon-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.163647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-hutan-lebat.md",
+      "title": "Misteri Hutan Lebat dan Kursus Keselamatan yang Aneh",
+      "path": "chatgpt/benda/Lelucon/lelucon-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.164519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-hutan-yang-lebat.md",
+      "title": "Komedi Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Lelucon/lelucon-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.164519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ikan-asin.md",
+      "title": "Misteri Bau Asin di Desa Kering",
+      "path": "chatgpt/benda/Lelucon/lelucon-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.165536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ikan-hias.md",
+      "title": "Klub Ikan Hias dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.165536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-ikan-hiu.md",
+      "title": "Kursus Renang Bersama Hiu",
+      "path": "chatgpt/benda/Lelucon/lelucon-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.165536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-ikan-mas.md",
+      "title": "Ikan Mas dan Misteri di Balik Kolam Ke-17",
+      "path": "chatgpt/benda/Lelucon/lelucon-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.166907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-isi-dompet.md",
+      "title": "Dompet Itu Bukanlah Dompetku",
+      "path": "chatgpt/benda/Lelucon/lelucon-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.167969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-isi-kulkas.md",
+      "title": "Misteri Mayonaise yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.168990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-isyarat-tangan.md",
+      "title": "Seminar Rahasia Bahasa Isyarat yang Salah Tafsir",
+      "path": "chatgpt/benda/Lelucon/lelucon-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.169541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-iuran-warga.md",
+      "title": "Desa yang Tersesat dalam Iuran",
+      "path": "chatgpt/benda/Lelucon/lelucon-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.170154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-jalan-buntu.md",
+      "title": "Rahasia Keripik Kentang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.170154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-jasa-pencucian.md",
+      "title": "Layanan Cuci Misterius dan Lelucon Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.171601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Tengah Hutan Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.171601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Misteri Umpan Balik Palsu",
+      "path": "chatgpt/benda/Lelucon/lelucon-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.173034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-junk-food.md",
+      "title": "Konspirasi Burger Terbaik Sepanjang Masa",
+      "path": "chatgpt/benda/Lelucon/lelucon-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.173533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kabut-tebal.md",
+      "title": "Ketika Kabut Menyembunyikan Ikan",
+      "path": "chatgpt/benda/Lelucon/lelucon-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.174105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kacamata-baca.md",
+      "title": "Kacamata Misterius dan Lepas Kendali di Ruang Tunggu",
+      "path": "chatgpt/benda/Lelucon/lelucon-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.174655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kacamata.md",
+      "title": "Kacamata Kesialan dan Klub Penggemar Humor Super Anonim",
+      "path": "chatgpt/benda/Lelucon/lelucon-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.174655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kaligrafi.md",
+      "title": "Misteri Kaligrafi dan Tinta yang Tidak Mau Berbohong",
+      "path": "chatgpt/benda/Lelucon/lelucon-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.175567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kamus.md",
+      "title": "Kamus yang Membingungkan Kantor Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.175567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Misteri Nasi Goreng Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.175567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kantong-baju.md",
+      "title": "Kantong Baju dan Lelucon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.176902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kapal-karam.md",
+      "title": "Kesalahan Kapten dan Misteri Keramahan Pulau",
+      "path": "chatgpt/benda/Lelucon/lelucon-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.176902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Konspirasi Nasi Goreng All You Can Eat",
+      "path": "chatgpt/benda/Lelucon/lelucon-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.176902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kapal-selam.md",
+      "title": "Kapal Selam yang Tidak Sengaja Menemukan Kompetisi Memasak",
+      "path": "chatgpt/benda/Lelucon/lelucon-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.178240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-karakter-NPC.md",
+      "title": "Klub Pencari Kunci yang Selalu Salah Masuk",
+      "path": "chatgpt/benda/Lelucon/lelucon-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.178860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kaset-pita.md",
+      "title": "Kaset Pita dan Konspirasi Klub Terselubung",
+      "path": "chatgpt/benda/Lelucon/lelucon-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.179414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-keadaan-distopia.md",
+      "title": "Kota Tanpa Jeda",
+      "path": "chatgpt/benda/Lelucon/lelucon-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.179414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-keadaan-utopia.md",
+      "title": "Kota Tanpa Kesalahan",
+      "path": "chatgpt/benda/Lelucon/lelucon-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.179414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kebahagiaan.md",
+      "title": "Kebahagiaan yang Tertukar di Taman Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.180676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kebijakan-pajak-baru.md",
+      "title": "Pajak untuk Udara yang Kita Hirup",
+      "path": "chatgpt/benda/Lelucon/lelucon-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.180676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kebingungan.md",
+      "title": "Sarapan yang Membingungkan di Kafe Ilmiah",
+      "path": "chatgpt/benda/Lelucon/lelucon-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.182018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kebosanan.md",
+      "title": "Klub Kebosanan dan Kekeliruan yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.182018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kebun-sayur.md",
+      "title": "Misteri Kubis dan Kentang yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Lelucon/lelucon-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.182018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kecambah.md",
+      "title": "Konspirasi Kecambah dan Komedi di Kantin Kantor",
+      "path": "chatgpt/benda/Lelucon/lelucon-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.183540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kedinginan.md",
+      "title": "Klub Pendingin dan Kasus Jaket Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.184049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kegalauan.md",
+      "title": "Tukang Reparasi yang Kehilangan Kunci Inggrisnya",
+      "path": "chatgpt/benda/Lelucon/lelucon-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.184049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Sepatu di Atas Pasir",
+      "path": "chatgpt/benda/Lelucon/lelucon-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.184960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kehabisan-persediaan.md",
+      "title": "Operasi Biskuit Terakhir",
+      "path": "chatgpt/benda/Lelucon/lelucon-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.184960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kehausan.md",
+      "title": "Komedi di Tengah Kehausan yang Melelahkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.186022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kehidupan-santai.md",
+      "title": "Hari-Hari Panik di Toko Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Lelucon/lelucon-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.186022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kekenyangan.md",
+      "title": "Festival Kuliner dan Misteri Perut Tak Kenal Kenyang",
+      "path": "chatgpt/benda/Lelucon/lelucon-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.186022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kelaparan.md",
+      "title": "Restoran Paling Lapar di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.187485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kelelawar.md",
+      "title": "Klub Kelelawar dan Lelehan Keju",
+      "path": "chatgpt/benda/Lelucon/lelucon-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.188102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kelomanghermit-crab.md",
+      "title": "Kehebohan Kelomang di Balik Pasir",
+      "path": "chatgpt/benda/Lelucon/lelucon-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.188652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Teraneh di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.189162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kepanasan.md",
+      "title": "Kompetisi Pedas yang Membakar Ego",
+      "path": "chatgpt/benda/Lelucon/lelucon-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.189649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kepiting.md",
+      "title": "Kompetisi Memasak Kepiting Paling Nyentrik di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.190147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rapat Umum Kerang Nasional",
+      "path": "chatgpt/benda/Lelucon/lelucon-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.190147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-keripik.md",
+      "title": "Misteri Keripik yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Lelucon/lelucon-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.190147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kerupuk.md",
+      "title": "Kerupuk Yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.191509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kesepian.md",
+      "title": "Sepatu Kanan yang Tersesat di Tengah Kehidupan",
+      "path": "chatgpt/benda/Lelucon/lelucon-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.192082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kisah-petualangan.md",
+      "title": "Misteri Sepatu yang Menghilang di Klub Polo",
+      "path": "chatgpt/benda/Lelucon/lelucon-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.192082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kliping-berita.md",
+      "title": "Acara Berita yang Tak Lazim",
+      "path": "chatgpt/benda/Lelucon/lelucon-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.193045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-koboi.md",
+      "title": "Koboi Kopi dan Misteri Kopi Terlarang",
+      "path": "chatgpt/benda/Lelucon/lelucon-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.193045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-koleksi-perangko.md",
+      "title": "Klub Perangko yang Hampir Meruntuhkan Peradaban",
+      "path": "chatgpt/benda/Lelucon/lelucon-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.194109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kombinasi-warna.md",
+      "title": "Parade Kemeja Pelangi dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Lelucon/lelucon-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.194109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-komputer-kuantum.md",
+      "title": "Di Balik Layar Komputer Kuantum yang Tak Pernah Lelah Salah",
+      "path": "chatgpt/benda/Lelucon/lelucon-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.194109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kopi-instan.md",
+      "title": "Kopi Instan dan Teori Konspirasi Kantin",
+      "path": "chatgpt/benda/Lelucon/lelucon-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.195512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kosmetik.md",
+      "title": "Kompetisi Foundation Primer Terbaik di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.196110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kota-bawah-tanah.md",
+      "title": "Misteri Meriah di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Lelucon/lelucon-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.196615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kriteria-barang-mewah.md",
+      "title": "Perburuan Jaket Kasmir yang Menyebabkan Krisis Identitas",
+      "path": "chatgpt/benda/Lelucon/lelucon-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.196615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kuda-terbang.md",
+      "title": "Kuda Terbang Dan Misteri di Balik Klub Aerodinamis",
+      "path": "chatgpt/benda/Lelucon/lelucon-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.197618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kuliner-ekstrim.md",
+      "title": "Restoran Berani Mati dan Chef Berbakat dengan Nyali Baja",
+      "path": "chatgpt/benda/Lelucon/lelucon-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.197618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kunang-kunang.md",
+      "title": "Malam Ketika Kunang-Kunang Mengatur Pemilu",
+      "path": "chatgpt/benda/Lelucon/lelucon-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.197618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-kura-kura.md",
+      "title": "Kura-Kura, Lelucon, dan Misteri Sepiring Salad",
+      "path": "chatgpt/benda/Lelucon/lelucon-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.199084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Sebuah Kompetisi yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lelucon/lelucon-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.199084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-lagu-pengantar-tidur.md",
+      "title": "Malam Panjang di Klub Lullaby",
+      "path": "chatgpt/benda/Lelucon/lelucon-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.200371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Rahasia Kantor yang Tak Terungkap",
+      "path": "chatgpt/benda/Lelucon/lelucon-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.200371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lapangan-kosong.md",
+      "title": "Misteri Besar Lapangan Kosong dan Kursi Bermasalah",
+      "path": "chatgpt/benda/Lelucon/lelucon-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.201400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lauk-pauk.md",
+      "title": "Seminar Rahasia Sup Ayam dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.202036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-laut-dalam.md",
+      "title": "Kejadian Aneh dalam Ekspedisi Laut Dalam yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.202036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-lemari-besi.md",
+      "title": "Rahasia Lelucon di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Lelucon/lelucon-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.202931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-libur-panjang.md",
+      "title": "Libur Panjang yang Hampir Membunuh Semua Orang di Desa",
+      "path": "chatgpt/benda/Lelucon/lelucon-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.202931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lorong-bawah-tanah.md",
+      "title": "Klub Rahasia Para Pecinta Galian Bawah Tanah",
+      "path": "chatgpt/benda/Lelucon/lelucon-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.202931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lukisan-abstrak.md",
+      "title": "Lelang Eksentrik dan Misteri Lukisan Kucing Garis-Garis",
+      "path": "chatgpt/benda/Lelucon/lelucon-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.204374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-lukisan-gua.md",
+      "title": "Misteri Prasejarah dan Kursus Magang untuk Pelawak",
+      "path": "chatgpt/benda/Lelucon/lelucon-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.204374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-lumba-lumba.md",
+      "title": "Skandal Lumba-Lumba di Kolam Renang Mewah",
+      "path": "chatgpt/benda/Lelucon/lelucon-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.205287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-lupa.md",
+      "title": "Kebingungan Sang Pelawak Istana",
+      "path": "chatgpt/benda/Lelucon/lelucon-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.205775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-makan.md",
+      "title": "Restoran yang Menyajikan Hidangan yang Tidak Dimakan",
+      "path": "chatgpt/benda/Lelucon/lelucon-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.205775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-makanan-fermentasi.md",
+      "title": "Strategi Rahasia Roti Basah Tiga Hari",
+      "path": "chatgpt/benda/Lelucon/lelucon-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.206777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-mandi.md",
+      "title": "Mandi yang Menentukan Takdir Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.207142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-manusia-masa-depan.md",
+      "title": "Penemuan Humor yang Membingungkan di Masa Depan",
+      "path": "chatgpt/benda/Lelucon/lelucon-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.207142+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "lelucon-manusia-purba.md",
+      "title": "Petualangan Batu Ketawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.208144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-marketing.md",
+      "title": "Kampanye Marketing yang Gagal Total",
+      "path": "chatgpt/benda/Lelucon/lelucon-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.208144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-martabak.md",
+      "title": "Martabak Penuh Misteri dan Lelucon yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.208144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mata-uang-kuno.md",
+      "title": "Misteri Koin yang Tidak Bisa Ditukar",
+      "path": "chatgpt/benda/Lelucon/lelucon-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.209583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-matahari-terbenam.md",
+      "title": "Delusi Seorang Tukang Foto dan Matahari Terbenam yang Salah Waktu",
+      "path": "chatgpt/benda/Lelucon/lelucon-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.209975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-matahari-terbit.md",
+      "title": "Menertawakan Matahari di Tepian Bukit",
+      "path": "chatgpt/benda/Lelucon/lelucon-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.209975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-matematika.md",
+      "title": "Misteri Angka Tak Berujung di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Lelucon/lelucon-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.210977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-memasak.md",
+      "title": "Akademi Masak Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Lelucon/lelucon-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.211415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-membaca-terbalik.md",
+      "title": "Klub Baca Terbalik dan Misteri Siapa Yang Membawa Donat",
+      "path": "chatgpt/benda/Lelucon/lelucon-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.211915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-membaca.md",
+      "title": "Perpustakaan dengan Kursi Paling Jujur di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.212542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mengantuk.md",
+      "title": "Hari Paling Membingungkan di Kantor Tidur Nasional",
+      "path": "chatgpt/benda/Lelucon/lelucon-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.212542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-mengetik.md",
+      "title": "Kesalahan Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.213587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-menguap-ngantuk.md",
+      "title": "Klub Menguap Misterius dan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Lelucon/lelucon-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.213587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mental-baja.md",
+      "title": "Seminar Rahasia di Balik Kaca Spion",
+      "path": "chatgpt/benda/Lelucon/lelucon-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.213587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mikroskop.md",
+      "title": "Klub Mikroskop dan Misteri Bercak Tugas Akhir",
+      "path": "chatgpt/benda/Lelucon/lelucon-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.215000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mimpi-buruk.md",
+      "title": "Malam di Restoran Spesialis Bencana",
+      "path": "chatgpt/benda/Lelucon/lelucon-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.215000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-mimpi.md",
+      "title": "Mimpi Itu Memang Menyebalkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.216002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-miniatur-hewan-plastik.md",
+      "title": "Konferensi Rahasia Para Kolektor Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Lelucon/lelucon-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.216493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-minuman-non-alkohol.md",
+      "title": "Klub Misteri dan Sirup Jeruk",
+      "path": "chatgpt/benda/Lelucon/lelucon-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.216493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-minuman-soda.md",
+      "title": "Strategi Soda Taktis",
+      "path": "chatgpt/benda/Lelucon/lelucon-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.217495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-minyak-angin.md",
+      "title": "Aroma yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.217969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-monitor-CRT-hitam-putih.md",
+      "title": "Lelucon Berwarna di Dunia Hitam Putih",
+      "path": "chatgpt/benda/Lelucon/lelucon-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.217969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-msg-monosodium-glutamat.md",
+      "title": "Akademi MSG dan Misteri Sup Tak Terlihat",
+      "path": "chatgpt/benda/Lelucon/lelucon-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.218971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-mumi-mesir.md",
+      "title": "Mumi, Lelucon, dan Sekolah Bahasa Kuno",
+      "path": "chatgpt/benda/Lelucon/lelucon-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.218971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-musik-instrumental.md",
+      "title": "Orkestra Simfoni dan Misteri Sopran Lupa Nada",
+      "path": "chatgpt/benda/Lelucon/lelucon-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.218971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-musim-gugur.md",
+      "title": "Daun Gugur Dan Lelucon yang Kelewat Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.220733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-nada-musik.md",
+      "title": "Orkestra di Tengah Pasar",
+      "path": "chatgpt/benda/Lelucon/lelucon-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.220733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-nafsu-makan.md",
+      "title": "Restoran Paling Misterius di Kota dengan Kokinya yang Selalu Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.221735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-nasi.md",
+      "title": "Nasi yang Selalu Tertawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.221735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-naskah-kuno.md",
+      "title": "Misteri Kitab Tersembunyi di Perpustakaan Desa",
+      "path": "chatgpt/benda/Lelucon/lelucon-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.221735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-nelayan.md",
+      "title": "Nelayan, Lelucon, dan Misteri Umpan yang Menghilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.223028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-nostalgia.md",
+      "title": "Nostalgia di Warung Kopi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Lelucon/lelucon-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.223028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-novel-klasik.md",
+      "title": "Klub Sastra yang Terjebak dalam Misteri Buku yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.224030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konferensi Ilmiah yang Salah Kaprah",
+      "path": "chatgpt/benda/Lelucon/lelucon-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.225408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-obat-nyamuk.md",
+      "title": "Strategi Revolusi Ekonomi Desa dengan Obat Nyamuk dan Humor",
+      "path": "chatgpt/benda/Lelucon/lelucon-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.226148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-olahraga-tinju.md",
+      "title": "Arena Tinju dan Sandal Jepit Misterius",
+      "path": "chatgpt/benda/Lelucon/lelucon-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.226148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-otak-yang-cerdas.md",
+      "title": "Klub Pecandu Kalender",
+      "path": "chatgpt/benda/Lelucon/lelucon-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.227047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Lumba-Lumba Bersepeda dan Drama Sabun Kuda Laut",
+      "path": "chatgpt/benda/Lelucon/lelucon-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.227047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-papan-reklame.md",
+      "title": "Promosi Teraneh di Dunia yang Hampir Masuk Logika",
+      "path": "chatgpt/benda/Lelucon/lelucon-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.227949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-paracetamol.md",
+      "title": "Paracetamol dan Lelucon di Ruang Tunggu Klinik",
+      "path": "chatgpt/benda/Lelucon/lelucon-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.227949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pasar-tradisional.md",
+      "title": "Kehebohan Bawang Merah yang Tidak Dijual",
+      "path": "chatgpt/benda/Lelucon/lelucon-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.227949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pedang-plastik.md",
+      "title": "Kompetisi Pedang Plastik di Taman Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.229412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pejalan-kaki.md",
+      "title": "Misteri Lampu Lalu Lintas dan Pejalan Kaki yang Tertawa Sendiri",
+      "path": "chatgpt/benda/Lelucon/lelucon-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.229412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pelangi-sore.md",
+      "title": "Lelucon Pelangi di Tengah Konspirasi Cuaca Kota Kecil",
+      "path": "chatgpt/benda/Lelucon/lelucon-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.229412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pembaca-berita.md",
+      "title": "Malam di Balik Meja Siaran",
+      "path": "chatgpt/benda/Lelucon/lelucon-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.229412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-penemuan-bersejarah.md",
+      "title": "Misteri Anjing Berkacamata dan Mesin Penemu Kacang",
+      "path": "chatgpt/benda/Lelucon/lelucon-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.231308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pengetahuan-trivia.md",
+      "title": "Klub Diskusi Trivia yang Hampir Meruntuhkan Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.231308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-penggemukan-ternak.md",
+      "title": "Sekolah Penggemukan Ternak dan Keajaiban Rumput Lucid",
+      "path": "chatgpt/benda/Lelucon/lelucon-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.232213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-penghuni-apartemen.md",
+      "title": "Kejadian Konyol di Apartemen Blok F",
+      "path": "chatgpt/benda/Lelucon/lelucon-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.232213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-penghuni-gua.md",
+      "title": "Gua Rahasia dan Lelucon Berbahaya",
+      "path": "chatgpt/benda/Lelucon/lelucon-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.233229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-penjual-kaki-lima.md",
+      "title": "Misteri Resep Rahasia Penjual Kaki Lima",
+      "path": "chatgpt/benda/Lelucon/lelucon-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.233711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-penyakit-karangan.md",
+      "title": "Klinik Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lelucon/lelucon-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.233711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-penyu.md",
+      "title": "Seminar Rahasia Penyu dan Misteri Humor yang Gagal",
+      "path": "chatgpt/benda/Lelucon/lelucon-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.233711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-perang-makanan.md",
+      "title": "Perang Makanan di Tengah Rapat Perencanaan Kota",
+      "path": "chatgpt/benda/Lelucon/lelucon-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.234714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dan Kursi yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.234714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perbaikan-jalan.md",
+      "title": "Jalan Buntu dan Tukang Aspal yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Lelucon/lelucon-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.236056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Palu yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.236417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri di Balik Tiga Jalan yang Mengarah ke Satu Tempat yang Sama",
+      "path": "chatgpt/benda/Lelucon/lelucon-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.236900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perikanan.md",
+      "title": "Kompetisi Memancing dan Misteri Ikan yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.236900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-perisa-makanan-buatan.md",
+      "title": "Akademi Pencicip Rasa Palsu dan Petualangan Gastronomi",
+      "path": "chatgpt/benda/Lelucon/lelucon-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.237817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perjalaman-antariksa.md",
+      "title": "Panduan Perjalanan Kosmik untuk Menghindari Kehancuran Diri Sendiri",
+      "path": "chatgpt/benda/Lelucon/lelucon-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.237817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perjalanan-darat.md",
+      "title": "Roadtrip Kacau Menuju Desa Tak Ada di Peta",
+      "path": "chatgpt/benda/Lelucon/lelucon-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.237817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perjalanan-laut.md",
+      "title": "Petualangan Kapal Pesiar dan Misteri Kursi Plastik yang Terlalu Banyak",
+      "path": "chatgpt/benda/Lelucon/lelucon-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.238820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dengan Nama yang Terlalu Panjang untuk Diingat",
+      "path": "chatgpt/benda/Lelucon/lelucon-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.238820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-permainan-kartu.md",
+      "title": "Turnamen Kartu di Balik Warung Soto",
+      "path": "chatgpt/benda/Lelucon/lelucon-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.240218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-permainan-sulap.md",
+      "title": "Pesulap yang Tersesat di Waktu Pertunjukan",
+      "path": "chatgpt/benda/Lelucon/lelucon-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.240713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga dan Kekacauan Filosofis",
+      "path": "chatgpt/benda/Lelucon/lelucon-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.241194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-permen-coklat.md",
+      "title": "Misteri Koper Coklat dan Klub Catur yang Gagal",
+      "path": "chatgpt/benda/Lelucon/lelucon-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.241658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-permen-rasa-baru.md",
+      "title": "Pabrik Permen dan Misteri Rasa Kacau",
+      "path": "chatgpt/benda/Lelucon/lelucon-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.242138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-persaingan-antar-kementrian.md",
+      "title": "Duel Kopi Antar Kementerian",
+      "path": "chatgpt/benda/Lelucon/lelucon-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.242138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-persilangan-hewan-antar-spesies.md",
+      "title": "Pusat Pengembang Hewan Masa Depan",
+      "path": "chatgpt/benda/Lelucon/lelucon-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.242138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Laboratorium Botani yang Nyeleneh",
+      "path": "chatgpt/benda/Lelucon/lelucon-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.243140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pesawat-antik.md",
+      "title": "Klub Pesawat Antik yang Hampir Membawa Kami ke Kehancuran Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.243140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pesta-tidak-jelas.md",
+      "title": "Pesta Kerikil yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.244449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-peta-dunia.md",
+      "title": "Kartografi untuk Orang yang Tidak Pernah Pergi ke Mana-Mana",
+      "path": "chatgpt/benda/Lelucon/lelucon-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.244449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-petir-menyambar.md",
+      "title": "Klub Petir dan Mitos Basi",
+      "path": "chatgpt/benda/Lelucon/lelucon-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.244449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-piano.md",
+      "title": "Kompetisi Piano Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.245449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pikiran.md",
+      "title": "Keajaiban Kartu Abonemen Perpustakaan",
+      "path": "chatgpt/benda/Lelucon/lelucon-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.245449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Lelucon yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.246752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-piring-terbang.md",
+      "title": "Operasi Rahasia di Tepi Ladang Jagung",
+      "path": "chatgpt/benda/Lelucon/lelucon-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.246752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pisau.md",
+      "title": "Pisau Tersesat di Tengah Komedi",
+      "path": "chatgpt/benda/Lelucon/lelucon-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.246752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pistol-air.md",
+      "title": "Pertikaian di Tengah Festival Balon Air",
+      "path": "chatgpt/benda/Lelucon/lelucon-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.248142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-pizza.md",
+      "title": "Pizza Adalah Ilmu yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.248142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-plester-luka.md",
+      "title": "Klinik Komedi dan Plester Luka Ajaib",
+      "path": "chatgpt/benda/Lelucon/lelucon-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.248142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pohon-tertinggi.md",
+      "title": "Misteri Lelucon Pohon Tertinggi di Desa Lembu Belok",
+      "path": "chatgpt/benda/Lelucon/lelucon-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.249458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-politik-nasional.md",
+      "title": "Kongres Kacau di Kafe Kopi Bawah Tanah",
+      "path": "chatgpt/benda/Lelucon/lelucon-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.249458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pomade.md",
+      "title": "Kompetisi Pomade dan Rahasia Penghilang Rambut Permanen",
+      "path": "chatgpt/benda/Lelucon/lelucon-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.249458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-poster-pengumuman.md",
+      "title": "Festival Poster yang Ajaib",
+      "path": "chatgpt/benda/Lelucon/lelucon-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.250900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Masalah Pancake Tak Berujung",
+      "path": "chatgpt/benda/Lelucon/lelucon-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.250900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-procrastination.md",
+      "title": "Klub Prokrastinasi dan Misteri Jam yang Tak Berdetik",
+      "path": "chatgpt/benda/Lelucon/lelucon-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.251902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-protein-shake.md",
+      "title": "Revolusi Protein Shake di Klub Kebugaran Misterius",
+      "path": "chatgpt/benda/Lelucon/lelucon-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.252238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-pupuk-kandang.md",
+      "title": "Ketika Pupuk Kandang Menjadi Mata Uang",
+      "path": "chatgpt/benda/Lelucon/lelucon-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.252238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-putri-duyung.md",
+      "title": "Kompetisi Lelucon Bawah Laut yang Gagal Total",
+      "path": "chatgpt/benda/Lelucon/lelucon-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.253239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rakit.md",
+      "title": "Petualangan Rakit dan Kompetisi Sains Terburuk di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.253239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Lelucon Jalan Raya yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.253239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu yang Membingungkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.253239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-ramuan-minuman.md",
+      "title": "Lab Koktail dan Misteri Soda yang Tak Pernah Meledak",
+      "path": "chatgpt/benda/Lelucon/lelucon-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.254949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-ransum-makanan.md",
+      "title": "Revolusi Ransum: Mengapa Sup Kaleng Menyelamatkan Pernikahan",
+      "path": "chatgpt/benda/Lelucon/lelucon-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.254949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rasa-malas.md",
+      "title": "Kedai Kopi Paling Produktif di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.255838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rasa-penasaran.md",
+      "title": "Misteri Jamur yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Lelucon/lelucon-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.256320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rasi-bintang.md",
+      "title": "Klub Eksklusif Ramalan Langit dan Kursi Yang Terlalu Banyak",
+      "path": "chatgpt/benda/Lelucon/lelucon-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.256831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Klub Komedi Terlarang",
+      "path": "chatgpt/benda/Lelucon/lelucon-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.257316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rejeki-nomplok.md",
+      "title": "Keberuntungan dalam Lomba Memotret Kencan Buta",
+      "path": "chatgpt/benda/Lelucon/lelucon-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.257316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Lelucon yang Tumbuh dari Pasir",
+      "path": "chatgpt/benda/Lelucon/lelucon-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.258318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-rempah-rempah.md",
+      "title": "Bumbu Kari dan Konspirasi Lelang",
+      "path": "chatgpt/benda/Lelucon/lelucon-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.258318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rental-kendaraan-aneh.md",
+      "title": "Petualangan Tak Terduga di Balik Usaha Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Lelucon/lelucon-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.258318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-resep-nenek.md",
+      "title": "Resep Rahasia dan Kehebohan di Dapur Nenek",
+      "path": "chatgpt/benda/Lelucon/lelucon-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.259751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-restoran.md",
+      "title": "Restoran Dengan Menu Yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lelucon/lelucon-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.260144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-ribuan-akun-gmail.md",
+      "title": "Operasi Penyimpanan Email Tanpa Akhir",
+      "path": "chatgpt/benda/Lelucon/lelucon-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.260653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-robot.md",
+      "title": "Robot yang Terjebak dalam Proyek Kantor Penuh Birokrasi",
+      "path": "chatgpt/benda/Lelucon/lelucon-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.260653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dengan Logika yang Terselip di Antara Tawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.260653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-rusa.md",
+      "title": "Misteri Rusa dan Lelucon yang Terlalu Jauh",
+      "path": "chatgpt/benda/Lelucon/lelucon-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.262148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sambal-pedas.md",
+      "title": "Kompetisi Sambal Pedas Terpanas Sepanjang Masa",
+      "path": "chatgpt/benda/Lelucon/lelucon-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.262148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Yang Tak Sengaja Jadi Tukang Jahit",
+      "path": "chatgpt/benda/Lelucon/lelucon-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.262148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sarung-tangan.md",
+      "title": "Sarung Tangan Misterius dan Klub Lelucon Rahasia",
+      "path": "chatgpt/benda/Lelucon/lelucon-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.263606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-science-fiction.md",
+      "title": "Rahasia Besar di Balik Mesin Pembuat Teh Instan",
+      "path": "chatgpt/benda/Lelucon/lelucon-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.263606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sejarah.md",
+      "title": "Konspirasi Sendok Logam Zaman Perunggu",
+      "path": "chatgpt/benda/Lelucon/lelucon-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.264675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Tertawa: Manual Supervillain Pemula",
+      "path": "chatgpt/benda/Lelucon/lelucon-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.264675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-selfie.md",
+      "title": "Klub Selfie dan Misteri Wajah yang Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.265519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-semak-belukar.md",
+      "title": "Misteri Semak Belukar yang Tidak Semestinya",
+      "path": "chatgpt/benda/Lelucon/lelucon-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.265519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-semboyan-perusahaan.md",
+      "title": "Strategi Jitu Mengelola Kekacauan Kantor Modern",
+      "path": "chatgpt/benda/Lelucon/lelucon-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.266412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-senapan-mainan.md",
+      "title": "Kompetisi Tembak Mainan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.266890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-seniman-jalanan.md",
+      "title": "Lelucon Jalanan yang Salah Sasaran",
+      "path": "chatgpt/benda/Lelucon/lelucon-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.266890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Sepatu Hak Tinggi di Balik Kompetisi Stand-Up Komedi",
+      "path": "chatgpt/benda/Lelucon/lelucon-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.267892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Lelucon Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Lelucon/lelucon-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.267892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia Lintasan Misterius",
+      "path": "chatgpt/benda/Lelucon/lelucon-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.267892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-serangan-hama.md",
+      "title": "Pestisida Humor dalam Bencana Serangan Rayap",
+      "path": "chatgpt/benda/Lelucon/lelucon-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.268893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-serangga.md",
+      "title": "Serangga dan Seminar Motivasi yang Menggelitik",
+      "path": "chatgpt/benda/Lelucon/lelucon-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.268893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-siaran-radio.md",
+      "title": "Studio Radio dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Lelucon/lelucon-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.268893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sinar-laser.md",
+      "title": "Klub Laser dan Masalah Kucing yang Menghilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.270154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-singkongubi.md",
+      "title": "Konspirasi Rahasia di Balik Singkong Super",
+      "path": "chatgpt/benda/Lelucon/lelucon-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.270955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sinyal-asap.md",
+      "title": "Peradilan Asap dan Humor di Bukit Asap",
+      "path": "chatgpt/benda/Lelucon/lelucon-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.271441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sirkus.md",
+      "title": "Misteri di Balik Sirkus dan Kursi yang Selalu Hilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.271441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sistem-operasi-DOS.md",
+      "title": "Peretas Kopi dan Revolusi DOS",
+      "path": "chatgpt/benda/Lelucon/lelucon-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.272442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sketsa-wajah.md",
+      "title": "Sekelumit Wajah dan Lelucon di Balik Kacang Polong",
+      "path": "chatgpt/benda/Lelucon/lelucon-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.272442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Membahayakan Keseimbangan Kopi dan Alam Semesta Lokal",
+      "path": "chatgpt/benda/Lelucon/lelucon-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.272442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-soto-jenis-baru.md",
+      "title": "Soto yang Mengubah Dunia (Atau Setidaknya Mengacaukan Pasar Minggu)",
+      "path": "chatgpt/benda/Lelucon/lelucon-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.273680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-sound-effects.md",
+      "title": "Kompetisi Suara Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.273680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Kejadian di Kantor Konsultan",
+      "path": "chatgpt/benda/Lelucon/lelucon-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.273680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kandang Ayam Tanpa Ayam",
+      "path": "chatgpt/benda/Lelucon/lelucon-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.274682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-suara-atau-jejak-hewan.md",
+      "title": "Misteri Tapak Kaki Bebek di Ruang Rapat",
+      "path": "chatgpt/benda/Lelucon/lelucon-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.275392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-suara-bising.md",
+      "title": "Festival Gong Menangis di Desa Sunyi",
+      "path": "chatgpt/benda/Lelucon/lelucon-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.275392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-suara-jangkrik.md",
+      "title": "Jangkrik dan Konferensi Rahasia di Balik Kebun",
+      "path": "chatgpt/benda/Lelucon/lelucon-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.276270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sumber-energi.md",
+      "title": "Energi Tak Terlihat yang Memicu Revolusi Ketawa",
+      "path": "chatgpt/benda/Lelucon/lelucon-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.276270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sumpit.md",
+      "title": "Misteri Sumpit dan Rahasia Restoran Tiga Bintang",
+      "path": "chatgpt/benda/Lelucon/lelucon-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.276270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sungai.md",
+      "title": "Sungai dengan Penjaga Tiket yang Kelewat Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.277395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-sunyi-senyap.md",
+      "title": "Kedai Kopi yang Selalu Kehilangan Kursi",
+      "path": "chatgpt/benda/Lelucon/lelucon-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.277395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-supermarket.md",
+      "title": "Perburuan Diskon Absurditas di Supermarket Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.278696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-supernova-bintang.md",
+      "title": "Klub Astronomi dan Supernova yang Malang",
+      "path": "chatgpt/benda/Lelucon/lelucon-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.279187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol yang Ditulis di Masa Depan",
+      "path": "chatgpt/benda/Lelucon/lelucon-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.279187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-surplus-panen.md",
+      "title": "Panen Melimpah dan Misteri Koper Gabah",
+      "path": "chatgpt/benda/Lelucon/lelucon-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.280068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas Berbentuk Ikan Paus",
+      "path": "chatgpt/benda/Lelucon/lelucon-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.280068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga dan Asosiasi Floristik yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.280068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tambak-ikan.md",
+      "title": "Misteri Air Ajaib di Tambak Ambyar",
+      "path": "chatgpt/benda/Lelucon/lelucon-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.281070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tanaman-karnivora.md",
+      "title": "Festival Tanaman Karnivora dan Sebuah Komedi yang Tak Direncanakan",
+      "path": "chatgpt/benda/Lelucon/lelucon-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.281070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tanaman-langka.md",
+      "title": "Tumbuhan Langka dan Lelucon yang Semakin Membingungkan",
+      "path": "chatgpt/benda/Lelucon/lelucon-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.282326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kubis Cerdas dan Kompetisi Salad Abad Ini",
+      "path": "chatgpt/benda/Lelucon/lelucon-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.282326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tanda-baca-tambahan.md",
+      "title": "Seminar Tanda Baca dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Lelucon/lelucon-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.282326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tanda-tangan.md",
+      "title": "Rahasia Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.283702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tarian-hujan.md",
+      "title": "Tarian Hujan dan Lelucon yang Membawa Bencana",
+      "path": "chatgpt/benda/Lelucon/lelucon-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.283702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tas-belanja.md",
+      "title": "Tas Belanja dan Rahasia di Balik Diskon 99%",
+      "path": "chatgpt/benda/Lelucon/lelucon-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.283702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tata-bahasa.md",
+      "title": "Kamus Konspirasi dan Kafein yang Salah Paham",
+      "path": "chatgpt/benda/Lelucon/lelucon-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.284969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-teka-teki.md",
+      "title": "Misteri Kursi yang Tiba-Tiba Menghilang",
+      "path": "chatgpt/benda/Lelucon/lelucon-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.285460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-telegram.md",
+      "title": "Petualangan Telegram Jenaka yang Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.285460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-telepati.md",
+      "title": "Pikiran-Pikiran Bocor di Kantor Birokrasi",
+      "path": "chatgpt/benda/Lelucon/lelucon-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.286383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-telur-mata-sapi.md",
+      "title": "Klub Telur Mata Sapi dan Rahasia Garpu Perak",
+      "path": "chatgpt/benda/Lelucon/lelucon-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.286383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir yang Membenci Hari Senin",
+      "path": "chatgpt/benda/Lelucon/lelucon-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.286383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-teropong.md",
+      "title": "Klub Teropong dan Misteri Warna-Warna Absurd",
+      "path": "chatgpt/benda/Lelucon/lelucon-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.287706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tersandung.md",
+      "title": "Kesalahan yang Terorganisir Sangat Rapi",
+      "path": "chatgpt/benda/Lelucon/lelucon-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.287706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tidur.md",
+      "title": "Lomba Tidur Paling Lucu di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.288741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-toko-buku-loak.md",
+      "title": "Petualangan Mencari Buku yang Tidak Ada di Toko Buku Loak",
+      "path": "chatgpt/benda/Lelucon/lelucon-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.289153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tokoh-figuran.md",
+      "title": "Teka-Teki Kopi Pahit di Kantin Universitas",
+      "path": "chatgpt/benda/Lelucon/lelucon-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.289153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Humor yang Bikin Bingung",
+      "path": "chatgpt/benda/Lelucon/lelucon-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.290155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-traktiran.md",
+      "title": "Traktiran Yang Berujung Pada Persekutuan Panci",
+      "path": "chatgpt/benda/Lelucon/lelucon-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.290155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-traktor.md",
+      "title": "Traktor, Humor, dan Seni Memanen Kejujutan",
+      "path": "chatgpt/benda/Lelucon/lelucon-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.290888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-trenggiling.md",
+      "title": "Trenggiling yang Menjadi Konsultan Ekonomi",
+      "path": "chatgpt/benda/Lelucon/lelucon-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.291376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-tulisan-sandi.md",
+      "title": "Puzzle Klub Rahasia di Balik Toko Perkakas",
+      "path": "chatgpt/benda/Lelucon/lelucon-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.291376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Mesin Penjual Nasi Goreng",
+      "path": "chatgpt/benda/Lelucon/lelucon-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.292378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Misteri Tertawa Tak Terduga",
+      "path": "chatgpt/benda/Lelucon/lelucon-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.292378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Kayu Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.292378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-vampir.md",
+      "title": "Vampir Barista dan Pencari Cinta",
+      "path": "chatgpt/benda/Lelucon/lelucon-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.293692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-vitamin-C.md",
+      "title": "Misteri Jeruk dan Satu Kelas yang Terlalu Serius",
+      "path": "chatgpt/benda/Lelucon/lelucon-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.293692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-waktu.md",
+      "title": "Waktu yang Tertinggal di Kantin Sekolah",
+      "path": "chatgpt/benda/Lelucon/lelucon-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.294694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-warung-pojok.md",
+      "title": "Warung Kopi Pojok dan Konspirasi Kacang Tanah",
+      "path": "chatgpt/benda/Lelucon/lelucon-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.296125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Lontong Malam dan Dilema Bulan Purnama",
+      "path": "chatgpt/benda/Lelucon/lelucon-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.297129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-wisata-alam.md",
+      "title": "Misteri Jalur Pendakian yang Selalu Berakhir di Warung Bakso",
+      "path": "chatgpt/benda/Lelucon/lelucon-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.297129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-wisata-kota.md",
+      "title": "Panduan Wisata Paling Absurd di Kota yang Tidak Pernah Anda Dengar",
+      "path": "chatgpt/benda/Lelucon/lelucon-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.298132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lelucon-zebra.md",
+      "title": "Zebra dan Lelucon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lelucon/lelucon-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.298132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-zombie.md",
+      "title": "Hari Terakhir di Kelas Kursus Bertahan Hidup Zombie",
+      "path": "chatgpt/benda/Lelucon/lelucon-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.299139+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1722,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1722,
+  "lastUpdated": "2025-05-09T03:22:29.064580+00:00"
+}

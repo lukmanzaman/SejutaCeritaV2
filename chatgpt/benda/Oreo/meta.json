@@ -1,0 +1,3526 @@
+{
+  "name": "Oreo",
+  "path": "chatgpt/benda/Oreo",
+  "files": [
+    {
+      "name": "Oreo-Ayam.md",
+      "title": "Kompetisi Memasak Paling Membingungkan di Desa Coklat",
+      "path": "chatgpt/benda/Oreo/Oreo-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.716443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Balon-Udara.md",
+      "title": "Perjalanan Filosofis Bersama Oreo dan Balon Udara",
+      "path": "chatgpt/benda/Oreo/Oreo-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.716963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Ban-Bekas.md",
+      "title": "Misteri Konferensi Ban dan Biskuit",
+      "path": "chatgpt/benda/Oreo/Oreo-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.717440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Sandiwara Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.717979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Batu-Bata.md",
+      "title": "Perang Pastry dan Konspirasi Batu Bata",
+      "path": "chatgpt/benda/Oreo/Oreo-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.717979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Bawang-Putih.md",
+      "title": "Konspirasi Rahasia di Balik Oreo dan Bawang Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.717979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Bebek.md",
+      "title": "Misteri Ladang Bebek dan Oreos yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.719228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Beras.md",
+      "title": "Misteri Besar di Balik Resep Rahasia Biskuit Hitam-Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.719228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Botol-Kaca.md",
+      "title": "Konspirasi Oreo dan Botol Kaca di Balik Kompetisi Kuliner Desa",
+      "path": "chatgpt/benda/Oreo/Oreo-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.720371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Buku-Catatan.md",
+      "title": "Misteri Oreo yang Mencurigakan",
+      "path": "chatgpt/benda/Oreo/Oreo-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.720898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Bunga-Mawar.md",
+      "title": "Strategi Cinta dan Krisis Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.721373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Cendol.md",
+      "title": "Persekutuan Rahasia Oreo dan Cendol",
+      "path": "chatgpt/benda/Oreo/Oreo-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.721924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Cermin.md",
+      "title": "Misteri Oreo yang Hilang di Hadapan Cermin",
+      "path": "chatgpt/benda/Oreo/Oreo-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.722445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Cokelat-Batangan.md",
+      "title": "Konspirasi Besar di Balik Roti Lapis Manusia",
+      "path": "chatgpt/benda/Oreo/Oreo-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.723385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Daftar-belanja.md",
+      "title": "Misteri Oreo yang Hilang di Supermarket Elite",
+      "path": "chatgpt/benda/Oreo/Oreo-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.723385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Oreo dan Kejadian Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Oreo/Oreo-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.723385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Donat.md",
+      "title": "Donat, Oreo, dan Konspirasi di Balik Mesin Kopi Kantor",
+      "path": "chatgpt/benda/Oreo/Oreo-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.724855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Drama-Radio.md",
+      "title": "Misteri Biskuit yang Mengudara",
+      "path": "chatgpt/benda/Oreo/Oreo-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.725350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Ember-air.md",
+      "title": "Klub Ember dan Biskuit Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.725832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Gamelan.md",
+      "title": "Misteri Gamelan dan Revolusi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.726368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Gelas.md",
+      "title": "Misteri Oreo yang Hilang di Tengah Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.726908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Gudang.md",
+      "title": "Misteri Gudang Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Oreo/Oreo-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.727435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Halaman-rumah.md",
+      "title": "Misteri Oreo yang Menghilang di Halaman Depan",
+      "path": "chatgpt/benda/Oreo/Oreo-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.727435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Ikan-tuna.md",
+      "title": "Misteri di Balik Sandwich Oreo Tuna",
+      "path": "chatgpt/benda/Oreo/Oreo-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.727435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.728858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Reinkarnasi Oreo di Ruang Rapat",
+      "path": "chatgpt/benda/Oreo/Oreo-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.728858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Jendela.md",
+      "title": "Insiden Jendela dan Oreo di Kantor Pak Giman",
+      "path": "chatgpt/benda/Oreo/Oreo-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.729896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Jeruk.md",
+      "title": "Konspirasi Kuliner di Balik Oreo dan Jeruk",
+      "path": "chatgpt/benda/Oreo/Oreo-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.729896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kacang.md",
+      "title": "Kekacauan Kompetisi Oreo-Kacang",
+      "path": "chatgpt/benda/Oreo/Oreo-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.729896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kalkulator.md",
+      "title": "Misteri Kalkulus Oreo di Kantor Pajak",
+      "path": "chatgpt/benda/Oreo/Oreo-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.731369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Kambing.md",
+      "title": "Kompetisi Oreo Kambing Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.731369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kasur.md",
+      "title": "Misteri Oreo di Balik Kasur",
+      "path": "chatgpt/benda/Oreo/Oreo-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.732510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kebun-binatang.md",
+      "title": "Safari Oreo dan Misteri Hutan Cokelat",
+      "path": "chatgpt/benda/Oreo/Oreo-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.732510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Keju.md",
+      "title": "Perang Dingin Antara Oreo dan Keju di Sebuah Kafetaria",
+      "path": "chatgpt/benda/Oreo/Oreo-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.732510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kendi-Tanah-Liat.md",
+      "title": "Strategi Oreo dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Oreo/Oreo-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.733884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kentang-Goreng.md",
+      "title": "Misteri Renyah dengan Sentuhan Manis",
+      "path": "chatgpt/benda/Oreo/Oreo-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.733884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kerajinan-tangan.md",
+      "title": "Kompetisi Seni Oreo di Kota Sukalucu",
+      "path": "chatgpt/benda/Oreo/Oreo-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.733884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Keranjang.md",
+      "title": "Rahasia Keranjang Oreo di Balik Kompetisi Kue Absurdis",
+      "path": "chatgpt/benda/Oreo/Oreo-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.735266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kereta-Api.md",
+      "title": "Misteri Oreo Hilang di Kereta Ekspres",
+      "path": "chatgpt/benda/Oreo/Oreo-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.735266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Kertas.md",
+      "title": "Petualangan Epik Oreo dan Kertas dalam Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.735266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Kipas-Angin.md",
+      "title": "Misteri Oreo dan Kipas Angin di Laboratorium Terlarang",
+      "path": "chatgpt/benda/Oreo/Oreo-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.736586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kopi-Bubuk.md",
+      "title": "Misteri di Balik Klub Oreo-Kopi Bubuk",
+      "path": "chatgpt/benda/Oreo/Oreo-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.736586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Korek-Api.md",
+      "title": "Misteri Dunia Hitam Putih dan Api Kecil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Oreo/Oreo-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.736586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kue-lebaran.md",
+      "title": "Konspirasi Oreo dan Kue Lebaran",
+      "path": "chatgpt/benda/Oreo/Oreo-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.737645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Oreo yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.737645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Oreo Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.737645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Lem-Uhu.md",
+      "title": "Perang Dunia Tiga di Antara Rak Alat Tulis dan Makanan Ringan",
+      "path": "chatgpt/benda/Oreo/Oreo-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.738970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Lilin.md",
+      "title": "Klub Rahasia Oreo dan Lilin",
+      "path": "chatgpt/benda/Oreo/Oreo-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.738970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Lonceng.md",
+      "title": "Kompetisi Lonceng Oreo yang Mencengangkan",
+      "path": "chatgpt/benda/Oreo/Oreo-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.740274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Madu-Murni.md",
+      "title": "Klub Rahasia Pencinta Kombinasi Rasa Tak Masuk Akal",
+      "path": "chatgpt/benda/Oreo/Oreo-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.740274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Mainan-Anak-anak.md",
+      "title": "Operasi Oreo di Taman Mainan",
+      "path": "chatgpt/benda/Oreo/Oreo-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.741307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Mangga.md",
+      "title": "Strategi Rahasia Mangga dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.741307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Meja.md",
+      "title": "Konspirasi Di Balik Meja Rapat dan Oreo Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.741307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Menu-sarapan.md",
+      "title": "Sarapan Terakhir di Planet Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.742757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Mie-Instan.md",
+      "title": "Konflik Dapur di Antara Dua Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.742757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Nanas-Kaleng.md",
+      "title": "Persekongkolan di Balik Meja Dapur",
+      "path": "chatgpt/benda/Oreo/Oreo-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.743787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Nyamuk.md",
+      "title": "Persekongkolan Oreo dan Nyamuk di Tengah Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.743787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Obeng.md",
+      "title": "Konspirasi Cookie di Toko Perbaikan Mesin",
+      "path": "chatgpt/benda/Oreo/Oreo-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.744830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Pakan-Ternak.md",
+      "title": "Peternakan Oreo dan Krisis Identitas Sapi",
+      "path": "chatgpt/benda/Oreo/Oreo-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.744830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Paku.md",
+      "title": "Konferensi Rahasia Klub Penyuka Oreo dan Paku",
+      "path": "chatgpt/benda/Oreo/Oreo-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.745837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Panci.md",
+      "title": "Misteri Oreo yang Hilang dan Panci yang Mencurigakan",
+      "path": "chatgpt/benda/Oreo/Oreo-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.745837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Patung.md",
+      "title": "Misteri Patung yang Memakan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.746895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Pelelangan.md",
+      "title": "Misteri Oreo Hantu di Balai Lelang",
+      "path": "chatgpt/benda/Oreo/Oreo-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.746895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Permen-Karet.md",
+      "title": "Kompetisi Camilan Absurditas Tingkat Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.747907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Piring.md",
+      "title": "Misteri Di Balik Piring yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.747907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Pisang.md",
+      "title": "Konspirasi Pisang dan Oreo di Balik Layar Kompetisi Dessert Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.747907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Pohon-kelapa.md",
+      "title": "Konspirasi Oreo dan Pohon Kelapa yang Mengguncang Desa Tropis",
+      "path": "chatgpt/benda/Oreo/Oreo-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.748910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Roti-Bakar.md",
+      "title": "Misteri di Balik Konspirasi Sarapan",
+      "path": "chatgpt/benda/Oreo/Oreo-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.748910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Roti-Tawar.md",
+      "title": "Duel Sarapan di Toko Serbaguna",
+      "path": "chatgpt/benda/Oreo/Oreo-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.750167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sabun.md",
+      "title": "Konspirasi Sabun dan Oreo di Toko Kelontong Pak Darto",
+      "path": "chatgpt/benda/Oreo/Oreo-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.750167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Oreo yang Hilang di Tengah Kota",
+      "path": "chatgpt/benda/Oreo/Oreo-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.750167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Sapi.md",
+      "title": "Perang Rasa di Ladang Hijau",
+      "path": "chatgpt/benda/Oreo/Oreo-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.751641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sapu-Lidi.md",
+      "title": "Misteri Klub Oreo dan Sapu Lidi",
+      "path": "chatgpt/benda/Oreo/Oreo-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.751641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Selai-Kacang.md",
+      "title": "Misteri di Balik Klub Rahasia Kudapan Tengah Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.751641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Selang-Air.md",
+      "title": "Misteri Oreo di Festival Air",
+      "path": "chatgpt/benda/Oreo/Oreo-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.752987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Semangka.md",
+      "title": "Misteri Besar di Balik Kompetisi Kuliner Oreo dan Semangka",
+      "path": "chatgpt/benda/Oreo/Oreo-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.752987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sendok-garpu.md",
+      "title": "Duel Dapur dan Misteri Sendok Garpu Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.752987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sepatu.md",
+      "title": "Misteri Sepatu Oreo di Tengah Kompetisi",
+      "path": "chatgpt/benda/Oreo/Oreo-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.754223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sepeda.md",
+      "title": "Misteri Sepeda Oreo di Jalan Tolong Jangan Laju",
+      "path": "chatgpt/benda/Oreo/Oreo-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.754223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Setrika.md",
+      "title": "Kompetisi Ironing dan Rasa Manis yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.754223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sikat-Gigi.md",
+      "title": "Rahasia di Balik Kompetisi Oreo dan Sikat Gigi",
+      "path": "chatgpt/benda/Oreo/Oreo-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.755356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Sisir.md",
+      "title": "Misteri Oreo yang Menghilang dan Sisir yang Tertukar",
+      "path": "chatgpt/benda/Oreo/Oreo-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.755356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Sofa.md",
+      "title": "Misteri Di Balik Sofa dan Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.756547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Sosis.md",
+      "title": "Misteri Sosis Oreo di Toko Kelontong Pak Karjo",
+      "path": "chatgpt/benda/Oreo/Oreo-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.756547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Sprei.md",
+      "title": "Misteri Besar di Balik Sprei Hotel dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.757584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Susu-Kaleng.md",
+      "title": "Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.757584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Tanaman-hias.md",
+      "title": "Misteri Lomba Tanaman Hias dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.757584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Tas-Sekolah.md",
+      "title": "Operasi Rahasia di Kantin Sekolah",
+      "path": "chatgpt/benda/Oreo/Oreo-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.758584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Teh-Hijau.md",
+      "title": "Rapat Rahasia Klub Oreo vs Teh Hijau",
+      "path": "chatgpt/benda/Oreo/Oreo-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.758584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Telur-Asin.md",
+      "title": "Rahasia Agung di Balik Oreo dan Telur Asin",
+      "path": "chatgpt/benda/Oreo/Oreo-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.759838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.759838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Terompet.md",
+      "title": "Konser Oreo Sonata di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Oreo/Oreo-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.759838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami Penggoda Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.761171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Uang-receh.md",
+      "title": "Aroma Misteri di Toko Serba Ada",
+      "path": "chatgpt/benda/Oreo/Oreo-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.762237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Udang-Goreng.md",
+      "title": "Misteri Kuliner Chef Pelupa dan Kompetisi Resep Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.762237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-Wortel.md",
+      "title": "Ketika Oreo Bertemu Wortel di Laboratorium Kuliner Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.763056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-Yoghurt.md",
+      "title": "Konspirasi Renyah di Balik Toko Serba Ada",
+      "path": "chatgpt/benda/Oreo/Oreo-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.763536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-action-figure.md",
+      "title": "Strategi Oreo dan Invasi Action Figure",
+      "path": "chatgpt/benda/Oreo/Oreo-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.763995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-akrobat.md",
+      "title": "Sang Akrobat dan Keajaiban Oreo yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.763995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-akuarium.md",
+      "title": "Insiden Oreo di Akuarium Kota",
+      "path": "chatgpt/benda/Oreo/Oreo-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.763995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-album-foto.md",
+      "title": "Misteri Oreo dan Album Kenangan yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.764997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-alien-miskroskopis.md",
+      "title": "Misteri Oreo dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Oreo/Oreo-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.764997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-alternatif-dari-internet.md",
+      "title": "Ketika Oreo Menjadi Mata Uang Digital yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.766257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-alun-alun.md",
+      "title": "Revolusi Oreo di Alun-Alun Kota",
+      "path": "chatgpt/benda/Oreo/Oreo-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.766730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-alur-cerita.md",
+      "title": "Misteri Oreo Terkutuk di Desa Kacau",
+      "path": "chatgpt/benda/Oreo/Oreo-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.767208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-anggota-DPR.md",
+      "title": "Rapat Anggaran Oreo dan Kejutan di Senayan",
+      "path": "chatgpt/benda/Oreo/Oreo-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.767673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-angin-ribut.md",
+      "title": "Oreo, Angin Ribut, dan Konspirasi Biskuit di Desa Karangbadai",
+      "path": "chatgpt/benda/Oreo/Oreo-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.768171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-angin.md",
+      "title": "Misteri Oreo yang Tersapu Angin",
+      "path": "chatgpt/benda/Oreo/Oreo-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.768991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-anjing-laut.md",
+      "title": "Operasi Rahasia Oreo di Pantai Berangin",
+      "path": "chatgpt/benda/Oreo/Oreo-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.768991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-arsip-digital.md",
+      "title": "Konspirasi Arsip Digital dan Oreo yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.768991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-arsip-rahasia.md",
+      "title": "Misi Oreo dan Arsip Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.770261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-asam-cuka.md",
+      "title": "Resep Rahasia Klub Kuliner Konspirasi",
+      "path": "chatgpt/benda/Oreo/Oreo-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.770261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-asuransi-yang-tidak-umum.md",
+      "title": "Polis Oreo dan Misteri Asuransi Renyah",
+      "path": "chatgpt/benda/Oreo/Oreo-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.771493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-audisi-superhero.md",
+      "title": "Pusat Audisi Superhero dan Misteri Biskuit Bundar",
+      "path": "chatgpt/benda/Oreo/Oreo-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.771907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-awan-mendung.md",
+      "title": "Operasi Oreo di Langit Mendung",
+      "path": "chatgpt/benda/Oreo/Oreo-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.772391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ayam-goreng.md",
+      "title": "Ayam Goreng Rasa Oreo dan Konspirasi Dapur Kantin",
+      "path": "chatgpt/benda/Oreo/Oreo-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.772391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-badai-salju.md",
+      "title": "Perjuangan Oreolog di Tengah Badai Salju",
+      "path": "chatgpt/benda/Oreo/Oreo-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.773411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bajak-laut.md",
+      "title": "Misi Rahasia Bajak Laut dan Sandi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.773411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-baju-baru.md",
+      "title": "Perburuan Baju Baru dan Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.774269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-baju-bekas.md",
+      "title": "Perburuan Oreo di Pasar Baju Bekas",
+      "path": "chatgpt/benda/Oreo/Oreo-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.774269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-baju-hazmat.md",
+      "title": "Kompetisi Oreo dan Baju Hazmat yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.774269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bakso.md",
+      "title": "Konspirasi Kuliner di Warung Bakso Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.775497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-balsem-gosok.md",
+      "title": "Rahasia di Balik Klub Oreo dan Balsem Gosok",
+      "path": "chatgpt/benda/Oreo/Oreo-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.775497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-banjir.md",
+      "title": "Kekacauan Satu Paket Oreo dan Banjir yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.776649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Operasi Pasar Oreo dan Mesin Pemanas Pisang Portabel",
+      "path": "chatgpt/benda/Oreo/Oreo-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.777757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-barang-retro.md",
+      "title": "Klub Vinyl, Oreo, dan Misteri Tepung Tersembunyi",
+      "path": "chatgpt/benda/Oreo/Oreo-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.778762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-barang-teraneh-yang-dijual-online.md",
+      "title": "Misi Rahasia di Balik Oreo dan Jubah Anti-Hujan untuk Kucing",
+      "path": "chatgpt/benda/Oreo/Oreo-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.778762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-bayangan.md",
+      "title": "Misteri Oreo dan Bayangan yang Melampaui Logika",
+      "path": "chatgpt/benda/Oreo/Oreo-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.779766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-bedak-talkum.md",
+      "title": "Misteri Tepian Biskuit dan Bedak yang Menghilang",
+      "path": "chatgpt/benda/Oreo/Oreo-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.779766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bekal-makanan.md",
+      "title": "Pertemuan Epik di Kantin dengan Oreo dan Bekal Makanan",
+      "path": "chatgpt/benda/Oreo/Oreo-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.780701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-bekal-piknik.md",
+      "title": "Piknik Rahasia di Lembah Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.780701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-belalang.md",
+      "title": "Misteri Konferensi Oreo dan Revolusi Belalang",
+      "path": "chatgpt/benda/Oreo/Oreo-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.781567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-belanja-bulanan.md",
+      "title": "Misteri Oreo yang Hilang di Rak Supermarket",
+      "path": "chatgpt/benda/Oreo/Oreo-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.782038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-benda-luar-angkasa-supermassive.md",
+      "title": "Pabrik Oreo dan Lubang Hitam Paling Misterius di Alam Semesta",
+      "path": "chatgpt/benda/Oreo/Oreo-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.782038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berenang.md",
+      "title": "Klub Renang Oreo: Kompetisi yang Menghancurkan Logika",
+      "path": "chatgpt/benda/Oreo/Oreo-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.783039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berita-dunia.md",
+      "title": "Kekuatan Biskuit dan Persekongkolan Besar",
+      "path": "chatgpt/benda/Oreo/Oreo-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.783039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berjalan-mundur.md",
+      "title": "Misteri Oreo dan Klub Jalan Mundur",
+      "path": "chatgpt/benda/Oreo/Oreo-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.783039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berkedip.md",
+      "title": "Misteri Besar Klub Berkedip dan Oreo yang Tersembunyi",
+      "path": "chatgpt/benda/Oreo/Oreo-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.784470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berkemah.md",
+      "title": "Perkemahan Misterius dan Konspirasi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.784470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-berkeringat.md",
+      "title": "Misteri Oreo Basah di Tengah Turnamen Catur",
+      "path": "chatgpt/benda/Oreo/Oreo-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.784470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-berlari.md",
+      "title": "Lomba Lari Oreo Krisis",
+      "path": "chatgpt/benda/Oreo/Oreo-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.785737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-bernyanyi.md",
+      "title": "Rahasia Klub Oreo dan Serenade Malam Jumat",
+      "path": "chatgpt/benda/Oreo/Oreo-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.785737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bersih-bersih-mingguan.md",
+      "title": "Rencana Pembersihan dan Oreo yang Terselip dalam Kekacauan",
+      "path": "chatgpt/benda/Oreo/Oreo-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.786613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bersin.md",
+      "title": "Misteri Oreo dan Klub Bersin Pagi",
+      "path": "chatgpt/benda/Oreo/Oreo-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.786613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-beruang.md",
+      "title": "Strategi Oreo dan Beruang di Tengah Hutan",
+      "path": "chatgpt/benda/Oreo/Oreo-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.786613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bicara-cepat.md",
+      "title": "Strategi Oreo di Tengah Kacau Balau",
+      "path": "chatgpt/benda/Oreo/Oreo-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.787942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bintang-jatuh.md",
+      "title": "Misteri Bintang Jatuh dan Rencana Oreo di Desa Plamongan",
+      "path": "chatgpt/benda/Oreo/Oreo-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.787942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bintang-laut.md",
+      "title": "Misteri Oreo di Lantai Pasir",
+      "path": "chatgpt/benda/Oreo/Oreo-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.787942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-biografi.md",
+      "title": "Kronik Rahasia Sang Penemu Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.789292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bioluminescence.md",
+      "title": "Misteri Cahaya Oreo di Desa Gelap",
+      "path": "chatgpt/benda/Oreo/Oreo-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.789839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-biskuit.md",
+      "title": "Kursus Diplomasi Biskuit Internasional",
+      "path": "chatgpt/benda/Oreo/Oreo-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.790408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bisnis-kripto-abal-abal.md",
+      "title": "Kekeliruan Rasa Manis Dalam Dunia Investasi",
+      "path": "chatgpt/benda/Oreo/Oreo-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.790933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bola-plastik.md",
+      "title": "Kompetisi Oreo dan Bola Plastik Paling Menentukan di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.790933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bonus-pembelian.md",
+      "title": "Misteri Kejujuran Oreo dan Bonus Lipstik yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Oreo/Oreo-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.790933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-buah-ara.md",
+      "title": "Rahasia di Balik Kampanye Oreo dan Buah Ara",
+      "path": "chatgpt/benda/Oreo/Oreo-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.792399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-buah-labu.md",
+      "title": "Misteri Kompetisi Oreo-Labu Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.792399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-buah-segar.md",
+      "title": "Konspirasi Besar di Balik Salad Buah Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.792399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-amerika-americana.md",
+      "title": "Kejadian Aneh di Festival Oreo Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.793864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-jepang.md",
+      "title": "Keajaiban Oreo di Festival Matcha",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.794411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-mesir-kuno.md",
+      "title": "Misteri Oreo Agung di Lembah Sungai Nil",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.794962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Resep Oreo Mesopotamia Kuno",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.795446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Tablet Kuno dan Biskuit Hitam Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.795990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-budaya-viking.md",
+      "title": "Pertempuran Epik Oreo dan Viking di Tengah Keseharian",
+      "path": "chatgpt/benda/Oreo/Oreo-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.796523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi untuk Memakan Oreo dengan Benar",
+      "path": "chatgpt/benda/Oreo/Oreo-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.796523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-bulan-purnama.md",
+      "title": "Konspirasi Kue Bulat di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Oreo/Oreo-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.796523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-burung-bangau.md",
+      "title": "Misteri Oreo yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Oreo/Oreo-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.798242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-burung-merak.md",
+      "title": "Misteri Oreo dan Burung Merak di Taman Botani",
+      "path": "chatgpt/benda/Oreo/Oreo-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.798808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-burung-merpati-pos.md",
+      "title": "Strategi Rahasia Pos Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.799340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-burung-pemakan-bangkai.md",
+      "title": "Strategi Hidup Burung Pemakan Bangkai dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.799893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-burung-unta.md",
+      "title": "Burung Unta dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.799893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-cabai.md",
+      "title": "Perang Oreo Cabai di Pasar Tradisional",
+      "path": "chatgpt/benda/Oreo/Oreo-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.800879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-catatan-kecil.md",
+      "title": "Misteri Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.800879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-cegukan.md",
+      "title": "Misteri Besar Cegukan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.800879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Cincin Oreo yang Legendaris",
+      "path": "chatgpt/benda/Oreo/Oreo-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.801882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-cerita-pendek.md",
+      "title": "Operasi Oreo di Tengah Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.801882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-cerobong-asap.md",
+      "title": "Misteri Oreo di Pabrik Cerobong Raksasa",
+      "path": "chatgpt/benda/Oreo/Oreo-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.803174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Oreo Dalam Diplomasi Kuliner Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.803722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-danau.md",
+      "title": "Misteri Danau dan Para Penyelam Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.803722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-daur-ulang.md",
+      "title": "Revolusi Limbah Biskuit di Kota Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.803722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-desain-font.md",
+      "title": "Font Oreo dan Konspirasi Tipografi",
+      "path": "chatgpt/benda/Oreo/Oreo-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.804725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-desain-logo.md",
+      "title": "Misteri Logo Oreo dan Ambisi Sang Desainer",
+      "path": "chatgpt/benda/Oreo/Oreo-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.804725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-dinding-tembok.md",
+      "title": "Misteri Tembok dengan Rasa Krim Vanila",
+      "path": "chatgpt/benda/Oreo/Oreo-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.805923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-donasisumbangan.md",
+      "title": "Donasi Oreo untuk Penyelamatan Dunia yang Nyaris Gagal",
+      "path": "chatgpt/benda/Oreo/Oreo-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.805923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-dosen-filsafat.md",
+      "title": "Krisis Oreo dan Pertanyaan Hidup Dosen Filsafat",
+      "path": "chatgpt/benda/Oreo/Oreo-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.805923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-drama-berseri.md",
+      "title": "Misteri Oreo Hilang di Tengah Drama Keluarga",
+      "path": "chatgpt/benda/Oreo/Oreo-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.807586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-drama-sekolah.md",
+      "title": "Persekongkolan Oreo di Balik Tirai Drama Sekolah",
+      "path": "chatgpt/benda/Oreo/Oreo-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.808191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-drum-alat-musik.md",
+      "title": "Kompetisi Oreo Drum yang Mengguncang Desa",
+      "path": "chatgpt/benda/Oreo/Oreo-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.808191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-ekonomi-global.md",
+      "title": "Persekongkolan Rahasia di Balik Oreo dan Ekonomi Global",
+      "path": "chatgpt/benda/Oreo/Oreo-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.809138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-ensiklopedia.md",
+      "title": "Dunia Tanpa Tepi dan Keajaiban Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.809637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-es-krim.md",
+      "title": "Konspirasi di Balik Es Krim yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Oreo/Oreo-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.810193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-es-teh.md",
+      "title": "Keajaiban Kompetisi Oreo dan Es Teh di Tengah Mall",
+      "path": "chatgpt/benda/Oreo/Oreo-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.810193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-etalase-toko.md",
+      "title": "Misteri Oreo di Etalase Toko Pak Gunadi",
+      "path": "chatgpt/benda/Oreo/Oreo-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.810193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-fairytaledongeng.md",
+      "title": "Malam Tersuram di Negeri Susu dan Biscuits",
+      "path": "chatgpt/benda/Oreo/Oreo-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.811373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-fans-club.md",
+      "title": "Komunitas Rahasia Pecinta Creme Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.812057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.812057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-film-berbiaya-murah.md",
+      "title": "Perjalanan Epik Dalam Dunia Oreo dan Film Berbiaya Seadanya",
+      "path": "chatgpt/benda/Oreo/Oreo-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.812995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-film-kartun.md",
+      "title": "Misteri Oreo dan Klub Kartunis Pensiun",
+      "path": "chatgpt/benda/Oreo/Oreo-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.813560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-firaun-mesir.md",
+      "title": "Misteri Oreo di Lembah Nil",
+      "path": "chatgpt/benda/Oreo/Oreo-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.814107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-fosil.md",
+      "title": "Misteri Fosil Oreo dan Klub Paleontologi Malam Hari",
+      "path": "chatgpt/benda/Oreo/Oreo-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.814107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-funitur-jenis-baru.md",
+      "title": "Revolusi Oreo dan Sofabed Berteknologi Tinggi",
+      "path": "chatgpt/benda/Oreo/Oreo-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.814107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-galaksi-bintang.md",
+      "title": "Misteri Oreo Kosmik di Tengah Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.815570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-game-komputer.md",
+      "title": "Strategi Tersembunyi di Balik Sepotong Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.815570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-gang-kecil.md",
+      "title": "Perang Oreo di Gang Semut",
+      "path": "chatgpt/benda/Oreo/Oreo-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.816561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-garam-himalaya.md",
+      "title": "Persaingan Garam dan Cokelat di Seminar Kuliner Desa Sukamaju",
+      "path": "chatgpt/benda/Oreo/Oreo-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.816561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gas-mulia.md",
+      "title": "Misteri Oreo dan Gas Mulia di Laboratorium Gagal",
+      "path": "chatgpt/benda/Oreo/Oreo-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.817513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.817513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-gaya-hidup-alternatif.md",
+      "title": "Klub Oreo dan Pencarian Gaya Hidup Nirwana",
+      "path": "chatgpt/benda/Oreo/Oreo-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.818431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gaya-potongan-rambut.md",
+      "title": "Ketika Potongan Rambut Jadi Alasan Revolusi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.818431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gedung-bertingkat.md",
+      "title": "Misteri Oreo dan Gedung Bertingkat: Sebuah Kisah Penuh Kekeliruan",
+      "path": "chatgpt/benda/Oreo/Oreo-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.818431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gelembung-sabun.md",
+      "title": "Kompetisi Gelembung Sabun dan Oreo Terbesar di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.819761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-geografi.md",
+      "title": "Ekspedisi Oreo ke Puncak Karang Misterius",
+      "path": "chatgpt/benda/Oreo/Oreo-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.819761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-gerakan-lambat.md",
+      "title": "Misteri Oreo di Dunia Gerak Lambat",
+      "path": "chatgpt/benda/Oreo/Oreo-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.820763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gerhana-bulan.md",
+      "title": "Misteri Oreopokalips di Malam Gerhana",
+      "path": "chatgpt/benda/Oreo/Oreo-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.821251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gerimis.md",
+      "title": "Misteri Gerimis dan Oreo yang Terkutuk",
+      "path": "chatgpt/benda/Oreo/Oreo-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.821251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gitar.md",
+      "title": "Konser Rock dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.822715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Biskuit Hitam Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.822715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gosip-selebriti.md",
+      "title": "Kue Kering, Kamera, dan Krisis Identitas Selebriti",
+      "path": "chatgpt/benda/Oreo/Oreo-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.823716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-gunung-berapi.md",
+      "title": "Misteri Gunung Berapi dan Rahasia Oreo Terlarang",
+      "path": "chatgpt/benda/Oreo/Oreo-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.823716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-halilintar.md",
+      "title": "Strategi Oreo Halilintar dalam Kompetisi Snack Tercepat",
+      "path": "chatgpt/benda/Oreo/Oreo-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.823716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-halte-bus.md",
+      "title": "Misteri Halte Bus dan Oreo yang Selalu Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.823716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-hantu.md",
+      "title": "Hantu yang Terobsesi dengan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.825123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-harapan.md",
+      "title": "Harapan Renyah di Balik Bungkus Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.825123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-harmonika.md",
+      "title": "Konser Akbar Oreo dan Harmonika",
+      "path": "chatgpt/benda/Oreo/Oreo-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.826268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-harta-karun.md",
+      "title": "Misteri Oreo dan Harta Karun di Kebun Belakang",
+      "path": "chatgpt/benda/Oreo/Oreo-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.826748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-helm.md",
+      "title": "Revolusi Helm Oreo di Sekolah Lalu Lintas",
+      "path": "chatgpt/benda/Oreo/Oreo-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.826748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-hewan-purba.md",
+      "title": "Biskuit Hitam dan Rahasia Brontosaurus",
+      "path": "chatgpt/benda/Oreo/Oreo-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.827648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-hujan-es.md",
+      "title": "Misteri Pengiriman Oreo di Tengah Hujan Es",
+      "path": "chatgpt/benda/Oreo/Oreo-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.827648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-hukum-fisika.md",
+      "title": "Teori Gravitasi di Balik Runtuhnya Menara Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.827648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-huruf-huruf-baru-di-alfabet.md",
+      "title": "Krisis Oreo dan Huruf Baru",
+      "path": "chatgpt/benda/Oreo/Oreo-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.827648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-hutan-lebat.md",
+      "title": "Petualangan Biskuit di Tengah Rimba",
+      "path": "chatgpt/benda/Oreo/Oreo-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.829459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-hutan-yang-lebat.md",
+      "title": "Misteri Oreo di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Oreo/Oreo-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.829950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ikan-asin.md",
+      "title": "Pertemuan Rahasia di Balik Rasa",
+      "path": "chatgpt/benda/Oreo/Oreo-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.829950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-ikan-hias.md",
+      "title": "Misteri di Balik Kolam dan Kudapan",
+      "path": "chatgpt/benda/Oreo/Oreo-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.829950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ikan-hiu.md",
+      "title": "Misteri Biskuit Hitam di Laut Dangkal",
+      "path": "chatgpt/benda/Oreo/Oreo-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.830952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-ikan-mas.md",
+      "title": "Misteri Eksperimen Krim Oreo dan Kolam Ikan Mas",
+      "path": "chatgpt/benda/Oreo/Oreo-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.830952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-isi-dompet.md",
+      "title": "Misteri Biskuit dan Dompet yang Tak Pernah Bersih",
+      "path": "chatgpt/benda/Oreo/Oreo-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.831952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-isi-kulkas.md",
+      "title": "Misteri Oreo yang Hilang di Kulkas Tetangga",
+      "path": "chatgpt/benda/Oreo/Oreo-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.831952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-isyarat-tangan.md",
+      "title": "Misteri Klub Oreo Rahasia dan Bahasa Isyarat Tersembunyi",
+      "path": "chatgpt/benda/Oreo/Oreo-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.831952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-iuran-warga.md",
+      "title": "Seminar Oreo dan Biaya Keamanan Lingkungan",
+      "path": "chatgpt/benda/Oreo/Oreo-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.833381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-jalan-buntu.md",
+      "title": "Jalan Buntu di Kota Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.833841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-jasa-pencucian.md",
+      "title": "Misteri Mesin Cuci dan Kue Hitam Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.833841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Oreo di Pantai Pasir Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.833841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Misteri Oreo Tak Kasatmata",
+      "path": "chatgpt/benda/Oreo/Oreo-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.835147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-junk-food.md",
+      "title": "Konspirasi Rahasia di Balik Kerajaan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.835625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Biskuit Oreo yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Oreo/Oreo-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.835625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kacamata-baca.md",
+      "title": "Misteri Oreo yang Tak Terbaca",
+      "path": "chatgpt/benda/Oreo/Oreo-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.835625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kacamata.md",
+      "title": "Misteri di Balik Kacamata dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.837045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kaligrafi.md",
+      "title": "Seni Kaligrafi dan Oreo dalam Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.837045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kamus.md",
+      "title": "Misi Rahasia Kamus Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.837045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kantin-sekolah.md",
+      "title": "Misteri Oreo dan Konspirasi Kantin Sekolah",
+      "path": "chatgpt/benda/Oreo/Oreo-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.838048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kantong-baju.md",
+      "title": "Misteri Oreo dan Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Oreo/Oreo-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.838875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kapal-karam.md",
+      "title": "Kapal Karam Dan Misteri Oreo yang Melelahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.838875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kapal-pesiar.md",
+      "title": "Misteri Oreo di Laut Lepas",
+      "path": "chatgpt/benda/Oreo/Oreo-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.839761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kapal-selam.md",
+      "title": "Operasi Oreo di Dasar Laut",
+      "path": "chatgpt/benda/Oreo/Oreo-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.840252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-karakter-NPC.md",
+      "title": "Kejadian Misterius di Dunia Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.840724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kaset-pita.md",
+      "title": "Kompetisi Oreo Paling Berisik",
+      "path": "chatgpt/benda/Oreo/Oreo-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.840724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-keadaan-distopia.md",
+      "title": "Perjuangan Oreo Terakhir di Negeri Krisis Kue Kering",
+      "path": "chatgpt/benda/Oreo/Oreo-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.840724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-keadaan-utopia.md",
+      "title": "Ketika Oreo Menjadi Mata Uang Utopian",
+      "path": "chatgpt/benda/Oreo/Oreo-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.842052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kebahagiaan.md",
+      "title": "Keajaiban Oreo dan Kursus Kebahagiaan",
+      "path": "chatgpt/benda/Oreo/Oreo-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.843209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak Oreo dan Revolusi Kantin Kantor",
+      "path": "chatgpt/benda/Oreo/Oreo-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.843810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kebingungan.md",
+      "title": "Kekacauan Rapat Darurat dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.844300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kebosanan.md",
+      "title": "Klub Rahasia Penyelamat Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.844783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kebun-sayur.md",
+      "title": "Misteri Hilangnya Oreo di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Oreo/Oreo-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.845269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kecambah.md",
+      "title": "Revolusi Kuliner di Toko Kelontong Pak Jamal",
+      "path": "chatgpt/benda/Oreo/Oreo-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.845745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kedinginan.md",
+      "title": "Konspirasi Oreo di Tengah Kutub Dingin",
+      "path": "chatgpt/benda/Oreo/Oreo-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.845745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kegalauan.md",
+      "title": "Misteri Oreo yang Mengubah Hidup",
+      "path": "chatgpt/benda/Oreo/Oreo-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.845745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pasir Pantai dan Paket Oreo yang Menghilang",
+      "path": "chatgpt/benda/Oreo/Oreo-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.847212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kehabisan-persediaan.md",
+      "title": "Krisis Oreo dan Konspirasi di Balik Roti Lapis",
+      "path": "chatgpt/benda/Oreo/Oreo-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.847610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kehausan.md",
+      "title": "Misteri Oreo yang Menyebabkan Kehausan Massal",
+      "path": "chatgpt/benda/Oreo/Oreo-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.847610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kehidupan-santai.md",
+      "title": "Strategi Oreo di Tengah Kebosanan Hidup Santai",
+      "path": "chatgpt/benda/Oreo/Oreo-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.848521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kekenyangan.md",
+      "title": "Klub Makan Oreo Tanpa Henti",
+      "path": "chatgpt/benda/Oreo/Oreo-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.849011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kelaparan.md",
+      "title": "Konspirasi Oreo dan Kelaparan di Desa Sempurna",
+      "path": "chatgpt/benda/Oreo/Oreo-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.849011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kelelawar.md",
+      "title": "Misteri Biskuit Hitam dan Kelelawar Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.849892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kelomanghermit-crab.md",
+      "title": "Misteri Oreo dan Kelomang yang Membingungkan",
+      "path": "chatgpt/benda/Oreo/Oreo-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.849892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kendang-alat-musik.md",
+      "title": "Perang Oreo di Desa Kendangmanis",
+      "path": "chatgpt/benda/Oreo/Oreo-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.849892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kepanasan.md",
+      "title": "Misteri Pemanas Oreo dan Fenomena Kepanasan yang Tak Terduga",
+      "path": "chatgpt/benda/Oreo/Oreo-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.851216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kepiting.md",
+      "title": "Rencana Kuliner Kepiting Oreo yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.851216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Rasa Oreo di Warung Kerang Pak Rauf",
+      "path": "chatgpt/benda/Oreo/Oreo-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.851216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-keripik.md",
+      "title": "Perang Snack di Kantor Konsultan Rasa",
+      "path": "chatgpt/benda/Oreo/Oreo-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.852647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kerupuk.md",
+      "title": "Strategi Kudapan Misterius di Tengah Konferensi",
+      "path": "chatgpt/benda/Oreo/Oreo-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.852647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kesepian.md",
+      "title": "Kesepian di Antara Dua Keping Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.852647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kisah-petualangan.md",
+      "title": "Misteri Oreo yang Tak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.854051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kliping-berita.md",
+      "title": "Misteri Oreo dan Kliping Berita yang Tak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Oreo/Oreo-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.854051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-koboi.md",
+      "title": "Duel di Tengah Gurun dengan Oreo sebagai Taruhannya",
+      "path": "chatgpt/benda/Oreo/Oreo-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.854051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-koleksi-perangko.md",
+      "title": "Misteri Koleksi Perangko dan Rasa Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.855350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kombinasi-warna.md",
+      "title": "Konferensi Oreo Internasional dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.855350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-komputer-kuantum.md",
+      "title": "Biskuit Renyah di Tengah Revolusi Kuantum",
+      "path": "chatgpt/benda/Oreo/Oreo-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.855350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kopi-instan.md",
+      "title": "Persekongkolan Oreo dan Kopi Instan di Kantor Pegadaian",
+      "path": "chatgpt/benda/Oreo/Oreo-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.856650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kosmetik.md",
+      "title": "Biskuit dan Lipstik Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Oreo/Oreo-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.857301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kota-bawah-tanah.md",
+      "title": "Operasi Rahasia Oreo di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Oreo/Oreo-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.857301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kriteria-barang-mewah.md",
+      "title": "Konspirasi Oreo Platinum dan Klub Eksklusif Roti Panggang",
+      "path": "chatgpt/benda/Oreo/Oreo-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.858549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang dan Oreo yang Tidak Pernah Remuk",
+      "path": "chatgpt/benda/Oreo/Oreo-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.859064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kuliner-ekstrim.md",
+      "title": "Kompetisi Oreo Paling Ekstrim Sedunia",
+      "path": "chatgpt/benda/Oreo/Oreo-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.859542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kunang-kunang.md",
+      "title": "Fenomena Oreo yang Mengundang Kunang-Kunang",
+      "path": "chatgpt/benda/Oreo/Oreo-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.859542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-kura-kura.md",
+      "title": "Misteri Lomba Lari Kura-Kura dan Biskuit Hitam",
+      "path": "chatgpt/benda/Oreo/Oreo-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.860543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Biskuit Hitam Misteri",
+      "path": "chatgpt/benda/Oreo/Oreo-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.860543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lagu-pengantar-tidur.md",
+      "title": "Biskuit Tengah Malam dan Simfoni Mendengkur",
+      "path": "chatgpt/benda/Oreo/Oreo-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.860543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lampu-hemat-energi.md",
+      "title": "Kompetisi Oreo Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.862009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.862358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-lauk-pauk.md",
+      "title": "Ketika Oreo Menjadi Bumbu Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.862358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-laut-dalam.md",
+      "title": "Misteri Oreo dan Penyelam dengan Ambisi Gastronomi di Laut Dalam",
+      "path": "chatgpt/benda/Oreo/Oreo-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.863242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lelucon.md",
+      "title": "Misteri Oreo yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.863720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Oreo yang Tak Tertembus",
+      "path": "chatgpt/benda/Oreo/Oreo-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.864434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-libur-panjang.md",
+      "title": "Misteri Oreo Terakhir di Libur Panjang",
+      "path": "chatgpt/benda/Oreo/Oreo-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.864906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Oreo Terlarang",
+      "path": "chatgpt/benda/Oreo/Oreo-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.864906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-lukisan-abstrak.md",
+      "title": "Konspirasi Kriminal Antara Oreo dan Seni Modern",
+      "path": "chatgpt/benda/Oreo/Oreo-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.866013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lukisan-gua.md",
+      "title": "Misteri Oreo Pertama dalam Sejarah",
+      "path": "chatgpt/benda/Oreo/Oreo-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.866013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-lumba-lumba.md",
+      "title": "Misteri Besar Lumba-Lumba dan Oreo yang Menghilang",
+      "path": "chatgpt/benda/Oreo/Oreo-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.866013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-lupa.md",
+      "title": "Misteri Besar di Balik Paket Oreo dan Ingatan yang Kabur",
+      "path": "chatgpt/benda/Oreo/Oreo-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.867298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-makan.md",
+      "title": "Konferensi Rahasia Klub Pecinta Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.867788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-makanan-fermentasi.md",
+      "title": "Misteri Rasa Oreo Fermentasi",
+      "path": "chatgpt/benda/Oreo/Oreo-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.867788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mandi.md",
+      "title": "Konspirasi Oreo di Balik Ritual Mandi Jam 3 Pagi",
+      "path": "chatgpt/benda/Oreo/Oreo-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.868790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-manusia-masa-depan.md",
+      "title": "Misteri Besar Oreo Masa Depan",
+      "path": "chatgpt/benda/Oreo/Oreo-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.868790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-manusia-purba.md",
+      "title": "Misteri Kue Hitam di Zaman Batu",
+      "path": "chatgpt/benda/Oreo/Oreo-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.868790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-marketing.md",
+      "title": "Strategi Pemasaran Oreo Paling Tidak Masuk Akal yang (Anehnya) Berhasil",
+      "path": "chatgpt/benda/Oreo/Oreo-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.870169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-martabak.md",
+      "title": "Martabak Oreo dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.870169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.871170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-matahari-terbenam.md",
+      "title": "Konspirasi Biskuit di Antara Langit Jingga",
+      "path": "chatgpt/benda/Oreo/Oreo-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.871170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-matahari-terbit.md",
+      "title": "Strategi Paling Brilian untuk Menyelamatkan Dunia (dengan Oreo)",
+      "path": "chatgpt/benda/Oreo/Oreo-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.871170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-matematika.md",
+      "title": "Misteri Formula Oreo dan Matematika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.872615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-memasak.md",
+      "title": "Resep Kacau di Kompetisi Memasak Oreo Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.872988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-membaca-terbalik.md",
+      "title": "Misteri Klub Oreo dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Oreo/Oreo-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.873464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-membaca.md",
+      "title": "Perpustakaan Rahasia dan Misteri Oreo yang Tak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.873464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-mengantuk.md",
+      "title": "Klub Insomnia dan Misteri Oreo Tangan Kiri",
+      "path": "chatgpt/benda/Oreo/Oreo-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.874351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mengetik.md",
+      "title": "Teka-Teki Mesin Ketik dan Paket Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.874351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-menguap-ngantuk.md",
+      "title": "Sekolah Menguap dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.874351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mental-baja.md",
+      "title": "Strategi Oreo dan Mental Baja di Kursi Panas Kompetisi Catur",
+      "path": "chatgpt/benda/Oreo/Oreo-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.875353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-mikroskop.md",
+      "title": "Misteri Oreo di Laboratorium",
+      "path": "chatgpt/benda/Oreo/Oreo-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.875353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mimpi-buruk.md",
+      "title": "Misteri Oreo yang Mengubah Hidup",
+      "path": "chatgpt/benda/Oreo/Oreo-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.876665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-mimpi.md",
+      "title": "Rahasia Oreo dan Mimpi yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/benda/Oreo/Oreo-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.876665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Oreo dan Rahasia Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Oreo/Oreo-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.877811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman dan Biskuit Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Oreo/Oreo-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.878324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-minuman-soda.md",
+      "title": "Sensasi Kompetisi Oreo dan Soda di Kafe \"Gula Gila\"",
+      "path": "chatgpt/benda/Oreo/Oreo-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.878324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Oreo di Toko Kelontong Pak Barjo",
+      "path": "chatgpt/benda/Oreo/Oreo-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.879214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-monitor-CRT-hitam-putih.md",
+      "title": "Operasi Oreo dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Oreo/Oreo-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.879214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-msg-monosodium-glutamat.md",
+      "title": "Misteri Monosodium dan Oreo Rasa Umami",
+      "path": "chatgpt/benda/Oreo/Oreo-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.879214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-mumi-mesir.md",
+      "title": "Misteri Mumi Mesir dan Biskuit yang Terlalu Renyah",
+      "path": "chatgpt/benda/Oreo/Oreo-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.880668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-musik-instrumental.md",
+      "title": "Simfoni Oreo dalam Kafe Sunyi",
+      "path": "chatgpt/benda/Oreo/Oreo-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.880668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-musim-gugur.md",
+      "title": "Misteri Gugurnya Daun dan Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.880668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-nada-musik.md",
+      "title": "Simfoni Oreo di Tengah Ladang Gandum",
+      "path": "chatgpt/benda/Oreo/Oreo-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.881903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-nafsu-makan.md",
+      "title": "Misteri Oreo yang Mampu Mengendalikan Nafsu Makan",
+      "path": "chatgpt/benda/Oreo/Oreo-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.881903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-nasi.md",
+      "title": "Nasi Oreo dan Revolusi Piring Keluarga",
+      "path": "chatgpt/benda/Oreo/Oreo-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.882787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-naskah-kuno.md",
+      "title": "Rahasia Kuno di Balik Biskuit Hitam Bulat",
+      "path": "chatgpt/benda/Oreo/Oreo-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.883353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-nelayan.md",
+      "title": "Misteri Nelayan dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Oreo/Oreo-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.883353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-nostalgia.md",
+      "title": "Nostalgia Oreo dan Kompetisi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Oreo/Oreo-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.884673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-novel-klasik.md",
+      "title": "Misteri Oreo di Klub Sastra Sabtu Malam",
+      "path": "chatgpt/benda/Oreo/Oreo-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.884673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-obat-batuk-sirup.md",
+      "title": "Dilema Makanan Ringan dan Ramuan Penyembuh",
+      "path": "chatgpt/benda/Oreo/Oreo-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.885683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-obat-nyamuk.md",
+      "title": "Kue Oreo dan Obat Nyamuk Penyelamat Festival",
+      "path": "chatgpt/benda/Oreo/Oreo-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.886684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-olahraga-tinju.md",
+      "title": "Klub Tinju dan Keajaiban Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.886684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-otak-yang-cerdas.md",
+      "title": "Strategi Cerdas dan Misteri Oreo yang Tertinggal",
+      "path": "chatgpt/benda/Oreo/Oreo-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.888088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Strategi Oreo dan Keledai Balapan",
+      "path": "chatgpt/benda/Oreo/Oreo-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.889091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-papan-reklame.md",
+      "title": "Misteri di Balik Oreo dan Papan Reklame yang Membingungkan",
+      "path": "chatgpt/benda/Oreo/Oreo-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.889091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-paracetamol.md",
+      "title": "Strategi Marketing Revolusioner yang Hampir Membahayakan Kemanusiaan",
+      "path": "chatgpt/benda/Oreo/Oreo-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.890113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pasar-tradisional.md",
+      "title": "Misteri Seputar Oreogate di Pasar Tradisional",
+      "path": "chatgpt/benda/Oreo/Oreo-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.890113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pedang-plastik.md",
+      "title": "Duel di Pasar Malam: Oreo vs Pedang Plastik",
+      "path": "chatgpt/benda/Oreo/Oreo-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.891030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-pejalan-kaki.md",
+      "title": "Misteri Si Oreo dan Para Pejalan Kaki",
+      "path": "chatgpt/benda/Oreo/Oreo-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.891030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pelangi-sore.md",
+      "title": "Rencana Gila Memecahkan Misteri Oreo Pelangi",
+      "path": "chatgpt/benda/Oreo/Oreo-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.892249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pembaca-berita.md",
+      "title": "Krisis Oreo di Studio Berita",
+      "path": "chatgpt/benda/Oreo/Oreo-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.892249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-penemuan-bersejarah.md",
+      "title": "Misteri Oreo dan Batu Rosetta",
+      "path": "chatgpt/benda/Oreo/Oreo-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.892249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pengetahuan-trivia.md",
+      "title": "Misteri Oreologi di Balik Pertanyaan Sepele",
+      "path": "chatgpt/benda/Oreo/Oreo-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.893251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-penggemukan-ternak.md",
+      "title": "Revolusi Oreo dan Ayam Berlemak",
+      "path": "chatgpt/benda/Oreo/Oreo-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.893251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-penghuni-apartemen.md",
+      "title": "Kode Kue Oreo dan Apartemen Penuh Misteri",
+      "path": "chatgpt/benda/Oreo/Oreo-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.894546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-penghuni-gua.md",
+      "title": "Misi Penemuan Resep Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.894546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-penjual-kaki-lima.md",
+      "title": "Misteri Toko Oreo Rahasia di Tengah Pasar",
+      "path": "chatgpt/benda/Oreo/Oreo-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.894546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-penyakit-karangan.md",
+      "title": "Misteri Klinik dan Oreo Kena Sindrom Rasa Ganda",
+      "path": "chatgpt/benda/Oreo/Oreo-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.895753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-penyu.md",
+      "title": "Konsorsium Penyu dan Konspirasi Oreo Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.895753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perang-makanan.md",
+      "title": "Catatan Perang dari Medan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.896624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Oreo Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.897097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-perbaikan-jalan.md",
+      "title": "Misteri Besar Oreopolis dan Lubang Menganga",
+      "path": "chatgpt/benda/Oreo/Oreo-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.897097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Krisis Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.898099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Biskuit Hitam di Labirin Jalanan",
+      "path": "chatgpt/benda/Oreo/Oreo-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.898099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-perikanan.md",
+      "title": "Misteri Oreo di Lautan Tuna",
+      "path": "chatgpt/benda/Oreo/Oreo-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.898099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perisa-makanan-buatan.md",
+      "title": "Konspirasi Rasa yang Tak Pernah Terungkap",
+      "path": "chatgpt/benda/Oreo/Oreo-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.899368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-perjalaman-antariksa.md",
+      "title": "Misi Luar Angkasa dan Rahasia Di Balik Biskuit Hitam Bulat",
+      "path": "chatgpt/benda/Oreo/Oreo-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.899368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perjalanan-darat.md",
+      "title": "Misteri Oreo dan Perjalanan Menuju Rest Area Keabadian",
+      "path": "chatgpt/benda/Oreo/Oreo-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.900370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-perjalanan-laut.md",
+      "title": "Ekspedisi Oreo dan Kutukan Kapal Kuno",
+      "path": "chatgpt/benda/Oreo/Oreo-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.900370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-perjalanan-udara.md",
+      "title": "Misteri Oreo di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Oreo/Oreo-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.900370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-permainan-kartu.md",
+      "title": "Strategi Oreo dan Permainan Kartu di Turnamen Paling Ganjil",
+      "path": "chatgpt/benda/Oreo/Oreo-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.901823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-permainan-sulap.md",
+      "title": "Misteri Tangan Sulap dan Konspirasi Oreo di Aula Desa",
+      "path": "chatgpt/benda/Oreo/Oreo-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.901823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-permainan-ular-tangga.md",
+      "title": "Strategi Rahasia di Balik Perebutan Oreo dalam Permainan Ular Tangga",
+      "path": "chatgpt/benda/Oreo/Oreo-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.903023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-permen-coklat.md",
+      "title": "Kompetisi Cokelat dan Misteri Oreo yang Mengancam Perdamaian Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.903023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru dan Konspirasi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.904418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Oreo di Balik Meja Kementerian",
+      "path": "chatgpt/benda/Oreo/Oreo-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.904418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Oreo dan Penguin-Kambing di Tepi Pantai",
+      "path": "chatgpt/benda/Oreo/Oreo-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.904418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Lab Rahasia dan Misteri Oreo Tumbuhan",
+      "path": "chatgpt/benda/Oreo/Oreo-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.905419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Obrolan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.905419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pesta-tidak-jelas.md",
+      "title": "Misteri Oreo di Pesta Paling Tidak Jelas Sepanjang Sejarah",
+      "path": "chatgpt/benda/Oreo/Oreo-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.906625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-peta-dunia.md",
+      "title": "Misteri Global dan Biskuit Iseng",
+      "path": "chatgpt/benda/Oreo/Oreo-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.906625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-petir-menyambar.md",
+      "title": "Misteri Oreo Bermuatan Listrik",
+      "path": "chatgpt/benda/Oreo/Oreo-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.906625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-piano.md",
+      "title": "Misteri Oreo dan Piano di Konservatori Miring",
+      "path": "chatgpt/benda/Oreo/Oreo-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.908015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-pikiran.md",
+      "title": "Misteri Pikiran dan Oreo yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.908015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-pintu-gerbang.md",
+      "title": "Strategi Rahasia di Balik Pintu Gerbang dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.908015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-piring-terbang.md",
+      "title": "Konspirasi Kue Bulat dan Piring Terbang",
+      "path": "chatgpt/benda/Oreo/Oreo-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.909396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pisau.md",
+      "title": "Pisau, Oreo, dan Misteri Hidangan Terlarang",
+      "path": "chatgpt/benda/Oreo/Oreo-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.909875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-pistol-air.md",
+      "title": "Misi Rahasia Oreo dan Pistol Air",
+      "path": "chatgpt/benda/Oreo/Oreo-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.910354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-pizza.md",
+      "title": "Misteri Pizza Oreo dan Klub Rahasia Pecinta Topping Mustahil",
+      "path": "chatgpt/benda/Oreo/Oreo-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.910836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-plester-luka.md",
+      "title": "Misteri Oreo dan Plester Luka di Klinik Cinta",
+      "path": "chatgpt/benda/Oreo/Oreo-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.911311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pohon-tertinggi.md",
+      "title": "Misteri Kompetisi Oreo dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Oreo/Oreo-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.911311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-politik-nasional.md",
+      "title": "Kode Biskuit dan Politik Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.912191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pomade.md",
+      "title": "Misteri Rambut Licin dan Biskuit Hitam",
+      "path": "chatgpt/benda/Oreo/Oreo-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.912191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-poster-pengumuman.md",
+      "title": "Misteri Oreo dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Oreo/Oreo-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.912191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-printer-makanan-3D.md",
+      "title": "Revolusi Oreo dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Oreo/Oreo-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.913400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-procrastination.md",
+      "title": "Seminar Nasional Tentang Krisis Oreo dan Prokrastinasi",
+      "path": "chatgpt/benda/Oreo/Oreo-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.913954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-protein-shake.md",
+      "title": "Ketika Oreo Bertemu Protein Shake di Gym Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.913954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-pupuk-kandang.md",
+      "title": "Rahasia Lembut di Balik Kebun Organik Pak Karman",
+      "path": "chatgpt/benda/Oreo/Oreo-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.914860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-putri-duyung.md",
+      "title": "Putri Duyung dan Misteri Oreo yang Tenggelam",
+      "path": "chatgpt/benda/Oreo/Oreo-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.914860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rakit.md",
+      "title": "Rakit dan Oreo dalam Petualangan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Oreo/Oreo-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.914860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Oreo dan Rambu Lalu Lintas di Kota Polodok",
+      "path": "chatgpt/benda/Oreo/Oreo-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.916209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rambut-palsu.md",
+      "title": "Strategi Oreo dan Rambut Palsu dalam Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Oreo/Oreo-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.916209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-ramuan-minuman.md",
+      "title": "Eksperimen Kuliner di Balik Kedai Minuman Misterius",
+      "path": "chatgpt/benda/Oreo/Oreo-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.917211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ransum-makanan.md",
+      "title": "Misteri Ransum Oreo di Kamp Pelatihan Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.918511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rasa-malas.md",
+      "title": "Strategi Oreo di Tengah Malas Akut",
+      "path": "chatgpt/benda/Oreo/Oreo-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.918511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rasa-penasaran.md",
+      "title": "Misteri Oreo yang Mengusik Desa Coklat",
+      "path": "chatgpt/benda/Oreo/Oreo-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.919523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rasi-bintang.md",
+      "title": "Konspirasi Langit dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.919985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rawa-yang-seram.md",
+      "title": "Misteri Rawa Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.919985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-rejeki-nomplok.md",
+      "title": "Keajaiban Oreo dan Rejeki Nomplok di Desa Karamel",
+      "path": "chatgpt/benda/Oreo/Oreo-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.920997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-reklamasi-pantai.md",
+      "title": "Operasi Oreo di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Oreo/Oreo-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.922005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-rempah-rempah.md",
+      "title": "Resep Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.922005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-rental-kendaraan-aneh.md",
+      "title": "Misteri Oreo dan Mobil Balap Berbentuk Donat",
+      "path": "chatgpt/benda/Oreo/Oreo-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.923027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Konspirasi Oreo Terbesar",
+      "path": "chatgpt/benda/Oreo/Oreo-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.923027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-restoran.md",
+      "title": "Misteri Restoran dengan Menu Oreo Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.923027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ribuan-akun-gmail.md",
+      "title": "Konspirasi Oreo dan Gmail yang Melebihi Akal Sehat",
+      "path": "chatgpt/benda/Oreo/Oreo-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.924053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-robot.md",
+      "title": "Robot dan Oreo di Tengah Konferensi Teknologi yang Kacau",
+      "path": "chatgpt/benda/Oreo/Oreo-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.924053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-rumah-kosong.md",
+      "title": "Misteri Biskuit di Rumah Kosong",
+      "path": "chatgpt/benda/Oreo/Oreo-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.925076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-rusa.md",
+      "title": "Kekacauan di Festival Oreo dan Rusa",
+      "path": "chatgpt/benda/Oreo/Oreo-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.925076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sambal-pedas.md",
+      "title": "Percobaan Rasa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.926104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Kode Oreo di Malam Sunyi",
+      "path": "chatgpt/benda/Oreo/Oreo-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.926104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-sarung-tangan.md",
+      "title": "Misteri Tangan Bersarung yang Terobsesi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.927514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-science-fiction.md",
+      "title": "Misi Rahasia Oreo di Kapal Peneliti Antariksa",
+      "path": "chatgpt/benda/Oreo/Oreo-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.927999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-sejarah.md",
+      "title": "Strategi Rahasia Napoleon dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.927999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sekolah-bagi-calon-supervillain.md",
+      "title": "Gelap-Gelapan di Akademi Villainous Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.929002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-selfie.md",
+      "title": "Misteri Oreo yang Membekas di Lensa",
+      "path": "chatgpt/benda/Oreo/Oreo-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.929344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-semak-belukar.md",
+      "title": "Misteri Oreo yang Terkubur di Semak Belukar",
+      "path": "chatgpt/benda/Oreo/Oreo-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.929344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-semboyan-perusahaan.md",
+      "title": "Sekolah Manajemen Krisis Oreo dan Filosofi Slogan",
+      "path": "chatgpt/benda/Oreo/Oreo-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.930233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-senapan-mainan.md",
+      "title": "Operasi Oreo dan Senapan Sinar Plastik",
+      "path": "chatgpt/benda/Oreo/Oreo-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.931435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-seniman-jalanan.md",
+      "title": "Teka-Teki Oreo dan Lukisan Trotoar",
+      "path": "chatgpt/benda/Oreo/Oreo-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.931435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Sepatu Berhak Tinggi dan Oreo Rasa Keju Mozarella",
+      "path": "chatgpt/benda/Oreo/Oreo-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.931435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Oreo Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Oreo/Oreo-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.932799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sepeda-onthel.md",
+      "title": "Rencana Revolusi Sepeda Onthel dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.933236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-serangan-hama.md",
+      "title": "Misteri Invasi Semut Oreo di Kota Kecil",
+      "path": "chatgpt/benda/Oreo/Oreo-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.933236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-serangga.md",
+      "title": "Misteri Oreo dan Serangga di Laboratorium Camilan Eksperimental",
+      "path": "chatgpt/benda/Oreo/Oreo-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.934120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-siaran-radio.md",
+      "title": "Konspirasi Oreo dan Frekuensi Rahasia",
+      "path": "chatgpt/benda/Oreo/Oreo-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.934120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sinar-laser.md",
+      "title": "Operasi Rahasia Laser-Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.934120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-singkongubi.md",
+      "title": "Perang Kudapan: Sebuah Revolusi di Desa Kripik",
+      "path": "chatgpt/benda/Oreo/Oreo-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.935438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sinyal-asap.md",
+      "title": "Kekacauan Strategis di Klub Oreo dan Pengintai Asap",
+      "path": "chatgpt/benda/Oreo/Oreo-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.935438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sirkus.md",
+      "title": "Sirkus Kue Kelam dan Misteri Oreo Terbang",
+      "path": "chatgpt/benda/Oreo/Oreo-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.936311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sistem-operasi-DOS.md",
+      "title": "Ketika Cookie Bertemu Command Line",
+      "path": "chatgpt/benda/Oreo/Oreo-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.936311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sketsa-wajah.md",
+      "title": "Detektif Oreo dan Misteri Sketsa Wajah",
+      "path": "chatgpt/benda/Oreo/Oreo-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.937195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-skripsi-mahasiswa.md",
+      "title": "Krisis Skripsi dan Kekaisaran Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.937678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-soto-jenis-baru.md",
+      "title": "Resep Rahasia yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Oreo/Oreo-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.937678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sound-effects.md",
+      "title": "Kue Kering Detektif dan Konspirasi Bunyi Krenyes",
+      "path": "chatgpt/benda/Oreo/Oreo-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.938681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-spidol-warna.md",
+      "title": "Kekacauan di Balik Kompetisi Hidangan dan Seni",
+      "path": "chatgpt/benda/Oreo/Oreo-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.938681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Pabrik Oreo dan Perjalanan Studi Paling Epik",
+      "path": "chatgpt/benda/Oreo/Oreo-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.938681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-suara-atau-jejak-hewan.md",
+      "title": "Misteri Oreo dan Jejak Tapak Tapir di Kamar Hotel",
+      "path": "chatgpt/benda/Oreo/Oreo-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.938681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-suara-bising.md",
+      "title": "Misteri Suara Bising dan Oreo yang Menghilang",
+      "path": "chatgpt/benda/Oreo/Oreo-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.940087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-suara-jangkrik.md",
+      "title": "Suara Jangkrik dan Misteri Oreo di Desa Coklat",
+      "path": "chatgpt/benda/Oreo/Oreo-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.940087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sumber-energi.md",
+      "title": "Misteri Besar Oreo sebagai Sumber Energi",
+      "path": "chatgpt/benda/Oreo/Oreo-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.941292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-sumpit.md",
+      "title": "Pertarungan Epik di Balik Sebuah Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.941292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sungai.md",
+      "title": "Misteri Sungai dan Ritual Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.942156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-sunyi-senyap.md",
+      "title": "Strategi Oreo di Tengah Keheningan",
+      "path": "chatgpt/benda/Oreo/Oreo-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.942925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-supermarket.md",
+      "title": "Misteri Besar di Aisle Kue Kering",
+      "path": "chatgpt/benda/Oreo/Oreo-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.942925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-supernova-bintang.md",
+      "title": "Ketika Oreo Menyelamatkan Astrofisika",
+      "path": "chatgpt/benda/Oreo/Oreo-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.944090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-surat-dalam-botol.md",
+      "title": "Misteri Oreo dan Surat dalam Botol",
+      "path": "chatgpt/benda/Oreo/Oreo-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.944657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-surplus-panen.md",
+      "title": "Lumbung Oreo dan Misteri Surplus Panen yang Luar Biasa",
+      "path": "chatgpt/benda/Oreo/Oreo-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.944657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-suvenir-wisata.md",
+      "title": "Misteri Besar di Toko Suvenir Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.945564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-taman-bunga-liar.md",
+      "title": "Misteri Oreo di Taman Bunga Liar",
+      "path": "chatgpt/benda/Oreo/Oreo-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.945564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tambak-ikan.md",
+      "title": "Strategi Oreo dan Tambak Ikan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.946451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tanaman-karnivora.md",
+      "title": "Misteri Oreo di Kebun Botani",
+      "path": "chatgpt/benda/Oreo/Oreo-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.946451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tanaman-langka.md",
+      "title": "Misteri Rasa Vanilla dan Anggrek Gading",
+      "path": "chatgpt/benda/Oreo/Oreo-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.947453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Oreo Raksasa dan Tanaman Super",
+      "path": "chatgpt/benda/Oreo/Oreo-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.947453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tanda-baca-tambahan.md",
+      "title": "Konspirasi Biskuit dan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Oreo/Oreo-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.947453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-tanda-tangan.md",
+      "title": "Eksperimen Oreo dan Kontrak Misterius",
+      "path": "chatgpt/benda/Oreo/Oreo-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.948835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tarian-hujan.md",
+      "title": "Konspirasi Biskuit dan Tarian Atmosferik",
+      "path": "chatgpt/benda/Oreo/Oreo-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.949301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Oreo Hilang",
+      "path": "chatgpt/benda/Oreo/Oreo-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.949301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-tata-bahasa.md",
+      "title": "Misteri Gramatikal di Klub Diskusi Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.950253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-teka-teki.md",
+      "title": "Misteri Biskuit Renyah di Balik Teka-Teki Tak Terpecahkan",
+      "path": "chatgpt/benda/Oreo/Oreo-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.950253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-telegram.md",
+      "title": "Misteri Telegram Oreo di Balik Layar Tukang Pos",
+      "path": "chatgpt/benda/Oreo/Oreo-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.951140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-telepati.md",
+      "title": "Konferensi Rahasia Pemikir Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.951618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-telur-mata-sapi.md",
+      "title": "Masalah Serius Klub Kuliner Kota Kecil",
+      "path": "chatgpt/benda/Oreo/Oreo-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.951618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tenaga-nuklir.md",
+      "title": "Konferensi Oreo dan Fisika Nuklir",
+      "path": "chatgpt/benda/Oreo/Oreo-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.952620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-teropong.md",
+      "title": "Misteri Oreo di Balik Lensa Teropong",
+      "path": "chatgpt/benda/Oreo/Oreo-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.952620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tersandung.md",
+      "title": "Misteri Tersandung di Lorong Biskuit",
+      "path": "chatgpt/benda/Oreo/Oreo-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.952620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tidur.md",
+      "title": "Teori Konspirasi Tidur dan Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.953886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-toko-buku-loak.md",
+      "title": "Misteri Camilan dan Buku-buku Berdebu",
+      "path": "chatgpt/benda/Oreo/Oreo-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.953886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-tokoh-figuran.md",
+      "title": "Kompetisi Oreo Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.953886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Krim Oreo di Balik Tombol Setuju",
+      "path": "chatgpt/benda/Oreo/Oreo-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.955096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-traktiran.md",
+      "title": "Misteri Klub Rahasia Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.955625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-traktor.md",
+      "title": "Misteri Traktor dan Keajaiban Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.955625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-trenggiling.md",
+      "title": "Trenggiling, Oreo, dan Konspirasi Taman Nasional",
+      "path": "chatgpt/benda/Oreo/Oreo-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.956686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-tulisan-sandi.md",
+      "title": "Misteri Oreografi di Pusat Arsip Kota",
+      "path": "chatgpt/benda/Oreo/Oreo-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.956686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-turis-dari-planet-lain.md",
+      "title": "Diplomasi Biskuit dan Turis Intergalaksi",
+      "path": "chatgpt/benda/Oreo/Oreo-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.956686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-udara-pegunungan.md",
+      "title": "Misteri Oreo di Puncak Gunung Hening",
+      "path": "chatgpt/benda/Oreo/Oreo-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.958086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-ukiran-tangan.md",
+      "title": "Kompetisi Mengukir Oreo Terheboh Dunia",
+      "path": "chatgpt/benda/Oreo/Oreo-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.958556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-vampir.md",
+      "title": "Krisis Oreo di Kalangan Vampir Modern",
+      "path": "chatgpt/benda/Oreo/Oreo-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.958556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-vitamin-C.md",
+      "title": "Konspirasi Kulit Jeruk dan Kue Hitam",
+      "path": "chatgpt/benda/Oreo/Oreo-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.959482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-waktu.md",
+      "title": "Misteri Mesin Pemanggang Waktu dan Sekeping Oreo",
+      "path": "chatgpt/benda/Oreo/Oreo-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.959482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Oreo-warung-pojok.md",
+      "title": "Misteri Oreo Warung Pojok",
+      "path": "chatgpt/benda/Oreo/Oreo-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.960355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Oreo Rahasia dan Rahasia Besar Pak Hamdan",
+      "path": "chatgpt/benda/Oreo/Oreo-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.960355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-wisata-alam.md",
+      "title": "Petualangan Oreologi di Hutan Tropis",
+      "path": "chatgpt/benda/Oreo/Oreo-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.960355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-wisata-kota.md",
+      "title": "Wisata Kota Rasa Oreo yang Mengubah Hidup",
+      "path": "chatgpt/benda/Oreo/Oreo-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.961358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-zebra.md",
+      "title": "Misteri Oreo di Tengah Zebra Safari",
+      "path": "chatgpt/benda/Oreo/Oreo-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.961358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-zombie.md",
+      "title": "Strategi Bertahan Hidup dengan Oreo di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Oreo/Oreo-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:21.962718+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1649,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1649,
+  "lastUpdated": "2025-05-09T03:23:00.139123+00:00"
+}

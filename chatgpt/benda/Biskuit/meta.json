@@ -1,0 +1,3512 @@
+{
+  "name": "Biskuit",
+  "path": "chatgpt/benda/Biskuit",
+  "files": [
+    {
+      "name": "biskuit-Ayam.md",
+      "title": "Akademi Ilmu Ayam dan Biskuit: Menuju Kebingungan Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.143030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Balon-Udara.md",
+      "title": "Balon Udara Rasa Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.144286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Ban-Bekas.md",
+      "title": "Sebuah Rencana Bisnis yang Berputar di Atas Ban Bekas",
+      "path": "chatgpt/benda/Biskuit/biskuit-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.144286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Bantal-Guling.md",
+      "title": "Di Balik Persekutuan Rahasia Biskuit dan Bantal Guling",
+      "path": "chatgpt/benda/Biskuit/biskuit-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.145646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Batu-Bata.md",
+      "title": "Rahasia Dapur Biskuit dan Batu Bata",
+      "path": "chatgpt/benda/Biskuit/biskuit-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.145646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Bawang-Putih.md",
+      "title": "Revolusi Biskuit dengan Sentuhan Bawang Putih",
+      "path": "chatgpt/benda/Biskuit/biskuit-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.146666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Bebek.md",
+      "title": "Konspirasi Biskuit Bebek dan Kompetisi Memasak",
+      "path": "chatgpt/benda/Biskuit/biskuit-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.146666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Beras.md",
+      "title": "Revolusi Logistik: Biskuit, Beras, dan Pria Bernama Roni",
+      "path": "chatgpt/benda/Biskuit/biskuit-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.146666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Biskuit yang Tak Lekang Waktu",
+      "path": "chatgpt/benda/Biskuit/biskuit-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.147690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Buku-Catatan.md",
+      "title": "Misteri Biskuit dan Buku Catatan yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.147690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Bunga-Mawar.md",
+      "title": "Misteri Biskuit yang Harus Renyah dan Mawar yang Berbau Ketiak",
+      "path": "chatgpt/benda/Biskuit/biskuit-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.148715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Cendol.md",
+      "title": "Kompetisi Biskuit dan Cendol Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.148715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Cermin.md",
+      "title": "Misteri Cermin dan Biskuit dalam Kelas Psikologi Sosial",
+      "path": "chatgpt/benda/Biskuit/biskuit-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.149739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Cokelat-Batangan.md",
+      "title": "Kompetisi Rasa dan Krisis di Balik Kemasan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.149739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Daftar-belanja.md",
+      "title": "Petualangan Absurd Seorang Pengoleksi Daftar Belanja",
+      "path": "chatgpt/benda/Biskuit/biskuit-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.149739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Dasi-Kupu-kupu.md",
+      "title": "Misteri Biskuit Berlapis Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Biskuit/biskuit-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.150915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Donat.md",
+      "title": "Perang Rasa di Balik Meja Sarapan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.150915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Drama-Radio.md",
+      "title": "Kekacauan Biskuit di Studio Drama Radio",
+      "path": "chatgpt/benda/Biskuit/biskuit-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.151802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Ember-air.md",
+      "title": "Misteri Biskuit yang Selalu Basah",
+      "path": "chatgpt/benda/Biskuit/biskuit-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.151802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Gamelan.md",
+      "title": "Konspirasi Biskuit Berdenting di Desa Saron",
+      "path": "chatgpt/benda/Biskuit/biskuit-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.152685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Gelas.md",
+      "title": "Pertemuan Rahasia Klub Gelas dan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.152685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Gudang.md",
+      "title": "Gudang Misterius dan Biskuit yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.152685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Halaman-rumah.md",
+      "title": "Misteri Biskuit di Halaman Rumah Tetangga",
+      "path": "chatgpt/benda/Biskuit/biskuit-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.153932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Ikan-tuna.md",
+      "title": "Strategi Rahasia Biskuit Tuna dan Konspirasi di Pasar Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.154691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Jalan-Setapak.md",
+      "title": "Misteri Biskuit yang Mengubah Nasib",
+      "path": "chatgpt/benda/Biskuit/biskuit-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.154691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Jam-Dinding.md",
+      "title": "Konspirasi Teh Sore dan Klub Jam Dinding",
+      "path": "chatgpt/benda/Biskuit/biskuit-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.154691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Jendela.md",
+      "title": "Biskuit di Balik Jendela: Sebuah Misteri Manis",
+      "path": "chatgpt/benda/Biskuit/biskuit-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.155693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Jeruk.md",
+      "title": "Konferensi Agung Biskuit dan Jeruk",
+      "path": "chatgpt/benda/Biskuit/biskuit-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.156472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kacang.md",
+      "title": "Konferensi Rahasia Antara Biskuit dan Kacang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.156472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kalkulator.md",
+      "title": "Seminar Rahasia Tentang Biskuit dan Kalkulator",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.156472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kambing.md",
+      "title": "Kambing, Biskuit, dan Konferensi Rasa yang Gagal",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.156472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kasur.md",
+      "title": "Ketika Biskuit dan Kasur Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.158275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kebun-binatang.md",
+      "title": "Misteri Biskuit di Kebun Binatang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.158275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Keju.md",
+      "title": "Kompetisi Kuliner Paling Tidak Sengaja di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.158275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi dan Biskuit di Desa Kering-Basah",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.159557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kentang-Goreng.md",
+      "title": "Misteri Biskuit Kentang dan Restoran Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.159557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Biskuit dan Kerajinan Tangan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.160559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Keranjang.md",
+      "title": "Konspirasi Keranjang Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.160559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kereta-Api.md",
+      "title": "Operasi Biskuit di Kereta Ekspres Lintas Rasa",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.160559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kertas.md",
+      "title": "Klub Biskuit dan Konspirasi Kertas",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.161575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kipas-Angin.md",
+      "title": "Kompetisi Biskuit dan Kipas Angin di Hari Panas",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.161575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kopi-Bubuk.md",
+      "title": "Konspirasi Kopi Bubuk dan Biskuit Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.162859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Korek-Api.md",
+      "title": "Konspirasi Biskuit dan Korek Api",
+      "path": "chatgpt/benda/Biskuit/biskuit-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.162859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Kue-lebaran.md",
+      "title": "Kompetisi Kue Lebaran Terbaik yang Berakhir dengan Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.163638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Kunci-Gembok.md",
+      "title": "Misteri Biskuit Terkunci di Lemari Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.163638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Lampu-Minyak.md",
+      "title": "Misteri Biskuit yang Selalu Lembap",
+      "path": "chatgpt/benda/Biskuit/biskuit-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.163638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Lem-Uhu.md",
+      "title": "Klub Revolusi Biskuit dan Lem Uhu",
+      "path": "chatgpt/benda/Biskuit/biskuit-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.164640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Lilin.md",
+      "title": "Kompetisi Biskuit dan Lilin Terang-Terangan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Lonceng.md",
+      "title": "Biskuit dan Lonceng di Tengah Kompetisi Tingkat Desa",
+      "path": "chatgpt/benda/Biskuit/biskuit-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Madu-Murni.md",
+      "title": "Klub Biskuit Rahasia dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Biskuit/biskuit-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Mainan-Anak-anak.md",
+      "title": "Klub Rahasia Biskuit dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Biskuit/biskuit-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.167301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Mangga.md",
+      "title": "Pertemuan Epik Antara Biskuit dan Mangga di Kompetisi Kuliner Desa Cikal Jaya",
+      "path": "chatgpt/benda/Biskuit/biskuit-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.167995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Meja.md",
+      "title": "Pertemuan Rahasia di Balik Biskuit dan Meja",
+      "path": "chatgpt/benda/Biskuit/biskuit-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.167995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Menu-sarapan.md",
+      "title": "Krisis Sarapan di Hotel Bintang Lima",
+      "path": "chatgpt/benda/Biskuit/biskuit-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.167995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Mie-Instan.md",
+      "title": "Klub Rahasia Penyusun Menu Revolusioner",
+      "path": "chatgpt/benda/Biskuit/biskuit-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.168998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Nanas-Kaleng.md",
+      "title": "Kompetisi Masterchef Biskuit Nanas Kaleng",
+      "path": "chatgpt/benda/Biskuit/biskuit-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.169711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Nyamuk.md",
+      "title": "Biskuit Anti-Nyamuk dan Konspirasi Kecil di Warung Kopi",
+      "path": "chatgpt/benda/Biskuit/biskuit-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.169711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Obeng.md",
+      "title": "Panduan Praktis Memperbaiki Pintu dengan Biskuit dan Obeng",
+      "path": "chatgpt/benda/Biskuit/biskuit-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.169711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Oreo.md",
+      "title": "Insiden Misterius di Konferensi Pencinta Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.171057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Pakan-Ternak.md",
+      "title": "Biskuit Revolusi dan Dilema Pakan Ternak",
+      "path": "chatgpt/benda/Biskuit/biskuit-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.171768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Paku.md",
+      "title": "Revolusi Biskuit dan Paku di Desa Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.171768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Panci.md",
+      "title": "Revolusi Biskuit dalam Panci Keajaiban",
+      "path": "chatgpt/benda/Biskuit/biskuit-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.172770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Patung.md",
+      "title": "Kompetisi Arsitektur Biskuit di Taman Patung",
+      "path": "chatgpt/benda/Biskuit/biskuit-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.172770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Pelelangan.md",
+      "title": "Lelang Biskuit Teraneh di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.173561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Permen-Karet.md",
+      "title": "Operasi Rahasia di Balik Biskuit dan Permen Karet",
+      "path": "chatgpt/benda/Biskuit/biskuit-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.173561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Piring.md",
+      "title": "Biskuit di Jalur Cepat Menuju Ketidaksengajaan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.173561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Pisang.md",
+      "title": "Kompetisi Internasional Biskuit Pisang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.173561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Pohon-kelapa.md",
+      "title": "Misteri Biskuit di Tengah Kebun Kelapa",
+      "path": "chatgpt/benda/Biskuit/biskuit-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.175061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Roti-Bakar.md",
+      "title": "Perang Biskuit dan Roti Bakar di Kafe Pagi Ceria",
+      "path": "chatgpt/benda/Biskuit/biskuit-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.175061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Roti-Tawar.md",
+      "title": "Seminar Akbar Biskuit vs Roti Tawar",
+      "path": "chatgpt/benda/Biskuit/biskuit-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.176386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sabun.md",
+      "title": "Masalah Sabun dan Biskuit dalam Revolusi Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.176386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sandal-Jepit.md",
+      "title": "Klub Biskuit dan Sandal Jepit yang Melawan Arus",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.176386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sapi.md",
+      "title": "Misteri Biskuit Sapi dan Konferensi Nasional Pakan Ternak",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.177766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Sapu-Lidi.md",
+      "title": "Pertempuran Epik Antara Biskuit dan Sapu Lidi",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.177766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Selai-Kacang.md",
+      "title": "Konspirasi Biskuit dan Selai Kacang di Desa Tampak Rukun",
+      "path": "chatgpt/benda/Biskuit/biskuit-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.177766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Selang-Air.md",
+      "title": "Kebijakan Darurat Biskuit dan Selang Air",
+      "path": "chatgpt/benda/Biskuit/biskuit-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.178768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Semangka.md",
+      "title": "Sebuah Kompetisi Kuliner yang Terlalu Serius untuk Bahan yang Salah",
+      "path": "chatgpt/benda/Biskuit/biskuit-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.178768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sendok-garpu.md",
+      "title": "Kompetisi Agung Biskuit dan Sendok Garpu",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.180083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sepatu.md",
+      "title": "Konferensi Internasional Biskuit dan Sepatu",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.180083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Setrika.md",
+      "title": "Operasi Biskuit dan Setrika yang Tidak Tersangka",
+      "path": "chatgpt/benda/Biskuit/biskuit-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.180083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Biskuit dalam Konferensi Keamanan Gigi",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.181517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sisir.md",
+      "title": "Misteri Sisir Berhantu dan Biskuit yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.181517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sofa.md",
+      "title": "Misteri Sofa dan Biskuit yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.182519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sosis.md",
+      "title": "Klub Biskuit dan Sosis yang Misterius di Balik Pasar Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.182519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Sprei.md",
+      "title": "Konspirasi Sprei dan Biskuit di Hotel Tiga Bintang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.182519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Susu-Kaleng.md",
+      "title": "Perang Biskuit dan Susu Kaleng di Kompetisi Kuliner Desa Ujung Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.183876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Tanaman-hias.md",
+      "title": "Kompetisi Biskuit dan Tanaman Hias di Taman Kota",
+      "path": "chatgpt/benda/Biskuit/biskuit-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.183876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Tas-Sekolah.md",
+      "title": "Misteri Biskuit di Tas Sekolah",
+      "path": "chatgpt/benda/Biskuit/biskuit-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.183876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Teh-Hijau.md",
+      "title": "Misi Rahasia Klub Biskuit Hijau",
+      "path": "chatgpt/benda/Biskuit/biskuit-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.185233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-Telur-Asin.md",
+      "title": "Konspirasi Sarapan: Biskuit dan Telur Asin",
+      "path": "chatgpt/benda/Biskuit/biskuit-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.185233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Biskuit dalam Balada Kompetisi Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.185233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Terompet.md",
+      "title": "Kompetisi Rahasia Biskuit dan Terompet",
+      "path": "chatgpt/benda/Biskuit/biskuit-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.186236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Topi-Jerami.md",
+      "title": "Misteri Biskuit yang Tak Pernah Renyah di Festival Topi Jerami",
+      "path": "chatgpt/benda/Biskuit/biskuit-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.186236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Uang-receh.md",
+      "title": "Misteri Biskuit dan Uang Receh di Toko Serba Ada Pak Sabar",
+      "path": "chatgpt/benda/Biskuit/biskuit-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.186236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Udang-Goreng.md",
+      "title": "Strategi Biskuit dan Udang Goreng",
+      "path": "chatgpt/benda/Biskuit/biskuit-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.187540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Wortel.md",
+      "title": "Biskuit, Wortel, dan Misteri Kue yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.187540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-Yoghurt.md",
+      "title": "Konspirasi Biskuit dan Yoghurt di Balik Meja Sarapan",
+      "path": "chatgpt/benda/Biskuit/biskuit-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.188751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-action-figure.md",
+      "title": "Petualangan Epik di Balik Rak Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.188751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-akrobat.md",
+      "title": "Sirkus Biskuit dan Akrobat dengan Plot yang Tak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.188751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-akuarium.md",
+      "title": "Misteri Akuarium dan Biskuit Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.189754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-album-foto.md",
+      "title": "Petualangan Biskuit di Dunia Album Foto",
+      "path": "chatgpt/benda/Biskuit/biskuit-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.189754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-alien-miskroskopis.md",
+      "title": "Memecahkan Misteri Serbuk Biskuit dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Biskuit/biskuit-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.191025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-alternatif-dari-internet.md",
+      "title": "Ketika Biskuit Menjadi Mata Uang Alternatif Internet",
+      "path": "chatgpt/benda/Biskuit/biskuit-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.191025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-alun-alun.md",
+      "title": "Misteri Biskuit Karatan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Biskuit/biskuit-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.192378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-alur-cerita.md",
+      "title": "Kompetisi Biskuit Teraneh di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.192378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-anggota-DPR.md",
+      "title": "Sidang Heboh dan Krisis Biskuit Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.193476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-angin-ribut.md",
+      "title": "Biskuit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Biskuit/biskuit-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.193476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-angin.md",
+      "title": "Biskuit Angin dan Konspirasi Udara",
+      "path": "chatgpt/benda/Biskuit/biskuit-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.193476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-anjing-laut.md",
+      "title": "Klub Biskuit dan Anjing Laut di Pantai Utara",
+      "path": "chatgpt/benda/Biskuit/biskuit-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.194849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.194849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-arsip-rahasia.md",
+      "title": "Operasi Biskuit Berlapis Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.194849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-asam-cuka.md",
+      "title": "Rahasia Di Balik Biskuit Asam Cuka",
+      "path": "chatgpt/benda/Biskuit/biskuit-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.195851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-asuransi-yang-tidak-umum.md",
+      "title": "Biskuit Asuransi dan Keajaiban yang Tidak Terlalu Ajaib",
+      "path": "chatgpt/benda/Biskuit/biskuit-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.195851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-audisi-superhero.md",
+      "title": "Seleksi Superhero dan Misteri Biskuit yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.197113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-awan-mendung.md",
+      "title": "Klub Biskuit dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Biskuit/biskuit-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.197113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-ayam-goreng.md",
+      "title": "Kompetisi Biskuit Ayam Goreng Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.197113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-badai-salju.md",
+      "title": "Konspirasi Biskuit dan Badai Salju",
+      "path": "chatgpt/benda/Biskuit/biskuit-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.198476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-bajak-laut.md",
+      "title": "Perompak Biskuit dan Rahasia Tepung Ajaib",
+      "path": "chatgpt/benda/Biskuit/biskuit-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.198476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-baju-baru.md",
+      "title": "Rahasia di Balik Biskuit dan Baju Baru",
+      "path": "chatgpt/benda/Biskuit/biskuit-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.198476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-baju-bekas.md",
+      "title": "Persekutuan Misterius Biskuit dan Baju Bekas",
+      "path": "chatgpt/benda/Biskuit/biskuit-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.199479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-baju-hazmat.md",
+      "title": "Operasi Rahasia di Pabrik Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.199479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bakso.md",
+      "title": "Konspirasi Biskuit dan Bakso di Festival Kuliner Desa Ujung Rasa",
+      "path": "chatgpt/benda/Biskuit/biskuit-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.200729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-balsem-gosok.md",
+      "title": "Misi Rahasia di Balik Biskuit dan Balsem Gosok",
+      "path": "chatgpt/benda/Biskuit/biskuit-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.200729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-banjir.md",
+      "title": "Klub Biskuit dan Banjir yang Tak Terkendali",
+      "path": "chatgpt/benda/Biskuit/biskuit-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.200729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Biskuit, Barang Tak Berguna, dan Klub Eksklusif Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.202130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-barang-retro.md",
+      "title": "Klub Biskuit dan Perabot Terlupakan",
+      "path": "chatgpt/benda/Biskuit/biskuit-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.202130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia di Balik Bisnis Biskuit dan Barang Teraneh yang Dijual Online",
+      "path": "chatgpt/benda/Biskuit/biskuit-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.203133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bayangan.md",
+      "title": "Misteri Biskuit dan Bayangan yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.203133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bedak-talkum.md",
+      "title": "Dilema Bedak Talkum dan Biskuit Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.203133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bekal-makanan.md",
+      "title": "Operasi Rahasia Biskuit di Balik Bekal Kantor",
+      "path": "chatgpt/benda/Biskuit/biskuit-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.204503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bekal-piknik.md",
+      "title": "Piknik dengan Biskuit yang (Hampir) Mengubah Sejarah",
+      "path": "chatgpt/benda/Biskuit/biskuit-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.204503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-belalang.md",
+      "title": "Kompetisi Biskuit dan Belalang di Balik Bukit",
+      "path": "chatgpt/benda/Biskuit/biskuit-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.205514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-belanja-bulanan.md",
+      "title": "Teka-teki Biskuit dan Belanja Bulanan",
+      "path": "chatgpt/benda/Biskuit/biskuit-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.205514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-benda-luar-angkasa-supermassive.md",
+      "title": "Pertemuan Biskuit dan Objek Luar Angkasa Supermassive",
+      "path": "chatgpt/benda/Biskuit/biskuit-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.206522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-berenang.md",
+      "title": "Kolam Renang Biskuit: Solusi untuk Segala Masalah Hidup",
+      "path": "chatgpt/benda/Biskuit/biskuit-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.206522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-berita-dunia.md",
+      "title": "Krisis Biskuit Internasional yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.206522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-berjalan-mundur.md",
+      "title": "Misteri Klub Berjalan Mundur dan Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.207817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-berkedip.md",
+      "title": "Kompetisi Berkedip Terlama dengan Hadiah Sebungkus Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.209162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-berkemah.md",
+      "title": "Perkemahan Rahasia dan Misteri Biskuit yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Biskuit/biskuit-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.209162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-berkeringat.md",
+      "title": "Lomba Lari dan Misteri Biskuit Ajaib",
+      "path": "chatgpt/benda/Biskuit/biskuit-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.210168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-berlari.md",
+      "title": "Perlombaan Lari dan Biskuit yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Biskuit/biskuit-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.211641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi dengan Biskuit di Desa Rasa Gurih",
+      "path": "chatgpt/benda/Biskuit/biskuit-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.211641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bersih-bersih-mingguan.md",
+      "title": "Perang Biskuit dan Debu: Sebuah Drama Mingguan",
+      "path": "chatgpt/benda/Biskuit/biskuit-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.212880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bersin.md",
+      "title": "Biskuit dan Bersin dalam Konspirasi Tepung Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.218251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-beruang.md",
+      "title": "Strategi Beruang dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.218251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bicara-cepat.md",
+      "title": "Klub Debat dan Biskuit yang Mengubah Hidup",
+      "path": "chatgpt/benda/Biskuit/biskuit-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.219332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bintang-jatuh.md",
+      "title": "Persekutuan Biskuit dan Bintang yang Jatuh",
+      "path": "chatgpt/benda/Biskuit/biskuit-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.220369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-bintang-laut.md",
+      "title": "Perburuan Biskuit di Pantai Bintang Laut",
+      "path": "chatgpt/benda/Biskuit/biskuit-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.221417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-biografi.md",
+      "title": "Kisah Hidup dan Runtuhnya Dinasti Biskuit Keluarga Noek",
+      "path": "chatgpt/benda/Biskuit/biskuit-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.221417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bioluminescence.md",
+      "title": "Cahaya di Balik Roti Kering",
+      "path": "chatgpt/benda/Biskuit/biskuit-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.222431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bisnis-kripto-abal-abal.md",
+      "title": "Biskuit Kripto dan Keajaiban Ekonomi Lokal",
+      "path": "chatgpt/benda/Biskuit/biskuit-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.223461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bola-plastik.md",
+      "title": "Kejuaraan Biskuit dan Bola Plastik",
+      "path": "chatgpt/benda/Biskuit/biskuit-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.224535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bonus-pembelian.md",
+      "title": "Ketika Biskuit dan Bonus Membentuk Revolusi Konsumen",
+      "path": "chatgpt/benda/Biskuit/biskuit-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.224535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-buah-ara.md",
+      "title": "Konspirasi Biskuit dan Buah Ara di Klub Teh Minggu Sore",
+      "path": "chatgpt/benda/Biskuit/biskuit-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.225560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-buah-labu.md",
+      "title": "Persekutuan Biskuit dan Labu dalam Turnamen Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Biskuit/biskuit-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.226574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-buah-segar.md",
+      "title": "Persekongkolan Biskuit dan Buah Segar di Konferensi Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.227599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-budaya-amerika-americana.md",
+      "title": "Misteri Biskuit Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.228631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-budaya-jepang.md",
+      "title": "Rahasia Biskuit Samurai",
+      "path": "chatgpt/benda/Biskuit/biskuit-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.228631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-budaya-mesir-kuno.md",
+      "title": "Misteri Biskuit Firaun dan Klub Arkeolog Tersesat",
+      "path": "chatgpt/benda/Biskuit/biskuit-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.229636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Resep Biskuit Raja Hammurabi",
+      "path": "chatgpt/benda/Biskuit/biskuit-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.230655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-budaya-viking.md",
+      "title": "Biskuit yang Menyelamatkan Dunia Viking",
+      "path": "chatgpt/benda/Biskuit/biskuit-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.231709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Biskuit Anti Hancur Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.231709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-bulan-purnama.md",
+      "title": "Klub Biskuit Rahasia di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Biskuit/biskuit-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.233000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-burung-bangau.md",
+      "title": "Kompetisi Biskuit dan Bangau di Tepi Danau",
+      "path": "chatgpt/benda/Biskuit/biskuit-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.234041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-burung-merak.md",
+      "title": "Persekutuan Biskuit dan Burung Merak di Balik Layar Lomba Festival",
+      "path": "chatgpt/benda/Biskuit/biskuit-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.235087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-burung-merpati-pos.md",
+      "title": "Distribusi Biskuit Rahasia dan Burung Merpati Pos yang Super Sibuk",
+      "path": "chatgpt/benda/Biskuit/biskuit-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.235087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-burung-pemakan-bangkai.md",
+      "title": "Persekongkolan Biskuit dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Biskuit/biskuit-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.236091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-burung-unta.md",
+      "title": "Komedi Burung Unta dan Biskuit di Tengah Gurun Pasir",
+      "path": "chatgpt/benda/Biskuit/biskuit-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.236873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-cabai.md",
+      "title": "Kompetisi Kuliner Paling Pedas dan Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.236873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-catatan-kecil.md",
+      "title": "Operasi Rahasia Biskuit Terlupakan",
+      "path": "chatgpt/benda/Biskuit/biskuit-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.237890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-cegukan.md",
+      "title": "Misteri Cegukan yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.237890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Biskuit yang Tidak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.237890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-cerita-pendek.md",
+      "title": "Klub Sastra Biskuit dan Misteri Rapat Tengah Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.238893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-cerobong-asap.md",
+      "title": "Misteri Biskuit di Cerobong Asap",
+      "path": "chatgpt/benda/Biskuit/biskuit-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.238893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-daging-sapi-wagyu-termahal.md",
+      "title": "Tragedi Wagyu dan Biskuit di Restoran Fine Dining",
+      "path": "chatgpt/benda/Biskuit/biskuit-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.239973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-danau.md",
+      "title": "Misteri Danau dan Biskuit yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Biskuit/biskuit-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.239973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-daur-ulang.md",
+      "title": "Revolusi Biskuit dan Tong Sampah Pintar",
+      "path": "chatgpt/benda/Biskuit/biskuit-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.240978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-desain-font.md",
+      "title": "Klub Rahasia Desainer Font dan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.240978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-desain-logo.md",
+      "title": "Pertemuan Biskuit dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.241983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-dinding-tembok.md",
+      "title": "Strategi Biskuit di Balik Tembok",
+      "path": "chatgpt/benda/Biskuit/biskuit-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.242384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-donasisumbangan.md",
+      "title": "Operasi Biskuit Amal dan Misteri Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.242384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-dosen-filsafat.md",
+      "title": "Seminar Biskuit dan Pertanyaan Tentang Ada",
+      "path": "chatgpt/benda/Biskuit/biskuit-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.243405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-drama-berseri.md",
+      "title": "Misteri Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.243405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-drama-sekolah.md",
+      "title": "Kompetisi Biskuit di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Biskuit/biskuit-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.244407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-drum-alat-musik.md",
+      "title": "Festival Biskuit dan Drum yang Hampir Mengguncang Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.244407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ekonomi-global.md",
+      "title": "Konspirasi Kerak Biskuit di Balik Ekonomi Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.245482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ensiklopedia.md",
+      "title": "Misteri Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.245482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-es-krim.md",
+      "title": "Konspirasi Kue dan Gelato di Balik Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Biskuit/biskuit-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.246286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-es-teh.md",
+      "title": "Persekongkolan Biskuit dan Es Teh di Kantin Mayoritas",
+      "path": "chatgpt/benda/Biskuit/biskuit-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.246286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-etalase-toko.md",
+      "title": "Ketika Etalase Toko Menjadi Arena Kompetisi Biskuit Terhebat",
+      "path": "chatgpt/benda/Biskuit/biskuit-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.247287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-fairytaledongeng.md",
+      "title": "Kerajaan yang Terjebak dalam Krisis Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.247287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-fans-club.md",
+      "title": "Klub Penggemar Biskuit dan Kompetisi Paling Gila di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.248011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-fenomena-pasang-surut.md",
+      "title": "Misteri Biskuit Pasang Surut",
+      "path": "chatgpt/benda/Biskuit/biskuit-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.248011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-film-berbiaya-murah.md",
+      "title": "Rahasia Produksi Film Murah dan Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.248011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-film-kartun.md",
+      "title": "Biskuit, Kartun, dan Konspirasi Adonan Ajaib",
+      "path": "chatgpt/benda/Biskuit/biskuit-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.248011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-firaun-mesir.md",
+      "title": "Ramalan Biskuit dan Firaun yang Kehilangan Mahkota",
+      "path": "chatgpt/benda/Biskuit/biskuit-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.249485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-fosil.md",
+      "title": "Arkeolog Biskuit dan Fosil Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.249485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-funitur-jenis-baru.md",
+      "title": "Biskuit dan Sofa dengan Laci Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.249485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-galaksi-bintang.md",
+      "title": "Insiden Celestial Biskuit di Toko Kelontong Pak Gino",
+      "path": "chatgpt/benda/Biskuit/biskuit-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.250745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-game-komputer.md",
+      "title": "Strategi Rahasia Biskuit dan Level Game yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Biskuit/biskuit-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.251470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gang-kecil.md",
+      "title": "Misteri Biskuit yang Menguasai Gang Kecil",
+      "path": "chatgpt/benda/Biskuit/biskuit-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.251470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-garam-himalaya.md",
+      "title": "Biskuit Garam Himalaya dan Kompetisi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.251470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gas-mulia.md",
+      "title": "Konspirasi Biskuit dan Gas Mulia",
+      "path": "chatgpt/benda/Biskuit/biskuit-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.252472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gaun-malam.md",
+      "title": "Konspirasi Gaun Malam dan Biskuit Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.252472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gaya-hidup-alternatif.md",
+      "title": "Klub Biskuit Jadi-Jadian",
+      "path": "chatgpt/benda/Biskuit/biskuit-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.253707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gaya-potongan-rambut.md",
+      "title": "Klub Biskuit dan Potongan Rambut Eksperimental",
+      "path": "chatgpt/benda/Biskuit/biskuit-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.253707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gedung-bertingkat.md",
+      "title": "Insiden Biskuit di Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Biskuit/biskuit-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.253707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gelembung-sabun.md",
+      "title": "Operasi Biskuit Sabun",
+      "path": "chatgpt/benda/Biskuit/biskuit-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.254733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-geografi.md",
+      "title": "Renggangnya Peta dan Kejayaan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.254733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gerakan-lambat.md",
+      "title": "Kejuaraan Biskuit Gerak Lambat Antar-Rukun Tetangga",
+      "path": "chatgpt/benda/Biskuit/biskuit-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.255955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-gerhana-bulan.md",
+      "title": "Ketika Biskuit Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.255955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-gerimis.md",
+      "title": "Hujan, Biskuit, dan Strategi Bertahan Hidup",
+      "path": "chatgpt/benda/Biskuit/biskuit-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.257149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-gitar.md",
+      "title": "Konser Biskuit: Sebuah Perjalanan Rasa dan Nada",
+      "path": "chatgpt/benda/Biskuit/biskuit-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.257149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Biskuit Golf Club",
+      "path": "chatgpt/benda/Biskuit/biskuit-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.257149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-gosip-selebriti.md",
+      "title": "Rahasia Biskuit Rahasia di Balik Gosip Selebriti",
+      "path": "chatgpt/benda/Biskuit/biskuit-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.258151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-gunung-berapi.md",
+      "title": "Festival Biskuit dan Gunung Berapi",
+      "path": "chatgpt/benda/Biskuit/biskuit-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.258865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-halilintar.md",
+      "title": "Sekolah Kilat dan Biskuit Rahasia di Desa Petir",
+      "path": "chatgpt/benda/Biskuit/biskuit-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.258865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-halte-bus.md",
+      "title": "Halte Bus, Biskuit, dan Keajaiban yang Salah Paham",
+      "path": "chatgpt/benda/Biskuit/biskuit-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.258865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-hantu.md",
+      "title": "Misteri Hantu dan Biskuit di Ruang Tunggu",
+      "path": "chatgpt/benda/Biskuit/biskuit-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.259959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-harapan.md",
+      "title": "Sekolah Biskuit dan Harapan",
+      "path": "chatgpt/benda/Biskuit/biskuit-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.259959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-harmonika.md",
+      "title": "Konspirasi Biskuit di Tengah Nada-Nada Sumbang",
+      "path": "chatgpt/benda/Biskuit/biskuit-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.261086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-harta-karun.md",
+      "title": "Misteri Biskuit dan Peta Harta Karun di Kaleng Kue Natal",
+      "path": "chatgpt/benda/Biskuit/biskuit-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.261086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-helm.md",
+      "title": "Helm Pelindung dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.261086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-hewan-purba.md",
+      "title": "Misteri Biskuit Purba di Gua Tegalsari",
+      "path": "chatgpt/benda/Biskuit/biskuit-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.262355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-hujan-es.md",
+      "title": "Biskuit dan Langit Batu Es",
+      "path": "chatgpt/benda/Biskuit/biskuit-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.262355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-hukum-fisika.md",
+      "title": "Kekacauan Biskuit dan Hukum Gravitasi",
+      "path": "chatgpt/benda/Biskuit/biskuit-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.262355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Biskuit dan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Biskuit/biskuit-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.263357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-hutan-lebat.md",
+      "title": "Persekutuan Rahasia Pencicip Biskuit di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Biskuit/biskuit-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.264075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-hutan-yang-lebat.md",
+      "title": "Misteri Biskuit di Kedalaman Hutan",
+      "path": "chatgpt/benda/Biskuit/biskuit-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.264075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-ikan-asin.md",
+      "title": "Misteri Besar di Balik Biskuit Ikan Asin",
+      "path": "chatgpt/benda/Biskuit/biskuit-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.265090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-ikan-hias.md",
+      "title": "Kuping Koi dan Konspirasi Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.265090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ikan-hiu.md",
+      "title": "Konferensi Biskuit dan Ikan Hiu",
+      "path": "chatgpt/benda/Biskuit/biskuit-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.265090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-ikan-mas.md",
+      "title": "Klub Biskuit dan Ikan Mas Terpadu: Sebuah Kegilaan Kuliner",
+      "path": "chatgpt/benda/Biskuit/biskuit-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.266324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-isi-dompet.md",
+      "title": "Operasi Rahasia Biskuit dan Dompet",
+      "path": "chatgpt/benda/Biskuit/biskuit-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.266742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-isi-kulkas.md",
+      "title": "Misteri Biskuit di Kulkas yang Terkutuk",
+      "path": "chatgpt/benda/Biskuit/biskuit-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.266742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-isyarat-tangan.md",
+      "title": "Kompetisi Biskuit dan Isyarat Tangan yang Mendunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.267813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-iuran-warga.md",
+      "title": "Revolusi Biskuit di Desa Karang Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.267813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-jalan-buntu.md",
+      "title": "Misteri Besar di Persimpangan Jalan Buntu",
+      "path": "chatgpt/benda/Biskuit/biskuit-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.267813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-jasa-pencucian.md",
+      "title": "Biskuit Renyah dan Perusahaan Pencucian yang (Tidak) Bisa Dipercaya",
+      "path": "chatgpt/benda/Biskuit/biskuit-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.268814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lantai Kue Kering",
+      "path": "chatgpt/benda/Biskuit/biskuit-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.268814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-joged-dangdut.md",
+      "title": "Persaingan Biskuit Dangdut di Festival Desa",
+      "path": "chatgpt/benda/Biskuit/biskuit-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.270038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-junk-food.md",
+      "title": "Klub Rahasia Penikmat Kalori",
+      "path": "chatgpt/benda/Biskuit/biskuit-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.270038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kabut-tebal.md",
+      "title": "Klub Sarapan di Tengah Kabut",
+      "path": "chatgpt/benda/Biskuit/biskuit-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.270038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kacamata-baca.md",
+      "title": "Rahasia Besar di Balik Klub Pecinta Biskuit dan Kacamata",
+      "path": "chatgpt/benda/Biskuit/biskuit-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.271099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kacamata.md",
+      "title": "Klub Diskusi Filsafat Biskuit dan Kacamata",
+      "path": "chatgpt/benda/Biskuit/biskuit-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.271099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kaligrafi.md",
+      "title": "Biskuit Terakhir dan Seni Menulis yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.272324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kamus.md",
+      "title": "Klub Debat Biskuit dan Kamus",
+      "path": "chatgpt/benda/Biskuit/biskuit-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.272324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kantin-sekolah.md",
+      "title": "Misteri Biskuit yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.273113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kantong-baju.md",
+      "title": "Misteri Biskuit yang Selalu Hilang di Kantong Baju",
+      "path": "chatgpt/benda/Biskuit/biskuit-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.273113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kapal-karam.md",
+      "title": "Rahasia Biskuit yang Menyelamatkan Kapal",
+      "path": "chatgpt/benda/Biskuit/biskuit-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.273113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kapal-pesiar.md",
+      "title": "Kapal Pesiar Biskuit: Petaka di Laut yang Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.274115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kapal-selam.md",
+      "title": "Konspirasi Biskuit di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Biskuit/biskuit-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.274115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-karakter-NPC.md",
+      "title": "Kue Kering dan Konspirasi NPC di Toko Roti Pinggir Kota",
+      "path": "chatgpt/benda/Biskuit/biskuit-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.275347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kaset-pita.md",
+      "title": "Revolusi Biskuit dalam Dunia Kaset Pita",
+      "path": "chatgpt/benda/Biskuit/biskuit-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.275347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-keadaan-distopia.md",
+      "title": "Roti Kering dan Kota Tanpa Harapan",
+      "path": "chatgpt/benda/Biskuit/biskuit-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.275347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-keadaan-utopia.md",
+      "title": "Republik Biskuit yang Hampir Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.276609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kebahagiaan.md",
+      "title": "Rahasia Kebahagiaan di Balik Pabrik Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.276609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kebijakan-pajak-baru.md",
+      "title": "Ketika Biskuit Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.276609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kebingungan.md",
+      "title": "Misteri Biskuit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Biskuit/biskuit-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.277611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kebosanan.md",
+      "title": "Klub Biskuit dan Kebosanan: Sebuah Revolusi yang Gagal",
+      "path": "chatgpt/benda/Biskuit/biskuit-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.278291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kebun-sayur.md",
+      "title": "Misteri di Balik Biskuit dan Kubis Ungu yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.278291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kecambah.md",
+      "title": "Biskuit Kecambah dan Misteri di Balik Festival Makanan Lokal",
+      "path": "chatgpt/benda/Biskuit/biskuit-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.279350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kedinginan.md",
+      "title": "Bisnis Krim Biskuit di Kutub Utara",
+      "path": "chatgpt/benda/Biskuit/biskuit-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.279350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kegalauan.md",
+      "title": "Lomba Biskuit Paling Galau Sedunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.279350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kegiatan-merambah-pantai.md",
+      "title": "Biskuit Berlapis Pasir dan Misteri Pantai Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.280812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kehabisan-persediaan.md",
+      "title": "Krisis Biskuit di Kantor Konsultan Nomor Satu",
+      "path": "chatgpt/benda/Biskuit/biskuit-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.280812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kehausan.md",
+      "title": "Klub Biskuit dan Kehausan yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.281814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kehidupan-santai.md",
+      "title": "Klub Biskuit dan Filosofi Kursi Malas",
+      "path": "chatgpt/benda/Biskuit/biskuit-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.282274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kekenyangan.md",
+      "title": "Pertempuran Epik di Festival Biskuit Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.282274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kelaparan.md",
+      "title": "Krisis Global dan Biskuit Acak",
+      "path": "chatgpt/benda/Biskuit/biskuit-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.282274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kelelawar.md",
+      "title": "Perang Biskuit di Malam Kelelawar",
+      "path": "chatgpt/benda/Biskuit/biskuit-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.283277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kelomanghermit-crab.md",
+      "title": "Benteng Biskuit dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.283277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kendang-alat-musik.md",
+      "title": "Kejadian Aneh di Kompetisi Biskuit dan Kendang Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.284475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kepanasan.md",
+      "title": "Rahasia Panas Misterius di Pabrik Biskuit Kota Meringue",
+      "path": "chatgpt/benda/Biskuit/biskuit-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.284475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kepiting.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.284475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Biskuit di Balik Peristiwa Pasir Terselubung",
+      "path": "chatgpt/benda/Biskuit/biskuit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.285478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-keripik.md",
+      "title": "Perang Dingin di Toko Kelontong",
+      "path": "chatgpt/benda/Biskuit/biskuit-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.285478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kerupuk.md",
+      "title": "Kompetisi Kuliner Akhir Zaman",
+      "path": "chatgpt/benda/Biskuit/biskuit-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.286727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kesepian.md",
+      "title": "Klub Biskuit dan Kesepian di Kafe Pojok",
+      "path": "chatgpt/benda/Biskuit/biskuit-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.287079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kisah-petualangan.md",
+      "title": "Petualangan di Balik Sekotak Biskuit yang Tak Selesai Dinamai",
+      "path": "chatgpt/benda/Biskuit/biskuit-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.287079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-kliping-berita.md",
+      "title": "Klub Diskusi Biskuit dan Kliping Berita",
+      "path": "chatgpt/benda/Biskuit/biskuit-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.287079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-koboi.md",
+      "title": "Koboi, Biskuit, dan Kompetisi Paling Membingungkan",
+      "path": "chatgpt/benda/Biskuit/biskuit-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.288080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-koleksi-perangko.md",
+      "title": "Klub Rahasia Biskuit dan Perangko",
+      "path": "chatgpt/benda/Biskuit/biskuit-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.288080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kombinasi-warna.md",
+      "title": "Klub Biskuit dan Teori Kausalitas Warna",
+      "path": "chatgpt/benda/Biskuit/biskuit-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.289344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-komputer-kuantum.md",
+      "title": "Teori Biskuit Kuantum dan Kebingungan di Laboratorium",
+      "path": "chatgpt/benda/Biskuit/biskuit-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.289344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kopi-instan.md",
+      "title": "Revolusi Sarapan di Kantor Pelayanan Pajak Distrik 13",
+      "path": "chatgpt/benda/Biskuit/biskuit-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.289344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kosmetik.md",
+      "title": "Rahasia Wajah Glowing Berkat Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.290917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Bisnis Biskuit Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.290917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kriteria-barang-mewah.md",
+      "title": "Seminar Biskuit Mewah dan Keanggunan Tak Terdefinisikan",
+      "path": "chatgpt/benda/Biskuit/biskuit-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.291919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kuda-terbang.md",
+      "title": "Keajaiban Pasir Gandum dan Kuda Terbang yang Lapar",
+      "path": "chatgpt/benda/Biskuit/biskuit-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.291919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kuliner-ekstrim.md",
+      "title": "Kompetisi Biskuit Terpedas Dunia dan Keajaiban Tepung Jagung",
+      "path": "chatgpt/benda/Biskuit/biskuit-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.292655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kunang-kunang.md",
+      "title": "Kekacauan di Malam Festival Biskuit dan Kunang-Kunang",
+      "path": "chatgpt/benda/Biskuit/biskuit-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.292655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kura-kura.md",
+      "title": "Festival Biskuit dan Lomba Lari Kura-Kura",
+      "path": "chatgpt/benda/Biskuit/biskuit-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.293657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-kursi-yg-nyaman.md",
+      "title": "Pertemuan Rahasia Klub Biskuit dan Kursi Nyaman",
+      "path": "chatgpt/benda/Biskuit/biskuit-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.293657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Biskuit dan Lullaby di Malam Minggu yang Sepi",
+      "path": "chatgpt/benda/Biskuit/biskuit-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.293657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-lampu-hemat-energi.md",
+      "title": "Operasi Penyelamatan Biskuit dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Biskuit/biskuit-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.294923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Biskuit yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.295362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lauk-pauk.md",
+      "title": "Misteri Lelang Biskuit dan Lauk Pauk",
+      "path": "chatgpt/benda/Biskuit/biskuit-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.295362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-laut-dalam.md",
+      "title": "Misteri Biskuit Titanic di Dasar Samudra",
+      "path": "chatgpt/benda/Biskuit/biskuit-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.295362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lelucon.md",
+      "title": "Klub Biskuit Terlarang dan Misteri Lelucon yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.296363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-lemari-besi.md",
+      "title": "Rahasia Besar di Balik Biskuit dan Lemari Besi",
+      "path": "chatgpt/benda/Biskuit/biskuit-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.296363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-libur-panjang.md",
+      "title": "Liburan Panjang yang Terganggu Oleh Konferensi Biskuit Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.297675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lorong-bawah-tanah.md",
+      "title": "Misi Biskuit di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Biskuit/biskuit-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.297675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lukisan-abstrak.md",
+      "title": "Kompetisi Seni Biskuit Modern",
+      "path": "chatgpt/benda/Biskuit/biskuit-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.298677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lukisan-gua.md",
+      "title": "Misteri Arkeolog dan Biskuit yang Tak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Biskuit/biskuit-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.298677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-lumba-lumba.md",
+      "title": "Operasi Rahasia Biskuit dan Lumba-Lumba",
+      "path": "chatgpt/benda/Biskuit/biskuit-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.298677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-lupa.md",
+      "title": "Misteri Lupa dan Kerajaan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.299677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-makan.md",
+      "title": "Seminar Biskuit dan Keberadaan Sendok Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.299677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-makanan-fermentasi.md",
+      "title": "Kompetisi Kuliner Biskuit Fermentasi",
+      "path": "chatgpt/benda/Biskuit/biskuit-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.300677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-mandi.md",
+      "title": "Konspirasi Paling Renyah di Kamar Mandi",
+      "path": "chatgpt/benda/Biskuit/biskuit-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.300677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-manusia-masa-depan.md",
+      "title": "Ketegangan Diplomasi Biskuit di Tahun 2287",
+      "path": "chatgpt/benda/Biskuit/biskuit-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.301678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-manusia-purba.md",
+      "title": "Misteri Biskuit Purba yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.301678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-marketing.md",
+      "title": "Strategi Pemasaran Biskuit: Renyahnya Persuasi di Balik Krisis",
+      "path": "chatgpt/benda/Biskuit/biskuit-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.302645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-martabak.md",
+      "title": "Kompetisi Kuliner Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.302645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mata-uang-kuno.md",
+      "title": "Misteri Klub Kolektor Biskuit dan Koin Kuno",
+      "path": "chatgpt/benda/Biskuit/biskuit-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.303792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-matahari-terbenam.md",
+      "title": "Biskuit Senja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.303792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-matahari-terbit.md",
+      "title": "Misteri Besar di Balik Biskuit dan Matahari Terbit",
+      "path": "chatgpt/benda/Biskuit/biskuit-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.304715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-matematika.md",
+      "title": "Misteri Biskuit Hilang di Klub Matematika",
+      "path": "chatgpt/benda/Biskuit/biskuit-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.304715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-memasak.md",
+      "title": "Biskuit Terakhir di Dunia dan Kompetisi Masak Paling Kacau",
+      "path": "chatgpt/benda/Biskuit/biskuit-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.305739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-membaca-terbalik.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Biskuit Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.306301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-membaca.md",
+      "title": "Klub Membaca dan Biskuit Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.306794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mengantuk.md",
+      "title": "Misteri Toko Biskuit Tengah Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.306794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mengetik.md",
+      "title": "Klub Mengetik dan Biskuit Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.306794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-menguap-ngantuk.md",
+      "title": "Biskuit Menguap di Ruang Rapat yang Mengantuk",
+      "path": "chatgpt/benda/Biskuit/biskuit-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.308280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mental-baja.md",
+      "title": "Strategi Biskuit Baja",
+      "path": "chatgpt/benda/Biskuit/biskuit-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.308280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mikroskop.md",
+      "title": "Misteri Kriminal Biskuit di Laboratorium",
+      "path": "chatgpt/benda/Biskuit/biskuit-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.309279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mimpi-buruk.md",
+      "title": "Malam Panik Seorang Penguji Rasa Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.309279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-mimpi.md",
+      "title": "Pertemuan Rahasia di Balik Pabrik Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.309279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-miniatur-hewan-plastik.md",
+      "title": "Klub Biskuit Rahasia dan Misteri Hewan Plastik",
+      "path": "chatgpt/benda/Biskuit/biskuit-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.310280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-minuman-non-alkohol.md",
+      "title": "Bisnis Biskuit dan Sirup Mangga di Tengah Konspirasi Lingkungan",
+      "path": "chatgpt/benda/Biskuit/biskuit-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.310280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-minuman-soda.md",
+      "title": "Konspirasi di Balik Kerajaan Biskuit dan Soda",
+      "path": "chatgpt/benda/Biskuit/biskuit-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.311280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-minyak-angin.md",
+      "title": "Rapat Rahasia Klub Eksklusif Biskuit dan Minyak Angin",
+      "path": "chatgpt/benda/Biskuit/biskuit-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.311280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-monitor-CRT-hitam-putih.md",
+      "title": "Operasi Biskuit Rahasia di Balik Monitor CRT",
+      "path": "chatgpt/benda/Biskuit/biskuit-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.311280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-msg-monosodium-glutamat.md",
+      "title": "Misteri Biskuit Rasa Tak Terbendung",
+      "path": "chatgpt/benda/Biskuit/biskuit-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.312280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-mumi-mesir.md",
+      "title": "Rahasia Biskuit Kuno di Balik Piramida",
+      "path": "chatgpt/benda/Biskuit/biskuit-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.312280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-musik-instrumental.md",
+      "title": "Konser Sonata untuk Biskuit dan Kecemasan",
+      "path": "chatgpt/benda/Biskuit/biskuit-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.313280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-musim-gugur.md",
+      "title": "Musim Gugur dan Persekutuan Rahasia Pecinta Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.313280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-nada-musik.md",
+      "title": "Harmoni Renyah di Balik Panggung",
+      "path": "chatgpt/benda/Biskuit/biskuit-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.314280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-nafsu-makan.md",
+      "title": "Klub Biskuit Rahasia di Balik Bisnis Laundry",
+      "path": "chatgpt/benda/Biskuit/biskuit-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.314280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-nasi.md",
+      "title": "Kompetisi Kuliner Antar Desa yang Aneh",
+      "path": "chatgpt/benda/Biskuit/biskuit-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.314280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-naskah-kuno.md",
+      "title": "Rahasia Biskuit dan Naskah Kuno yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.315405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-nelayan.md",
+      "title": "Misteri Biskuit Nelayan dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.315405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-nostalgia.md",
+      "title": "Konferensi Terbesar Para Pecinta Biskuit yang Gagal Total",
+      "path": "chatgpt/benda/Biskuit/biskuit-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.316407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-novel-klasik.md",
+      "title": "Klub Rahasia Pencinta Biskuit dan Sastra Klasik",
+      "path": "chatgpt/benda/Biskuit/biskuit-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.316407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-obat-batuk-sirup.md",
+      "title": "Seminar Nasional Biskuit dan Sirup Batuk",
+      "path": "chatgpt/benda/Biskuit/biskuit-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.317407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-obat-nyamuk.md",
+      "title": "Klub Filosofi Biskuit dan Obat Nyamuk",
+      "path": "chatgpt/benda/Biskuit/biskuit-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.317407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-olahraga-tinju.md",
+      "title": "Ronde Ketiga dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.318363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-otak-yang-cerdas.md",
+      "title": "Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.318363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Biskuit Cepat Lumer dan Pacuan Siput Derby",
+      "path": "chatgpt/benda/Biskuit/biskuit-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.319365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-papan-reklame.md",
+      "title": "Misteri Biskuit dan Papan Reklame yang Tak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.319365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-paracetamol.md",
+      "title": "Klub Biskuit dan Pil Ajaib: Sebuah Petualangan Rasa dan Rasa Sakit",
+      "path": "chatgpt/benda/Biskuit/biskuit-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.319365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pasar-tradisional.md",
+      "title": "Rahasia Biskuit di Pasar Tradisional",
+      "path": "chatgpt/benda/Biskuit/biskuit-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.320365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pedang-plastik.md",
+      "title": "Kompetisi Duel Biskuit Terhebat di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.320365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pejalan-kaki.md",
+      "title": "Konspirasi Jalanan dan Biskuit yang Mengguncang Kota",
+      "path": "chatgpt/benda/Biskuit/biskuit-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.321365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pelangi-sore.md",
+      "title": "Pergulatan Biskuit Misterius dan Klub Pengamat Pelangi Sore",
+      "path": "chatgpt/benda/Biskuit/biskuit-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.321365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pembaca-berita.md",
+      "title": "Krisis Nasional Biskuit dan Pembaca Berita",
+      "path": "chatgpt/benda/Biskuit/biskuit-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.322845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penemuan-bersejarah.md",
+      "title": "Misteri Biskuit dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.322845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pengetahuan-trivia.md",
+      "title": "Klub Biskuit Internasional dan Misteri Cahaya yang Menghilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.323854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penggemukan-ternak.md",
+      "title": "Revolusi Biskuit untuk Sapi Super Besar",
+      "path": "chatgpt/benda/Biskuit/biskuit-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.323854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penghuni-apartemen.md",
+      "title": "Klub Rahasia Penyembah Biskuit di Apartemen Nomor 42",
+      "path": "chatgpt/benda/Biskuit/biskuit-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.323854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-penghuni-gua.md",
+      "title": "Persekutuan Biskuit dan Rahasia Gua Seribu Remah",
+      "path": "chatgpt/benda/Biskuit/biskuit-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.324854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penjual-kaki-lima.md",
+      "title": "Misteri Biskuit dan Penjual Kaki Lima yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Biskuit/biskuit-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.324854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penyakit-karangan.md",
+      "title": "Ketika Biskuit Menjadi Masalah Medis",
+      "path": "chatgpt/benda/Biskuit/biskuit-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.325854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-penyu.md",
+      "title": "Misi Rahasia Penyu dan Biskuit di Pantai Swarga",
+      "path": "chatgpt/benda/Biskuit/biskuit-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.325854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perang-makanan.md",
+      "title": "Pertempuran di Gudang Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.325854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Biskuit yang Hilang",
+      "path": "chatgpt/benda/Biskuit/biskuit-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.326854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perbaikan-jalan.md",
+      "title": "Revolusi Biskuit di Jalan Rusak",
+      "path": "chatgpt/benda/Biskuit/biskuit-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.328024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Biskuit Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.329031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Pintas dan Biskuit yang Tak Pernah Retak",
+      "path": "chatgpt/benda/Biskuit/biskuit-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.329031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perikanan.md",
+      "title": "Proklamasi Biskuit Ikan: Revolusi di Pasar Perikanan",
+      "path": "chatgpt/benda/Biskuit/biskuit-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.329031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perisa-makanan-buatan.md",
+      "title": "Klub Rahasia Peneliti Biskuit dan Perisa Buatan",
+      "path": "chatgpt/benda/Biskuit/biskuit-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.330034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perjalaman-antariksa.md",
+      "title": "Persekutuan Antariksa dan Biskuit Terakhir",
+      "path": "chatgpt/benda/Biskuit/biskuit-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.330034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perjalanan-darat.md",
+      "title": "Perjalanan Panjang Menuju Biskuit yang Sempurna",
+      "path": "chatgpt/benda/Biskuit/biskuit-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.331038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perjalanan-laut.md",
+      "title": "Ekspedisi Biskuit yang Mengubah Sejarah Maritim",
+      "path": "chatgpt/benda/Biskuit/biskuit-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.331038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-perjalanan-udara.md",
+      "title": "Biskuit Kritis di Ketinggian 36.000 Kaki",
+      "path": "chatgpt/benda/Biskuit/biskuit-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.332042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-permainan-kartu.md",
+      "title": "Klub Kartu dan Konspirasi Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.332042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-permainan-sulap.md",
+      "title": "Rahasia Sulap dan Biskuit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Biskuit/biskuit-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.332042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-permainan-ular-tangga.md",
+      "title": "Turnamen Biskuit dan Legenda Ular Tangga",
+      "path": "chatgpt/benda/Biskuit/biskuit-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.333091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-permen-coklat.md",
+      "title": "Persekongkolan Manis di Balik Biskuit dan Coklat",
+      "path": "chatgpt/benda/Biskuit/biskuit-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.333091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-permen-rasa-baru.md",
+      "title": "Konspirasi Rasa Baru di Balik Rak Supermarket",
+      "path": "chatgpt/benda/Biskuit/biskuit-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.334095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-persaingan-antar-kementrian.md",
+      "title": "Kementerian dan Masalah Biskuit Super Strategis",
+      "path": "chatgpt/benda/Biskuit/biskuit-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.334095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Biskuit dan Misteri Ayam-Bebek-Berkumis",
+      "path": "chatgpt/benda/Biskuit/biskuit-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.334095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Persekongkolan Botani dan Krisis Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.335098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pesawat-antik.md",
+      "title": "Misteri Biskuit yang Mengubah Dunia Penerbangan",
+      "path": "chatgpt/benda/Biskuit/biskuit-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.335098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pesta-tidak-jelas.md",
+      "title": "Konspirasi Biskuit di Balik Pesta Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.336121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-peta-dunia.md",
+      "title": "Peta Dunia dan Krisis Biskuit yang Mengguncang Seminar Geografi",
+      "path": "chatgpt/benda/Biskuit/biskuit-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.336121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-petir-menyambar.md",
+      "title": "Biskuit Elektrik dan Misteri Langit yang Tersambar",
+      "path": "chatgpt/benda/Biskuit/biskuit-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.337129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-piano.md",
+      "title": "Konser Piano dan Biskuit Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.337129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pikiran.md",
+      "title": "Pikiran yang Terbelah Karena Sepotong Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.337129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pintu-gerbang.md",
+      "title": "Petualangan Biskuit di Pintu Gerbang Klub Eksklusif",
+      "path": "chatgpt/benda/Biskuit/biskuit-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.338134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-piring-terbang.md",
+      "title": "Operasi Rahasia Biskuit dan Piring Terbang",
+      "path": "chatgpt/benda/Biskuit/biskuit-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.338727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pisau.md",
+      "title": "Pisau yang Tidak Mau Memotong Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.338727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pistol-air.md",
+      "title": "Klub Diskusi Rahasia dan Insiden Biskuit Basah",
+      "path": "chatgpt/benda/Biskuit/biskuit-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.339763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pizza.md",
+      "title": "Konspirasi Rahasia Biskuit dan Pizza",
+      "path": "chatgpt/benda/Biskuit/biskuit-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.340786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-plester-luka.md",
+      "title": "Konspirasi Biskuit dan Plester Luka di Balik Layar Kantor",
+      "path": "chatgpt/benda/Biskuit/biskuit-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.340786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pohon-tertinggi.md",
+      "title": "Operasi Rahasia Biskuit di Hutan Tropis",
+      "path": "chatgpt/benda/Biskuit/biskuit-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.340786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-politik-nasional.md",
+      "title": "Revolusi Biskuit di Aula Parlemen",
+      "path": "chatgpt/benda/Biskuit/biskuit-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.341820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-pomade.md",
+      "title": "Misteri Pomade dan Biskuit Renyah di Salon Kecantikan",
+      "path": "chatgpt/benda/Biskuit/biskuit-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.341820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-poster-pengumuman.md",
+      "title": "Kompetisi Biskuit dengan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Biskuit/biskuit-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.342848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-printer-makanan-3D.md",
+      "title": "Revolusi Biskuit 3D dan Kekacauan Kantin Teknologi",
+      "path": "chatgpt/benda/Biskuit/biskuit-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.342848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-procrastination.md",
+      "title": "Biskuit, Teh, dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Biskuit/biskuit-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.342848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-protein-shake.md",
+      "title": "Kode Rahasia di Balik Biskuit dan Protein Shake",
+      "path": "chatgpt/benda/Biskuit/biskuit-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.343876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-pupuk-kandang.md",
+      "title": "Strategi Biskuit dan Pupuk Kandang di Desa Kandangmanis",
+      "path": "chatgpt/benda/Biskuit/biskuit-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.343876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-putri-duyung.md",
+      "title": "Misteri Biskuit Triton",
+      "path": "chatgpt/benda/Biskuit/biskuit-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.344904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-rakit.md",
+      "title": "Misteri Rakit Seharga Satu Bungkus Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.344904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rambu-lalu-lintas-baru.md",
+      "title": "Kota yang Dipimpin oleh Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.345881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rambut-palsu.md",
+      "title": "Misteri Biskuit dan Rambut Palsu di Pusat Kebugaran",
+      "path": "chatgpt/benda/Biskuit/biskuit-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.345881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-ramuan-minuman.md",
+      "title": "Misteri Rasa dan Ramuan Biskuit Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.345881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ransum-makanan.md",
+      "title": "Persekutuan Biskuit dan Ransum: Drama di Tengah Perkemahan",
+      "path": "chatgpt/benda/Biskuit/biskuit-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.346883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rasa-malas.md",
+      "title": "Klub Biskuit dan Kekuatan Tubuh yang Tak Tergerak",
+      "path": "chatgpt/benda/Biskuit/biskuit-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.346883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rasa-penasaran.md",
+      "title": "Misteri Biskuit yang Mengundang Tanya",
+      "path": "chatgpt/benda/Biskuit/biskuit-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.348088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rasi-bintang.md",
+      "title": "Konsorsium Biskuit dan Para Peneliti Rasi Bintang",
+      "path": "chatgpt/benda/Biskuit/biskuit-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.348088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rawa-yang-seram.md",
+      "title": "Biskuit di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.349090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rejeki-nomplok.md",
+      "title": "Biskuit, Uang, dan Sebuah Kebetulan Ajaib",
+      "path": "chatgpt/benda/Biskuit/biskuit-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.349090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-reklamasi-pantai.md",
+      "title": "Konspirasi Biskuit dan Pasir Reklamasi",
+      "path": "chatgpt/benda/Biskuit/biskuit-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.349090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-rempah-rempah.md",
+      "title": "Perang Biskuit di Pasar Rempah",
+      "path": "chatgpt/benda/Biskuit/biskuit-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.350337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-rental-kendaraan-aneh.md",
+      "title": "Ketika Biskuit Menentukan Harga Sewa Kendaraan",
+      "path": "chatgpt/benda/Biskuit/biskuit-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.350849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-resep-nenek.md",
+      "title": "Rahasia Biskuit Renyah Nenek dan Sekte Penggemar Kukis Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.351328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-restoran.md",
+      "title": "Restoran Dengan Menu Biskuit Kritis",
+      "path": "chatgpt/benda/Biskuit/biskuit-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.351328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ribuan-akun-gmail.md",
+      "title": "Konspirasi Biskuit dan Email yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.352330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-robot.md",
+      "title": "Konspirasi Biskuit dan Robot di Pabrik Teknologi Tinggi",
+      "path": "chatgpt/benda/Biskuit/biskuit-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.352330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-rumah-kosong.md",
+      "title": "Misteri Biskuit di Rumah Kosong",
+      "path": "chatgpt/benda/Biskuit/biskuit-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.352330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-rusa.md",
+      "title": "Rusa yang Menolak Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.353808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sambal-pedas.md",
+      "title": "Kompetisi Sambal Biskuit Internasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.353808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Biskuit di Desa Kabuto",
+      "path": "chatgpt/benda/Biskuit/biskuit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.354628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sarung-tangan.md",
+      "title": "Konspirasi Biskuit di Balik Sarung Tangan",
+      "path": "chatgpt/benda/Biskuit/biskuit-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.354628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-science-fiction.md",
+      "title": "Teka-Teki Biskuit Kosmik",
+      "path": "chatgpt/benda/Biskuit/biskuit-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.355630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-sejarah.md",
+      "title": "Misteri Sejarah dan Biskuit yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.355630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sekolah-bagi-calon-supervillain.md",
+      "title": "Revolusi Biskuit di Sekolah Supervillain",
+      "path": "chatgpt/benda/Biskuit/biskuit-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.356467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-selfie.md",
+      "title": "Kompetisi Biskuit dan Selfie Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.356467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-semak-belukar.md",
+      "title": "Operasi Rahasia Semak Belukar dan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.356467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-semboyan-perusahaan.md",
+      "title": "Revolusi Biskuit dan Filosofi Perusahaan",
+      "path": "chatgpt/benda/Biskuit/biskuit-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.357811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-senapan-mainan.md",
+      "title": "Strategi Biskuit dan Senapan Mainan di Tengah Konspirasi Kecil-Kecilan",
+      "path": "chatgpt/benda/Biskuit/biskuit-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.357811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-seniman-jalanan.md",
+      "title": "Biskuit dan Kanvas Trottoar",
+      "path": "chatgpt/benda/Biskuit/biskuit-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.358904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sepatu-berhak-tinggi.md",
+      "title": "Konferensi Biskuit dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Biskuit/biskuit-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.358904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-sepatu-roda.md",
+      "title": "Kejuaraan Roller Biskuit Internasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.358904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.360289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-serangan-hama.md",
+      "title": "Skandal Biskuit dan Hama Misterius di Desa Crumbington",
+      "path": "chatgpt/benda/Biskuit/biskuit-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.360289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-serangga.md",
+      "title": "Revolusi Biskuit dan Serangga di Kantor DPR (Departemen Pengendalian Roti)",
+      "path": "chatgpt/benda/Biskuit/biskuit-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.361291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-siaran-radio.md",
+      "title": "Misteri Biskuit Hilang dalam Frekuensi FM",
+      "path": "chatgpt/benda/Biskuit/biskuit-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.361291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sinar-laser.md",
+      "title": "Operasi Rahasia Biskuit Laser",
+      "path": "chatgpt/benda/Biskuit/biskuit-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.362293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-singkongubi.md",
+      "title": "Klub Biskuit dan Revolusi Singkong",
+      "path": "chatgpt/benda/Biskuit/biskuit-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.362293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sinyal-asap.md",
+      "title": "Strategi Rahasia Biskuit dan Sinyal Asap",
+      "path": "chatgpt/benda/Biskuit/biskuit-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.363473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sirkus.md",
+      "title": "Misteri Sirkus dan Kue Kering yang Tidak Pernah Retak",
+      "path": "chatgpt/benda/Biskuit/biskuit-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.363473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sistem-operasi-DOS.md",
+      "title": "Kegilaan Teknologi dan Biskuit di Ruang Server",
+      "path": "chatgpt/benda/Biskuit/biskuit-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.364633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-sketsa-wajah.md",
+      "title": "Misteri Biskuit dan Sketsa Wajah yang Menggemparkan",
+      "path": "chatgpt/benda/Biskuit/biskuit-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.364633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-skripsi-mahasiswa.md",
+      "title": "Krisis Skripsi dan Peran Biskuit dalam Penelitian Mahasiswa",
+      "path": "chatgpt/benda/Biskuit/biskuit-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.365938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-soto-jenis-baru.md",
+      "title": "Misteri Biskuit Soto dan Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/benda/Biskuit/biskuit-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.365938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sound-effects.md",
+      "title": "Konferensi Rahasia Biskuit Renyah dan Efek Suara yang Menggelegar",
+      "path": "chatgpt/benda/Biskuit/biskuit-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.366937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-spidol-warna.md",
+      "title": "Biskuit, Spidol, dan Konspirasi Klub Warna-Warni",
+      "path": "chatgpt/benda/Biskuit/biskuit-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.366937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Biskuit Tak Berujung di Balik Studi Tur Murid-Murid SD",
+      "path": "chatgpt/benda/Biskuit/biskuit-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.367938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius dan Biskuit yang Terlalu Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.367938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-suara-bising.md",
+      "title": "Kebisingan yang Mengalahkan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.368870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-suara-jangkrik.md",
+      "title": "Misteri Kompetisi Biskuit Hening",
+      "path": "chatgpt/benda/Biskuit/biskuit-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.368870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sumber-energi.md",
+      "title": "Revolusi Energi Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.369873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sumpit.md",
+      "title": "Perang Biskuit di Restoran Sushi",
+      "path": "chatgpt/benda/Biskuit/biskuit-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.369873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sungai.md",
+      "title": "Misteri Sungai dan Konferensi Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.370878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-sunyi-senyap.md",
+      "title": "Klub Biskuit dan Kesunyian yang Tak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.370878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-supermarket.md",
+      "title": "Perburuan Biskuit Emas di Supermarket Bahagia",
+      "path": "chatgpt/benda/Biskuit/biskuit-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.371942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-supernova-bintang.md",
+      "title": "Supernova dan Krisis Biskuit Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.371942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-surat-dalam-botol.md",
+      "title": "Misteri Biskuit dan Surat Dalam Botol di Festival Kue Tahunan",
+      "path": "chatgpt/benda/Biskuit/biskuit-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.371942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-surplus-panen.md",
+      "title": "Perdebatan Epik Komite Surplus Panen dan Kejayaan Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.373282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-suvenir-wisata.md",
+      "title": "Misteri Biskuit Termahal di Dunia",
+      "path": "chatgpt/benda/Biskuit/biskuit-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.373282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-taman-bunga-liar.md",
+      "title": "Kompetisi Taman Bunga dan Biskuit Misterius",
+      "path": "chatgpt/benda/Biskuit/biskuit-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.374286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tambak-ikan.md",
+      "title": "Rahasia Tambak Ikan yang Berbisik tentang Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.374810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tanaman-karnivora.md",
+      "title": "Kebun Biskuit dan Misteri Tanaman Kunyah-Kunyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.374810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-tanaman-langka.md",
+      "title": "Toko Herbiscuits dan Misteri Tanaman Palem Berbisik",
+      "path": "chatgpt/benda/Biskuit/biskuit-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.375813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Biskuit Hebat dan Revolusi Kebun GMO",
+      "path": "chatgpt/benda/Biskuit/biskuit-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.375813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-tanda-baca-tambahan.md",
+      "title": "Kekacauan di Ruang Sidang Biskuit Nasional",
+      "path": "chatgpt/benda/Biskuit/biskuit-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.375813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-tanda-tangan.md",
+      "title": "Biskuit, Tanda Tangan, dan Kekacauan di Kantor Pajak",
+      "path": "chatgpt/benda/Biskuit/biskuit-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.377111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tarian-hujan.md",
+      "title": "Ritual Biskuit dan Hujan yang Terlalu Serius",
+      "path": "chatgpt/benda/Biskuit/biskuit-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.377111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tas-belanja.md",
+      "title": "Misteri Biskuit yang Hilang di Lorong Empat",
+      "path": "chatgpt/benda/Biskuit/biskuit-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.378115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tata-bahasa.md",
+      "title": "Misteri Biskuit dan Pengkhianatan Tata Bahasa",
+      "path": "chatgpt/benda/Biskuit/biskuit-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.378115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-teka-teki.md",
+      "title": "Misteri Teka-Teki Biskuit di Toko Kecil Pinggir Kota",
+      "path": "chatgpt/benda/Biskuit/biskuit-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.379246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-telegram.md",
+      "title": "Operasi Biskuit Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.379246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-telepati.md",
+      "title": "Pertemuan Rahasia di Klub Biskuit Telepatik",
+      "path": "chatgpt/benda/Biskuit/biskuit-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.380248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-telur-mata-sapi.md",
+      "title": "Sarapan Terlalu Filosofis",
+      "path": "chatgpt/benda/Biskuit/biskuit-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.380248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tenaga-nuklir.md",
+      "title": "Konspirasi Biskuit Energi Nuklir",
+      "path": "chatgpt/benda/Biskuit/biskuit-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.380248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-teropong.md",
+      "title": "Rahasia Besar di Balik Biskuit dan Teropong",
+      "path": "chatgpt/benda/Biskuit/biskuit-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.381688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tersandung.md",
+      "title": "Biskuit yang Hampir Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Biskuit/biskuit-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.381688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tidur.md",
+      "title": "Biskuit yang Mengatur Jam Tidur",
+      "path": "chatgpt/benda/Biskuit/biskuit-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.381688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-toko-buku-loak.md",
+      "title": "Rahasia Biskuit Terlarang di Toko Buku Loak",
+      "path": "chatgpt/benda/Biskuit/biskuit-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.382997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tokoh-figuran.md",
+      "title": "Biskuit dan Konspirasi Tokoh Figuran",
+      "path": "chatgpt/benda/Biskuit/biskuit-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.382997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Biskuit Persetujuan: Revolusi Digital yang Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.382997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-traktiran.md",
+      "title": "Misteri Biskuit di Rapat Komite Lingkungan",
+      "path": "chatgpt/benda/Biskuit/biskuit-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.384369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-traktor.md",
+      "title": "Rahasia Traktor dan Biskuit Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.384369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-trenggiling.md",
+      "title": "Trenggiling dan Biskuit yang Mengubah Dunia Camilan",
+      "path": "chatgpt/benda/Biskuit/biskuit-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.385372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-tulisan-sandi.md",
+      "title": "Misteri Kode Rahasia di Kalengan Biskuit Keluarga",
+      "path": "chatgpt/benda/Biskuit/biskuit-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.385372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-turis-dari-planet-lain.md",
+      "title": "Sekotak Biskuit dan Kebingungan Antarplanet",
+      "path": "chatgpt/benda/Biskuit/biskuit-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.385372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-udara-pegunungan.md",
+      "title": "Misteri Biskuit di Udara Pegunungan",
+      "path": "chatgpt/benda/Biskuit/biskuit-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.386598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Biskuit yang Tak Terduga",
+      "path": "chatgpt/benda/Biskuit/biskuit-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.386598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-vampir.md",
+      "title": "Biskuit Vampir dan Rahasia Kafe Tengah Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.386598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-vitamin-C.md",
+      "title": "Konspirasi Vitamin C di Balik Biskuit Renyah",
+      "path": "chatgpt/benda/Biskuit/biskuit-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.387913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-waktu.md",
+      "title": "Misteri Biskuit Sempurna dan Jam Tangan Tergesa-gesa",
+      "path": "chatgpt/benda/Biskuit/biskuit-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.387913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-warung-pojok.md",
+      "title": "Konspirasi Biskuit di Warung Pojok",
+      "path": "chatgpt/benda/Biskuit/biskuit-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.387913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Kehidupan Biskuit dan Manusia Serigala",
+      "path": "chatgpt/benda/Biskuit/biskuit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.388916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-wisata-alam.md",
+      "title": "Petualangan Sempurna di Lembah Biskuit",
+      "path": "chatgpt/benda/Biskuit/biskuit-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.389899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-wisata-kota.md",
+      "title": "Wisata Kota dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Biskuit/biskuit-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.389899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "biskuit-zebra.md",
+      "title": "Zebra yang Selalu Lapar dan Klub Biskuit Rahasia",
+      "path": "chatgpt/benda/Biskuit/biskuit-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.390901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-zombie.md",
+      "title": "Biskuit Anti-Zombie dan Revolusi Pasar Malam",
+      "path": "chatgpt/benda/Biskuit/biskuit-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.390901+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1638,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1638,
+  "lastUpdated": "2025-05-09T03:20:52.809317+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Bakso",
+  "path": "chatgpt/benda/Bakso",
+  "files": [
+    {
+      "name": "bakso-Ayam.md",
+      "title": "Persekongkolan Ayam dan Bakso di Festival Kuliner Tepi Kota",
+      "path": "chatgpt/benda/Bakso/bakso-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.403772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Balon-Udara.md",
+      "title": "Petualangan Bakso Terbang di Udara",
+      "path": "chatgpt/benda/Bakso/bakso-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.403772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Ban-Bekas.md",
+      "title": "Bakso dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Bakso/bakso-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.404772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Bantal-Guling.md",
+      "title": "Konspirasi Bakso dan Bantal Guling",
+      "path": "chatgpt/benda/Bakso/bakso-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.404772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Batu-Bata.md",
+      "title": "Strategi Bakso Batu Bata",
+      "path": "chatgpt/benda/Bakso/bakso-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.405980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Bawang-Putih.md",
+      "title": "Konspirasi Bakso Bawang Putih dan Rahasia Restoran Empat Bintang",
+      "path": "chatgpt/benda/Bakso/bakso-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.405980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Bebek.md",
+      "title": "Bebek Bakso dan Kejahatan yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.405980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Beras.md",
+      "title": "Konspirasi Bakso Beras yang Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.406980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Botol-Kaca.md",
+      "title": "Konspirasi Bakso dan Botol Kaca di Warung Pak Yono",
+      "path": "chatgpt/benda/Bakso/bakso-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.406980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Buku-Catatan.md",
+      "title": "Investigasi Bakso Hilang dan Buku Catatan yang Licik",
+      "path": "chatgpt/benda/Bakso/bakso-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.406980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Bunga-Mawar.md",
+      "title": "Festival Bakso dan Mawar yang Hampir Sempurna",
+      "path": "chatgpt/benda/Bakso/bakso-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.407980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Cendol.md",
+      "title": "Bakso Cendol dan Misteri Warung Kaki Lima",
+      "path": "chatgpt/benda/Bakso/bakso-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.407980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Cermin.md",
+      "title": "Konspirasi Bakso dan Refleksi Cermin",
+      "path": "chatgpt/benda/Bakso/bakso-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.409278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Cokelat-Batangan.md",
+      "title": "Bakso dan Cokelat Batangan dalam Perkara Kompetisi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.409278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Daftar-belanja.md",
+      "title": "Ketika Bakso Bertemu dengan Daftar Belanja",
+      "path": "chatgpt/benda/Bakso/bakso-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.409278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Dasi-Kupu-kupu.md",
+      "title": "Konferensi Bakso dan Dasi Kupu-Kupu: Sebuah Kekacauan Berbumbu Daging",
+      "path": "chatgpt/benda/Bakso/bakso-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.410690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Donat.md",
+      "title": "Konspirasi Bakso Donat: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.410690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Drama-Radio.md",
+      "title": "Ketika Bakso Menjadi Superstar Drama Radio",
+      "path": "chatgpt/benda/Bakso/bakso-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.411830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Ember-air.md",
+      "title": "Bakso dan Ember Air: Misi yang Tidak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.411830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Gamelan.md",
+      "title": "Simfoni Bakso Terlarang",
+      "path": "chatgpt/benda/Bakso/bakso-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.412859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Gelas.md",
+      "title": "Bakso dan Gelas di Tengah Konspirasi Kompetisi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.412859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Gudang.md",
+      "title": "Gudang Misteri Bakso Rasa Sinar Matahari",
+      "path": "chatgpt/benda/Bakso/bakso-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.413858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Halaman-rumah.md",
+      "title": "Misteri Bakso yang Tertanam di Halaman Depan",
+      "path": "chatgpt/benda/Bakso/bakso-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.413858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Ikan-tuna.md",
+      "title": "Klub Bakso dan Tuna: Sebuah Perjuangan Hidup di Dunia Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.413858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Jalan-Setapak.md",
+      "title": "Bakso Filosofis di Jalan Setapak",
+      "path": "chatgpt/benda/Bakso/bakso-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.415305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Jam-Dinding.md",
+      "title": "Bakso Jam 12: Kebingungan di Warung Pak Sastro",
+      "path": "chatgpt/benda/Bakso/bakso-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.415305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Jendela.md",
+      "title": "Bakso, Jendela, dan Teori Konspirasi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.416331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Jeruk.md",
+      "title": "Bakso Jeruk dan Misteri Restoran Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.416331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kacang.md",
+      "title": "Petualangan Restoran Bakso Kacang Jaya",
+      "path": "chatgpt/benda/Bakso/bakso-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.416331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kalkulator.md",
+      "title": "Bakso, Kalkulator, dan Misteri Rasa yang Tak Terhitung",
+      "path": "chatgpt/benda/Bakso/bakso-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.417329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kambing.md",
+      "title": "Bakso Kambing dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.418233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kasur.md",
+      "title": "Misteri Bakso Kasur dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.418233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kebun-binatang.md",
+      "title": "Bakso yang Membuat Kekacauan di Kebun Binatang",
+      "path": "chatgpt/benda/Bakso/bakso-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.419099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Keju.md",
+      "title": "Misteri Bakso Keju di Konferensi Kuliner Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.419099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kendi-Tanah-Liat.md",
+      "title": "Masalah Bakso dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Bakso/bakso-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.419099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kentang-Goreng.md",
+      "title": "Persaingan Epik Antara Bakso dan Kentang Goreng",
+      "path": "chatgpt/benda/Bakso/bakso-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.420534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Seni dan Bakso: Sebuah Fenomena Lokal",
+      "path": "chatgpt/benda/Bakso/bakso-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.421048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Keranjang.md",
+      "title": "Konspirasi Keranjang Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.421048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kereta-Api.md",
+      "title": "Bakso Kereta Ekspres dan Rahasia Kuah Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.421981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kertas.md",
+      "title": "Strategi Bakso Menghadapi Kehancuran Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.421981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Kipas-Angin.md",
+      "title": "Bakso Mutakhir dan Kipas Angin Filosofis",
+      "path": "chatgpt/benda/Bakso/bakso-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.421981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kopi-Bubuk.md",
+      "title": "Misi Penyelamatan Bakso Kopi Bubuk",
+      "path": "chatgpt/benda/Bakso/bakso-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.423309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Korek-Api.md",
+      "title": "Akademi Korek Api dan Bakso Eksperimental",
+      "path": "chatgpt/benda/Bakso/bakso-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.423309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kue-lebaran.md",
+      "title": "Ketika Bakso Bertemu Dengan Kue Lebaran",
+      "path": "chatgpt/benda/Bakso/bakso-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.423309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Kunci-Gembok.md",
+      "title": "Misteri Bakso dan Kunci Gembok",
+      "path": "chatgpt/benda/Bakso/bakso-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.424312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Lampu-Minyak.md",
+      "title": "Bakso Kecerdasan dan Lampu Minyak Abadi",
+      "path": "chatgpt/benda/Bakso/bakso-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.424312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Lem-Uhu.md",
+      "title": "Akademi Bakso dan Lem Uhu: Sebuah Revolusi Kuliner yang (Tak) Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.425609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Lilin.md",
+      "title": "Akademi Lilin dan Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.425609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Lonceng.md",
+      "title": "Bakso Misterius dan Lonceng Pengatur Waktu",
+      "path": "chatgpt/benda/Bakso/bakso-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.426606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Madu-Murni.md",
+      "title": "Misteri Bakso Berlapis Madu",
+      "path": "chatgpt/benda/Bakso/bakso-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.426606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Mainan-Anak-anak.md",
+      "title": "Sebuah Bisnis Bakso dan Misteri Boneka Bebek",
+      "path": "chatgpt/benda/Bakso/bakso-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.427550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Mangga.md",
+      "title": "Bakso dan Mangga di Pusat Diplomasi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.428051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Meja.md",
+      "title": "Sebuah Bakso di Atas Meja yang Salah",
+      "path": "chatgpt/benda/Bakso/bakso-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.428594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Menu-sarapan.md",
+      "title": "Sarapan Bakso dan Dilema Filosofis Koki",
+      "path": "chatgpt/benda/Bakso/bakso-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.428594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Mie-Instan.md",
+      "title": "Rapat Dewan Kuliner dan Krisis Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.429612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Nanas-Kaleng.md",
+      "title": "Konspirasi Rahasia dan Kompetisi Bakso-Nanas Kaleng",
+      "path": "chatgpt/benda/Bakso/bakso-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.429612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Nyamuk.md",
+      "title": "Bakso Nyamuk dan Konspirasi Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.429612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Obeng.md",
+      "title": "Misi Rahasia Bakso dan Obeng",
+      "path": "chatgpt/benda/Bakso/bakso-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.431041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Oreo.md",
+      "title": "Bakso Oreo dan Konferensi Kuliner yang Tak Terlupakan",
+      "path": "chatgpt/benda/Bakso/bakso-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.431711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Pakan-Ternak.md",
+      "title": "Revolusi Bakso Ternak",
+      "path": "chatgpt/benda/Bakso/bakso-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.432329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Paku.md",
+      "title": "Misteri Bakso Paku dan Kompetisi Kuliner Teraneh di Kota",
+      "path": "chatgpt/benda/Bakso/bakso-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.432329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Panci.md",
+      "title": "Misteri Bakso yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Bakso/bakso-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.432329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Patung.md",
+      "title": "Bakso Hilang di Balik Patung",
+      "path": "chatgpt/benda/Bakso/bakso-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.433671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Pelelangan.md",
+      "title": "Bakso Terlarang dan Pelelangan Paling Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.433671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Permen-Karet.md",
+      "title": "Bakso Permen Karet dan Rahasia di Balik Meja Restoran",
+      "path": "chatgpt/benda/Bakso/bakso-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.434673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Piring.md",
+      "title": "Misteri Bakso yang Selalu Tertinggal",
+      "path": "chatgpt/benda/Bakso/bakso-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.434673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Pisang.md",
+      "title": "Sebuah Rencana Revolusi Kuliner di Warung Bakso Pisang Mulyadi",
+      "path": "chatgpt/benda/Bakso/bakso-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.434673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Pohon-kelapa.md",
+      "title": "Bakso Kelapa dan Petualangan di Tengah Ladang Tropis",
+      "path": "chatgpt/benda/Bakso/bakso-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.435673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Roti-Bakar.md",
+      "title": "Restoran Bakso dan Roti Bakar: Sebuah Revolusi Kuliner yang Tak Diinginkan",
+      "path": "chatgpt/benda/Bakso/bakso-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.435673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Roti-Tawar.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.436673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sabun.md",
+      "title": "Bakso Berbusa di Festival Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.437480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sandal-Jepit.md",
+      "title": "Misteri Bakso Sandal Jepit di Warung Pak Joko",
+      "path": "chatgpt/benda/Bakso/bakso-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.437480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sapi.md",
+      "title": "Bakso Sapi dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.437480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sapu-Lidi.md",
+      "title": "Bakso Prajurit dan Sapu Lidi Revolusi",
+      "path": "chatgpt/benda/Bakso/bakso-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.438490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Selai-Kacang.md",
+      "title": "Bakso Selai Kacang dan Revolusi Kuliner yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Bakso/bakso-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.438490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Selang-Air.md",
+      "title": "Misteri Bakso yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Bakso/bakso-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.439499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Semangka.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.439499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sendok-garpu.md",
+      "title": "Kompetisi Bakso Paling Sulit Dimengerti di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.440502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sepatu.md",
+      "title": "Strategi Sepatu dan Bakso dalam Misi Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.440502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Setrika.md",
+      "title": "Misteri Bakso Setrika yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.441554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sikat-Gigi.md",
+      "title": "Bakso dan Sikat Gigi: Restoran di Balik Senyuman",
+      "path": "chatgpt/benda/Bakso/bakso-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.441554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Sisir.md",
+      "title": "Bakso Sisir dan Misteri di Salon Le Gourmet",
+      "path": "chatgpt/benda/Bakso/bakso-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.442536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sofa.md",
+      "title": "Bakso Sofa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.442536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sosis.md",
+      "title": "Misteri Besar Festival Bakso dan Sosis",
+      "path": "chatgpt/benda/Bakso/bakso-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.443448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Sprei.md",
+      "title": "Konspirasi Bakso dan Sprei yang Tidak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.443448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Susu-Kaleng.md",
+      "title": "Konspirasi Bakso dan Susu Kaleng di Balik Layar Warung",
+      "path": "chatgpt/benda/Bakso/bakso-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.444506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Tanaman-hias.md",
+      "title": "Petualangan Bakso dan Tanaman Hias dalam Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Bakso/bakso-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.444506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Tas-Sekolah.md",
+      "title": "Misteri Bakso Hilang di Tas Sekolah",
+      "path": "chatgpt/benda/Bakso/bakso-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.444506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Teh-Hijau.md",
+      "title": "Persekongkolan Bakso dan Teh Hijau di Balik Warung Sederhana",
+      "path": "chatgpt/benda/Bakso/bakso-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.445929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Telur-Asin.md",
+      "title": "Konspirasi Kuliner di Balik Bakso dan Telur Asin",
+      "path": "chatgpt/benda/Bakso/bakso-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.445929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Bakso vs Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.446949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Terompet.md",
+      "title": "Kompetisi Bakso dengan Terompet Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.446949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Topi-Jerami.md",
+      "title": "Bakso dan Topi Jerami dalam Konspirasi Festival Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.447756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Uang-receh.md",
+      "title": "Misteri Bakso dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Bakso/bakso-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.447756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Udang-Goreng.md",
+      "title": "Bakso, Udang Goreng, dan Rahasia Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.447756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-Wortel.md",
+      "title": "Konspirasi Bakso dan Wortel: Sebuah Petualangan Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.448759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-Yoghurt.md",
+      "title": "Konspirasi Bakso dan Perang Dingin Yoghurt",
+      "path": "chatgpt/benda/Bakso/bakso-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.448759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-action-figure.md",
+      "title": "Misteri Bakso Raksasa dan Pahlawan Plastik",
+      "path": "chatgpt/benda/Bakso/bakso-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.449936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-akrobat.md",
+      "title": "Strategi Bakso Melawan Gravitasi",
+      "path": "chatgpt/benda/Bakso/bakso-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.450411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-akuarium.md",
+      "title": "Bakso dan Akuarium: Kisah Festival Tertunda",
+      "path": "chatgpt/benda/Bakso/bakso-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.450411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-album-foto.md",
+      "title": "Bakso Kenangan dan Album Foto Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.450411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-alien-miskroskopis.md",
+      "title": "Kehidupan Rahasia Bakso dan Koloni Alien Mikroskopis",
+      "path": "chatgpt/benda/Bakso/bakso-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.451413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-alternatif-dari-internet.md",
+      "title": "Bakso dan Alternatif Internet yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.452169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-alun-alun.md",
+      "title": "Misteri Bakso Raksasa di Alun-Alun Kota",
+      "path": "chatgpt/benda/Bakso/bakso-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.452169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-alur-cerita.md",
+      "title": "Bakso Terbaik di Dunia yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Bakso/bakso-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.453171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-anggota-DPR.md",
+      "title": "Persidangan Bakso yang Menggemparkan",
+      "path": "chatgpt/benda/Bakso/bakso-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.453171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-angin-ribut.md",
+      "title": "Bakso Meteorologi dan Angin Ribut Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.453171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-angin.md",
+      "title": "Bakso Terbang dan Angin yang Terlalu Aktif",
+      "path": "chatgpt/benda/Bakso/bakso-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.454534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-anjing-laut.md",
+      "title": "Kompetisi Bakso Terbesar dan Seekor Anjing Laut yang Sangat Antusias",
+      "path": "chatgpt/benda/Bakso/bakso-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.454534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-arsip-digital.md",
+      "title": "Misteri Resep Bakso dan Arsip Digital yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Bakso/bakso-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.455536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-arsip-rahasia.md",
+      "title": "Rahasia Bakso dan Kode Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.455536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-asam-cuka.md",
+      "title": "Rahasia Bakso Asam Cuka dan Konspirasi Pasar Minggu",
+      "path": "chatgpt/benda/Bakso/bakso-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.455536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-asuransi-yang-tidak-umum.md",
+      "title": "Bakso dan Asuransi: Kisah Kecil dari Dunia yang Sangat Logis",
+      "path": "chatgpt/benda/Bakso/bakso-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.521370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-audisi-superhero.md",
+      "title": "Superhero Bakso dan Pertarungan di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.521370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-awan-mendung.md",
+      "title": "Bakso Hujan Lokal dan Langit yang Suka Berbisik",
+      "path": "chatgpt/benda/Bakso/bakso-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.522372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-ayam-goreng.md",
+      "title": "Perang Dingin Bakso dan Ayam Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.522372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-badai-salju.md",
+      "title": "Bakso yang Terjebak dalam Badai Salju",
+      "path": "chatgpt/benda/Bakso/bakso-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.522372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bajak-laut.md",
+      "title": "Petualangan Kapten dan Bakso Terkutuk",
+      "path": "chatgpt/benda/Bakso/bakso-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.523373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-baju-baru.md",
+      "title": "Ketika Bakso dan Baju Baru Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.523373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-baju-bekas.md",
+      "title": "Misteri Bakso dan Baju Bekas yang Menghebohkan Pasar Malam",
+      "path": "chatgpt/benda/Bakso/bakso-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.524373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-baju-hazmat.md",
+      "title": "Operasi Bakso Darurat di Tengah Kekacauan",
+      "path": "chatgpt/benda/Bakso/bakso-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.524373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-balsem-gosok.md",
+      "title": "Konspirasi Bakso dan Balsem Gosok di Balik Festival Kuliner Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.524373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-banjir.md",
+      "title": "Bakso Terakhir di Tengah Banjir",
+      "path": "chatgpt/benda/Bakso/bakso-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.525753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Rahasia Bakso Tersembunyi dan Gunting untuk Memotong Air",
+      "path": "chatgpt/benda/Bakso/bakso-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.525753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-barang-retro.md",
+      "title": "Misteri Bakso dan Televisi Tabung Milik Mbah Sastro",
+      "path": "chatgpt/benda/Bakso/bakso-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.526649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-barang-teraneh-yang-dijual-online.md",
+      "title": "Bakso, Celana Anti-Gravity, dan Bisnis Online yang Nyaris Gagal",
+      "path": "chatgpt/benda/Bakso/bakso-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.527180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bayangan.md",
+      "title": "Bakso Bayang-Bayang dan Konspirasi di Warung Pak Jono",
+      "path": "chatgpt/benda/Bakso/bakso-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.527658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bedak-talkum.md",
+      "title": "Bakso dan Bedak Talkum: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.527658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-bekal-makanan.md",
+      "title": "Kompetisi Bakso dengan Plot Twist Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.528678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bekal-piknik.md",
+      "title": "Bakso Piknik dan Fenomena Kebetulan Tak Terkendali",
+      "path": "chatgpt/benda/Bakso/bakso-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.528678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-belalang.md",
+      "title": "Bakso dan Belalang dalam Kompetisi Kuliner Terselubung",
+      "path": "chatgpt/benda/Bakso/bakso-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.528678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-belanja-bulanan.md",
+      "title": "Strategi Bakso dan Belanja Mingguan",
+      "path": "chatgpt/benda/Bakso/bakso-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.529756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-benda-luar-angkasa-supermassive.md",
+      "title": "Bakso Supermassive Galaksi Bima Nebula",
+      "path": "chatgpt/benda/Bakso/bakso-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.529756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berenang.md",
+      "title": "Pertarungan Epik di Kolam Bakso Raksasa",
+      "path": "chatgpt/benda/Bakso/bakso-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.531071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berita-dunia.md",
+      "title": "Bakso yang Mengubah Geopolitik Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.531071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berjalan-mundur.md",
+      "title": "Revolusi Bakso Berjalan Mundur",
+      "path": "chatgpt/benda/Bakso/bakso-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.532238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berkedip.md",
+      "title": "Rahasia Bakso dan Kedipan Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.532238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berkemah.md",
+      "title": "Perkemahan Bakso Terlarang",
+      "path": "chatgpt/benda/Bakso/bakso-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.533239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berkeringat.md",
+      "title": "Bakso Keringat dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.533239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-berlari.md",
+      "title": "Maraton Bakso yang Melegenda",
+      "path": "chatgpt/benda/Bakso/bakso-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.533239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bernyanyi.md",
+      "title": "Festival Bakso Bernyanyi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.534254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-bersih-bersih-mingguan.md",
+      "title": "Strategi Bakso dan Debu Mingguan",
+      "path": "chatgpt/benda/Bakso/bakso-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.534254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bersin.md",
+      "title": "Bakso Bersin dan Kompetisi Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.535648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-beruang.md",
+      "title": "Misteri Bakso Beruang di Hutan Pinus",
+      "path": "chatgpt/benda/Bakso/bakso-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.535648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bicara-cepat.md",
+      "title": "Warung Bakso dan Kompetisi Bicara Secepat Kilat",
+      "path": "chatgpt/benda/Bakso/bakso-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.536612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-bintang-jatuh.md",
+      "title": "Bakso Rasa Bintang Jatuh",
+      "path": "chatgpt/benda/Bakso/bakso-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.536612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-bintang-laut.md",
+      "title": "Ketika Bakso Bertemu Bintang Laut",
+      "path": "chatgpt/benda/Bakso/bakso-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.536612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-biografi.md",
+      "title": "Kisah Hidup yang Ditinggal Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.537614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bioluminescence.md",
+      "title": "Ketika Bakso Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bakso/bakso-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.537614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-biskuit.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.538613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bisnis-kripto-abal-abal.md",
+      "title": "Bakso Blockchain dan Skandal Investor Lele",
+      "path": "chatgpt/benda/Bakso/bakso-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.538613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bola-plastik.md",
+      "title": "Turnamen Bakso Plastik Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.538613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bonus-pembelian.md",
+      "title": "Bonus Bakso yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Bakso/bakso-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.539614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-buah-ara.md",
+      "title": "Misteri Bakso dan Buah Ara di Restoran Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.539614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-buah-labu.md",
+      "title": "Ketika Bakso Bertemu Buah Labu",
+      "path": "chatgpt/benda/Bakso/bakso-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.540614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-buah-segar.md",
+      "title": "Bakso Tropikal dan Misteri Buah Ajaib",
+      "path": "chatgpt/benda/Bakso/bakso-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.540614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-budaya-amerika-americana.md",
+      "title": "Misteri Bakso dan Festival Americana",
+      "path": "chatgpt/benda/Bakso/bakso-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.540614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-budaya-jepang.md",
+      "title": "Samurai Bakso dan Misteri Ramen Tak Berujung",
+      "path": "chatgpt/benda/Bakso/bakso-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.541614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-budaya-mesir-kuno.md",
+      "title": "Bakso Firaun dan Misteri Papirus Kuah",
+      "path": "chatgpt/benda/Bakso/bakso-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.541614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-budaya-mesopotamia-kuno.md",
+      "title": "Sekolah Bakso Mesopotamia dan Ramuan Rahasia Dewa",
+      "path": "chatgpt/benda/Bakso/bakso-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.542614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-budaya-viking.md",
+      "title": "Bakso Saga dan Pedang Valhalla",
+      "path": "chatgpt/benda/Bakso/bakso-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.542614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Bakso: Panduan Resmi untuk Hidangan Paling Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.543615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-bulan-purnama.md",
+      "title": "Malam Bakso dan Misteri Gravitasi",
+      "path": "chatgpt/benda/Bakso/bakso-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.543615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-burung-bangau.md",
+      "title": "Bakso dan Burung Bangau yang Menyajikan Hidangan Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.543615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-burung-merak.md",
+      "title": "Bakso Burung Merak dan Misteri Festival Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.544878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-burung-merpati-pos.md",
+      "title": "Bakso, Burung Merpati Pos, dan Teori Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.544878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai yang Membenci Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.545878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-burung-unta.md",
+      "title": "Kompetisi Bakso dan Burung Unta",
+      "path": "chatgpt/benda/Bakso/bakso-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.546359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-cabai.md",
+      "title": "Kompetisi Bakso Cabai Paling Menggelikan di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.546918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-catatan-kecil.md",
+      "title": "Misteri Bakso yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bakso/bakso-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.547410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-cegukan.md",
+      "title": "Bakso Cegukan dan Teori Konspirasi Kuah",
+      "path": "chatgpt/benda/Bakso/bakso-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.547410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Bakso Terakhir di Tanah Tengah",
+      "path": "chatgpt/benda/Bakso/bakso-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.548412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-cerita-pendek.md",
+      "title": "Bakso Rahasia Pak Jono",
+      "path": "chatgpt/benda/Bakso/bakso-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.548412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-cerobong-asap.md",
+      "title": "Operasi Rahasia Bakso Cerobong",
+      "path": "chatgpt/benda/Bakso/bakso-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.548412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-daging-sapi-wagyu-termahal.md",
+      "title": "Bakso Wagyu dan Perseteruan Restoran Paling Absurd",
+      "path": "chatgpt/benda/Bakso/bakso-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.549838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-danau.md",
+      "title": "Konspirasi Bakso di Danau Merah",
+      "path": "chatgpt/benda/Bakso/bakso-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.549838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-daur-ulang.md",
+      "title": "Planet Bakso dan Revolusi Sampah yang Terselubung",
+      "path": "chatgpt/benda/Bakso/bakso-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.549838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-desain-font.md",
+      "title": "Kompetisi Bakso dan Tipografi: Sebuah Kisah Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.550838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-desain-logo.md",
+      "title": "Bakso dan Logo yang Mengubah Dunia (Secara Tak Sengaja)",
+      "path": "chatgpt/benda/Bakso/bakso-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.550838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-dinding-tembok.md",
+      "title": "Kompetisi Bakso dan Tembok Tahan Banting",
+      "path": "chatgpt/benda/Bakso/bakso-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.551838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-donasisumbangan.md",
+      "title": "Bakso Amal dan Misteri Kuah Tak Terlihat",
+      "path": "chatgpt/benda/Bakso/bakso-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.551838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-dosen-filsafat.md",
+      "title": "Bakso dan Dosen Filsafat yang Tersesat di Pasar Malam",
+      "path": "chatgpt/benda/Bakso/bakso-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.551838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-drama-berseri.md",
+      "title": "Bakso, Drama, dan Konspirasi di Warung Tenda Biru",
+      "path": "chatgpt/benda/Bakso/bakso-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.552838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-drama-sekolah.md",
+      "title": "Misteri Bakso dan Klub Drama yang Menyesatkan",
+      "path": "chatgpt/benda/Bakso/bakso-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.552838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-drum-alat-musik.md",
+      "title": "Konser Bakso Simfoni di Balik Panci",
+      "path": "chatgpt/benda/Bakso/bakso-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.552838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ekonomi-global.md",
+      "title": "Bakso dan Krisis Ekonomi Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.554132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ensiklopedia.md",
+      "title": "Bakso Rahasia dan Ensiklopedia Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.554132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-es-krim.md",
+      "title": "Bakso Es Krim dan Konspirasi Dapur",
+      "path": "chatgpt/benda/Bakso/bakso-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.555133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-es-teh.md",
+      "title": "Strategi Warung Bakso untuk Menaklukkan Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.555692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-etalase-toko.md",
+      "title": "Misteri Bakso Transparan di Toko Jaya Makmur",
+      "path": "chatgpt/benda/Bakso/bakso-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.556355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-fairytaledongeng.md",
+      "title": "Bakso Ajaib dan Perjanjian dengan Penyihir",
+      "path": "chatgpt/benda/Bakso/bakso-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.556355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-fans-club.md",
+      "title": "Klub Rahasia Bakso Fantasi",
+      "path": "chatgpt/benda/Bakso/bakso-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.556355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-fenomena-pasang-surut.md",
+      "title": "Bakso Gravitasi dan Rahasia Lautan yang Bergetar",
+      "path": "chatgpt/benda/Bakso/bakso-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.557358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-film-berbiaya-murah.md",
+      "title": "Konspirasi Bakso dan Film Horor Murah yang Hampir Sukses",
+      "path": "chatgpt/benda/Bakso/bakso-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.557358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-film-kartun.md",
+      "title": "Rahasia Bakso yang Mengubah Dunia Animasi",
+      "path": "chatgpt/benda/Bakso/bakso-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.558666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-firaun-mesir.md",
+      "title": "Rahasia Bakso Firaun yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.558666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-fosil.md",
+      "title": "Fosil Bakso dan Misteri Lembaga Penelitian Tengah Kota",
+      "path": "chatgpt/benda/Bakso/bakso-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.559638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-funitur-jenis-baru.md",
+      "title": "Revolusi Bakso dan Kursi Pintar",
+      "path": "chatgpt/benda/Bakso/bakso-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.559638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-galaksi-bintang.md",
+      "title": "Bintang Bakso dan Kejadian Kosmis di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.560640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-game-komputer.md",
+      "title": "Petualangan Bakso Virtual yang Tidak Sengaja",
+      "path": "chatgpt/benda/Bakso/bakso-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.560640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gang-kecil.md",
+      "title": "Misteri Bakso di Gang Sempit",
+      "path": "chatgpt/benda/Bakso/bakso-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.561395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-garam-himalaya.md",
+      "title": "Bakso Himalaya dan Misteri Rasa yang Hilang",
+      "path": "chatgpt/benda/Bakso/bakso-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.561395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gas-mulia.md",
+      "title": "Bakso Gas Mulia dan Mimpi Restoran Anti-Basi",
+      "path": "chatgpt/benda/Bakso/bakso-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.561395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-gaun-malam.md",
+      "title": "Gala Bakso dan Gaun Malam",
+      "path": "chatgpt/benda/Bakso/bakso-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.562669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-gaya-hidup-alternatif.md",
+      "title": "Klub Bakso dan Revolusi Gaya Hidup Vegan Spiral",
+      "path": "chatgpt/benda/Bakso/bakso-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.562669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gaya-potongan-rambut.md",
+      "title": "Salon Bakso dan Misteri Rambut Gaya Bola",
+      "path": "chatgpt/benda/Bakso/bakso-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.562669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-gedung-bertingkat.md",
+      "title": "Bakso Raksasa dan Misteri di Gedung Bertingkat",
+      "path": "chatgpt/benda/Bakso/bakso-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.563672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gelembung-sabun.md",
+      "title": "Fenomena Bakso Sabun Di Tengah Kota",
+      "path": "chatgpt/benda/Bakso/bakso-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.563672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-geografi.md",
+      "title": "Misteri Bakso Garis Bujur 120 Derajat",
+      "path": "chatgpt/benda/Bakso/bakso-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.564672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gerakan-lambat.md",
+      "title": "Kompetisi Bakso Gerakan Lambat Paling Dramatis",
+      "path": "chatgpt/benda/Bakso/bakso-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.564672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gerhana-bulan.md",
+      "title": "Konspirasi Bakso dan Gerhana Bulan",
+      "path": "chatgpt/benda/Bakso/bakso-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.564672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gerimis.md",
+      "title": "Bakso di Tengah Gerimis yang Menolak Reda",
+      "path": "chatgpt/benda/Bakso/bakso-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.566046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-gitar.md",
+      "title": "Kompetisi Bakso dan Gitar di Desa Ujung Pelangi",
+      "path": "chatgpt/benda/Bakso/bakso-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.566046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Bakso dan Dilema Saus Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.567048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-gosip-selebriti.md",
+      "title": "Bakso dan Rahasia Selebriti yang Meleleh",
+      "path": "chatgpt/benda/Bakso/bakso-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.567048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-gunung-berapi.md",
+      "title": "Bakso Vulkanik dan Misteri Gunung Merapi",
+      "path": "chatgpt/benda/Bakso/bakso-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.567048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-halilintar.md",
+      "title": "Bakso Halilintar dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.568264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-halte-bus.md",
+      "title": "Bakso Misterius di Halte Bus",
+      "path": "chatgpt/benda/Bakso/bakso-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.568264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-hantu.md",
+      "title": "Bakso dan Misteri Malam Jumat",
+      "path": "chatgpt/benda/Bakso/bakso-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.569264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-harapan.md",
+      "title": "Bakso Harapan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Bakso/bakso-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.569264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-harmonika.md",
+      "title": "Konspirasi Bakso dan Simfoni Harmonik",
+      "path": "chatgpt/benda/Bakso/bakso-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.569264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-harta-karun.md",
+      "title": "Peta Rahasia di Dalam Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.570265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-helm.md",
+      "title": "Hari Bakso Nasional yang Kacau",
+      "path": "chatgpt/benda/Bakso/bakso-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.570265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-hewan-purba.md",
+      "title": "Bakso Brontosaurus dan Misteri Restoran",
+      "path": "chatgpt/benda/Bakso/bakso-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.571265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-hujan-es.md",
+      "title": "Bakso Hujan Takdir",
+      "path": "chatgpt/benda/Bakso/bakso-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.571265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-hukum-fisika.md",
+      "title": "Bakso yang Mengubah Gravitasi di Warung Pak Sastro",
+      "path": "chatgpt/benda/Bakso/bakso-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.571265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Baru dan Bakso yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.572740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-hutan-lebat.md",
+      "title": "Sekte Bakso dan Rahasia Hutan Lebat",
+      "path": "chatgpt/benda/Bakso/bakso-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.573197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-hutan-yang-lebat.md",
+      "title": "Misteri Bakso Hutan Hulubalang",
+      "path": "chatgpt/benda/Bakso/bakso-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.573197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ikan-asin.md",
+      "title": "Persekongkolan Bakso dan Ikan Asin di Pasar Malam",
+      "path": "chatgpt/benda/Bakso/bakso-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.573197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ikan-hias.md",
+      "title": "Bakso di Akuarium dan Misteri Kecantikan Ikan Cupang",
+      "path": "chatgpt/benda/Bakso/bakso-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.574199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ikan-hiu.md",
+      "title": "Bakso Hiu dan Sebuah Restoran Rahasia di Pasar Malam",
+      "path": "chatgpt/benda/Bakso/bakso-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.574199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ikan-mas.md",
+      "title": "Bakso, Ikan Mas, dan Konspirasi di Balik Akuarium",
+      "path": "chatgpt/benda/Bakso/bakso-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.575199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-isi-dompet.md",
+      "title": "Misteri Dompet Kosong dan Bakso yang Tak Terlihat",
+      "path": "chatgpt/benda/Bakso/bakso-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.575199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-isi-kulkas.md",
+      "title": "Rahasia Terlarang di Balik Bakso dan Isi Kulkas",
+      "path": "chatgpt/benda/Bakso/bakso-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.575199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Bakso dan Isyarat Tangan",
+      "path": "chatgpt/benda/Bakso/bakso-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.576606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-iuran-warga.md",
+      "title": "Bakso dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Bakso/bakso-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.576606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-jalan-buntu.md",
+      "title": "Bakso di Ujung Jalan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Bakso/bakso-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.576606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-jasa-pencucian.md",
+      "title": "Perang Bakso dan Deterjen: Sebuah Kisah Wirausaha Absurd",
+      "path": "chatgpt/benda/Bakso/bakso-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.577928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-jejak-kaki.md",
+      "title": "Misteri Bakso yang Hilang di Tengah Jejak Kaki Basah",
+      "path": "chatgpt/benda/Bakso/bakso-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.577928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-joged-dangdut.md",
+      "title": "Bakso Polos dan Joged Polka Dangdut",
+      "path": "chatgpt/benda/Bakso/bakso-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.578753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-junk-food.md",
+      "title": "Insiden Bakso Abadi dan Perang Burger di Tepian Kota",
+      "path": "chatgpt/benda/Bakso/bakso-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.579429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kabut-tebal.md",
+      "title": "Misteri Bakso dan Kabut di Warung Bu Sari",
+      "path": "chatgpt/benda/Bakso/bakso-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.579429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kacamata-baca.md",
+      "title": "Bakso Kacamata dan Konspirasi Restoran",
+      "path": "chatgpt/benda/Bakso/bakso-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.580575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kacamata.md",
+      "title": "Konspirasi Bakso dan Kacamata yang Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.580575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kaligrafi.md",
+      "title": "Kompetisi Bakso dan Kaligrafi: Sebuah Tinta dan Kuah yang Mendebarkan",
+      "path": "chatgpt/benda/Bakso/bakso-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.580575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kamus.md",
+      "title": "Bakso Kamus dan Kompetisi Kuliner yang Mendunia",
+      "path": "chatgpt/benda/Bakso/bakso-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.581607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kantin-sekolah.md",
+      "title": "Misteri Bakso Tak Berujung di Kantin Sekolah",
+      "path": "chatgpt/benda/Bakso/bakso-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.581607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kantong-baju.md",
+      "title": "Bakso yang Terlalu Berambisi",
+      "path": "chatgpt/benda/Bakso/bakso-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.582682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kapal-karam.md",
+      "title": "Bakso Penyelamat dan Kapal yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Bakso/bakso-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.583244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Bakso Paling Dicari di Samudra Pasifik",
+      "path": "chatgpt/benda/Bakso/bakso-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.583811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kapal-selam.md",
+      "title": "Misteri Bakso Kapal Selam dan Restoran Bawah Air",
+      "path": "chatgpt/benda/Bakso/bakso-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.583811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-karakter-NPC.md",
+      "title": "Bakso Konspirasi dan NPC yang Tak Pernah Lapar",
+      "path": "chatgpt/benda/Bakso/bakso-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.583811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kaset-pita.md",
+      "title": "Rahasia Bakso dan Kaset Pita di Balik Warung Legendaris",
+      "path": "chatgpt/benda/Bakso/bakso-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.585133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-keadaan-distopia.md",
+      "title": "Perjuangan Bakso di Era Kekuasaan Mesin Penghitung Kalori",
+      "path": "chatgpt/benda/Bakso/bakso-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.585133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-keadaan-utopia.md",
+      "title": "Utopia Bakso dan Masalah Serius tentang Kehidupan",
+      "path": "chatgpt/benda/Bakso/bakso-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.585133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kebahagiaan.md",
+      "title": "Rahasia Bakso Kebahagiaan",
+      "path": "chatgpt/benda/Bakso/bakso-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.586136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kebijakan-pajak-baru.md",
+      "title": "Bakso Pajak dan Revolusi Kuah Bening",
+      "path": "chatgpt/benda/Bakso/bakso-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.586136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kebingungan.md",
+      "title": "Bakso yang Menyesatkan dan Teka-Teki Mangkuk Kosong",
+      "path": "chatgpt/benda/Bakso/bakso-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.587379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kebosanan.md",
+      "title": "Rapat Bakso dan Kejenuhan Nasional",
+      "path": "chatgpt/benda/Bakso/bakso-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.587379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kebun-sayur.md",
+      "title": "Bakso, Kebun Sayur, dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Bakso/bakso-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.588284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kecambah.md",
+      "title": "Konspirasi Bakso dan Kecambah di Balik Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.588284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kedinginan.md",
+      "title": "Bakso Beku dan Misteri Pendingin",
+      "path": "chatgpt/benda/Bakso/bakso-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.588284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kegalauan.md",
+      "title": "Bakso Galau dan Simposium Keputusasaan",
+      "path": "chatgpt/benda/Bakso/bakso-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.589287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kegiatan-merambah-pantai.md",
+      "title": "Misteri Bakso Pantai dan Perburuan Kerang Epik",
+      "path": "chatgpt/benda/Bakso/bakso-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.590012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kehabisan-persediaan.md",
+      "title": "Ketika Bakso Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Bakso/bakso-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.590012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kehausan.md",
+      "title": "Bakso, Kehausan, dan Misteri Mesin Pendingin",
+      "path": "chatgpt/benda/Bakso/bakso-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.590012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kehidupan-santai.md",
+      "title": "Bakso Santai dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Bakso/bakso-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.591694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kekenyangan.md",
+      "title": "Misteri Bakso Tanpa Batas di Desa Kenyang Abadi",
+      "path": "chatgpt/benda/Bakso/bakso-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.591694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kelaparan.md",
+      "title": "Bakso Misterius dan Kompetisi Hidup",
+      "path": "chatgpt/benda/Bakso/bakso-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.591694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kelelawar.md",
+      "title": "Restoran Bakso Malam dan Insiden Kelelawar",
+      "path": "chatgpt/benda/Bakso/bakso-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.593074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kelomanghermit-crab.md",
+      "title": "Resep Rahasia Bakso Kelomang",
+      "path": "chatgpt/benda/Bakso/bakso-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.593074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kendang-alat-musik.md",
+      "title": "Bakso, Kendang, dan Misteri Festival Pecel Lele",
+      "path": "chatgpt/benda/Bakso/bakso-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.594077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kepanasan.md",
+      "title": "Bakso Kepanasan dan Perdebatan Meja Bundar",
+      "path": "chatgpt/benda/Bakso/bakso-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.594077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kepiting.md",
+      "title": "Perang Bakso Kepiting di Tengah Laut",
+      "path": "chatgpt/benda/Bakso/bakso-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.594077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Bakso Kerang dan Konspirasi Restoran Tepi Pantai",
+      "path": "chatgpt/benda/Bakso/bakso-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.595302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-keripik.md",
+      "title": "Kompetisi Bakso dan Keripik Terhebat di Desa Kebul",
+      "path": "chatgpt/benda/Bakso/bakso-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.595302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kerupuk.md",
+      "title": "Misteri Bakso dan Kerupuk: Kompetisi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Bakso/bakso-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.595302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kesepian.md",
+      "title": "Rapat Rahasia Persatuan Bakso Anti-Kesepian",
+      "path": "chatgpt/benda/Bakso/bakso-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.596757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kisah-petualangan.md",
+      "title": "Petualangan Bakso Paling Gila di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.597988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kliping-berita.md",
+      "title": "Bakso, Kliping Berita, dan Konspirasi Dapur Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.597988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-koboi.md",
+      "title": "Bakso di Padang Koboi: Sebuah Saga Penuh Saus",
+      "path": "chatgpt/benda/Bakso/bakso-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.598992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-koleksi-perangko.md",
+      "title": "Bakso dan Perangko yang Menyatukan Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.598992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kombinasi-warna.md",
+      "title": "Warna Bakso dan Dilema Festival Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.599993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-komputer-kuantum.md",
+      "title": "Misteri Bakso Kuantum di Warung Pak Tarno",
+      "path": "chatgpt/benda/Bakso/bakso-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.599993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kopi-instan.md",
+      "title": "Bakso dan Kopi Instan di Balik Konferensi Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.601054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kosmetik.md",
+      "title": "Rahasia Bakso Wajah Mengencang",
+      "path": "chatgpt/benda/Bakso/bakso-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.601054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kota-bawah-tanah.md",
+      "title": "Konspirasi Bakso Bawah Tanah",
+      "path": "chatgpt/benda/Bakso/bakso-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.601939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kriteria-barang-mewah.md",
+      "title": "Bakso Premium dan Dilema Kemewahan Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.601939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kuda-terbang.md",
+      "title": "Bakso Terbang dan Kuda yang Lapar",
+      "path": "chatgpt/benda/Bakso/bakso-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.602942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kuliner-ekstrim.md",
+      "title": "Misteri Bakso Paling Ekstrem di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.603448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kunang-kunang.md",
+      "title": "Bakso, Kunang-Kunang, dan Misteri Restoran Malam",
+      "path": "chatgpt/benda/Bakso/bakso-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.603448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-kura-kura.md",
+      "title": "Misteri Bakso Tercepat di Kota",
+      "path": "chatgpt/benda/Bakso/bakso-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.604450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-kursi-yg-nyaman.md",
+      "title": "Bakso dan Kursi Nyaman serta Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.604450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lagu-pengantar-tidur.md",
+      "title": "Lullaby Bakso dan Konspirasi Sendok Gergasi",
+      "path": "chatgpt/benda/Bakso/bakso-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.605738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lampu-hemat-energi.md",
+      "title": "Bakso Hemat Energi dan Misteri Lampu yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Bakso/bakso-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.606284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lapangan-kosong.md",
+      "title": "Bakso dan Lapangan Kosong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.606284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lauk-pauk.md",
+      "title": "Bakso dan Lauk Pauk serta Pemberontakan Rutin Makan Siang",
+      "path": "chatgpt/benda/Bakso/bakso-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.606284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-laut-dalam.md",
+      "title": "Bakso Penyelamat Ekosistem Laut Dalam",
+      "path": "chatgpt/benda/Bakso/bakso-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.607609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lelucon.md",
+      "title": "Rahasia Besar di Balik Festival Bakso Terlucu",
+      "path": "chatgpt/benda/Bakso/bakso-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.607609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lemari-besi.md",
+      "title": "Bakso Rahasia dan Lemari Besi Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.608613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-libur-panjang.md",
+      "title": "Strategi Menyelamatkan Bakso di Tengah Libur Panjang",
+      "path": "chatgpt/benda/Bakso/bakso-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.608613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lorong-bawah-tanah.md",
+      "title": "Lorong Bakso Rahasia di Bawah Kota",
+      "path": "chatgpt/benda/Bakso/bakso-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.609617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lukisan-abstrak.md",
+      "title": "Galeri Bakso dan Seni Tanpa Makna",
+      "path": "chatgpt/benda/Bakso/bakso-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.609617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lukisan-gua.md",
+      "title": "Bakso, Lukisan Gua, dan Misteri Zaman Batu",
+      "path": "chatgpt/benda/Bakso/bakso-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.609617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-lumba-lumba.md",
+      "title": "Lomba Lumba-Lumba dan Kompetisi Bakso Terbesar Sedunia",
+      "path": "chatgpt/benda/Bakso/bakso-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.610922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-lupa.md",
+      "title": "Bakso yang Hilang dari Ingatan",
+      "path": "chatgpt/benda/Bakso/bakso-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.610922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-makan.md",
+      "title": "Konspirasi Bakso Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Bakso/bakso-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.612002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-makanan-fermentasi.md",
+      "title": "Bakso Fermentasi dan Misteri di Pasar Malam",
+      "path": "chatgpt/benda/Bakso/bakso-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.612002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-mandi.md",
+      "title": "Bakso, Mandi, dan Misteri yang Terlalu Licin untuk Dipahami",
+      "path": "chatgpt/benda/Bakso/bakso-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.613003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-manusia-masa-depan.md",
+      "title": "Bakso dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Bakso/bakso-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.613003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-manusia-purba.md",
+      "title": "Bakso Zaman Batu",
+      "path": "chatgpt/benda/Bakso/bakso-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.613760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-marketing.md",
+      "title": "Strategi Rahasia Bakso Premium Bapak Sukri",
+      "path": "chatgpt/benda/Bakso/bakso-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.613760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-martabak.md",
+      "title": "Konspirasi Bakso Martabak yang Tidak Pernah Terlihat",
+      "path": "chatgpt/benda/Bakso/bakso-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.613760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mata-uang-kuno.md",
+      "title": "Misteri Bakso dan Koin Kuno di Warung Pak Gunarto",
+      "path": "chatgpt/benda/Bakso/bakso-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.614927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-matahari-terbenam.md",
+      "title": "Misteri Bakso Terakhir di Ujung Senja",
+      "path": "chatgpt/benda/Bakso/bakso-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.614927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-matahari-terbit.md",
+      "title": "Bakso di Ujung Fajar",
+      "path": "chatgpt/benda/Bakso/bakso-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.616174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-matematika.md",
+      "title": "Konspirasi Bakso Bersudut Lima",
+      "path": "chatgpt/benda/Bakso/bakso-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.616174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-memasak.md",
+      "title": "Bakso Misterius dan Rahasia Akademi Masak Terlarang",
+      "path": "chatgpt/benda/Bakso/bakso-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.617063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-membaca-terbalik.md",
+      "title": "Kompetisi Bakso Terbalik",
+      "path": "chatgpt/benda/Bakso/bakso-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.617566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-membaca.md",
+      "title": "Bakso dan Membaca di Tengah Konspirasi Perpustakaan",
+      "path": "chatgpt/benda/Bakso/bakso-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.618329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-mengantuk.md",
+      "title": "Bakso dan Keajaiban Mengantuk di Warung Pak Min",
+      "path": "chatgpt/benda/Bakso/bakso-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.618908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mengetik.md",
+      "title": "Bakso dan Revolusi Mesin Ketik",
+      "path": "chatgpt/benda/Bakso/bakso-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.618908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-menguap-ngantuk.md",
+      "title": "Bakso Menguap di Kota Ngantuk",
+      "path": "chatgpt/benda/Bakso/bakso-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.618908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mental-baja.md",
+      "title": "Bakso Baja dan Kompetisi Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Bakso/bakso-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.620281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mikroskop.md",
+      "title": "Misteri Bakso Mikro yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.620281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-mimpi-buruk.md",
+      "title": "Petualangan di Kedai Bakso Subuh",
+      "path": "chatgpt/benda/Bakso/bakso-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.621284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mimpi.md",
+      "title": "Bakso Ghaib dan Konspirasi Tidur Siang",
+      "path": "chatgpt/benda/Bakso/bakso-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.621646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Bakso Sempurna",
+      "path": "chatgpt/benda/Bakso/bakso-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.621646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-minuman-non-alkohol.md",
+      "title": "Menciptakan Bakso Terbaik Dunia yang Tidak Pernah Ingin Dimakan",
+      "path": "chatgpt/benda/Bakso/bakso-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.621646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-minuman-soda.md",
+      "title": "Konferensi Perpaduan Bakso dan Fisika Gas Berkarbonasi",
+      "path": "chatgpt/benda/Bakso/bakso-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.622978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-minyak-angin.md",
+      "title": "Konspirasi Bakso dan Minyak Angin di Balik Layar Festival Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.622978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-monitor-CRT-hitam-putih.md",
+      "title": "Bakso dan Monitor CRT dalam Kompetisi Teknologi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.623981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Semangkuk Lezat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.623981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-mumi-mesir.md",
+      "title": "Bakso Rahasia Firaun yang Hilang",
+      "path": "chatgpt/benda/Bakso/bakso-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.623981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-musik-instrumental.md",
+      "title": "Kompetisi Bakso Sonata di Kota Harmoni",
+      "path": "chatgpt/benda/Bakso/bakso-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.625382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-musim-gugur.md",
+      "title": "Bakso Musim Gugur dan Misteri Daun Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.625382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-nada-musik.md",
+      "title": "Konser Bakso Sonata",
+      "path": "chatgpt/benda/Bakso/bakso-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.626384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-nafsu-makan.md",
+      "title": "Bakso Rahasia Pak Gendut",
+      "path": "chatgpt/benda/Bakso/bakso-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.626384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-nasi.md",
+      "title": "Konspirasi Bakso Nasi dalam Dunia Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.626384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-naskah-kuno.md",
+      "title": "Misteri Bakso dan Naskah Kuno di Tepi Sungai Ciliwung",
+      "path": "chatgpt/benda/Bakso/bakso-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.627814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-nelayan.md",
+      "title": "Bakso Nelayan dan Teori Konspirasi Laut Dangkal",
+      "path": "chatgpt/benda/Bakso/bakso-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.627814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-nostalgia.md",
+      "title": "Bakso di Balik Kenangan",
+      "path": "chatgpt/benda/Bakso/bakso-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.628817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-novel-klasik.md",
+      "title": "Bakso dan Rahasia Novel yang Hilang",
+      "path": "chatgpt/benda/Bakso/bakso-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.628817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-obat-batuk-sirup.md",
+      "title": "Strategi Bakso Obat Batuk dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Bakso/bakso-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.628817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-obat-nyamuk.md",
+      "title": "Bakso Anti Nyamuk dan Konferensi Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.630199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-olahraga-tinju.md",
+      "title": "Petinju Bakso dan Strategi Rahasia Kuah Panas",
+      "path": "chatgpt/benda/Bakso/bakso-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.630738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-otak-yang-cerdas.md",
+      "title": "Misteri Bakso dan Klub Otak Pintar",
+      "path": "chatgpt/benda/Bakso/bakso-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.631492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Bakso dan Kuda Laut Balapan",
+      "path": "chatgpt/benda/Bakso/bakso-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.631492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-papan-reklame.md",
+      "title": "Bakso dan Papan Reklame Dalam Perang Promosi Paling Kocak",
+      "path": "chatgpt/benda/Bakso/bakso-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.631492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-paracetamol.md",
+      "title": "Paracetamol dan Bakso: Resep Rahasia yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.632495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pasar-tradisional.md",
+      "title": "Misteri Bakso Tanpa Kuah",
+      "path": "chatgpt/benda/Bakso/bakso-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.632495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pedang-plastik.md",
+      "title": "Duel Bakso di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.633730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pejalan-kaki.md",
+      "title": "Bakso dan Pejalan Kaki yang Mengubah Peraturan Lalu Lintas",
+      "path": "chatgpt/benda/Bakso/bakso-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.633730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pelangi-sore.md",
+      "title": "Konspirasi Bakso dan Keajaiban Pelangi Sore",
+      "path": "chatgpt/benda/Bakso/bakso-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.633730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pembaca-berita.md",
+      "title": "Bakso Siaran Langsung",
+      "path": "chatgpt/benda/Bakso/bakso-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.633730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penemuan-bersejarah.md",
+      "title": "Bakso dan Rahasia Tersembunyi Kerajaan Majapahit",
+      "path": "chatgpt/benda/Bakso/bakso-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.635132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pengetahuan-trivia.md",
+      "title": "Akademi Bakso Trivia Internasional",
+      "path": "chatgpt/benda/Bakso/bakso-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.635866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penggemukan-ternak.md",
+      "title": "Revolusi Bakso dan Sapi Berotot",
+      "path": "chatgpt/benda/Bakso/bakso-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.636493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-penghuni-apartemen.md",
+      "title": "Misteri Bakso Hilang dan Penghuni Apartemen 3B",
+      "path": "chatgpt/benda/Bakso/bakso-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.636493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penghuni-gua.md",
+      "title": "Bakso Zaman Batu dan Revolusi Peradaban",
+      "path": "chatgpt/benda/Bakso/bakso-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.637495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penjual-kaki-lima.md",
+      "title": "Strategi Pemasaran Bakso Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Bakso/bakso-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.637915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penyakit-karangan.md",
+      "title": "Rahasia Bakso Penyembuh dan Klinik Dr. Somanto",
+      "path": "chatgpt/benda/Bakso/bakso-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.637915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-penyu.md",
+      "title": "Misteri Bakso Penyu di Warung Pak Jemplung",
+      "path": "chatgpt/benda/Bakso/bakso-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.638917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perang-makanan.md",
+      "title": "Perang Sendok di Festival Bakso Agung",
+      "path": "chatgpt/benda/Bakso/bakso-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.638917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Bakso Berlapis Emas",
+      "path": "chatgpt/benda/Bakso/bakso-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.638917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perbaikan-jalan.md",
+      "title": "Bakso dan Lubang Jalan Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.640266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Bakso Rahasia Pak Supono",
+      "path": "chatgpt/benda/Bakso/bakso-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.640266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-percabangan-jalan-yang-membingungkan.md",
+      "title": "Mencari Bakso di Tengah Labirin Jalan Raya",
+      "path": "chatgpt/benda/Bakso/bakso-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.641079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perikanan.md",
+      "title": "Bakso Laut Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.641079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perisa-makanan-buatan.md",
+      "title": "Revolusi Bakso dan Perisa Misterius di Desa Tiga Sendok",
+      "path": "chatgpt/benda/Bakso/bakso-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.641079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perjalaman-antariksa.md",
+      "title": "Perjalanan Bakso Melawan Gravitasi",
+      "path": "chatgpt/benda/Bakso/bakso-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.642525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-perjalanan-darat.md",
+      "title": "Bakso, Jalan Raya, dan Teori Konspirasi Kuah Kaldu",
+      "path": "chatgpt/benda/Bakso/bakso-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.642525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-perjalanan-laut.md",
+      "title": "Bakso dan Misteri Samudra",
+      "path": "chatgpt/benda/Bakso/bakso-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.643847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-perjalanan-udara.md",
+      "title": "Bakso Terbang dan Maskapai Rasa Gurih",
+      "path": "chatgpt/benda/Bakso/bakso-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.643847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-permainan-kartu.md",
+      "title": "Turnamen Bakso dan Permainan Kartu",
+      "path": "chatgpt/benda/Bakso/bakso-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.643847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-permainan-sulap.md",
+      "title": "Rahasia Bakso Menghilang di Festival Sulap",
+      "path": "chatgpt/benda/Bakso/bakso-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.645207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-permainan-ular-tangga.md",
+      "title": "Bakso, Ular Tangga, dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.645207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-permen-coklat.md",
+      "title": "Konspirasi Bakso Coklat di Balik Layar Restoran",
+      "path": "chatgpt/benda/Bakso/bakso-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.645207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-permen-rasa-baru.md",
+      "title": "Bakso Permen yang Memancing Kekacauan Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.646488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-persaingan-antar-kementrian.md",
+      "title": "Bakso Diplomatik dan Konspirasi Kementerian yang Menggelikan",
+      "path": "chatgpt/benda/Bakso/bakso-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.646488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-persilangan-hewan-antar-spesies.md",
+      "title": "Bakso Naga dan Bebek Laut",
+      "path": "chatgpt/benda/Bakso/bakso-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.647490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Bakso Mutan dan Revolusi Sayuran",
+      "path": "chatgpt/benda/Bakso/bakso-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.647490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pesawat-antik.md",
+      "title": "Rahasia Bakso di Udara Tua",
+      "path": "chatgpt/benda/Bakso/bakso-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.647490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pesta-tidak-jelas.md",
+      "title": "Bakso Gala dan Misteri Pesta Tak Berujung",
+      "path": "chatgpt/benda/Bakso/bakso-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.648490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-peta-dunia.md",
+      "title": "Peta Dunia Bakso Rahasia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Bakso/bakso-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.648490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-petir-menyambar.md",
+      "title": "Bakso Beresonansi dan Misteri Petir di Tengah Lapangan",
+      "path": "chatgpt/benda/Bakso/bakso-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.649682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-piano.md",
+      "title": "Konser Bakso dan Kekacauan Simfoni",
+      "path": "chatgpt/benda/Bakso/bakso-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.650184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pikiran.md",
+      "title": "Pikiran yang Terjebak di Warung Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.650184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pintu-gerbang.md",
+      "title": "Misteri Bakso dan Pintu Gerbang Berlapis Empat Belas",
+      "path": "chatgpt/benda/Bakso/bakso-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.650184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-piring-terbang.md",
+      "title": "Bakso Terbang dan Konspirasi Piring yang Hilang",
+      "path": "chatgpt/benda/Bakso/bakso-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.651476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pisau.md",
+      "title": "Warung Bakso dan Pisau Berpolitik",
+      "path": "chatgpt/benda/Bakso/bakso-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.651476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pistol-air.md",
+      "title": "Operasi Rahasia di Warung Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.652479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-pizza.md",
+      "title": "Konspirasi Bakso dan Pizza",
+      "path": "chatgpt/benda/Bakso/bakso-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.652479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-plester-luka.md",
+      "title": "Bakso Plester dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.652479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pohon-tertinggi.md",
+      "title": "Misteri Bakso di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Bakso/bakso-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.653829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-politik-nasional.md",
+      "title": "Konspirasi Bakso Nasional",
+      "path": "chatgpt/benda/Bakso/bakso-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.653829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pomade.md",
+      "title": "Rahasia Bakso Beraroma Pomade",
+      "path": "chatgpt/benda/Bakso/bakso-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.653829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-poster-pengumuman.md",
+      "title": "Poster Hilang dan Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.654829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-printer-makanan-3D.md",
+      "title": "Bakso 3D Cetakan Kesempurnaan",
+      "path": "chatgpt/benda/Bakso/bakso-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.655517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-procrastination.md",
+      "title": "Strategi Menghindari Prokrastinasi di Kedai Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.656227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-protein-shake.md",
+      "title": "Misteri Bakso Protein Shake di Gym Pak Sastro",
+      "path": "chatgpt/benda/Bakso/bakso-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.656227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-pupuk-kandang.md",
+      "title": "Sekolah Bakso dan Pupuk Kandang: Revolusi Kuliner dari Lahan Ternak",
+      "path": "chatgpt/benda/Bakso/bakso-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.656227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-putri-duyung.md",
+      "title": "Bakso dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Bakso/bakso-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.657635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-rakit.md",
+      "title": "Rakit Bakso dan Rahasia Sungai Miring",
+      "path": "chatgpt/benda/Bakso/bakso-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.657635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Bakso di Simpang Lima",
+      "path": "chatgpt/benda/Bakso/bakso-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.658734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rambut-palsu.md",
+      "title": "Bakso di Bawah Rambut Palsu",
+      "path": "chatgpt/benda/Bakso/bakso-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.658734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ramuan-minuman.md",
+      "title": "Ramuan Bakso yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bakso/bakso-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.658734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-ransum-makanan.md",
+      "title": "Operasi Rahasia Bakso Kalengan",
+      "path": "chatgpt/benda/Bakso/bakso-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.660318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rasa-malas.md",
+      "title": "Bakso Malas dan Filosofi Hidup yang Tak Sengaja Lahir di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Bakso/bakso-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.660318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-rasa-penasaran.md",
+      "title": "Misteri Bakso yang Tidak Pernah Bulat",
+      "path": "chatgpt/benda/Bakso/bakso-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.660318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-rasi-bintang.md",
+      "title": "Bakso Galaksi dan Misteri Langit Malam",
+      "path": "chatgpt/benda/Bakso/bakso-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.661334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rawa-yang-seram.md",
+      "title": "Bakso yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Bakso/bakso-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.661334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rejeki-nomplok.md",
+      "title": "Keajaiban Bakso dan Strategi Rejeki Nomplok",
+      "path": "chatgpt/benda/Bakso/bakso-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.662358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-reklamasi-pantai.md",
+      "title": "Konspirasi Bakso Pantai Pasir Plastik",
+      "path": "chatgpt/benda/Bakso/bakso-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.662358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rempah-rempah.md",
+      "title": "Kompetisi Rasa di Tengah Mangkuk",
+      "path": "chatgpt/benda/Bakso/bakso-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.663384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rental-kendaraan-aneh.md",
+      "title": "Misteri Bakso Terbang dan Kendaraan Roda Tiga yang Selalu Mundur",
+      "path": "chatgpt/benda/Bakso/bakso-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.663384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-resep-nenek.md",
+      "title": "Resep Bakso Nenek dan Rahasia Klub Sore Kamis",
+      "path": "chatgpt/benda/Bakso/bakso-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.664417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-restoran.md",
+      "title": "Bakso Rahasia Restoran Pak Joko",
+      "path": "chatgpt/benda/Bakso/bakso-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.664417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-ribuan-akun-gmail.md",
+      "title": "Konspirasi Bakso dan Gmail Sang Maestro Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.664417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-robot.md",
+      "title": "Kompetisi Bakso Robotik Nasional",
+      "path": "chatgpt/benda/Bakso/bakso-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.665451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-rumah-kosong.md",
+      "title": "Rumah Kosong dan Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.665451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-rusa.md",
+      "title": "Bakso Rusa dan Misteri Kuah Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.666478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sambal-pedas.md",
+      "title": "Bakso Terakhir di Klaten",
+      "path": "chatgpt/benda/Bakso/bakso-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.666478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Bakso dan Rahasia Kuah Legendaris",
+      "path": "chatgpt/benda/Bakso/bakso-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.667505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sarung-tangan.md",
+      "title": "Kompetisi Kuliner Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.668000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-science-fiction.md",
+      "title": "Konspirasi Bakso dan Rahasia Planet B-42",
+      "path": "chatgpt/benda/Bakso/bakso-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.668712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sejarah.md",
+      "title": "Bakso Rahasia di Balik Revolusi",
+      "path": "chatgpt/benda/Bakso/bakso-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.668712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Bakso yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.669714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-selfie.md",
+      "title": "Bakso Selfie dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.669714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-semak-belukar.md",
+      "title": "Konspirasi Semak Belukar dan Bakso Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.670477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-semboyan-perusahaan.md",
+      "title": "Bakso Revolusi dan Semboyan Perusahaan yang Merubah Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.670477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-senapan-mainan.md",
+      "title": "Perang Bakso di Taman Kota",
+      "path": "chatgpt/benda/Bakso/bakso-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.671509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-seniman-jalanan.md",
+      "title": "Bakso dan Kisah Agung Seniman Jalanan",
+      "path": "chatgpt/benda/Bakso/bakso-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.671509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Bakso Berhak Tinggi di Taman Kota",
+      "path": "chatgpt/benda/Bakso/bakso-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.672360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Bakso Tercepat di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.672360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Konspirasi Bakso Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.673271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-serangan-hama.md",
+      "title": "Invasi Rayap dan Dilema Bakso Sedunia",
+      "path": "chatgpt/benda/Bakso/bakso-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.673271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-serangga.md",
+      "title": "Restoran Bakso Khayalan dan Koloni Serangga yang Ambisius",
+      "path": "chatgpt/benda/Bakso/bakso-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.674273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-siaran-radio.md",
+      "title": "Bakso FM dan Misteri Siaran Dini Hari",
+      "path": "chatgpt/benda/Bakso/bakso-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.674273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sinar-laser.md",
+      "title": "Restoran Bakso Laser dan Masalah Kecil di Sudut Kota",
+      "path": "chatgpt/benda/Bakso/bakso-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.674273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-singkongubi.md",
+      "title": "Misteri Bakso Singkong di Desa Kacau Jaya",
+      "path": "chatgpt/benda/Bakso/bakso-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.675519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-sinyal-asap.md",
+      "title": "Perang Dingin Bakso dan Sinyal Asap",
+      "path": "chatgpt/benda/Bakso/bakso-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.675519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sirkus.md",
+      "title": "Bakso dan Sirkus yang Tidak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.676635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sistem-operasi-DOS.md",
+      "title": "Bakso DOS dan Keajaiban di Warung Pak Tarmo",
+      "path": "chatgpt/benda/Bakso/bakso-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.676635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Bakso: Kasus Misterius di Kedai Pak Karto",
+      "path": "chatgpt/benda/Bakso/bakso-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.678261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-skripsi-mahasiswa.md",
+      "title": "Bakso dan Skripsi Mahasiswa: Sebuah Konspirasi Akademik",
+      "path": "chatgpt/benda/Bakso/bakso-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.678261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-soto-jenis-baru.md",
+      "title": "Pilihan Rasional di Era Bakso dan Soto Baru",
+      "path": "chatgpt/benda/Bakso/bakso-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.678261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sound-effects.md",
+      "title": "Bakso Bersuara: Revolusi Kuliner atau Kesalahan Teknologi?",
+      "path": "chatgpt/benda/Bakso/bakso-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.679522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-spidol-warna.md",
+      "title": "Kompetisi Bakso dan Spidol yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.679522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia Bakso Misterius dan Studi Tur yang Tidak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.680529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Hewan di Warung Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.681001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-suara-bising.md",
+      "title": "Suara Bising di Balik Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.681001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-suara-jangkrik.md",
+      "title": "Misteri Bakso dan Konferensi Jangkrik Malam Hari",
+      "path": "chatgpt/benda/Bakso/bakso-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.682093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sumber-energi.md",
+      "title": "Revolusi Energi Bakso",
+      "path": "chatgpt/benda/Bakso/bakso-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.682093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sumpit.md",
+      "title": "Kompetisi Bakso dan Sumpit yang Nyaris Membuat Dunia Meledak",
+      "path": "chatgpt/benda/Bakso/bakso-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.682093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sungai.md",
+      "title": "Strategi Bakso untuk Menjinakkan Sungai",
+      "path": "chatgpt/benda/Bakso/bakso-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.683095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-sunyi-senyap.md",
+      "title": "Bakso dan Misteri Keheningan Warung Pak Gondrong",
+      "path": "chatgpt/benda/Bakso/bakso-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.683095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-supermarket.md",
+      "title": "Bakso Supermarket dan Konspirasi Harga Diskon",
+      "path": "chatgpt/benda/Bakso/bakso-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.684286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-supernova-bintang.md",
+      "title": "Bakso Supernova dan Teori Hidangan Semesta",
+      "path": "chatgpt/benda/Bakso/bakso-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.684286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-surat-dalam-botol.md",
+      "title": "Sekolah Bakso dan Misteri Botol di Tepi Danau",
+      "path": "chatgpt/benda/Bakso/bakso-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.684286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-surplus-panen.md",
+      "title": "Revolusi Bakso di Desa Sukapenuh",
+      "path": "chatgpt/benda/Bakso/bakso-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.685288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-suvenir-wisata.md",
+      "title": "Misteri Bakso dan Magnet Kulkas Berwajah Ronaldo",
+      "path": "chatgpt/benda/Bakso/bakso-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.685288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-taman-bunga-liar.md",
+      "title": "Bakso dan Bunga: Sebuah Konspirasi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Bakso/bakso-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.685288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tambak-ikan.md",
+      "title": "Tambak Ikan dan Bakso Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.686529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tanaman-karnivora.md",
+      "title": "Misteri Bakso dan Tanaman Karnivora",
+      "path": "chatgpt/benda/Bakso/bakso-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.687243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-tanaman-langka.md",
+      "title": "Misteri Bakso dan Flora Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.687746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Bakso GMO dan Revolusi di Ladang Tomat",
+      "path": "chatgpt/benda/Bakso/bakso-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.687746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tanda-baca-tambahan.md",
+      "title": "Bakso Tanda Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.687746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tanda-tangan.md",
+      "title": "Konspirasi Bakso dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.689164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tarian-hujan.md",
+      "title": "Bakso dan Hujan: Sebuah Komedi dengan Kuah Kehidupan",
+      "path": "chatgpt/benda/Bakso/bakso-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.689164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tas-belanja.md",
+      "title": "Bakso dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Bakso/bakso-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.689164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tata-bahasa.md",
+      "title": "Bakso yang Gramatikal",
+      "path": "chatgpt/benda/Bakso/bakso-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.690661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-teka-teki.md",
+      "title": "Misteri Bakso Hilang di Warung Bu Siti",
+      "path": "chatgpt/benda/Bakso/bakso-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.690661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-telegram.md",
+      "title": "Bakso Telegram Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.691667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-telepati.md",
+      "title": "Bakso Telepati dan Misteri Sinyal Pikiran",
+      "path": "chatgpt/benda/Bakso/bakso-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.692248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-telur-mata-sapi.md",
+      "title": "Kompetisi Bakso dan Telur Mata Sapi Paling Filosofis",
+      "path": "chatgpt/benda/Bakso/bakso-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.692807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tenaga-nuklir.md",
+      "title": "Bakso Nuklir dan Misteri Koki Berjas Hazmat",
+      "path": "chatgpt/benda/Bakso/bakso-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.693320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-teropong.md",
+      "title": "Misteri Bakso dan Teropong di Kota Pinggiran",
+      "path": "chatgpt/benda/Bakso/bakso-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.693802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-tersandung.md",
+      "title": "Bakso, Kecelakaan, dan Revolusi Restoran",
+      "path": "chatgpt/benda/Bakso/bakso-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.694663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tidur.md",
+      "title": "Misteri Bakso Tidur di Warung Pak Jono",
+      "path": "chatgpt/benda/Bakso/bakso-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.694663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-toko-buku-loak.md",
+      "title": "Bakso Misterius dan Toko Buku Yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Bakso/bakso-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.694663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-tokoh-figuran.md",
+      "title": "Misteri Bakso dan Figurannya",
+      "path": "chatgpt/benda/Bakso/bakso-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.696344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Bakso Pilihan dan Dilema Tombol Setuju",
+      "path": "chatgpt/benda/Bakso/bakso-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.696344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-traktiran.md",
+      "title": "Trik Rahasia di Balik Bakso Traktiran",
+      "path": "chatgpt/benda/Bakso/bakso-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.697345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-traktor.md",
+      "title": "Traktor Bakso Mobilisasi Revolusi Kuliner",
+      "path": "chatgpt/benda/Bakso/bakso-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.697345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-trenggiling.md",
+      "title": "Bakso dan Trenggiling: Petualangan Lucu",
+      "path": "chatgpt/benda/Bakso/bakso-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.697345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-tulisan-sandi.md",
+      "title": "Misteri Bakso dan Kode Rahasia",
+      "path": "chatgpt/benda/Bakso/bakso-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.698735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Bakso Legendaris Pak Gunadi",
+      "path": "chatgpt/benda/Bakso/bakso-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.698735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-udara-pegunungan.md",
+      "title": "Misteri Bakso Gunung dan Udara yang Terlalu Segar",
+      "path": "chatgpt/benda/Bakso/bakso-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.699737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan Bakso Nasional",
+      "path": "chatgpt/benda/Bakso/bakso-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.699737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-vampir.md",
+      "title": "Bakso di Tengah Malam dan Vampir yang Takut Knalpot",
+      "path": "chatgpt/benda/Bakso/bakso-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.699737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-vitamin-C.md",
+      "title": "Sekte Bakso Citrus yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Bakso/bakso-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.701125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-waktu.md",
+      "title": "Bakso dan Jam Dinding yang Terlambat",
+      "path": "chatgpt/benda/Bakso/bakso-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.701675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-warung-pojok.md",
+      "title": "Bakso Rahasia Warung Pojok",
+      "path": "chatgpt/benda/Bakso/bakso-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.701675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Bakso dan Werewolf Malam Jumat",
+      "path": "chatgpt/benda/Bakso/bakso-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.702678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-wisata-alam.md",
+      "title": "Keajaiban Bakso Vulkanik dan Rahasia Taman Nasional",
+      "path": "chatgpt/benda/Bakso/bakso-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.703063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-wisata-kota.md",
+      "title": "Misteri Bakso Lintas Wisata Kota",
+      "path": "chatgpt/benda/Bakso/bakso-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.703573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bakso-zebra.md",
+      "title": "Zebra yang Mencari Bakso Sempurna",
+      "path": "chatgpt/benda/Bakso/bakso-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.703573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bakso-zombie.md",
+      "title": "Misteri Bakso Hidup di Kota Tiga Rasa",
+      "path": "chatgpt/benda/Bakso/bakso-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.703573+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1638,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1638,
+  "lastUpdated": "2025-05-09T03:20:34.330306+00:00"
+}

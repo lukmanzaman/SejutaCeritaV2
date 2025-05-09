@@ -1,0 +1,3512 @@
+{
+  "name": "Poster Pengumuman",
+  "path": "chatgpt/benda/Poster Pengumuman",
+  "files": [
+    {
+      "name": "poster-pengumuman-Ayam.md",
+      "title": "Poster Ajaib dan Pemberontakan Ayam di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.563928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Balon-Udara.md",
+      "title": "Lomba Poster dan Balon Udara Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.564929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Poster Pengumuman Ajaib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.566005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Bantal-Guling.md",
+      "title": "Pengumuman Hilang dan Misteri Bantal Guling",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.566005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Batu-Bata.md",
+      "title": "Batu Bata yang Mengubah Kampung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.567182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Bawang-Putih.md",
+      "title": "Bawang Putih, Poster Pengumuman, dan Kompetisi yang Tidak Disangka",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.567586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Bebek.md",
+      "title": "Misteri Poster Hilang dan Bebek yang Tidak Terlalu Peduli",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.568347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Beras.md",
+      "title": "Jejak Beras dan Poster Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.568347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Botol-Kaca.md",
+      "title": "Kejadian di Balik Poster Pengumuman dan Botol Kaca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.568347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Buku-Catatan.md",
+      "title": "Rahasia Besar di Balik Poster Pengumuman dan Buku Catatan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.569349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Bunga-Mawar.md",
+      "title": "Poster Pengumuman dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.570107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Cendol.md",
+      "title": "Misteri Poster Pengumuman dan Kompetisi Cendol Terheboh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.570107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Cermin.md",
+      "title": "Misteri Poster Pengumuman yang Mencurigakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.570107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Cokelat-Batangan.md",
+      "title": "Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.571186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Daftar-belanja.md",
+      "title": "Poster Buronan dan Daftar Belanja yang Terselip",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.571954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Dasi-Kupu-kupu.md",
+      "title": "Dialektika Poster Pengumuman dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.571954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Donat.md",
+      "title": "Poster Pengumuman Hilang dan Konspirasi Donat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.572861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Drama-Radio.md",
+      "title": "Radio Hilang Poster Mencurigakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.572861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Ember-air.md",
+      "title": "Rahasia Poster Pengumuman dan Ember Air yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.573820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Gamelan.md",
+      "title": "Misteri Poster Gamelan Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.573820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Gelas.md",
+      "title": "Misteri Gelas dan Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.573820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Gudang.md",
+      "title": "Misteri Poster Gudang dan Wajah Orang Tersenyum",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.573820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Halaman-rumah.md",
+      "title": "Misteri Poster Pengumuman di Halaman Rumah Pak Darmin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.575191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Ikan-tuna.md",
+      "title": "Poster Hilang dan Ikan Tuna yang Terlalu Keren",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.575191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Jalan-Setapak.md",
+      "title": "Misteri Besar di Jalan Setapak Pinggir Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.576562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Jam-Dinding.md",
+      "title": "Jam Dinding dan Poster Pengumuman yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.576562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Jendela.md",
+      "title": "Pengumuman yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.577403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Jeruk.md",
+      "title": "Jeruk Hilang di Balik Poster",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.577403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kacang.md",
+      "title": "Misteri Kacang dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.577403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kalkulator.md",
+      "title": "Kalkulator, Poster Pengumuman, dan Kekacauan di Balik Kantor Kelurahan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.578406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kambing.md",
+      "title": "Petualangan Poster dan Kambing yang Tidak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.579499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kasur.md",
+      "title": "Misteri Kasur yang Menghilang dan Poster Pengumuman yang Tidak Efektif",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.579499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kebun-binatang.md",
+      "title": "Rahasia Besar Poster Pengumuman di Kebun Binatang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.580519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Keju.md",
+      "title": "Keju yang Hilang dan Poster yang Tak Ada Hubungannya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.580519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kendi-Tanah-Liat.md",
+      "title": "Poster Pengumuman dan Kendi Tanah Liat: Sebuah Kisah Absurd di Balik Lomba Tradisional",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.581543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Poster Pengumuman Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.581543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kerajinan-tangan.md",
+      "title": "Misteri Poster Pengumuman yang Tak Pernah Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.582671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Keranjang.md",
+      "title": "Misteri Keranjang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.582671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kereta-Api.md",
+      "title": "Poster Hilang di Jalur Kereta Api",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.583495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kertas.md",
+      "title": "Poster Pengumuman untuk Sesuatu yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.583495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kipas-Angin.md",
+      "title": "Pengumuman yang Berputar dan Kipas yang Selalu Benar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.583495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kopi-Bubuk.md",
+      "title": "Poster Ajaib dan Bubuk Misterius di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.584498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Korek-Api.md",
+      "title": "Korek Api yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.584498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Kue-lebaran.md",
+      "title": "Misteri Poster Hilang dan Kue Lebaran yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.585690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Kunci-Gembok.md",
+      "title": "Rencana Revolusi Kunci Gembok",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.586215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Lampu-Minyak.md",
+      "title": "Misteri Poster Pengumuman yang Tidak Pernah Terbaca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.586215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Lem-Uhu.md",
+      "title": "Poster Pengumuman yang Menolak Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.587171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Lilin.md",
+      "title": "Misteri Poster Hilang dan Lilin yang Terlalu Nyala",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.587171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berdenting",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.588173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Madu-Murni.md",
+      "title": "Misteri Poster dan Strategi Madu Murni",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.588173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Mainan-Anak-anak.md",
+      "title": "Misteri Poster Hilang dan Boneka Beruang yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.588173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Mangga.md",
+      "title": "Konspirasi Mangga di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.589428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Meja.md",
+      "title": "Pengumuman Meja yang Sangat Penting",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.589428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Menu-sarapan.md",
+      "title": "Sarapan Misterius di Papan Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.589428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Mie-Instan.md",
+      "title": "Misteri Poster Pengumuman dan Kompetisi Mie Instan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.590739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Nanas-Kaleng.md",
+      "title": "Kompetisi Poster Pengumuman dan Kasus Misterius Nanas Kaleng",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.590739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Nyamuk.md",
+      "title": "Nyamuk yang Menuntut Perhatian",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.590739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Obeng.md",
+      "title": "Pengumuman Hilangnya Obeng yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.591945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Oreo.md",
+      "title": "Konspirasi Oreo dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.593031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Pakan-Ternak.md",
+      "title": "Kampanye Poster dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.593031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Paku.md",
+      "title": "Sebuah Pengumuman dan Sebuah Paku yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.594033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Panci.md",
+      "title": "Poster Pengumuman yang Membingungkan dan Misteri Panci Menghilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.594033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Patung.md",
+      "title": "Patung dan Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.594033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Pelelangan.md",
+      "title": "Pelelangan Poster Pengumuman Terkutuk di Balai Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.595302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Permen-Karet.md",
+      "title": "Misteri Poster Hilang dan Permen Karet Kebingungan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.595884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Piring.md",
+      "title": "Piring yang Hilang dan Poster Pengumuman yang Terlalu Jujur",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.595884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Pisang.md",
+      "title": "Pisang untuk Semua Poster Tak Ada Pengecualian",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.595884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Pohon-kelapa.md",
+      "title": "Poster Hilang dan Pohon Kelapa Berbicara (Secara Figuratif)",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.597384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Roti-Bakar.md",
+      "title": "Pengumuman Besar Roti Panggang Terakhir",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.598302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Roti-Tawar.md",
+      "title": "Saat Poster Pengumuman dan Roti Tawar Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.598302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sabun.md",
+      "title": "Sabun dan Poster yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.599305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sandal-Jepit.md",
+      "title": "Poster Pengumuman Hilang dan Sandal Jepit Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.599305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sapi.md",
+      "title": "Poster Hilang dan Misteri Sapi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.599305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sapu-Lidi.md",
+      "title": "Kompetisi Sapu Lidi dan Misteri Poster Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.600777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Selai-Kacang.md",
+      "title": "Selai Kacang, Poster Pengumuman, dan Misteri Sejagat Kantor",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.601292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Selang-Air.md",
+      "title": "Misteri Poster Hilang di Desa Selang Air",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.601292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Semangka.md",
+      "title": "Misteri Poster Pengumuman dan Semangka Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.602294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Sendok-garpu.md",
+      "title": "Misteri Poster Pengumuman dan Sendok Garpu Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.602739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sepatu.md",
+      "title": "Misteri Poster Hilang dan Sepatu Penuh Debu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.602739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Setrika.md",
+      "title": "Misteri Poster Pengumuman di Laundry Kota Kecil",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.602739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Sikat-Gigi.md",
+      "title": "Misi Poster Hilang dan Sikat Gigi yang Memecahkan Misteri",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.603740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Sisir.md",
+      "title": "Kejadian Aneh di Jalan Rambut Lurus",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.603740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Sofa.md",
+      "title": "Kasus Poster Pengumuman dan Sofa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.604939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Sosis.md",
+      "title": "Misteri Sosis dan Poster Pengumuman yang Terlalu Jujur",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.604939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Sprei.md",
+      "title": "Misteri Poster Pengumuman dan Sprei yang Menggemparkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.605827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Susu-Kaleng.md",
+      "title": "Perjuangan Absurditas di Balik Poster Pengumuman dan Susu Kaleng",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.605827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Tanaman-hias.md",
+      "title": "Poster Pengumuman dan Tanaman Hias yang Mengubah Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.606829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Tas-Sekolah.md",
+      "title": "Poster Pengumuman Hilang dan Tas Sekolah yang Bersalah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.607378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Teh-Hijau.md",
+      "title": "Poster Pengumuman dan Misteri Teh Hijau",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.607378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Telur-Asin.md",
+      "title": "Petualangan Poster dan Telur Asin di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.608382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.608382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Terompet.md",
+      "title": "Festival Terompet dan Poster Yang Tidak Sengaja Menggulingkan Pemerintahan Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.609382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Poster yang Terlalu Banyak Huruf Kecilnya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.609382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-Uang-receh.md",
+      "title": "Poster Pengumuman dan Misteri Uang Receh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.610586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Udang-Goreng.md",
+      "title": "Udang Goreng yang Membuat Revolusi Poster",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.611168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Wortel.md",
+      "title": "Misteri Besar di Balik Poster dan Wortel",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.611686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-Yoghurt.md",
+      "title": "Misteri Poster Hilang dan Yogurt yang Mengguncang Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.611686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-action-figure.md",
+      "title": "Pengumuman Penting dan Insiden di Toko Mainan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.612695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-akrobat.md",
+      "title": "Festival Akrobatik dan Poster yang Tak Pernah Jelas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.612695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-akuarium.md",
+      "title": "Misteri Poster Hilang di Akuarium Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.613804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-album-foto.md",
+      "title": "Konspirasi Besar di Balik Poster Pengumuman Hilangnya Album Foto",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.614444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-alien-miskroskopis.md",
+      "title": "Poster yang Hilang dan Alien yang Terlalu Kecil untuk Peduli",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.614444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-alternatif-dari-internet.md",
+      "title": "Poster Pengumuman yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.615465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-alun-alun.md",
+      "title": "Pengumuman Hilangnya Sepatu di Alun-Alun",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.615863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-alur-cerita.md",
+      "title": "Poster Pengumuman yang Membingungkan di Balai Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.615863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-anggota-DPR.md",
+      "title": "Poster Pengumuman Misterius di Ruang Sidang DPR",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.616865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-angin-ribut.md",
+      "title": "Pengumuman yang Terbang Bersama Angin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.616865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-angin.md",
+      "title": "Poster Pengumuman Yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.616865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-anjing-laut.md",
+      "title": "Poster Hilang dan Seekor Anjing Laut yang Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.618257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-arsip-digital.md",
+      "title": "Poster Hilang dan Arsip Digital yang Nyaris Robotik",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.618782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.619361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-asam-cuka.md",
+      "title": "Poster Pengumuman dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.620051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-asuransi-yang-tidak-umum.md",
+      "title": "Poster Misterius dan Asuransi Anti-Kejadian",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.620787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-audisi-superhero.md",
+      "title": "Ketika Audisi Superhero Menjadi Kompetisi Masak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.620787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-awan-mendung.md",
+      "title": "Pengumuman Lomba Poster di Tengah Kejadian Cuaca yang Ajaib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.620787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-ayam-goreng.md",
+      "title": "Misteri Poster Ayam Goreng",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.622261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-badai-salju.md",
+      "title": "Poster Pengumuman dan Salju yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.622261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bajak-laut.md",
+      "title": "Bajak Laut dan Poster yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.623696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-baju-baru.md",
+      "title": "Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.624201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-baju-bekas.md",
+      "title": "Misteri Poster dan Baju Bekas di Gang Tiga Belas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.624856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-baju-hazmat.md",
+      "title": "Poster Pengumuman dan Pria di Baju Hazmat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.625448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bakso.md",
+      "title": "Poster Hilang dan Bakso yang Menggelegar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.625968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-balsem-gosok.md",
+      "title": "Misteri Hilangnya Poster dan Aroma Menthol yang Menghantui",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.626539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-banjir.md",
+      "title": "Poster Hilang yang Tenggelam",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.626539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Toko Online yang Menjual Poster Pengumuman Ajaib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.626539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-barang-retro.md",
+      "title": "Poster Pengumuman dan Radio Antik yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.628015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-barang-teraneh-yang-dijual-online.md",
+      "title": "Penawaran Aneh di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.628834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bayangan.md",
+      "title": "Ketika Bayangan Memiliki Agenda Tersembunyi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.629482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-bedak-talkum.md",
+      "title": "Poster Hilang dan Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.630052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bekal-makanan.md",
+      "title": "Poster Ajaib dan Bekal yang Terlupakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.630604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-bekal-piknik.md",
+      "title": "Piknik, Poster, dan Kekacauan yang Nyaris Terorganisasi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.630604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-belalang.md",
+      "title": "Poster Hilang dan Liga Belalang Pemarah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.630604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-belanja-bulanan.md",
+      "title": "Diskon Gila dan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.632040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-benda-luar-angkasa-supermassive.md",
+      "title": "Poster Pengumuman dan Lubang Hitam yang Salah Paham",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.632040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-berenang.md",
+      "title": "Ketika Poster Pengumuman Menyelamatkan Dunia Renang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.633065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-berita-dunia.md",
+      "title": "Ketika Poster dan Berita Dunia Bertabrakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.633586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-berjalan-mundur.md",
+      "title": "Klub Jalan Mundur dan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.634169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-berkedip.md",
+      "title": "Poster Berkedip dan Rahasia Kantor Pos",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.634729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-berkemah.md",
+      "title": "Misteri Poster Pengumuman di Tengah Perkemahan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.635347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-berkeringat.md",
+      "title": "Misteri Poster Pengumuman dan Kompetisi Berkeringat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.635857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-berlari.md",
+      "title": "Kejar-Kejaran Poster Pengumuman di Taman Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.635857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bernyanyi.md",
+      "title": "Konser Misterius di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.635857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bersih-bersih-mingguan.md",
+      "title": "Misteri Poster dan Filosofi Sapu Lantai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.637375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-bersin.md",
+      "title": "Poster Pengumuman yang Mengubah Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.637960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-beruang.md",
+      "title": "Poster Hilang dan Beruang yang Sangat Sibuk",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.638516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bicara-cepat.md",
+      "title": "Lomba Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.639077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bintang-jatuh.md",
+      "title": "Pengumuman Mencari Bintang Jatuh yang Tersesat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.639582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bintang-laut.md",
+      "title": "Misteri Poster Hilang dan Bintang Laut yang Menuntut Haknya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.639582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-biografi.md",
+      "title": "Biografi Rahasia di Balik Poster Laundry",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.639582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bioluminescence.md",
+      "title": "Pengumuman yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.640976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-biskuit.md",
+      "title": "Biskuit Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.640976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-bisnis-kripto-abal-abal.md",
+      "title": "Poster yang Mengubah Arah Ekonomi Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.642236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bola-plastik.md",
+      "title": "Misteri Kehilangan Bola Plastik Terbesar di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.642236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-bonus-pembelian.md",
+      "title": "Kesepakatan Poster Pengumuman dan Bonus yang Terlalu Baik untuk Jadi Nyata",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.643239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-buah-ara.md",
+      "title": "Buah Ara, Poster Pengumuman, dan Konspirasi di Aula Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.643239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-buah-labu.md",
+      "title": "Kampanye Labu Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.644451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-buah-segar.md",
+      "title": "Kompetisi Poster dan Apel Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.644451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-budaya-amerika-americana.md",
+      "title": "Misteri Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.645540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-budaya-jepang.md",
+      "title": "Pengumuman Misterius di Kota Matsuyama",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.645540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-budaya-mesir-kuno.md",
+      "title": "Kucing Hilang di Mesir Kuno",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.647019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-budaya-mesopotamia-kuno.md",
+      "title": "Pengumuman Penting dari Dewan Ziggurat dan Misteri Poster Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.647544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-budaya-viking.md",
+      "title": "Pengumuman Hilangnya Helm Viking di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.648116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Paling Tidak Berguna dalam Sejarah Peradaban",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.648628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-bulan-purnama.md",
+      "title": "Poster Pengumuman Hilang di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.648628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-burung-bangau.md",
+      "title": "Bangau Dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.649558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-burung-merak.md",
+      "title": "Burung Merak dan Poster Pengumuman di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.649558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-burung-merpati-pos.md",
+      "title": "Merpati Pos yang Berambisi Jadi Direktur Pengumuman Publik",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.649558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-burung-pemakan-bangkai.md",
+      "title": "Pengumuman yang Mengubah Nasib Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.651233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-burung-unta.md",
+      "title": "Operasi Mahakarya Poster Burung Unta",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.651756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-cabai.md",
+      "title": "Pengumuman Cabai dan Revolusi yang Hampir Terjadi di Desa Pedaskulon",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.652346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-catatan-kecil.md",
+      "title": "Misteri Hilangnya Poster Besar dan Catatan Kecil Kacau",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.652855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-cegukan.md",
+      "title": "Krisis Cegukan di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.653480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-cerita-The-Lord-of-the-Rings.md",
+      "title": "Poster Lowongan Kerja dan Cincin Tak Terlihat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.653480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-cerita-pendek.md",
+      "title": "Poster yang Mengubah Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.653480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-cerobong-asap.md",
+      "title": "Cerobong Asap yang Mengiklankan Diri Sendiri",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.655061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Poster Pengumuman dan Wagyu Seharga Rumah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.655061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-danau.md",
+      "title": "Danau yang Mengiklankan Dirinya Sendiri",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.656063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-daur-ulang.md",
+      "title": "Poster Pengumuman dan Misteri Daur Ulang di Balik Gudang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.656610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-desain-font.md",
+      "title": "Desainer Font yang Terjebak dalam Kompetisi Poster Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.656610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-desain-logo.md",
+      "title": "Revolusi Poster Pengumuman dan Logo di Kota Tertib Spanduk",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.656610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-dinding-tembok.md",
+      "title": "Poster Pengumuman yang Mengubah Hidup Warga Gang Cendana",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.658066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-donasisumbangan.md",
+      "title": "Poster Misterius dan Donasi Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.658735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-dosen-filsafat.md",
+      "title": "Poster Terlarang di Koridor Fakultas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.658735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-drama-berseri.md",
+      "title": "Poster yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.658735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-drama-sekolah.md",
+      "title": "Drama Sekolah dan Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.660066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-drum-alat-musik.md",
+      "title": "Konspirasi Poster dan Drum yang Menggelegar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.660066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-ekonomi-global.md",
+      "title": "Poster Pengumuman Rahasia dan Kekacauan Ekonomi Global",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.661341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ensiklopedia.md",
+      "title": "Misteri Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.661889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-es-krim.md",
+      "title": "Misteri Es Krim dan Poster Pengumuman yang Tak Bisa Dipahami",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.662402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-es-teh.md",
+      "title": "Misteri Poster yang Membingungkan dan Es Teh yang Tak Pernah Diminum",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.662402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-etalase-toko.md",
+      "title": "Toko Sepatu dan Poster yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.663353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-fairytaledongeng.md",
+      "title": "Poster Pengumuman di Negeri Dongeng",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.663353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-fans-club.md",
+      "title": "Klub Pengagum Poster",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.664382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-fenomena-pasang-surut.md",
+      "title": "Gelombang Pengumuman Yang Mengguncang Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.664382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-film-berbiaya-murah.md",
+      "title": "Film Terburuk di Dunia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.664382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-film-kartun.md",
+      "title": "Poster Hilang Tak Bernyawa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.666154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-firaun-mesir.md",
+      "title": "Poster Pengumuman dan Firaun yang Terjebak di Era Modern",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.666154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-fosil.md",
+      "title": "Misteri Fosil yang Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.667107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-funitur-jenis-baru.md",
+      "title": "Kegaduhan di Balik Peluncuran Furnitur Revolusioner",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.667691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-galaksi-bintang.md",
+      "title": "Poster Hilang di Pasar Bintang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.668210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-game-komputer.md",
+      "title": "Poster Turnamen yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.668723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gang-kecil.md",
+      "title": "Gang Kecil dan Poster yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.668723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-garam-himalaya.md",
+      "title": "Strategi Rahasia Poster Pengumuman dan Garam Himalaya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.668723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-gas-mulia.md",
+      "title": "Misteri Poster Pengumuman dan Gas Mulia di Taman Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.669870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gaun-malam.md",
+      "title": "Poster yang Menantang Gaun",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.669870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-gaya-hidup-alternatif.md",
+      "title": "Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.671194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gaya-potongan-rambut.md",
+      "title": "Salon Rambut dan Poster Pengumuman yang Membawa Petaka",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.671710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gedung-bertingkat.md",
+      "title": "Lomba Panjat Gedung dan Poster yang Tidak Tahu Malu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.672223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-gelembung-sabun.md",
+      "title": "Poster Pengumuman dan Keajaiban Sabun",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.672223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-geografi.md",
+      "title": "Misteri Peta yang Tidak Bisa Dipahami",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.672223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-gerakan-lambat.md",
+      "title": "Kecepatan Lambat dan Poster yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.673734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gerhana-bulan.md",
+      "title": "Fenomena Poster Hilang di Malam Gerhana",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.673734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gerimis.md",
+      "title": "Poster Pengumuman yang Tak Terlihat di Tengah Hujan Gerimis",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.674736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-gitar.md",
+      "title": "Poster Gitar yang Memecahkan Masalah Parkir",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.674736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.676093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gosip-selebriti.md",
+      "title": "Konspirasi Poster Hilang dan Selebriti yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.676861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-gunung-berapi.md",
+      "title": "Hari Poster Pengumuman Nasional dan Misteri Gunung Berapi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.677458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-halilintar.md",
+      "title": "Poster Pengumuman dan Halilintar yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.677458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-halte-bus.md",
+      "title": "Misteri Poster Hilang di Halte Bus",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.678434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-hantu.md",
+      "title": "Poster Pengumuman dan Hantu yang Bekerja Part-Time",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.678434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-harapan.md",
+      "title": "Sebuah Poster dan Harapan di Balik Kisah yang Absurd",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.678434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-harmonika.md",
+      "title": "Harmonika Hilang di Balik Poster",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.679853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-harta-karun.md",
+      "title": "Harta Karun di Balik Poster yang Salah Cetak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.679853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-helm.md",
+      "title": "Helm dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.681072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-hewan-purba.md",
+      "title": "Lomba Lari Burung Dodo dan Poster yang Salah Cetak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.681652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-hujan-es.md",
+      "title": "Komplotan Poster dan Hujan Es di Hari yang Salah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.682224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-hukum-fisika.md",
+      "title": "Poster Pengumuman dan Keajaiban Hukum Fisika",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.682224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-huruf-huruf-baru-di-alfabet.md",
+      "title": "Poster Hilang dan Alfabet yang Melarikan Diri",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.683232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-hutan-lebat.md",
+      "title": "Pengumuman Hilang di Hutan yang Tidak Ada",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.683758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-hutan-yang-lebat.md",
+      "title": "Poster Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.683758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ikan-asin.md",
+      "title": "Poster Ajaib dan Ikan Asin Pemberontak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.683758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-ikan-hias.md",
+      "title": "Kompetisi Ikan Hias dan Poster Misterius di Balik Cerita",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.685439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ikan-hiu.md",
+      "title": "Poster Pengumuman yang Menyelamatkan Hiu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.685948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-ikan-mas.md",
+      "title": "Poster Pengumuman Hilang Ikan Mas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.685948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-isi-dompet.md",
+      "title": "Poster Pengumuman Hilang dan Dompet yang Penuh Rahasia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.686896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-isi-kulkas.md",
+      "title": "Pengumuman Penting dan Petualangan di Dalam Kulkas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.687456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-isyarat-tangan.md",
+      "title": "Kompetisi Isyarat Tangan dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.687456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-iuran-warga.md",
+      "title": "Poster Pengumuman Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.687456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-jalan-buntu.md",
+      "title": "Poster Misterius di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.688899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-jasa-pencucian.md",
+      "title": "Misteri Poster dan Laundry dengan Jasa Sampingan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.688899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-jejak-kaki.md",
+      "title": "Jejak Kaki dan Poster Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.690069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-joged-dangdut.md",
+      "title": "Poster Misterius dan Joget Dangdut di Balik Rahasia Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.690734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-junk-food.md",
+      "title": "Poster Ajaib dan Misteri Junk Food yang Menghilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.691305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kabut-tebal.md",
+      "title": "Poster Pengumuman di Tengah Kabut",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.691869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kacamata-baca.md",
+      "title": "Poster Pengumuman dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.692411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kacamata.md",
+      "title": "Misteri Poster Pengumuman dan Kacamata Tak Terlihat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.692921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kaligrafi.md",
+      "title": "Kelas Kaligrafi dan Poster Pengumuman Terkutuk",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.692921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kamus.md",
+      "title": "Kamus Hilang dan Poster Tak Berujung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.692921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kantin-sekolah.md",
+      "title": "Poster Misterius dan Revolusi Kantin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.694433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kantong-baju.md",
+      "title": "Misteri Poster yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.694999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kapal-karam.md",
+      "title": "Poster Pengumuman dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.694999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kapal-pesiar.md",
+      "title": "Misteri Poster Pengumuman di Kapal Pesiar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.695948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kapal-selam.md",
+      "title": "Poster Pengumuman yang Mengubah Jalur Kapal Selam",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.696459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-karakter-NPC.md",
+      "title": "Poster Hilang dan NPC yang Terlalu Serius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.697018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kaset-pita.md",
+      "title": "Misteri Poster dan Kaset Pita yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.697018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-keadaan-distopia.md",
+      "title": "Pemberitahuan Penting untuk Warga Kota Kertas",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.698242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-keadaan-utopia.md",
+      "title": "Poster Pengumuman dan Utopia yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.698242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kebahagiaan.md",
+      "title": "Poster Pengumuman Kebahagiaan yang Kontroversial",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.699248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kebijakan-pajak-baru.md",
+      "title": "Poster Pengumuman dan Kebijakan Pajak Cengkeh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.699836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kebingungan.md",
+      "title": "Misteri Poster Hilangnya Sesuatu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.700424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kebosanan.md",
+      "title": "Misteri Poster Hilang yang Membosankan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.700990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kebun-sayur.md",
+      "title": "Misteri Poster Pengumuman dan Kebun Sayur yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.700990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kecambah.md",
+      "title": "Kecambah yang Tidak Terduga di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.700990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kedinginan.md",
+      "title": "Poster Pengumuman Terakhir di Tembok Beku",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.702246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kegalauan.md",
+      "title": "Poster Misterius dan Kepanikan Kolektif di Jalan Mawar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.702993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kegiatan-merambah-pantai.md",
+      "title": "Poster Pengumuman Misterius dan Operasi Merambah Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.702993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kehabisan-persediaan.md",
+      "title": "Pengumuman Penting di Desa Kekurangan Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.704249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kehausan.md",
+      "title": "Poster Air dan Masalah Haus Terbesar di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.704845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kehidupan-santai.md",
+      "title": "Pengumuman yang Mengubah Filosofi Ngopi di Kafe Pak Jono",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.704845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kekenyangan.md",
+      "title": "Poster Pengumuman dan Misteri Kekenyangan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.704845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kelaparan.md",
+      "title": "Kampanye Poster Pengumuman yang Mengguncang Dunia Perut Kosong",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.706249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kelelawar.md",
+      "title": "Poster Hilang dan Kelelawar yang Tersinggung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.706249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kelomanghermit-crab.md",
+      "title": "Kelomang dan Poster yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.707328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kendang-alat-musik.md",
+      "title": "Konser Kendang yang Tertukar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.707910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kepanasan.md",
+      "title": "Poster Ajaib dan Pemuda Kepanasan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.708479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kepiting.md",
+      "title": "Poster Kepiting yang Mengubah Hari",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.708479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang dan Poster Pengumuman Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.709491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-keripik.md",
+      "title": "Poster Pengumuman dan Keripik yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.710063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kerupuk.md",
+      "title": "Kompetisi Kerupuk Terhebat dan Poster yang Salah Kaprah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.710063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kesepian.md",
+      "title": "Poster Pengumuman yang Menemukan Jiwanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.711331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kisah-petualangan.md",
+      "title": "Poster Pengumuman yang Mengubah Hidup Agus",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.711840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kliping-berita.md",
+      "title": "Klub Poster Hilang dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.712380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-koboi.md",
+      "title": "Petaka Poster di Kota Kaktus",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.712906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-koleksi-perangko.md",
+      "title": "Poster Hilang dan Perangko yang Meledak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.712906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kombinasi-warna.md",
+      "title": "Poster Pengumuman dan Drama Kombinasi Warna di Balik Kisahnya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.713974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-komputer-kuantum.md",
+      "title": "Pengumuman yang Mengacaukan Dunia Komputer Kuantum",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.713974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kopi-instan.md",
+      "title": "Ketika Poster Pengumuman dan Kopi Instan Mengubah Hari Biasa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.715334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kosmetik.md",
+      "title": "Rahasia di Balik Poster Pengumuman dan Lipstik Anti-Gravitasi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.715334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kota-bawah-tanah.md",
+      "title": "Ada Rahasia di Setiap Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.715334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kriteria-barang-mewah.md",
+      "title": "Poster Pengumuman itu Tidak Sebijak yang Anda Kira",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.716916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kuda-terbang.md",
+      "title": "Kuda Terbang Hilang di Tengah Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.717498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kuliner-ekstrim.md",
+      "title": "Festival Kacang Polong Terbang dan Poster Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.718010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang dan Poster Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.718524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-kura-kura.md",
+      "title": "Kura-Kura dan Poster Pengumuman: Kisah Hilangnya Seekor Pahlawan Lokal",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.718524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.718524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-lagu-pengantar-tidur.md",
+      "title": "Poster Pengumuman Hilang dan Lullaby yang Terlalu Berhasil",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.721204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-lampu-hemat-energi.md",
+      "title": "Perjalanan Epik Poster Pengumuman dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.721204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-lapangan-kosong.md",
+      "title": "Misteri Besar Lapangan Tak Berisi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.722291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lauk-pauk.md",
+      "title": "Lauk Pauk yang Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.723296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-laut-dalam.md",
+      "title": "Misteri Poster Hilang di Dasar Laut",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.724092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-lelucon.md",
+      "title": "Poster Pengumuman Yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.724092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lemari-besi.md",
+      "title": "Rahasia Poster Pengumuman yang Menempel di Lemari Besi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.724092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-libur-panjang.md",
+      "title": "Ketika Poster Pengumuman Menjadi Penyebab Revolusi Mini",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.725207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-lorong-bawah-tanah.md",
+      "title": "Misteri Poster Hilang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.725207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lukisan-abstrak.md",
+      "title": "Poster yang Hilang dan Abstraksi yang Gagal Dipahami",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.726769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lukisan-gua.md",
+      "title": "Misteri Pengumuman Hilang di Gua Purba",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.727342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.727952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-lupa.md",
+      "title": "Misteri Poster Pengumuman yang Lupa Diumumkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.728486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-makan.md",
+      "title": "Poster Pengumuman dan Rahasia Katering Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.728486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-makanan-fermentasi.md",
+      "title": "Festival Kimchi dan Poster Hilang yang Menghebohkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.729411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-mandi.md",
+      "title": "Poster Pengumuman di Tengah Buih Sabun",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.729411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-manusia-masa-depan.md",
+      "title": "Poster Pengumuman dan Peradaban yang Lupa Cara Baca",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.730587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-manusia-purba.md",
+      "title": "Ketika Poster Pengumuman Mengubah Peradaban",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.731075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-marketing.md",
+      "title": "Poster Pengumuman Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.731659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-martabak.md",
+      "title": "Poster Pengumuman dan Misteri Martabak Ganda",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.732168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-mata-uang-kuno.md",
+      "title": "Poster Pengumuman dan Misteri Uang Kuno",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.732675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-matahari-terbenam.md",
+      "title": "Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.733249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-matahari-terbit.md",
+      "title": "Sebuah Poster dan Matahari yang Terbit Terlalu Awal",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.733249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-matematika.md",
+      "title": "Persamaan Linier dan Poster Pengumuman Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.733249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-memasak.md",
+      "title": "Poster Pengumuman dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.734591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-membaca-terbalik.md",
+      "title": "Pengumuman Terbalik di Sudut Kota Tersesat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.734591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-membaca.md",
+      "title": "Poster yang Membuat Orang Membaca dengan Serius tapi Salah Paham",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.735718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-mengantuk.md",
+      "title": "Poster Pengumuman yang Membingungkan dan Kantuk yang Tak Tertahankan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.736461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-mengetik.md",
+      "title": "Ketika Poster Pengumuman Menjadi Penyebab Revolusi Kantor",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.736461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-menguap-ngantuk.md",
+      "title": "Poster Pengumuman yang Membuat Orang Menguap",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.737432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-mental-baja.md",
+      "title": "Poster yang Membuat Orang Menjadi Lebih Tangguh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.737432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-mikroskop.md",
+      "title": "Poster Pengumuman yang Memperbesar Masalah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.738447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-mimpi-buruk.md",
+      "title": "Pengumuman yang Menghantui Desa Kalut",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.738447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-mimpi.md",
+      "title": "Mimpi Yang Diumumkan Lewat Poster",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.738447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Miniatur Hewan Plastik dan Poster Pengumuman yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.740109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-minuman-non-alkohol.md",
+      "title": "Misteri Poster dan Lemonade Terlarang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.740687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-minuman-soda.md",
+      "title": "Kompetisi Minum Soda Teraneh di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.741193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-minyak-angin.md",
+      "title": "Poster Pengumuman dan Minyak Angin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.741728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Pusat Informasi dengan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.742309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-msg-monosodium-glutamat.md",
+      "title": "Misteri Poster Pengumuman dan Monosodium Glutamat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.742309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-mumi-mesir.md",
+      "title": "Misteri Poster Hilang dan Mumi Terlantar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.742309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-musik-instrumental.md",
+      "title": "Konser Sunyi yang Menggemparkan Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.743884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-musim-gugur.md",
+      "title": "Pengumuman Musim Gugur yang Mengejutkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.743884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-nada-musik.md",
+      "title": "Festival Pengumuman Nada Sumbang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.745024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-nafsu-makan.md",
+      "title": "Poster Aneh di Tembok Kantin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.745578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-nasi.md",
+      "title": "Kompetisi Nasi di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.746145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-naskah-kuno.md",
+      "title": "Misteri Poster yang Tak Pernah Ditempel oleh Siapa Pun",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.746145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-nelayan.md",
+      "title": "Nelayan, Poster, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.747138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-nostalgia.md",
+      "title": "Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.747647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-novel-klasik.md",
+      "title": "Poster Misterius dan Perburuan Novel Klasik yang Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.747647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-obat-batuk-sirup.md",
+      "title": "Pengumuman Sirup Batuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.748889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-obat-nyamuk.md",
+      "title": "Pengumuman Penting dan Serangan Nyamuk",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.749301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-olahraga-tinju.md",
+      "title": "Pertarungan Tinju Paling Ditunggu yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.749887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-otak-yang-cerdas.md",
+      "title": "Poster Pengumuman dan Konspirasi Otak Super",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.749887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Luar Biasa Kura-Kura dan Kambing Gunung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.749887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-papan-reklame.md",
+      "title": "Poster dan Papan Reklame yang Mengubah Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.751564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-paracetamol.md",
+      "title": "Poster Misterius dan Konspirasi Paracetamol",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.751564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pasar-tradisional.md",
+      "title": "Poster Ajaib yang Mengubah Nasib Pasar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.752590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pedang-plastik.md",
+      "title": "Perebutan Kursi Ketua RT dan Pedang Plastik Legendaris",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.752590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pejalan-kaki.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.753617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pelangi-sore.md",
+      "title": "Poster Pengumuman yang Mengubah Nasib Pelangi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.754226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pembaca-berita.md",
+      "title": "Pengumuman Rahasia dan Pembaca Berita Terlalu Bersemangat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.754752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-penemuan-bersejarah.md",
+      "title": "Poster Pengumuman dan Rahasia Fosil yang Melibatkan Kucing",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.754752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pengetahuan-trivia.md",
+      "title": "Poster Hilang dan Fakta Trivia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.755696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-penggemukan-ternak.md",
+      "title": "Poster yang Mengubah Masa Depan Peternakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.755696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-penghuni-apartemen.md",
+      "title": "Misteri Poster Hilang di Apartemen Melati",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.755696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-penghuni-gua.md",
+      "title": "Poster Pengumuman dan Kehebohan di Gua Batu Kapur",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.757136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-penjual-kaki-lima.md",
+      "title": "Misteri Poster dan Rahasia Pecel Ayam 4000 Watt",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.757136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-penyakit-karangan.md",
+      "title": "Misteri Penyakit Posteritis dan Kampanye Pengumuman Palsu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.758444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-penyu.md",
+      "title": "Poster Hilang yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.758444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-perang-makanan.md",
+      "title": "Perang Makanan di Balik Poster Pengumuman Besar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.759461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-perayaan-tahun-baru.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.760025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-perbaikan-jalan.md",
+      "title": "Misteri Poster Pengumuman dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.760560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-perbaikan-rumah.md",
+      "title": "Poster Pengumuman dan Renovasi Rumah yang Berakhir dengan Seekor Burung Merak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.761063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-percabangan-jalan-yang-membingungkan.md",
+      "title": "Poster Misterius dan Jalan yang Tak Menuju Kemana-Mana",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.761063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-perikanan.md",
+      "title": "Pengumuman Penting dan Ikan yang Menyesatkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.761063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-perisa-makanan-buatan.md",
+      "title": "Poster Misterius dan Aroma Rasa Stroberi Palsu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.762264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-perjalaman-antariksa.md",
+      "title": "Poster Pengumuman Besar dan Misi Antariksa yang Amat Sangat Tidak Direncanakan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.763154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-perjalanan-darat.md",
+      "title": "Poster Pengumuman Misterius dan Perjalanan Darat yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.763669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-perjalanan-laut.md",
+      "title": "Kapten dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.764248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-perjalanan-udara.md",
+      "title": "Kekacauan di Balik Poster Pengumuman: Panduan Tidak Resmi Perjalanan Udara",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.764765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-permainan-kartu.md",
+      "title": "Kebingungan di Kompetisi Kartu Paling Aneh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.764765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-permainan-sulap.md",
+      "title": "Poster Pengumuman dan Sulap yang Salah Kaprah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.764765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-permainan-ular-tangga.md",
+      "title": "Kompetisi Tangga Ular dan Misteri Poster yang Menginspirasi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.766268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-permen-coklat.md",
+      "title": "Misteri Poster dan Permen Coklat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.766268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-permen-rasa-baru.md",
+      "title": "Misteri Poster dan Permen Rasa Kambing Panggang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.767717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-persaingan-antar-kementrian.md",
+      "title": "Poster Misterius dan Persaingan Kementerian",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.768283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-persilangan-hewan-antar-spesies.md",
+      "title": "Poster Ajaib Persilangan Spesies yang Menghebohkan Lingkungan RT 06",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.768804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Lomba Poster Pengumuman dan Misteri Tumbuhan Hibrida",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.769317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pesawat-antik.md",
+      "title": "Poster Pengumuman dan Pesawat Antik yang Hampir Menangis",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.769830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pesta-tidak-jelas.md",
+      "title": "Misteri Poster Pengumuman dan Pesta yang Dicari Orang Tapi Tak Pernah Ditemukan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.770406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-peta-dunia.md",
+      "title": "Peta Dunia yang Kehilangan Arah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.770406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-petir-menyambar.md",
+      "title": "Poster Pengumuman dan Petir yang Sangat Berkomitmen",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.771530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-piano.md",
+      "title": "Konspirasi Piano dan Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.772066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pikiran.md",
+      "title": "Misteri Poster Pengumuman yang Mengontrol Pikiran",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.772662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pintu-gerbang.md",
+      "title": "Pengumuman di Pintu Gerbang dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.773212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-piring-terbang.md",
+      "title": "Poster Pengumuman dan Piring Terbang: Sebuah Misi yang Memusingkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.773731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pisau.md",
+      "title": "Misteri Pengumuman Pisau di Tengah Pasar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.773731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pistol-air.md",
+      "title": "Pengumuman Kehilangan yang Menyebabkan Kericuhan di Kantor Pos",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.773731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pizza.md",
+      "title": "Konspirasi Poster Pizza Gratis",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.775184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-plester-luka.md",
+      "title": "Poster Hilang dan Plester yang Tak Pernah Keluar dari Kotaknya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.775184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-pohon-tertinggi.md",
+      "title": "Misteri Poster Hilang di Pohon Tertinggi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.776544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-politik-nasional.md",
+      "title": "Strategi Poster Pengumuman dan Politik Nasional yang Keblinger",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.777127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pomade.md",
+      "title": "Kampanye Pomade dan Poster yang Mengguncang Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.777716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-printer-makanan-3D.md",
+      "title": "Teknologi Cetak Makanan dan Poster yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.778246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-procrastination.md",
+      "title": "Seni Menunda dan Poster yang Bicara Tanpa Bicara",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.778814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-protein-shake.md",
+      "title": "Kompetisi Protein Shake dan Poster Misterius di Ruang Tunggu Gym",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.779340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-pupuk-kandang.md",
+      "title": "Pengumuman Penting untuk Pupuk Kandang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.779340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-putri-duyung.md",
+      "title": "Poster Pengumuman dan Masalah Putri Duyung yang Tidak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.780548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rakit.md",
+      "title": "Poster Pengumuman dan Rakit Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.780548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Rambu dan Poster Mengguncang Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.781477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu Hilang di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.782066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ramuan-minuman.md",
+      "title": "Poster Ajaib dan Ramuan yang Salah Sasaran",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.782066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-ransum-makanan.md",
+      "title": "Karir di Dunia Poster dan Ransum: Panduan Menuju Kejayaan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.782066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rasa-malas.md",
+      "title": "Poster Pengumuman yang Mengubah Dunia (Tapi Hanya Sedikit)",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.783527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rasa-penasaran.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.783527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-rasi-bintang.md",
+      "title": "Zodiak dan Poster Penghilang Kucing",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.784617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rawa-yang-seram.md",
+      "title": "Misteri Poster Hilang di Rawa Berbau Jengkol",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.784617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rejeki-nomplok.md",
+      "title": "Poster Ajaib dan Uang yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.785833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-reklamasi-pantai.md",
+      "title": "Poster Pengumuman Misterius di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.786356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-rempah-rempah.md",
+      "title": "Kampanye Poster Pengumuman dan Misteri Rempah-Rempah Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.786935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-rental-kendaraan-aneh.md",
+      "title": "Poster Misterius dan Rental Kendaraan yang Tidak Lazim",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.787467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-resep-nenek.md",
+      "title": "Poster Misterius dan Reputasi Resep Nenek",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.787467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-restoran.md",
+      "title": "Poster Pengumuman Terlarang di Restoran Luar Biasa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.788493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ribuan-akun-gmail.md",
+      "title": "Rencana Besar Poster dan Gmail yang Menggegerkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.788493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-robot.md",
+      "title": "Robot dan Dilema Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.790729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-rumah-kosong.md",
+      "title": "Misteri Poster di Jalan Melati",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.791732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-rusa.md",
+      "title": "Rusa yang Hilang dan Poster Pengumuman yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.792942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sambal-pedas.md",
+      "title": "Sambal Pedas dan Poster Pengumuman Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.793947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Petualangan Poster Hilang dan Samurai yang Tersesat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.794704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sarung-tangan.md",
+      "title": "Sarung Tangan Hilang dan Poster Pengumuman yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.795243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-science-fiction.md",
+      "title": "Poster Pengumuman yang Menyebabkan Kepanikan Luar Angkasa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.795805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sejarah.md",
+      "title": "Poster yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.796344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sekolah-bagi-calon-supervillain.md",
+      "title": "Poster Pengumuman yang Mengubah Dunia Jahat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.796918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-selfie.md",
+      "title": "Poster Hilang dan Para Pecinta Selfie",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.796918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-semak-belukar.md",
+      "title": "Semak Belukar dan Poster yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.797951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-semboyan-perusahaan.md",
+      "title": "Strategi Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.797951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-senapan-mainan.md",
+      "title": "Senapan Mainan di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.797951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-seniman-jalanan.md",
+      "title": "Poster yang Hilang dan Seniman Jalanan dengan Ambisi Absurd",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.799723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sepatu-berhak-tinggi.md",
+      "title": "Sepatu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.800395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sepatu-roda.md",
+      "title": "Sepatu Roda dan Poster Pengumuman yang Mengacaukan Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.800925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Poster Pengumuman yang Mengubah Nasib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.800925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-serangan-hama.md",
+      "title": "Misteri Poster Pengusir Rayap dan Serangan Semut Raksasa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.802012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-serangga.md",
+      "title": "Poster Pengumuman Misterius dan Serangga Pengganggu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.802012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-siaran-radio.md",
+      "title": "Lomba Poster Aneh dan Siaran Radio Menggoyang Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.803130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sinar-laser.md",
+      "title": "Poster Pengumuman dan Sinar Laser di Balik Misteri Toko Fotokopi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.803651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-singkongubi.md",
+      "title": "Lomba Poster Pengumuman dan Misteri Singkong Terselip",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.803651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sinyal-asap.md",
+      "title": "Pertempuran Poster Pengumuman dan Sinyal Asap di Desa Tersembunyi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.804587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sirkus.md",
+      "title": "Poster Misterius dan Sirkus Tanpa Gajah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.805109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sistem-operasi-DOS.md",
+      "title": "Klub Komputer dan Poster Misteri yang Membuat Bingung",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.805109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sketsa-wajah.md",
+      "title": "Poster Pengumuman dan Sketsa Wajah yang Membingungkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.805109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-skripsi-mahasiswa.md",
+      "title": "Misteri Poster Hilang dan Skripsi Tak Pernah Usai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.806537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-soto-jenis-baru.md",
+      "title": "Poster Pengumuman dan Misteri Soto Sempurna",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.806537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sound-effects.md",
+      "title": "Misteri Poster Pengumuman Yang Tak Pernah Diumumkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.807721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-spidol-warna.md",
+      "title": "Poster yang Mengubah Sejarah Kantin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.808284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-studi-tur-murid-murid-SD.md",
+      "title": "Poster Misterius dan Studi Tur yang Nyaris Berakhir di Lautan Garam",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.808805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-suara-atau-jejak-hewan.md",
+      "title": "Misteri Poster Hilang dan Jejak Kambing yang Memusingkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.808805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-suara-bising.md",
+      "title": "Kehebohan Poster Hilang dan Simfoni Mesin Fotokopi",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.809799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-suara-jangkrik.md",
+      "title": "Fenomena Poster Misterius dan Jangkrik Filosofis di Balai Desa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.810366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sumber-energi.md",
+      "title": "Energi Poster dan Revolusi Kecil di Taman Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.810366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sumpit.md",
+      "title": "Misteri Lomba Makan Mi dan Poster Ajaib",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.810366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-sungai.md",
+      "title": "Sungai yang Terlalu Banyak Memberikan Pendapat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.811725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-sunyi-senyap.md",
+      "title": "Keheningan yang Tergantung di Papan Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.812345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-supermarket.md",
+      "title": "Poster Pengumuman yang Menyebabkan Kepanikan di Supermarket",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.812926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-supernova-bintang.md",
+      "title": "Poster Hilang dan Bintang Meledak",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.813601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-surat-dalam-botol.md",
+      "title": "Misi Rahasia Poster dan Botol",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.813601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-surplus-panen.md",
+      "title": "Ketika Poster Pengumuman Panen Berubah Jadi Krisis Nasional",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.814602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-suvenir-wisata.md",
+      "title": "Petualangan Poster Hilang di Taman Wisata Cumi-Cumi Ungu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.814602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-taman-bunga-liar.md",
+      "title": "Poster Pengumuman di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.815727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tambak-ikan.md",
+      "title": "Poster Hilang di Tambak yang Tidak Pernah Kehilangan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.815727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tanaman-karnivora.md",
+      "title": "Pengumuman Penting Tentang Tanaman yang Membuat Geger",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.817077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tanaman-langka.md",
+      "title": "Poster Ajaib dan Misteri Tanaman Langka",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.817638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Festival Panen Misterius dan Poster Berbahaya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.818230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tanda-baca-tambahan.md",
+      "title": "Poster Pengumuman yang Membingungkan dan Tanda Baca yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.818753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tanda-tangan.md",
+      "title": "Misteri Poster Pengumuman dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.819276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tarian-hujan.md",
+      "title": "Poster Pengumuman dan Tarian Hujan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.819276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tas-belanja.md",
+      "title": "Tas Belanja Misterius di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.819276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tata-bahasa.md",
+      "title": "Pengumuman yang Mengubah Dunia (Tata Bahasa)",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.820679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-teka-teki.md",
+      "title": "Misteri Poster Pengumuman Misterius di Balik Kue Keju Yang Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.820679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-telegram.md",
+      "title": "Operasi Poster Hilang Telegram Aneh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.821800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-telepati.md",
+      "title": "Telepati dan Poster Hilang yang Tidak Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.822308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-telur-mata-sapi.md",
+      "title": "Kompetisi Poster dan Telur Mata Sapi yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.822873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tenaga-nuklir.md",
+      "title": "Poster Misterius dan Reaktor Nuklir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.823403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-teropong.md",
+      "title": "Poster Pengumuman Dan Teropong Dalam Misteri Kontes Melihat Jarak Jauh",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.823986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tersandung.md",
+      "title": "Poster Misterius Dan Sandungan Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.824520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-tidur.md",
+      "title": "Pengumuman Tidur Terbaik di Dunia",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.824520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-toko-buku-loak.md",
+      "title": "Poster Pengumuman yang Mengubah Sejarah Perbukuan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.824520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tokoh-figuran.md",
+      "title": "Poster Hilang yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.826198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Poster Pengumuman Hilang dan Tombol Setuju yang Berbahaya",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.826717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-traktiran.md",
+      "title": "Poster yang Mengubah Hidup dan Traktiran yang Tak Terduga",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.827289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-traktor.md",
+      "title": "Kejadian Aneh di Balik Poster dan Traktor",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.827798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-trenggiling.md",
+      "title": "Trenggiling yang Terlalu Pintar untuk Poster Pengumuman",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.827798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-tulisan-sandi.md",
+      "title": "Poster Hilang yang Ternyata Tidak Hilang",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.827798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-turis-dari-planet-lain.md",
+      "title": "Pengumuman Aneh di Tengah Wisata Luar Biasa",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.829197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-udara-pegunungan.md",
+      "title": "Misteri Poster Hilang di Puncak Gunung Seribu Angin",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.829197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-ukiran-tangan.md",
+      "title": "Mistik Kampanye Poster dan Ukiran Misterius",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.830285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-vampir.md",
+      "title": "Poster Pengumuman yang Tak Disangka-Sangka",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.831359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-vitamin-C.md",
+      "title": "Konspirasi Poster dan Vitamin C",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.831359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-waktu.md",
+      "title": "Klub Pengumuman Tepat Waktu",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.832392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-warung-pojok.md",
+      "title": "Poster Pengumuman dan Warung Pojok",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.833047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Poster Hilang yang Membingungkan Kota Kecil",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.833047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-wisata-alam.md",
+      "title": "Misteri Poster Hilang di Hutan Rehat Jati",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.834067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "poster-pengumuman-wisata-kota.md",
+      "title": "Misteri Poster Pengumuman Wisata Kota yang Tak Terlihat",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.834067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-zebra.md",
+      "title": "Zebra dan Poster Pengumuman yang Menghebohkan",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.835274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "poster-pengumuman-zombie.md",
+      "title": "Lomba Poster dan Zombie di Balai Kota",
+      "path": "chatgpt/benda/Poster Pengumuman/poster-pengumuman-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:37.835842+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1760,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1760,
+  "lastUpdated": "2025-05-09T03:23:30.690027+00:00"
+}

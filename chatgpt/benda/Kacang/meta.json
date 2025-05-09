@@ -1,0 +1,3540 @@
+{
+  "name": "Kacang",
+  "path": "chatgpt/benda/Kacang",
+  "files": [
+    {
+      "name": "Kacang-Ayam.md",
+      "title": "Profesor, Kacang, dan Ayam yang Terlalu Logis",
+      "path": "chatgpt/benda/Kacang/Kacang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.894435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Balon-Udara.md",
+      "title": "Balon Udara, Kacang, dan Perjanjian yang Hampir Membawa Malapetaka",
+      "path": "chatgpt/benda/Kacang/Kacang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.894435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Kacang yang Tidak Pernah Menyerah",
+      "path": "chatgpt/benda/Kacang/Kacang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.895599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Bantal-Guling.md",
+      "title": "Konspirasi Kacang dan Bantal Guling",
+      "path": "chatgpt/benda/Kacang/Kacang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.896070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Batu-Bata.md",
+      "title": "Batu Bata dan Kacang Kacau di Kota Kecil",
+      "path": "chatgpt/benda/Kacang/Kacang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.896070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Bawang-Putih.md",
+      "title": "Misteri Kacang dan Bawang Putih di Tengah Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.897057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Bebek.md",
+      "title": "Konferensi Kacang dan Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.897057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Beras.md",
+      "title": "Perseteruan Epik Kacang dan Beras di Tengah Reputasi Nasi Goreng",
+      "path": "chatgpt/benda/Kacang/Kacang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.897057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Botol-Kaca.md",
+      "title": "Konspirasi Kacang dan Botol Kaca",
+      "path": "chatgpt/benda/Kacang/Kacang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.898439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Buku-Catatan.md",
+      "title": "Kacang yang Menulis Buku Catatan",
+      "path": "chatgpt/benda/Kacang/Kacang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.898439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Bunga-Mawar.md",
+      "title": "Kisah Kacang dan Bunga Mawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.898439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Cendol.md",
+      "title": "Konspirasi Rahasia di Balik Kacang dan Cendol",
+      "path": "chatgpt/benda/Kacang/Kacang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.899442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Cermin.md",
+      "title": "Misteri Kacang dan Cermin yang Berputar di Toko Serba Ada",
+      "path": "chatgpt/benda/Kacang/Kacang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.899442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Cokelat-Batangan.md",
+      "title": "Rahasia Kacang dan Cokelat Batangan di Balik Persekutuan Rahasia",
+      "path": "chatgpt/benda/Kacang/Kacang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.900533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Daftar-belanja.md",
+      "title": "Misteri Kacang dan Daftar Belanja yang Menyesatkan",
+      "path": "chatgpt/benda/Kacang/Kacang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.900533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Dasi-Kupu-kupu.md",
+      "title": "Misteri Kacang Filosofis dan Dasi Kupu-kupu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.901504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Donat.md",
+      "title": "Hari Ketika Kacang dan Donat Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.901504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Drama-Radio.md",
+      "title": "Kacang yang Tersandung Drama Radio",
+      "path": "chatgpt/benda/Kacang/Kacang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.902511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Ember-air.md",
+      "title": "Misteri Seember Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.902511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Gamelan.md",
+      "title": "Misteri Gamelan Kacang yang Bersuara Sendiri",
+      "path": "chatgpt/benda/Kacang/Kacang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.903574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Gelas.md",
+      "title": "Proyek Kacang Gelas yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.903574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Gudang.md",
+      "title": "Gudang Kacang dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.904523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Halaman-rumah.md",
+      "title": "Misteri Kacang di Halaman Rumah",
+      "path": "chatgpt/benda/Kacang/Kacang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.904523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Ikan-tuna.md",
+      "title": "Konspirasi Tuna dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.905467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Jalan-Setapak.md",
+      "title": "Misteri Filosofis di Jalan Setapak Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.905956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Jam-Dinding.md",
+      "title": "Sang Jam Dinding dan Kacang yang Tidak Mau Dikunyah",
+      "path": "chatgpt/benda/Kacang/Kacang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.905956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Jendela.md",
+      "title": "Konspirasi Kacang di Jendela Dapur",
+      "path": "chatgpt/benda/Kacang/Kacang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.906958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Jeruk.md",
+      "title": "Persekutuan Rahasia Kacang dan Jeruk",
+      "path": "chatgpt/benda/Kacang/Kacang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.906958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kalkulator.md",
+      "title": "Revolusi Kacang dan Kalkulator",
+      "path": "chatgpt/benda/Kacang/Kacang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.906958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kambing.md",
+      "title": "Kacang Kacau dan Konferensi Kambing",
+      "path": "chatgpt/benda/Kacang/Kacang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.908267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kasur.md",
+      "title": "Ketika Kacang Menyelesaikan Masalah Kasur",
+      "path": "chatgpt/benda/Kacang/Kacang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.908769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kebun-binatang.md",
+      "title": "Kekacauan Kacang di Kebun Binatang",
+      "path": "chatgpt/benda/Kacang/Kacang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.908769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Keju.md",
+      "title": "Persekongkolan Kacang dan Keju di Balik Layar Dapur",
+      "path": "chatgpt/benda/Kacang/Kacang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.908769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kendi-Tanah-Liat.md",
+      "title": "Rahasia Kendi Tanah Liat dan Kacang yang Melarikan Diri",
+      "path": "chatgpt/benda/Kacang/Kacang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.909771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kentang-Goreng.md",
+      "title": "Revolusi Kuliner Kacang Kentang Goreng",
+      "path": "chatgpt/benda/Kacang/Kacang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.909771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kerajinan-tangan.md",
+      "title": "Klub Kacang dan Seni yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.909771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Keranjang.md",
+      "title": "Misteri Keranjang Kacang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kacang/Kacang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.911010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kereta-Api.md",
+      "title": "Kacang-Kacang yang Mempengaruhi Jadwal Kereta",
+      "path": "chatgpt/benda/Kacang/Kacang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.911010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kertas.md",
+      "title": "Kacang dan Kertas dalam Kisah Detektif yang Membingungkan",
+      "path": "chatgpt/benda/Kacang/Kacang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.912413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kipas-Angin.md",
+      "title": "Misteri Kacang Terbang dan Kipas Angin Jenius",
+      "path": "chatgpt/benda/Kacang/Kacang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.912413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Kopi-Bubuk.md",
+      "title": "Persekutuan Rahasia Kacang dan Kopi Bubuk",
+      "path": "chatgpt/benda/Kacang/Kacang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.913274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Korek-Api.md",
+      "title": "Konspirasi Kacang dan Korek Api di Balik Meja Kantin",
+      "path": "chatgpt/benda/Kacang/Kacang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.913274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kue-lebaran.md",
+      "title": "Kacang Renyah dan Konspirasi Kue Lebaran",
+      "path": "chatgpt/benda/Kacang/Kacang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.914276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kunci-Gembok.md",
+      "title": "Misteri Kacang di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kacang/Kacang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.914677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Lampu-Minyak.md",
+      "title": "Misteri Kacang di Lampu Minyak",
+      "path": "chatgpt/benda/Kacang/Kacang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.915381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Lem-Uhu.md",
+      "title": "Kacang, Lem Uhu, dan Misteri Kursi Kantor yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.915381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Lilin.md",
+      "title": "Misteri Lilin yang Terlalu Filosofis dan Kacang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kacang/Kacang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.916415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Lonceng.md",
+      "title": "Misteri Kacang dan Lonceng yang Berbunyi di Tengah Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.916415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Madu-Murni.md",
+      "title": "Konspirasi Kacang dan Madu yang Mengguncang Dunia Perkebunan",
+      "path": "chatgpt/benda/Kacang/Kacang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.917487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Mainan-Anak-anak.md",
+      "title": "Lobi Kacang dan Revolusi Mainan",
+      "path": "chatgpt/benda/Kacang/Kacang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.918022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Mangga.md",
+      "title": "Kekacauan di Balik Kacang dan Mangga",
+      "path": "chatgpt/benda/Kacang/Kacang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.918022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Meja.md",
+      "title": "Konspirasi Kacang dan Meja",
+      "path": "chatgpt/benda/Kacang/Kacang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.918022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Menu-sarapan.md",
+      "title": "Misteri Sarapan Kacang yang Mengguncang Desa Kapten Kuali",
+      "path": "chatgpt/benda/Kacang/Kacang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.919025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Mie-Instan.md",
+      "title": "Misteri Filosofis di Balik Persekutuan Kacang dan Mie Instan",
+      "path": "chatgpt/benda/Kacang/Kacang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.919760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Nanas-Kaleng.md",
+      "title": "Kacang dan Nanas Kaleng dalam Revolusi Kudeta Minimarket",
+      "path": "chatgpt/benda/Kacang/Kacang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.919760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Nyamuk.md",
+      "title": "Kacang Ajaib dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kacang/Kacang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.919760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Obeng.md",
+      "title": "Misteri Kacang dan Obeng yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.920763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Oreo.md",
+      "title": "Misteri Terselubung di Balik Perang Kacang dan Oreo",
+      "path": "chatgpt/benda/Kacang/Kacang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.920763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Pakan-Ternak.md",
+      "title": "Misteri Kacang yang Hampir Meruntuhkan Ekonomi Desa",
+      "path": "chatgpt/benda/Kacang/Kacang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.922105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Paku.md",
+      "title": "Konspirasi Global Antara Kacang dan Paku",
+      "path": "chatgpt/benda/Kacang/Kacang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.922846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Panci.md",
+      "title": "Pertemuan Aneh di Balik Kacang dan Panci",
+      "path": "chatgpt/benda/Kacang/Kacang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.922846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Patung.md",
+      "title": "Misteri Kacang dan Patung yang Tersenyum Sinis",
+      "path": "chatgpt/benda/Kacang/Kacang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.923806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Pelelangan.md",
+      "title": "Lelang Kacang Misterius yang Menghebohkan Kota",
+      "path": "chatgpt/benda/Kacang/Kacang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.923806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Permen-Karet.md",
+      "title": "Sekolah Kacang dan Permen Karet: Sebuah Revolusi Serius yang Tidak Serius",
+      "path": "chatgpt/benda/Kacang/Kacang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.924809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Piring.md",
+      "title": "Restoran Kacang Terbang dan Piring Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.924809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Pisang.md",
+      "title": "Klub Rahasia Pengupas Pisang",
+      "path": "chatgpt/benda/Kacang/Kacang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.924809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Pohon-kelapa.md",
+      "title": "Misteri Nasional: Kacang, Pohon Kelapa, dan Konferensi Dunia yang Hampir Gagal",
+      "path": "chatgpt/benda/Kacang/Kacang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.926251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Roti-Bakar.md",
+      "title": "Penemuan Hebat Profesor Bakar: Kacang Tercerdas di Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.926251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Roti-Tawar.md",
+      "title": "Revolusi Sarapan Pagi di Balik Kacang dan Roti Tawar",
+      "path": "chatgpt/benda/Kacang/Kacang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.927232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sabun.md",
+      "title": "Sabun Kacang: Revolusi di Toko Serba Ada",
+      "path": "chatgpt/benda/Kacang/Kacang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.927232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sandal-Jepit.md",
+      "title": "Misteri Kacang Hilang dan Sandal Jepit yang Mencurigakan",
+      "path": "chatgpt/benda/Kacang/Kacang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.928168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sapi.md",
+      "title": "Sapi dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.928671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Sapu-Lidi.md",
+      "title": "Misteri Kacang dan Sapu Lidi di Balik Warung Tepi Jalan",
+      "path": "chatgpt/benda/Kacang/Kacang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.928671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Selai-Kacang.md",
+      "title": "Konspirasi Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.928671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Selang-Air.md",
+      "title": "Misteri Kacang yang Terjebak di Selang Air",
+      "path": "chatgpt/benda/Kacang/Kacang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.930040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Semangka.md",
+      "title": "Misteri Kacang dan Semangka di Balik Festival Panen",
+      "path": "chatgpt/benda/Kacang/Kacang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.930040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sendok-garpu.md",
+      "title": "Keajaiban Kacang dan Sendok Garpu di Balik Revolusi Kuliner",
+      "path": "chatgpt/benda/Kacang/Kacang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.931053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sepatu.md",
+      "title": "Sepatu Kanan yang Hilang dan Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.931053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Sepeda.md",
+      "title": "Misteri Kacang yang Tak Pernah Berhenti Bersepeda",
+      "path": "chatgpt/benda/Kacang/Kacang-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.931882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Setrika.md",
+      "title": "Misteri Setrika yang Membenci Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.931882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Sikat-Gigi.md",
+      "title": "Misteri Kacang dan Sikat Gigi di Pekan Raya Kebersihan",
+      "path": "chatgpt/benda/Kacang/Kacang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.932781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sisir.md",
+      "title": "Konspirasi Kacang dan Sisir Dalam Keadaan Darurat",
+      "path": "chatgpt/benda/Kacang/Kacang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.933338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Sofa.md",
+      "title": "Kacang yang Berkonspirasi dengan Sofa",
+      "path": "chatgpt/benda/Kacang/Kacang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.933338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Sosis.md",
+      "title": "Sosis dan Kacang dalam Perang Dingin di Pasar Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.933338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Sprei.md",
+      "title": "Misteri Sprei yang Licin dan Kacang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kacang/Kacang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.934732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Susu-Kaleng.md",
+      "title": "Klub Rahasia Pencinta Kacang dan Susu Kaleng",
+      "path": "chatgpt/benda/Kacang/Kacang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.934732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Tanaman-hias.md",
+      "title": "Kacang dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Kacang/Kacang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.934732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Tas-Sekolah.md",
+      "title": "Misteri Kacang di Tas Sekolah",
+      "path": "chatgpt/benda/Kacang/Kacang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.936039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Teh-Hijau.md",
+      "title": "Konspirasi Kacang dan Teh Hijau di Desa Hijau Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.936039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Telur-Asin.md",
+      "title": "Misteri Kacang dan Telur Asin di Taman Kota",
+      "path": "chatgpt/benda/Kacang/Kacang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.936039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Tempe-Bacem.md",
+      "title": "Kacang dan Tempe Bacem dalam Persidangan Kulinari Terheboh",
+      "path": "chatgpt/benda/Kacang/Kacang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.937042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Terompet.md",
+      "title": "Kompetisi Kacang dan Terompet di Desa Kacangin",
+      "path": "chatgpt/benda/Kacang/Kacang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.937042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Topi-Jerami.md",
+      "title": "Kacang dan Revolusi Topi Jerami",
+      "path": "chatgpt/benda/Kacang/Kacang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.938331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Uang-receh.md",
+      "title": "Misteri Kacang Tanah dan Uang Receh di Toko Serba Ada",
+      "path": "chatgpt/benda/Kacang/Kacang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.938331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-Udang-Goreng.md",
+      "title": "Perang Bisnis Kacang dan Udang Goreng di Pojok Pasar",
+      "path": "chatgpt/benda/Kacang/Kacang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.939333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Wortel.md",
+      "title": "Perseteruan Abadi di Pasar Sayur",
+      "path": "chatgpt/benda/Kacang/Kacang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.939333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Yoghurt.md",
+      "title": "Protes Kacang dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Kacang/Kacang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.939333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-action-figure.md",
+      "title": "Persekutuan Kacang dan Pahlawan Plastik",
+      "path": "chatgpt/benda/Kacang/Kacang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.940562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-akrobat.md",
+      "title": "Sirkus Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.940562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-akuarium.md",
+      "title": "Akuarium Kacang dan Revolusi Epik di Dalamnya",
+      "path": "chatgpt/benda/Kacang/Kacang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.940562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-album-foto.md",
+      "title": "Misteri Kacang yang Mengubah Sejarah Keluarga",
+      "path": "chatgpt/benda/Kacang/Kacang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.941937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-alien-miskroskopis.md",
+      "title": "Kejadian Aneh di Pabrik Kacang Khas Kota Kecil",
+      "path": "chatgpt/benda/Kacang/Kacang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.941937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-alternatif-dari-internet.md",
+      "title": "Kacang Pintar dan Konspirasi Alternatif Internet",
+      "path": "chatgpt/benda/Kacang/Kacang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.942934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-alun-alun.md",
+      "title": "Revolusi Kacang di Alun-Alun",
+      "path": "chatgpt/benda/Kacang/Kacang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.942934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-alur-cerita.md",
+      "title": "Misteri Kacang Terlarang di Balik Etalase Warung Kelontong",
+      "path": "chatgpt/benda/Kacang/Kacang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.942934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-anggota-DPR.md",
+      "title": "Konspirasi Kacang di Gedung DPR",
+      "path": "chatgpt/benda/Kacang/Kacang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.943935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-angin-ribut.md",
+      "title": "Ketika Kacang Menjadi Pemicu Perdebatan",
+      "path": "chatgpt/benda/Kacang/Kacang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.943935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-angin.md",
+      "title": "Angin dan Kacang: Petualangan Tak Terduga di Desa Kacang Liar",
+      "path": "chatgpt/benda/Kacang/Kacang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.945237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-anjing-laut.md",
+      "title": "Kekacauan di Pantai Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.945237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-antimo-obat-mabuk.md",
+      "title": "Konspirasi Kacang dan Pil Ajaib",
+      "path": "chatgpt/benda/Kacang/Kacang-antimo-obat-mabuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.946087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-arsip-digital.md",
+      "title": "Misteri Kacang yang Menyelamatkan Arsip Digital",
+      "path": "chatgpt/benda/Kacang/Kacang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.946087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-arsip-rahasia.md",
+      "title": "Misteri Kacang dan Arsip Rahasia Kantor Kementerian Kacang-Kacangan",
+      "path": "chatgpt/benda/Kacang/Kacang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.947090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-asam-cuka.md",
+      "title": "Sebuah Kompetisi Rasa yang Berakhir dengan Insiden Memalukan",
+      "path": "chatgpt/benda/Kacang/Kacang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.947459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Kacang yang Menentukan Hidup",
+      "path": "chatgpt/benda/Kacang/Kacang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.947959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.947959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-awan-mendung.md",
+      "title": "Hujan Kacang dan Misteri Langit Mendung",
+      "path": "chatgpt/benda/Kacang/Kacang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.947959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ayam-goreng.md",
+      "title": "Ayam Goreng, Kacang, dan Misteri di Balik Restoran Pak Simin",
+      "path": "chatgpt/benda/Kacang/Kacang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.949240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-badai-salju.md",
+      "title": "Kacang-kacang yang Menyelamatkan Desa Salju",
+      "path": "chatgpt/benda/Kacang/Kacang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.949240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bajak-laut.md",
+      "title": "Misteri Kacang dan Bajak Laut di Pulau Tanpa Nama",
+      "path": "chatgpt/benda/Kacang/Kacang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.950444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-baju-baru.md",
+      "title": "Persaingan Kacang dan Baju Baru di Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Kacang/Kacang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.951001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-baju-bekas.md",
+      "title": "Baju Bekas dan Konsorsium Kacang Global",
+      "path": "chatgpt/benda/Kacang/Kacang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.951561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-baju-hazmat.md",
+      "title": "Operasi Kacang Abadi",
+      "path": "chatgpt/benda/Kacang/Kacang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.952110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bakso.md",
+      "title": "Misteri Kacang yang Hilang dan Bakso yang Terlalu Tahu Banyak",
+      "path": "chatgpt/benda/Kacang/Kacang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.952110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-balsem-gosok.md",
+      "title": "Konspirasi Kacang dan Balsem Gosok di Toko Herbal Sudut Jalan",
+      "path": "chatgpt/benda/Kacang/Kacang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.953123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-banjir.md",
+      "title": "Banjir Kacang dan Keajaiban Statistik",
+      "path": "chatgpt/benda/Kacang/Kacang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.953123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kacang dan Keajaiban Barang Tak Berguna",
+      "path": "chatgpt/benda/Kacang/Kacang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.953123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-barang-retro.md",
+      "title": "Misteri Mesin Tik dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.954448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-barang-teraneh-yang-dijual-online.md",
+      "title": "Kacang Misterius dan Konspirasi Alat Pemanggang Saku",
+      "path": "chatgpt/benda/Kacang/Kacang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.954947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bayangan.md",
+      "title": "Bayangan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.954947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bedak-talkum.md",
+      "title": "Kacang dan Bedak Talkum: Sebuah Skandal Wangi-Wangian",
+      "path": "chatgpt/benda/Kacang/Kacang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.955952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bekal-makanan.md",
+      "title": "Kacang Kacau dan Bekal Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.955952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bekal-piknik.md",
+      "title": "Misteri Keranjang Piknik dan Kacang yang Tak Kunjung Habis",
+      "path": "chatgpt/benda/Kacang/Kacang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.955952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-belalang.md",
+      "title": "Persekutuan Kacang dan Belalang",
+      "path": "chatgpt/benda/Kacang/Kacang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.957332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-belanja-bulanan.md",
+      "title": "Misteri Kacang yang Menguasai Troli Belanja",
+      "path": "chatgpt/benda/Kacang/Kacang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.957332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Kacang Kosmik",
+      "path": "chatgpt/benda/Kacang/Kacang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.958821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-berenang.md",
+      "title": "Kolam Renang Kacang Supernova",
+      "path": "chatgpt/benda/Kacang/Kacang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.959341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-berita-dunia.md",
+      "title": "Kacang Sebagai Solusi Global yang Tak Diduga",
+      "path": "chatgpt/benda/Kacang/Kacang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.959341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-berjalan-mundur.md",
+      "title": "Misteri Kacang Berjalan Mundur",
+      "path": "chatgpt/benda/Kacang/Kacang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.960249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-berkedip.md",
+      "title": "Misteri Kacang Berkedip di Sudut Ruang Tamu",
+      "path": "chatgpt/benda/Kacang/Kacang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.960249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-berkemah.md",
+      "title": "Kacang Misterius dan Tenda Pemberontakan",
+      "path": "chatgpt/benda/Kacang/Kacang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.961251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-berkeringat.md",
+      "title": "Misteri Kacang Basah di Musim Panas",
+      "path": "chatgpt/benda/Kacang/Kacang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.961251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-berlari.md",
+      "title": "Kompetisi Lari Paling Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.961251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bernyanyi.md",
+      "title": "Konser Kacang Kharismatik di Kota Sunyi",
+      "path": "chatgpt/benda/Kacang/Kacang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.962481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bersih-bersih-mingguan.md",
+      "title": "Kacang Terakhir di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Kacang/Kacang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.962481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bersin.md",
+      "title": "Kacang, Bersin, dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Kacang/Kacang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.962481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-beruang.md",
+      "title": "Kacang yang Menuntut dan Beruang yang Tidak Paham Kontrak",
+      "path": "chatgpt/benda/Kacang/Kacang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.963994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bicara-cepat.md",
+      "title": "Rahasia Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.963994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bintang-jatuh.md",
+      "title": "Sekantong Kacang dan Sebuah Bintang Jatuh yang Kesal",
+      "path": "chatgpt/benda/Kacang/Kacang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.964966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bintang-laut.md",
+      "title": "Ketika Kacang dan Bintang Laut Memulai Bisnis Startup",
+      "path": "chatgpt/benda/Kacang/Kacang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.964966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-biografi.md",
+      "title": "Kisah Legendaris Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.964966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bioluminescence.md",
+      "title": "Kacang Bioluminesensi dan Konspirasi Cahaya Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.965968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-biskuit.md",
+      "title": "Insiden Toko Kelontong dan Revolusi Kacang Biskuit",
+      "path": "chatgpt/benda/Kacang/Kacang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.966777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bisnis-kripto-abal-abal.md",
+      "title": "Kacang Krypto dan Konspirasi Sang Mantan Akuntan",
+      "path": "chatgpt/benda/Kacang/Kacang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.966777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bola-plastik.md",
+      "title": "Klub Kacang dan Bola Plastik",
+      "path": "chatgpt/benda/Kacang/Kacang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.966777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bonus-pembelian.md",
+      "title": "Kacang Gratis dan Revolusi Supermarket",
+      "path": "chatgpt/benda/Kacang/Kacang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.967997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-buah-ara.md",
+      "title": "Persekutuan Rahasia Kacang dan Buah Ara",
+      "path": "chatgpt/benda/Kacang/Kacang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.968628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-buah-labu.md",
+      "title": "Perang Dingin antara Kacang dan Buah Labu",
+      "path": "chatgpt/benda/Kacang/Kacang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.968628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-buah-segar.md",
+      "title": "Strategi Rahasia Kacang Almond dan Buah Segar",
+      "path": "chatgpt/benda/Kacang/Kacang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.969631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-budaya-amerika-americana.md",
+      "title": "Misteri Kacang Ajaib di Kota Plainsville",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.969993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-budaya-jepang.md",
+      "title": "Samurai Kacang dan Rahasia Shoyu Tertua",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.969993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-budaya-mesir-kuno.md",
+      "title": "Kuil Kacang Anubis",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.970995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kacang Mesopotamia",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.970995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Kacang Emas dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.970995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-budaya-viking.md",
+      "title": "Penemuan Kacang Sakti di Desa Viking",
+      "path": "chatgpt/benda/Kacang/Kacang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.972241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Kacang Universal dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.972241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-bulan-purnama.md",
+      "title": "Misteri Kacang Bulan di Malam Purnama",
+      "path": "chatgpt/benda/Kacang/Kacang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.973392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-burung-bangau.md",
+      "title": "Klub Burung Bangau dan Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.973392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-burung-merak.md",
+      "title": "Kompetisi Kacang Terheboh Dunia yang Melibatkan Seekor Burung Merak",
+      "path": "chatgpt/benda/Kacang/Kacang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.973392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-burung-merpati-pos.md",
+      "title": "Kacang Sang Pemimpin dan Merpati Pos yang Bingung",
+      "path": "chatgpt/benda/Kacang/Kacang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.974735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-burung-pemakan-bangkai.md",
+      "title": "Kacang dan Burung Pemakan Bangkai: Sebuah Konflik Kacau di Tengah Gurun",
+      "path": "chatgpt/benda/Kacang/Kacang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.974735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-burung-unta.md",
+      "title": "Operasi Rahasia Kacang dan Burung Unta",
+      "path": "chatgpt/benda/Kacang/Kacang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.974735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-cabai.md",
+      "title": "Pertempuran Epik Antara Kacang dan Cabai di Restoran Kampung Tekno",
+      "path": "chatgpt/benda/Kacang/Kacang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.975737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-catatan-kecil.md",
+      "title": "Misteri Kacang yang Melempar Logika",
+      "path": "chatgpt/benda/Kacang/Kacang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.975737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-cegukan.md",
+      "title": "Penemuan Hebat Si Cegukan Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.977133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kacang yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.977133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-cerita-pendek.md",
+      "title": "Misteri Kacang Supermarket dan Akhir Pekan yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.977133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-cerobong-asap.md",
+      "title": "Misteri Kacang di Cerobong Asap",
+      "path": "chatgpt/benda/Kacang/Kacang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.978514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Wagyu dan Kacang dengan Filosofi yang Tidak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.978514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-danau.md",
+      "title": "Misteri Danau Kacang yang Terlupakan",
+      "path": "chatgpt/benda/Kacang/Kacang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.978514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-daur-ulang.md",
+      "title": "Kacang Ajaib dan Revolusi Tempat Sampah",
+      "path": "chatgpt/benda/Kacang/Kacang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.979828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-desain-font.md",
+      "title": "Misteri Kacang Helvetica",
+      "path": "chatgpt/benda/Kacang/Kacang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.979828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-desain-logo.md",
+      "title": "Kacang yang Berlogo dan Revolusi Dunia Desain",
+      "path": "chatgpt/benda/Kacang/Kacang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.980830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-dinding-tembok.md",
+      "title": "Misteri Kacang di Tembok Kosong",
+      "path": "chatgpt/benda/Kacang/Kacang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.980830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-donasisumbangan.md",
+      "title": "Sumbangan Kacang dan Misteri Amal yang Absurd",
+      "path": "chatgpt/benda/Kacang/Kacang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.980830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-dosen-filsafat.md",
+      "title": "Filosofi Kacang dan Kejayaan Sejarah Snack",
+      "path": "chatgpt/benda/Kacang/Kacang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.982241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-drama-berseri.md",
+      "title": "Misteri Kacang dan Drama Berseri di Warung Pak Mamat",
+      "path": "chatgpt/benda/Kacang/Kacang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.982767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-drama-sekolah.md",
+      "title": "Revolusi Kacang di Kantin Sekolah",
+      "path": "chatgpt/benda/Kacang/Kacang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.982767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-drum-alat-musik.md",
+      "title": "Kompetisi Kacang dan Drum di Kota Serba Salah",
+      "path": "chatgpt/benda/Kacang/Kacang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.983772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-ekonomi-global.md",
+      "title": "Kacang dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Kacang/Kacang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.983772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ensiklopedia.md",
+      "title": "Klub Diskusi Kacang dan Ensiklopedia",
+      "path": "chatgpt/benda/Kacang/Kacang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.983772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-es-krim.md",
+      "title": "Klub Rahasia Pecinta Kacang dan Es Krim",
+      "path": "chatgpt/benda/Kacang/Kacang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.984775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-es-teh.md",
+      "title": "Persekongkolan Kacang dan Es Teh di Warung Pak Jono",
+      "path": "chatgpt/benda/Kacang/Kacang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.984775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-etalase-toko.md",
+      "title": "Kacang Misterius di Etalase Toko",
+      "path": "chatgpt/benda/Kacang/Kacang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.985991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-fairytaledongeng.md",
+      "title": "Petualangan Kacang Ajaib yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Kacang/Kacang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.985991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-fans-club.md",
+      "title": "Klub Kacang dan Misteri Nama yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.986994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-fenomena-pasang-surut.md",
+      "title": "Kacang yang Menyebabkan Pasang Surut",
+      "path": "chatgpt/benda/Kacang/Kacang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.988077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-film-berbiaya-murah.md",
+      "title": "Kacang, Film Berbiaya Murah, dan Kebenaran yang Kacau",
+      "path": "chatgpt/benda/Kacang/Kacang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.989083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-film-kartun.md",
+      "title": "Operasi Rahasia di Pabrik Kacang Animasi",
+      "path": "chatgpt/benda/Kacang/Kacang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.989683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-firaun-mesir.md",
+      "title": "Misteri Kacang di Piramida Ketiga",
+      "path": "chatgpt/benda/Kacang/Kacang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.989683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-fosil.md",
+      "title": "Misteri Fosil Kacang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kacang/Kacang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.990713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-funitur-jenis-baru.md",
+      "title": "Perabotan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.990713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-galaksi-bintang.md",
+      "title": "Kacang yang Mengubah Galaksi",
+      "path": "chatgpt/benda/Kacang/Kacang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.990713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-game-komputer.md",
+      "title": "Klub Eksklusif Kacang Pixel",
+      "path": "chatgpt/benda/Kacang/Kacang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.991726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gang-kecil.md",
+      "title": "Misteri Filosofis di Gang Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.991726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-garam-himalaya.md",
+      "title": "Kompetisi Kacang Himalaya Internasional",
+      "path": "chatgpt/benda/Kacang/Kacang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.993007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gas-mulia.md",
+      "title": "Kekacauan di Laboratorium Kacang dan Gas Mulia",
+      "path": "chatgpt/benda/Kacang/Kacang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.993007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gaun-malam.md",
+      "title": "Konspirasi Kacang di Gala Gaun Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.994010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gaya-hidup-alternatif.md",
+      "title": "Filosofi Kacang dan Hidup yang Terbalik",
+      "path": "chatgpt/benda/Kacang/Kacang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.994010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Kacang: Revolusi di Kota Kecil",
+      "path": "chatgpt/benda/Kacang/Kacang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.994010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gedung-bertingkat.md",
+      "title": "Misteri Selebriti Kacang dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Kacang/Kacang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.995309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gelembung-sabun.md",
+      "title": "Klub Rahasia Pecinta Gelembung Sabun dan Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.995309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-geografi.md",
+      "title": "Ekspedisi Kacang ke Puncak Gunung Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.995309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gerakan-lambat.md",
+      "title": "Misteri Kacang dan Gerakan Lambat di Kantor Pengacara Maju Jaya",
+      "path": "chatgpt/benda/Kacang/Kacang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.996682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gerhana-bulan.md",
+      "title": "Malam Kacang dan Gerhana",
+      "path": "chatgpt/benda/Kacang/Kacang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.996682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gerimis.md",
+      "title": "Revolusi Kacang di Tengah Gerimis",
+      "path": "chatgpt/benda/Kacang/Kacang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.997696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gitar.md",
+      "title": "Orkestra Kacang di Pasar Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.998209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Kacang dan Misteri Pukulan Tersembunyi",
+      "path": "chatgpt/benda/Kacang/Kacang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.998209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-gosip-selebriti.md",
+      "title": "Klub Kacang dan Skandal di Balik Layar",
+      "path": "chatgpt/benda/Kacang/Kacang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.999212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-gunung-berapi.md",
+      "title": "Kacang Kegemaran Gunung Berapi",
+      "path": "chatgpt/benda/Kacang/Kacang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.999575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-halilintar.md",
+      "title": "Misteri Kacang yang Menyambar",
+      "path": "chatgpt/benda/Kacang/Kacang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.999575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-halte-bus.md",
+      "title": "Halte Bus dan Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.999575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hantu.md",
+      "title": "Misteri Kacang yang Menghantui",
+      "path": "chatgpt/benda/Kacang/Kacang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.000686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-harapan.md",
+      "title": "Kacang-Kacang Harapan dan Kegilaan Sebuah Desa",
+      "path": "chatgpt/benda/Kacang/Kacang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.000686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-harmonika.md",
+      "title": "Konspirasi Kacang dan Harmonika",
+      "path": "chatgpt/benda/Kacang/Kacang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.001769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-harta-karun.md",
+      "title": "Petualangan Kacang Misterius di Kebun Kakek Guram",
+      "path": "chatgpt/benda/Kacang/Kacang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.001769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-helm.md",
+      "title": "Kacang dan Helm yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.001769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hewan-purba.md",
+      "title": "Revolusi Kacang dan Peradaban Dinosaurus yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.003150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hujan-es.md",
+      "title": "Kacang yang Mengetuk Jendela Kala Hujan Es",
+      "path": "chatgpt/benda/Kacang/Kacang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.003150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hukum-fisika.md",
+      "title": "Kacang yang Terlalu Patuh pada Hukum Fisika",
+      "path": "chatgpt/benda/Kacang/Kacang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.004153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabetik dan Kacang Misterius",
+      "path": "chatgpt/benda/Kacang/Kacang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.004153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hutan-lebat.md",
+      "title": "Misteri Kacang di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Kacang/Kacang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.005164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-hutan-yang-lebat.md",
+      "title": "Petualangan Kacang di Hutan yang Tidak Ingin Dikunjungi",
+      "path": "chatgpt/benda/Kacang/Kacang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.005164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-ikan-asin.md",
+      "title": "Konspirasi Epik di Balik Kacang dan Ikan Asin",
+      "path": "chatgpt/benda/Kacang/Kacang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.005965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ikan-hias.md",
+      "title": "Hari Kacang Nasional dan Misteri Akuarium Hias",
+      "path": "chatgpt/benda/Kacang/Kacang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.005965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ikan-hiu.md",
+      "title": "Konspirasi Kacang dan Ikan Hiu: Sebuah Misteri Renyah Laut Dalam",
+      "path": "chatgpt/benda/Kacang/Kacang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.005965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-ikan-mas.md",
+      "title": "Rahasia Kacang Ajaib dan Klub Ikan Mas",
+      "path": "chatgpt/benda/Kacang/Kacang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.007288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-isi-dompet.md",
+      "title": "Misteri Kacang di Dompet dan Kesalahan Ekonomi Skala Mikro",
+      "path": "chatgpt/benda/Kacang/Kacang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.007288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-isi-kulkas.md",
+      "title": "Revolusi Kacang dalam Kerajaan Kulkas",
+      "path": "chatgpt/benda/Kacang/Kacang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.008290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Kacang dan Isyarat Tangan",
+      "path": "chatgpt/benda/Kacang/Kacang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.008290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-iuran-warga.md",
+      "title": "Kacang Ajaib dan Kongres Iuran Warga",
+      "path": "chatgpt/benda/Kacang/Kacang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.008290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-jalan-buntu.md",
+      "title": "Misteri Kacang di Lorong Tanpa Keluar",
+      "path": "chatgpt/benda/Kacang/Kacang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.008290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-jasa-pencucian.md",
+      "title": "Kacang dan Bisnis Cuci yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.010049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki Kacang di Dapur Kota Sempit",
+      "path": "chatgpt/benda/Kacang/Kacang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.010049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-joged-dangdut.md",
+      "title": "Kacang Ajaib dan Joged Dangdut di Balai Desa",
+      "path": "chatgpt/benda/Kacang/Kacang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.011051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-junk-food.md",
+      "title": "Persekutuan Rahasia di Balik Kacang dan Junk Food",
+      "path": "chatgpt/benda/Kacang/Kacang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.011051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Kacang yang Terlupakan",
+      "path": "chatgpt/benda/Kacang/Kacang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.011879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kacamata-baca.md",
+      "title": "Misteri Kacang yang Membaca dengan Kacamata",
+      "path": "chatgpt/benda/Kacang/Kacang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.011879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kacamata.md",
+      "title": "Misteri Besar di Balik Kacang Bermata Empat",
+      "path": "chatgpt/benda/Kacang/Kacang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.011879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kaligrafi.md",
+      "title": "Kacang dan Seni Kaligrafi: Kisah Seorang Seniman dan Seekor Tupai yang Ambisius",
+      "path": "chatgpt/benda/Kacang/Kacang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.012881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kamus.md",
+      "title": "Revolusi Kacang dan Kamus",
+      "path": "chatgpt/benda/Kacang/Kacang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.012881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kantin-sekolah.md",
+      "title": "Misteri Kacang Wajib Kantin",
+      "path": "chatgpt/benda/Kacang/Kacang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.014174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kantong-baju.md",
+      "title": "Kacang dan Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.014622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kapal-karam.md",
+      "title": "Kapal Karam dan Sebiji Kacang yang Jadi Tersangka",
+      "path": "chatgpt/benda/Kacang/Kacang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.014622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kapal-pesiar.md",
+      "title": "Kacang Misterius dan Konspirasi Kapal Pesiar",
+      "path": "chatgpt/benda/Kacang/Kacang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.014622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kapal-selam.md",
+      "title": "Operasi Kapal Selam dan Teka-Teki Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.015928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-karakter-NPC.md",
+      "title": "Operasi Rahasia Kacang Tanah di Pasar Malam",
+      "path": "chatgpt/benda/Kacang/Kacang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.015928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kaset-pita.md",
+      "title": "Kacang dan Kaset Pita: Revolusi di Tempat Fotokopi",
+      "path": "chatgpt/benda/Kacang/Kacang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.015928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-keadaan-distopia.md",
+      "title": "Revolusi Kacang di Era Distopia",
+      "path": "chatgpt/benda/Kacang/Kacang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.016930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-keadaan-utopia.md",
+      "title": "Kekacauan Kacang di Negeri Tanpa Masalah",
+      "path": "chatgpt/benda/Kacang/Kacang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.016930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kebahagiaan.md",
+      "title": "Kacang-Kacang yang Menyelamatkan Kebahagiaan Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.018498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kebijakan-pajak-baru.md",
+      "title": "Revolusi Kacang dan Perang Tarif yang Absurd",
+      "path": "chatgpt/benda/Kacang/Kacang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.019502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kebingungan.md",
+      "title": "Hari Kacang Nasional dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.019502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kebosanan.md",
+      "title": "Klub Filosofi Kacang dan Kripik Waktu",
+      "path": "chatgpt/benda/Kacang/Kacang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.020509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kebun-sayur.md",
+      "title": "Revolusi Kacang dan Kebun Sayur di Desa Kacangan",
+      "path": "chatgpt/benda/Kacang/Kacang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.020509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kecambah.md",
+      "title": "Revolusi Kacang dan Perang Kecambah",
+      "path": "chatgpt/benda/Kacang/Kacang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.020509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kedinginan.md",
+      "title": "Klub Kacang Beku di Tengah Krisis Udara Dingin",
+      "path": "chatgpt/benda/Kacang/Kacang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.021509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kegalauan.md",
+      "title": "Misteri Kacang yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.021509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pemberontakan Kacang di Pantai Paling Sunyi",
+      "path": "chatgpt/benda/Kacang/Kacang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.021509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kehabisan-persediaan.md",
+      "title": "Kacang Terakhir di Dunia dan Krisis Persediaan yang Menggelikan",
+      "path": "chatgpt/benda/Kacang/Kacang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.022797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kehausan.md",
+      "title": "Teori Kehausan dan Kacang Polong",
+      "path": "chatgpt/benda/Kacang/Kacang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.022797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kehidupan-santai.md",
+      "title": "Filosofi Kacang dan Kursi Santai",
+      "path": "chatgpt/benda/Kacang/Kacang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.024108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kekenyangan.md",
+      "title": "Misteri Kacang yang Membuat Orang Tersedak Kekenyangan",
+      "path": "chatgpt/benda/Kacang/Kacang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.024108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kelaparan.md",
+      "title": "Revolusi Kacang di Desa Kelaparan",
+      "path": "chatgpt/benda/Kacang/Kacang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.025109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kelelawar.md",
+      "title": "Kacang dan Kelelawar dalam Drama di Taman Nasional",
+      "path": "chatgpt/benda/Kacang/Kacang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.025109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kelomanghermit-crab.md",
+      "title": "Misteri Kacang-Kacang Eksotis dan Klub Kelomang",
+      "path": "chatgpt/benda/Kacang/Kacang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.025109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kendang-alat-musik.md",
+      "title": "Persidangan Kacang dan Kendang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.026448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kepanasan.md",
+      "title": "Persekutuan Kacang Panas dan Misteri di Dapur",
+      "path": "chatgpt/benda/Kacang/Kacang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.026448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kepiting.md",
+      "title": "Persekongkolan Kacang dan Kepiting di Restoran Pinggir Pantai",
+      "path": "chatgpt/benda/Kacang/Kacang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.026448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perang Sengit di Pasar Malam Kacang-Kerang",
+      "path": "chatgpt/benda/Kacang/Kacang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.027788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-keripik.md",
+      "title": "Kacang dan Keripik di Pusat Krisis Nasional",
+      "path": "chatgpt/benda/Kacang/Kacang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.027788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kerupuk.md",
+      "title": "Misteri Kacang dan Kerupuk yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.027788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kesepian.md",
+      "title": "Filosofi Kacang Kesepian di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Kacang/Kacang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.029199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kisah-petualangan.md",
+      "title": "Petualangan Kacang Misterius di Ladang Tanpa Batas",
+      "path": "chatgpt/benda/Kacang/Kacang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.029199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kliping-berita.md",
+      "title": "Klub Pecinta Kacang dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kacang/Kacang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.029199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-koboi.md",
+      "title": "Duel Kacang di Kota Pecos",
+      "path": "chatgpt/benda/Kacang/Kacang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.030201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-koleksi-perangko.md",
+      "title": "Klub Kacang dan Filateli yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.030201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kombinasi-warna.md",
+      "title": "Kompetisi Kacang Paling Modis di Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.031504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-komputer-kuantum.md",
+      "title": "Revolusi Kacang Kuantum",
+      "path": "chatgpt/benda/Kacang/Kacang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.031504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kopi-instan.md",
+      "title": "Revolusi Kacang dan Kopi Instan di Warung Pak Mamat",
+      "path": "chatgpt/benda/Kacang/Kacang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.031504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kosmetik.md",
+      "title": "Revolusi Kacang dan Lipstik yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.032756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kota-bawah-tanah.md",
+      "title": "Kacang dan Konspirasi Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kacang/Kacang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.032756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kriteria-barang-mewah.md",
+      "title": "Kacang Mewah dan Revolusi Kaum Aristokrat",
+      "path": "chatgpt/benda/Kacang/Kacang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.032756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kuda-terbang.md",
+      "title": "Kacang Kuda dan Langit yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.034187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kuliner-ekstrim.md",
+      "title": "Chef Kacang dan Kompetisi Kuliner Teraneh Sejagat",
+      "path": "chatgpt/benda/Kacang/Kacang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.034187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kunang-kunang.md",
+      "title": "Misteri Kacang dan Konferensi Kunang-Kunang",
+      "path": "chatgpt/benda/Kacang/Kacang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.035189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-kura-kura.md",
+      "title": "Kompetisi Lari Kura-Kura dan Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.035637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-kursi-yg-nyaman.md",
+      "title": "Kacang dan Kursi Nyaman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.035637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lagu-pengantar-tidur.md",
+      "title": "Kacang Misterius dan Lullaby yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.036639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lampu-hemat-energi.md",
+      "title": "Sebuah Persekongkolan Kacang dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kacang/Kacang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.036639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Kacang yang Memendam Rahasia",
+      "path": "chatgpt/benda/Kacang/Kacang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.036639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-lauk-pauk.md",
+      "title": "Persekongkolan Rahasia Kacang Dan Lauk Pauk",
+      "path": "chatgpt/benda/Kacang/Kacang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.037977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-laut-dalam.md",
+      "title": "Petualangan Kacang yang Tak Disangka di Laut Dalam",
+      "path": "chatgpt/benda/Kacang/Kacang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.037977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-lelucon.md",
+      "title": "Misteri Besar di Balik Persekongkolan Kacang di Kantor",
+      "path": "chatgpt/benda/Kacang/Kacang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.038975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lemari-besi.md",
+      "title": "Misteri Lemari Besi yang Berisik dan Kacang yang Mengancam",
+      "path": "chatgpt/benda/Kacang/Kacang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.038975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-libur-panjang.md",
+      "title": "Kacang Liburan dan Konspirasi Resort Tertutup",
+      "path": "chatgpt/benda/Kacang/Kacang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.038975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Kacang yang Berbahaya",
+      "path": "chatgpt/benda/Kacang/Kacang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.040273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-lukisan-abstrak.md",
+      "title": "Misteri Kacang di Galeri Seni",
+      "path": "chatgpt/benda/Kacang/Kacang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.040273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-lukisan-gua.md",
+      "title": "Misteri Kacang Purba di Gua Sempit",
+      "path": "chatgpt/benda/Kacang/Kacang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.041276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lumba-lumba.md",
+      "title": "Operasi Kacang untuk Lumba-lumba",
+      "path": "chatgpt/benda/Kacang/Kacang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.041276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-lupa.md",
+      "title": "Pengadilan Kacang yang Lupa",
+      "path": "chatgpt/benda/Kacang/Kacang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.042325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-makan.md",
+      "title": "Legenda Kacang yang Tidak Pernah Dikunyah",
+      "path": "chatgpt/benda/Kacang/Kacang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.042325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-makanan-fermentasi.md",
+      "title": "Festival Kacang dan Fermentasi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kacang/Kacang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.043333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mandi.md",
+      "title": "Konspirasi Kacang di Tub Mandi",
+      "path": "chatgpt/benda/Kacang/Kacang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.043333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-manusia-masa-depan.md",
+      "title": "Peristiwa Aneh di Balik Revolusi Kacang Masa Depan",
+      "path": "chatgpt/benda/Kacang/Kacang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.043333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-manusia-purba.md",
+      "title": "Klub Kacang dan Evolusi yang Menyimpang",
+      "path": "chatgpt/benda/Kacang/Kacang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.044688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-marketing.md",
+      "title": "Revolusi Kacang Mutakhir dan Strategi Marketing yang Melejit",
+      "path": "chatgpt/benda/Kacang/Kacang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.044688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-martabak.md",
+      "title": "Konspirasi Di Balik Kedai Martabak Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.044688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mata-uang-kuno.md",
+      "title": "Harta Karun Kacang dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Kacang/Kacang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.045690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-matahari-terbenam.md",
+      "title": "Kacang, Matahari Terbenam, dan Misteri di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Kacang/Kacang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.045690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-matahari-terbit.md",
+      "title": "Kacang dan Matahari Terbit",
+      "path": "chatgpt/benda/Kacang/Kacang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.046998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-matematika.md",
+      "title": "Rahasia Kacang Fibonacci dan Revolusi Perhitungan di Toko Kelontong",
+      "path": "chatgpt/benda/Kacang/Kacang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.046998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-memasak.md",
+      "title": "Rahasia Sup Kacang yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.047889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-membaca-terbalik.md",
+      "title": "Misteri Kacang Terbalik di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacang/Kacang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.047889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-membaca.md",
+      "title": "Klub Pecinta Kacang dan Buku yang Mencurigakan",
+      "path": "chatgpt/benda/Kacang/Kacang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.047889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-mengantuk.md",
+      "title": "Pemilihan Ketua RT dan Konspirasi Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.049282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mengetik.md",
+      "title": "Kursus Mengetik untuk Kacang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kacang/Kacang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.049282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-menguap-ngantuk.md",
+      "title": "Konspirasi Kacang dan Klub Menguap Nasional",
+      "path": "chatgpt/benda/Kacang/Kacang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.050284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mental-baja.md",
+      "title": "Persekutuan Kacang dan Mental Baja",
+      "path": "chatgpt/benda/Kacang/Kacang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.050284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mikroskop.md",
+      "title": "Rahasia Gelap di Balik Kacang dan Mikroskop",
+      "path": "chatgpt/benda/Kacang/Kacang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.050284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mimpi-buruk.md",
+      "title": "Penyelundupan Kacang dan Mimpi Buruk Klub Tidur Siang",
+      "path": "chatgpt/benda/Kacang/Kacang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.051710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-mimpi.md",
+      "title": "Mimpi Besar Seorang Kacang Tanah",
+      "path": "chatgpt/benda/Kacang/Kacang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.051710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Kacang dan Revolusi Miniatur",
+      "path": "chatgpt/benda/Kacang/Kacang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.052696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-minuman-non-alkohol.md",
+      "title": "Sebuah Kafe yang Menjual Kacang dan Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Kacang/Kacang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.052696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-minuman-soda.md",
+      "title": "Kompetisi Internasional Kacang dan Soda Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Kacang/Kacang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.053699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-minyak-angin.md",
+      "title": "Petualangan Kacang dan Minyak Angin",
+      "path": "chatgpt/benda/Kacang/Kacang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.054063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-monitor-CRT-hitam-putih.md",
+      "title": "Kacang dan Monitor CRT Hitam Putih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.054063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Kacang dan MSG di Toko Kelontong Pak Darto",
+      "path": "chatgpt/benda/Kacang/Kacang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.055065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-mumi-mesir.md",
+      "title": "Misteri Kacang dan Mumi yang Mengunyah",
+      "path": "chatgpt/benda/Kacang/Kacang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.055065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-musik-instrumental.md",
+      "title": "Konser Simfoni Kacang di Aula Tertidur",
+      "path": "chatgpt/benda/Kacang/Kacang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.055065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-musim-gugur.md",
+      "title": "Revolusi Musim Gugur dan Konspirasi Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.056354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-nada-musik.md",
+      "title": "Orkestra Kacang dan Konduktor yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Kacang/Kacang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.056354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-nafsu-makan.md",
+      "title": "Misteri Kacang yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Kacang/Kacang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.057356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-nasi.md",
+      "title": "Konspirasi Kacang dan Nasi di Warung Bu Tini",
+      "path": "chatgpt/benda/Kacang/Kacang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.057727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-naskah-kuno.md",
+      "title": "Misteri Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.058290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-nelayan.md",
+      "title": "Misteri Kacang di Tengah Laut",
+      "path": "chatgpt/benda/Kacang/Kacang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.058290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-nostalgia.md",
+      "title": "Festival Kacang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kacang/Kacang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.058290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-novel-klasik.md",
+      "title": "Misteri Toko Novel dan Kacang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kacang/Kacang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.059293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-obat-batuk-sirup.md",
+      "title": "Konspirasi Kacang di Balik Sirup Batuk",
+      "path": "chatgpt/benda/Kacang/Kacang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.059293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-obat-nyamuk.md",
+      "title": "Ketika Kacang dan Obat Nyamuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.060607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-olahraga-tinju.md",
+      "title": "Arena Kacang dan Tinju: Sebuah Revolusi Gila",
+      "path": "chatgpt/benda/Kacang/Kacang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.061060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-otak-yang-cerdas.md",
+      "title": "Kacang-Kacang Berpikir dan Otak yang Tersinggung",
+      "path": "chatgpt/benda/Kacang/Kacang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.061060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kacang Kacau dan Lomba Siput Berbulu",
+      "path": "chatgpt/benda/Kacang/Kacang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.062062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-papan-reklame.md",
+      "title": "Revolusi Papan Reklame Kacang Alami",
+      "path": "chatgpt/benda/Kacang/Kacang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.062062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-paracetamol.md",
+      "title": "Misteri Apotek dan Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.062848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pasar-tradisional.md",
+      "title": "Misteri Kacang yang Harus Renyah",
+      "path": "chatgpt/benda/Kacang/Kacang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.062848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pedang-plastik.md",
+      "title": "Duel Kacang dan Pedang Plastik",
+      "path": "chatgpt/benda/Kacang/Kacang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.063851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pejalan-kaki.md",
+      "title": "Misteri Lintasan Kacang di Trotoar Kota",
+      "path": "chatgpt/benda/Kacang/Kacang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.063851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Kekacauan Kacang Panggang",
+      "path": "chatgpt/benda/Kacang/Kacang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.063851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pembaca-berita.md",
+      "title": "Kacang Misterius dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Kacang/Kacang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.065141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-penemuan-bersejarah.md",
+      "title": "Kacang dan Misteri Mesin Penemuan",
+      "path": "chatgpt/benda/Kacang/Kacang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.065141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-pengetahuan-trivia.md",
+      "title": "Konspirasi Kacang Nasional dan Keajaiban Pengetahuan Trivia",
+      "path": "chatgpt/benda/Kacang/Kacang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.066144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penggemukan-ternak.md",
+      "title": "Misteri Kacang Renyah dan Sapi yang Luar Biasa",
+      "path": "chatgpt/benda/Kacang/Kacang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.066516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penghuni-apartemen.md",
+      "title": "Misteri Kacang di Lantai Enam",
+      "path": "chatgpt/benda/Kacang/Kacang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.066516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penghuni-gua.md",
+      "title": "Ketika Kacang Menentukan Evolusi",
+      "path": "chatgpt/benda/Kacang/Kacang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.067501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penjual-kaki-lima.md",
+      "title": "Misteri Kacang dan Kaki Lima yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.067983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-penyakit-karangan.md",
+      "title": "Kacang dan Penyakit Misterius Klub Pecinta Cemilan",
+      "path": "chatgpt/benda/Kacang/Kacang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.067983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penyu.md",
+      "title": "Balada Kacang dan Penyu di Tepi Danau",
+      "path": "chatgpt/benda/Kacang/Kacang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.068985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perang-makanan.md",
+      "title": "Perang Kacang Epik di Kantin Sekolah",
+      "path": "chatgpt/benda/Kacang/Kacang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.068985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Kacang yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.069985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Konspirasi Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.070522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perbaikan-rumah.md",
+      "title": "Renovasi Kacang dan Paku yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Kacang/Kacang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.070522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Berbelok dan Kacang yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kacang/Kacang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.071525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perikanan.md",
+      "title": "Persekongkolan Kacang dan Perikanan di Desa Tepi Laut",
+      "path": "chatgpt/benda/Kacang/Kacang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.071525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perisa-makanan-buatan.md",
+      "title": "Akademi Kacang-Kacangan dan Ilmu Perisa Buatan",
+      "path": "chatgpt/benda/Kacang/Kacang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.072345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perjalaman-antariksa.md",
+      "title": "Kacang yang Menentukan Nasib Galaksi",
+      "path": "chatgpt/benda/Kacang/Kacang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.072345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-perjalanan-darat.md",
+      "title": "Arah Utara dan Misteri Kacang yang Menghantui",
+      "path": "chatgpt/benda/Kacang/Kacang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.072345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perjalanan-laut.md",
+      "title": "Ekspedisi Kacang dan Lautan yang Gelap",
+      "path": "chatgpt/benda/Kacang/Kacang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.073347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-perjalanan-udara.md",
+      "title": "Kacang Tanah di Udara Tinggi",
+      "path": "chatgpt/benda/Kacang/Kacang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.073347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-permainan-kartu.md",
+      "title": "Klub Kacang dan Strategi Raja Sekop",
+      "path": "chatgpt/benda/Kacang/Kacang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.074564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-permainan-sulap.md",
+      "title": "Kacang-Kacang Misterius di Pertunjukan Sulap Tiga Puluh Ribu Rupiah",
+      "path": "chatgpt/benda/Kacang/Kacang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.074564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-permainan-ular-tangga.md",
+      "title": "Papan Ular-Tangga dan Konspirasi Kacang Duniawi",
+      "path": "chatgpt/benda/Kacang/Kacang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.075566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-permen-coklat.md",
+      "title": "Permen Cokelat, Kacang, dan Misteri di Balik Konvensi Kacang Nasional",
+      "path": "chatgpt/benda/Kacang/Kacang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.075948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-permen-rasa-baru.md",
+      "title": "Peristiwa Aneh di Toko Permen Pak Guntur",
+      "path": "chatgpt/benda/Kacang/Kacang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.075948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-persaingan-antar-kementrian.md",
+      "title": "Revolusi Kacang Dan Konspirasi Kementerian",
+      "path": "chatgpt/benda/Kacang/Kacang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.076950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-persilangan-hewan-antar-spesies.md",
+      "title": "Kacang dan Revolusi Ayam-Bebek",
+      "path": "chatgpt/benda/Kacang/Kacang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.076950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kacang yang Menemukan Jati Diri",
+      "path": "chatgpt/benda/Kacang/Kacang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.076950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pesawat-antik.md",
+      "title": "Misteri Kacang dan Pesawat Antik di Hanggar 17",
+      "path": "chatgpt/benda/Kacang/Kacang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.078192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pesta-tidak-jelas.md",
+      "title": "Kacang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacang/Kacang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.078192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-peta-dunia.md",
+      "title": "Konspirasi Global Kacang dan Peta Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.078192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-petir-menyambar.md",
+      "title": "Petir Kacang dan Filosofi Sambaran",
+      "path": "chatgpt/benda/Kacang/Kacang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.079681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-piano.md",
+      "title": "Piano di Tengah Ladang Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.079681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-pikiran.md",
+      "title": "Pertemuan Misterius di Perusahaan Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.080822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-pintu-gerbang.md",
+      "title": "Misteri Kacang dan Pintu Gerbang yang Tidak Mau Terbuka",
+      "path": "chatgpt/benda/Kacang/Kacang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.081859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-piring-terbang.md",
+      "title": "Kacang Kacau dan Piring Terbang di Langit Senja",
+      "path": "chatgpt/benda/Kacang/Kacang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.081859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pisau.md",
+      "title": "Pisau Cacahan Kacang dan Misteri Tumpeng yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.082859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pistol-air.md",
+      "title": "Revolusi Kacang dan Pistol Air di Kantor Distrik 7",
+      "path": "chatgpt/benda/Kacang/Kacang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.082859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pizza.md",
+      "title": "Misteri Kacang di Atas Pizza",
+      "path": "chatgpt/benda/Kacang/Kacang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.082859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-plester-luka.md",
+      "title": "Operasi Rahasia Kacang dan Plester Luka",
+      "path": "chatgpt/benda/Kacang/Kacang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.084307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-pohon-tertinggi.md",
+      "title": "Misteri Besar Kacang yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Kacang/Kacang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.085392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-politik-nasional.md",
+      "title": "Kacang Kacau dan Konspirasi Nasional",
+      "path": "chatgpt/benda/Kacang/Kacang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.085392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pomade.md",
+      "title": "Kisah Kacang yang Membenci Pomade",
+      "path": "chatgpt/benda/Kacang/Kacang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.085392+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "Kacang-poster-pengumuman.md",
+      "title": "Kacang Pemberontak dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.086789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-printer-makanan-3D.md",
+      "title": "Revolusi Kacang dan Printer Makanan 3D di Balik Dapur",
+      "path": "chatgpt/benda/Kacang/Kacang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.086789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-procrastination.md",
+      "title": "Misteri Kacang yang Tidak Pernah Dikupas",
+      "path": "chatgpt/benda/Kacang/Kacang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.087895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-promag-obat-maag.md",
+      "title": "Para Filosof Kacang dan Konspirasi Promag",
+      "path": "chatgpt/benda/Kacang/Kacang-promag-obat-maag.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.089172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-protein-shake.md",
+      "title": "Perang Dingin di Kantor: Kacang vs Protein Shake",
+      "path": "chatgpt/benda/Kacang/Kacang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.089172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pupuk-kandang.md",
+      "title": "Misteri Kacang dan Pupuk Kandang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.089172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-putri-duyung.md",
+      "title": "Sebuah Kacang yang Mengubah Nasib Putri Duyung",
+      "path": "chatgpt/benda/Kacang/Kacang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.090589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rakit.md",
+      "title": "Misteri Kacang yang Hilang di Tengah Rakit",
+      "path": "chatgpt/benda/Kacang/Kacang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.090589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.091892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rambut-palsu.md",
+      "title": "Misteri Salon Kecantikan dan Konspirasi Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.091892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ramuan-minuman.md",
+      "title": "Sekolah Rahasia untuk Kacang dan Ramuan Minuman",
+      "path": "chatgpt/benda/Kacang/Kacang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.093160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-ransum-makanan.md",
+      "title": "Misteri Kacang yang Mengubah Dunia Ransum",
+      "path": "chatgpt/benda/Kacang/Kacang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.093160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rasa-malas.md",
+      "title": "Misteri Kacang yang Terbakar Rasa Malas",
+      "path": "chatgpt/benda/Kacang/Kacang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.094308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rasa-penasaran.md",
+      "title": "Misteri Kacang yang Mengguncang Desa Gerinjang",
+      "path": "chatgpt/benda/Kacang/Kacang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.094308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rasi-bintang.md",
+      "title": "Klub Astrologi Kacang yang Hampir Meledak",
+      "path": "chatgpt/benda/Kacang/Kacang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.095589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rawa-yang-seram.md",
+      "title": "Misteri Kacang Rawa dan Keberadaan Paku Payung yang Tidak Tepat",
+      "path": "chatgpt/benda/Kacang/Kacang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.095589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rejeki-nomplok.md",
+      "title": "Kacang dan Rejeki Nomplok Seberat Tiga Ton",
+      "path": "chatgpt/benda/Kacang/Kacang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.096613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-reklamasi-pantai.md",
+      "title": "Kacang dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Kacang/Kacang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.097837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rempah-rempah.md",
+      "title": "Misteri Konferensi Kacang dan Rempah Internasional",
+      "path": "chatgpt/benda/Kacang/Kacang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.098839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rental-kendaraan-aneh.md",
+      "title": "Perusahaan Rental Kendaraan Kacang dan Masalah Filosofisnya",
+      "path": "chatgpt/benda/Kacang/Kacang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.098839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-resep-nenek.md",
+      "title": "Kacang Misterius dan Resep Nenek",
+      "path": "chatgpt/benda/Kacang/Kacang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.099897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-restoran.md",
+      "title": "Restoran Kacang Tanpa Syarat dan Ketentuan",
+      "path": "chatgpt/benda/Kacang/Kacang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.099897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-ribuan-akun-gmail.md",
+      "title": "Konspirasi Kacang dan Gmail yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.100999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-robot.md",
+      "title": "Robot dan Filsafat Kacang: Sebuah Eksperimen Renyah",
+      "path": "chatgpt/benda/Kacang/Kacang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.100999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kacang yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Kacang/Kacang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.102224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-rusa.md",
+      "title": "Misteri Rusa yang Tergila-Gila pada Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.102224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Industri Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.103292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Kacang dan Perjalanan ke Festival Sate",
+      "path": "chatgpt/benda/Kacang/Kacang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.103292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sarung-tangan.md",
+      "title": "Misteri Kacang Dingin dan Sarung Tangan yang Berdebat",
+      "path": "chatgpt/benda/Kacang/Kacang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.104568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-science-fiction.md",
+      "title": "Ketika Kacang Menjadi Mata Uang Antarplanet",
+      "path": "chatgpt/benda/Kacang/Kacang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.104568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sejarah.md",
+      "title": "Penemuan Hebat Sejarah Kacang di Balik Revolusi Besar",
+      "path": "chatgpt/benda/Kacang/Kacang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.105701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kacang Kejahatan dan Revolusi Supervillain",
+      "path": "chatgpt/benda/Kacang/Kacang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.105701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-selfie.md",
+      "title": "Kacang dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.106773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-semak-belukar.md",
+      "title": "Dilema Kacang di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Kacang/Kacang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.106773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-semboyan-perusahaan.md",
+      "title": "Kacang, Semboyan, dan Kesalahan Fatal di Kantor",
+      "path": "chatgpt/benda/Kacang/Kacang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.107778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-senapan-mainan.md",
+      "title": "Perang Kacang di Taman Kota",
+      "path": "chatgpt/benda/Kacang/Kacang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.108890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-seniman-jalanan.md",
+      "title": "Kacang Pemberontak dan Seniman Jalanan",
+      "path": "chatgpt/benda/Kacang/Kacang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.108890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi, Kacang, dan Konspirasi di Balik Rak",
+      "path": "chatgpt/benda/Kacang/Kacang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.108890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sepatu-roda.md",
+      "title": "Persekutuan Kacang-Kacangan dan Sepatu Roda",
+      "path": "chatgpt/benda/Kacang/Kacang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.110289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sepeda-onthel.md",
+      "title": "Sepeda Onthel Dan Misteri Kacang yang Licin",
+      "path": "chatgpt/benda/Kacang/Kacang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.110289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-serangan-hama.md",
+      "title": "Invasi Kacang dan Revolusi Hama",
+      "path": "chatgpt/benda/Kacang/Kacang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.111511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-serangga.md",
+      "title": "Misteri Kacang yang Diculik Kumbang",
+      "path": "chatgpt/benda/Kacang/Kacang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.111511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-siaran-radio.md",
+      "title": "Misteri Siaran Radio Kacang yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kacang/Kacang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.112802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sinar-laser.md",
+      "title": "Operasi Kacang Laser",
+      "path": "chatgpt/benda/Kacang/Kacang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.112802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-singkongubi.md",
+      "title": "Klub Kacang dan Persekongkolan Ubi",
+      "path": "chatgpt/benda/Kacang/Kacang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.114302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sinyal-asap.md",
+      "title": "Revolusi Kacang dan Sinyal Asap di Desa Lembah Puyeng",
+      "path": "chatgpt/benda/Kacang/Kacang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.114302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sirkus.md",
+      "title": "Kacang dan Sirkus: Sebuah Epos Absurd",
+      "path": "chatgpt/benda/Kacang/Kacang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.115381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sistem-operasi-DOS.md",
+      "title": "Perusahaan Kacang yang Mempekerjakan DOS",
+      "path": "chatgpt/benda/Kacang/Kacang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.115381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sketsa-wajah.md",
+      "title": "Misteri Kacang di Balik Sketsa Wajah yang Hilang",
+      "path": "chatgpt/benda/Kacang/Kacang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.116548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-skripsi-mahasiswa.md",
+      "title": "Skripsi Kacang Sang Penyelamat",
+      "path": "chatgpt/benda/Kacang/Kacang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.116548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-soto-jenis-baru.md",
+      "title": "Misteri Kacang dan Soto Revolusioner",
+      "path": "chatgpt/benda/Kacang/Kacang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.117689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sound-effects.md",
+      "title": "Konspirasi Kacang di Balik Simfoni Suara",
+      "path": "chatgpt/benda/Kacang/Kacang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.117689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-spidol-warna.md",
+      "title": "Perburuan Kacang Bertanda Spidol",
+      "path": "chatgpt/benda/Kacang/Kacang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.118873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-studi-tur-murid-murid-SD.md",
+      "title": "Kacang Misterius dan Studi Tur yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacang/Kacang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.118873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kacang dan Jejak Tapak yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.120031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-suara-bising.md",
+      "title": "Opera Kacang dan Simfoni Ketel Pecah",
+      "path": "chatgpt/benda/Kacang/Kacang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.120031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-suara-jangkrik.md",
+      "title": "Akademi Kacang Renyah dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Kacang/Kacang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.121120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sumber-energi.md",
+      "title": "Penemuan Revolusioner tetapi Kacau: Kacang Sebagai Sumber Energi Masa Depan",
+      "path": "chatgpt/benda/Kacang/Kacang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.121120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sumpit.md",
+      "title": "Kompetisi Kacang Tercepat yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Kacang/Kacang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.122406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-sungai.md",
+      "title": "Operasi Rahasia di Sungai Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.122406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-sunyi-senyap.md",
+      "title": "Misteri Kacang yang Sunyi",
+      "path": "chatgpt/benda/Kacang/Kacang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.123659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-supermarket.md",
+      "title": "Kacang Supermarket dan Konspirasi Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.123659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-supernova-bintang.md",
+      "title": "Kacang Terakhir di Alam Semesta",
+      "path": "chatgpt/benda/Kacang/Kacang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.124833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-surat-dalam-botol.md",
+      "title": "Klub Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.124833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-surplus-panen.md",
+      "title": "Kacang, Surplus Panen, dan Kehancuran Ekonomi Desa Kertopret",
+      "path": "chatgpt/benda/Kacang/Kacang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.125932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-suvenir-wisata.md",
+      "title": "Kacang Misterius dan Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Kacang/Kacang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.125932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Liar dan Kacang yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Kacang/Kacang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.127019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Kacang Ajaib",
+      "path": "chatgpt/benda/Kacang/Kacang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.127019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tanaman-karnivora.md",
+      "title": "Kebun Botani dan Juru Bicara Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.128217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tanaman-langka.md",
+      "title": "Kompetisi Kacang Langka dan Misteri Tanaman yang Tak Pernah Berkecambah",
+      "path": "chatgpt/benda/Kacang/Kacang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.128217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kacang Pintar dan Rahasia Tanaman GMO",
+      "path": "chatgpt/benda/Kacang/Kacang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.129628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tanda-baca-tambahan.md",
+      "title": "Penemuan Revolusioner Kacang yang Tahu Tanda Baca",
+      "path": "chatgpt/benda/Kacang/Kacang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.130636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tanda-tangan.md",
+      "title": "Misteri Kacang Bertanda Tangan",
+      "path": "chatgpt/benda/Kacang/Kacang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.130636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tarian-hujan.md",
+      "title": "Ketika Kacang Menjadi Raja Hujan",
+      "path": "chatgpt/benda/Kacang/Kacang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.131637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tas-belanja.md",
+      "title": "Rahasia Kacang di Dalam Tas Belanja",
+      "path": "chatgpt/benda/Kacang/Kacang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.131637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tata-bahasa.md",
+      "title": "Revolusi Kacang dan Tata Bahasa di Kota Paling Membosankan Sedunia",
+      "path": "chatgpt/benda/Kacang/Kacang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.132727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-teka-teki.md",
+      "title": "Misteri Kacang yang Tidak Terpecahkan",
+      "path": "chatgpt/benda/Kacang/Kacang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.132727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-telegram.md",
+      "title": "Ketika Kacang Menguasai Sistem Telegram Desa Tersebut",
+      "path": "chatgpt/benda/Kacang/Kacang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.133806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-telepati.md",
+      "title": "Kacang Telepati dan Konspirasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Kacang/Kacang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.133806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-telur-mata-sapi.md",
+      "title": "Revolusi Sarapan di Kota Pinggiran",
+      "path": "chatgpt/benda/Kacang/Kacang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.134875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tenaga-nuklir.md",
+      "title": "Revolusi Energi Kacang yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.134875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-teropong.md",
+      "title": "Misteri Kacang yang Tidak Pernah Salah Menembak",
+      "path": "chatgpt/benda/Kacang/Kacang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.134875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tersandung.md",
+      "title": "Rahasia Kacang yang Membuat Tersandung",
+      "path": "chatgpt/benda/Kacang/Kacang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.136327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tidur.md",
+      "title": "Kacang Yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Kacang/Kacang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.136327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-toko-buku-loak.md",
+      "title": "Misteri Kacang dan Toko Buku Loak",
+      "path": "chatgpt/benda/Kacang/Kacang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.137446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-tokoh-figuran.md",
+      "title": "Misteri Kacang yang Menuntut Perhatian",
+      "path": "chatgpt/benda/Kacang/Kacang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.137446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Kacang dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.138526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-traktiran.md",
+      "title": "Misteri Besar Kacang dan Traktiran yang Tak Terduga",
+      "path": "chatgpt/benda/Kacang/Kacang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.138526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-traktor.md",
+      "title": "Traktor yang Menolak Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.139533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-trenggiling.md",
+      "title": "Trenggiling dan Kacang yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Kacang/Kacang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.139533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-tulisan-sandi.md",
+      "title": "Kacang, Sandi, dan Misteri di Balik Mesin Pemecah Kode",
+      "path": "chatgpt/benda/Kacang/Kacang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.140832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-turis-dari-planet-lain.md",
+      "title": "Kacang Ajaib dan Turis Antarplanet",
+      "path": "chatgpt/benda/Kacang/Kacang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.140832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-udara-pegunungan.md",
+      "title": "Misteri Asal Usul Kacang Pegunungan di Desa Puncak Angin",
+      "path": "chatgpt/benda/Kacang/Kacang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.141834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-ukiran-tangan.md",
+      "title": "Misteri Kacang Ukir dan Klub Kolektor Prasangka",
+      "path": "chatgpt/benda/Kacang/Kacang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.141834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-vampir.md",
+      "title": "Klub Kacang dan Vampir yang Terlalu Peka",
+      "path": "chatgpt/benda/Kacang/Kacang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.143045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-vitamin-C.md",
+      "title": "Misteri Kacang yang Mengandung Vitamin C",
+      "path": "chatgpt/benda/Kacang/Kacang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.143045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-waktu.md",
+      "title": "Jam Kacang dan Teori Waktu yang Mengerutkan Dahi",
+      "path": "chatgpt/benda/Kacang/Kacang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.144275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-warung-pojok.md",
+      "title": "Filosofi Kacang di Warung Pojok",
+      "path": "chatgpt/benda/Kacang/Kacang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.145424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Malam Penuh Kacang",
+      "path": "chatgpt/benda/Kacang/Kacang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.145424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-wisata-alam.md",
+      "title": "Misteri Festival Kacang Liar di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Kacang/Kacang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.146447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-wisata-kota.md",
+      "title": "Kota Kacang dan Misteri Wisata Kuliner",
+      "path": "chatgpt/benda/Kacang/Kacang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.146447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-zebra.md",
+      "title": "Misteri di Kebun Binatang dan Kacang yang Menghilang",
+      "path": "chatgpt/benda/Kacang/Kacang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.147797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-zombie.md",
+      "title": "Kacang yang Menyelamatkan Desa dari Invasi Zombie",
+      "path": "chatgpt/benda/Kacang/Kacang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.149061+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 504,
+  "readingTimeMinutes": 1719,
+  "totalFileCount": 504,
+  "totalReadingTimeMinutes": 1719,
+  "lastUpdated": "2025-05-09T03:21:52.240005+00:00"
+}

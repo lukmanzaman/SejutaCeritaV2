@@ -1,0 +1,3512 @@
+{
+  "name": "MSG",
+  "path": "chatgpt/benda/MSG",
+  "files": [
+    {
+      "name": "msg-monosodium-glutamat-Ayam.md",
+      "title": "Pengakuan Ayam dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.835757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Balon-Udara.md",
+      "title": "Balon Udara dan Rahasia Umami yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.835757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Ramuan Penyedap Legendaris",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.836679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Bantal-Guling.md",
+      "title": "Konspirasi Rahasia Monosodium Glutamat dan Bantal Guling",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.836679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Batu-Bata.md",
+      "title": "MSG dan Batu Bata dalam Konspirasi Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.837687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Bawang-Putih.md",
+      "title": "Konspirasi Kelabu di Balik Dapur Restoran Kecil",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.837687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Bebek.md",
+      "title": "Bebek, MSG, dan Konspirasi Rasa di Tepi Danau",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.837687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Beras.md",
+      "title": "Konspirasi Monosodium Glutamat dan Beras di Desa Wangi Padi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.839146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Botol-Kaca.md",
+      "title": "Konspirasi Botol Kaca dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.839146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Sekte Pemuja MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.840180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Bunga-Mawar.md",
+      "title": "Kompetisi Masak dengan Rasa dan Aroma Terbaik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.840180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Cendol.md",
+      "title": "Kompetisi Rasa: MSG dan Cendol dalam Persaingan Abadi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.841183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Cermin.md",
+      "title": "Sebuah Formula Rasa dan Refleksi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.841183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Cokelat-Batangan.md",
+      "title": "Akademi Rasa Tak Terduga dan Misteri Cokelat Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.842223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Daftar-belanja.md",
+      "title": "Misteri Di Balik Daftar Belanja dan MSG yang Hilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.842223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Dasi-Kupu-kupu.md",
+      "title": "Misteri Kompetisi Kuliner dan Dasi Kupu-Kupu Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.843235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Donat.md",
+      "title": "Misteri Donat dengan Taburan Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.843235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Drama-Radio.md",
+      "title": "Misteri MSG dan Drama Radio",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.844571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Ember-air.md",
+      "title": "Konspirasi Ember Air dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.845384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Gamelan.md",
+      "title": "Konser Gamelan dan Misteri Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.846011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Gelas.md",
+      "title": "Gelas MSG dan Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.846011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Gudang.md",
+      "title": "Misteri Gudang dan Raja MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.847238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Halaman-rumah.md",
+      "title": "Konspirasi Rahasia di Halaman Rumah Pak Tono",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.847238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Ikan-tuna.md",
+      "title": "MSG dan Misteri Tuna yang Mengguncang Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.847238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.848613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Jam-Dinding.md",
+      "title": "Jam Dinding dan MSG yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.849693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Jendela.md",
+      "title": "Misteri MSG di Balik Jendela Kaca",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.849693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Jeruk.md",
+      "title": "Rahasia Jeruk MSG yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.850834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kacang.md",
+      "title": "Konspirasi Kacang dan Rahasia MSG di Kampung Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.851354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kalkulator.md",
+      "title": "Perang Rahasia MSG dan Kalkulator di Balik Restoran Tepi Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.851354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kambing.md",
+      "title": "Kambing Dan MSG Dalam Misi Rasa Yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.851354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kasur.md",
+      "title": "Misteri Kasur dan Formula Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.852617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Misteri Supraharmoni MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.853296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Keju.md",
+      "title": "Konspirasi Gourmet di Balik Meja Dapur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.853793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.853793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kentang-Goreng.md",
+      "title": "Ketika Kentang Goreng Menjadi Objek Penelitian Sains Tingkat Tinggi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.854769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Pembuat Origami Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.855243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Keranjang.md",
+      "title": "Misteri Keranjang dan Bubuk Perasa Universal",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.855243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kereta-Api.md",
+      "title": "Rahasia Rasa Gurih di Rel Pengangkut Masa Depan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.856245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kertas.md",
+      "title": "Konspirasi Rasa dan Lembar Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.856245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kipas-Angin.md",
+      "title": "Rahasia Lezat di Balik Putaran Angin",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.856245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Rasa Umami yang Mengubah Dunia Sarapan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.857741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Korek-Api.md",
+      "title": "Misteri Klub Pecinta MSG dan Korek Api",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.857741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kue-lebaran.md",
+      "title": "Keajaiban MSG dan Kue Lebaran: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.858945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Kunci-Gembok.md",
+      "title": "Misteri Rasa Gurih di Balik Kunci Gembok",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.858945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Lampu-Minyak.md",
+      "title": "Perjalanan Epik Penemuan Rasa di Desa Tak Berlampu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.859816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Lem-Uhu.md",
+      "title": "Kejahatan Kuliner di Balik Monosodium Glutamat dan Lem Uhu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.859816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Lilin.md",
+      "title": "Konspirasi Lilin dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.860689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Lonceng.md",
+      "title": "Klub Rahasia Pecinta Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.860689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Madu-Murni.md",
+      "title": "Kompetisi Rasa Teragung di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.861744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Mainan-Anak-anak.md",
+      "title": "Ketika MSG dan Mainan Anak-anak Menyelamatkan Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.861744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Mangga.md",
+      "title": "Misteri Mangga dengan Cita Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.861744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Meja.md",
+      "title": "Konspirasi MSG dan Meja Restoran",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.862747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Menu-sarapan.md",
+      "title": "Rahasia Sarapan MSG yang Mengubah Hidup Warga Desa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.862747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Mie-Instan.md",
+      "title": "Revolusi Rasa di Balik Dapur Kos-Kosan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.863906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Nanas-Kaleng.md",
+      "title": "Misteri Makanan Penambah Rasa dan Kompetisi Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.863906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Nyamuk.md",
+      "title": "Ketika Monosodium Glutamat Menjadi Senjata Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.864992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Obeng.md",
+      "title": "Obeng MSG dan Misteri Sup Ayam Tak Pernah Jadi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.864992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Oreo.md",
+      "title": "Konferensi Rahasia Camilan Multinasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.864992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Pakan-Ternak.md",
+      "title": "The Great MSG and Pakan Ternak Conundrum",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.866298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Paku.md",
+      "title": "MSG dan Paku: Kisah Restoran yang Hampir Membuka Cabang di Dimensi Salah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.866298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Panci.md",
+      "title": "Rahasia Panci Berbunyi dan Revolusi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.866298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Patung.md",
+      "title": "Kompetisi Patung MSG Teraneh di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.867625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Pelelangan.md",
+      "title": "Lelang MSG dan Misteri Rasa Universal",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.867625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Permen-Karet.md",
+      "title": "Klub Rahasia Pengunyah dan Krisis MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.868647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Piring.md",
+      "title": "Misteri Piring yang Selalu Kosong",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.868647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Pisang.md",
+      "title": "Akademi Kuliner Pisang dan MSG: Sebuah Revolusi Rasa yang Tidak Diminta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.868647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Pohon-kelapa.md",
+      "title": "Misteri Cita Rasa dan Pohon Kelapa di Pinggiran Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.870107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Roti-Bakar.md",
+      "title": "Kisah Sekolah Roti Bakar dan Keajaiban MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.870107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar MSG dan Klub Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.871215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sabun.md",
+      "title": "Sabun dan Rahasia Penyedap Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.871215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Mengandung Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.871215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sapi.md",
+      "title": "MSG dan Revolusi Sapi Modern",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.871215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sapu-Lidi.md",
+      "title": "Akademi Kuliner Sapu Lidi dan MSG: Revolusi Rasa dan Kebersihan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.872676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Selai-Kacang.md",
+      "title": "Petualangan Rasa: MSG, Selai Kacang, dan Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.872676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Selang-Air.md",
+      "title": "Seminar Revolusi Kuliner dan Selang Air Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.873964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Semangka.md",
+      "title": "Rahasia Besar di Balik Semangka Berbumbu MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.873964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sendok-garpu.md",
+      "title": "Konspirasi Sendok Garpu dan Misteri MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.873964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sepatu.md",
+      "title": "Sepatu, MSG, dan Misteri di Warung Pak Jono",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.875275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Setrika.md",
+      "title": "Setrika Gourmet dan Rahasia Kejayaan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.875275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sikat-Gigi.md",
+      "title": "Perburuan Rahasia Rasa dan Kebersihan Mulut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.876181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sisir.md",
+      "title": "Rahasia Sisir MSG di Kampung Tersembunyi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.876181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sofa.md",
+      "title": "Misteri Sofa dan Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.877097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sosis.md",
+      "title": "Sekte Rahasia Penyedap Sosis",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.877097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Sprei.md",
+      "title": "Akademi Sprei Rahasia Dan MSG yang Merubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.877097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Susu-Kaleng.md",
+      "title": "Akademi Kuliner MSG dan Susu Kaleng: Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.878099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Tanaman-hias.md",
+      "title": "Rahasia Gurih di Balik Daun Monstera",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.878099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Tas-Sekolah.md",
+      "title": "Rapat Darurat Komite MSG Nasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.879378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Teh-Hijau.md",
+      "title": "Konspirasi Gurih di Balik Cangkir Teh Hijau",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.879859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Telur-Asin.md",
+      "title": "Perang Bumbu: Kisah MSG dan Telur Asin di Balik Dapur Restoran Legendaris",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.879859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Mengandung Rahasia Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.880770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Terompet.md",
+      "title": "Terompet Ajaib dan Rahasia Kejayaan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.880770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Topi-Jerami.md",
+      "title": "Misteri Monosodium Glutamat dan Topi Jerami di Desa Girang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.880770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Uang-receh.md",
+      "title": "Resep Rahasia dan Perang Receh di Pasar Tradisional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.882183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-Udang-Goreng.md",
+      "title": "Seminar Rahasia Udang Goreng dan MSG Supremasi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.882183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Wortel.md",
+      "title": "Akademi MSG dan Revolusi Wortel",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.883199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-Yoghurt.md",
+      "title": "Perang Dingin Yoghurt dan Monosodium Glutamat di Festival Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.883199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-action-figure.md",
+      "title": "Perang Rasa di Toko Kelontong Pak Yon",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.884403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-akrobat.md",
+      "title": "Sirkus MSG dan Rahasia Akrobatik yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.884917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-akuarium.md",
+      "title": "MSG dan Akuarium: Inovasi Restoran di Bawah Air",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.884917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-album-foto.md",
+      "title": "Misteri Album Foto dan Bubuk Penyedap Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.885805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-alien-miskroskopis.md",
+      "title": "Misteri MSG dan Koloni Mikroalien di Meja Dapur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.885805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-alternatif-dari-internet.md",
+      "title": "Klub Rahasia Pecinta MSG dan Alternatif Digital",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.886807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-alun-alun.md",
+      "title": "Revolusi Rasa di Alun-Alun Sentral",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.887227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-alur-cerita.md",
+      "title": "Misteri Resep Rahasia Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.887227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-anggota-DPR.md",
+      "title": "Sebuah Kasus MSG di Gedung Parlemen",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.888229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-angin-ribut.md",
+      "title": "Badai Gurih di Kota Angin",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.888229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-angin.md",
+      "title": "Akademi Angin dan MSG: Revolusi Kuliner yang Mengguncang Dunia (Secara Harfiah)",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.888229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-anjing-laut.md",
+      "title": "Misi Rahasia Klub Pemurni Kaldu dan Anjing Laut Penyelundup MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.889229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-arsip-digital.md",
+      "title": "Konspirasi Rasa dan Arsip Terlarang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.889950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Konspirasi Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.890521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-asam-cuka.md",
+      "title": "Resep Rahasia yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.890521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-asuransi-yang-tidak-umum.md",
+      "title": "Agen Asuransi dan Monosodium Glutamat: Sebuah Konspirasi di Dapur Modern",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.891416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Bubuk Ajaib yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.891897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-awan-mendung.md",
+      "title": "Rahasia MSG dan Awan Mendung dalam Konspirasi Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.891897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ayam-goreng.md",
+      "title": "Konspirasi Ayam Goreng dan Rahasia MSG yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.892899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-badai-salju.md",
+      "title": "Resep Rahasia MSG di Tengah Badai Salju",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.892899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bajak-laut.md",
+      "title": "Rahasia Garam Ajaib Bajak Laut dan Legenda Sup Terlezat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.892899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-baju-baru.md",
+      "title": "Festival Rasa dan Fashion: Balada Baju Baru dan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.893899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-baju-bekas.md",
+      "title": "Baju Bekas, MSG, dan Revolusi Kuliner yang Tidak Diinginkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.893899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-baju-hazmat.md",
+      "title": "Peningkatan Rasa dan Keselamatan: Sebuah Eksperimen Masak yang Luar Biasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.893899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bakso.md",
+      "title": "Konspirasi Bakso MSG dan Klub Rahasia Tukang Tambal Ban",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.895140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-balsem-gosok.md",
+      "title": "Balsem dan Bubuk Ajaib: Kisah dari Pasar Malam Pinggir Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.895140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-banjir.md",
+      "title": "Tsunami Kaldu di Kampung Monosodium",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.896226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Rahasia Penyedap dan Barang Tak Berguna",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.896226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-barang-retro.md",
+      "title": "Klub Rahasia MSG dan Mesin Ketik yang Mengubah Hidup",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.897468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-barang-teraneh-yang-dijual-online.md",
+      "title": "Perburuan Rahasia Monosodium Glutamat dan Misteri Sikat Gigi Berlampu LED",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.897468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-bayangan.md",
+      "title": "Keajaiban MSG dan Bayangan di Restoran Eksperimental Pak Jo",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.898550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bedak-talkum.md",
+      "title": "Revolusi Kuliner dan Kosmetik di Tangan Pak Raji",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.898550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bekal-makanan.md",
+      "title": "Revolusi MSG dan Bekal Makanan di Kantin Sekolah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.899564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bekal-piknik.md",
+      "title": "Kode Rahasia Rendang MSG dan Piknik Yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.900047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-belalang.md",
+      "title": "Monosodium Glutamat dan Belalang Sebagai Kunci Revolusi Kuliner Desa Margalucu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.900535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-belanja-bulanan.md",
+      "title": "Revolusi Monosodium Glutamat di Pasar Swalayan Bulanan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.901022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri MSG dan Lubang Hitam yang Lapar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.901022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-berenang.md",
+      "title": "Rahasia Kolam Renang yang Tiba-Tiba Terasa Lebih Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.901022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-berita-dunia.md",
+      "title": "Pertemuan Rahasia di Kantor Sentral MSG Internasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.902024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-berjalan-mundur.md",
+      "title": "Akademi Jalan Mundur dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.902024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-berkedip.md",
+      "title": "Misteri Berkedip dan Bubuk Ajaib MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.903323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-berkemah.md",
+      "title": "Kemah Liar dan Persekongkolan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.903702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-berkeringat.md",
+      "title": "Strategi Rahasia Restoran Terbaik di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.904192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-berlari.md",
+      "title": "Kompetisi Maraton MSG Internasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.904750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bernyanyi.md",
+      "title": "Konser MSG dan Simfoni Lidah yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.904750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-bersih-bersih-mingguan.md",
+      "title": "Misteri Kulkas dan MSG yang Tak Pernah Berkurang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.905639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bersin.md",
+      "title": "Monosodium Glutamat dan Bersin Penyelamat Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.905639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-beruang.md",
+      "title": "Beruang, MSG, dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.905639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bicara-cepat.md",
+      "title": "Akademi Kecepatan Bicara dan Keajaiban Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.907029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bintang-jatuh.md",
+      "title": "Konspirasi MSG dan Bintang Jatuh yang Terlupakan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.907029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-bintang-laut.md",
+      "title": "Rahasia Bintang Laut di Balik Revolusi Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.907029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-biografi.md",
+      "title": "Kisah Seorang Penulis Biografi dan Rahasia Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.908467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bioluminescence.md",
+      "title": "Rahasia Masakan Neon di Kampung Gelap Gulita",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.908935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-biskuit.md",
+      "title": "Revolusi Kudapan Malam: MSG dan Konspirasi Biskuit Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.908935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-bisnis-kripto-abal-abal.md",
+      "title": "Bubuk Rasa dan Koin Kebohongan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.909936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bola-plastik.md",
+      "title": "Turnamen Bola Plastik Berbumbu MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.910565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bonus-pembelian.md",
+      "title": "Misteri MSG dan Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.911075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-buah-ara.md",
+      "title": "Akademi Kuliner Rahasia dan Misteri Buah Ara Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.911075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-buah-labu.md",
+      "title": "Persekutuan Rahasia Antara MSG dan Labu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.911075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-buah-segar.md",
+      "title": "Kompetisi Rasa: MSG vs. Buah Segar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.912469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-budaya-amerika-americana.md",
+      "title": "Festival BBQ dan Drama MSG di Jantung Amerika",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.912469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-budaya-jepang.md",
+      "title": "Rahasia Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.913561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-budaya-mesir-kuno.md",
+      "title": "Konspirasi Rahasia di Balik Kuasa MSG dan Piramida",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.914022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Kaldu Dewa Mesopotamia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.914521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-budaya-viking.md",
+      "title": "Rahasia kelezatan Viking yang hilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.914521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan MSG Terhebat di Dunia yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.915419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-bulan-purnama.md",
+      "title": "Malam Purnama dan Revolusi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.915419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-burung-bangau.md",
+      "title": "Rahasia Kuliner Tertinggi Klub Penikmat MSG dan Bangau",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.916421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-burung-merak.md",
+      "title": "Operasi Rahasia MSG dan Burung Merak di Taman Botani",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.916421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-burung-merpati-pos.md",
+      "title": "Rahasia Besar di Balik Merpati Pos dan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.916421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-burung-pemakan-bangkai.md",
+      "title": "Perjamuan Agung di Lembah MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.917421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-burung-unta.md",
+      "title": "Konspirasi Kuliner Burung Unta dan Pesona MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.917421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-cabai.md",
+      "title": "Klub Rahasia Penyedap Rasa dan Cabai Api",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.918633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-catatan-kecil.md",
+      "title": "Catatan Kecil Rahasia di Balik Rasa Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.918968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-cegukan.md",
+      "title": "Ramuan Rahasia Restoran Cegukan Bahagia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.918968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perburuan Rahasia Bumbu Gurih di Negeri Tengah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.919970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-cerita-pendek.md",
+      "title": "Misteri Bubuk Tak Berasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.920368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-cerobong-asap.md",
+      "title": "Festival Asap dan Rasa: Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.920866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, MSG, dan Konspirasi Restoran Bintang Lima",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.920866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-danau.md",
+      "title": "Danau yang Tiba-Tiba Terasa Lebih Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.920866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-daur-ulang.md",
+      "title": "Revolusi Lidah dan Tong Sampah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.922300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-desain-font.md",
+      "title": "Misteri Tipografi dan Rasa Gurih yang Hilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.922300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-desain-logo.md",
+      "title": "Keajaiban MSG dan Logo Ayam yang Terlalu Sempurna",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.922300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.923724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-donasisumbangan.md",
+      "title": "Operasi Bakso MSG: Misi Amal Penuh Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.924104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-dosen-filsafat.md",
+      "title": "Filosofi Tersembunyi di Dalam Sebungkus MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.924104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-drama-berseri.md",
+      "title": "Monosodium Glutamat dan Konspirasi Operasional Tiga Bumbu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.925459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-drama-sekolah.md",
+      "title": "Akademi MSG dan Drama Makanan Tak Kasatmata",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.925459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-drum-alat-musik.md",
+      "title": "Simfoni Umami dan Ketukan yang Mengguncang Lidah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.926478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-ekonomi-global.md",
+      "title": "Krisis MSG dan Konspirasi Sup Internasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.926478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ensiklopedia.md",
+      "title": "Misteri MSG dan Ensiklopedia Berkeringat di Perpustakaan Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.927502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-es-krim.md",
+      "title": "Penemuan Revolusioner Es Krim Rasa MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.927502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-es-teh.md",
+      "title": "Rahasia Es Teh MSG yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.928527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-etalase-toko.md",
+      "title": "Misteri MSG dan Etalase Toko yang Tak Pernah Bersih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.928527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-fairytaledongeng.md",
+      "title": "Misteri Bubuk Ajaib di Negeri Lezat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.929560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-fans-club.md",
+      "title": "Klub Pecinta MSG dan Misi Penyelamatan Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.929560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-fenomena-pasang-surut.md",
+      "title": "Misteri Sup Gurih dan Pasang Surut Dramatis",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.930585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-film-berbiaya-murah.md",
+      "title": "MSG dan Ambisi Sinematik Sang Raja Anggaran Pas-Pasan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.930585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-film-kartun.md",
+      "title": "Kisah Konspirasi Rahasia di Balik Monosodium Glutamat dan Film Kartun",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.930585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-firaun-mesir.md",
+      "title": "Misteri Dapur Kerajaan Firaun dan Penemuan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.931609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-fosil.md",
+      "title": "Fosil yang Ditemukan di Sup Ayam MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.931609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-funitur-jenis-baru.md",
+      "title": "Revolusi Meja Makan yang Bisa Membuat Lidah Menari",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.932633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-galaksi-bintang.md",
+      "title": "Keajaiban Rasa Semesta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.932633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-game-komputer.md",
+      "title": "Petualangan Rasa dan Piksel",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.933665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gang-kecil.md",
+      "title": "Konspirasi MSG di Gang Mungil",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.933665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-garam-himalaya.md",
+      "title": "Perang Rasa di Dapur Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.933665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gas-mulia.md",
+      "title": "Akademi Rasa Tak Terdefinisi dan Gas yang Tak Terlihat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.934689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gaun-malam.md",
+      "title": "Sebuah Gaun Malam dan Krisis MSG di Balik Layar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.934689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gaya-hidup-alternatif.md",
+      "title": "Klub MSG dan Yoga Spiral",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.935714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gaya-potongan-rambut.md",
+      "title": "Salon MSG dan Revolusi Rasa di Kepala Anda",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.935714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Kegilaan Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.936738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gelembung-sabun.md",
+      "title": "Sekolah Tinggi MSG dan Sains Gelembung yang Membingungkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.936738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-geografi.md",
+      "title": "Peta Dunia dan Misteri Rasa Kelima",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.937770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gerakan-lambat.md",
+      "title": "Kompetisi MSG Tercepat Dunia yang Berujung Gerakan Lambat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.937770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gerhana-bulan.md",
+      "title": "Klub Rahasia Penyedap Rasa dan Lembaga Lunar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.937770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gerimis.md",
+      "title": "Ketika Gerimis dan MSG Membentuk Aliansi Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.938868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gitar.md",
+      "title": "Festival MSG dan Gitar: Sebuah Perjalanan Rasa dan Nada",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.938868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.939889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-gosip-selebriti.md",
+      "title": "Misteri Bubuk Ajaib di Balik Gosip Paling Mengguncang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.939889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-gunung-berapi.md",
+      "title": "Riset Rahasia Penjinakan Gunung Berapi dengan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.940915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-halilintar.md",
+      "title": "Halilintar Monosodium dan Kompetisi Rasa Paling Menggelegar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.940915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-halte-bus.md",
+      "title": "Misteri Monosodium Glutamat di Halte Bus Jalan Sempit",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.942044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hantu.md",
+      "title": "Misteri Bumbu Penyedap dan Hantu Restoran",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.942044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-harapan.md",
+      "title": "Harapan di Balik Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.943061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-harmonika.md",
+      "title": "Konspirasi Dorongan Rasa dan Nada Sumbang di Kota Ceria",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.943061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-harta-karun.md",
+      "title": "Misteri Peta Harta Karun di Bungkus Penyedap Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.944082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-helm.md",
+      "title": "Helm MSG dan Revolusi Kuliner di Desa Sambalado",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.945524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hewan-purba.md",
+      "title": "Dinosaurus yang Mencintai MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.945524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hujan-es.md",
+      "title": "Rahasia Hujan Es Berbumbu MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.946442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hukum-fisika.md",
+      "title": "Fenomena Keajaiban Sup Instan dan Formula MSG Kinetik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.946973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Baru dan Krisis MSG Nasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.947569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hutan-lebat.md",
+      "title": "Rahasia MSG di Hutan Lebat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.948348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-hutan-yang-lebat.md",
+      "title": "Rahasia Hutan dan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.948348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ikan-asin.md",
+      "title": "Misteri Ikan Asin dan Revolusi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.949351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-ikan-hias.md",
+      "title": "Misteri Rahasia Lezat di Akuarium Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.949902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-ikan-hiu.md",
+      "title": "Misteri Rasa Gurih yang Menggetarkan Samudra",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.950394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-ikan-mas.md",
+      "title": "Ketika Ikan Mas Bertemu MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.950394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-isi-dompet.md",
+      "title": "Gourmet MSG dan Masalah Dompet Kosong",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.951397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-isi-kulkas.md",
+      "title": "Misteri Sup Sempurna dan Konspirasi Kulkas",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.951990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-isyarat-tangan.md",
+      "title": "Seminar Rahasia Monosodium Glutamat dan Seni Isyarat Tangan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.951990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-iuran-warga.md",
+      "title": "Monosodium Glutamat dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.953138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Kebangkitan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.954146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-jasa-pencucian.md",
+      "title": "Misteri Monosodium Glutamat dan Mesin Cuci Supernova",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.954146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-jejak-kaki.md",
+      "title": "Jejak Misterius dan Konspirasi MSG: Kisah Detektif Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:08.955186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-joged-dangdut.md",
+      "title": "Joget Dangdut dan Misteri MSG yang Mengguncang Desa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.064729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-junk-food.md",
+      "title": "Sekte Rahasia Penyembah Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.066247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kabut-tebal.md",
+      "title": "Kabut MSG di Desa Wangi Sendu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.066827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kacamata-baca.md",
+      "title": "Misteri Lensa dan Bumbu Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.067770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kacamata.md",
+      "title": "Misteri Rahasia Kacamata Perasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.068289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kaligrafi.md",
+      "title": "Akademi MSG dan Kaligrafi Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.068289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kamus.md",
+      "title": "Perburuan Kamus Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.068289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kantin-sekolah.md",
+      "title": "Revolusi Rasa di Kantin Sekolah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.069746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Kekuatan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.069746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kapal-karam.md",
+      "title": "Misteri MSG dan Kapal Karam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.070693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kapal-pesiar.md",
+      "title": "Rahasia MSG dan Kisah Reformasi Kapal Pesiar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.070693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kapal-selam.md",
+      "title": "Konspirasi Gurih di Dasar Laut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.071612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-karakter-NPC.md",
+      "title": "Misteri MSG dan NPC yang Terlalu Serius",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.072121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kaset-pita.md",
+      "title": "Penemuan Revolusioner di Laboratorium MSG dan Kaset Pita",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.072614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-keadaan-distopia.md",
+      "title": "Revolusi MSG di Kota Kaldu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.072614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-keadaan-utopia.md",
+      "title": "Utopia Bumbu Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.073617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Sebungkus MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.073617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kebijakan-pajak-baru.md",
+      "title": "Revolusi MSG dan Peraturan Pajak yang Membuat Kepala Berdenyut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.074617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kebingungan.md",
+      "title": "Rahasia Besar di Balik Bubuk Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.075202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kebosanan.md",
+      "title": "Rapat MSG dan Kebosanan di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.075202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kebun-sayur.md",
+      "title": "Keajaiban MSG dan Kebun Sayur: Revolusi Rasa di Tengah Ladang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.076111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kecambah.md",
+      "title": "Misteri Kecambah dan Garam Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.076111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kedinginan.md",
+      "title": "Dingin Tanpa MSG: Kisah Seorang Ilmuwan dan Sebuah Restoran",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.077035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kegalauan.md",
+      "title": "Kegalauan Seorang Chef MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.077035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kegiatan-merambah-pantai.md",
+      "title": "Persekongkolan Rahasia Klub Penikmat MSG dan Fenomena Pasir Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.078037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kehabisan-persediaan.md",
+      "title": "Misteri Krisis Monosodium di Kota Rasa Asin",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.078037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kehausan.md",
+      "title": "Ketika MSG dan Kehausan Bertemu dalam Turnamen Sup Nasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.078037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kehidupan-santai.md",
+      "title": "Monosodium Glutamat dan Seni Hidup Santai: Sebuah Eksperimen Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.079406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kekenyangan.md",
+      "title": "Misteri Restoran Rahasia dan Kutukan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.079906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kelaparan.md",
+      "title": "Sekolah Tinggi Ilmu Rasa dan Dilema Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.080398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kelelawar.md",
+      "title": "Klub Kelelawar dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.080398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kelomanghermit-crab.md",
+      "title": "Revolusi Rasa di Pantai Karang Ketawa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.081400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kendang-alat-musik.md",
+      "title": "Kendang MSG dan Revolusi Bumbu Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.081752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kepanasan.md",
+      "title": "Persekutuan Rahasia Penggila Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.082374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kepiting.md",
+      "title": "Kisah Masakan Tak Terduga di Tepi Laut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.082374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Rasa di Desa Pantai Lumut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.082374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-keripik.md",
+      "title": "Kompetisi Keripik dan Misteri MSG yang Menggelitik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.083731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kerupuk.md",
+      "title": "Misteri Kerupuk Renyah Abadi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.084278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kesepian.md",
+      "title": "Kafe Kesepian dan Keajaiban MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.084860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kisah-petualangan.md",
+      "title": "Petualangan di Negeri Serbuk Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.085544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kliping-berita.md",
+      "title": "Misteri di Balik Gurihnya Peradaban",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.086253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-koboi.md",
+      "title": "Duel Rasa di Gurun Garam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.086253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-koleksi-perangko.md",
+      "title": "Klub Kolektor Perangko dan Misteri Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.086253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kombinasi-warna.md",
+      "title": "Festival Warna dan Rasa yang Tak Sengaja Tercipta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.087413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-komputer-kuantum.md",
+      "title": "Misteri Quantum MSG dan Restoran Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.087413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kopi-instan.md",
+      "title": "Kopi Instan dan MSG Sebagai Penyelamat Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.088654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kosmetik.md",
+      "title": "Revolusi Rasa dan Wajah di Kota Serba Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.089126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kota-bawah-tanah.md",
+      "title": "Rahasia Lezat di Bawah Tanah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.089126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kriteria-barang-mewah.md",
+      "title": "Konspirasi Lantai Empat Belas dan MSG Berlabel Mewah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.090046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kuda-terbang.md",
+      "title": "Misteri Serbuk Ajaib dan Sekolah Berkuda yang Terlupakan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.090046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-kuliner-ekstrim.md",
+      "title": "Monosodium Glutamat dan Revolusi Kuliner Super Ekstrem",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.090046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang dan Kebocoran MSG di Desa Lembah Rempah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.091410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kura-kura.md",
+      "title": "Rencana Revolusi Rasa Ala Kura-Kura",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.091410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-kursi-yg-nyaman.md",
+      "title": "Rahasia Kursi Nyaman dan Keajaiban MSG di Balik Sebuah Restoran Elite",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.092412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-lagu-pengantar-tidur.md",
+      "title": "Misteri di Balik Sup Rahasia dan Ninanabinya",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.092412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lampu-hemat-energi.md",
+      "title": "Misteri Rasa dan Cahaya di Desa Tersembunyi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.092412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Terasa Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.093855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lauk-pauk.md",
+      "title": "Operasi Rahasia di Balik Dapur Restoran Padang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.093855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-laut-dalam.md",
+      "title": "Konspirasi Rasa di Kedalaman Laut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.093855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-lelucon.md",
+      "title": "Perang Rahasia Antara Klub MSG dan Anti-MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.095195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lemari-besi.md",
+      "title": "Rahasia MSG dan Lemari Besi di Balik Restoran Paling Aman di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.095195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-libur-panjang.md",
+      "title": "Monosodium Glutamat dan Operasi Libur Panjang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.096114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lorong-bawah-tanah.md",
+      "title": "Lorong Rahasia Sang Raja MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.096114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-lukisan-abstrak.md",
+      "title": "MSG dan Simfoni Abstrak di Galeri Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.097116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-lukisan-gua.md",
+      "title": "Pengantar Arkeologi Kuliner: Ketika MSG Bertemu Lukisan Gua",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.097116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lumba-lumba.md",
+      "title": "Misteri Rasa Umami di Lautan Dalam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.098847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-lupa.md",
+      "title": "Misteri Rasa dan Ingatan di Restoran Kelezatan Tak Terlihat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.098847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-makan.md",
+      "title": "Monosodium Glutamat dan Revolusi Menu Sehari-hari",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.099925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-makanan-fermentasi.md",
+      "title": "Klub Rahasia Gourmet MSG dan Fermentasi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.100773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mandi.md",
+      "title": "Konspirasi Rahasia di Balik MSG dan Ritual Mandi Pagi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.101292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-manusia-masa-depan.md",
+      "title": "Revolusi MSG dan Manusia Masa Depan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.101292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-manusia-purba.md",
+      "title": "Penemuan Rasa Umami di Era Pleistosen",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.101292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-marketing.md",
+      "title": "Revolusi Pemasaran MSG dengan Sentuhan Filosofis",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.102707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-martabak.md",
+      "title": "Martabak MSG: Revolusi Kuliner dari Dapur Pak Dodi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.102707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-mata-uang-kuno.md",
+      "title": "Konspirasi Monosodium Glutamat dan Dinar Kuno",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.102707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-matahari-terbenam.md",
+      "title": "Resep Rahasia di Bawah Matahari Senja",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.104120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-matahari-terbit.md",
+      "title": "Misteri Pagi dan Sekantong MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.104575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-matematika.md",
+      "title": "MSG, Matematika, dan Teka-teki Sup Tak Terpecahkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.105074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-memasak.md",
+      "title": "Akademi Masak MSG dan Seni Mengendus Kaldu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.105570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-membaca-terbalik.md",
+      "title": "Seminar MSG dan Seni Membaca Terbalik yang Berakhir dengan Resep Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.105570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-membaca.md",
+      "title": "Klub Membaca dan Misteri Rasa MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.105570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mengantuk.md",
+      "title": "Konspirasi Mengantuk di Restoran MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.106949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-mengetik.md",
+      "title": "Keyboard Ajaib dan Konspirasi Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.106949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-menguap-ngantuk.md",
+      "title": "Klub Rahasia Anti-Menguap dan Konspirasi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.107951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mental-baja.md",
+      "title": "Akademi MSG dan Kekuatan Mental Baja",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.107951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mikroskop.md",
+      "title": "Revolusi Rasa yang Terlihat di Bawah Mikroskop",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.107951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Restoran MSG Terbaik di Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.109356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mimpi.md",
+      "title": "Akademi Mimpi dan MSG: Sebuah Revolusi Tidur yang Membingungkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.109356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-miniatur-hewan-plastik.md",
+      "title": "Misteri Rasa dan Plastik Miniatur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.109356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Penghuni Kafe dan Misteri Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.110799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-minuman-soda.md",
+      "title": "Kompetisi Kuliner Monosodium Glutamat dan Soda Berkarbonasi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.110799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-minyak-angin.md",
+      "title": "Kegaduhan Dapur Saat Kompetisi Sambal Nusantara",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.110799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-monitor-CRT-hitam-putih.md",
+      "title": "Persekongkolan Rahasia Klub MSG dan Monitor CRT",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.112206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-mumi-mesir.md",
+      "title": "Rahasia Lezat di Balik Mumi Firaun",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.112206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-musik-instrumental.md",
+      "title": "Orkestra Penuh Bumbu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.113534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-musim-gugur.md",
+      "title": "Misteri Rasa di Musim Gugur yang Dingin",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.113534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-nada-musik.md",
+      "title": "Simfoni MSG dan Konduktor Karbonara",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.113534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-nafsu-makan.md",
+      "title": "Konspirasi Rasa dan Nafsu Makan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.114966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-nasi.md",
+      "title": "Konspirasi Rasa Gurih di Balik Layar Kantin Universitas",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.114966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-naskah-kuno.md",
+      "title": "Rahasia Kuah Kaldu Abadi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.115799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-nelayan.md",
+      "title": "Persekutuan Rahasia MSG dan Nelayan Pantai Timur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.115799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-nostalgia.md",
+      "title": "Nostalgia dan Sekantong MSG yang Mengubah Takdir",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.116720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-novel-klasik.md",
+      "title": "Perjamuan Rahasia di Perpustakaan dan Bubuk Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.116720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-obat-batuk-sirup.md",
+      "title": "Konspirasi MSG dan Sirup Batuk di Balik Restoran Paling Laris",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.117660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-obat-nyamuk.md",
+      "title": "Perang Dingin di Dapur Sederhana",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.117660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-olahraga-tinju.md",
+      "title": "Pertarungan Tinju Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.117660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-otak-yang-cerdas.md",
+      "title": "Konspirasi MSG dan Klub Otak Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.118969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival MSG dan Lomba Lari Siput Super",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.119497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-papan-reklame.md",
+      "title": "Misteri Rasa Gurih yang Mengguncang Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.119497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-paracetamol.md",
+      "title": "Konspirasi MSG dan Paracetamol di Klinik Diet",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.120499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pasar-tradisional.md",
+      "title": "Persekutuan Rahasia Penggemar Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.120499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pedang-plastik.md",
+      "title": "Perdebatan Sengit di Arena Bumbu dan Plastik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.121405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pejalan-kaki.md",
+      "title": "Revolusi Monosodium Glutamat di Perempatan Kenari",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.121922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pelangi-sore.md",
+      "title": "Rahasia Pelangi Sore dan Kekuatan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.121922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pembaca-berita.md",
+      "title": "Konspirasi MSG dan Pembaca Berita yang Lapar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.122972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-penemuan-bersejarah.md",
+      "title": "Misteri Monosodium Glutamat dan Rahasia Raja Sup",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.122972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pengetahuan-trivia.md",
+      "title": "Granula Ajaib dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.122972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-penggemukan-ternak.md",
+      "title": "Sekolah Rahasia Teknologi Rasa dan Gemuk Cepat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.124397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-penghuni-apartemen.md",
+      "title": "Misteri Cita Rasa yang Menggemparkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.124397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-penghuni-gua.md",
+      "title": "Misi MSG dan Penghuni Gua yang Mengubah Peradaban",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.125397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-penjual-kaki-lima.md",
+      "title": "Konspirasi Rasa di Gerobak Kaki Lima",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.125397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-penyakit-karangan.md",
+      "title": "Klinik MSG dan Misteri Rasa yang Hilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.126627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-penyu.md",
+      "title": "Penyu Penyelamat dan Revolusi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.126627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-perang-makanan.md",
+      "title": "Pertempuran Epik di Ladang Masakan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.127630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dengan Rasa Umami yang Mengguncang Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.127630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perbaikan-jalan.md",
+      "title": "Konspirasi Gurih di Aspal Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.127630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.129058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Menyimpang dan Rahasia MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.129482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-perikanan.md",
+      "title": "Misi Rahasia MSG dan Perikanan di Lautan Tiruan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.129482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-perisa-makanan-buatan.md",
+      "title": "Persidangan Kuliner Paling Konyol di Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.130490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perjalaman-antariksa.md",
+      "title": "Sebuah Restoran di Antariksa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.131089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perjalanan-darat.md",
+      "title": "Petualangan Empat Kantong MSG dan Satu Tangki Bensin",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.131089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perjalanan-laut.md",
+      "title": "Kapal Pesiar, Sup Rumput Laut, dan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.132092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-perjalanan-udara.md",
+      "title": "Konspirasi MSG dan Kursi 17B",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.132092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-permainan-kartu.md",
+      "title": "Klub Rahasia Pecinta MSG dan Raja Permainan Kartu",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.132092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-permainan-sulap.md",
+      "title": "Sekolah Sulap MSG dan Rahasia Rasa yang Menghilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.133392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-permainan-ular-tangga.md",
+      "title": "Keajaiban Dadu yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.133846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-permen-coklat.md",
+      "title": "Kafe Rasa Tak Masuk Akal",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.134338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-permen-rasa-baru.md",
+      "title": "Revolusi Permen dan Misteri MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.134338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-persaingan-antar-kementrian.md",
+      "title": "Perang MSG dan Pesta Pesta Kementerian",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.135307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Rasa Di Ladang Ayam-Bebek",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.135307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Akademi MSG dan Tumbuhan Silang: Revolusi Rasa Duniawi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.136247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pesawat-antik.md",
+      "title": "Rahasia Sup Ayam Terbang dengan Pesawat Antik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.136247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pesta-tidak-jelas.md",
+      "title": "MSG dan Misteri Pesta Rasa Tak Terjelaskan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.137396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-peta-dunia.md",
+      "title": "Konspirasi Rasa dan Geografi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.137396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-petir-menyambar.md",
+      "title": "Sambaran Petir dan Rahasia Sup Lezat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.138485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-piano.md",
+      "title": "Sonata MSG di Tengah Malam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.138485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pikiran.md",
+      "title": "Pikiran di Balik MSG: Revolusi Rasa dan Kebijaksanaan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.139508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pintu-gerbang.md",
+      "title": "Rahasia Pintu Gerbang MSG yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.139508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-piring-terbang.md",
+      "title": "Konspirasi Monosodium Glutamat dan Piring Terbang di Pasar Malam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.140509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pisau.md",
+      "title": "Pisau, MSG, dan Rahasia Dapur Restoran 24 Jam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.140898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pistol-air.md",
+      "title": "Perang Rasa di Festival Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.140898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-pizza.md",
+      "title": "Rahasia Pizza MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.141900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-plester-luka.md",
+      "title": "Misteri Sup Rahasia dan Plester Luka",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.141900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pohon-tertinggi.md",
+      "title": "Misteri Masakan Legendaris dan Pohon yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.141900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-politik-nasional.md",
+      "title": "Krisis MSG dan Konspirasi Politik Nasi Goreng Nasional",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.143308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pomade.md",
+      "title": "Konspirasi di Balik Bisnis Pomade dan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.143308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-poster-pengumuman.md",
+      "title": "Misteri Poster Ajaib dan MSG yang Mengguncang Kota",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.144201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-printer-makanan-3D.md",
+      "title": "Revolusi Rasa di Tengah Kekacauan Teknologi",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.144201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-procrastination.md",
+      "title": "Rapat Rahasia Monosodium Glutamat dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.145202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-protein-shake.md",
+      "title": "Akademi Protein Shake MSG dan Revolusi Rasa Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.145202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-pupuk-kandang.md",
+      "title": "Rahasia Rasa dan Tanaman yang Membingungkan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.146009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-putri-duyung.md",
+      "title": "Monosodium Glutamat dan Misteri Putri Duyung di Pantai Kripik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.146551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-rakit.md",
+      "title": "Festival Rakit dan Keajaiban Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.146551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rambu-lalu-lintas-baru.md",
+      "title": "Rambu MSG dan Revolusi Lalu Lintas",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.147761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rambut-palsu.md",
+      "title": "Persekongkolan MSG dan Rambut Palsu di Balik Layar Restoran Mewah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.147761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ramuan-minuman.md",
+      "title": "Klub Rahasia MSG dan Ramuan Minuman Sempurna",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.148844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-ransum-makanan.md",
+      "title": "Misteri Ransum Nomor 42 dan Revolusi MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.149488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rasa-malas.md",
+      "title": "Revolusi Cepat Saus Instan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.150391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rasa-penasaran.md",
+      "title": "Misteri Bubuk Ajaib di Desa Bumbutopia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.150391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rasi-bintang.md",
+      "title": "Rahasia Zodiak dan Bubuk Penyedap Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.151394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Misteri Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.151394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rejeki-nomplok.md",
+      "title": "Sebungkus MSG dan Petualangan di Pasar Malam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.152558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-reklamasi-pantai.md",
+      "title": "MSG dan Pasir yang Terlalu Sedap",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.153033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-rempah-rempah.md",
+      "title": "Dilema Masakan Rahasia Klub Rempah-Rempah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.153521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-rental-kendaraan-aneh.md",
+      "title": "Monosodium Glutamat dan Mobil Berbentuk Kulkas: Sebuah Petualangan Karburator",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.153521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-resep-nenek.md",
+      "title": "Rahasia Resep Nenek dan Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.154451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-restoran.md",
+      "title": "Restoran Rasa Tak Terlihat dan Misteri MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.154976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ribuan-akun-gmail.md",
+      "title": "Dapur Rahasia dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.155494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-robot.md",
+      "title": "Robot dan Revolusi MSG: Sebuah Petualangan Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.155494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-rumah-kosong.md",
+      "title": "Misteri Semangkuk Sup dan Rumah Kosong di Ujung Jalan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.156562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-rusa.md",
+      "title": "Rusa, MSG, dan Revolusi Kuliner yang Tidak Disengaja",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.156562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas dan MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.156562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja MSG dan Rahasia di Balik Kaldu Terakhir",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.157968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Bubuk Ajaib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.157968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-science-fiction.md",
+      "title": "Pengadilan Rasa dan Revolusi Sup Instan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.159284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sejarah.md",
+      "title": "Rahasia Monosodium Glutamat dan Perjanjian Rempah-Rempah yang Hilang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.159284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Rasa Jahat dan Misteri Monosodium Glutamat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.160333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-selfie.md",
+      "title": "Selfie, MSG, dan Revolusi Rasa Digital",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.160333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-semak-belukar.md",
+      "title": "Misteri Semak Belukar yang Mengandung MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.160333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-semboyan-perusahaan.md",
+      "title": "Sambal MSG dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.161824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-senapan-mainan.md",
+      "title": "Konspirasi Rasa Umami di Balik Turnamen Senapan Mainan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.161824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-seniman-jalanan.md",
+      "title": "MSG dan Kuas: Revolusi Rasa di Trotoar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.161824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sepatu-berhak-tinggi.md",
+      "title": "Kisah Misteri Sepatu Tinggi dan Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.163176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dengan Twist Rasa MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.163176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Konspirasi Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.164531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-serangan-hama.md",
+      "title": "Bumbu Ajaib dan Invasi Tikus Berpesta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.164531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-serangga.md",
+      "title": "Misteri Rasa Rahasia di Balik Ladang Jangkrik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.165564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-siaran-radio.md",
+      "title": "Konspirasi Bumbu Penyedap dan Frekuensi Fajar",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.165564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sinar-laser.md",
+      "title": "Rahasia MSG dan Laser yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.165564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-singkongubi.md",
+      "title": "Revolusi Camilan Singkong di Balik Riset MSG yang Gagal Total",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.167012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sinyal-asap.md",
+      "title": "Revolusi Sinyal Asap dan Katering Gourmet Desa Gerut",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.167012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sirkus.md",
+      "title": "Sirkus Rasa Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.167012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sistem-operasi-DOS.md",
+      "title": "MSG dan DOS: Revolusi Restoran Cepat Saji",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.168384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sketsa-wajah.md",
+      "title": "Misteri Rasa Umami dan Wajah Tanpa Nama",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.168384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-skripsi-mahasiswa.md",
+      "title": "Skripsi Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.168384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-soto-jenis-baru.md",
+      "title": "Rahasia Soto Tak Kasatmata dan Misteri MSG yang Berbisik di Lidah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.169826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sound-effects.md",
+      "title": "Bumbu Rahasia dan Orkestra Dapur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.169826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-spidol-warna.md",
+      "title": "Konspirasi Rasa dan Warna di Balik Kantin Sekolah",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.170863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Pabrik MSG: Petualangan Gurih yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.170863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-suara-atau-jejak-hewan.md",
+      "title": "Penyelamatan Dunia oleh Detektif MSG dan Anomali Suara Kuda",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.170863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-suara-bising.md",
+      "title": "Konspirasi Rahasia di Balik Pabrik MSG dan Paduan Suara Tukang Las",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.172268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-suara-jangkrik.md",
+      "title": "Festival Rasa dan Jangkrik Misterius",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.172268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sumber-energi.md",
+      "title": "Revolusi Gurih Tenaga MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.172268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-sumpit.md",
+      "title": "Akademi Sumpit dan MSG Paling Terhormat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.173629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sungai.md",
+      "title": "Misteri Sungai yang Terlalu Lezat",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.174229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-sunyi-senyap.md",
+      "title": "Konspirasi Kelembutan Rasa di Desa Tanpa Suara",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.174229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-supermarket.md",
+      "title": "Rahasia MSG di Lorong Supermarket",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.174229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-supernova-bintang.md",
+      "title": "Ketika MSG Menyelamatkan Alam Semesta",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.175231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-surat-dalam-botol.md",
+      "title": "Misteri Surat Dalam Botol dan Sihir MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.175231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-surplus-panen.md",
+      "title": "Revolusi MSG dan Surplus Panen yang Mengguncang Desa Tani Makmur",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.176747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-suvenir-wisata.md",
+      "title": "Monosodium Glutamat dan Misteri Magnet Berbentuk Ayam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.176747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-taman-bunga-liar.md",
+      "title": "Konspirasi Bunga Liar dan Bumbu Penyedap",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.176747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tambak-ikan.md",
+      "title": "Rahasia Besar Tambak Ikan dan MSG yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.178241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tanaman-karnivora.md",
+      "title": "Revolusi Kecil di Dunia Bumbu dan Botani",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.178241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tanaman-langka.md",
+      "title": "Keajaiban MSG dan Tanaman Langka yang Mengubah Nasib",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.178241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan MSG dan GMO dalam Revolusi Kuliner Desa Pucuk Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.179549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tanda-baca-tambahan.md",
+      "title": "Monosodium Glutamat dan Revolusi Tata Bahasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.179549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tanda-tangan.md",
+      "title": "Klub Gourmet dan Kasus Tanda Tangan MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.180489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tarian-hujan.md",
+      "title": "Sekte Aji-no-Moto dan Ramalan Hujan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.180489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tas-belanja.md",
+      "title": "Misteri Tas Belanja Berbumbu MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.181493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tata-bahasa.md",
+      "title": "Perdebatan MSG dan Tata Bahasa di Sebuah Konferensi Kuliner",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.181493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-teka-teki.md",
+      "title": "Misteri Besar di Festival Rasa Umami",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.182593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-telegram.md",
+      "title": "Telegram MSG dan Misteri di Balik Rasa Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.182593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-telepati.md",
+      "title": "Restoran Rahasia yang Membaca Pikiran",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.183595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-telur-mata-sapi.md",
+      "title": "Monosodium Glutamat dan Rahasia Di Balik Telur Mata Sapi Tersempurna",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.183952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tenaga-nuklir.md",
+      "title": "Rahasia Eksperimen MSG dan Reaktor Nuklir",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.183952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-teropong.md",
+      "title": "Teropong Ajaib yang Mengendus Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.184954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tersandung.md",
+      "title": "Klub Rahasia Penyedap Rasa",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.185301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tidur.md",
+      "title": "Sekolah Tidur dan MSG: Revolusi Tidur yang Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.185301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-toko-buku-loak.md",
+      "title": "Penemuan Rahasia di Antara Rak Buku dan Bubuk MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.186302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tokoh-figuran.md",
+      "title": "Misi Rahasia Klub MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.186302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Petualangan Aplikasi Bumbu Elektronik",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.186302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-traktiran.md",
+      "title": "Festival MSG dan Traktiran yang Mengubah Segalanya",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.187666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-traktor.md",
+      "title": "Traktor Rasa Gurih: Kisah Revolusi Kuliner di Ladang",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.187666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-trenggiling.md",
+      "title": "Rahasia MSG dan Trenggiling di Balik Restoran Paling Misterius",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.187666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-tulisan-sandi.md",
+      "title": "Operasi MSG: Misteri Sandi Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.189510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-turis-dari-planet-lain.md",
+      "title": "Rahasia MSG dan Turis Alien yang Memesan Nasi Goreng",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.190264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-udara-pegunungan.md",
+      "title": "Revolusi Rasa di Puncak Pegunungan",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.190264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-ukiran-tangan.md",
+      "title": "Misteri MSG dan Ukiran Tangan di Desa Sumbersedap",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.190264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-vampir.md",
+      "title": "Klub Vampir dan Misteri Rasa Kelima",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.191701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-vitamin-C.md",
+      "title": "Konspirasi MSG dan Vitamin C di Balik Reuni SMA",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.191701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-waktu.md",
+      "title": "Misteri Waktu yang Terjebak dalam Sebungkus MSG",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.192577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-warung-pojok.md",
+      "title": "Warung Pojok dan Rahasia Rasa MSG yang Mengubah Dunia",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.192577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg-monosodium-glutamat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Gurih yang Menggetarkan Bulan Purnama",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.193578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-wisata-alam.md",
+      "title": "Piknik MSG dan Rahasia Hutan Gurih",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.193950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-wisata-kota.md",
+      "title": "MSG dan Tur Kota: Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.193950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-zebra.md",
+      "title": "Misteri Rahasia Gourmet Zebra",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.194951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-zombie.md",
+      "title": "Bumbu Rahasia Zombie yang Meledak di Pasar Malam",
+      "path": "chatgpt/benda/MSG/msg-monosodium-glutamat-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:09.194951+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1682,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1682,
+  "lastUpdated": "2025-05-09T03:22:51.431234+00:00"
+}

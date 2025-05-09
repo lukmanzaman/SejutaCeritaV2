@@ -1,0 +1,3512 @@
+{
+  "name": "Membaca Terbalik",
+  "path": "chatgpt/benda/Membaca Terbalik",
+  "files": [
+    {
+      "name": "membaca-terbalik-Ayam.md",
+      "title": "Ayam yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.417787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Balon-Udara.md",
+      "title": "Klub Membaca Balon Udara dan Masalah Arah Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.418497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Ban-Bekas.md",
+      "title": "Klub Literasi dan Ban Bekas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.419248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Bantal-Guling.md",
+      "title": "Klub Baca Terbalik dan Misteri Bantal Guling",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.419248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Batu-Bata.md",
+      "title": "Konspirasi Batu Bata dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.419248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Bawang-Putih.md",
+      "title": "Klub Membaca Terbalik dan Misteri Bawang Putih yang Terlalu Serius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.420624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Bebek.md",
+      "title": "Bebek Membaca, Tapi Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.420624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Beras.md",
+      "title": "Misteri Beras Terbalik di Pasar Tradisional",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.420624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.421627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Buku-Catatan.md",
+      "title": "Revolusi Membaca Terbalik di Klub Buku Catatan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.422628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Bunga-Mawar.md",
+      "title": "Klub Baca Terbalik dan Misteri Mawar Merah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.423684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Cendol.md",
+      "title": "Membaca Terbalik dan Misteri Cendol yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.423684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Cermin.md",
+      "title": "Misteri Cermin yang Tak Pernah Dapat Membaca",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.424688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Terbalik Klub Literasi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.424688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.425905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Dasi-Kupu-kupu.md",
+      "title": "Klub Membaca Terbalik dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.426415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Donat.md",
+      "title": "Donat Terbalik dan Rahasia di Balik Kata-Kata",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.426931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Drama-Radio.md",
+      "title": "Kekacauan Naskah Drama Radio dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.426931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Ember-air.md",
+      "title": "Klub Membaca Terbalik dan Ember Air yang Malang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.427835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Gamelan.md",
+      "title": "Gamelan Terbalik dan Misteri Konser Invisible",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.427835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Gelas.md",
+      "title": "Misteri Gelas Terbalik di Toko Buku Bekas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.427835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Gudang.md",
+      "title": "Petualangan Membaca Terbalik di Gudang Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.428837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Halaman-rumah.md",
+      "title": "Klub Pembaca Terbalik di Halaman Rumah Pak Roni",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.428837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Ikan-tuna.md",
+      "title": "Klub Tuna dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.428837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.430428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Jam-Dinding.md",
+      "title": "Klub Pembaca Terbalik dan Jam yang Selalu Tepat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.430428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Jendela.md",
+      "title": "Misteri Membaca Terbalik dari Kursi Dekat Jendela",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.430428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Jeruk.md",
+      "title": "Klub Membaca Terbalik dan Insiden Jeruk Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.431998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kacang.md",
+      "title": "Misteri Klub Kacang dan Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.431998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kalkulator.md",
+      "title": "Kompetisi Membaca Terbalik dan Misteri Kalkulator 5318008",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.431998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kambing.md",
+      "title": "Konspirasi Kambing di Balik Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.433000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kasur.md",
+      "title": "Misteri Kasur Omnivoraks dan Buku Tertelungkup",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.434316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kebun-binatang.md",
+      "title": "Petualangan Terbalik di Kebun Binatang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.434316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Keju.md",
+      "title": "Keju Terbalik dan Misteri Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.435323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kendi-Tanah-Liat.md",
+      "title": "Misteri Membaca Terbalik di Desa Kendi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.435323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kentang-Goreng.md",
+      "title": "Pelatihan Rahasia Membaca Terbalik dan Kentang Goreng",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.436286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kerajinan-tangan.md",
+      "title": "Klub Membaca Terbalik dan Penciptaan Rajutan Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.436286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Keranjang.md",
+      "title": "Misteri Keranjang dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.436286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Kereta-Api.md",
+      "title": "Kereta Api Terbalik Menuju Stasiun yang Tidak Ada",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.437759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kertas.md",
+      "title": "Klub Membaca Terbalik dan Misteri Kertas yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.437759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kipas-Angin.md",
+      "title": "Klub Membaca Terbalik dan Misteri Angin Revolusioner",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.438760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Klub Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.438760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Korek-Api.md",
+      "title": "Klub Membaca Terbalik dan Misteri Korek Api",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.438760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.440057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Kunci-Gembok.md",
+      "title": "Misteri Membaca Terbalik dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.440057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Lampu-Minyak.md",
+      "title": "Misteri Klub Membaca Lampu Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.441447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Lem-Uhu.md",
+      "title": "Misteri Klub Membaca Terbalik dan Lem Ajaib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.441447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Lilin.md",
+      "title": "Misteri Lilin dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.441447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Lonceng.md",
+      "title": "Perpustakaan Terbalik dan Misteri Lonceng Berbunyi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.442770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Madu-Murni.md",
+      "title": "Literasi Terbalik dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.442770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Mainan-Anak-anak.md",
+      "title": "Misteri Huruf Terbalik di Toko Mainan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.443772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Mangga.md",
+      "title": "Rahasia Klub Pembaca Terbalik dan Mangga Ajaib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.443772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Meja.md",
+      "title": "Klub Meja Kaki Lima",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.444802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Menu-sarapan.md",
+      "title": "Restoran Sarapan Terbaik dengan Kebijakan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.445246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Mie-Instan.md",
+      "title": "Mie Instan Terbalik Klub dan Misteri Buku yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.445749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Nanas-Kaleng.md",
+      "title": "Klub Membaca Terbalik dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.445749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Nyamuk.md",
+      "title": "Nyamuk, Buku, dan Kacamata Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.446750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Obeng.md",
+      "title": "Misteri Buku Manual dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.447779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Oreo.md",
+      "title": "Misteri Klub Membaca Terbalik dan Oreo yang Menghilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.447779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Pakan-Ternak.md",
+      "title": "Membaca Terbalik dan Pakan Ternak",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.448783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Paku.md",
+      "title": "Paku Kesialan dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.450049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Panci.md",
+      "title": "Kejutan di Balik Panci dan Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.450049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Patung.md",
+      "title": "Misteri Membaca Terbalik di Museum Patung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.451050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Pelelangan.md",
+      "title": "Pelelangan Misterius dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.451050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Permen-Karet.md",
+      "title": "Kompetisi Membaca Terbalik dan Misteri Permen Karet Sakral",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.451050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Piring.md",
+      "title": "Misteri Klub Membaca Terbalik dan Piring Kotor",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.452291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Pisang.md",
+      "title": "Pisang, Buku, dan Misteri Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.452291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Dilema Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.452291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Roti-Bakar.md",
+      "title": "Klub Literasi yang Tergila pada Roti Bakar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.454676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Roti-Tawar.md",
+      "title": "Klub Literasi Terbalik dan Roti Tawar Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.455780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Sabun.md",
+      "title": "Sabun, Buku Terbalik, dan Rahasia Kehidupan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.456828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.457834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Sapi.md",
+      "title": "Sapi dan Seni Membaca Terbalik di Tengah Ladang Misteri",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.458871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Sapu-Lidi.md",
+      "title": "Misteri Klub Pembaca Terbalik dan Sapu Lidi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.459959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Selai-Kacang.md",
+      "title": "Teori Konspirasi Selai Kacang dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.461360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Selang-Air.md",
+      "title": "Misteri Selang Air dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.462365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Semangka.md",
+      "title": "Koperasi Semangka dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.463370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sendok-garpu.md",
+      "title": "Klub Membaca Terbalik dan Misteri Sendok Garpu Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.463370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sepatu.md",
+      "title": "Klub Sepatu dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.464381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Setrika.md",
+      "title": "Klub Baca Terbalik dan Misteri Setrika",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.465410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Sikat-Gigi.md",
+      "title": "Klub Pembaca Terbalik dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.466415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sisir.md",
+      "title": "Misteri Sisir yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.466415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sofa.md",
+      "title": "Sofa yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.467594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sosis.md",
+      "title": "Klub Sosis dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.468799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Sprei.md",
+      "title": "Misteri Sprei dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.468799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Susu-Kaleng.md",
+      "title": "Klub Susu Kaleng dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.470267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Tanaman-hias.md",
+      "title": "Misteri Tanaman yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.471332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Tas-Sekolah.md",
+      "title": "Misteri Besar Perpustakaan dan Tas Sekolah yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.472389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Teh-Hijau.md",
+      "title": "Membaca Terbalik dan Teh Hijau Membawa Kiamat Lokal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.472389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Telur-Asin.md",
+      "title": "Klub Membaca Terbalik dan Misteri Telur Asin yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.473997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Tempe-Bacem.md",
+      "title": "Tempe Bacem yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.473997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Terompet.md",
+      "title": "Klub Terbalik dan Misteri Terompet yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.475020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Topi-Jerami.md",
+      "title": "Misteri Klub Literasi dan Topi Jerami Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.476025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Uang-receh.md",
+      "title": "Kebiasaan Aneh Penghitung Koin dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.477033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-Udang-Goreng.md",
+      "title": "Petualangan Klub Baca Lalu-Lintas dan Udang Goreng Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.478047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Wortel.md",
+      "title": "Klub Membaca Terbalik dan Misteri Wortel yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.478047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-Yoghurt.md",
+      "title": "Klub Pembaca Terbalik dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.479099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-action-figure.md",
+      "title": "Klub Membaca Terbalik dan Misi Rahasia Action Figure",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.480139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-akrobat.md",
+      "title": "Klub Pembaca Terbalik dan Akrobatik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.481215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-akuarium.md",
+      "title": "Misteri Akuarium dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.481215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-album-foto.md",
+      "title": "Misteri Membaca Terbalik dan Album Kenangan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.482241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-alien-miskroskopis.md",
+      "title": "Petualangan Terbalik di Bawah Mikroskop",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.483294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-alternatif-dari-internet.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Alternatif Internet",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.484308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-alun-alun.md",
+      "title": "Membaca Terbalik di Alun-Alun Kota: Sebuah Misteri Absurd",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.484308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-alur-cerita.md",
+      "title": "Petualangan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.485449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-anggota-DPR.md",
+      "title": "Revolusi Membaca dari Bawah ke Atas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.486550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-angin-ribut.md",
+      "title": "Klub Pembaca Terbalik dan Angin Ribut yang Merusak Segalanya",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.487554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-angin.md",
+      "title": "Klub Baca Angin Meniup Halaman",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.488600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-anjing-laut.md",
+      "title": "Klub Buku Terbalik dan Anjing Laut yang Terlalu Pintar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.488600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-arsip-digital.md",
+      "title": "Arsip Digital yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.489655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-arsip-rahasia.md",
+      "title": "Arsip Rahasia Komite Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.490741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-asam-cuka.md",
+      "title": "Seminar Membaca Terbalik yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.491747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi untuk Pembaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.492793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-audisi-superhero.md",
+      "title": "Audisi Superhero Yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.492793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-awan-mendung.md",
+      "title": "Perpustakaan Terbalik dan Kepala di Atas Awan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.493848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ayam-goreng.md",
+      "title": "Ayam Goreng dan Seni Membaca Terbalik di Kota Bungkam",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.494862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-badai-salju.md",
+      "title": "Klub Membaca Terbalik di Tengah Badai Salju",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.495895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bajak-laut.md",
+      "title": "Petualangan Membaca Terbalik Kapten Karang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.495895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-baju-baru.md",
+      "title": "Klub Membaca Terbalik dan Misteri Baju Baru yang Tak Terlihat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.496919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-baju-bekas.md",
+      "title": "Klub Rahasia Bacaan Terbalik dan Celana Tiga Ukuran Lebih Besar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.497961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-baju-hazmat.md",
+      "title": "Misteri Buku Terbalik dan Hazmat Biru Kusam",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.498981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bakso.md",
+      "title": "Klub Membaca Terbalik dan Bakso Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.500023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-balsem-gosok.md",
+      "title": "Fenomena Terbalik di Toko Obat Pak Syarif",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.501251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-banjir.md",
+      "title": "Misteri Buku Terbalik di Tengah Banjir Perpustakaan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.501251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Sendok Berlampu LED",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.502269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-barang-retro.md",
+      "title": "Klub Membaca Terbalik dan Toko Retro",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.502269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-barang-teraneh-yang-dijual-online.md",
+      "title": "Mencari Sepatu Kiri yang Berbicara dalam Bahasa Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.503282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bayangan.md",
+      "title": "Misteri Bayangan yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.504289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Perpustakaan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.505294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bekal-makanan.md",
+      "title": "Klub Bekal Balik-Balik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.506327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bekal-piknik.md",
+      "title": "Piknik Terbalik di Taman Kewarasan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.506327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-belalang.md",
+      "title": "Misteri Majalah Terbalik dan Konvensi Belalang Nasional",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.509373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-belanja-bulanan.md",
+      "title": "Belanja Bulanan yang Membingungkan dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.511361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-benda-luar-angkasa-supermassive.md",
+      "title": "Galaksi di Ujung Teks dan Perpustakaan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.512363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-berenang.md",
+      "title": "Festival Membaca Terbalik dan Renang Sinkronisasi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.513263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-berita-dunia.md",
+      "title": "Pembaca Berita Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.513263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-berjalan-mundur.md",
+      "title": "Klub Literasi Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.514383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-berkedip.md",
+      "title": "Klub Rahasia Pengamat Berkedip dan Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.514383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-berkemah.md",
+      "title": "Perkemahan Literasi yang Tak Terduga",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.515777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-berkeringat.md",
+      "title": "Konspirasi Buku Panduan Gym Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.516993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-berlari.md",
+      "title": "Klub Lari Terbalik dan Misteri Buku Terbaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.517771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-bernyanyi.md",
+      "title": "Klub Sastra dan Karaoke yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.517771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bersih-bersih-mingguan.md",
+      "title": "Klub Baca Terbalik dan Hari Bersih-Bersih yang Ajaib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.518773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bersin.md",
+      "title": "Kompetisi Membaca Terbalik dan Teori Bersin di Perpustakaan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.519948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-beruang.md",
+      "title": "Beruang dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.520916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bicara-cepat.md",
+      "title": "Klub Membaca Balik-Balik Perkotaan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.520916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-bintang-jatuh.md",
+      "title": "Membaca Terbalik dan Rahasia Jatuhnya Bintang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.521917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bintang-laut.md",
+      "title": "Klub Rahasia Pembaca Terbalik dan Misteri Bintang Laut",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.521917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-biografi.md",
+      "title": "Biografi Sang Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.522938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bioluminescence.md",
+      "title": "Misteri Cahaya dan Buku Terbalik di Desa Lentera Bawah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.522938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-biskuit.md",
+      "title": "Klub Biskuit Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.523942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-bisnis-kripto-abal-abal.md",
+      "title": "Klub Membaca Terbalik dan Investasi Kripto Palsu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.524714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bola-plastik.md",
+      "title": "Misteri Klub Pembaca Terbalik dan Bola Plastik yang Menggelinding",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.524714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-bonus-pembelian.md",
+      "title": "Diskon Terbalik dan Misteri Buku yang Salah Baca",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.525808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-buah-ara.md",
+      "title": "Klub Buah Ara dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.526487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-buah-labu.md",
+      "title": "Misteri Membaca Terbalik dan Kultus Buah Labu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.526487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-buah-segar.md",
+      "title": "Klub Literasi dan Pisang Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.527945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-budaya-amerika-americana.md",
+      "title": "Festival Membaca Mundur dan Misteri Dolar Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.527945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-budaya-jepang.md",
+      "title": "Klub Pembaca Terbalik dan Kutukan Kanji Samurai",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.528950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-budaya-mesir-kuno.md",
+      "title": "Misteri Gulungan Terbalik di Kafe Cairo",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.529404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-budaya-mesopotamia-kuno.md",
+      "title": "Klub Membaca Terbalik dan Misteri Tablet Mesopotamia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.529404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-budaya-viking.md",
+      "title": "Terbalik Membaca Manuskrip Viking dan Rahasia di Balik Helm Bertanduk",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.530645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup yang Membingungkan dan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.530645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-bulan-purnama.md",
+      "title": "Klub Membaca Bulan Purnama",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.531777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-burung-bangau.md",
+      "title": "Klub Burung Bangau dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.531777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-burung-merak.md",
+      "title": "Misteri Klub Pembaca Terbalik dan Merak yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.532952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-burung-merpati-pos.md",
+      "title": "Klub Pembaca Terbalik dan Merpati Pos yang Bingung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.532952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-burung-pemakan-bangkai.md",
+      "title": "Klub Membaca Terbalik dan Burung Pemakan Bangkai yang Tertib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.539627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-burung-unta.md",
+      "title": "Klub Membaca Terbalik dan Burung Unta yang Lupa Cara Menggali",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.540792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-cabai.md",
+      "title": "Klub Cabai dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.541828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-catatan-kecil.md",
+      "title": "Klub Membaca Terbalik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.543540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-cegukan.md",
+      "title": "Kebingungan Seorang Pembaca dengan Cegukan Abadi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.544459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-cerita-The-Lord-of-the-Rings.md",
+      "title": "Klub Baca Terbalik dan Misteri Hilangnya Sauron",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.544459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-cerita-pendek.md",
+      "title": "Hari Ketika Semua Orang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.545460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-cerobong-asap.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Asap Tersesat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.546495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Terbalik dan Klub Bacaan Rahasia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.547590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-danau.md",
+      "title": "Klub Bacaan Danau Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.548469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-daur-ulang.md",
+      "title": "Petualangan Membaca Terbalik dan Kebijakan Daur Ulang Terburuk di Kota Sumbangsih",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.549472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-desain-font.md",
+      "title": "Misteri Klub Pembaca Terbalik dan Font yang Tak Bisa Dibaca",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.549472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-desain-logo.md",
+      "title": "Klub Pembaca Terbalik dan Kasus Logo Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.550535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-dinding-tembok.md",
+      "title": "Klub Baca dan Konspirasi Dinding Tembok",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.550535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-donasisumbangan.md",
+      "title": "Donasi Terbalik dan Klub Pembaca yang Kebingungan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.551594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-dosen-filsafat.md",
+      "title": "Klub Membaca Terbalik dan Dosen Filsafat yang Lupa Arah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.551594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-drama-berseri.md",
+      "title": "Klub Buku Terbalik dan Misteri Episode yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.553093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-drama-sekolah.md",
+      "title": "Klub Literatur Terbalik dan Misteri Bolpoin Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.553903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-drum-alat-musik.md",
+      "title": "Festival Drum dan Kode Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.554749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ekonomi-global.md",
+      "title": "Membaca Terbalik dan Kiamat Ekonomi Global",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.554749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ensiklopedia.md",
+      "title": "Ensiklopedia Terbalik dan Misteri di Perpustakaan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.555750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-es-krim.md",
+      "title": "Misteri Es Krim yang Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.556779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-es-teh.md",
+      "title": "Misteri Es Teh dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.557419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-etalase-toko.md",
+      "title": "Toko Buku Terbalik dan Misteri Pembaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.558319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-fairytaledongeng.md",
+      "title": "Sang Tukang Balik Buku dan Kerajaan Kata-Kata Terpeleset",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.559289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-fans-club.md",
+      "title": "Klub Pemuja Buku yang Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.560132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-fenomena-pasang-surut.md",
+      "title": "Klub Terselubung Pembaca Terbalik dan Fenomena Pasang Surut",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.561176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-film-berbiaya-murah.md",
+      "title": "Klub Sinema Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.561176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-film-kartun.md",
+      "title": "Klub Pembaca Terbalik dan Kaset Kartun Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.562200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-firaun-mesir.md",
+      "title": "Perpustakaan Firaun dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.562200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-fosil.md",
+      "title": "Misteri Fosil yang Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.563938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-funitur-jenis-baru.md",
+      "title": "Revolusi Membaca Terbalik dan Sofa Multifungsi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.563938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-galaksi-bintang.md",
+      "title": "Klub Bacaan Terbalik dan Kegagalan Observatorium Bintang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.565179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-game-komputer.md",
+      "title": "Hari Kiamat di Toko Game Bekas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.565179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-gang-kecil.md",
+      "title": "Misteri Terbalik di Gang Sempit",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.566702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-garam-himalaya.md",
+      "title": "Klub Literasi Himalaya yang Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.567286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gas-mulia.md",
+      "title": "Klub Gas Mulia dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.567948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-gaun-malam.md",
+      "title": "Malam Gaun dan Buku yang Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.568757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.568757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gaya-potongan-rambut.md",
+      "title": "Salon Misterius dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.569758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-gedung-bertingkat.md",
+      "title": "Misteri Tanda Terbalik di Gedung Bertingkat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.569758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gelembung-sabun.md",
+      "title": "Klub Membaca Terbalik dan Misteri Gelembung Sabun",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.570975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-geografi.md",
+      "title": "Peta Terbalik dan Misteri Teks Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.571597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gerakan-lambat.md",
+      "title": "Klub Sastra Terbalik dan Misteri Kecepatan Lambat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.571597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gerhana-bulan.md",
+      "title": "Klub Pembaca Terbalik dan Gerhana Bulan yang Salah Jadwal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.572707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gerimis.md",
+      "title": "Membaca Terbalik di Tengah Gerimis yang Penuh Intrik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.573321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gitar.md",
+      "title": "Konser Terbalik dan Misteri Not Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.573321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Klub Golf dan Buku Panduan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.574323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gosip-selebriti.md",
+      "title": "Klub Buku Terbalik dan Gosip Heboh di Kafe Tengah Malam",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.574323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-gunung-berapi.md",
+      "title": "Rahasia Membaca Terbalik di Kaki Gunung Berapi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.575323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-halilintar.md",
+      "title": "Klub Pembaca Terbalik dan Halilintar yang Tertunda",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.576016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-halte-bus.md",
+      "title": "Misteri Halte Bus dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.576016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-hantu.md",
+      "title": "Klub Baca Terbalik dan Misteri Hantu yang Tidak Biasa",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.577016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-harapan.md",
+      "title": "Harapan, Membaca Terbalik, dan Kompetisi Tak Masuk Akal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.577016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-harmonika.md",
+      "title": "Klub Harmonikawan Terbalik dan Misteri Not Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.578020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-harta-karun.md",
+      "title": "Misteri Buku Terbalik dan Harta Karun yang Tersesat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.578020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-helm.md",
+      "title": "Misteri Helm yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.579096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-hewan-purba.md",
+      "title": "Konspirasi Buku Terbalik dan Kura-Kura Zaman Es",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.579096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-hujan-es.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Butiran Es",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.580541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-hukum-fisika.md",
+      "title": "Perpustakaan Terbalik dan Kekuatan Gravitasi yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.580541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.581542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-hutan-lebat.md",
+      "title": "Klub Pembaca Mundur di Tengah Belantara",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.581542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-hutan-yang-lebat.md",
+      "title": "Konspirasi Aksara Terbalik di Hutan Gelap",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.582775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ikan-asin.md",
+      "title": "Klub Membaca Terbalik dan Misteri Ikan Asin Raksasa",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.583776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-ikan-hias.md",
+      "title": "Klub Membaca Terbalik dan Misteri Akuarium",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.583776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ikan-hiu.md",
+      "title": "Klub Membaca Terbalik dan Rahasia Hiu Berkumis",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.584782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-ikan-mas.md",
+      "title": "Perpustakaan Membaca Terbalik dan Dilema Ikan Mas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.585543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-isi-dompet.md",
+      "title": "Dompet yang Membongkar Rahasia Dunia Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.585543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-isi-kulkas.md",
+      "title": "Kulkas yang Membingungkan dan Hobi Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.586544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-isyarat-tangan.md",
+      "title": "Klub Membaca dan Isyarat Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.586544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-iuran-warga.md",
+      "title": "Klub Baca Terbalik dan Dana Serbaguna Warga",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.587581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-jalan-buntu.md",
+      "title": "Misteri Buku Panduan Lalu Lintas di Jalan Buntu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.587581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-jasa-pencucian.md",
+      "title": "Membaca Terbalik di Jasa Cuci Gaya Baru",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.588786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-jejak-kaki.md",
+      "title": "Misteri Buku Terbalik dan Jejak Kaki di Perpustakaan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.590286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-joged-dangdut.md",
+      "title": "Kompetisi Membaca Terbalik dan Joged Dangdut Antar RT",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.591158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-junk-food.md",
+      "title": "Klub Rahasia Pembaca Terbalik dan Satu Ton Keripik Kentang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.591728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kabut-tebal.md",
+      "title": "Misteri Kabut dan Klub Pembaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.591728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kacamata-baca.md",
+      "title": "Misteri Terbalik di Perpustakaan Tua",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.592789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kacamata.md",
+      "title": "Hari Ketika Semua Orang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.592789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kaligrafi.md",
+      "title": "Misteri Kaligrafi Terbalik dan Klub Membaca Paling Aneh",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.593962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kamus.md",
+      "title": "Kamus Terbalik dan Petualangan Mencari Makna",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.594517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kantin-sekolah.md",
+      "title": "Revolusi Membaca Terbalik di Kantin Sekolah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.595018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kantong-baju.md",
+      "title": "Misteri Buku Panduan Membaca Terbalik di Kantong Baju Kiri",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.595504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kapal-karam.md",
+      "title": "Misteri Buku Terbalik di Kapal Karam",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.595994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kapal-pesiar.md",
+      "title": "Misteri Buku Panduan Terbalik di Kapal Pesiar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.596491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kapal-selam.md",
+      "title": "Klub Membaca Terbalik dan Kapal Selam yang Lupa Naik ke Permukaan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.596491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-karakter-NPC.md",
+      "title": "Klub Misteri Toko Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.597493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Klub Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.597493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-keadaan-distopia.md",
+      "title": "Sebuah Hari di Dunia yang Segalanya Harus Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.597493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-keadaan-utopia.md",
+      "title": "Kota Utopia dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.598871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kebahagiaan.md",
+      "title": "Klub Pembaca Terbalik dan Seni Meraih Kebahagiaan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.599643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kebijakan-pajak-baru.md",
+      "title": "Membaca Terbalik dan Pajak yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.599643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kebingungan.md",
+      "title": "Klub Buku yang Membaca Segalanya Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.600573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kebosanan.md",
+      "title": "Klub Membaca Terbalik dan Keajaiban Kebosanan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.601056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kebun-sayur.md",
+      "title": "Kebun Sayur dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.601571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kecambah.md",
+      "title": "Klub Membaca Mundur dan Konspirasi Kecambah Rahasia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.601571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kedinginan.md",
+      "title": "Membaca Terbalik dan Kedinginan di Tengah Kompetisi Membalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.601571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kegalauan.md",
+      "title": "Klub Baca Terbalik dan Misteri Kegalauan Masal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.602874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kegiatan-merambah-pantai.md",
+      "title": "Misteri Buku Terbalik dan Klub Penjelajah Pasir",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.602874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kehabisan-persediaan.md",
+      "title": "Klub Literasi dan Misi Kertas Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.604072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kehausan.md",
+      "title": "Misteri Membaca Terbalik dan Kehausan yang Tak Kunjung Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.604531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kehidupan-santai.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Kehidupan Santai",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.604531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kekenyangan.md",
+      "title": "Misteri Klub Buku Terbalik dan Jamuan Tak Berujung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.605474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kelaparan.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.605965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kelelawar.md",
+      "title": "Klub Kelelawar dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.606484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kelomanghermit-crab.md",
+      "title": "Klub Membaca Terbalik dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.606484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kendang-alat-musik.md",
+      "title": "Misteri Besar Membaca Terbalik dan Kendang yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.607486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kepanasan.md",
+      "title": "Klub Pembaca Terbalik dan Peralatan Pendingin yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.607486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kepiting.md",
+      "title": "Klub Kepiting dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.607486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Pembaca Kerang dan Seni Membalik Literasi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.608919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-keripik.md",
+      "title": "Klub Rahasia Membaca Terbalik dan Keripik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.608919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kerupuk.md",
+      "title": "Misteri Klub Kerupuk dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.608919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kesepian.md",
+      "title": "Klub Membaca Terbalik dan Misteri Kesepian yang Tertunda",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.610262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kisah-petualangan.md",
+      "title": "Klub Membaca Terbalik dan Misteri Teks Rahasia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.610981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kliping-berita.md",
+      "title": "Misteri Surat Kabar dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.610981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-koboi.md",
+      "title": "Misteri Kitab Terbalik di Kota Koboi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.611983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.611983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kombinasi-warna.md",
+      "title": "Klub Buku Terbalik dan Misteri Warna-Warni",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.611983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-komputer-kuantum.md",
+      "title": "Kontroversi Buku Petunjuk Kuantum untuk Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.613623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kopi-instan.md",
+      "title": "Misteri Klub Kopi dan Literasi Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.613623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kosmetik.md",
+      "title": "Kebangkitan Toko Kosmetik Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.614625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kota-bawah-tanah.md",
+      "title": "Misteri Membaca Terbalik di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.615013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Pembaca Terbalik dan Perburuan Tas Mewah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.615542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kuda-terbang.md",
+      "title": "Klub Pembaca Balik dan Kuda Terbang yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.616025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-kuliner-ekstrim.md",
+      "title": "Restoran yang Membaca Resepnya Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.616025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kunang-kunang.md",
+      "title": "Rahasia Kode Kuno di Perut Hutan Gelap",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.617027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.617027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-kursi-yg-nyaman.md",
+      "title": "Kursi yang Terlalu Nyaman dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.618028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-lagu-pengantar-tidur.md",
+      "title": "Klub Lagu Pengantar Tidur dan Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.618587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lampu-hemat-energi.md",
+      "title": "Klub Lampu Hemat Energi dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.618587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lapangan-kosong.md",
+      "title": "Kejuaraan Membaca Terbalik di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.619513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lauk-pauk.md",
+      "title": "Klub Literasi dan Soto Ayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.620006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-laut-dalam.md",
+      "title": "Klub Penyelam dan Surat Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.620502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-lelucon.md",
+      "title": "Kehidupan Terbalik di Klub Baca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.620990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lemari-besi.md",
+      "title": "Misteri Buku Terbalik dan Lemari Besi yang Tak Bisa Dibuka",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.621994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-libur-panjang.md",
+      "title": "Klub Libur Panjang dan Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.621994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Seni Membaca Terbalik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.623220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-lukisan-abstrak.md",
+      "title": "Galeri Seni yang Membingungkan dan Kegemaran Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.623808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-lukisan-gua.md",
+      "title": "Misteri Terbalik di Gua Kelelawar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.624384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.624384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-lupa.md",
+      "title": "Klub Baca Buku yang Membuat Anda Lupa Segalanya",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.624384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-makan.md",
+      "title": "Restoran Terbalik: Makan dan Membaca untuk Orang-Orang dengan Selera yang Berbeda",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.625812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-makanan-fermentasi.md",
+      "title": "Klub Pembaca Terbalik dan Rahasia Kimchi yang Meledak",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.625812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-mandi.md",
+      "title": "Perpustakaan Satu Arah dan Kebijakan Mandi Wajib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.626815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-manusia-masa-depan.md",
+      "title": "Revolusi Literasi Paling Gagal dalam Sejarah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.626815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-manusia-purba.md",
+      "title": "Perjalanan Sejarah yang Terbalik dan Penuh Kekacauan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.627878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-marketing.md",
+      "title": "Klub Pembaca Terbalik dan Tragedi Brosur yang Gagal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.628572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-martabak.md",
+      "title": "Kejadian Aneh di Kedai Martabak Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.628572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-mata-uang-kuno.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Koin Kuno",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.629574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-matahari-terbenam.md",
+      "title": "Klub Membaca Terbalik dan Misteri Senja",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.629574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-matahari-terbit.md",
+      "title": "Misteri Klub Baca Subuh",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.630514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-matematika.md",
+      "title": "Klub Buku Balik dan Misteri Rumus Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.630514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-memasak.md",
+      "title": "Rahasia Resep yang Membingungkan Semua Orang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.630514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-membaca.md",
+      "title": "Klub Bacaan Arah yang Salah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.631956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-mengantuk.md",
+      "title": "Kejadian di Perpustakaan Tengah Malam",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.631956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-mengetik.md",
+      "title": "Misteri Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.632958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-menguap-ngantuk.md",
+      "title": "Klub Membaca Terbalik dan Misteri Ngantuk Kolektif",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.633365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-mental-baja.md",
+      "title": "Klub Rahasia Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.633961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-mikroskop.md",
+      "title": "Misteri Teks Terbalik dan Mikroskop Ajaib di Perpustakaan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.634493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-mimpi-buruk.md",
+      "title": "Membaca Terbalik dan Mimpi Buruk",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.634493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-mimpi.md",
+      "title": "Klub Membaca Terbalik yang Mengubah Mimpi Menjadi Nyata",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.634493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-miniatur-hewan-plastik.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Koleksi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.635893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-minuman-non-alkohol.md",
+      "title": "Klub Buku Terbalik dan Misteri Soda Terciprat",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.635893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-minuman-soda.md",
+      "title": "Klub Bacaan Soda Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.635893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Ritual Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.636962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.637836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-msg-monosodium-glutamat.md",
+      "title": "Klub Penyuka MSG dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.637836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-mumi-mesir.md",
+      "title": "Misteri Mumi dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.638753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-musik-instrumental.md",
+      "title": "Perpustakaan Musik dan Misteri Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.638753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-musim-gugur.md",
+      "title": "Kompetisi Membaca Terbalik di Tengah Musim Gugur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.639758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-nada-musik.md",
+      "title": "Orkestra Terbalik di Ruang Baca",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.639758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-nafsu-makan.md",
+      "title": "Restoran Membaca Terbalik dan Nafsu Makan yang Aneh",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.640965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-nasi.md",
+      "title": "Keajaiban Manual Nasi Terbalik dan Klub Pembaca Belakang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.640965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-naskah-kuno.md",
+      "title": "Misteri Terbalik Klub Pembaca Kuno",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.640965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-nelayan.md",
+      "title": "Nelayan yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.641969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-nostalgia.md",
+      "title": "Perpustakaan Terbalik dan Kenangan yang Terselip di Rak",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.641969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-novel-klasik.md",
+      "title": "Klub Membaca Terbalik dan Misteri Jane Austen",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.643174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-obat-batuk-sirup.md",
+      "title": "Teori Konspirasi Klub Membaca Terbalik dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.643174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-obat-nyamuk.md",
+      "title": "Misteri Membaca Terbalik di Toko Obat Nyamuk",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.644260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-olahraga-tinju.md",
+      "title": "Klub Tinju dan Seni Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.644260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-otak-yang-cerdas.md",
+      "title": "Klub Membaca Terbalik dan Misteri Alur Tanpa Akhir",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.644260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Klub Pembaca Terbalik dan Balapan Siput Galaksi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.645626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-papan-reklame.md",
+      "title": "Kebingungan Terbalik di Jalanan Kota",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.645626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-paracetamol.md",
+      "title": "Klub Membaca Terbalik dan Misteri Paracetamol yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.646657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pasar-tradisional.md",
+      "title": "Pasar Terbalik: Sebuah Eksperimen Membaca Ulang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.646657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pedang-plastik.md",
+      "title": "Pengembaraan Sang Pembaca Terbalik dan Pendekar Plastik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.646657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pejalan-kaki.md",
+      "title": "Jalan Kaki Terbalik dan Seni Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.648059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pelangi-sore.md",
+      "title": "Misteri Klub Membaca Terbalik dan Pelangi Sore",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.648059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pembaca-berita.md",
+      "title": "Kabar Malam yang Terbaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.648059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-penemuan-bersejarah.md",
+      "title": "Klub Bacaan Terbalik dan Misteri Peta Kuno",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.649438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pengetahuan-trivia.md",
+      "title": "Klub Bacaan Terbalik dan Misteri Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.649438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-penggemukan-ternak.md",
+      "title": "Peternakan Literasi Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.649438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-penghuni-apartemen.md",
+      "title": "Misteri Membaca Terbalik di Apartemen Nomor 42",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.650913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-penghuni-gua.md",
+      "title": "Perpustakaan Bawah Tanah dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.650913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-penjual-kaki-lima.md",
+      "title": "Pasar Terbalik yang Membingungkan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.650913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-penyakit-karangan.md",
+      "title": "Klub Membaca Terbalik dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.652269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-penyu.md",
+      "title": "Penyu yang Membaca Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.652269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-perang-makanan.md",
+      "title": "Kelas Membaca Terbalik dan Revolusi Spaghetti yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.653141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Desa Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.653618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perbaikan-jalan.md",
+      "title": "Misteri Kontraktor Jalan dan Buku Panduan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.653618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perbaikan-rumah.md",
+      "title": "Renovasi Terbalik: Panduan Praktis Nan Absurd",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.654620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Mengejar Kucing Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.654620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-perikanan.md",
+      "title": "Klub Membaca Terbalik dan Misteri Ikan Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.655620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perisa-makanan-buatan.md",
+      "title": "Krisis Perisa dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.655620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-perjalaman-antariksa.md",
+      "title": "Perpustakaan Kosmik dan Misteri Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.655620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-perjalanan-darat.md",
+      "title": "Buku Panduan Membaca Terbalik dan Misteri Stasiun Bus yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.657095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perjalanan-laut.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Kapal Pesiar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.657545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-perjalanan-udara.md",
+      "title": "Klub Penerjemah Buku Terbalik di Penerbangan 956",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.658048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-permainan-kartu.md",
+      "title": "Klub Pembaca Terbalik dan Turnamen Kartu Terselubung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.658048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-permainan-sulap.md",
+      "title": "Pesulap yang Membalikkan Segalanya",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.659050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.659050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-permen-coklat.md",
+      "title": "Kejutan di Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.659050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-permen-rasa-baru.md",
+      "title": "Misteri Membaca Terbalik dan Permen Rasa Kuda Nil",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.660472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-persaingan-antar-kementrian.md",
+      "title": "Perang Kementerian dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.660472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Literasi Burung dan Kucing: Sebuah Eksperimen yang Salah Kaprah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.661550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Membaca Terbalik dan Misteri Pohon Stroberi-Kaktus",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.661550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pesawat-antik.md",
+      "title": "Klub Buku Terbalik dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.662451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pesta-tidak-jelas.md",
+      "title": "Pesta Buku Terbalik dan Misteri Nasi Goreng Tanpa Nama",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.662950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-peta-dunia.md",
+      "title": "Klub Petualang Membaca Terbalik dan Peta Dunia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.662950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-petir-menyambar.md",
+      "title": "Misteri di Balik Klub Membaca Terbalik dan Sambaran Petir",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.663952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-piano.md",
+      "title": "Konser Piano dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.663952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pikiran.md",
+      "title": "Klub Filosofi Terbalik dan Misteri Pikiran Yang Tak Terduga",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.663952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pintu-gerbang.md",
+      "title": "Klub Membaca Terbalik di Pintu Gerbang Kehidupan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.665257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-piring-terbang.md",
+      "title": "Klub Membaca Terbalik dan Fenomena Piring Terbang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.665257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pisau.md",
+      "title": "Misteri Pisau dan Kelas Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.665257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pistol-air.md",
+      "title": "Klub Detektif Terselubung di Balik Rak Buku",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.666695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pizza.md",
+      "title": "Pizza Terbalik dan Misteri Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.666695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-plester-luka.md",
+      "title": "Misteri Bacaan Terbalik dan Plester Luka Ajaib",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.668048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pohon-tertinggi.md",
+      "title": "Misteri Klub Membaca Terbalik di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.668048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-politik-nasional.md",
+      "title": "Revolusi Membaca Terbalik di Tengah Politik Nasional",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.669050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-pomade.md",
+      "title": "Mencari Pomade Hilang di Dunia Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.669050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-poster-pengumuman.md",
+      "title": "Insiden Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.670130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-printer-makanan-3D.md",
+      "title": "Akademi Inovasi Kuliner dan Perpustakaan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.670658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-procrastination.md",
+      "title": "Klub Membaca Terbalik dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.671151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-protein-shake.md",
+      "title": "Revolusi Protein Shake dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.671151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-pupuk-kandang.md",
+      "title": "Misteri Luar Biasa di Balik Buku Terbalik dan Pupuk Kandang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.672153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-putri-duyung.md",
+      "title": "Klub Membaca yang Membingungkan dan Putri Duyung yang Lupa Laut",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.672153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-rakit.md",
+      "title": "Klub Pembaca Terbalik dan Insinyur Rakitan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.672153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Seni Membaca Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.673525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-rambut-palsu.md",
+      "title": "Klub Membaca Terbalik dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.674719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-ramuan-minuman.md",
+      "title": "Misteri Klub Membaca Terbalik dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.675757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-ransum-makanan.md",
+      "title": "Rahasia Ransum dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.675757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-rasa-malas.md",
+      "title": "Membaca Terbalik untuk Menyelamatkan Dunia yang Malas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.676788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rasa-penasaran.md",
+      "title": "Misteri Terbalik di Toko Buku Secondhand",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.676788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rasi-bintang.md",
+      "title": "Klub Pembalik Bintang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.677812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-rawa-yang-seram.md",
+      "title": "Misteri Buku Panduan Rawa dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.677812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rejeki-nomplok.md",
+      "title": "Perpustakaan Terbalik dan Keajaiban Kupon Gratis",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.678838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-reklamasi-pantai.md",
+      "title": "Misteri Buku Terbalik di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.678838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-rempah-rempah.md",
+      "title": "Klub Membaca dan Misteri Rempah Rahasia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.679873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rental-kendaraan-aneh.md",
+      "title": "Petualangan Terbalik dan Mobil yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.679873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-resep-nenek.md",
+      "title": "Perpustakaan Terbalik dan Misteri Resep Nenek",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.680900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-restoran.md",
+      "title": "Restoran Bacaan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.681622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-ribuan-akun-gmail.md",
+      "title": "Klub Membaca Mundur dan Petaka Ribuan Gmail",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.681622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-robot.md",
+      "title": "Misteri Membaca Terbalik dan Robot yang Bingung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.682842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rumah-kosong.md",
+      "title": "Misteri Pemilik Rumah yang Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.682842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-rusa.md",
+      "title": "Klub Membaca Terbalik dan Rusa Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.682842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sambal-pedas.md",
+      "title": "Sambal Pedas dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.684337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kejadian Membingungkan di Festival Gulung Kertas",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.684337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Perpustakaan Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.685274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-science-fiction.md",
+      "title": "Perpustakaan Terbalik dan Rahasia Zeta Sigma",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.685771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sejarah.md",
+      "title": "Klub Sejarah dan Seni Baca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.686288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.686288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-selfie.md",
+      "title": "Misteri Kebalikannya Selfie Klub",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.687219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-semak-belukar.md",
+      "title": "Klub Eksklusif Pembaca Terbalik dan Misteri Semak Belukar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.687219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-semboyan-perusahaan.md",
+      "title": "Semboyan Terbalik di Balik Konspirasi Kertas Kuitansi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.688341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-senapan-mainan.md",
+      "title": "Perpustakaan Misterius dan Kompetisi Senjata Palsu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.688341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-seniman-jalanan.md",
+      "title": "Petualangan Membaca Terbalik di Tengah Kota Seni",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.688341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Membaca Terbalik dan Misteri Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.689710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sepatu-roda.md",
+      "title": "Klub Membaca Terbalik dan Kompetisi Sepatu Roda",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.690325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.690325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-serangan-hama.md",
+      "title": "Serangan Hama dan Seni Membaca Terbalik di Desa Kacau Balau",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.690325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-serangga.md",
+      "title": "Misteri Buku Terbalik dan Serangga yang Terlalu Pintar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.691808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-siaran-radio.md",
+      "title": "Radio Terbalik FM: Revolusi On-Air Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.691808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sinar-laser.md",
+      "title": "Klub Sastra dan Laser: Petualangan Membaca Terbalik yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.692831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-singkongubi.md",
+      "title": "Misteri Klub Literasi dan Singkong Rebus",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.693311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sinyal-asap.md",
+      "title": "Klub Sinyal Asap dan Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.693311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sirkus.md",
+      "title": "Sirkus Membaca Terbalik dan Misteri Kaki Gajah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.694313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sistem-operasi-DOS.md",
+      "title": "Misteri Buku Panduan DOS yang Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.694695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sketsa-wajah.md",
+      "title": "Toko Buku yang Membingungkan dan Wajah Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.695193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-skripsi-mahasiswa.md",
+      "title": "Skripsi Terbalik yang Membingungkan Sejarah Kampus",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.695193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.696370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sound-effects.md",
+      "title": "Klub Baca Terbalik dan Konser Hening",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.696370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-spidol-warna.md",
+      "title": "Klub Baca Terbalik dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.697375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur yang Tak Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.697807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-suara-atau-jejak-hewan.md",
+      "title": "Insiden Detektif Tersandung oleh Jejak Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.698314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-suara-bising.md",
+      "title": "Misteri Klub Baca dan Kode Suara Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.698314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-suara-jangkrik.md",
+      "title": "Klub Baca Terbalik dan Jangkrik Filosofis",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.699231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sumber-energi.md",
+      "title": "Perpustakaan Terbalik dan Misteri Baterai Abadi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.699231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sumpit.md",
+      "title": "Klub Rahasia Membaca Terbalik dan Sumpit",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.700234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-sungai.md",
+      "title": "Misteri Sungai yang Membaca Balik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.700234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-sunyi-senyap.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Ruang Hening",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.700234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-supermarket.md",
+      "title": "Petualangan Membaca Terbalik di Lorong Mitos Supermarket",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.701596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-supernova-bintang.md",
+      "title": "Klub Pembaca Terbalik dan Misteri Supernova yang Janggal",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.702043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-surat-dalam-botol.md",
+      "title": "Petualangan Surat Terbalik di Desa Hening",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.702043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-surplus-panen.md",
+      "title": "Revolusi Membaca Mundur di Desa Jagung Melimpah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.702984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-suvenir-wisata.md",
+      "title": "Buku Panduan Wisata yang Harus Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.702984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Liar dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.704008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tambak-ikan.md",
+      "title": "Misteri Membaca Terbalik dan Tambak Ikan yang Tertukar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.704008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tanaman-karnivora.md",
+      "title": "Perpustakaan Terbalik dan Rahasia Tumbuhan Pemakan Huruf",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.704008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tanaman-langka.md",
+      "title": "Klub Pembaca Terbalik dan Tumbuhan yang Mengganggu",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.705492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Klub Pembaca Terbalik dan Sayur Super yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.705492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tanda-baca-tambahan.md",
+      "title": "Klub Membaca Terbalik dan Tanda Baca Berlebihan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.707098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tanda-tangan.md",
+      "title": "Klub Bacaan Terbalik dan Misteri Tanda Tangan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.707098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tarian-hujan.md",
+      "title": "Klub Pembaca Terbalik dan Ramalan Cuaca yang Salah Kaprah",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.708127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tas-belanja.md",
+      "title": "Misteri Alfabet Terbalik di Supermarket",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.708637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tata-bahasa.md",
+      "title": "Misteri Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.709284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-teka-teki.md",
+      "title": "Klub Membaca dengan Bak Mandi Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.709795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-telegram.md",
+      "title": "Misteri Telegram yang Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.709795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-telepati.md",
+      "title": "Klub Membaca Terbalik dan Dukun Telepati",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.710879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-telur-mata-sapi.md",
+      "title": "Klub Baca Balik dan Misteri Telur Sempurna",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.710879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tenaga-nuklir.md",
+      "title": "Klub Membaca Terbalik dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.711784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-teropong.md",
+      "title": "Membaca Terbalik di Tengah Kekacauan Teropong",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.712319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tersandung.md",
+      "title": "Klub Membaca Mestika dan Misteri Pijakan Licin",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.712872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tidur.md",
+      "title": "Klub Membaca Terbalik dan Teori Tidur Sembunyi",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.712872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-toko-buku-loak.md",
+      "title": "Misteri Buku yang Hanya Bisa Dibaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.713849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tokoh-figuran.md",
+      "title": "Keajaiban Klub Pembaca Terbalik dan Misteri Si Figuran Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.713849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Revolusi Tanpa Logika",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.714905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-traktiran.md",
+      "title": "Klub Buku Sisi Balik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.714905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-traktor.md",
+      "title": "Perpustakaan Kebalikan dan Traktor Misterius",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.715931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-trenggiling.md",
+      "title": "Klub Membaca Terbalik dan Trenggiling yang Terlalu Pintar",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.715931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-tulisan-sandi.md",
+      "title": "Klub Rahasia dan Sandal yang Hilang",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.717060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.717617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-udara-pegunungan.md",
+      "title": "Klub Membaca Terbalik di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.718157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-ukiran-tangan.md",
+      "title": "Klub Pengukir Tangan dan Misteri Buku Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.718157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-vampir.md",
+      "title": "Klub Vampir yang Salah Baca",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.718157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-vitamin-C.md",
+      "title": "Komunitas Pembalik Buku dan Misteri Jeruk",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.719160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-waktu.md",
+      "title": "Klub Bacaan Terbalik dan Kalender yang Bingung",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.719160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-warung-pojok.md",
+      "title": "Warung Pojok dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.720480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Pembaca Terbalik dan Rahasia Malam Purnama",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.720480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-wisata-alam.md",
+      "title": "Wisata Alam dan Rahasia Buku Terselip",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.721679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "membaca-terbalik-wisata-kota.md",
+      "title": "Klub Wisata Tersesat Literasi Balik",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.722351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-zebra.md",
+      "title": "Misteri Kecepatan Zebra dan Buku Panduan yang Maju Mundur",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.722351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "membaca-terbalik-zombie.md",
+      "title": "Klub Membaca Terbalik dan Masalah Zombie yang Tak Terduga",
+      "path": "chatgpt/benda/Membaca Terbalik/membaca-terbalik-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:13.723298+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1752,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1752,
+  "lastUpdated": "2025-05-09T03:22:43.809924+00:00"
+}

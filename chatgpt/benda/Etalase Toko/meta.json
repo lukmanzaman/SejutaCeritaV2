@@ -1,0 +1,3512 @@
+{
+  "name": "Etalase Toko",
+  "path": "chatgpt/benda/Etalase Toko",
+  "files": [
+    {
+      "name": "etalase-toko-Ayam.md",
+      "title": "Misteri Ayam dan Etalase Toko yang Selalu Bersih",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.511124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Balon-Udara.md",
+      "title": "Balon Udara dan Etalase Toko yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.511124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Ban-Bekas.md",
+      "title": "Misteri Etalase Toko dan Ban Bekas",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.512465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Bantal-Guling.md",
+      "title": "Strategi Bisnis Bantal Guling Termahal di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.512465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Batu-Bata.md",
+      "title": "Batu Bata yang Membentuk Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.513535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Bawang-Putih.md",
+      "title": "Revolusi Bawang Putih di Etalase Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.514089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Bebek.md",
+      "title": "Bebek di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.514089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Beras.md",
+      "title": "Rahasia di Balik Etalase Toko Beras",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.515011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Botol-Kaca.md",
+      "title": "Botol Kaca dan Etalase yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.515011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Buku-Catatan.md",
+      "title": "Buku Catatan Berujung Kekacauan di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.515011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Bunga-Mawar.md",
+      "title": "Mawar Mawar di Balik Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.516468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Cendol.md",
+      "title": "Cendol dalam Etalase: Sebuah Revolusi Rasa dan Keabsurdan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.517002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Cermin.md",
+      "title": "Misteri Cermin di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.517002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Cokelat-Batangan.md",
+      "title": "Rahasia Pahit di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.517002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Tersesat di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.519198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.519198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Donat.md",
+      "title": "Strategi Donat Etalase yang Mengubah Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.520471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Drama-Radio.md",
+      "title": "Toko Manekin dan Drama Radio Kejutan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.520471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Ember-air.md",
+      "title": "Ember Air dan Etalase Misterius di Toko Perabotan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.521532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Gamelan.md",
+      "title": "Gamelan dan Strategi Marketing yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.521532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Gelas.md",
+      "title": "Misteri Gelas di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.522913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Gudang.md",
+      "title": "Misteri Toko dan Gudang yang Tidak Sinkron",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.523558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Halaman-rumah.md",
+      "title": "Misteri Etalase Toko dan Halaman Rumah yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.523558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Ikan-tuna.md",
+      "title": "Etalase Toko dan Ikan Tuna yang Mengubah Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.524560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Jalan-Setapak.md",
+      "title": "Konspirasi Jalan Setapak dan Etalase Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.524560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Jam-Dinding.md",
+      "title": "Jam Dinding dan Kebenaran yang Tersembunyi di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.525574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Jendela.md",
+      "title": "Jendela dan Etalase yang Menyulut Pelarian Epik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.526690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Jeruk.md",
+      "title": "Misteri Jeruk di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.527694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kacang.md",
+      "title": "Misteri Etalase Toko dan Kacang yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.528183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kalkulator.md",
+      "title": "Kalkulator yang Menghitung Harga Diri",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.528183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kambing.md",
+      "title": "Misteri Kambing dan Etalase Toko yang Mengguncang Dunia Kecil",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.529186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kasur.md",
+      "title": "Promosi Tidur Abadi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.530222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kebun-binatang.md",
+      "title": "Toko Kecil di Samping Kebun Binatang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.530785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Keju.md",
+      "title": "Kisah Lucu di Balik Etalase Toko dan Keju",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.530785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kendi-Tanah-Liat.md",
+      "title": "Misteri Etalase dan Kendi Tanah Liat yang Terlalu Murah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.531729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kentang-Goreng.md",
+      "title": "Strategi Brilian Toko Kentang Goreng Paling Misterius Sejagat Raya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.532280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kerajinan-tangan.md",
+      "title": "Seni Etalase dan Dilema Kertas Origami",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.532280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Keranjang.md",
+      "title": "Strategi Keranjang Rahasia di Toko Makanan Organik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.533166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kereta-Api.md",
+      "title": "Misteri Kereta Api dan Etalase yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.533166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kertas.md",
+      "title": "Toko Kertas Sangat Spesifik di Jalan Tidak Peduli",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.534226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kipas-Angin.md",
+      "title": "Konspirasi Pendinginan Toko Pak Barjo",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.534707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Kopi-Bubuk.md",
+      "title": "Etalase dan Kopi Bubuk yang Mengubah Nasib Pak Jono",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.536001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Korek-Api.md",
+      "title": "Korek Api dan Pencurian Terselubung di Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.536466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.536466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Kunci-Gembok.md",
+      "title": "Misteri Gembok yang Mencurigakan di Etalase Joglo Jaya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.537545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Lampu-Minyak.md",
+      "title": "Etalase Toko Antik yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.537545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Lem-Uhu.md",
+      "title": "Misteri di Balik Etalase dan Lem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.538887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Lilin.md",
+      "title": "Toko Lilin dan Misteri Panas Dingin",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.539435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Lonceng.md",
+      "title": "Misteri Lonceng yang Berdenting di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.539973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Madu-Murni.md",
+      "title": "Etalase Terlarang dan Misteri Madu Murni",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.540462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Mainan-Anak-anak.md",
+      "title": "Etalase Misterius dan Boneka yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.540947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Mangga.md",
+      "title": "Mangga yang Tidak Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.541440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Meja.md",
+      "title": "Misteri Etalase Toko dan Meja Tanpa Nama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.542442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Menu-sarapan.md",
+      "title": "Misteri Etalase Toko dan Menu Sarapan yang Memusingkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.542442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Mie-Instan.md",
+      "title": "Etalase, Mie Instan, dan Konspirasi Rahasia di Balik Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.542442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Nanas-Kaleng.md",
+      "title": "Misteri Etalase Dan Strategi Nanas Kaleng",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.543792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Nyamuk.md",
+      "title": "Persekutuan Nyamuk dan Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.543792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Obeng.md",
+      "title": "Obeng di Balik Etalase Toko Harapan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.543792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Oreo.md",
+      "title": "Etalase Misterius dan Oreo yang Mengundang Tanya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.545130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Etalase yang Menjadi Dendam Pribadi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.545130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Paku.md",
+      "title": "Toko Paku dan Filosofi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.545130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Panci.md",
+      "title": "Misteri Besar Panci di Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.546133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Patung.md",
+      "title": "Patung yang Tak Pernah Tepat di Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.546133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Pelelangan.md",
+      "title": "Lelang Emas di Etalase yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.547331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Permen-Karet.md",
+      "title": "Sebuah Teka-Teki di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.547331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Piring.md",
+      "title": "Revolusi Piring dalam Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.547331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Pisang.md",
+      "title": "Pisang dan Etalase Toko yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.548777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Menghantui Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.549210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Roti-Bakar.md",
+      "title": "Persekongkolan Roti Bakar dan Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.549984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar dan Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.549984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Sabun.md",
+      "title": "Etalase Toko dan Sabun yang Terlalu Populer",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.550944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Sandal-Jepit.md",
+      "title": "Misteri Etalase dan Konspirasi Sandal Jepit",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.550944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sapi.md",
+      "title": "Sapi di Etalase: Sebuah Insiden yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.550944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sapu-Lidi.md",
+      "title": "Komplotan Sapu Lidi dan Etalase Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.552342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Selai-Kacang.md",
+      "title": "Hari Dimana Selai Kacang Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.552342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Selang-Air.md",
+      "title": "Peringatan Bahaya Etalase dan Selang Air",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.553375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Semangka.md",
+      "title": "Semangka Anti-Pencuri di Etalase Toko Pak Joni",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.553375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sendok-garpu.md",
+      "title": "Toko Sendok Garpu dengan Sistem Keanggotaan yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.553375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sepatu.md",
+      "title": "Sepatu di Etalase yang Tak Tergapai",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.554836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Setrika.md",
+      "title": "Perburuan Setrika di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.554836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Sikat-Gigi.md",
+      "title": "Sikat Gigi Termahal di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.555837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sisir.md",
+      "title": "Bisnis Sisir yang Belum Pernah Anda Dengar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.556377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Sofa.md",
+      "title": "Operasi Rahasia di Balik Etalase dan Sofa",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.556377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sosis.md",
+      "title": "Misteri Sosis dan Etalase yang Menggoda",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.556377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Sprei.md",
+      "title": "Kejutan di Balik Etalase Toko Sprei",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.557769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Susu-Kaleng.md",
+      "title": "Toko Susu yang Melawan Logika",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.558240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Tanaman-hias.md",
+      "title": "Toko Tanaman dan Perdebatan Keberadaan Anggrek Fiktif",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.558240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Tak Pernah Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.559129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Etalase Toko yang Tidak Pernah Bersih",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.559129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Telur-Asin.md",
+      "title": "Toko Etalase dan Misteri Telur Asin",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.560144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Tak Kunjung Laku",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.560144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Terompet.md",
+      "title": "Misteri Etalase dan Terompet Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.560144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Topi-Jerami.md",
+      "title": "Topi Jerami dan Toko dengan Keunikan Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.561147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Uang-receh.md",
+      "title": "Uang Receh dan Pintu Etalase yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.561147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Udang-Goreng.md",
+      "title": "Udang Goreng dan Etalase Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.562344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-Wortel.md",
+      "title": "Misteri Wortel di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.563216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-Yoghurt.md",
+      "title": "Misteri Etalase dan Yoghurt yang Melebihi Logika Sains",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.563216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-action-figure.md",
+      "title": "Misteri Etalase Ajaib dan Sindikat Action Figure",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.564123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-akrobat.md",
+      "title": "Etalase Toko dan Seni Akrobatik Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.564123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-akuarium.md",
+      "title": "Strategi Rahasia Penjual Etalase dan Akuarium",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.565051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-album-foto.md",
+      "title": "Etalase Misteri dan Album Foto yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.565051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-alien-miskroskopis.md",
+      "title": "Etalase Toko dan Masalah Alien Mikroskopis",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.565051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-alternatif-dari-internet.md",
+      "title": "Toko Etalase Absurditas dan Alternatif Internet",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.566447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-alun-alun.md",
+      "title": "Misteri Kacamata yang Tidak Terlihat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.566961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-alur-cerita.md",
+      "title": "Etalase dan Misteri Celana yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.567485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-anggota-DPR.md",
+      "title": "Misteri Etalase dan Anggota Dewan yang Terjebak",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.567996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-angin-ribut.md",
+      "title": "Petualangan Tak Terduga di Balik Etalase Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.567996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-angin.md",
+      "title": "Keajaiban Etalase yang Menyebabkan Angin Ribut",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.569613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-anjing-laut.md",
+      "title": "Anjing Laut dan Etalase Toko: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.569613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-arsip-digital.md",
+      "title": "Arsip Digital dan Etalase Toko yang Mengubah Hidup Warga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.570629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-arsip-rahasia.md",
+      "title": "Misteri Etalase Toko dan Arsip Rahasia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.570629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-asam-cuka.md",
+      "title": "Misteri Asam Cuka dan Etalase Toko yang Memicu Keributan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.571659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Asuransi Etalase Pecah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.573119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-audisi-superhero.md",
+      "title": "Superhero dan Etalase Toko: Audisi yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.573600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-awan-mendung.md",
+      "title": "Etalase Awan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.573600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ayam-goreng.md",
+      "title": "Etalase Toko dan Konspirasi Ayam Goreng",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.574602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-badai-salju.md",
+      "title": "Etalase Toko dan Kejadian Aneh di Tengah Badai Salju",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.574602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bajak-laut.md",
+      "title": "Bajak Laut dan Etalase Toko yang Tak Pernah Dilirik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.574602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-baju-baru.md",
+      "title": "Kisah Baju Baru yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.575928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-baju-bekas.md",
+      "title": "Misteri Etalase dan Pakaian Bekas yang Tidak Pernah Terjual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.576754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-baju-hazmat.md",
+      "title": "Toko Misterius dan Baju Hazmat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.577245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-bakso.md",
+      "title": "Bakso di Balik Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.577969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-balsem-gosok.md",
+      "title": "Misteri Pelanggan yang Tidak Pernah Membeli",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.578510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-banjir.md",
+      "title": "Banjir yang Memilih Etalase Toko sebagai Panggung Utama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.578510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Toko Barang Tak Berguna dan Kebijakan Pengembalian yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.578510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-barang-retro.md",
+      "title": "Toko Barang Retro dan Misteri Sepatu Neon",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.579932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-barang-teraneh-yang-dijual-online.md",
+      "title": "Toko Online dan Seni Menjual Barang Tak Masuk Akal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.580750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bayangan.md",
+      "title": "Bayangan Misterius di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.581308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Etalase yang Terlalu Bersih",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.581888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bekal-makanan.md",
+      "title": "Bekal Makan Siang yang Tersesat di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.582383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-bekal-piknik.md",
+      "title": "Piknik di Depan Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.582930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-belalang.md",
+      "title": "Misteri Etalase dan Belalang yang Penuh Ambisi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.582930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-belanja-bulanan.md",
+      "title": "Misteri Etalase Toko dan Kartu Diskon yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.583939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-benda-luar-angkasa-supermassive.md",
+      "title": "Etalase Kosmik dan Dilema Gudang Antariksa",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.583939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-berenang.md",
+      "title": "Misteri Kolam Renang di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.584972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-berita-dunia.md",
+      "title": "Kekacauan di Balik Kaca Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.584972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-berjalan-mundur.md",
+      "title": "Perjalanan Mundur Menuju Diskon Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.585985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-berkedip.md",
+      "title": "Etalase Misterius dan Rahasia Berkedip",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.587037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-berkemah.md",
+      "title": "Petualangan Berkemah di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.588040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-berkeringat.md",
+      "title": "Petualangan Keringat dan Etalase yang Menggugah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.588040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-berlari.md",
+      "title": "Lari ke Etalase Masa Depan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.589427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bernyanyi.md",
+      "title": "Paduan Suara di Etalase: Kisah Toko yang Bernyanyi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.589427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bersih-bersih-mingguan.md",
+      "title": "Misteri Lantai Tiga Puluh Dua",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.590626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-bersin.md",
+      "title": "Ide Revolusioner untuk Meningkatkan Penjualan Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.591185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-beruang.md",
+      "title": "Beruang yang Melamar Pekerjaan di Toko Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.591701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bicara-cepat.md",
+      "title": "Kehebohan Toko Perabotan Paling \"Terpercaya\"",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.591701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-bintang-jatuh.md",
+      "title": "Malam Panik di Toko Serba Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.591701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bintang-laut.md",
+      "title": "Petualangan Bintang Laut di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.593049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-biografi.md",
+      "title": "Biografi Toko dengan Etalase yang Suka Memilih Pelanggan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.593049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bioluminescence.md",
+      "title": "Cahaya di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.594499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-biskuit.md",
+      "title": "Strategi Etalase dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.595005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bisnis-kripto-abal-abal.md",
+      "title": "Pintu Rahasia di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.595582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.596169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bonus-pembelian.md",
+      "title": "Diskon Misterius dan Bonus yang Tidak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.596169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-buah-ara.md",
+      "title": "Etalase Toko dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.597073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-buah-labu.md",
+      "title": "Labu, Etalase, dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.597073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-buah-segar.md",
+      "title": "Toko Buah Segar dan Misteri Pegawai dengan Ambisi Berbelit",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.598165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-budaya-amerika-americana.md",
+      "title": "Misteri Topi Koboi di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.598165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-budaya-jepang.md",
+      "title": "Rahasia di Balik Etalase Toko Paling Misterius di Osaka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.599125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-budaya-mesir-kuno.md",
+      "title": "Rahasia di Balik Toko Cendana dan Sphinx Miniatur",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.599636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-budaya-mesopotamia-kuno.md",
+      "title": "Toko Perhiasan Mesopotamia dan Rahasia Sirip Ikan Ziggurat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.599636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-budaya-viking.md",
+      "title": "Etalase Toko dan Helm Viking Diskon 70 Persen",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.599636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pelanggan untuk Masalah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.601128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-bulan-purnama.md",
+      "title": "Misteri Etalase Toko dan Klub Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.601128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-burung-bangau.md",
+      "title": "Misteri Etalase Toko dan Burung Bangau yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.602132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-burung-merak.md",
+      "title": "Burung Merak dan Etalase Toko yang Menyebabkan Krisis Kota",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.602132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Toko yang Terlalu Jujur",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.602132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-burung-pemakan-bangkai.md",
+      "title": "Etalase Toko dan Burung Pemakan Bangkai yang Menemukan Jati Diri",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.603628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-burung-unta.md",
+      "title": "Burung Unta di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.603628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-cabai.md",
+      "title": "Strategi Cabai di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.604656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.605157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-cegukan.md",
+      "title": "Etalase Toko dan Cegukan yang Mengubah Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.605726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-cerita-The-Lord-of-the-Rings.md",
+      "title": "Toko Cincin dan Pelanggan yang Tidak Pernah Sadar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.605726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-cerita-pendek.md",
+      "title": "Misteri Etalase dan Para Pengamat Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.605726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-cerobong-asap.md",
+      "title": "Toko yang Berteman dengan Cerobong Asap",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.607151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-daging-sapi-wagyu-termahal.md",
+      "title": "Etalase Toko dan Misteri Wagyu yang Terlalu Mahal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.607151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-danau.md",
+      "title": "Misteri Sepatu Basah di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.608489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-daur-ulang.md",
+      "title": "Toko Daur Ulang dan Etalase yang Terlalu Jujur",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.608489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-desain-font.md",
+      "title": "Etalase Toko dan Rahasia Font yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.609491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-desain-logo.md",
+      "title": "Strategi Bisnis Toko Kaca dan Logo Ayam Bersepatu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.609930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-dinding-tembok.md",
+      "title": "Misteri Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.610532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-donasisumbangan.md",
+      "title": "Misteri Etalase dan Koin Donasi yang Menghilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.611125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-dosen-filsafat.md",
+      "title": "Filosofi Rak Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.611125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-drama-berseri.md",
+      "title": "Toko Serba Ada dan Episode Kehidupan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.611125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-drama-sekolah.md",
+      "title": "Drama Etalase dan Misteri Sepatu Ballet",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.612680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-drum-alat-musik.md",
+      "title": "Misteri Toko Musik dengan Drum yang Tidak Terjual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.613193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-ekonomi-global.md",
+      "title": "Etalase Toko yang Mengubah Ekonomi Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.613753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ensiklopedia.md",
+      "title": "Etalase Toko Misterius dan Ensiklopedia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.613753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-es-krim.md",
+      "title": "Misteri Etalase Toko dan Kekacauan Es Krim",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.614735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-es-teh.md",
+      "title": "Misteri Es Teh dan Etalase Toko yang Tidak Pernah Berdebu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.615246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-fairytaledongeng.md",
+      "title": "Petualangan di Toko Keajaiban Pinggir Jalan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.615246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-fans-club.md",
+      "title": "Fenomena Klub Penggemar Tirai Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.615246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-fenomena-pasang-surut.md",
+      "title": "Gelombang Aneh di Toko Tepian Laut",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.616843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-film-berbiaya-murah.md",
+      "title": "Rahasia Etalase dan Film Murah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.617379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-film-kartun.md",
+      "title": "Toko Etalase dan Rahasia Animasi yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.617877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-firaun-mesir.md",
+      "title": "Rahasia Etalase Toko yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.618426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-fosil.md",
+      "title": "Fosil di Etalase yang Mengubah Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.618426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-funitur-jenis-baru.md",
+      "title": "Inovasi Furnitur yang Menyebabkan Kekacauan di Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.619873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-galaksi-bintang.md",
+      "title": "Etalase Toko Galaxy Mart dan Pengelolaan Bintang Diskon",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.621337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-game-komputer.md",
+      "title": "Misteri Etalase Toko dan Game yang Tak Bisa Dimenangkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.622449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-gang-kecil.md",
+      "title": "Gang Kecil dan Etalase Toko Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.623422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-garam-himalaya.md",
+      "title": "Rahasia Tersembunyi di Balik Etalase Garam Himalaya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.624425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gas-mulia.md",
+      "title": "Gas Mulia dan Etalase Misterius Toko Pak Hadi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.625962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gaun-malam.md",
+      "title": "Gaun Malam dan Etalase yang Mengubah Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.626990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gaya-hidup-alternatif.md",
+      "title": "Filosofi Etalase dan Kebahagiaan Organik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.628084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gaya-potongan-rambut.md",
+      "title": "Rahasia di Balik Etalase dan Gaya Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.629095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gedung-bertingkat.md",
+      "title": "Etalase Toko yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.630389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun dan Etalase Toko yang Terlalu Bersih",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.635711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-geografi.md",
+      "title": "Peta Dunia di Etalase Toko Kecil",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.637459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-gerakan-lambat.md",
+      "title": "Parade Gerakan Lambat di Etalase Toko Jam Tangan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.638867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gerhana-bulan.md",
+      "title": "Gerhana Bulan di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.640184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-gerimis.md",
+      "title": "Etalase Toko dan Misteri Gerimis yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.641213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gitar.md",
+      "title": "Misteri Etalase Toko dan Kunci Gitar yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.642234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-golf-atau-olahraga-mahal-lain.md",
+      "title": "Toko Berkaca dan Pemukul Golf yang Terlalu Serius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.643255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gosip-selebriti.md",
+      "title": "Misteri Etalase Toko dan Gosip yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.644293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-gunung-berapi.md",
+      "title": "Toko Kaca Anti-Lahar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.647067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-halilintar.md",
+      "title": "Etalase Toko dan Halilintar yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.647067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-halte-bus.md",
+      "title": "Manusia Pencari Halte di Kota Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.648070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-hantu.md",
+      "title": "Hantu di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.649185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-harapan.md",
+      "title": "Etalase Harapan yang Selalu Menangkap Orang Salah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.649185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-harmonika.md",
+      "title": "Etalase Toko dan Harmoni Kehidupan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.650188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-harta-karun.md",
+      "title": "Misteri Harta Karun di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.650188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-helm.md",
+      "title": "Helm di Etalase dan Pria yang Berdialog dengan Refleksi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.651191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-hewan-purba.md",
+      "title": "Fosil di Balik Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.652194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-hujan-es.md",
+      "title": "Etalase Toko dan Hujan Es yang Mengecoh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.652194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-hukum-fisika.md",
+      "title": "Etalase Toko yang Menantang Gravitasi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.653202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-huruf-huruf-baru-di-alfabet.md",
+      "title": "Etalase Misterius dan Alfabet yang Tak Pernah Didengar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.654205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-hutan-lebat.md",
+      "title": "Misteri Etalase Toko di Tengah Hutan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.654205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-hutan-yang-lebat.md",
+      "title": "Misteri Etalase dan Hutan yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.655207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-ikan-asin.md",
+      "title": "Etalase Kaca dan Rahasia Ikan Asin",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.656232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ikan-hias.md",
+      "title": "Kerikil dalam Akuarium",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.657238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ikan-hiu.md",
+      "title": "Etalase Toko yang Menjual Ikan Hiu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.657238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ikan-mas.md",
+      "title": "Toko Ikan Mas dan Misteri Etalase yang Tak Pernah Dingin",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.658241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-isi-dompet.md",
+      "title": "Kejadian Aneh di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.658241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-isi-kulkas.md",
+      "title": "Penjahit Rahasia di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.659244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-isyarat-tangan.md",
+      "title": "Kompetisi Etalase dan Koreografi Tangan di Toko Kacamata",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.660332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-iuran-warga.md",
+      "title": "Etalase Toko dan Sekelompok Warga yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.660332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-jalan-buntu.md",
+      "title": "Etalase Toko yang Melawan Jalan Buntu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.661963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-jasa-pencucian.md",
+      "title": "Fenomena Etalase Toko dan Seni Cuci Sepatu Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.662965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Etalase Toko Kue",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.662965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-joged-dangdut.md",
+      "title": "Panggung Dangdut di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.663982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-junk-food.md",
+      "title": "Penemuan Besar di Toko Kecil",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.665053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kabut-tebal.md",
+      "title": "Toko yang Selalu Tertutup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.665790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kacamata-baca.md",
+      "title": "Misteri Kacamata dalam Etalase yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.666688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kacamata.md",
+      "title": "Rahasia Tersembunyi di Balik Etalase Optik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.667690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kaligrafi.md",
+      "title": "Toko Kecil yang Hanya Menjual Huruf K",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.668327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kamus.md",
+      "title": "Etalase Toko dan Kamus yang Memicu Kekacauan Semantik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.669363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kantin-sekolah.md",
+      "title": "Kecelakaan Kuliner di Etalase Kantin",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.670095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kantong-baju.md",
+      "title": "Kantong Baju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.671383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kapal-karam.md",
+      "title": "Kapal Karam di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.672385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kapal-pesiar.md",
+      "title": "Strategi Jitu Menjual Kapal Pesiar di Etalase Toko Kecil",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.673465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kapal-selam.md",
+      "title": "Karena Kapal Selam Itu Butuh Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.673465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-karakter-NPC.md",
+      "title": "Toko yang Terlalu Tahu Segalanya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.674781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Tidak Pernah Terjual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.674781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-keadaan-distopia.md",
+      "title": "Etalase Toko dan Kenyataan Suram yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.676142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-keadaan-utopia.md",
+      "title": "Toko dengan Etalase Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.677143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kebahagiaan.md",
+      "title": "Toko Bahagia dan Strategi Penjualan yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.678170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kebijakan-pajak-baru.md",
+      "title": "Bagaimana Kebijakan Pajak Baru Mengubah Etalase Toko Menjadi Ladang Drama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.678170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kebingungan.md",
+      "title": "Etalase Toko dan Misteri Sepatu Kiri yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.679563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kebosanan.md",
+      "title": "Etalase Toko dan Misteri Kebosanan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.680299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kebun-sayur.md",
+      "title": "Keajaiban Etalase Toko dan Kebun Sayur",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.680299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kecambah.md",
+      "title": "Misteri di Balik Etalase dan Kecambah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.681300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kedinginan.md",
+      "title": "Etalase Beku dan Konspirasi Jaket Berlapis Tiga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.682304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kegalauan.md",
+      "title": "Kegalauan di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.682304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pasir Pantai di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.683505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kehabisan-persediaan.md",
+      "title": "Etalase Kosong dan Kekacauan yang Penuh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.683505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kehausan.md",
+      "title": "Kehausan Misterius di Toko Serba Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.684506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kehidupan-santai.md",
+      "title": "Etalase Toko yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.685280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kekenyangan.md",
+      "title": "Kejadian di Toko Kue Kenyang Selamanya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.686282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kelaparan.md",
+      "title": "Petualangan Etalase dan Perut Keroncong",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.686282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kelelawar.md",
+      "title": "Kelelawar di Etalase Toko dan Kisah Absurdnya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.687893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Etalase yang Berkilau",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.688891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kendang-alat-musik.md",
+      "title": "Kendang Misterius di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.689650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kepanasan.md",
+      "title": "Kepanasan Ekstrem dan Etalase Kaca Ajaib",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.690303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kepiting.md",
+      "title": "Kepiting di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.691493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Etalase Toko yang Mengubah Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.692210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-keripik.md",
+      "title": "Misteri Keripik Tak Pernah Diremahkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.692969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kerupuk.md",
+      "title": "Etalase Toko dan Misteri Kerupuk yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.692969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kesepian.md",
+      "title": "Toko Etalase dan Seni Kesepian",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.693969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kisah-petualangan.md",
+      "title": "Perburuan Sapu Ajaib di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.695054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kliping-berita.md",
+      "title": "Kliping Misterius di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.696192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-koboi.md",
+      "title": "Duel di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.697037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-koleksi-perangko.md",
+      "title": "Misteri Etalase Toko dan Koleksi Perangko Rahasia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.697761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kombinasi-warna.md",
+      "title": "Keajaiban Etalase Toko Dan Konspirasi Warna",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.697761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-komputer-kuantum.md",
+      "title": "Misteri Etalase Toko dan Komputer Kuantum",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.699061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kopi-instan.md",
+      "title": "Misteri Kopi Instan di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.700063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kosmetik.md",
+      "title": "Pertemuan Aneh di Etalase Toko Kosmetik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.700063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kota-bawah-tanah.md",
+      "title": "Toko Sempit di Bawah Tanah yang Menjual Segalanya Kecuali Jawaban Logis",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.701217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kriteria-barang-mewah.md",
+      "title": "Etalase yang Menjual Keberuntungan dalam Kemasan Mewah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.701911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kuda-terbang.md",
+      "title": "Kejadian di Etalase Toko dan Kuda Terbang yang Tidak Pernah Memesan Kopi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.701911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kuliner-ekstrim.md",
+      "title": "Restoran di Balik Etalase yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.702924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang di Etalase Toko yang Tidak Jual Apa-Apa",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.703928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kura-kura.md",
+      "title": "Misteri Kura-Kura dalam Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.704931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Tragedi Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.704931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lagu-pengantar-tidur.md",
+      "title": "Toko Impian dan Lullaby yang Mengancam",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.706260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lampu-hemat-energi.md",
+      "title": "Etalase Toko dan Lampu Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.706973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Selalu Penuh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.707847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-lauk-pauk.md",
+      "title": "Misteri Etalase Toko dan Lauk Pauk yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.708849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-laut-dalam.md",
+      "title": "Toko Etalase Eksklusif di Dasar Laut",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.708849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-lelucon.md",
+      "title": "Komedi Etalase Toko dan Rahasia Lelucon Besar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.710014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-lemari-besi.md",
+      "title": "Toko Perhiasan dan Keanehan Lemari Besi yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.711062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-libur-panjang.md",
+      "title": "Libur Panjang dan Etalase Toko Termahal di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.711062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lorong-bawah-tanah.md",
+      "title": "Misteri Toko Tanpa Pelanggan di Ujung Lorong",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.712064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-lukisan-abstrak.md",
+      "title": "Galeri Kaca dan Misteri Karya Tak Terlihat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.712906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lukisan-gua.md",
+      "title": "Toko Antik dan Lukisan Gua yang Terlalu Nyata",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.712906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lumba-lumba.md",
+      "title": "Lumba-Lumba di Etalase Toko dan Misteri Sabun Beraroma Laut",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.714018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-lupa.md",
+      "title": "Keajaiban Toko yang Tidak Pernah Mengingat Barangnya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.715058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-makan.md",
+      "title": "Misteri Etalase dan Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.715580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-makanan-fermentasi.md",
+      "title": "Fermentasi Rahasia di Balik Etalase Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.716465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-mandi.md",
+      "title": "Pembersih yang Menantang Logika",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.716465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-manusia-masa-depan.md",
+      "title": "Toko Etalase yang Menjual Masa Depan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.717711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-manusia-purba.md",
+      "title": "Etalase Toko dan Evolusi Harga Manusia Purba",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.717711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-marketing.md",
+      "title": "Etalase Toko yang Menjual Barang-barang Tak Terlihat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.718713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-martabak.md",
+      "title": "Martabak Misterius Dan Etalase Transparan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.719720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-mata-uang-kuno.md",
+      "title": "Rahasia di Balik Etalase dan Uang Kuno",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.720706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-matahari-terbenam.md",
+      "title": "Etalase Toko dan Matahari Terbenam yang Tak Mau Pindah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.720706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-matahari-terbit.md",
+      "title": "Etalase Toko yang Menatap Matahari Terbit",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.721932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-matematika.md",
+      "title": "Etalase Toko dan Misteri Persamaan Kuadrat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.721932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-memasak.md",
+      "title": "Rahasia Resep dari Etalase Toko Tertutup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.722934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-membaca-terbalik.md",
+      "title": "Etalase Kebalikan: Antara Refleksi dan Kebingungan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.723940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-membaca.md",
+      "title": "Etalase Toko Misterius dan Klub Baca Rahasia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.723940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-mengantuk.md",
+      "title": "Jam Tidur di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.724986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-mengetik.md",
+      "title": "Toko Etalase dan Ketikan Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.725859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-menguap-ngantuk.md",
+      "title": "Etalase Mengantuk dan Konspirasi Teh Herbal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.726542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-mental-baja.md",
+      "title": "Etalase Toko Baja dan Misteri Kursi Lipat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.726542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-mikroskop.md",
+      "title": "Petualangan di Toko Optik Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.727551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-mimpi-buruk.md",
+      "title": "Toko yang Selalu Buka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.728576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-mimpi.md",
+      "title": "Etalase Toko Berujung Mimpi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.729548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-miniatur-hewan-plastik.md",
+      "title": "Misteri Etalase Toko dan Koleksi Hewan Plastik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.730207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-minuman-non-alkohol.md",
+      "title": "Kejadian Aneh di Depan Etalase Toko Minuman",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.730924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-minuman-soda.md",
+      "title": "Sebotol Soda dan Etalase yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.731568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-minyak-angin.md",
+      "title": "Keajaiban Minyak Angin dan Etalase Toko yang Menyebabkan Kekacauan Lokal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.731568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-monitor-CRT-hitam-putih.md",
+      "title": "Bisnis Monitor CRT Penuh Konspirasi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.732579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-msg-monosodium-glutamat.md",
+      "title": "Misteri Etalase Toko dan Kekuatan MSG",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.734012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-mumi-mesir.md",
+      "title": "Misteri Mumi di Etalase Toko Pojok",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.734743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-musik-instrumental.md",
+      "title": "Konspirasi Sonata Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.735434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-musim-gugur.md",
+      "title": "Musim Gugur dan Etalase Toko yang Mempertanyakan Keberadaannya",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.736455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-nada-musik.md",
+      "title": "Simfoni Toko Paling Tidak Masuk Akal di Kota",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.737458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-nafsu-makan.md",
+      "title": "Etalase Toko dan Keajaiban Nafsu Makan yang Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.737458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-nasi.md",
+      "title": "Nasi dalam Etalase dan Keajaiban yang Tak Diinginkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.738843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-naskah-kuno.md",
+      "title": "Misteri Diskon Etalase dan Naskah Kuno di Toko Pojok",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.740136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-nelayan.md",
+      "title": "Nelayan, Etalase, dan Sebuah Rencana Bisnis yang Nyaris Logis",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.741040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-nostalgia.md",
+      "title": "Toko Kenangan dan Misteri Sepatu yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.741040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-novel-klasik.md",
+      "title": "Etalase Misterius dan Klub Pecinta Novel Klasik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.742041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-obat-batuk-sirup.md",
+      "title": "Sirup Batuk di Balik Etalase Rahasia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.743070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-obat-nyamuk.md",
+      "title": "Obat Nyamuk dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.743633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-olahraga-tinju.md",
+      "title": "Petinju dan Etalase yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.743633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-otak-yang-cerdas.md",
+      "title": "Misteri Etalase Toko dan Otak Paling Pandai di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.745019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Tikus Percaya Diri dan Etalase yang Selalu Berdebat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.745679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-papan-reklame.md",
+      "title": "Penemuan Besar di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.745679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-paracetamol.md",
+      "title": "Toko Obat dan Misteri Paracetamol yang Tak Pernah Terbeli",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.747073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pasar-tradisional.md",
+      "title": "Misteri Toko Kaca dan Pasar yang Selalu Berpindah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.747073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pedang-plastik.md",
+      "title": "Pedang Plastik dalam Etalase Ajaib",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.748103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pejalan-kaki.md",
+      "title": "Etalase Misterius dan Pejalan Kaki yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.749046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pelangi-sore.md",
+      "title": "Strategi Berjualan Toko Kaca Cemerlang di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.749046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pembaca-berita.md",
+      "title": "Pembaca Berita dan Etalase Penuh Misteri",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.750400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-penemuan-bersejarah.md",
+      "title": "Penemuan Sejarah di Etalase Toko Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.751064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pengetahuan-trivia.md",
+      "title": "Toko Trivia dan Misteri Sereal yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.751064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-penggemukan-ternak.md",
+      "title": "Etalase Toko dan Revolusi Berat Badan Sapi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.752105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-penghuni-apartemen.md",
+      "title": "Misteri Etalase Toko dan Apartemen yang Mencurigakan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.753494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-penghuni-gua.md",
+      "title": "Etalase Toko dan Revolusi Gua",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.754497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-penjual-kaki-lima.md",
+      "title": "Sepatu Hilang, Kehormatan Juga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.754497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-penyakit-karangan.md",
+      "title": "Etalase Toko dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.755849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-penyu.md",
+      "title": "Penyu Yang Kelewat Lambat untuk Diskon Kilat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.755849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perang-makanan.md",
+      "title": "Pertempuran di Etalase: Epik Saus vs Mayones",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.756853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Etalase yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.757887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perbaikan-jalan.md",
+      "title": "Toko Optik dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.757887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perbaikan-rumah.md",
+      "title": "Etalase Toko yang Menjual Masalah Perbaikan Rumah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.759257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Jalan Menuju Toko Paling Menyedihkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.759995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perikanan.md",
+      "title": "Sebuah Etalase dan Rahasia Ikan-Ikan yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.760774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perisa-makanan-buatan.md",
+      "title": "Aroma Strawberry yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.760774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perjalaman-antariksa.md",
+      "title": "Toko Kaca Etalase dan Tiket Antariksa Termurah",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.762351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-perjalanan-darat.md",
+      "title": "Etalase Toko dan Misteri Perjalanan ke Tepi Jalan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.762351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-perjalanan-laut.md",
+      "title": "Toko yang Menjual Lautan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.763353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-perjalanan-udara.md",
+      "title": "Toko Barang yang Terlalu Spesifik di Bandara",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.764166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-permainan-kartu.md",
+      "title": "Etalase Toko, Permainan Kartu, dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.764821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-permainan-sulap.md",
+      "title": "Keajaiban Etalase dan Trik Sulap yang Tak Sengaja",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.764821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga dan Etalase Misterius di Jalan Tua",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.765893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-permen-coklat.md",
+      "title": "Strategi Besar di Balik Etalase Toko dan Permen Coklat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.766912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-permen-rasa-baru.md",
+      "title": "Misteri Etalase dan Rasa Permen yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.766912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-persaingan-antar-kementrian.md",
+      "title": "Etalase Toko dan Kementerian yang Lupa Tujuan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.768244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-persilangan-hewan-antar-spesies.md",
+      "title": "Etalase Toko dan Bisnis Revolusioner: Burung-Burung Berkaki Biawak",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.768244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Toko Tanaman dan Misteri Persilangan Spesies",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.769564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pesawat-antik.md",
+      "title": "Skandal Etalase Toko dan Pesawat Antik",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.769564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pesta-tidak-jelas.md",
+      "title": "Pesta Rahasia di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.770565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-peta-dunia.md",
+      "title": "Misteri Peta Dunia di Etalase Toko Serba Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.771744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-petir-menyambar.md",
+      "title": "Petir, Etalase, dan Sepatu yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.772449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-piano.md",
+      "title": "Toko Piano yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.773086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pikiran.md",
+      "title": "Toko Pikiran dan Etalase Yang Selalu Diabaikan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.775065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pintu-gerbang.md",
+      "title": "Misteri Toko Pintu Gerbang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.775065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Toko Serba Ada",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.776394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pisau.md",
+      "title": "Pisau Paling Tajam di Jalanan Sempit",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.776964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pistol-air.md",
+      "title": "Misteri Toko Mainan dan Insiden Pistol Air",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.777542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pizza.md",
+      "title": "Misteri Pizza Tak Terlihat di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.778044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-plester-luka.md",
+      "title": "Misteri Plester Luka yang Menguasai Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.778537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pohon-tertinggi.md",
+      "title": "Misteri Etalase Toko dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.779106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-politik-nasional.md",
+      "title": "Revolusi Etalase dan Kegagalan Nasional",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.779106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-pomade.md",
+      "title": "Pomade dan Etalase Toko yang Terlalu Jujur",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.779106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.780823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-printer-makanan-3D.md",
+      "title": "Revolusi Makanan di Toko Roti Masa Depan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.781779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-procrastination.md",
+      "title": "Etalase Toko yang Menggagalkan Segala Niat Produktif",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.781779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-protein-shake.md",
+      "title": "Toko Protein Shake dan Misteri Lantai Marmer",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.782718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-pupuk-kandang.md",
+      "title": "Revolusi Etalase Pupuk Kandang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.782718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-putri-duyung.md",
+      "title": "Kejadian Aneh di Etalase Toko Akuarium",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.782718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rakit.md",
+      "title": "Rakitan Gagasan di Etalase Kehidupan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.784144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Berbicara dalam Bahasa Tersirat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.784144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.784144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-ramuan-minuman.md",
+      "title": "Ramuan Rahasia Toko Kecil di Ujung Jalan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.785571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-ransum-makanan.md",
+      "title": "Toko Ransum Terbaik yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.785571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-rasa-malas.md",
+      "title": "Etalase Toko yang Tidak Pernah Bersih",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.785571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-rasa-penasaran.md",
+      "title": "Toko Serbaguna dan Pria dengan Pertanyaan Aneh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.787050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rasi-bintang.md",
+      "title": "Toko Kecil dan Rahasia Rasi Bintang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.787565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-rawa-yang-seram.md",
+      "title": "Etalase Toko dan Rahasia Rawa yang Menyebalkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.788381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rejeki-nomplok.md",
+      "title": "Misteri Etalase Toko yang Menolak Tutup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.788381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-reklamasi-pantai.md",
+      "title": "Strategi Pasir dan Etalase yang Tidak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.789575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rempah-rempah.md",
+      "title": "Misteri Aroma di Toko Rempah-rempah Pak Jamal",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.789575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rental-kendaraan-aneh.md",
+      "title": "Kejutan di Balik Jendela Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.790612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Etalase Toko yang Menggoda",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.791151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-restoran.md",
+      "title": "Restoran Anti-Etalase dan Toko yang Selalu Salah Alamat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.791730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-ribuan-akun-gmail.md",
+      "title": "Revolusi Etalase Toko dan Akun Gmail di Tangan Pak Junaidi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.792306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-robot.md",
+      "title": "Etalase Toko dan Robot yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.792815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rumah-kosong.md",
+      "title": "Misteri Etalase Toko dan Rumah Kosong",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.793381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-rusa.md",
+      "title": "Perburuan Diskon dan Rusa yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.793381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sambal-pedas.md",
+      "title": "Sambal Pedas dan Etalase yang Hampir Meledak",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.793381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja di Balik Etalase Toko Kue",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.794615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.794615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-science-fiction.md",
+      "title": "Bisnis Toko Kaca di Era Koloni Mars",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.795877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sejarah.md",
+      "title": "Etalase Tak Terduga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.796495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sekolah-bagi-calon-supervillain.md",
+      "title": "Toko Kaca dan Akademi Kejahatan Level Lanjut",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.797049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-selfie.md",
+      "title": "Toko Misterius yang Melarang Selfie",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.797049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-semak-belukar.md",
+      "title": "Etalase Toko dan Misteri Semak Belukar",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.798072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-semboyan-perusahaan.md",
+      "title": "Etalase Toko dan Semboyan Perusahaan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.798635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-senapan-mainan.md",
+      "title": "Kisah Etalase Toko dan Senapan Mainan yang Tidak Sengaja Menciptakan Kiamat Diskon",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.798635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-seniman-jalanan.md",
+      "title": "Etalase Toko yang Menginspirasi Revolusi Jalanan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.799880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sepatu-berhak-tinggi.md",
+      "title": "Sebuah Sepatu, Sebuah Etalase, dan Sebuah Konspirasi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.799880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sepatu-roda.md",
+      "title": "Sepatu Roda dan Etalase Toko yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.799880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sepeda-onthel.md",
+      "title": "Konspirasi Etalase dan Sepeda Onthel yang Mengubah Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.801255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-serangan-hama.md",
+      "title": "Toko Kaca dan Perang Besar Melawan Laron",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.801255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-serangga.md",
+      "title": "Misteri Etalase Toko dan Klub Rahasia Serangga",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.802337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-siaran-radio.md",
+      "title": "Siaran Radio dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.803511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sinar-laser.md",
+      "title": "Toko Kaca dan Sinar Laser yang Tidak Sengaja Menciptakan Mode Baru",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.804514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-singkongubi.md",
+      "title": "Kejadian Luar Biasa di Etalase Toko Pak Sugeng",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.804514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sinyal-asap.md",
+      "title": "Etalase Toko, Sinyal Asap, dan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.805597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sirkus.md",
+      "title": "Toko yang Hampir Jadi Sirkus",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.806139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sistem-operasi-DOS.md",
+      "title": "Sistem Operasi DOS dan Etalase yang Mengubah Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.806139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Drama Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.807113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-skripsi-mahasiswa.md",
+      "title": "Skripsi di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.807644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-soto-jenis-baru.md",
+      "title": "Rahasia Soto Kwantum dan Etalase Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.808144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-sound-effects.md",
+      "title": "Toko yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.808144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-spidol-warna.md",
+      "title": "Toko Spidol dan Misteri Etalase Ajaib",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.809146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-studi-tur-murid-murid-SD.md",
+      "title": "Misteri di Etalase Toko Paling Membingungkan di Kota",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.809146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Depan Toko Paling Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.810186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-suara-bising.md",
+      "title": "Toko Sepatu dan Konser Mesin Fotokopi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.810186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-suara-jangkrik.md",
+      "title": "Misteri Etalase Toko yang Selalu Sepi",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.811173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sumber-energi.md",
+      "title": "Energi Tak Terduga di Balik Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.811173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sumpit.md",
+      "title": "Misteri Sumpit yang Hilang di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.812085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sungai.md",
+      "title": "Misteri Besar Sungai dan Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.812085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-sunyi-senyap.md",
+      "title": "Toko Sunyi yang Menjual Waktu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.813076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-supermarket.md",
+      "title": "Kejadian Tak Terduga di Balik Etalase Supermarket",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.813076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-supernova-bintang.md",
+      "title": "Supernova di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.814190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-surat-dalam-botol.md",
+      "title": "Misteri Etalase Toko dan Botol yang Minta Maaf",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.814686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-surplus-panen.md",
+      "title": "Etalase Toko dan Misteri Surplus Panen",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.815231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-suvenir-wisata.md",
+      "title": "Etalase Toko yang Mengubah Pandangan Hidup",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.815788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-taman-bunga-liar.md",
+      "title": "Sebuah Etalase Toko yang Merindukan Taman",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.816355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tambak-ikan.md",
+      "title": "Etalase Toko dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.816355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tanaman-karnivora.md",
+      "title": "Toko Tanaman Karnivora yang Sempurna",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.817792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tanaman-langka.md",
+      "title": "Misteri Tanaman yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.819557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Toko Kecil yang Membingungkan di Tengah Kota",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.820055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-tanda-baca-tambahan.md",
+      "title": "Toko Aksara dan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.820634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tanda-tangan.md",
+      "title": "Toko Paling Ribet di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.821154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-tarian-hujan.md",
+      "title": "Toko Pakaian dan Tarian Hujan Misterius",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.821728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tas-belanja.md",
+      "title": "Tas Belanja Misterius di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.821728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-tata-bahasa.md",
+      "title": "Toko Tata Bahasa dan Revolusi Papan Tanda",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.822867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-teka-teki.md",
+      "title": "Toko Teka-Teki dan Misteri Kunyit yang Hilang",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.822867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-telegram.md",
+      "title": "Toko Telegram dan Rahasia di Balik Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.822867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-telepati.md",
+      "title": "Toko Telepati dan Misteri Etalase yang Tak Terlihat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.824495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-telur-mata-sapi.md",
+      "title": "Toko Telur Mata Sapi yang Membingungkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.825131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-tenaga-nuklir.md",
+      "title": "Etalase Toko dan Keajaiban Nuklir Hari Jumat",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.825131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-teropong.md",
+      "title": "Teropong Ajaib yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.826242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tersandung.md",
+      "title": "Petualangan Tersandung di Toko Paling Mencurigakan di Dunia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.826242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tidur.md",
+      "title": "Petualangan Tidur di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.827246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-toko-buku-loak.md",
+      "title": "Etalase Toko yang Membingungkan dan Toko Buku Loak yang Memutar Otak",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.828557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tokoh-figuran.md",
+      "title": "Misteri Laba-laba di Etalase Toko",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.828557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Etalase Toko yang Mengatur Takdir",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.830120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-traktiran.md",
+      "title": "Traktiran untuk Para Pengagum Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.830888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-traktor.md",
+      "title": "Traktor di Balik Kaca",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.830888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-trenggiling.md",
+      "title": "Operasi Rahasia Etalase dan Trenggiling",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.831950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-tulisan-sandi.md",
+      "title": "Misteri Etalase dan Tulisan Sandi Rahasia",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.831950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-turis-dari-planet-lain.md",
+      "title": "Toko Antik dan Turis dengan Selera Aneh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.833059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-udara-pegunungan.md",
+      "title": "Toko Angin Gunung dan Strategi Pemasaran yang Menyesatkan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.835334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Etalase Toko Paling Mewah di Kota",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.836442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-vampir.md",
+      "title": "Etalase Toko dan Vampir yang Malu-Malu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.837450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-vitamin-C.md",
+      "title": "Vitamin C dan Etalase Berlapis Harapan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.838476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-waktu.md",
+      "title": "Etalase Toko Jam yang Menguji Kesabaran Waktu",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.839481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-warung-pojok.md",
+      "title": "Warung Pojok dan Teori Konspirasi Etalase",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.840532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Etalase Toko yang Mengungkap Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.841546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-wisata-alam.md",
+      "title": "Ketika Etalase Toko Bertemu Dengan Wisata Alam",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.842554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-wisata-kota.md",
+      "title": "Wisata Kota dan Misteri Etalase Toko Paling Aneh",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.843577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "etalase-toko-zebra.md",
+      "title": "Zebra dan Etalase Toko yang Mengundang Kebingungan",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.844593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "etalase-toko-zombie.md",
+      "title": "Etalase Toko dan Revolusi Zombie yang Tak Sengaja",
+      "path": "chatgpt/benda/Etalase Toko/etalase-toko-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:29.844593+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1804,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1804,
+  "lastUpdated": "2025-05-09T03:21:18.429133+00:00"
+}

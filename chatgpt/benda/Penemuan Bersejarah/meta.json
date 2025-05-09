@@ -1,0 +1,3512 @@
+{
+  "name": "Penemuan Bersejarah",
+  "path": "chatgpt/benda/Penemuan Bersejarah",
+  "files": [
+    {
+      "name": "penemuan-bersejarah-Ayam.md",
+      "title": "Misteri Ayam Pertama yang Mencatat Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.698513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Penemuan Sendok Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.699111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Rahasia Arkeologi yang Menggelinding",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.699847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.700400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Batu-Bata.md",
+      "title": "Batu Bata dan Misteri Tersembunyi Kolam Renang Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.700400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Bawang-Putih.md",
+      "title": "Rahasia Bawang Putih yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.700400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Bebek.md",
+      "title": "Bebek yang Menemukan Kode Rahasia Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.701981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Beras.md",
+      "title": "Misteri Beras Keramat dan Rahasia Karnak",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.702499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Ruang Bawah Tanah Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.702499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Penemuan Hebat yang Tidak Sengaja",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.703462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Bunga-Mawar.md",
+      "title": "Misteri Mawar dan Ilmuwan yang (Hampir) Tidak Sengaja Menemukan Segalanya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.703950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Cendol.md",
+      "title": "Misteri Cendol Napoleon yang Mengguncang Dunia Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.704455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Cermin.md",
+      "title": "Penemuan Sejarah yang Membingungkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.704988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Cokelat-Batangan.md",
+      "title": "Rahasia Gelap di Balik Resep Cokelat Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.704988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Daftar-belanja.md",
+      "title": "Perburuan Fosil dan Harga Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.706186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu yang Menyelamatkan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.707067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Donat.md",
+      "title": "Misteri Donat dan Penemuan Mesin Lupakan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.707595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Drama-Radio.md",
+      "title": "Penemuan Misterius dan Drama di Balik Layar Radio",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.708088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Ember-air.md",
+      "title": "Misteri Ember dan Rahasia Sejarah yang Tercecer",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.708088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Gamelan.md",
+      "title": "Misteri Sang Gamelan yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.709036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Gelas.md",
+      "title": "Misteri Gelas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.709036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Gudang.md",
+      "title": "Misteri Gudang dan Batu Celoteh Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.709036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Halaman-rumah.md",
+      "title": "Misteri Artefak di Kebun Kecil",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.710188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Ikan-tuna.md",
+      "title": "Misteri Ikan Tuna dan Penemuan Bersejarah yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.710188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Jalan-Setapak.md",
+      "title": "Jejak Misterius di Hutan dan Penemuan yang Membingungkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.711368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Jam-Dinding.md",
+      "title": "Konspirasi Jam Dinding dan Manuskrip Terlarang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.711368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Jendela.md",
+      "title": "Penemuan Sejarah yang Mengubah Dunia Lewat Jendela",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.711368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Jeruk.md",
+      "title": "Misteri Jeruk dan Rahasia Kuno Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.712679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Kacang.md",
+      "title": "Misteri Penemuan Kacang Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.712679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Kalkulator.md",
+      "title": "Misteri Penemuan Kalkulator yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.712679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kambing.md",
+      "title": "Kambing dan Penemuan Sejarah yang Dilupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.713681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Kasur.md",
+      "title": "Misteri Penemuan Kasur Napoleon yang Mengguncang Dunia Tidur",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.713681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kebun-binatang.md",
+      "title": "Penemuan Fosil yang Mengubah Sejarah di Kebun Binatang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.715011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Keju.md",
+      "title": "Rahasia Keju dan Manuskrip yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.715837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Arkeolog yang Lupa Tujuan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.716321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.717002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Kerajinan-tangan.md",
+      "title": "Misteri Manik-manik Cleopatra dan Revolusi Kerajinan Tangan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.717562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Keranjang.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia dan Satu Keranjang yang Tidak Pernah Minta Itu Semua Terjadi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.717562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kereta-Api.md",
+      "title": "Misteri Rel yang Menghubungkan Waktu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.717562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kertas.md",
+      "title": "Misteri Kertas yang Menyelamatkan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.719331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin dan Manuskrip Rahasia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.719898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk dan Kehancuran Dinasti Cangkir Perunggu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.719898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Korek-Api.md",
+      "title": "Misteri Korek Api Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.719898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Kue-lebaran.md",
+      "title": "Penemuan Hebat yang Mengubah Takdir Kue Lebaran",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.721656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Kunci-Gembok.md",
+      "title": "Misteri Gembok Emas dan Penemuan Sejarah Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.721656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Lampu-Minyak.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia (dan Melelahkan Tukang Cat)",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.722658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Lem-Uhu.md",
+      "title": "Lem Uhu dan Misteri Sejarah yang Terungkap di Kantor Pos",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.723725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Lilin.md",
+      "title": "Lilin Terakhir di Museum Penemuan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.724772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berdenting",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.726827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Madu-Murni.md",
+      "title": "Penemuan Madu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.727894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Mainan-Anak-anak.md",
+      "title": "Misteri Sejarah dan Mainan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.728906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Mangga.md",
+      "title": "Mangga Misterius dan Rahasia Pahit Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.729912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Meja.md",
+      "title": "Misteri Meja dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.730917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Menu-sarapan.md",
+      "title": "Revolusi Dunia Berkat Telur Dadar Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.731921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Mie-Instan.md",
+      "title": "Rahasia Mie Instan dan Prasasti Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.732929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Nanas Kaleng dan Penemuan Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.733937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Nyamuk.md",
+      "title": "Penemuan Museum Nyamuk dan Misteri Gigitannya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.734941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Obeng.md",
+      "title": "Obeng Pemecah Misteri Batu Rosetta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.735945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Oreo.md",
+      "title": "Misteri Sejarah dan Kue yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.735945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Pakan-Ternak.md",
+      "title": "Misteri Besar Formula Rahasia Ayam Setengah Tertawa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.736948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Paku.md",
+      "title": "Misteri Paku yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.738007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Panci.md",
+      "title": "Misteri Panci dan Sejarah yang Terselip di Antara Pasta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.738007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Patung.md",
+      "title": "Misteri Patung yang Tersenyum Miring",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.739120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Pelelangan.md",
+      "title": "Lelang Batu Bata yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.740123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Permen-Karet.md",
+      "title": "Penemuan Bersejarah yang Tersangkut di Permen Karet",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.741142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Piring.md",
+      "title": "Penemuan Paling Mengkilap dalam Sejarah Manusia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.742245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Pisang.md",
+      "title": "Pisang, Napoleon, dan Misteri yang Mengupas Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.742245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Pohon-kelapa.md",
+      "title": "Misteri Peninggalan Sejarah di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.743248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Roti-Bakar.md",
+      "title": "Roti Bakar yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.744391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Roti-Tawar.md",
+      "title": "Konspirasi Roti Tawar dan Rahasia Penemuan Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.745396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Sabun.md",
+      "title": "Penemuan Sabun yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.745396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Sang Penakluk",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.746486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Sapi.md",
+      "title": "Penemuan Hebat yang Hampir Mengubah Dunia (dan Sapi)",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.747490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sapu-Lidi.md",
+      "title": "Misteri Sapuan Sejarah yang Tersapu Lidi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.748494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Selai-Kacang.md",
+      "title": "Penemuan Besar Napoleon dan Revolusi Selai Kacang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.749499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Selang-Air.md",
+      "title": "Misteri Selang Air Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.750508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Semangka.md",
+      "title": "Misteri Semangka Purba dan Rahasia Piringan Waktu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.751513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Penemuan Agung dari Era Renaissance",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.751513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sepatu.md",
+      "title": "Misteri Sepatu Pertama di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.752517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Setrika.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.753612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi Leonardo",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.754629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sisir.md",
+      "title": "Misteri Sisir Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.755635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Sofa.md",
+      "title": "Misteri Sofa dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.756653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Sosis.md",
+      "title": "Misteri Sosis yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.757654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Sprei.md",
+      "title": "Misteri Besar Penemuan Sprei Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.758655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Penemuan Sejarah Terbesar yang Tak Sengaja",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.758655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Tanaman-hias.md",
+      "title": "Misteri Botani dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.759654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Tas-Sekolah.md",
+      "title": "Penemuan Hebat yang Tersembunyi di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.759654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Manuskrip yang Terabaikan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.760655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Telur-Asin.md",
+      "title": "Misteri Bersejarah di Balik Telur Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.760655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.761655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Terompet.md",
+      "title": "Misteri Terompet dan Penemuan Heboh di Museum Nasional",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.761655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Manuskrip Alexandria yang Menghilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.761655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-Uang-receh.md",
+      "title": "Penemuan Hebat yang Terjebak dalam Tumpukan Uang Receh",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.763225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.763225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Wortel.md",
+      "title": "Misteri Wortel Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.764228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-Yoghurt.md",
+      "title": "Penemuan Yoghurt yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.764747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-action-figure.md",
+      "title": "Rahasia Patung Mini Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.764747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-akrobat.md",
+      "title": "Penemuan Sejarah yang Melenting",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.765748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-akuarium.md",
+      "title": "Penemuan Sejarah Terbesar yang Hampir Gagal Karena Akuarium",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.765748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-album-foto.md",
+      "title": "Album Foto Misterius dan Ubi Pahit Sang Revolusioner",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.765748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-alien-miskroskopis.md",
+      "title": "Fosil, Teleskop, dan Kegemparan di Laboratorium",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.767098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-alternatif-dari-internet.md",
+      "title": "Internet Alternatif dan Penemuan Mesin Tik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.767098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-alun-alun.md",
+      "title": "Misteri Tugu Ayam dan Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.767098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-alur-cerita.md",
+      "title": "Misteri Sendok Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.768571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-anggota-DPR.md",
+      "title": "Penemuan Dodosapi dan Konspirasi Komisi Pertanakan DPR",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.768571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-angin-ribut.md",
+      "title": "Rahasia Fosil dan Topan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.769748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-angin.md",
+      "title": "Angin Rahasia dan Penemuan yang Tertukar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.769748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-anjing-laut.md",
+      "title": "Misteri Peta Dan Anjing Laut di Pantai Solusi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.770780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-arsip-digital.md",
+      "title": "Misteri Tersembunyi di Balik Arsip Digital Berdebu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.770780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-arsip-rahasia.md",
+      "title": "Konspirasi Arsip Tulang Ayam dan Rahasia Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.770780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-asam-cuka.md",
+      "title": "Rahasia Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.772183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Asuransi untuk Batu Prasasti yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.772653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Misteri Baterai Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.773197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-awan-mendung.md",
+      "title": "Penemuan Hebat yang Mengubah Sejarah Cuaca",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.773197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-ayam-goreng.md",
+      "title": "Mitos Ayam Goreng Leonardo dan Sejarah yang Tak Pernah Digoreng",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.774098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-badai-salju.md",
+      "title": "Misteri Penemuan Batu Peninggalan dan Badai Salju yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.774098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bajak-laut.md",
+      "title": "Misteri Kapal Bajak Laut dan Sendok Emas Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.775042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-baju-baru.md",
+      "title": "Penemuan Kuno dan Jas Perundingan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.775042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-baju-bekas.md",
+      "title": "Misteri Baju Bekas dan Penemuan Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.776186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-baju-hazmat.md",
+      "title": "Misteri Fosil T-Rex yang Memakai Jam Tangan Swiss",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.776708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bakso.md",
+      "title": "Misteri Bakso Kerajaan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.777207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Penggalian Sejarah yang Tak Terduga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.777755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-banjir.md",
+      "title": "Misteri Fosil yang Kebetulan Tersiram Air Hujan Berkepanjangan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.777755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Paling Bersejarah yang Mengubah Dunia Secara Tidak Perlu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.779051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-barang-retro.md",
+      "title": "Kasus Jam Tangan yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.779051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia Kuno di Balik Celana Kargo untuk Kucing",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.780189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bayangan.md",
+      "title": "Penemuan Terlarang di Gudang Bayangan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.780632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bedak-talkum.md",
+      "title": "Penemuan Sejarah yang Bedak-Bedakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.781198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bekal-makanan.md",
+      "title": "Misteri Sandwich Napoleon yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.781706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bekal-piknik.md",
+      "title": "Misteri Sendok Perunggu dan Revolusi Bekal Piknik",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.781706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-belalang.md",
+      "title": "Misteri Belalang Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.781706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-belanja-bulanan.md",
+      "title": "Penemuan Bersejarah dan Kupon Diskon yang Menyesatkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.783130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-benda-luar-angkasa-supermassive.md",
+      "title": "Penemuan yang Mengubah Segalanya di Balik Teleskop Pecah dan Batu Tulis Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.783130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-berenang.md",
+      "title": "Misteri Kolam Renang Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.784133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-berita-dunia.md",
+      "title": "Penemuan Terbesar Sejak Sendok Dibalikkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.784133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-berjalan-mundur.md",
+      "title": "Misteri Peta Rahasia yang Harus Dibaca Mundur",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.785296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-berkedip.md",
+      "title": "Misteri Kedipan dan Rahasia Batu Batu Tua",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.785296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-berkemah.md",
+      "title": "Misteri Tenda dan Batu yang Tak Pernah Bergeser",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.786296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-berkeringat.md",
+      "title": "Misteri Keringat dan Koin Emas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.786763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-berlari.md",
+      "title": "Lari dari Makam Para Pionir Kentang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.786763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bernyanyi.md",
+      "title": "Simfoni Napoleon dan Penemuan Sendok Berjari Tiga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.787865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bersih-bersih-mingguan.md",
+      "title": "Misteri Fosil dan Lap Pel",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.787865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bersin.md",
+      "title": "Penemuan Besar yang Tidak Disangka-sangka",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.787865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-beruang.md",
+      "title": "Rahasia Beruang dan Peta Harta Tersembunyi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.789299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bicara-cepat.md",
+      "title": "Penemuan Paling Hebat yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.789299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bintang-jatuh.md",
+      "title": "Misteri Bintang Jatuh dan Rahasia Piring Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.789299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bintang-laut.md",
+      "title": "Misteri Artefak dan Bintang Laut yang Tidak Bertanggung Jawab",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.790663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-biografi.md",
+      "title": "Misteri Rahasia Terpendam di Balik Sikat Gigi Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.790663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bioluminescence.md",
+      "title": "Misteri Cahaya Kuno di Kaki Gunung",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.791665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-biskuit.md",
+      "title": "Revolusi Biskuit Terbesar yang Tidak Pernah Dicatat Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.791665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bisnis-kripto-abal-abal.md",
+      "title": "Skema Terbesar dalam Sejarah Uang Digital",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.791665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Rahasia Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.792976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-bonus-pembelian.md",
+      "title": "Penemuan Fosil Dinosaurus dan Blender Gratis di Tengah Perkampungan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.792976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-buah-ara.md",
+      "title": "Penemuan Bersejarah dan Misteri Buah Ara",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.792976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-buah-labu.md",
+      "title": "Misteri Labu dan Revolusi Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.794753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-buah-segar.md",
+      "title": "Misteri Buah Mangga Piramid yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.794753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-budaya-amerika-americana.md",
+      "title": "Rahasia Sandwich yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.795746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-budaya-jepang.md",
+      "title": "Samurai, Sushi, dan Mesin Pencuci Piring yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.796383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.797089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Resep Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.797089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-budaya-viking.md",
+      "title": "Kapak Viking dan Rahasia Salad Caesar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.797089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Rahasia Mesin Pengaduk Napas Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.798405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-bulan-purnama.md",
+      "title": "Misteri Arkeolog dan Kue Bulan Purnama",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.798405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-burung-bangau.md",
+      "title": "Bangau dan Misteri Mesin Zaman Batu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.799644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-burung-merak.md",
+      "title": "Misteri Merak dan Penemuan Sejarah yang Tak Sengaja",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.800198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-burung-merpati-pos.md",
+      "title": "Misteri Surat Hilang dan Konspirasi Merpati Pos",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.800723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-burung-pemakan-bangkai.md",
+      "title": "Misteri Peta Rahasia dan Burung Pemakan Bangkai yang Terlalu Pintar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.801276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-burung-unta.md",
+      "title": "Penemuan Bersejarah yang Mengubah Dunia Burung Unta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.801276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-cabai.md",
+      "title": "Misteri Cabai Abadi dan Manuskrip yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.801276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Sebuah Koin Prasejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.802733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-cegukan.md",
+      "title": "Misteri Sejarah dan Cegukan Abadi Penemuan Kopi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.803276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cincin dan Manuskrip yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.803780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-cerita-pendek.md",
+      "title": "Misteri Sendok Perak Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.804294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap Menguak Rahasia Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.804797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Resep Wagyu Leonardo dan Rahasia Da Vinci yang Keliru",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.805307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-danau.md",
+      "title": "Misteri Danau dan Sendok Perunggu yang Nyaris Penting",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.805307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-daur-ulang.md",
+      "title": "Misteri Sendok Perunggu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.805307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-desain-font.md",
+      "title": "Misteri Font Rahasia dan Hilangnya Huruf Terpenting Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.806736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-desain-logo.md",
+      "title": "Logo Misterius di Makam Raja Cendol",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.806736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-dinding-tembok.md",
+      "title": "Tembok, Tulisan, dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.807739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-donasisumbangan.md",
+      "title": "Penemuan Hebat yang Mengguncang Dunia Sumbangan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.808258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-dosen-filsafat.md",
+      "title": "Misteri Piring Antik dan Dosen yang Terlalu Filsuf",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.808258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-drama-berseri.md",
+      "title": "Misteri di Balik Sendok Emas yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.808258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-drama-sekolah.md",
+      "title": "Misteri Meja Kayu Napoleon di Ruang Guru",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.809586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-drum-alat-musik.md",
+      "title": "Konspirasi Drum Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.809586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ekonomi-global.md",
+      "title": "Rahasia Garam Abadi dan Dampaknya pada Keuangan Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.810739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ensiklopedia.md",
+      "title": "Misteri Hilangnya Bagian Ketiga dari Ensiklopedia Kharismatik Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.810739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-es-krim.md",
+      "title": "Misteri Cone Es Krim dan Batu Rosetta yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.812064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-es-teh.md",
+      "title": "Rahasia Es Teh yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.812621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-etalase-toko.md",
+      "title": "Misteri Batu Rosetta yang Terselip di Etalase Gerobak Gorengan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.813200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-fairytaledongeng.md",
+      "title": "Putri yang Hilang dan Penemuan Sendok Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.813773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-fans-club.md",
+      "title": "Klub Penggemar Teh vs Selendang Napoléon yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.813773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Koin Emas yang Mencurigakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.814786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-film-berbiaya-murah.md",
+      "title": "Rencana Film Dokumenter Murah dan Penemuan Kapak Neolitikum Palsu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.814786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-film-kartun.md",
+      "title": "Misteri Patung Dodo dan Film Kartun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.816253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-firaun-mesir.md",
+      "title": "Misteri Sendok Emas yang Mengubah Takdir Firaun",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.816873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-fosil.md",
+      "title": "Penemuan Fosil yang Mengubah Sejarah Sarapan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.817392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-funitur-jenis-baru.md",
+      "title": "Kursi Napoleon dan Rahasia Kunci Tersembunyi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.817908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-galaksi-bintang.md",
+      "title": "Bintang-Bintang yang Terjebak dalam Sebuah Konferensi Arkeologi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.818460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-game-komputer.md",
+      "title": "Rahasia Tersembunyi di Balik Tombol Ctrl+Z",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.818460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gang-kecil.md",
+      "title": "Misteri Batu Rosetta yang Terselip di Belakang Warung Sate",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.818460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-garam-himalaya.md",
+      "title": "Garam Himalaya dan Rahasia di Balik Tulisan Batu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.819984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gas-mulia.md",
+      "title": "Penemuan Hebat Raja Argon dan Misteri Gas Mulia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.820483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gaun-malam.md",
+      "title": "Gaun Malam Rahasia Mona Lisa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.821076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gaya-hidup-alternatif.md",
+      "title": "Mesin Jahit dan Komunitas Vegan di Zaman Batu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.821608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gaya-potongan-rambut.md",
+      "title": "Rahasia Rambut Napoleon dan Penemuan Sisir Abad ke-21",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.822115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gedung-bertingkat.md",
+      "title": "Misteri Lift ke Lantai yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.822115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gelembung-sabun.md",
+      "title": "Misteri Sabun Rahasia Kerajaan Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.822115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-geografi.md",
+      "title": "Misteri Peta yang Menggoda Logika",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.823529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gerakan-lambat.md",
+      "title": "Penemuan Lambat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.823529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gerhana-bulan.md",
+      "title": "Rahasia Lunar dari Sendok Perak yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.824587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gerimis.md",
+      "title": "Misteri Gerimis dan Penemuan Revolusioner",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.824587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gitar.md",
+      "title": "Gitar Sang Penemu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.825587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Klub Golf dan Patung Kuno yang Menghilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.826420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-gosip-selebriti.md",
+      "title": "Misteri Patung Napoleon yang Kehilangan Hidungnya dan Skandal Hollywood",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.827038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-gunung-berapi.md",
+      "title": "Misteri Batu Pumice dan Rahasia Mesin Kopi Pompeii",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.827545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-halilintar.md",
+      "title": "Misteri Halilintar dan Fosil Sendok Raksasa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.827545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-halte-bus.md",
+      "title": "Rahasia Terbesar Halte Bus Nomor 42",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.828641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-hantu.md",
+      "title": "Misteri Patung Meringis dan Hantu yang Perfeksionis",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.828641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-harapan.md",
+      "title": "Misteri Kaus Kaki Columbus dan Harapan yang Terselip di Dalamnya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.829642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-harmonika.md",
+      "title": "Konspirasi Besar di Balik Harmonika Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.829642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-harta-karun.md",
+      "title": "Harta Karun Perdamaian yang Tertukar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.830865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-helm.md",
+      "title": "Helm Kehormatan Raja yang Tertukar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.831753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-hewan-purba.md",
+      "title": "Rahasia Fosil Ayam yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.832776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-hujan-es.md",
+      "title": "Penemuan Bersejarah yang Mengubah Hujan Es Menjadi Perdebatan Filosofis",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.832776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-hukum-fisika.md",
+      "title": "Penemuan Magnet Super dan Misteri Celana yang Melayang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.833801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Penemuan Huruf-Huruf Baru dan Misteri yang Terungkap",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.833801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-hutan-lebat.md",
+      "title": "Misi Mustahil di Hutan Rimba dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.834825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-hutan-yang-lebat.md",
+      "title": "Misteri Penemuan Sendok Besar di Tengah Hutan Belantara",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.834825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ikan-asin.md",
+      "title": "Misteri Ikan Asin dan Manuskrip yang Menghilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.835838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ikan-hias.md",
+      "title": "Misteri Akuarium Batu Rosetta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.835838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ikan-hiu.md",
+      "title": "Hiu, Helm Viking, dan Misteri Bawah Laut",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.836850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-ikan-mas.md",
+      "title": "Misteri Ikan Mas dan Penemuan Tersesat di Ruang Bawah Tanah Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.836850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-isi-dompet.md",
+      "title": "Misteri Dompet Bertulis Kode Rahasia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.837864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-isi-kulkas.md",
+      "title": "Misteri Lemari Es dan Sandwich Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.837864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-isyarat-tangan.md",
+      "title": "Teka-Teki Fosil dan Tangan Berkode Rahasia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.838880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-iuran-warga.md",
+      "title": "Strategi Kuno untuk Membayar Gazebo Desa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.839893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-jalan-buntu.md",
+      "title": "Koin Raja yang Hilang dan Kejadian Tak Masuk Akal di Museum Lokal",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.839893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-jasa-pencucian.md",
+      "title": "Penemuan yang Membawa Cuci Uang ke Level Baru",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.840900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Museum Sepatu Tertua",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.840900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-joged-dangdut.md",
+      "title": "Misteri Tari Zaman Batu dan Penemuan Cengkok Dangdut Purba",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.841905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-junk-food.md",
+      "title": "Misteri Keripik Kentang dan Batu Rosetta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.841905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Cangkir Teh Kekaisaran yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.841905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kacamata-baca.md",
+      "title": "Misteri Kacamata Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.842910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kacamata.md",
+      "title": "Misteri Kacamata Kehidupan yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.842910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kaligrafi.md",
+      "title": "Misteri Tinta Merah di Balik Manuskrip Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.843917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kamus.md",
+      "title": "Kamus Rahasia dan Penemuan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.843917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kantin-sekolah.md",
+      "title": "Rahasia Nugget Ayam dan Penemuan Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.844920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kantong-baju.md",
+      "title": "Misteri Kantong Baju Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.844920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kapal-karam.md",
+      "title": "Misteri Kacamata Kapten di Dasar Laut",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.845922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kapal-pesiar.md",
+      "title": "Misteri Berlian Cleopatra di Kapal Pesiar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.845922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Sendok Perunggu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.847092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-karakter-NPC.md",
+      "title": "Misteri Peta Rahasia dan Penjual Bubur Ayam yang Licin",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.847660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kaset-pita.md",
+      "title": "Kaset Pita dan Kejayaan Peradaban yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.848172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-keadaan-distopia.md",
+      "title": "Penemuan Sendok Tersembunyi dan Distopia yang Mengejutkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.848699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-keadaan-utopia.md",
+      "title": "Satu Hari di Kota dengan Mesin Waktu yang Tidak Berguna",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.848699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kebahagiaan.md",
+      "title": "Kebahagiaan Hilang di Dalam Gua Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.849926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kebijakan-pajak-baru.md",
+      "title": "Penemuan Fosil Raja Tertawa dan Pajak Pada Ketawa Berlebihan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.850368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kebingungan.md",
+      "title": "Misteri Fosil yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.850875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kebosanan.md",
+      "title": "Penemuan Batu Tertawa dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.851391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kebun-sayur.md",
+      "title": "Misteri Kubis Emas di Taman Arkeologi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.851897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kecambah.md",
+      "title": "Kecambah Rahasia Sang Penemu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.852685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kedinginan.md",
+      "title": "Rahasia Dingin dari Syal Hilang Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.852685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kegalauan.md",
+      "title": "Penemuan yang Mengubah Dunia dan Membuatnya Lebih Bingung Lagi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.852685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kegiatan-merambah-pantai.md",
+      "title": "Misteri Harta Karun dan Sandal Jepit Pantai",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.853929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kehabisan-persediaan.md",
+      "title": "Misteri Fosil Sendok yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.853929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kehausan.md",
+      "title": "Teka-Teki Sumur Tersembunyi dan Rahasia Kota Kering",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.855639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kehidupan-santai.md",
+      "title": "Misteri Celana Pendek Sir Archibald dan Kedai Kopi Paling Santai di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.856259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kekenyangan.md",
+      "title": "Misteri Kekenyangan di Balik Penemuan Sendok Tertua",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.856850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kelaparan.md",
+      "title": "Misteri Gudeg Abadi dan Revolusi Nasi Goreng",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.857365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kelelawar.md",
+      "title": "Misteri Kelelawar dan Rahasia Penemuan Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.857942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kelomanghermit-crab.md",
+      "title": "Perjalanan Misterius Kelomang Kuno dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.857942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kendang-alat-musik.md",
+      "title": "Misteri Kendang Sultan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.857942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kepanasan.md",
+      "title": "Misteri Kipas Cleopatra di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.859489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kepiting.md",
+      "title": "Misteri Kepiting dan Penemuan Garpu Terbalik",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.859489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.860491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-keripik.md",
+      "title": "Misteri Besar di Balik Keripik dan Manuskrip Rahasia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.860491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kerupuk.md",
+      "title": "Misteri Kerupuk Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.861566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kesepian.md",
+      "title": "Misteri Patung yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.861566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kisah-petualangan.md",
+      "title": "Rahasia Sendok Perunggu Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.862883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kliping-berita.md",
+      "title": "Penemuan Mesin Waktu yang Ternyata Mesin Kopi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.862883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-koboi.md",
+      "title": "Penemuan Bersejarah yang Mengubah Dunia Koboi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.863955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-koleksi-perangko.md",
+      "title": "Skandal Perangko Napoleon dan Misteri Mesin Tik Tua",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.863955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kombinasi-warna.md",
+      "title": "Misteri Warna-Warna yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.864855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-komputer-kuantum.md",
+      "title": "Rahasia Jam Saku dan Komputer Kuantum yang Tak Sengaja",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.864855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kopi-instan.md",
+      "title": "Kopi Instan dan Rahasia di Balik Mesin Waktu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.865857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kosmetik.md",
+      "title": "Rahasia Kecantikan Cleopatra dan Kehancuran Sebuah Peradaban",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.866369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kota-bawah-tanah.md",
+      "title": "Penemuan Kota Bawah Tanah dan Skandal Sandwich Abad ke-19",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.866921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kriteria-barang-mewah.md",
+      "title": "Penemuan Sejarah dan Barang Mewah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.866921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kuda-terbang.md",
+      "title": "Misteri Penemuan Fosil Kuda Terbang di Gudang Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.867959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kuliner-ekstrim.md",
+      "title": "Misteri Rahasia Roti Tak Terlihat di Dapur Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.868635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kunang-kunang.md",
+      "title": "Kunang-Kunang yang Menuntun Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.869221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Penemuan Sang Penjelajah Lupa Nama",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.869727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Raksasa Raja Jempol",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.870260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lagu-pengantar-tidur.md",
+      "title": "Misteri Serenada Napoleon di Tengah Malam",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.870787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.870787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-lapangan-kosong.md",
+      "title": "Misteri Ladang Kosong dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.871963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lauk-pauk.md",
+      "title": "Rahasia Sup yang Hampir Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.871963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-laut-dalam.md",
+      "title": "Misteri Terselip di Antara Karang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.872841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-lelucon.md",
+      "title": "Misteri Lupa di Balik Penemuan Sendok Pertama",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.872841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lemari-besi.md",
+      "title": "Penemuan Bersejarah di Dalam Lemari Besi yang Terkunci Selamanya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.873843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-libur-panjang.md",
+      "title": "Rahasia Libur Panjang dan Batu Misterius",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.874296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lorong-bawah-tanah.md",
+      "title": "Misteri Kereta Bawah Tanah dan Sendok Kekaisaran",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.874296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-lukisan-abstrak.md",
+      "title": "Misteri Warna Biru yang Terselip di Sejarah dan Kanvas",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.875300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-lukisan-gua.md",
+      "title": "Misteri Gua dan Kebohongan Sejarah Terbesar Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.875300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-lumba-lumba.md",
+      "title": "Rahasia Lumba-Lumba dan Mesin Ketik Perunggu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.876464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-lupa.md",
+      "title": "Misteri Kompas yang Tidak Bisa Mengingat Utara",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.876464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-makan.md",
+      "title": "Misteri Roti Flat Sang Penakluk",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.877543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-makanan-fermentasi.md",
+      "title": "Rahasia Keju Bau dan Misteri Manuskrip Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.877543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mandi.md",
+      "title": "Rahasia Sabun Cleopatra di Balik Penemuan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.877543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-manusia-masa-depan.md",
+      "title": "Misteri Pisau Mentega yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.879271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-manusia-purba.md",
+      "title": "Misteri Fosil yang Tidak Sengaja Memakai Sepatu Bot",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.879271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-marketing.md",
+      "title": "Strategi Marketing dari Kaos Julius Caesar yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.879271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-martabak.md",
+      "title": "Misteri Martabak Pertama di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.880467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mata-uang-kuno.md",
+      "title": "Rahasia Koin yang Nyangkut di Sepatu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.881642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-matahari-terbenam.md",
+      "title": "Misteri Terbenamnya Cahaya Penemuan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.882027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-matahari-terbit.md",
+      "title": "Misteri Gagalnya Matahari Terbit di Museum Prasejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.882027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-matematika.md",
+      "title": "Misteri Matematika dan Mumi yang Memilah Pecahan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.883029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-memasak.md",
+      "title": "Kuali Besi dan Rahasia Sejarah yang Meletup",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.883029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-membaca-terbalik.md",
+      "title": "Misteri Terbalik yang Membingungkan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.883029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-membaca.md",
+      "title": "Misteri Perpustakaan Rahasia dan Mesin Pembaca Pikiran",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.884302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-mengantuk.md",
+      "title": "Misteri Mengantuk di Balik Penemuan Lempeng Batu Purba",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.884302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-mengetik.md",
+      "title": "Mesin Ketik yang Menemukan Penemuan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.885304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-menguap-ngantuk.md",
+      "title": "Misteri Fosil Dinosaurus yang Mengantuk",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.885304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mental-baja.md",
+      "title": "Misteri Helm Viking dan Mental Baja Seorang Nelayan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.885304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mikroskop.md",
+      "title": "Misteri Hebat Mikroskop Tikus Cokelat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.886886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mimpi-buruk.md",
+      "title": "Penemuan Batu Sandiwara dan Mimpi Buruk Arkeolog",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.887464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-mimpi.md",
+      "title": "Misteri Fosil Sendok dan Tafsir Mimpi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.887987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-miniatur-hewan-plastik.md",
+      "title": "Misteri Makam dan Miniatur Mammoth Plastik",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.888504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-minuman-non-alkohol.md",
+      "title": "Misteri Besar Dibalik Penemuan Es Teh dan Piramida",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.889043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-minuman-soda.md",
+      "title": "Rahasia Peninggalan Bersejarah di Dalam Botol Soda",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.889635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-minyak-angin.md",
+      "title": "Misteri Minyak Angin Sang Penakluk",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.889635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT dan Penemuan Sejarah yang Tak Terduga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.890732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-msg-monosodium-glutamat.md",
+      "title": "Penemuan Rasa Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.890732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-mumi-mesir.md",
+      "title": "Misteri Sandal Firaun dan Kode Rahasia di Tengah Padang Pasir",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.890732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-musik-instrumental.md",
+      "title": "Konspirasi Sonata dan Sendok Perunggu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.892440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-musim-gugur.md",
+      "title": "Misteri Daun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.892980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-nada-musik.md",
+      "title": "Simfoni Batu Rosetta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.893533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-nafsu-makan.md",
+      "title": "Revolusi Kuliner di Balik Penemuan Garpu Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.893533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-nasi.md",
+      "title": "Misteri Nasi Dan Rahasia Sejarah Yang Tersembunyi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.894736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-naskah-kuno.md",
+      "title": "Naskah Kuno yang Ternyata Buku Resep Ikan Asap",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.895471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-nelayan.md",
+      "title": "Misteri Jangkar Kuno dan Nelayan Paling Tidak Kompeten di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.895471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-nostalgia.md",
+      "title": "Rahasia Sandwich yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.895471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-novel-klasik.md",
+      "title": "Misteri Tersembunyi di Balik Resep Spaghetti Don Quixote",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.896864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Rahasia Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.897475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-obat-nyamuk.md",
+      "title": "Rahasia Nyamuk dan Batu Tua di Kamar Mandi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.897475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-olahraga-tinju.md",
+      "title": "Tinju Pra-Sejarah dan Penemuan Sarung Tangan Abadi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.897475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-otak-yang-cerdas.md",
+      "title": "Misteri Tak Terbantahkan Pisang Zaman Perunggu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.898739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Misteri Joki Beo dan Tulang Tertawa di Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.898739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-papan-reklame.md",
+      "title": "Penemuan Sejarah yang Mengubah Dunia (dan Papan Reklame yang Mengklaim Kreditnya)",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.899904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-paracetamol.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia dan Sakit Kepala",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.900427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pasar-tradisional.md",
+      "title": "Misteri Kuali Kuno di Tengah Pasar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.900958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pedang-plastik.md",
+      "title": "Misteri Pedang Plastik di Situs Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.901508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pejalan-kaki.md",
+      "title": "Misteri Sandal Kuno dan Pejalan Kaki yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.901508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pelangi-sore.md",
+      "title": "Penemuan Sejarah yang Mengubah Cara Kita Memandang Pelangi (Secara Harfiah)",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.902510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pembaca-berita.md",
+      "title": "Pembaca Berita dan Misteri Sandal Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.902510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pengetahuan-trivia.md",
+      "title": "Konspirasi Sendok Perak Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.902510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-penggemukan-ternak.md",
+      "title": "Domba dengan Kolesterol Rendah dan Rahasia Makam Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.904090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-penghuni-apartemen.md",
+      "title": "Misteri Cawan Abad Pertengahan di Apartemen Blok F",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.904596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-penghuni-gua.md",
+      "title": "Penghuni Gua dan Misteri Kalender Terselip",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.905163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-penjual-kaki-lima.md",
+      "title": "Misteri Jajanan dan Rahasia Batu Tertulis",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.905718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-penyakit-karangan.md",
+      "title": "Virus Napoleon dan Sandiwara Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.905718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-penyu.md",
+      "title": "Penyu, Penemuan, dan Rahasia Sejarah yang (Tak Sengaja) Terungkap",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.905718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-perang-makanan.md",
+      "title": "Tumpukan Kiriman Kentang dan Misteri Roti Suci",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.907156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Fosil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.907156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-perbaikan-jalan.md",
+      "title": "Misteri Lubang Jalan dan Tablet Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.907156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-perbaikan-rumah.md",
+      "title": "Penemuan Kunci Rahasia di Balik Keran Dapur",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.908621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Petunjuk-Petunjuk Peninggalan Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.909656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-perikanan.md",
+      "title": "Misteri Ikan Makarel yang Menyimpan Rahasia Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.910315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-perisa-makanan-buatan.md",
+      "title": "Misteri Sejarah dan Aroma Ayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.910315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-perjalaman-antariksa.md",
+      "title": "Penemuan Batu Bersurat Mars yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.911294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-perjalanan-darat.md",
+      "title": "Penemuan Sejarah yang Mengubah Makna Perjalanan Darat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.911294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-perjalanan-laut.md",
+      "title": "Rahasia Kapal Gagal dan Bola Kuno yang Tak Pernah Masuk Gawang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.911294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-perjalanan-udara.md",
+      "title": "Kursi Lipat Leonardo da Vinci dan Rahasia Penerbangan yang Lupa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.912625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-permainan-kartu.md",
+      "title": "Penemuan Kartu Tertua dan Klub Poker Peneliti Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.912625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-permainan-sulap.md",
+      "title": "Rahasia Pesulap dengan Gulungan Peta yang Aneh",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.913950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-permainan-ular-tangga.md",
+      "title": "Rahasia Sejarah di Balik Papan Ular-Tangga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.914479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-permen-coklat.md",
+      "title": "Misteri Coklat di Ruang Gali",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.915149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-permen-rasa-baru.md",
+      "title": "Penemuan yang Mengubah Sejarah dan Lidah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.915149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-persaingan-antar-kementrian.md",
+      "title": "Perburuan Naskah yang Membelah Kementerian",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.916074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Fosil Ayam-Berbulu-Paus dan Rahasia Peradaban Lama",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.916625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Pohon Tertawa yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.916625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pesawat-antik.md",
+      "title": "Misteri Kursi Pilot yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.917753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pesta-tidak-jelas.md",
+      "title": "Penemuan Fosil Sendok Tiga-Gigi dan Misteri Pesta Kue Cokelat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.917753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-peta-dunia.md",
+      "title": "Peta Dunia yang Hampir Menghancurkan Segalanya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.917753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-petir-menyambar.md",
+      "title": "Rahasia Petir dan Batu yang Melipat Waktu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.919315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-piano.md",
+      "title": "Simfoni Tak Sengaja di Ruang Arsip",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.919874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pikiran.md",
+      "title": "Rahasia Otak Leonardo dan Kursi Kayu yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.920382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang Rahasia di Balik Penemuan Kunci Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.920904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Sendok Emas Cleopatra",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.921476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pisau.md",
+      "title": "Pisau Berdarah yang Menyelamatkan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.921476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pistol-air.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia dan Basah Kuyup",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.921476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pizza.md",
+      "title": "Rahasia Saus Pizza yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.922595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-plester-luka.md",
+      "title": "Misteri Plester dan Rahasia Raja yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.923741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pohon-tertinggi.md",
+      "title": "Misteri Pohon Tertinggi dan Penemuan Tertinggal Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.923741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-politik-nasional.md",
+      "title": "Misteri Sumpit Emas dan Intrik Politik Nasional",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.923741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-pomade.md",
+      "title": "Misteri Pomade Napoleon dan Rahasia Kebangkitannya",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.925165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-poster-pengumuman.md",
+      "title": "Penemuan Fosil yang Membingungkan dan Poster Pengumuman di Tengah Kota",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.925854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-printer-makanan-3D.md",
+      "title": "Restoran Revolusi yang Tidak Terduga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.926440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-procrastination.md",
+      "title": "Misteri Gua Tertunda dan Kertas Kerja Tak Pernah Selesai",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.926440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-protein-shake.md",
+      "title": "Misteri Protein Shake dan Batu Rosetta",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.927744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-pupuk-kandang.md",
+      "title": "Misteri Penemuan Bersejarah yang Beraroma Pupuk Kandang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.928118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-putri-duyung.md",
+      "title": "Misteri Patung Putri Duyung yang Tidak Sengaja Menemukan Magnetisme",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.928118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rakit.md",
+      "title": "Misteri Rakit yang Membongkar Rahasia Peninggalan Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.929077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-rambu-lalu-lintas-baru.md",
+      "title": "Penemuan Bersejarah yang Mengubah Nasib Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.929582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu Archibald dan Penemuan Bersejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.929582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ramuan-minuman.md",
+      "title": "Resep Rahasia Raja Gagal dan Eksperimen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.930560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-ransum-makanan.md",
+      "title": "Rahasia Sup Kalengan Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.930560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rasa-malas.md",
+      "title": "Misteri Penemuan Sejarah dan Klub Malas Nasional",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.930560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rasa-penasaran.md",
+      "title": "Misteri Kancing Emas",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.931748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rasi-bintang.md",
+      "title": "Misteri Teleskop Hilang dan Zodiak yang Salah Hitung",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.931748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Batu Tertawa yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.932953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rejeki-nomplok.md",
+      "title": "Harta Karun yang Tersembunyi di Dalam Ketiak Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.933465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-reklamasi-pantai.md",
+      "title": "Misteri Fosil Sandal dan Pantai yang Tertukar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.933465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-rempah-rempah.md",
+      "title": "Perburuan Rempah dan Misteri Sendok Tua",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.934479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rental-kendaraan-aneh.md",
+      "title": "Misteri Kalung Cleopatra dan Tukang Rental Tuk Tuk",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.935053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-resep-nenek.md",
+      "title": "Rahasia Puding Abadi dan Batu Rosetta yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.935606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-restoran.md",
+      "title": "Misteri Sendok Perunggu dan Restoran yang Tak Terlihat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.935606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-ribuan-akun-gmail.md",
+      "title": "Misteri Ribuan Akun Gmail dan Batu Rosetta Email",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.936957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-robot.md",
+      "title": "Penemuan yang Membuat Galileo Berteriak",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.936957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rumah-kosong.md",
+      "title": "Misteri Guci Kuno dan Rumah Yang Tak Pernah Dijual",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.936957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-rusa.md",
+      "title": "Misteri Fosil Rusa dan Rahasia yang Tak Diduga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.938425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sambal-pedas.md",
+      "title": "Misteri Manuskrip Sambal Pedas Dinasti Majapahit",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.939109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Gulungan Rahasia dan Ninja yang Lupa Nama Sendiri",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.939109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.939109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-science-fiction.md",
+      "title": "Perjalanan ke Kafe Cleopatra",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.940760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sejarah.md",
+      "title": "Misteri Kipas Maharaja Tertawa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.941374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sekolah-bagi-calon-supervillain.md",
+      "title": "Klub Rahasia dan Batu Bata Napoleon",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.941374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-selfie.md",
+      "title": "Penemuan Hebat dan Selfie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.942429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-semak-belukar.md",
+      "title": "Penemuan Bersejarah di Tengah Semak Belukar yang Salah Tempat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.942429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-semboyan-perusahaan.md",
+      "title": "Strategi Pemasaran Mumi Cleopatra dan Sejarah yang Terselip di Antara Brosur",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.943724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-senapan-mainan.md",
+      "title": "Revolusi Arkeologi dan Senapan Plastik",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.944334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-seniman-jalanan.md",
+      "title": "Misteri Lukisan yang Hilang dan Mesin Waktu yang Tidak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.944973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Berhak Tinggi Cleopatra",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.945478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda dan Penemuan Batu Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.945991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sepeda-onthel.md",
+      "title": "Misteri Pedal Zaman Batu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.946579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-serangan-hama.md",
+      "title": "Misteri Besar Fosil dan Serangan Belalang Raksasa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.946579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-serangga.md",
+      "title": "Misteri Fosil Kupu-Kupu dan Teori Konspirasi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.947697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-siaran-radio.md",
+      "title": "Misteri Siaran Radio dan Kode Rahasia di Koin Lama",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.947697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sinar-laser.md",
+      "title": "Misteri Penemuan Laser di Ruang Bawah Tanah Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.948523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-singkongubi.md",
+      "title": "Misteri Fosil Singkong dan Rahasia Kerajaan Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.949062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sinyal-asap.md",
+      "title": "Penemuan Asap yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.949577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sirkus.md",
+      "title": "Penemuan Terbesar yang Hampir Tidak Terjadi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.950126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sistem-operasi-DOS.md",
+      "title": "Misteri Fosil Dinosaurus dan Floppy Disk DOS",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.950700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah Cleopatra yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.950700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-skripsi-mahasiswa.md",
+      "title": "Misteri Kuno di Tengah Deadline Skripsi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.952062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-soto-jenis-baru.md",
+      "title": "Gulai Misteri dari Zaman Majapahit",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.952700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sound-effects.md",
+      "title": "Misteri Gong Perunggu dan Penemuan Suara yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.952700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-spidol-warna.md",
+      "title": "Penemuan Agung Spidol Warna dalam Penjara Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.953747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Sendok Raksasa di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.954266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-suara-atau-jejak-hewan.md",
+      "title": "Arkeolog dan Jejak Ayam Purba yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.954772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-suara-bising.md",
+      "title": "Misteri Bising dari Ruang Bawah Museum",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.954772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dan Tablet Kuno",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.956468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sumber-energi.md",
+      "title": "Revolusi Energi dari Gua yang Salah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.956968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-sumpit.md",
+      "title": "Misteri Sumpit Perunggu dan Rahasia Tersembunyi di Balik Makan Siang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.957466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sungai.md",
+      "title": "Misteri Sungai yang Berpindah Tempat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.958030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-sunyi-senyap.md",
+      "title": "Misteri Gajah Perunggu yang Berbisik di Museum Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.958540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-supermarket.md",
+      "title": "Keranjang Belanja Abad Pertengahan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.959104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-supernova-bintang.md",
+      "title": "Misteri Kuno dan Ledakan Bintang yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.959104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Keju Tertua di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.960272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-surplus-panen.md",
+      "title": "Misteri Jagung dan Manuskrip yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.960272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-suvenir-wisata.md",
+      "title": "Misteri Suvenir Kuno dan Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.960272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-taman-bunga-liar.md",
+      "title": "Misteri Pencipta Taman yang Membenci Bunga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.961663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Monumen Batu yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.962196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tanaman-karnivora.md",
+      "title": "Rahasia Flora Kuno yang Menggigit",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.962196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka dan Roti Lapis Tersesat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.963202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kacang Polong Abadi dan Tablet Batu Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.963763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-tanda-baca-tambahan.md",
+      "title": "Penemuan Besar di Balik Koma yang Hilang",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.964274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tanda-tangan.md",
+      "title": "Misteri Penemuan Tanda Tangan Napoleon di Bungkus Martabak",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.964274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-tarian-hujan.md",
+      "title": "Misteri Fosil dan Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.964274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Batu Bersejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.965666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tata-bahasa.md",
+      "title": "Penemuan Sejarah Misterius dan Drama Tata Bahasa",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.966716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-teka-teki.md",
+      "title": "Misteri Prasasti yang Dimakan Kambing",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.967266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-telegram.md",
+      "title": "Telegram yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.967910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-telepati.md",
+      "title": "Misteri Kuno dan Pikiran yang Berbisik",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.968468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi dan Penemuan Bersejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.969006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tenaga-nuklir.md",
+      "title": "Rahasia Nuklir Bawah Tanah dan Gading Gajah yang Tertukar",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.969709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-teropong.md",
+      "title": "Penemuan Hebat Teropong Tua di Loteng Kakek",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.969709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-tersandung.md",
+      "title": "Misteri Terpeleset dan Penemuan Kunci Pintu Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.970720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tidur.md",
+      "title": "Penemuan Sejarah yang Tertidur di Tempat yang Salah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.970720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-toko-buku-loak.md",
+      "title": "Misteri Manuskrip dan Buku Bekas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.971927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tokoh-figuran.md",
+      "title": "Konspirasi Sendok Perunggu dan Tukang Kebun Paling Tak Penting di Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.972440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Mesin Waktu yang Tertunda",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.973053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-traktiran.md",
+      "title": "Misteri Sendok Perak dan Perjamuan yang Tak Terduga",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.973623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-traktor.md",
+      "title": "Traktor Napoleon dan Misteri Mesin Pengolah Kubis",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.973623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-trenggiling.md",
+      "title": "Trenggiling dan Misteri Roti Batu dari Zaman Perunggu",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.973623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-tulisan-sandi.md",
+      "title": "Misteri Sandi Terakhir di Kopi Abad Ke-17",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.974724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-turis-dari-planet-lain.md",
+      "title": "Misteri Sejarah di Tengah Wisata Galaksi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.974724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-udara-pegunungan.md",
+      "title": "Misteri Kacamata Perunggu di Puncak Pegunungan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.976269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Meja Kayu Keramat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.976842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-vampir.md",
+      "title": "Fosil Vampir dan Mesin Pembuat Waktu yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.977378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-vitamin-C.md",
+      "title": "Rahasia Jeruk dan Perjalanan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.977919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penemuan-bersejarah-waktu.md",
+      "title": "Misteri Jam Kuno dan Klub Penemu yang Terlambat",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.977919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-warung-pojok.md",
+      "title": "Misteri Penemuan Mesin Waktu di Warung Pojok",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.978908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Fosil Gigi Taring di Museum Kota Kecil",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.978908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-wisata-alam.md",
+      "title": "Misteri Fosil Gajah yang Tersesat di Puncak Gunung",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.980057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-wisata-kota.md",
+      "title": "Misteri Pemandu Wisata dan Kunci Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.980057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-zebra.md",
+      "title": "Misteri Zebra dan Batu Bersejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.981314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan-bersejarah-zombie.md",
+      "title": "Misteri Fosil Zombie dan Peninggalan Arkeologis yang Menggigit",
+      "path": "chatgpt/benda/Penemuan Bersejarah/penemuan-bersejarah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.981314+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1745,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1745,
+  "lastUpdated": "2025-05-09T03:23:07.852049+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Budaya Mesir Kuno",
+  "path": "chatgpt/benda/Budaya Mesir Kuno",
+  "files": [
+    {
+      "name": "budaya-mesir-kuno-Ayam.md",
+      "title": "Ayam Firaun dan Ritual yang Tidak Terduga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.649647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Kucing Firaun yang Sangat Pemilih",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.649647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Ban-Bekas.md",
+      "title": "Arkeolog, Ban Bekas, dan Rencana Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.650765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Bantal-Guling.md",
+      "title": "Firaun, Arkeolog, dan Teori Bantal Guling",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.650765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Batu-Bata.md",
+      "title": "Misteri Batu Bata Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.651991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Bawang-Putih.md",
+      "title": "Rahasia Firaun dan Kultus Bawang Putih",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.651991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Bebek.md",
+      "title": "Bebek Bebek Firaun dan Rahasia Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.652786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Beras.md",
+      "title": "Misteri Beras Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.652786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Botol-Kaca.md",
+      "title": "Sekte Piramida dan Misteri Botol Kaca Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.653788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Kebiasaan Menulis Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.654178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Bunga-Mawar.md",
+      "title": "Misteri Bunga Mawar Firaun yang Menggoda",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.654178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Cendol.md",
+      "title": "Firaun dan Rahasia Cendol Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.655180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Cermin.md",
+      "title": "Misteri di Balik Cermin Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.655180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Firaun yang Meleleh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.655180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Daftar-belanja.md",
+      "title": "Mumi, Pasar, dan Daftar Belanja yang Terlalu Panjang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.656544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Dasi-Kupu-kupu.md",
+      "title": "Misteri Firaun dan Dasi Kupu-Kupu yang Diklaim Membawa Keberuntungan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.656544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Donat.md",
+      "title": "Misteri Donat Firaun: Penemuan Arkeologis Paling Mengenyangkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.657483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Drama-Radio.md",
+      "title": "Misteri Hilangnya Scarab Emas dalam Siaran Langsung Radio Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.658038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Ember-air.md",
+      "title": "Ember Air di Tengah Kekacauan Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.658038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Gamelan.md",
+      "title": "Konferensi Rahasia di Piramida dan Bunyi Gamelan yang Tersesat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.658038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Gelas.md",
+      "title": "Misteri Gelas Firaun dan Dewa Pembuat Minuman",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.659041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Gudang.md",
+      "title": "Misteri Gudang Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.659041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Halaman-rumah.md",
+      "title": "Rahasia Firaun di Antara Tanaman Hias",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.660228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Ikan-tuna.md",
+      "title": "Rahasia Ikan Tuna dan Piramida Ketujuh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.660228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Firaun yang Lupa Jalan Pulang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.660228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Jam-Dinding.md",
+      "title": "Ketika Jam Dinding Menentukan Takdir Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.661681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Jendela.md",
+      "title": "Misteri Jendela Rahasia di Alexandria",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.662161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Jeruk.md",
+      "title": "Misteri Jeruk Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.662161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kacang.md",
+      "title": "Kacang dan Kutukan Sang Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.662161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kalkulator.md",
+      "title": "Misteri Matematika di Piramida Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.663583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kambing.md",
+      "title": "Misteri Piramida dan Sekte Kambing Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.663583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kasur.md",
+      "title": "Firaun, Kasur, dan Misteri Tidur Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.664605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kebun-binatang.md",
+      "title": "Misteri Mumi Hilang di Kebun Binatang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.664605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Keju.md",
+      "title": "Misteri Keju Tersembunyi di Piramida Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.664605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Firaun dan Rahasia Bubuk Debu Cokelat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.665684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kentang-Goreng.md",
+      "title": "Misteri Firaun dan Rahasia Kentang Goreng",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.665684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kerajinan-tangan.md",
+      "title": "Misteri Kain Linen dan Kucing Emas di Karnak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.667274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Keranjang.md",
+      "title": "Misteri Keranjang dan Firaun yang (Sebenarnya) Tidak Suka Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.667787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kereta-Api.md",
+      "title": "Firaun dan Kereta Api yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.668338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kertas.md",
+      "title": "Misteri Gulungan Papirus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.668894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kipas-Angin.md",
+      "title": "Rahasia Pharaoh yang Berputar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.669383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk Firaun dan Konspirasi Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.669896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Korek-Api.md",
+      "title": "Misteri Korek Api Firaun yang Tak Terbakar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.669896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Kue-lebaran.md",
+      "title": "Misteri Resep Rahasia Ramses dan Kue Lebaran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.669896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Kunci-Gembok.md",
+      "title": "Misteri Firaun dengan Kunci Gembok yang Tidak Pada Tempatnya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.671441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Lampu-Minyak.md",
+      "title": "Rahasia Kuno Para Tukang Poles Lampu di Karnak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.671988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Lem-Uhu.md",
+      "title": "Misteri Hieroglif dan Lem Uhu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.672482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Lilin.md",
+      "title": "Peradaban Lilin dan Misteri Piramida Kehabisan Minyak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.673004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Lonceng.md",
+      "title": "Misteri Lonceng Firaun yang Tak Berbunyi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.673492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Madu-Murni.md",
+      "title": "Misteri Piramida dan Revolusi Madu Murni",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.674068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Mainan-Anak-anak.md",
+      "title": "Piramida Mainan dan Misteri Kertas Gambar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.674068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Mangga.md",
+      "title": "Misteri Firaun dan Mangga yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.674068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Meja.md",
+      "title": "Misteri Meja Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.675558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Menu-sarapan.md",
+      "title": "Sarapan Firaun dan Krisis Telur Puing-Puing",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.676134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Mie-Instan.md",
+      "title": "Misteri Firaun dan Mie Instan Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.676645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Nanas-Kaleng.md",
+      "title": "Misteri Kuno di Balik Nanas Kaleng Firaun Ramses",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.676645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Nyamuk.md",
+      "title": "Kutukan Pharaonic dan Nyamuk-Nyamuk yang Elegan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.677661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Obeng.md",
+      "title": "Misteri Obeng Firaun dan Kuil yang Berderit",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.677661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Oreo.md",
+      "title": "Misteri Oreo Firaun yang Terkutuk",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.677661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Pakan-Ternak.md",
+      "title": "Rahasia Piramida dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.679135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Paku.md",
+      "title": "Misteri Paku Firaun dan Arsitek yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.680249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Panci.md",
+      "title": "Misteri Besar Panci Pharaoh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.680865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Patung.md",
+      "title": "Misteri Pemandu Wisata dan Patung yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.681513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Pelelangan.md",
+      "title": "Tutankhamun Dan Lelang Sepatu Emas Terakhir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.681513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Permen-Karet.md",
+      "title": "Misteri Firaun dan Permen Karet Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.682542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Piring.md",
+      "title": "Misteri Piring Firaun yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.683034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Pisang.md",
+      "title": "Rahasia Pisang Firaun dan Kutukan Salad Buah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.683034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Pohon-kelapa.md",
+      "title": "Misteri Firaun dan Si Juru Catat Kelapa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.683034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar di Lembah Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.684252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Roti-Tawar.md",
+      "title": "Misteri Pyramid dan Roti Tawar Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.738220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sabun.md",
+      "title": "Sabun Firaun dan Dilema Kebersihan Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.738220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Firaun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.739222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sapi.md",
+      "title": "Misteri Sapi Berkepala Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.741241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Sapu-Lidi.md",
+      "title": "Rahasia Agung Firaun dan Sapu Lidi Legendaris",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.741779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Selai-Kacang.md",
+      "title": "Misteri Piramida dan Keajaiban Selai Kacang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.742341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Selang-Air.md",
+      "title": "Misteri Selang Air Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.742341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Semangka.md",
+      "title": "Misteri Semangka Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.743306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Kejatuhan Dinasti Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.743306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sepatu.md",
+      "title": "Misteri Sandal Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.744420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Setrika.md",
+      "title": "Misteri Setrika Firaun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.744420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sikat-Gigi.md",
+      "title": "Misteri Firaun dan Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.744420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Sisir.md",
+      "title": "Misteri Sisir Kerajaan di Tanah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.745907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Sofa.md",
+      "title": "Misteri Sofa Kuno Raja Ptahotep",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.746405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Sosis.md",
+      "title": "Misteri Piramida dan Sosis Ra yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.746979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Sprei.md",
+      "title": "Misteri Firaun dan Pabrik Sprei yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.747536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Susu-Kaleng.md",
+      "title": "Mumi, Pemuja Susu, dan Misteri Piramida Berlubang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.747536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Tanaman-hias.md",
+      "title": "Misteri Pot Firaun: Tanaman Hias yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.748538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Tas-Sekolah.md",
+      "title": "Rahasia Firaun dan Tas Sekolah yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.748538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Teh-Hijau.md",
+      "title": "Rahasia Piramida dan Perusahaan Teh Hijau",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.748538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Telur-Asin.md",
+      "title": "Rahasia Telur Asin di Balik Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.750002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Tempe-Bacem.md",
+      "title": "Misteri Resep Bacem di Makam Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.750002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Terompet.md",
+      "title": "Rahasia Terompet Firaun dan Klub Musik Rahasia di Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.750899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Topi-Jerami.md",
+      "title": "Rahasia Topi Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.751395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Uang-receh.md",
+      "title": "Koin Faraoh dan Rahasia Kembalian",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.751964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng Fir'aun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.751964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Wortel.md",
+      "title": "Misteri Piramida dan Kultus Wortel Agung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.751964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-Yoghurt.md",
+      "title": "Rahasia Yoghurt Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.753388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-action-figure.md",
+      "title": "Konspirasi Peradaban Mainan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.753388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-akrobat.md",
+      "title": "Piramida Sirkus dan Misteri Dua Puluh Jari",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.754534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-akuarium.md",
+      "title": "Misteri Akuarium Firaun yang Menggelegak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.755282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-album-foto.md",
+      "title": "Misteri Firaun dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.755829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-alien-miskroskopis.md",
+      "title": "Rahasia Piramida dan Koloni Alien Mikroskopis yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.756373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-alternatif-dari-internet.md",
+      "title": "Piramida Wi-Fi dan Rahasia Kucing Mesir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.756373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-alun-alun.md",
+      "title": "Misteri Patung Kucing yang Tak Pernah Tegak di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.757304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-alur-cerita.md",
+      "title": "Kucing Sphinx dan Misteri Sandal Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.757304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-anggota-DPR.md",
+      "title": "Piramida di Tengah Sidang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.757304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-angin-ribut.md",
+      "title": "Rahasia Angin Ribut di Karnak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.758715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-angin.md",
+      "title": "Angin yang Membisikkan Rahasia Fir'aun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.759301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-anjing-laut.md",
+      "title": "Rahasia Piramida dan Anjing Laut yang Menari",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.759845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Piramida yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.759845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-arsip-rahasia.md",
+      "title": "Firaun, Arsip, dan Sandal yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.759845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-asam-cuka.md",
+      "title": "Klub Rahasia Firaun dan Rahasia Asam Cuka",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.761293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-asuransi-yang-tidak-umum.md",
+      "title": "Polis Piramida: Kisah Asuransi Tak Terduga di Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.761293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-audisi-superhero.md",
+      "title": "Pahlawan Piramida dan Audisi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.762295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-awan-mendung.md",
+      "title": "Misteri Pawang Awan di Lembah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.762295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ayam-goreng.md",
+      "title": "Rahasia Kejayaan Ayam Goreng Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.762295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-badai-salju.md",
+      "title": "Firaun, Salju, dan Sekop Ajaib",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.763654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bajak-laut.md",
+      "title": "Misteri Peta Harta dan Firaun yang Suka Berlayar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.763654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-baju-baru.md",
+      "title": "Perburuan Baju Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.764725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-baju-bekas.md",
+      "title": "Mumi, Setrika, dan Cinta yang Kandas di Pasar Loak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.765289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-baju-hazmat.md",
+      "title": "Misteri Mumi dan Baju Hazmat yang Terlalu Ketat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.765861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bakso.md",
+      "title": "Bakso Firaun dan Rahasia Resep Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.766410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-balsem-gosok.md",
+      "title": "Firaun, Balsem Gosok, dan Keluh Kesah Para Mumi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.766410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-banjir.md",
+      "title": "Ketika Firaun Kesal dengan Banjir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.766410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Rahasia Piramida dan Sandal Ikan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.767801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-barang-retro.md",
+      "title": "Misteri Kulkas Retro di Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.767801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Sandal Firaun dan Topeng Alpukat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.768805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bayangan.md",
+      "title": "Misteri Bayangan Firaun dan Sungai yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.768805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bedak-talkum.md",
+      "title": "Dilema Tak Terduga di Piramida Bedak Talkum",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.770171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bekal-makanan.md",
+      "title": "Firaun, Piramida, dan Sandwich Ayam yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.770171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bekal-piknik.md",
+      "title": "Mumi, Bekal, dan Firaun yang Lapar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.771173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-belalang.md",
+      "title": "Misteri Belalang dan Ramalan Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.771173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-belanja-bulanan.md",
+      "title": "Rahasia Firaun dan Voucher Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.772207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-benda-luar-angkasa-supermassive.md",
+      "title": "Piramida yang Mengelola Program Luar Angkasa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.772729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-berenang.md",
+      "title": "Rahasia Kolam Renang Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.772729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-berita-dunia.md",
+      "title": "Rahasia Kucing Firaun dan Konferensi Pers tentang Krisis Mentimun Global",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.773650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-berjalan-mundur.md",
+      "title": "Rahasia Perjalanan Mundur di Kuil Ra",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.774212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-berkedip.md",
+      "title": "Misteri Berkedip di Piramida Keempat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.774756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-berkemah.md",
+      "title": "Firaun Terakhir dan Tenda yang Meledak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.774756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-berkeringat.md",
+      "title": "Misteri Keringat di Piramida Sphinx yang Tersenyum",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.774756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-berlari.md",
+      "title": "Maraton Piramida dan Misteri Sandal Terbang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.776377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bernyanyi.md",
+      "title": "Kejutan Festival Nyanyian Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.776377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bersih-bersih-mingguan.md",
+      "title": "Firaun Dan Kecemasan Debu Mingguan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.777511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bersin.md",
+      "title": "Firaun, Bersin, dan Misteri Piramida Sinus",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.778012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-beruang.md",
+      "title": "Misteri Piramida Beruang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.778012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bicara-cepat.md",
+      "title": "Kekacauan di Pasar Papirus Luxor",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.778012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bintang-jatuh.md",
+      "title": "Pasir, Piramida, dan Sebuah Bintang Jatuh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.779395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bintang-laut.md",
+      "title": "Misteri Piramida dan Bintang Laut yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.779395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-biografi.md",
+      "title": "Kehebohan Rahasia Firaun dan Penulis Biografi yang Malang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.780367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bioluminescence.md",
+      "title": "Misteri Piramida yang Menyala Sendiri",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.780367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-biskuit.md",
+      "title": "Rahasia Pharaoh dan Biskuit Tidak Terpecahkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.781382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bisnis-kripto-abal-abal.md",
+      "title": "Piramida Koin Firaun: Skema Ponzi Tertua di Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.781965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Piramida Ketiga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.782523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-bonus-pembelian.md",
+      "title": "Kelelawar Diskon dan Rahasia Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.783082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Firaun yang Lupa Nama",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.783652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-buah-labu.md",
+      "title": "Misteri Labu Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.784197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-buah-segar.md",
+      "title": "Misteri Piramida Buah Segar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.784197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-budaya-amerika-americana.md",
+      "title": "Misteri Piramida dan Hamburger yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.784197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-budaya-jepang.md",
+      "title": "Mumi di Kimono",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.785826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-budaya-mesopotamia-kuno.md",
+      "title": "Dilema Peta Palsu dan Gulungan Resep Misterius",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.785826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-budaya-viking.md",
+      "title": "Halimun di Sungai Nil Bertemu Perisai Viking",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.786829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Manual Pengguna Piramida Otomatis",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.786829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-bulan-purnama.md",
+      "title": "Misteri Mumi yang Takut Bulan Purnama",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.787992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-burung-bangau.md",
+      "title": "Bangau yang Terjebak di Piramida dan Dewa dengan Jadwal Sibuk",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.787992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-burung-merak.md",
+      "title": "Misteri Burung Merak di Karnak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.789088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-burung-merpati-pos.md",
+      "title": "Burung Merpati yang Membongkar Konspirasi Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.789088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Kuno dan Burung yang Suka Bergosip",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.789088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-burung-unta.md",
+      "title": "Kejutan Besar di Balik Makam Firaun dan Burung Unta",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.790653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-cabai.md",
+      "title": "Firaun, Cabai, dan Konspirasi Piramida Pedas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.790653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Piramida yang Tak Pernah Selesai Dibangun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.791651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-cegukan.md",
+      "title": "Misteri Firaun dan Cegukan Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.791651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Piramida Sauron",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.792654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-cerita-pendek.md",
+      "title": "Kartu Undangan ke Piramida Terakhir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.793056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap di Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.793611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Firaun dan Misteri Piramida Beraroma",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.793611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-danau.md",
+      "title": "Ritual Danau yang Salah Kaprah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.794657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-daur-ulang.md",
+      "title": "Firaun dan Sekop Plastik Bekas di Lembah Tanpa Waktu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.794657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-desain-font.md",
+      "title": "Rahasia Hieroglif yang Hilang di Toko Fotokopi Giza",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.795499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-desain-logo.md",
+      "title": "Firaun, Desainer Logo, dan Misteri Huruf Hieroglif yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.796012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-dinding-tembok.md",
+      "title": "Misteri Tembok dengan Hieroglif yang Tidak Pernah Mau Diterjemahkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.796012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-donasisumbangan.md",
+      "title": "Piramida Amal dan Dilema Anubis",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.796977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-dosen-filsafat.md",
+      "title": "Piramida, Firaun, dan Teori Keju Parmesan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.797523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-drama-berseri.md",
+      "title": "Piramida Sponsor dan Misteri Sabun Lapis Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.797523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-drama-sekolah.md",
+      "title": "Sekolah Firaun Modern dan Mumi Galak di Tengah Drama SMA",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.797523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-drum-alat-musik.md",
+      "title": "Drum Firaun dan Misteri Tabuhan Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.798660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-ekonomi-global.md",
+      "title": "Ketika Firaun Menemukan Pasar Saham",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.798660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-ensiklopedia.md",
+      "title": "Misi Rahasia di Balik Piramida dan Ensiklopedia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.800006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-es-krim.md",
+      "title": "Rahasia Piramida dan Mesin Pembuat Es Krim",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.800006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-es-teh.md",
+      "title": "Sekte Penggemar Es Teh Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.801344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-etalase-toko.md",
+      "title": "Rahasia Mumi di Toko Antik Pak Wahyu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.801344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-fairytaledongeng.md",
+      "title": "Misteri Tukang Roti Piramida yang Membingungkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.802368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-fans-club.md",
+      "title": "Klub Rahasia Penggemar Firaun dan Misteri Sandal Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.802936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang di Sungai Nil dan Rahasia Kalender Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.802936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-film-berbiaya-murah.md",
+      "title": "Mumi Minta Bayaran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.804008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-film-kartun.md",
+      "title": "Firaun, Skrip Rahasia, dan Kelinci Kartun yang Terlalu Serius",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.804544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-firaun-mesir.md",
+      "title": "Firaun, Keledai, dan Kebijakan Pajak Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.805140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-fosil.md",
+      "title": "Fosil Firaun dan Mumi yang Salah Gaul",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.805640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-funitur-jenis-baru.md",
+      "title": "Peti Firaun Multifungsi dan Kebingungan Museum Modern",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.806205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-galaksi-bintang.md",
+      "title": "Petualangan Mumi yang Tersesat di Lintasan Luar Angkasa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.806745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-game-komputer.md",
+      "title": "Firaun yang Terkunci di Level 99",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.806745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gang-kecil.md",
+      "title": "Misteri Firaun yang Tersesat di Gang Sempit",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.808012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-garam-himalaya.md",
+      "title": "Rahasia Garam Himalaya yang Membawa Kutukan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.808528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-gas-mulia.md",
+      "title": "Kuil Helium dan Rahasia Peninggalan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.809037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gaun-malam.md",
+      "title": "Gaun Malam Firaun dan Perburuan Kuno yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.809594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gaya-hidup-alternatif.md",
+      "title": "Rahasia Piramida dan Klub Yoga Vegan Tertutup",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.809594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-gaya-potongan-rambut.md",
+      "title": "Firaun dengan Model Rambut yang Membingungkan Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.810521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-gedung-bertingkat.md",
+      "title": "Misteri Lift ke Piramida Modern",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.810521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gelembung-sabun.md",
+      "title": "Ritual Sabun Firaun dan Pemberontakan Tukang Cuci",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.810521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-geografi.md",
+      "title": "Misteri Peta Perjalanan Sungai Nil yang Menantang Logika",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.812210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gerakan-lambat.md",
+      "title": "Firaun yang Terjebak dalam Kompetisi Gerakan Lambat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.812808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gerhana-bulan.md",
+      "title": "Misteri Kalender Bulan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.813357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gerimis.md",
+      "title": "Misteri Hujan di Piramida Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.813879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-gitar.md",
+      "title": "Firaun yang Kehilangan Nada",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.813879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-golf-atau-olahraga-mahal-lain.md",
+      "title": "Firaun, Piramida, dan Pukulan Birdie yang Mematikan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.814864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-gosip-selebriti.md",
+      "title": "Firaun, Papirus, dan Skandal Celebrity Terheboh Sepanjang Zaman",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.814864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-gunung-berapi.md",
+      "title": "Firaun, Gunung Berapi, dan Konferensi yang Salah Paham",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.816214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-halilintar.md",
+      "title": "Dilema Sang Arkeolog dan Halilintar yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.816214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-halte-bus.md",
+      "title": "Misteri Praktek Mumi di Halte Bus Nomor 42",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.816214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-hantu.md",
+      "title": "Misteri Piramida Tanpa Panduan Wisata",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.817588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-harapan.md",
+      "title": "Misteri Pyramid dan Harapan yang Gagal Paham",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.818300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-harmonika.md",
+      "title": "Rahasia Firaun dan Harmonika Terlarang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.818863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-harta-karun.md",
+      "title": "Misteri Sandal Firaun yang Sangat Tidak Nyaman",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.818863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-helm.md",
+      "title": "Misteri Helm Firaun yang Tidak Pernah Pas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.818863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-hewan-purba.md",
+      "title": "Mumi, Dinosaurus, dan Konferensi Arkeologi yang Gagal Total",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.820533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-hujan-es.md",
+      "title": "Sang Firaun dan Hujan Es yang Tak Pernah Tercatat dalam Hieroglif",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.821103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-hukum-fisika.md",
+      "title": "Misteri Mumi yang Menguasai Aerodinamika",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.821612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf Baru yang Mengubah Dunia Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.822111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-hutan-lebat.md",
+      "title": "Misi Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.822695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-hutan-yang-lebat.md",
+      "title": "Misteri Firaun dan Hutan Kelewat Lebat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.822695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ikan-asin.md",
+      "title": "Misteri Ikan Asin Firaun Rasa Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.822695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ikan-hias.md",
+      "title": "Misteri Akuarium Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.824106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ikan-hiu.md",
+      "title": "Misteri Piramida dan Ikan Hiu yang Salah Parkir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.824106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-ikan-mas.md",
+      "title": "Rahasia Pyramida dan Restoran Ikan Mas Tersembunyi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.825480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-isi-dompet.md",
+      "title": "Misteri Dompet Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.825997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-isi-kulkas.md",
+      "title": "Rahasia Firaun dan Misteri Saus Tartar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.826510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-isyarat-tangan.md",
+      "title": "Misteri Tangan Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.827018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-iuran-warga.md",
+      "title": "Piramida Harta Karun dan Kegalauan Para Ketua RT",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.827529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-jalan-buntu.md",
+      "title": "Mumi yang Tidak Pernah Mau Berbelok ke Kanan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.828133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-jasa-pencucian.md",
+      "title": "Firaun, Laundry, dan Sandal Emas yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.828133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pasir Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.829668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-joged-dangdut.md",
+      "title": "Rahasia Joged Firaun yang Terkubur Pasir Waktu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.830173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-junk-food.md",
+      "title": "Misteri Firaun dan Burger Keju Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.830673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kabut-tebal.md",
+      "title": "Misteri Kabut yang Mengaburkan Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.831180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kacamata-baca.md",
+      "title": "Kutukan Kacamata Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.831180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kacamata.md",
+      "title": "Firaun, Kacamata, dan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.831180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kaligrafi.md",
+      "title": "Sekte Pena Emas dan Misteri Goresan Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.832676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kamus.md",
+      "title": "Perburuan Kamus Hilang di Bawah Bayang Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.833729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kantin-sekolah.md",
+      "title": "Misteri Resep Rahasia Firaun di Kantin Sekolah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.833729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kantong-baju.md",
+      "title": "Misteri Kantong Firaun dan Perburuan Serbet Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.834754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kapal-karam.md",
+      "title": "Firaun, Kapal Karam, dan Rencana Liburan yang Salah Kaprah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.834754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Dewa-Dewa Kuno yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.835767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kapal-selam.md",
+      "title": "Mummy di Laut Dalam",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.835767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-karakter-NPC.md",
+      "title": "Kekeliruan Kuno di Tengah Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.836837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kaset-pita.md",
+      "title": "Rahasia Kaset Pita Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.836837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-keadaan-distopia.md",
+      "title": "Piramida Pencakar Langit dan Revolusi Tukang Batu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.837911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-keadaan-utopia.md",
+      "title": "Piramida Mewah dan Komite Keabadian",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.837911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kebahagiaan.md",
+      "title": "Rahasia Kebahagiaan di Balik Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.838995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kebijakan-pajak-baru.md",
+      "title": "Firaun, Inspektur Pajak, dan Mumi yang Mengeluh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.838995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kebingungan.md",
+      "title": "Misteri Mumi dan Birokrasi yang Salah Paham",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.840056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kebosanan.md",
+      "title": "Firaun yang Bosan dengan Kehidupan Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.840056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kebun-sayur.md",
+      "title": "Firaun, Kebun Sayur, dan Konspirasi Paling Hijau dalam Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.841099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kecambah.md",
+      "title": "Misteri Kecambah di Piramida Tersembunyi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.841099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kedinginan.md",
+      "title": "Firaun Beku dan Misteri Es Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.842158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kegalauan.md",
+      "title": "Misteri Kubus Emas yang Membuat Galau",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.842158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kegiatan-merambah-pantai.md",
+      "title": "Peradaban Mesir Kuno dan Misteri Koper Pantai",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.843260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kehabisan-persediaan.md",
+      "title": "Mumi, Kucing, dan Krisis Gandum",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.843260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kehausan.md",
+      "title": "Kehausan yang Tak Pernah Padam di Lembah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.844350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kehidupan-santai.md",
+      "title": "Resor Firaun dan Sandal Santai",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.844350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kekenyangan.md",
+      "title": "Piramida dan Lapar yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.845354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kelaparan.md",
+      "title": "Firaun yang Kelaparan dan Mitos Sandwich Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.845354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kelelawar.md",
+      "title": "Konspirasi Kelelawar di Balik Piramida Mesir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.845354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kelomanghermit-crab.md",
+      "title": "Rahasia Kelomang Firaun dan Piramida Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.846619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kendang-alat-musik.md",
+      "title": "Firaun dan Kendang Terlarang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.846619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kepanasan.md",
+      "title": "Misteri Kipas Firaun dan Sekte Pendingin Udara",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.847622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kepiting.md",
+      "title": "Kepiting, Mumi, dan Rahasia Kuil Rahang Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.847622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.847622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-keripik.md",
+      "title": "Misteri Keripik Pharaoh dan Keajaiban Pyramid Kentang Goreng",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.849061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kerupuk.md",
+      "title": "Kerupuk Firaun dan Misteri Resep yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.849061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kesepian.md",
+      "title": "Firaun yang Terjebak di Seminar Motivasi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.849061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kisah-petualangan.md",
+      "title": "Misteri Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.850443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kliping-berita.md",
+      "title": "Firaun, Kliping Berita, dan Sekte Pecinta Kucing",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.850443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-koboi.md",
+      "title": "Mumi di Padang Gurun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.851608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-koleksi-perangko.md",
+      "title": "Misteri Perangko Ramses dan Klub Filateli Tertutup",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.852137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kombinasi-warna.md",
+      "title": "Festival Warna Pharaoh dan Misteri Hijau Neon yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.852705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-komputer-kuantum.md",
+      "title": "Piramida Schrödinger dan Tulisan Hieroglif yang Membingungkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.853209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kopi-instan.md",
+      "title": "Misteri Kopi Instan dan Firaun yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.853209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kosmetik.md",
+      "title": "Rahasia Pharaoh dan Eyeliner Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.854211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kota-bawah-tanah.md",
+      "title": "Misteri Piramida Terbalik dan Kota yang Lupa Naik",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.854211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kriteria-barang-mewah.md",
+      "title": "Piramida Emas dengan Jacuzzi Eksklusif",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.854211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang di Era Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.855588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kuliner-ekstrim.md",
+      "title": "Mumi, Kurma, dan Resep yang Hampir Membunuh Raja",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.855588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kunang-kunang.md",
+      "title": "Rahasia Firaun dan Klub Kunang-Kunang Malam Mesir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.856591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-kura-kura.md",
+      "title": "Misteri Piramida Lambat: Ketika Kura-Kura Menjadi Solusi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.857239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-kursi-yg-nyaman.md",
+      "title": "Kursi Firaun yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.857239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lagu-pengantar-tidur.md",
+      "title": "Firaun dan Lullaby Sphinx",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.858242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-lampu-hemat-energi.md",
+      "title": "Rahasia Firaun Hemat Energi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.858242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Mengubah Sejarah Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.859073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-lauk-pauk.md",
+      "title": "Resep Rahasia Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.859073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-laut-dalam.md",
+      "title": "Misteri Laut Dalam dan Firaun yang Tak Sempurna",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.859073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-lelucon.md",
+      "title": "Rahasia Tablet Ramuan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.860075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lemari-besi.md",
+      "title": "Misteri Kunci Firaun yang Tersesat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.860075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-libur-panjang.md",
+      "title": "Mumi Bosan dan Tiket ke Alexandria",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.861303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kucing-Kucingan dengan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.861303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-lukisan-abstrak.md",
+      "title": "Rahasia Warna yang Hilang di Piramida Alexandria",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.862305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lukisan-gua.md",
+      "title": "Rahasia di Balik Papirus dan Dinding Gua",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.862819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Piramida Rahasia Pharaoh",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.862819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-lupa.md",
+      "title": "Misteri Kalender Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.862819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-makan.md",
+      "title": "Rahasia Kuliner Firaun dan Misteri Kukusannya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.862819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-makanan-fermentasi.md",
+      "title": "Rahasia Keju Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.864309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mandi.md",
+      "title": "Rahasia Sabun Firaun dan Kamar Mandi Terkunci",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.864309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-manusia-masa-depan.md",
+      "title": "Firaun dan Konferensi Teknologi Masa Depan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.865600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-manusia-purba.md",
+      "title": "Misteri Piramida dan Klub Sabtu Sore Homo Erectus",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.865600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-marketing.md",
+      "title": "Kampanye Pemasaran Piramida Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.866507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-martabak.md",
+      "title": "Firaun, Martabak, dan Misteri Dapur Mesir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.866507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mata-uang-kuno.md",
+      "title": "Firaun yang Kehilangan Dompet di Tengah Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.867509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-matahari-terbenam.md",
+      "title": "Rahasia Terakhir Firaun dan Matahari yang Lelah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.867509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-matahari-terbit.md",
+      "title": "Firaun yang Takut Matahari Terbit",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.868262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-matematika.md",
+      "title": "Misteri Piramida dan Aritmatika Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.868262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-memasak.md",
+      "title": "Rahasia Resep Firaun dan Koki Tersohor yang Sebenarnya Tidak Tahu Cara Memasak",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.868262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-membaca-terbalik.md",
+      "title": "Misteri Terbalik di Perpustakaan Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.869603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-membaca.md",
+      "title": "Misteri Perpustakaan Rahasia Firaun dan Klub Pembaca yang Lupa Membaca",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.870121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-mengantuk.md",
+      "title": "Rahasia Firaun yang Terlalu Mengantuk untuk Menjadi Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.870121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mengetik.md",
+      "title": "Ketik Mesir Kuno Dan Konspirasi Huruf yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.871122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-menguap-ngantuk.md",
+      "title": "Misteri Menguap Firaun dan Sekte Dewa Tidur",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.871122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mental-baja.md",
+      "title": "Sang Firaun, Mental Baja, dan Kompetisi Sphinx",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.871969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-mikroskop.md",
+      "title": "Misteri Gumpalan Pasir di Makam Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.871969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mimpi-buruk.md",
+      "title": "Pharaoh yang Terjebak di Antara Dua Dunia Tidur",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.872971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-mimpi.md",
+      "title": "Firaun yang Memimpikan Sandwich",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.872971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-miniatur-hewan-plastik.md",
+      "title": "Misteri Patung Miniatur dan Para Arkeolog yang Bingung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.872971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-minuman-non-alkohol.md",
+      "title": "Rahasia Kedai Jus Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.874232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-minuman-soda.md",
+      "title": "Mumi, Soda, dan Konspirasi Piramida yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.874232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-minyak-angin.md",
+      "title": "Misteri Pijat Firaun dan Aroma Minyak Keajaiban",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.874232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Firaun dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.875588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-msg-monosodium-glutamat.md",
+      "title": "Misteri Firaun dan Rahasia Bumbu Rahasia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.875588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-mumi-mesir.md",
+      "title": "Mumi yang Terjebak dalam Konferensi Arkeologi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.876590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-musik-instrumental.md",
+      "title": "Orkestra Piramida dan Rahasia Simfoni Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.876590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-musim-gugur.md",
+      "title": "Misteri Musim Gugur Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.876590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-nada-musik.md",
+      "title": "Simfoni Piramida dan Kode Rahasia Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.877849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-nafsu-makan.md",
+      "title": "Piramida Menu Tiga Rasa: Misteri Kuliner Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.877849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-nasi.md",
+      "title": "Rahasia Puding Nasi Firaun yang Tak Pernah Usang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.877849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-naskah-kuno.md",
+      "title": "Misteri Naskah Firaun yang Tak Terjemahkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.878851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-nelayan.md",
+      "title": "Rahasia Nelayan yang Menemukan Manual Mumi Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.878851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-nostalgia.md",
+      "title": "Klub Nostalgia Firaun dan Keresahan Tentang Sandal Antik",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.880111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-novel-klasik.md",
+      "title": "Sphinx yang Membaca",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.880111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-obat-batuk-sirup.md",
+      "title": "Sirup Batuk Firaun dan Kutukan Gulungan Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.881006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-obat-nyamuk.md",
+      "title": "Ramuan Anti Nyamuk Firaun dan Misteri Piramida Berdengung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.881006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-olahraga-tinju.md",
+      "title": "Firaun Tinju dan Misteri Piramida Rahasia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.882008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-otak-yang-cerdas.md",
+      "title": "Konspirasi Piramida dan Klub Otak Terpintar Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.882008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Keledai Berhelm Emas dan Misteri Lintasan Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.882008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-papan-reklame.md",
+      "title": "Keajaiban Papan Reklame Firaun Khufu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.883296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-paracetamol.md",
+      "title": "Tablet Ajaib Firaun dan Misteri Kepala Pusing",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.883296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pasar-tradisional.md",
+      "title": "Mumi, Pasar, dan Bisnis Cendol",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.884299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pedang-plastik.md",
+      "title": "Misteri Pedang Plastik di Lembah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.884665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pejalan-kaki.md",
+      "title": "Misteri Zebra Cross Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.884665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore di Pusat Penelitian Papirus Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.885667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pembaca-berita.md",
+      "title": "Misteri Naskah Papirus Dan Pembaca Berita Terkenal",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.885667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-penemuan-bersejarah.md",
+      "title": "Misteri Prasasti Kucing Lapar: Petualangan Arkeologi yang Tak Terduga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.885667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pengetahuan-trivia.md",
+      "title": "Misteri Piramida dan Klub Trivialitas Tertutup",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.886971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-penggemukan-ternak.md",
+      "title": "Sapi-Sapi Firaun dan Diet Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.886971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-penghuni-apartemen.md",
+      "title": "Firaun di Blok C13",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.886971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-penghuni-gua.md",
+      "title": "Fakta Bahwa Piramida Bukan untuk Pharaoh dan Kenapa Ada Penghuni Gua di Sana",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.888354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-penjual-kaki-lima.md",
+      "title": "Misteri Kebab Firaun dan Rahasia Papirus Saus Rahasia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.888354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-penyakit-karangan.md",
+      "title": "Klinik Firaun dan Misteri Batuk Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.889356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-penyu.md",
+      "title": "Rahasia Penyu Firaun dan Misteri Piramida yang Salah Paham",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.889356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perang-makanan.md",
+      "title": "Perang Piring di Lembah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.890214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru di Piramida yang Salah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.890214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perbaikan-jalan.md",
+      "title": "Firaun, Jalan Rusak, dan Kompetisi Perbaikan Aspal",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.891217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-perbaikan-rumah.md",
+      "title": "Renovasi Piramida dan Perjuangan Tukang Cat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.891217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-percabangan-jalan-yang-membingungkan.md",
+      "title": "Reruntuhan Piramida dan Dilema Jalan Berpasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.891217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perikanan.md",
+      "title": "Misteri Patin Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.892531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-perisa-makanan-buatan.md",
+      "title": "Rahasia Rasa di Piramida Rasa Buatan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.892531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-perjalaman-antariksa.md",
+      "title": "Peradaban Firaun di Luar Angkasa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.892531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perjalanan-darat.md",
+      "title": "Perjalanan Misterius ke Kota Sphinx Miniatur",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.893859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perjalanan-laut.md",
+      "title": "Firaun, Kapal, dan Kode Navigasi yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.893859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-perjalanan-udara.md",
+      "title": "Sphinx di Kabin Kelas Ekonomi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.894861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-permainan-kartu.md",
+      "title": "Kasino Firaun dan Dewa-Dewa yang Suka Judi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.894861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-permainan-sulap.md",
+      "title": "Firaun, Pesulap, dan Misteri Kubus Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.894861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-permainan-ular-tangga.md",
+      "title": "Piramida Ular dan Tangga: Kompetisi Hidup dan Mati di Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.896228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-permen-coklat.md",
+      "title": "Misteri Kuil Cokelat dan Firaun Manis",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.897467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-permen-rasa-baru.md",
+      "title": "Gulungan Rasa Ramses dan Misteri Permen Piramid",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.898070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-persaingan-antar-kementrian.md",
+      "title": "Firaun, Pustakawan, dan Sengketa Kuota Papirus",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.898070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Firaun dan Kucing Kepala Buaya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.899105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Piramida dan Kacang Polong Berkepala Kelapa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.899105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pesawat-antik.md",
+      "title": "Misteri Firaun dan Pesawat Antik",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.900129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pesta-tidak-jelas.md",
+      "title": "Malam di Balik Topeng Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.900129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-peta-dunia.md",
+      "title": "Misteri Peta Dunia dan Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.900129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-petir-menyambar.md",
+      "title": "Dewa Cuaca yang Salah Alamat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.901177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-piano.md",
+      "title": "Firaun yang Kesal dengan Sonata",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.901177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pikiran.md",
+      "title": "Firaun, Pikiran, dan Klub Diskusi Rahasia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.902204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang Firaun dan Klub Pecinta Sandal",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.902204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Firaun yang Terlalu Suka Tertib Administrasi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.903237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pisau.md",
+      "title": "Misteri Pisau Firaun yang Tak Bisa Memotong",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.903821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pistol-air.md",
+      "title": "Pistol Air Fir'aun dan Misteri Sphinx yang Basah Kuyup",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.904594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-pizza.md",
+      "title": "Misteri Keju Lelehan di Lembah Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.905266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-plester-luka.md",
+      "title": "Misteri Plester Firaun dan Keajaiban yang Tertunda",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.905266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pohon-tertinggi.md",
+      "title": "Misteri Pohon Akasia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.906227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-politik-nasional.md",
+      "title": "Firaun, Mumi, dan Debat Anggaran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.906227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pomade.md",
+      "title": "Rahasia Rambut Kilap Firaun Agung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.907259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-poster-pengumuman.md",
+      "title": "Rahasia Poster Pengumuman di Kuil Ra",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.907739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-printer-makanan-3D.md",
+      "title": "Rahasia Pyramid Chef dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.907739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-procrastination.md",
+      "title": "Misteri Piramida yang Belum Selesai",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.908742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-protein-shake.md",
+      "title": "Rahasia Otot Kekar Firaun dan Misteri Protein Shake Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.909159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-pupuk-kandang.md",
+      "title": "Misteri Pupuk Kandang Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.909727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-putri-duyung.md",
+      "title": "Putri Duyung dan Mitos Piramida Air",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.909727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rakit.md",
+      "title": "Misteri Rakit Firaun yang Melawan Arus",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.909727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-rambu-lalu-lintas-baru.md",
+      "title": "Mumi, Firaun, dan Rambu Lalu Lintas yang Mengatur Segalanya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.911165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rambut-palsu.md",
+      "title": "Misteri Piramida dan Rambut Palsu Termahal di Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.911165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-ramuan-minuman.md",
+      "title": "Ramuan Rahasia Para Firaun dan Kompetisi Minuman Terhebat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.912244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-ransum-makanan.md",
+      "title": "Misteri Roti Purba di Piramida Keempat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.912816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rasa-malas.md",
+      "title": "Firaun yang Terjebak di Sofa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.912816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rasa-penasaran.md",
+      "title": "Misteri Kalender Mesir dan Kucing Penasaran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.913818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rasi-bintang.md",
+      "title": "Horoskop Fir'aun dan Misteri Kucing Berbulu Coklat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.913818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rawa-yang-seram.md",
+      "title": "Firaun, Rawa, dan Rahasia yang Terlalu Konyol untuk Dipercaya",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.914818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rejeki-nomplok.md",
+      "title": "Misteri Lotre Emas Cleopatra",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.914818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-reklamasi-pantai.md",
+      "title": "Pantai Cleopatra dan Misteri Peta Pasir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.914818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-rempah-rempah.md",
+      "title": "Rahasia Dapur Firaun dan Kutukan Jinten Hitam",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.915818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-rental-kendaraan-aneh.md",
+      "title": "Piramida, Onta, dan Mobil Tuk-Tuk Listrik",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.915818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-resep-nenek.md",
+      "title": "Penggalian Rahasia Resep Nenek di Lembah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.916818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-restoran.md",
+      "title": "Piramida Rasa dan Resep Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.916818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ribuan-akun-gmail.md",
+      "title": "Rahasia Firaun dan Ribuan Email yang Tak Pernah Dikirim",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.917818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-robot.md",
+      "title": "Robot Firaun dan Misteri Piramida yang Membosankan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.917818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Firaun yang Tersesat",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.917818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-rusa.md",
+      "title": "Misteri Rusa di Kuil Anubis",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.918819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sambal-pedas.md",
+      "title": "Kutukan Sambal Firaun yang Menggelegar",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.918819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Petualangan Ninja yang Salah Tafsir di Tanah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.919819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.919819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-science-fiction.md",
+      "title": "Piramida Solar dan Keajaiban Mesin Waktu yang Tak Sengaja",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.920819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sejarah.md",
+      "title": "Rahasia di Balik Pembangunan Piramida yang Ternyata Berasal dari Kompetisi Masak Mesir Kuno",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.920819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Firaunik dan Misteri Piramida Rahasia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.921820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-selfie.md",
+      "title": "Misteri Firaun dan Selfie Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.921820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-semak-belukar.md",
+      "title": "Rahasia Firaun dan Semak Belukar Berbulu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.921820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-semboyan-perusahaan.md",
+      "title": "Piramida, Pasir, dan Slogan yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.922820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-senapan-mainan.md",
+      "title": "Misteri Firaun dan Senapan Mainan yang Tak Terduga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.922820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-seniman-jalanan.md",
+      "title": "Graffiti Firaun dan Misteri Hieroglif yang Menghilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.923820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sepatu-berhak-tinggi.md",
+      "title": "Rahasia Firaun dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.924303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sepatu-roda.md",
+      "title": "Misteri Firaun dan Sepatu Roda Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.924303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sepeda-onthel.md",
+      "title": "Firaun, Sepeda Onthel, dan Misteri Pasir yang Terlupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.925306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-serangan-hama.md",
+      "title": "Misteri Gigitan Belalang di Negeri Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.925306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-serangga.md",
+      "title": "Misteri Kumbang dan Piramida yang Tidak Sempurna",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.926397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-siaran-radio.md",
+      "title": "Firaun FM dan Misteri Frekuensi Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.926397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sinar-laser.md",
+      "title": "Misteri Piramida dan Revolusi Sinar Laser",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.926397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-singkongubi.md",
+      "title": "Misteri Tutubi: Rahasia Mesir Kuno dan Singkong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.927878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sinyal-asap.md",
+      "title": "Asap yang Mengubah Sejarah Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.927878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sirkus.md",
+      "title": "Sirkus Firaun dan Misteri Piramida Penuh Debu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.929128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sistem-operasi-DOS.md",
+      "title": "Rahasia Pharaoh dan Disket 3,5 Inci",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.930140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sketsa-wajah.md",
+      "title": "Misteri Firaun yang Wajahnya Tak Pernah Selesai",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.931428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-skripsi-mahasiswa.md",
+      "title": "Piramida Skripsi dan Dewa Deadline",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.931428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-soto-jenis-baru.md",
+      "title": "Soto Firaun yang Menggemparkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.932438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sound-effects.md",
+      "title": "Pasir, Piramida, dan Efek Suara yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.933487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-spidol-warna.md",
+      "title": "Misteri Spidol Biru di Piramida Khufu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.933487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kerupuk Firaun dan Studi Tur Paling Membingungkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.934534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Misterius di Pasir Giza",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.935952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-suara-bising.md",
+      "title": "Misteri Piramida dan Konser yang Mengganggu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.935952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-suara-jangkrik.md",
+      "title": "Ritus Malam dan Kajian Jangkrik di Lembah Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.937006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sumber-energi.md",
+      "title": "Piramida Energi dan Kebiasaan Firaun yang Tak Terduga",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.938015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sumpit.md",
+      "title": "Misteri Firaun dan Sumpit yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.939019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-sungai.md",
+      "title": "Misteri Sungai yang Berani Menentang Hukum Fisika",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.939019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-sunyi-senyap.md",
+      "title": "Keheningan di Kuil Anubis",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.940155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-supermarket.md",
+      "title": "Mumi di Gang Diskon",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.940155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-supernova-bintang.md",
+      "title": "Firaun, Makam, dan Ledakan Cahaya di Langit Malam",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.941426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-surat-dalam-botol.md",
+      "title": "Misteri Botol Papirus di Tepi Sungai Nil",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.942461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-surplus-panen.md",
+      "title": "Misteri Gudang Gandum dan Fir'aun yang Lupa",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.943681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-suvenir-wisata.md",
+      "title": "Misteri Pyramidon dan Magnet Kulkas Berlapis Emas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.943681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar di Lembah Para Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.945630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tambak-ikan.md",
+      "title": "Misteri Ikan Tilapia Firaun dan Ladang Lumpur Abadi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.946647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tanaman-karnivora.md",
+      "title": "Piramida Labirin dan Tanaman Pemakan Arkeolog",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.947689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka Firaun dan Perburuan Kaktus Pemakan Bayangan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.947689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Firaun dan Kubis Super GMO",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.948731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tanda-baca-tambahan.md",
+      "title": "Misteri Firaun dan Konspirasi Huruf Tertutup",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.949737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tanda-tangan.md",
+      "title": "Konspirasi Tanda Tangan Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.950746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tarian-hujan.md",
+      "title": "Misteri Para Firaun dan Tarian Hujan yang Salah Hitung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.951750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tas-belanja.md",
+      "title": "Rahasia Tas Belanja Firaun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.952760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tata-bahasa.md",
+      "title": "Hieroglif Hilang dan Tata Bahasa yang Membingungkan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.954346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-teka-teki.md",
+      "title": "Perburuan Keju Fir'aun yang Hilang",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.955361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-telegram.md",
+      "title": "Firaun, Sandal, dan Pesan Instan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.956383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-telepati.md",
+      "title": "Misteri Kucing Sphinx dan Mumi yang Mendengar Pikiran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.956383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-telur-mata-sapi.md",
+      "title": "Kehebohan Kuliner di Piramida Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.957427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tenaga-nuklir.md",
+      "title": "Piramida Firaun yang Radioaktif",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.958484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-teropong.md",
+      "title": "Rahasia Lens Mesir dan Panduan Melihat Masa Lalu",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.958484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tersandung.md",
+      "title": "Misteri Sandal yang Membuat Sejarah Tersandung",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.959560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tidur.md",
+      "title": "Mimpi Firaun dan Masalah Kasur Empuk",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.959560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-toko-buku-loak.md",
+      "title": "Misteri Papirus Diskon di Toko Buku Loak Pak Haris",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.960560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tokoh-figuran.md",
+      "title": "Teka-teki Tutup Botol Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.961127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Kutukan Firaun: Aplikasi yang Mengubah Hidup Anda (Mungkin ke Arah yang Buruk)",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.961127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-traktiran.md",
+      "title": "Traktiran Firaun dan Kebingungan Koki Kekaisaran",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.962488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-traktor.md",
+      "title": "Misteri Sphinx dan Traktor yang Salah Parkir",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.962488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-trenggiling.md",
+      "title": "Misteri Trenggiling Firaun dan Piramida yang Mengelupas",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.963846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-tulisan-sandi.md",
+      "title": "Misteri Huruf Hilang di Piramida Heliotropik",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.963846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-turis-dari-planet-lain.md",
+      "title": "Misteri Piramida dan Turis Antariksa yang Kebingungan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.964848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-udara-pegunungan.md",
+      "title": "Firaun yang Menghirup Oksigen Pegunungan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.964848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-ukiran-tangan.md",
+      "title": "Misteri Prasasti yang Menggigit",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.964848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-vampir.md",
+      "title": "Misteri Vampir Piramida dan Kode Rahasia Firaun",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.965848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-vitamin-C.md",
+      "title": "Rahasia Jeruk di Balik Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.965848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-waktu.md",
+      "title": "Kalender Firaun yang Dilupakan",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.966848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-warung-pojok.md",
+      "title": "Rahasia Resep Firaun di Warung Pojok",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.966848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Firaun dan Daging Kambing Misterius",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.966848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-wisata-alam.md",
+      "title": "Rahasia Besar di Balik Paket Wisata Diskon Ke Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.968340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-wisata-kota.md",
+      "title": "Rahasia Firaun di Tengah Hiruk Pikuk Kota",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.968340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "budaya-mesir-kuno-zebra.md",
+      "title": "Misteri Zebra Firaun dan Kutukan Piramida",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.969199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-mesir-kuno-zombie.md",
+      "title": "Firaun Harus Bangun Lagi",
+      "path": "chatgpt/benda/Budaya Mesir Kuno/budaya-mesir-kuno-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:18.969199+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1744,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1744,
+  "lastUpdated": "2025-05-09T03:20:57.860899+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Bayangan",
+  "path": "chatgpt/benda/Bayangan",
+  "files": [
+    {
+      "name": "bayangan-Ayam.md",
+      "title": "Bayangan Ayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.259145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Balon-Udara.md",
+      "title": "Bayangan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Bayangan/bayangan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.259145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Ban-Bekas.md",
+      "title": "Bayangan Misterius dan Ban Bekas yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.260066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Bantal-Guling.md",
+      "title": "Misteri Bayangan Bantal Guling di Hotel Tiga Bintang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.260066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Batu-Bata.md",
+      "title": "Bayangan dan Batu Bata yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.260958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Bawang-Putih.md",
+      "title": "Bayangan Misterius dan Persekutuan Bawang Putih",
+      "path": "chatgpt/benda/Bayangan/bayangan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.260958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Bebek.md",
+      "title": "Bayangan yang Tidak Pernah Pergi dan Bebek yang Mengundang Tanya",
+      "path": "chatgpt/benda/Bayangan/bayangan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.261780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Beras.md",
+      "title": "Misteri Bayangan di Gudang Padi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.261780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Botol-Kaca.md",
+      "title": "Misteri Bayangan yang Selalu Datang Lebih Awal",
+      "path": "chatgpt/benda/Bayangan/bayangan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.261780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Buku-Catatan.md",
+      "title": "Bayangan yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.263149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Bunga-Mawar.md",
+      "title": "Misteri Bayangan Mawar di Festival Florana",
+      "path": "chatgpt/benda/Bayangan/bayangan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.263149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Cendol.md",
+      "title": "Ketika Bayangan dan Cendol Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Bayangan/bayangan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.264152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Cermin.md",
+      "title": "Bayangan yang Selalu Berbuat Onar",
+      "path": "chatgpt/benda/Bayangan/bayangan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.264152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Cokelat-Batangan.md",
+      "title": "Bayangan yang Tidak Mau Bersahabat dengan Cokelat Batangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.264152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Daftar-belanja.md",
+      "title": "Bayangan Misterius di Supermarket Sore Hari",
+      "path": "chatgpt/benda/Bayangan/bayangan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.264152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Dasi-Kupu-kupu.md",
+      "title": "Bayangan yang Tidak Nyaman dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Bayangan/bayangan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.265558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Donat.md",
+      "title": "Donat, Bayangan, dan Konspirasi Kafe Tertutup",
+      "path": "chatgpt/benda/Bayangan/bayangan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.266188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Drama-Radio.md",
+      "title": "Rahasia Drama Radio dan Bayangan yang Menghilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.267295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Ember-air.md",
+      "title": "Klub Bayangan dan Ember Air",
+      "path": "chatgpt/benda/Bayangan/bayangan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.267295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Gamelan.md",
+      "title": "Misteri Panggung Bayangan dan Gamelan yang Tersalah Tangkap",
+      "path": "chatgpt/benda/Bayangan/bayangan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.268296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Gelas.md",
+      "title": "Insiden Bayangan di Balik Gelas Kaca",
+      "path": "chatgpt/benda/Bayangan/bayangan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.268296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Gudang.md",
+      "title": "Misteri Gudang Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.268296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Halaman-rumah.md",
+      "title": "Misteri Bayangan di Halaman Rumah Pak Darman",
+      "path": "chatgpt/benda/Bayangan/bayangan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.269297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Ikan-tuna.md",
+      "title": "Misteri Bayangan dan Ikan Tuna di Kota Suburini",
+      "path": "chatgpt/benda/Bayangan/bayangan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.269297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Jalan-Setapak.md",
+      "title": "Bayangan yang Tak Mau Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.270366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Jam-Dinding.md",
+      "title": "Misteri Bayangan di Balik Jam Dinding",
+      "path": "chatgpt/benda/Bayangan/bayangan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.270366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Jendela.md",
+      "title": "Misteri Bayangan yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Bayangan/bayangan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.270366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Jeruk.md",
+      "title": "Misteri Bayangan Jeruk yang Tak Pernah Membusuk",
+      "path": "chatgpt/benda/Bayangan/bayangan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.271719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kacang.md",
+      "title": "Bayangan Kacang dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.271719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kalkulator.md",
+      "title": "Kalkulator Bayangan dan Kejadian Aneh di Balik Tirai",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.271719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kambing.md",
+      "title": "Bayangan yang Tidak Ingin Pulang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.272921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kasur.md",
+      "title": "Malam di Balik Bayangan dan Kasur",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.272921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kebun-binatang.md",
+      "title": "Kebun Binatang Bayangan dan Misteri Tamu Tak Terlihat",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.272921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Keju.md",
+      "title": "Keju Bayangan dan Misteri di Balik Keju Parut Terlarang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.274212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Bayangan Tak Bermoral",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.274670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kentang-Goreng.md",
+      "title": "Kentang Goreng Bayangan dan Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.274670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kerajinan-tangan.md",
+      "title": "Seni Bayangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.275805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Keranjang.md",
+      "title": "Bayangan yang Berbelanja di Pasar Minggu",
+      "path": "chatgpt/benda/Bayangan/bayangan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.275805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kereta-Api.md",
+      "title": "Bayangan yang Selalu Mencuri Kursi di Gerbong Ketiga",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.276670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kertas.md",
+      "title": "Misteri Bayangan yang Tak Pernah Tertinggal",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.277130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kipas-Angin.md",
+      "title": "Bayangan Misterius dan Konspirasi Kipas Angin",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.277130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.277989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Korek-Api.md",
+      "title": "Bayangan Misterius dan Korek Api Terakhir",
+      "path": "chatgpt/benda/Bayangan/bayangan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.277989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Kue-lebaran.md",
+      "title": "Bayangan Pak Harun dan Misteri Kue Nastar yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.278883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Kunci-Gembok.md",
+      "title": "Misteri Bayangan yang Membuka Semua Kunci",
+      "path": "chatgpt/benda/Bayangan/bayangan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.278883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Lampu-Minyak.md",
+      "title": "Bayangan Berbicara Tanpa Bicara di Bawah Terang Lampu Minyak",
+      "path": "chatgpt/benda/Bayangan/bayangan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.279885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Lem-Uhu.md",
+      "title": "Misteri Bayangan yang Menempel dengan Lem Uhu",
+      "path": "chatgpt/benda/Bayangan/bayangan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.279885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Lilin.md",
+      "title": "Klub Bayangan dan Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.280707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Lonceng.md",
+      "title": "Misteri Bayangan dan Lonceng yang Terlalu Pintar untuk Diri Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.281183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Madu-Murni.md",
+      "title": "Petualangan Bayangan dan Madu di Kota Terlalu Cerah",
+      "path": "chatgpt/benda/Bayangan/bayangan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.281183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Mainan-Anak-anak.md",
+      "title": "Bayangan di Taman Mainan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.282120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Mangga.md",
+      "title": "Persekongkolan Bayangan dan Mangga di Pasar Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.282651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Meja.md",
+      "title": "Misteri Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.282651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Menu-sarapan.md",
+      "title": "Bayangan yang Terlalu Bersemangat di Kafe Pagi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.282651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Mie-Instan.md",
+      "title": "Konspirasi Bayangan dan Mie Instan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.283888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Nanas-Kaleng.md",
+      "title": "Misteri Bayangan dan Kebijakan Nanas Kaleng",
+      "path": "chatgpt/benda/Bayangan/bayangan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.283888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Nyamuk.md",
+      "title": "Bayangan Nyamuk dan Konspirasi Gelap dalam Sebuah Kafe Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.283888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Obeng.md",
+      "title": "Misteri Bayangan yang Terjebak di Dalam Obeng",
+      "path": "chatgpt/benda/Bayangan/bayangan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.283888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Oreo.md",
+      "title": "Misteri Bayangan di Balik Biskuit Oreo",
+      "path": "chatgpt/benda/Bayangan/bayangan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.285689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Pakan-Ternak.md",
+      "title": "Kebun Bayangan dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Bayangan/bayangan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.285689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Paku.md",
+      "title": "Misteri Bayangan Paku dan Kompetisi Terselubung",
+      "path": "chatgpt/benda/Bayangan/bayangan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.286690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Panci.md",
+      "title": "Misteri Bayangan dan Panci yang Tidak Bisa Diabaikan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.286690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Patung.md",
+      "title": "Patung yang Memiliki Bayangan Lebih Populer Daripada Dirinya",
+      "path": "chatgpt/benda/Bayangan/bayangan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.286690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Pelelangan.md",
+      "title": "Lelang Cahaya dan Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.287961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Permen-Karet.md",
+      "title": "Klub Bayangan dan Permen Karet",
+      "path": "chatgpt/benda/Bayangan/bayangan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.287961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Piring.md",
+      "title": "Bayangan di Balik Piring",
+      "path": "chatgpt/benda/Bayangan/bayangan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.289037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Pisang.md",
+      "title": "Misteri Pisang Bayangan di Desa Rancu",
+      "path": "chatgpt/benda/Bayangan/bayangan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.289037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Pohon-kelapa.md",
+      "title": "Bayangan yang Cemburu di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Bayangan/bayangan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.289037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar dan Bayangan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Bayangan/bayangan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.290497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Roti-Tawar.md",
+      "title": "Bayangan Roti Tawar dan Aksi Lintas Ruang Dapur",
+      "path": "chatgpt/benda/Bayangan/bayangan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.290497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sabun.md",
+      "title": "Bayangan Sabun dan Misteri Kamar Mandi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.291257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Tidak Pernah Meninggalkan Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.291257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sapi.md",
+      "title": "Misteri Sapi dan Bayangan yang Terlalu Serius",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.292302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sapu-Lidi.md",
+      "title": "Bayangan Sapu Lidi dan Misteri Taman Belakang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.292302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Selai-Kacang.md",
+      "title": "Misteri Bayangan dan Selai Kacang yang Mengguncang Komunitas",
+      "path": "chatgpt/benda/Bayangan/bayangan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.293162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Selang-Air.md",
+      "title": "Konspirasi Bayangan dan Selang Air di Halaman Rumah Pak Guntur",
+      "path": "chatgpt/benda/Bayangan/bayangan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.293162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Semangka.md",
+      "title": "Misteri Bayangan yang Menyukai Semangka",
+      "path": "chatgpt/benda/Bayangan/bayangan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.293162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sendok-garpu.md",
+      "title": "Sendok Garpu Bayangan dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.294499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Sepatu.md",
+      "title": "Bayangan Misterius dan Sepatu yang Selalu Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.294499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Setrika.md",
+      "title": "Pertemuan Rahasia di Balik Bayangan Laundry",
+      "path": "chatgpt/benda/Bayangan/bayangan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.294499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sikat-Gigi.md",
+      "title": "Bayangan yang Hilang di Toilet Umum",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.295870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Sisir.md",
+      "title": "Misteri Sisir yang Terjebak di Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.295870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Sofa.md",
+      "title": "Bayangan Misterius di Balik Sofa",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.296717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Sosis.md",
+      "title": "Sosis dan Bayangan Restoran Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.297251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Sprei.md",
+      "title": "Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.297800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Susu-Kaleng.md",
+      "title": "Misteri Bayangan yang Terjebak di Susu Kaleng",
+      "path": "chatgpt/benda/Bayangan/bayangan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.297800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Tanaman-hias.md",
+      "title": "Operasi Rahasia Klub Bayangan Tanaman Hias",
+      "path": "chatgpt/benda/Bayangan/bayangan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.298705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Tas-Sekolah.md",
+      "title": "Bayangan Misterius di Ekosistem Tas Sekolah",
+      "path": "chatgpt/benda/Bayangan/bayangan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.298705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Teh-Hijau.md",
+      "title": "Misteri Bayangan dan Teh Hijau yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.298705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Bayangan yang Tidak Konsisten",
+      "path": "chatgpt/benda/Bayangan/bayangan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.299873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Tempe-Bacem.md",
+      "title": "Misteri Bayangan di Warung Tempe Bacem",
+      "path": "chatgpt/benda/Bayangan/bayangan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.299873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Terompet.md",
+      "title": "Orkes Bayangan di Taman Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.300876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Topi-Jerami.md",
+      "title": "Misteri Bayangan yang Kehilangan Topi Jerami",
+      "path": "chatgpt/benda/Bayangan/bayangan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.300876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Bayangan yang Tak Mau Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.300876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-Udang-Goreng.md",
+      "title": "Restoran Bayangan dan Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.301876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Wortel.md",
+      "title": "Misteri Wortel dan Bayangan yang Terobsesi",
+      "path": "chatgpt/benda/Bayangan/bayangan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.301876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-Yoghurt.md",
+      "title": "Bayangan Yoghurt dan Konspirasi di Balik Lemari Es",
+      "path": "chatgpt/benda/Bayangan/bayangan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.302876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-action-figure.md",
+      "title": "Operasi Misterius Bayangan di Ruang Mainan",
+      "path": "chatgpt/benda/Bayangan/bayangan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.302876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-akrobat.md",
+      "title": "Sirkus Bayangan yang Membingungkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.303967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-akuarium.md",
+      "title": "Bayangan Misterius di Akuarium Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.303967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-album-foto.md",
+      "title": "Album Foto yang Menolak Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.305471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-alien-miskroskopis.md",
+      "title": "Misteri Alien Mikroskopis yang Mengintai Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.305972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-alternatif-dari-internet.md",
+      "title": "Bayangan dan Konspirasi Wi-Fi di Warung Kopi",
+      "path": "chatgpt/benda/Bayangan/bayangan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.305972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-alun-alun.md",
+      "title": "Bayangan Misterius dan Alun-Alun Yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Bayangan/bayangan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.306859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-alur-cerita.md",
+      "title": "Bayangan Misterius di Kota yang Terlalu Sibuk untuk Peduli",
+      "path": "chatgpt/benda/Bayangan/bayangan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.306859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-anggota-DPR.md",
+      "title": "Bayangan yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.307971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-angin-ribut.md",
+      "title": "Konspirasi Bayangan dan Angin Ribut di Kota Tersendu",
+      "path": "chatgpt/benda/Bayangan/bayangan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.307971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-angin.md",
+      "title": "Klub Bayangan dan Angin",
+      "path": "chatgpt/benda/Bayangan/bayangan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.307971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-anjing-laut.md",
+      "title": "Ketika Bayangan dan Anjing Laut Berkonspirasi",
+      "path": "chatgpt/benda/Bayangan/bayangan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.309240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-arsip-digital.md",
+      "title": "Arsip Bayangan yang Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.309240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-arsip-rahasia.md",
+      "title": "Bayangan Dalam Arsip Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.310208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-asam-cuka.md",
+      "title": "Akademi Bayangan dan Asam Cuka",
+      "path": "chatgpt/benda/Bayangan/bayangan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.310764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Bayangan dan Masalah Terang yang Membingungkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.310764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Bayangan yang Selalu Terlambat",
+      "path": "chatgpt/benda/Bayangan/bayangan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.310764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-awan-mendung.md",
+      "title": "Parade Bayangan di Tengah Awan Gelisah",
+      "path": "chatgpt/benda/Bayangan/bayangan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.311766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ayam-goreng.md",
+      "title": "Konferensi Rahasia Bayangan Ayam Goreng",
+      "path": "chatgpt/benda/Bayangan/bayangan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.311766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-badai-salju.md",
+      "title": "Bayangan Yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bayangan/bayangan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.312766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bajak-laut.md",
+      "title": "Bajak Laut yang Takut dengan Bayangannya Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.312766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-baju-baru.md",
+      "title": "Misteri Bayangan yang Memakai Baju Baru",
+      "path": "chatgpt/benda/Bayangan/bayangan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.313778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-baju-bekas.md",
+      "title": "Misteri Besar di Toko Baju Bekas Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.313778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-baju-hazmat.md",
+      "title": "Bayangan yang Disalahpahami",
+      "path": "chatgpt/benda/Bayangan/bayangan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.313778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bakso.md",
+      "title": "Bakso Bayangan dan Misteri di Warung Pak Sastro",
+      "path": "chatgpt/benda/Bayangan/bayangan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.314780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-balsem-gosok.md",
+      "title": "Sekelumit Misteri Bayangan dan Balsem Gosok",
+      "path": "chatgpt/benda/Bayangan/bayangan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.314780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-banjir.md",
+      "title": "Bayangan yang Ketakutan dan Banjir yang Tertunda",
+      "path": "chatgpt/benda/Bayangan/bayangan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.315971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Bayangan yang Dijual dan Mitos Penemuan Paling Tidak Berguna",
+      "path": "chatgpt/benda/Bayangan/bayangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.316480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-barang-retro.md",
+      "title": "Misteri Bayangan Piringan Hitam yang Tidak Pernah Berputar",
+      "path": "chatgpt/benda/Bayangan/bayangan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.316480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-barang-teraneh-yang-dijual-online.md",
+      "title": "Bayangan dan Koleksi Barang Aneh Online",
+      "path": "chatgpt/benda/Bayangan/bayangan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.317781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bedak-talkum.md",
+      "title": "Misteri Bayangan yang Terlalu Bedak",
+      "path": "chatgpt/benda/Bayangan/bayangan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.317781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bekal-makanan.md",
+      "title": "Misteri Bekal Bayangan di Kantor",
+      "path": "chatgpt/benda/Bayangan/bayangan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.317781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bekal-piknik.md",
+      "title": "Seni Bayangan dan Bekal Piknik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.318784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-belalang.md",
+      "title": "Misteri Bayangan yang Tak Patuh dan Belalang yang Berkarakter",
+      "path": "chatgpt/benda/Bayangan/bayangan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.318784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-belanja-bulanan.md",
+      "title": "Bayangan yang Selalu Lapar",
+      "path": "chatgpt/benda/Bayangan/bayangan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.318784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-benda-luar-angkasa-supermassive.md",
+      "title": "Bayangan yang Mengintimidasi Lubang Hitam",
+      "path": "chatgpt/benda/Bayangan/bayangan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.320244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berenang.md",
+      "title": "Bayangan Di Kolam Renang Yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Bayangan/bayangan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.320923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berita-dunia.md",
+      "title": "Investigasi Bayangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.320923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berjalan-mundur.md",
+      "title": "Misteri Langkah Mundur di Kota Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.320923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berkedip.md",
+      "title": "Bayangan yang Kelewat Sibuk dan Mata yang Hobi Berkedip",
+      "path": "chatgpt/benda/Bayangan/bayangan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.321925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berkemah.md",
+      "title": "Bayangan Misterius di Perkemahan Terlarang",
+      "path": "chatgpt/benda/Bayangan/bayangan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.321925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berkeringat.md",
+      "title": "Bayangan Rahasia dan Kompetisi Keringat Terpanas",
+      "path": "chatgpt/benda/Bayangan/bayangan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.322925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-berlari.md",
+      "title": "Kejar-Kejaran Bayangan di Tengah Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.322925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bernyanyi.md",
+      "title": "Bayangan Bernyanyi di Balik Tirai",
+      "path": "chatgpt/benda/Bayangan/bayangan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.323925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bersih-bersih-mingguan.md",
+      "title": "Bayangan yang Tidak Pernah Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.323925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bersin.md",
+      "title": "Misteri Bersin di Balik Panggung Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.323925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-beruang.md",
+      "title": "Bayangan Beruang dan Kompetisi Paling Serius di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.325130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bicara-cepat.md",
+      "title": "Bayangan yang Menuntut Penjelasan",
+      "path": "chatgpt/benda/Bayangan/bayangan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.325130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bintang-jatuh.md",
+      "title": "Bayangan yang Menolak Bersinar",
+      "path": "chatgpt/benda/Bayangan/bayangan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.325130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bintang-laut.md",
+      "title": "Bayangan dan Bintang Laut yang Menyusun Konspirasi di Pantai Tersenyum",
+      "path": "chatgpt/benda/Bayangan/bayangan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.326133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-biografi.md",
+      "title": "Bayangan Yang Menulis Biografi Saya",
+      "path": "chatgpt/benda/Bayangan/bayangan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.326133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-bioluminescence.md",
+      "title": "Festival Cahaya dan Bayangan yang Tak Pernah Dimengerti",
+      "path": "chatgpt/benda/Bayangan/bayangan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.327386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-biskuit.md",
+      "title": "Kejahatan Bayangan dan Biskuit yang Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.327386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bisnis-kripto-abal-abal.md",
+      "title": "Bayangan yang Selalu Terlihat Kaya",
+      "path": "chatgpt/benda/Bayangan/bayangan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.328388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.328725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bonus-pembelian.md",
+      "title": "Bayangan Misterius dan Bonus yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Bayangan/bayangan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.328725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-buah-ara.md",
+      "title": "Misteri Bayangan dan Buah Ara",
+      "path": "chatgpt/benda/Bayangan/bayangan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.329727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-buah-labu.md",
+      "title": "Misteri Bayangan Labu di Desa Langit Mendung",
+      "path": "chatgpt/benda/Bayangan/bayangan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.329727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-buah-segar.md",
+      "title": "Kompetisi Bayangan dan Buah Segar",
+      "path": "chatgpt/benda/Bayangan/bayangan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.330727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-budaya-amerika-americana.md",
+      "title": "Misteri Bayangan di Festival Pai Ceri",
+      "path": "chatgpt/benda/Bayangan/bayangan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.330727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-budaya-jepang.md",
+      "title": "Misteri Bayangan di Festival Tsukimi",
+      "path": "chatgpt/benda/Bayangan/bayangan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.330727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-budaya-mesir-kuno.md",
+      "title": "Misteri Bayangan Firaun yang Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.332122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Bayangan di Ziggurat Tengah Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.332122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-budaya-viking.md",
+      "title": "Bayangan dari Kapak yang Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.332122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Bayangan dan Masalah Pencahayaan",
+      "path": "chatgpt/benda/Bayangan/bayangan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.333122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-bulan-purnama.md",
+      "title": "Malam Penuh Bayangan dan Kue Keju yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Bayangan/bayangan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.333872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-burung-bangau.md",
+      "title": "Strategi Bayangan dan Burung Bangau",
+      "path": "chatgpt/benda/Bayangan/bayangan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.333872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-burung-merak.md",
+      "title": "Misteri Bayangan yang Mengikuti Burung Merak",
+      "path": "chatgpt/benda/Bayangan/bayangan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.333872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-burung-merpati-pos.md",
+      "title": "Bayangan yang Mengantarkan Pesan",
+      "path": "chatgpt/benda/Bayangan/bayangan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.335262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-burung-pemakan-bangkai.md",
+      "title": "Kursus Bayangan dan Pemakan Bangkai",
+      "path": "chatgpt/benda/Bayangan/bayangan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.335262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-burung-unta.md",
+      "title": "Burung Unta dan Konspirasi Bayangan Nasional",
+      "path": "chatgpt/benda/Bayangan/bayangan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.335262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-cabai.md",
+      "title": "Misteri Bayangan Pedas di Warung Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.336605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-catatan-kecil.md",
+      "title": "Misteri Bayangan yang Terlalu Antusias",
+      "path": "chatgpt/benda/Bayangan/bayangan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.336605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-cegukan.md",
+      "title": "Misteri Bayangan yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.337772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Bayangan yang Tertukar di Negeri Cincin",
+      "path": "chatgpt/benda/Bayangan/bayangan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.338779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-cerita-pendek.md",
+      "title": "Bayangan yang Terlalu Pintar untuk Kebaikannya Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.338779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-cerobong-asap.md",
+      "title": "Klub Bayangan Cerobong Asap",
+      "path": "chatgpt/benda/Bayangan/bayangan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.339570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Bayangan dan Wagyu Tak Tertandingi",
+      "path": "chatgpt/benda/Bayangan/bayangan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.339570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-danau.md",
+      "title": "Misteri Bayangan di Danau Lumut",
+      "path": "chatgpt/benda/Bayangan/bayangan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.340603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-daur-ulang.md",
+      "title": "Bayangan di Tempat Sampah yang Menolak Dilupakan",
+      "path": "chatgpt/benda/Bayangan/bayangan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.340603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-desain-font.md",
+      "title": "Misteri Bayangan dan Font Arial yang Menghantui Kafe",
+      "path": "chatgpt/benda/Bayangan/bayangan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.342059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-desain-logo.md",
+      "title": "Bayangan Klien yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Bayangan/bayangan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.342059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-dinding-tembok.md",
+      "title": "Rahasia Bayangan di Balik Dinding Tembok",
+      "path": "chatgpt/benda/Bayangan/bayangan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.342059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-donasisumbangan.md",
+      "title": "Bayangan yang Mengumpulkan Donasi",
+      "path": "chatgpt/benda/Bayangan/bayangan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.343453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-dosen-filsafat.md",
+      "title": "Bayangan Sang Profesor dan Seminar Filsafat yang Penuh Warna",
+      "path": "chatgpt/benda/Bayangan/bayangan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.344029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-drama-berseri.md",
+      "title": "Misteri Bayangan di Balik Drama Serial Tukang Sepatu",
+      "path": "chatgpt/benda/Bayangan/bayangan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.344029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-drama-sekolah.md",
+      "title": "Bayangan yang Tidak Pernah Salah Bicara",
+      "path": "chatgpt/benda/Bayangan/bayangan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.345032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-drum-alat-musik.md",
+      "title": "Kompetisi Bayangan dan Drum di Balik Tirai Kehidupan",
+      "path": "chatgpt/benda/Bayangan/bayangan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.345032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ekonomi-global.md",
+      "title": "Bayangan di Pasar Saham: Sebuah Komedi Gelap Ekonomi Global",
+      "path": "chatgpt/benda/Bayangan/bayangan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.345032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-ensiklopedia.md",
+      "title": "Ensiklopedia Bayangan dan Misteri Perpustakaan Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.346473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-es-krim.md",
+      "title": "Persekongkolan Misterius Bayangan dan Es Krim",
+      "path": "chatgpt/benda/Bayangan/bayangan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.346473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-es-teh.md",
+      "title": "Misteri Bayangan di Balik Es Teh",
+      "path": "chatgpt/benda/Bayangan/bayangan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.347475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-etalase-toko.md",
+      "title": "Bayangan yang Dijual di Toko Biasa Saja",
+      "path": "chatgpt/benda/Bayangan/bayangan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.347818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-fairytaledongeng.md",
+      "title": "Bayangan yang Melawan Kasta Dongeng",
+      "path": "chatgpt/benda/Bayangan/bayangan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.348742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-fans-club.md",
+      "title": "Klub Bayangan yang Terlalu Nyata",
+      "path": "chatgpt/benda/Bayangan/bayangan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.349868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-fenomena-pasang-surut.md",
+      "title": "Bayangan Pasang Surut dan Misteri yang Menyertainya",
+      "path": "chatgpt/benda/Bayangan/bayangan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.349868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-film-berbiaya-murah.md",
+      "title": "Film Bayangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.349868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-film-kartun.md",
+      "title": "Bayangan yang Menuntut Royalti",
+      "path": "chatgpt/benda/Bayangan/bayangan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.351322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-firaun-mesir.md",
+      "title": "Bayangan Sang Firaun yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bayangan/bayangan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.351322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-fosil.md",
+      "title": "Misteri Fosil yang Selalu Mengikuti Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.351322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-funitur-jenis-baru.md",
+      "title": "Kursi Bayangan dan Revolusi Desain",
+      "path": "chatgpt/benda/Bayangan/bayangan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.352324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-galaksi-bintang.md",
+      "title": "Kompetisi Bayangan di Tengah Galaksi",
+      "path": "chatgpt/benda/Bayangan/bayangan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.352324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-game-komputer.md",
+      "title": "Bayangan yang Mengetik Kode",
+      "path": "chatgpt/benda/Bayangan/bayangan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.353762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gang-kecil.md",
+      "title": "Bayangan Misterius di Gang Sempit",
+      "path": "chatgpt/benda/Bayangan/bayangan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.353762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-garam-himalaya.md",
+      "title": "Klub Bayangan dan Garam Himalaya",
+      "path": "chatgpt/benda/Bayangan/bayangan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.353762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gas-mulia.md",
+      "title": "Gas Mulia dan Bayangan yang Membingungkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.355013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gaun-malam.md",
+      "title": "Bayangan di Balik Gaun Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.355013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-gaya-hidup-alternatif.md",
+      "title": "Bayangan dan Kebiasaan yang Tidak Pernah Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.355013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gaya-potongan-rambut.md",
+      "title": "Salon Bayangan dan Misteri Potongan Rambut Tak Kasatmata",
+      "path": "chatgpt/benda/Bayangan/bayangan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.356668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-gedung-bertingkat.md",
+      "title": "Bayangan yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Bayangan/bayangan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.356668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-gelembung-sabun.md",
+      "title": "Kompetisi Nasional Bayangan Sabun",
+      "path": "chatgpt/benda/Bayangan/bayangan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.357670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-geografi.md",
+      "title": "Bayangan yang Tidak Pernah Pergi Liburan",
+      "path": "chatgpt/benda/Bayangan/bayangan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.357670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gerakan-lambat.md",
+      "title": "Bayangan yang Terlalu Antusias",
+      "path": "chatgpt/benda/Bayangan/bayangan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.358497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gerhana-bulan.md",
+      "title": "Malam yang Dirampok Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.358497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-gerimis.md",
+      "title": "Misteri Gerimis dan Bayangan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bayangan/bayangan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.359499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gitar.md",
+      "title": "Bayangan Gitar yang Melarikan Diri",
+      "path": "chatgpt/benda/Bayangan/bayangan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.359499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Bayangan Termegah di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.359499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gosip-selebriti.md",
+      "title": "Skandal Bayangan dan Bisikan di Balik Panggung",
+      "path": "chatgpt/benda/Bayangan/bayangan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.360819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-gunung-berapi.md",
+      "title": "Bayangan Misterius di Kaki Gunung Api",
+      "path": "chatgpt/benda/Bayangan/bayangan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.360819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-halilintar.md",
+      "title": "Bayangan yang Mencuri Halilintar",
+      "path": "chatgpt/benda/Bayangan/bayangan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.361673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-halte-bus.md",
+      "title": "Bayangan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Bayangan/bayangan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.362150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-hantu.md",
+      "title": "Bayangan yang Menolak Diajak Kerja Sama",
+      "path": "chatgpt/benda/Bayangan/bayangan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.362150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-harapan.md",
+      "title": "Bayangan yang Menunggu Harapan di Ujung Jalan",
+      "path": "chatgpt/benda/Bayangan/bayangan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.363043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-harmonika.md",
+      "title": "Bayangan yang Tidak Pernah Mau Main Harmoni",
+      "path": "chatgpt/benda/Bayangan/bayangan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.363043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-harta-karun.md",
+      "title": "Misteri Bayangan di Balik Harta Karun",
+      "path": "chatgpt/benda/Bayangan/bayangan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.363043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-helm.md",
+      "title": "Misteri Helm Anti-Bayangan di Toko Topi Tua",
+      "path": "chatgpt/benda/Bayangan/bayangan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.364418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-hewan-purba.md",
+      "title": "Klub Bayangan Triceratops dan Misteri Cahaya Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.364418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-hujan-es.md",
+      "title": "Hujan Es dan Bayangan Misterius di Taman Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.364418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-hukum-fisika.md",
+      "title": "Bayangan yang Menolak Pulang",
+      "path": "chatgpt/benda/Bayangan/bayangan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.365823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akademi Bayangan dan Alfabet yang Berbicara dengan Isyarat",
+      "path": "chatgpt/benda/Bayangan/bayangan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.366213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-hutan-lebat.md",
+      "title": "Bayangan Misterius di Hutan Lebat dan Permainan Logika",
+      "path": "chatgpt/benda/Bayangan/bayangan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.366213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-hutan-yang-lebat.md",
+      "title": "Misteri Bayangan yang Tak Mau Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.367216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-ikan-asin.md",
+      "title": "Misteri Bayangan dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Bayangan/bayangan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.367216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-ikan-hias.md",
+      "title": "Misteri Bayangan Akuarium dan Klub Ikan Hias yang Super Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.368224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-ikan-hiu.md",
+      "title": "Bayangan dan Hiu yang Kehilangan Tujuan Hidup",
+      "path": "chatgpt/benda/Bayangan/bayangan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.369148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ikan-mas.md",
+      "title": "Bayangan Ikan Mas yang Memecahkan Rekor",
+      "path": "chatgpt/benda/Bayangan/bayangan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.369148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-isi-dompet.md",
+      "title": "Misteri Bayangan yang Terobsesi dengan Isi Dompet",
+      "path": "chatgpt/benda/Bayangan/bayangan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.370376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-isi-kulkas.md",
+      "title": "Misteri Bayangan di Depan Kulkas",
+      "path": "chatgpt/benda/Bayangan/bayangan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.370376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-isyarat-tangan.md",
+      "title": "Petualangan Misterius di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.371283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-iuran-warga.md",
+      "title": "Bayangan yang Tak Pernah Membayar Iuran",
+      "path": "chatgpt/benda/Bayangan/bayangan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.371283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-jalan-buntu.md",
+      "title": "Konspirasi Bayangan yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Bayangan/bayangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.372163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-jasa-pencucian.md",
+      "title": "Bayangan yang Terlalu Bersih",
+      "path": "chatgpt/benda/Bayangan/bayangan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.372649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-jejak-kaki.md",
+      "title": "Jejak Misterius di Trotoar Basah",
+      "path": "chatgpt/benda/Bayangan/bayangan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.373168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-joged-dangdut.md",
+      "title": "Bayang-Bayang di Lantai Dansa",
+      "path": "chatgpt/benda/Bayangan/bayangan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.373168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-junk-food.md",
+      "title": "Bayangan Wajib Bayar di Restoran Tak Kasatmata",
+      "path": "chatgpt/benda/Bayangan/bayangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.373168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kabut-tebal.md",
+      "title": "Misteri Kabut di Lembah Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.374380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kacamata-baca.md",
+      "title": "Bayangan Misterius di Balik Kacamata Baca",
+      "path": "chatgpt/benda/Bayangan/bayangan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.374380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kacamata.md",
+      "title": "Misteri Bayangan di Balik Kacamata Bertutup Mata",
+      "path": "chatgpt/benda/Bayangan/bayangan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.376112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kaligrafi.md",
+      "title": "Misteri Tinta Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.376603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kamus.md",
+      "title": "Kamus Bayangan dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.376603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kantin-sekolah.md",
+      "title": "Misteri Bayangan di Kantin Sekolah",
+      "path": "chatgpt/benda/Bayangan/bayangan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.377499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kantong-baju.md",
+      "title": "Misteri Bayangan di Kantong Baju",
+      "path": "chatgpt/benda/Bayangan/bayangan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.378209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kapal-karam.md",
+      "title": "Misteri Bayangan di Pulau Tanpa Nama",
+      "path": "chatgpt/benda/Bayangan/bayangan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.378209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kapal-pesiar.md",
+      "title": "Kapal Pesiar Bayangan dan Misteri di Dermaga 13",
+      "path": "chatgpt/benda/Bayangan/bayangan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.378209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kapal-selam.md",
+      "title": "Kapal Selam dan Bayangan Misterius di Dasar Danau",
+      "path": "chatgpt/benda/Bayangan/bayangan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.379638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-karakter-NPC.md",
+      "title": "Bayangan yang Lupa Pulang dan NPC yang Terlalu Serius",
+      "path": "chatgpt/benda/Bayangan/bayangan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.380068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Bayangan Tanpa Jati Diri",
+      "path": "chatgpt/benda/Bayangan/bayangan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.380068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-keadaan-distopia.md",
+      "title": "Bayangan yang Berbisik di Kota Tanpa Matahari",
+      "path": "chatgpt/benda/Bayangan/bayangan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.380952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-keadaan-utopia.md",
+      "title": "Kota Bayangan dan Layanan Utopia",
+      "path": "chatgpt/benda/Bayangan/bayangan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.380952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kebahagiaan.md",
+      "title": "Bayangan yang Mendadak Terang",
+      "path": "chatgpt/benda/Bayangan/bayangan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.380952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kebijakan-pajak-baru.md",
+      "title": "Pajak Bayangan dan Kekacauan di Kantor Pajak",
+      "path": "chatgpt/benda/Bayangan/bayangan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.382237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kebingungan.md",
+      "title": "Bayangan yang Terlalu Pintar untuk Dibiarkan Begitu Saja",
+      "path": "chatgpt/benda/Bayangan/bayangan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.383239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kebosanan.md",
+      "title": "Bayangan yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Bayangan/bayangan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.383239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kebun-sayur.md",
+      "title": "Misteri Bayangan yang Mencuri Bayam",
+      "path": "chatgpt/benda/Bayangan/bayangan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.383239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kecambah.md",
+      "title": "Misteri Kecambah Bayangan di Balik Jendela",
+      "path": "chatgpt/benda/Bayangan/bayangan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.384580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kedinginan.md",
+      "title": "Bayangan yang Membeku di Kedai Kopi Dingin",
+      "path": "chatgpt/benda/Bayangan/bayangan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.384580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kegalauan.md",
+      "title": "Bayangan yang Galau dan Filosofi Lampu Jalan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.385582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kegiatan-merambah-pantai.md",
+      "title": "Misteri di Pantai Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.385917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kehabisan-persediaan.md",
+      "title": "Bayangan Panjang di Tengah Kekosongan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.385917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kehausan.md",
+      "title": "Bayangan di Kafe Matahari Terik",
+      "path": "chatgpt/benda/Bayangan/bayangan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.386919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kehidupan-santai.md",
+      "title": "Bayangan yang Selalu Santai",
+      "path": "chatgpt/benda/Bayangan/bayangan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.387278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kekenyangan.md",
+      "title": "Bayangan yang Melahap Kekenyangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.387278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kelaparan.md",
+      "title": "Bayangan yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Bayangan/bayangan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.387278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kelelawar.md",
+      "title": "Konspirasi Bayangan dan Kelelawar di Balik Malam yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Bayangan/bayangan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.388280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang Bayangan di Pantai Janggal",
+      "path": "chatgpt/benda/Bayangan/bayangan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.388280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kendang-alat-musik.md",
+      "title": "Festival Bayangan dan Kendang yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.388280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kepanasan.md",
+      "title": "Misteri Bayangan Panas di Taman Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.389574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kepiting.md",
+      "title": "Keajaiban Kepiting Bayangan di Pantai Pasir Kelabu",
+      "path": "chatgpt/benda/Bayangan/bayangan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.390347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Bayangan Kerang di Pantai Kesunyian",
+      "path": "chatgpt/benda/Bayangan/bayangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.390347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-keripik.md",
+      "title": "Misteri Keripik di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.391350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kerupuk.md",
+      "title": "Kerupuk Bayangan dan Masalah Filsafat Sore Hari",
+      "path": "chatgpt/benda/Bayangan/bayangan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.391785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kesepian.md",
+      "title": "Bayangan yang Kehilangan Tuannya",
+      "path": "chatgpt/benda/Bayangan/bayangan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.391785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kisah-petualangan.md",
+      "title": "Bayangan yang Menghilang dan Komplotan Misteri",
+      "path": "chatgpt/benda/Bayangan/bayangan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.391785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kliping-berita.md",
+      "title": "Bayangan yang Menuntut Hak dan Kliping Berita yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Bayangan/bayangan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.392787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-koboi.md",
+      "title": "Bayangan Misterius di Kota Tumbleweed",
+      "path": "chatgpt/benda/Bayangan/bayangan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.392787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-koleksi-perangko.md",
+      "title": "Misteri Bayangan dan Klub Filateli Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.392787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kombinasi-warna.md",
+      "title": "Kacau Balau di Balik Toko Cat",
+      "path": "chatgpt/benda/Bayangan/bayangan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.394417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-komputer-kuantum.md",
+      "title": "Bayangan yang Tahu Segalanya",
+      "path": "chatgpt/benda/Bayangan/bayangan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.394417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kopi-instan.md",
+      "title": "Secangkir Kopi dan Bayangan Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.395580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kosmetik.md",
+      "title": "Bayang-Bayang di Balik Industri Kosmetik",
+      "path": "chatgpt/benda/Bayangan/bayangan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.396425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kota-bawah-tanah.md",
+      "title": "Misteri Bayangan di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Bayangan/bayangan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.396899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kriteria-barang-mewah.md",
+      "title": "Klub Bayangan dan Perburuan Barang Mewah",
+      "path": "chatgpt/benda/Bayangan/bayangan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.396899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kuda-terbang.md",
+      "title": "Kuda Terbang di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.397901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kuliner-ekstrim.md",
+      "title": "Bayangan Supaya Renyah",
+      "path": "chatgpt/benda/Bayangan/bayangan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.397901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-kunang-kunang.md",
+      "title": "Cahaya Rahasia di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.397901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kura-kura.md",
+      "title": "Bayangan Misterius di Atas Cangkang",
+      "path": "chatgpt/benda/Bayangan/bayangan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.399256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-kursi-yg-nyaman.md",
+      "title": "Konspirasi Kursi Nyaman",
+      "path": "chatgpt/benda/Bayangan/bayangan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.399256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-lagu-pengantar-tidur.md",
+      "title": "Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.399256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-lampu-hemat-energi.md",
+      "title": "Misteri Bayangan di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Bayangan/bayangan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.400513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lapangan-kosong.md",
+      "title": "Misteri Bayangan Abadi di Lapangan Sepakbola Desa Kosong",
+      "path": "chatgpt/benda/Bayangan/bayangan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.400513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lauk-pauk.md",
+      "title": "Bayangan yang Menjadi Detektif Lauk Pauk",
+      "path": "chatgpt/benda/Bayangan/bayangan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.401515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-laut-dalam.md",
+      "title": "Misteri Bayangan yang Menolak Redup di Laut Dalam",
+      "path": "chatgpt/benda/Bayangan/bayangan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.401515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-lelucon.md",
+      "title": "Bayangan di Balik Lelucon Kopi Pahit",
+      "path": "chatgpt/benda/Bayangan/bayangan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.401515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lemari-besi.md",
+      "title": "Misteri Bayangan yang Tidak Berperilaku Baik",
+      "path": "chatgpt/benda/Bayangan/bayangan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.402515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-libur-panjang.md",
+      "title": "Liburan Panjang dan Bayangan yang Memiliki Kontrak Kerja",
+      "path": "chatgpt/benda/Bayangan/bayangan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.402515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Bayangan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Bayangan/bayangan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.402515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lukisan-abstrak.md",
+      "title": "Bayangan yang Enggan dan Galeri Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.403775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lukisan-gua.md",
+      "title": "Misteri Bayangan yang Melukis Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.403775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-lumba-lumba.md",
+      "title": "Misteri Bayangan yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Bayangan/bayangan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.405112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-lupa.md",
+      "title": "Misteri Bayangan yang Melupakan Tugasnya",
+      "path": "chatgpt/benda/Bayangan/bayangan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.405112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-makan.md",
+      "title": "Restoran Bayangan dan Masalah Makan Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.405112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-makanan-fermentasi.md",
+      "title": "Restoran Bayangan dan Filosofi Kimchi yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Bayangan/bayangan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.406112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-mandi.md",
+      "title": "Rahasia Gelap di Kamar Mandi Kecil",
+      "path": "chatgpt/benda/Bayangan/bayangan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.406112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-manusia-masa-depan.md",
+      "title": "Bayangan dalam Kehidupan Masa Depan yang Tidak Sebegitu Cerah",
+      "path": "chatgpt/benda/Bayangan/bayangan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.406112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-manusia-purba.md",
+      "title": "Bayangan yang Salah Kaprah",
+      "path": "chatgpt/benda/Bayangan/bayangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.407362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-marketing.md",
+      "title": "Kampanye Iklan Bayangan yang Menghebohkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.408466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-martabak.md",
+      "title": "Rahasia Bayangan dan Martabak Terhebat di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.408466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-mata-uang-kuno.md",
+      "title": "Persekutuan Misterius Tukang Bayangan dan Koin-Koin Antik",
+      "path": "chatgpt/benda/Bayangan/bayangan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.408466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-matahari-terbenam.md",
+      "title": "Bayangan yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.409468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-matahari-terbit.md",
+      "title": "Bayangan yang Menolak Pensiun",
+      "path": "chatgpt/benda/Bayangan/bayangan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.409468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-matematika.md",
+      "title": "Misteri Bayangan yang Tidak Bisa Dihitung",
+      "path": "chatgpt/benda/Bayangan/bayangan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.410702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-memasak.md",
+      "title": "Bayangan di Dapur Tersembunyi",
+      "path": "chatgpt/benda/Bayangan/bayangan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.410702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-membaca-terbalik.md",
+      "title": "Misteri Bayangan di Perpustakaan Terbalik",
+      "path": "chatgpt/benda/Bayangan/bayangan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.412110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-membaca.md",
+      "title": "Bayangan yang Membaca Buku Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.413112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-mengantuk.md",
+      "title": "Bayangan yang Terlalu Sibuk untuk Mengantuk",
+      "path": "chatgpt/benda/Bayangan/bayangan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.413112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-mengetik.md",
+      "title": "Kepanikan di Kantor Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.413112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-menguap-ngantuk.md",
+      "title": "Bayangan Yang Mengantuk dan Klub Diskusi Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.414539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-mental-baja.md",
+      "title": "Bayangan yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.414539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-mikroskop.md",
+      "title": "Misteri Bayangan Mikro yang Mengguncang Komunitas Kecil",
+      "path": "chatgpt/benda/Bayangan/bayangan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.414539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-mimpi-buruk.md",
+      "title": "Bayangan yang Terlalu Banyak dan Mimpi Buruk yang Meminta Kontrak",
+      "path": "chatgpt/benda/Bayangan/bayangan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.416111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-mimpi.md",
+      "title": "Bayangan yang Berdebat dengan Mimpi",
+      "path": "chatgpt/benda/Bayangan/bayangan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.416615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-miniatur-hewan-plastik.md",
+      "title": "Bayang-Bayang Miniatur dan Misteri Kompetisi Plastik",
+      "path": "chatgpt/benda/Bayangan/bayangan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.417692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-minuman-non-alkohol.md",
+      "title": "Minuman Bayangan dan Rahasia Cafe Tak Terlihat",
+      "path": "chatgpt/benda/Bayangan/bayangan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.417692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-minuman-soda.md",
+      "title": "Bayangan dan Soda yang Tidak Pernah Berbohong",
+      "path": "chatgpt/benda/Bayangan/bayangan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.418720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Bayangan Yang Terlalu Aktif",
+      "path": "chatgpt/benda/Bayangan/bayangan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.418720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-monitor-CRT-hitam-putih.md",
+      "title": "Bayangan yang Mengontrol Dunia CRT",
+      "path": "chatgpt/benda/Bayangan/bayangan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.419733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-msg-monosodium-glutamat.md",
+      "title": "Konspirasi di Balik Bayangan dan MSG",
+      "path": "chatgpt/benda/Bayangan/bayangan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.419733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-mumi-mesir.md",
+      "title": "Bayangan yang Terjebak Kontrak Kerja dengan Mumi Mesir",
+      "path": "chatgpt/benda/Bayangan/bayangan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.419733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-musik-instrumental.md",
+      "title": "Simfoni Bayangan di Aula Rebutan",
+      "path": "chatgpt/benda/Bayangan/bayangan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.420754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-musim-gugur.md",
+      "title": "Bayangan Misterius di Tepi Dedalu",
+      "path": "chatgpt/benda/Bayangan/bayangan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.420754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-nada-musik.md",
+      "title": "Orkestra Bayangan Dan Konduktor Yang Tidak Suka Musik",
+      "path": "chatgpt/benda/Bayangan/bayangan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.421798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-nafsu-makan.md",
+      "title": "Restoran Bayangan dan Perut yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Bayangan/bayangan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.421798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-nasi.md",
+      "title": "Bayangan yang Mengintai di Meja Makan",
+      "path": "chatgpt/benda/Bayangan/bayangan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.423148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-naskah-kuno.md",
+      "title": "Bayangan Misterius di Perpustakaan Tertutup",
+      "path": "chatgpt/benda/Bayangan/bayangan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.423148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-nelayan.md",
+      "title": "Bayang-Bayang di Dermaga",
+      "path": "chatgpt/benda/Bayangan/bayangan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.424150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-nostalgia.md",
+      "title": "Bayangan Masa Lalu yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Bayangan/bayangan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.424520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-novel-klasik.md",
+      "title": "Bayangan yang Membaca Jane Austen",
+      "path": "chatgpt/benda/Bayangan/bayangan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.424520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-obat-batuk-sirup.md",
+      "title": "Bayangan yang Menghilang di Apotek Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.425521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-obat-nyamuk.md",
+      "title": "Bayangan Misterius di Balik Asap Obat Nyamuk",
+      "path": "chatgpt/benda/Bayangan/bayangan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.425521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-olahraga-tinju.md",
+      "title": "Misteri Bayangan di Arena Tinju",
+      "path": "chatgpt/benda/Bayangan/bayangan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.425521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-otak-yang-cerdas.md",
+      "title": "Misteri Bayangan yang Pintar Menyelesaikan Masalah",
+      "path": "chatgpt/benda/Bayangan/bayangan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.426850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Kura-Kura Bayangan di Bukit Sepi",
+      "path": "chatgpt/benda/Bayangan/bayangan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.427275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-papan-reklame.md",
+      "title": "Bayangan yang Tertinggal di Papan Reklame",
+      "path": "chatgpt/benda/Bayangan/bayangan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.427275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-paracetamol.md",
+      "title": "Bayangan Misterius dan Paracetamol",
+      "path": "chatgpt/benda/Bayangan/bayangan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.428191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pasar-tradisional.md",
+      "title": "Pasar Bayangan dan Keajaiban Pedagang Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.428191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pedang-plastik.md",
+      "title": "Duel di Balik Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.429111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pejalan-kaki.md",
+      "title": "Bayangan yang Selalu Berjalan Lebih Cepat",
+      "path": "chatgpt/benda/Bayangan/bayangan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.429583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore yang Terjebak Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.429583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pembaca-berita.md",
+      "title": "Bayangan Misterius di Studio Berita",
+      "path": "chatgpt/benda/Bayangan/bayangan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.430585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-penemuan-bersejarah.md",
+      "title": "Misteri Bayangan di Balik Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Bayangan/bayangan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.430585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pengetahuan-trivia.md",
+      "title": "Bayangan di Balik Balapan Trivial",
+      "path": "chatgpt/benda/Bayangan/bayangan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.430585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-penggemukan-ternak.md",
+      "title": "Peternakan Bayangan dan Misteri Sapi Tambun",
+      "path": "chatgpt/benda/Bayangan/bayangan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.432047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-penghuni-apartemen.md",
+      "title": "Bayangan Misterius dan Penghuni Apartemen yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.432870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-penghuni-gua.md",
+      "title": "Misteri Bayangan di Gua Penghuni Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.433358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-penjual-kaki-lima.md",
+      "title": "Bayangan Misterius dan Kehebohan Penjual Kaki Lima",
+      "path": "chatgpt/benda/Bayangan/bayangan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.433826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-penyakit-karangan.md",
+      "title": "Bayangan yang Sakit dan Dokter yang Bingung",
+      "path": "chatgpt/benda/Bayangan/bayangan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.434299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-penyu.md",
+      "title": "Bayangan Penyu dan Misteri Kursi Pantai yang Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.434780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-perang-makanan.md",
+      "title": "Festival Bayangan dan Makaroni Terbang",
+      "path": "chatgpt/benda/Bayangan/bayangan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.434780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Misteri Bayangan yang Keras Kepala",
+      "path": "chatgpt/benda/Bayangan/bayangan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.436050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perbaikan-jalan.md",
+      "title": "Bayangan dan Lubang Jalan yang Hampir Memiliki Rasa Humor Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.436050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perbaikan-rumah.md",
+      "title": "Ketukan Palu dan Bayangan yang Mengkhianati",
+      "path": "chatgpt/benda/Bayangan/bayangan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.437515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Bayangan dan Jalan yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Bayangan/bayangan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.437515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perikanan.md",
+      "title": "Bayangan di Balik Kolam Ikan",
+      "path": "chatgpt/benda/Bayangan/bayangan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.438408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perisa-makanan-buatan.md",
+      "title": "Bayangan Rasa dan Aroma yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Bayangan/bayangan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.438886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-perjalaman-antariksa.md",
+      "title": "Bayangan yang Tak Pernah Tertinggal",
+      "path": "chatgpt/benda/Bayangan/bayangan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.438886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perjalanan-darat.md",
+      "title": "Bayangan yang Terlambat Tiba di Tujuan",
+      "path": "chatgpt/benda/Bayangan/bayangan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.439861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-perjalanan-laut.md",
+      "title": "Bayangan Kapten dan Misteri Lautan",
+      "path": "chatgpt/benda/Bayangan/bayangan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.440338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-perjalanan-udara.md",
+      "title": "Bayangan yang Kehilangan Tujuannya di Penerbangan 732",
+      "path": "chatgpt/benda/Bayangan/bayangan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.440338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-permainan-kartu.md",
+      "title": "Turnamen Bayangan dan Kartu di Ruang Bawah Tanah Kebingungan",
+      "path": "chatgpt/benda/Bayangan/bayangan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.441340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-permainan-sulap.md",
+      "title": "Bayangan yang Licik dan Sulap Berkelas di Balai Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.441340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga Bayangan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Bayangan/bayangan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.441340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-permen-coklat.md",
+      "title": "Bayangan yang Lebih Gelap dari Coklat",
+      "path": "chatgpt/benda/Bayangan/bayangan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.442756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-permen-rasa-baru.md",
+      "title": "Rahasia Bayangan dan Permen Rasa Kelelawar",
+      "path": "chatgpt/benda/Bayangan/bayangan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.442756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-persaingan-antar-kementrian.md",
+      "title": "Bayangan di Balik Meja: Intrik Kementerian yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.443615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Bayangan yang Mengubah Fauna",
+      "path": "chatgpt/benda/Bayangan/bayangan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.443615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Akademi Bayangan dan Tumbuhan Silang",
+      "path": "chatgpt/benda/Bayangan/bayangan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.444596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pesawat-antik.md",
+      "title": "Bayangan Misterius dan Pesawat Antik",
+      "path": "chatgpt/benda/Bayangan/bayangan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.445071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pesta-tidak-jelas.md",
+      "title": "Bayangan-Bayangan yang Tak Diundang",
+      "path": "chatgpt/benda/Bayangan/bayangan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.445548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-peta-dunia.md",
+      "title": "Ketika Bayangan Memimpin Peta Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.445548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-petir-menyambar.md",
+      "title": "Pesta Kilat dan Bayangan Misterius di Balik Bukit",
+      "path": "chatgpt/benda/Bayangan/bayangan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.445548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-piano.md",
+      "title": "Konser Bayangan di Balik Piano",
+      "path": "chatgpt/benda/Bayangan/bayangan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.446760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pikiran.md",
+      "title": "Misteri Pikiran dan Bayangan dalam Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Bayangan/bayangan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.446760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pintu-gerbang.md",
+      "title": "Misteri Bayangan di Gerbang Timur",
+      "path": "chatgpt/benda/Bayangan/bayangan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.447991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-piring-terbang.md",
+      "title": "Rahasia Bayangan yang Membenci Piring Terbang",
+      "path": "chatgpt/benda/Bayangan/bayangan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.447991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pisau.md",
+      "title": "Bayangan Pisau di Balik Tirai Dapur",
+      "path": "chatgpt/benda/Bayangan/bayangan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.447991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pistol-air.md",
+      "title": "Konspirasi Bayangan dan Pistol Air Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.449414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-pizza.md",
+      "title": "Pizza Bayangan dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.449414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-plester-luka.md",
+      "title": "Bayangan yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Bayangan/bayangan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.450535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pohon-tertinggi.md",
+      "title": "Bayangan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Bayangan/bayangan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.450535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-politik-nasional.md",
+      "title": "Demokrasi Dalam Bayang-Bayang",
+      "path": "chatgpt/benda/Bayangan/bayangan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.450535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pomade.md",
+      "title": "Bayangan Licin dan Pomade Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.452086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-poster-pengumuman.md",
+      "title": "Bayangan yang Hilang dan Poster Pengumuman Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.452086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-printer-makanan-3D.md",
+      "title": "Restoran Bayangan dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Bayangan/bayangan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.452977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-procrastination.md",
+      "title": "Bayangan yang Terjebak Deadline",
+      "path": "chatgpt/benda/Bayangan/bayangan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.453602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-protein-shake.md",
+      "title": "Bayangan yang Mengikuti Diet Tinggi Protein",
+      "path": "chatgpt/benda/Bayangan/bayangan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.453602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-pupuk-kandang.md",
+      "title": "Misteri Bayangan di Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Bayangan/bayangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.453602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-putri-duyung.md",
+      "title": "Bayangan yang Tidak Mau Diikutkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.455010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rakit.md",
+      "title": "Misteri Bayangan di Danau Kecil",
+      "path": "chatgpt/benda/Bayangan/bayangan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.455010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-rambu-lalu-lintas-baru.md",
+      "title": "Misteri di Balik Rambu Lalu Lintas Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.456089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rambut-palsu.md",
+      "title": "Salon Bayangan dan Rambut Palsu",
+      "path": "chatgpt/benda/Bayangan/bayangan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.456089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ramuan-minuman.md",
+      "title": "Barisan Bayangan dan Ramuan Misterius",
+      "path": "chatgpt/benda/Bayangan/bayangan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.456994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ransum-makanan.md",
+      "title": "Misteri Bayangan di Balik Ransum Makanan",
+      "path": "chatgpt/benda/Bayangan/bayangan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.456994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-rasa-malas.md",
+      "title": "Bayangan Yang Lebih Malas Daripada Dirimu",
+      "path": "chatgpt/benda/Bayangan/bayangan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.457872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-rasa-penasaran.md",
+      "title": "Bayangan Misterius di Balik Tirai",
+      "path": "chatgpt/benda/Bayangan/bayangan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.457872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rasi-bintang.md",
+      "title": "Rahasia Bayangan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Bayangan/bayangan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.457872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-rawa-yang-seram.md",
+      "title": "Misteri Bayangan di Rawa Lelembut",
+      "path": "chatgpt/benda/Bayangan/bayangan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.458874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rejeki-nomplok.md",
+      "title": "Bayangan Si Kaya Mendadak",
+      "path": "chatgpt/benda/Bayangan/bayangan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.458874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-reklamasi-pantai.md",
+      "title": "Pantai Bayang-Bayang dan Misteri Pasir yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Bayangan/bayangan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.460076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rempah-rempah.md",
+      "title": "Misteri Bayangan di Dapur Rempah",
+      "path": "chatgpt/benda/Bayangan/bayangan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.460076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rental-kendaraan-aneh.md",
+      "title": "Bayangan Misterius dan Rental Kendaraan Truk Sepatu",
+      "path": "chatgpt/benda/Bayangan/bayangan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.460076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Bayangan yang Mencurigakan",
+      "path": "chatgpt/benda/Bayangan/bayangan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.461550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-restoran.md",
+      "title": "Restoran Bayangan dan Seni Kuliner yang Tak Terlihat",
+      "path": "chatgpt/benda/Bayangan/bayangan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.461550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Bayangan dan Gmail Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.462654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-robot.md",
+      "title": "Bayangan yang Tidak Pernah Ada di Manual Robotika",
+      "path": "chatgpt/benda/Bayangan/bayangan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.462654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-rumah-kosong.md",
+      "title": "Misteri Bayangan yang Lebih Sibuk daripada Pemiliknya",
+      "path": "chatgpt/benda/Bayangan/bayangan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.464137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-rusa.md",
+      "title": "Bayangan Rusa dalam Kejadian yang Tidak Pernah Dibayangkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.464137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sambal-pedas.md",
+      "title": "Misteri Bayangan Panas di Warung Pak Joni",
+      "path": "chatgpt/benda/Bayangan/bayangan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.465153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Bayangan yang Menolak Menyerah",
+      "path": "chatgpt/benda/Bayangan/bayangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.465153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sarung-tangan.md",
+      "title": "Bayangan Sarung Tangan dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.466202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-science-fiction.md",
+      "title": "Bayangan yang Mengetik Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.466678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sejarah.md",
+      "title": "Misteri Bayangan di Balik Penggiling Kopi Tua",
+      "path": "chatgpt/benda/Bayangan/bayangan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.467179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Bayangan dan Seni Kejahatan Tingkat Lanjut",
+      "path": "chatgpt/benda/Bayangan/bayangan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.467709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-selfie.md",
+      "title": "Bayangan yang Tertukar di Dunia Selfie",
+      "path": "chatgpt/benda/Bayangan/bayangan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.467709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-semak-belukar.md",
+      "title": "Misteri Bayangan yang Selalu Tertinggal",
+      "path": "chatgpt/benda/Bayangan/bayangan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.468599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-semboyan-perusahaan.md",
+      "title": "Strategi Bayangan Perusahaan dan Semboyan yang Terlalu Serius",
+      "path": "chatgpt/benda/Bayangan/bayangan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.469083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-senapan-mainan.md",
+      "title": "Detektif Bayangan dan Senapan Mainan",
+      "path": "chatgpt/benda/Bayangan/bayangan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.469083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-seniman-jalanan.md",
+      "title": "Bayangan yang Selalu Membayar Parkir",
+      "path": "chatgpt/benda/Bayangan/bayangan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.470084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sepatu-berhak-tinggi.md",
+      "title": "Bayangan yang Selalu Memilih Sepatu Sendiri",
+      "path": "chatgpt/benda/Bayangan/bayangan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.470084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Bayangan Antar Desa",
+      "path": "chatgpt/benda/Bayangan/bayangan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.470084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Bayangan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bayangan/bayangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.471084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-serangan-hama.md",
+      "title": "Bayangan Misterius dan Strategi Melawan Tikus",
+      "path": "chatgpt/benda/Bayangan/bayangan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.471084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-serangga.md",
+      "title": "Bayangan Misterius dan Klub Serangga Malam Hari",
+      "path": "chatgpt/benda/Bayangan/bayangan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.471084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-siaran-radio.md",
+      "title": "Bayangan Misterius dan Frekuensi Radio yang Mengganggu",
+      "path": "chatgpt/benda/Bayangan/bayangan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.472385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sinar-laser.md",
+      "title": "Bayangan yang Kabur dan Sinar Laser yang Sok Tahu",
+      "path": "chatgpt/benda/Bayangan/bayangan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.473099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-singkongubi.md",
+      "title": "Misteri Bayangan Ubi yang Tidak Pernah Tumbuh",
+      "path": "chatgpt/benda/Bayangan/bayangan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.473099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sinyal-asap.md",
+      "title": "Operasi Bayangan dan Asap",
+      "path": "chatgpt/benda/Bayangan/bayangan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.473099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sirkus.md",
+      "title": "Bayangan Misterius dan Sirkus yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.474100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sistem-operasi-DOS.md",
+      "title": "Bayangan yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Bayangan/bayangan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.474100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sketsa-wajah.md",
+      "title": "Pelukis Bayangan dan Misteri Sketsa Wajah yang Tertukar",
+      "path": "chatgpt/benda/Bayangan/bayangan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.474100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-skripsi-mahasiswa.md",
+      "title": "Bayangan Skripsi dan Jurusan Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Bayangan/bayangan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.475674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-soto-jenis-baru.md",
+      "title": "Rahasia Soto Bayangan di Warung Pak Guntur",
+      "path": "chatgpt/benda/Bayangan/bayangan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.476390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sound-effects.md",
+      "title": "Bayangan Misterius dan Konser Suara yang Tak Terlihat",
+      "path": "chatgpt/benda/Bayangan/bayangan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.477682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-spidol-warna.md",
+      "title": "Misteri Bayangan di Balik Dinding Pelangi",
+      "path": "chatgpt/benda/Bayangan/bayangan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.477682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-studi-tur-murid-murid-SD.md",
+      "title": "Bayangan Misterius di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Bayangan/bayangan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.477682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Anjing yang Tidak Ada Anjingnya",
+      "path": "chatgpt/benda/Bayangan/bayangan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.478685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-suara-bising.md",
+      "title": "Bayangan yang Terlalu Berisik",
+      "path": "chatgpt/benda/Bayangan/bayangan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.478685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-suara-jangkrik.md",
+      "title": "Bayangan Buronan dan Konser Jangkrik Yang Aneh",
+      "path": "chatgpt/benda/Bayangan/bayangan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.479974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sumber-energi.md",
+      "title": "Energi Bayangan dan Penemuan yang Salah Kaprah",
+      "path": "chatgpt/benda/Bayangan/bayangan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.480473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sumpit.md",
+      "title": "Misteri Bayangan Sempurna di Restoran Cina",
+      "path": "chatgpt/benda/Bayangan/bayangan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.480473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-sungai.md",
+      "title": "Bayangan yang Tidak Pernah Terlambat",
+      "path": "chatgpt/benda/Bayangan/bayangan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.481476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-sunyi-senyap.md",
+      "title": "Bayangan yang Tak Mau Berpisah",
+      "path": "chatgpt/benda/Bayangan/bayangan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.481888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-supermarket.md",
+      "title": "Bayangan di Rak Diskon",
+      "path": "chatgpt/benda/Bayangan/bayangan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.481888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-supernova-bintang.md",
+      "title": "Supernova di Ruang Tamu dan Bayangan yang Tersinggung",
+      "path": "chatgpt/benda/Bayangan/bayangan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.482771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-surat-dalam-botol.md",
+      "title": "Bayangan yang Memiliki Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.482771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-surplus-panen.md",
+      "title": "Panen Bayangan yang Tak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.482771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-suvenir-wisata.md",
+      "title": "Misteri Bayangan yang Hobi Belanja",
+      "path": "chatgpt/benda/Bayangan/bayangan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.483978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-taman-bunga-liar.md",
+      "title": "Bayangan yang Lupa Pulang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Bayangan/bayangan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.483978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tambak-ikan.md",
+      "title": "Bayangan Misterius di Tambak Agung",
+      "path": "chatgpt/benda/Bayangan/bayangan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.484985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tanaman-karnivora.md",
+      "title": "Misteri Bayangan dan Tanaman yang Haus Perhatian",
+      "path": "chatgpt/benda/Bayangan/bayangan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.485460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tanaman-langka.md",
+      "title": "Ketika Bayangan Menjadi Ahli Botani",
+      "path": "chatgpt/benda/Bayangan/bayangan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.485958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Bayangan di Lembah Klorofil",
+      "path": "chatgpt/benda/Bayangan/bayangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.485958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tanda-baca-tambahan.md",
+      "title": "Misteri Bayangan dan Tanda Baca Aneh di Perpustakaan Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.486838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan Bayangan",
+      "path": "chatgpt/benda/Bayangan/bayangan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.486838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tarian-hujan.md",
+      "title": "Rahasia Klub Bayangan dan Hujan",
+      "path": "chatgpt/benda/Bayangan/bayangan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.486838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tas-belanja.md",
+      "title": "Bayangan Misterius dan Tas Belanja yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Bayangan/bayangan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.487981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tata-bahasa.md",
+      "title": "Bayangan di Balik Tata Bahasa",
+      "path": "chatgpt/benda/Bayangan/bayangan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.487981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-teka-teki.md",
+      "title": "Bayangan yang Tahu Segalanya",
+      "path": "chatgpt/benda/Bayangan/bayangan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.489176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-telegram.md",
+      "title": "Misteri Telegram Bayangan yang Menghilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.489884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-telepati.md",
+      "title": "Rahasia Kopi Bayangan dan Klub Telepati Tengah Malam",
+      "path": "chatgpt/benda/Bayangan/bayangan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.489884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi yang Tidak Pernah Terlihat",
+      "path": "chatgpt/benda/Bayangan/bayangan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.491090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tenaga-nuklir.md",
+      "title": "Misteri Bayangan Nuklir di Balik Pembangkit Listrik Kota Kecil",
+      "path": "chatgpt/benda/Bayangan/bayangan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.491570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-teropong.md",
+      "title": "Misteri Bayangan Yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Bayangan/bayangan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.492051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tersandung.md",
+      "title": "Kejadian Bayangan yang Memutarbalikkan Logika",
+      "path": "chatgpt/benda/Bayangan/bayangan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.492051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tidur.md",
+      "title": "Bayangan Di Antara Tidur dan Lelah",
+      "path": "chatgpt/benda/Bayangan/bayangan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.493179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-toko-buku-loak.md",
+      "title": "Misteri Bayangan dan Toko Buku yang Tidak Laku",
+      "path": "chatgpt/benda/Bayangan/bayangan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.493710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-tokoh-figuran.md",
+      "title": "Bayangan Misterius di Balik Restoran Pancake",
+      "path": "chatgpt/benda/Bayangan/bayangan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.494904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Bayangan Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.494904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-traktiran.md",
+      "title": "Bayangan Misterius dan Traktiran yang Membingungkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.494904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-traktor.md",
+      "title": "Bayangan Traktor dan Misteri Ladang Hilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.496384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-trenggiling.md",
+      "title": "Misteri Bayangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Bayangan/bayangan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.496384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-tulisan-sandi.md",
+      "title": "Bayangan Misterius di Balik Kode Rahasia",
+      "path": "chatgpt/benda/Bayangan/bayangan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.497512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-turis-dari-planet-lain.md",
+      "title": "Misteri Bayangan di Taman Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.497512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-udara-pegunungan.md",
+      "title": "Dilema Kabut dan Bayangan yang Terlalu Bersemangat di Pegunungan",
+      "path": "chatgpt/benda/Bayangan/bayangan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.498346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-ukiran-tangan.md",
+      "title": "Misteri Bayangan dan Pengukir Terkutuk",
+      "path": "chatgpt/benda/Bayangan/bayangan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.498346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-vampir.md",
+      "title": "Bayangan yang Lebih Pintar dari Vampir",
+      "path": "chatgpt/benda/Bayangan/bayangan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.498346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-vitamin-C.md",
+      "title": "Misteri Bayangan Jeruk dan Vitamin C yang Menghilang",
+      "path": "chatgpt/benda/Bayangan/bayangan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.499664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-waktu.md",
+      "title": "Jam Bayangan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Bayangan/bayangan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.499664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-warung-pojok.md",
+      "title": "Bayangan Konspirasi di Warung Pojok",
+      "path": "chatgpt/benda/Bayangan/bayangan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.499664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Bayangan di Malam Purnama",
+      "path": "chatgpt/benda/Bayangan/bayangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.500665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-wisata-alam.md",
+      "title": "Wisata Alam dan Misteri Bayangan yang Memusingkan",
+      "path": "chatgpt/benda/Bayangan/bayangan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.500665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bayangan-wisata-kota.md",
+      "title": "Panduan Wisata Bayangan Kota yang Tidak Sengaja Mengungkap Skandal",
+      "path": "chatgpt/benda/Bayangan/bayangan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.501954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-zebra.md",
+      "title": "Misteri Bayangan Zebra di Taman Kota",
+      "path": "chatgpt/benda/Bayangan/bayangan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.501954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-zombie.md",
+      "title": "Misteri Bayangan yang Selalu Mendahului Zombie",
+      "path": "chatgpt/benda/Bayangan/bayangan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.501954+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1745,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1745,
+  "lastUpdated": "2025-05-09T03:20:40.037668+00:00"
+}

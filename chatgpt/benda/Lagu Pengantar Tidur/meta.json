@@ -1,0 +1,3512 @@
+{
+  "name": "Lagu Pengantar Tidur",
+  "path": "chatgpt/benda/Lagu Pengantar Tidur",
+  "files": [
+    {
+      "name": "lagu-pengantar-tidur-Ayam.md",
+      "title": "Kompetisi Ayam Insomnia dan Lagu Pengantar Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.540339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Balon-Udara.md",
+      "title": "Kompetisi Lagu Pengantar Tidur di Balon Udara",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.540835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Ban-Bekas.md",
+      "title": "Lullaby dan Ban Bekas: Sebuah Kisah tentang Insomnia, Kreativitas, dan Keputusasaan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.541380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Bantal-Guling.md",
+      "title": "Lomba Bantal Guling Nasional dan Lagu Pengantar Tidur Super Canggih",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.541380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Batu-Bata.md",
+      "title": "Batu Bata Bernyanyi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.542389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Bawang-Putih.md",
+      "title": "Konser Insomnia dan Misteri Bau Bawang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.542389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Bebek.md",
+      "title": "Operasi Rahasia Lullaby Bebek",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.543412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Beras.md",
+      "title": "Balada Beras dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.543412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Botol-Kaca.md",
+      "title": "Botol Kaca dan Lullaby untuk Si Tukang Ngantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.544425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Buku-Catatan.md",
+      "title": "Buku Catatan Tertidur dan Sebuah Konspirasi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.544425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Bunga-Mawar.md",
+      "title": "Tidur, Mawar, dan Konspirasi Harum",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.545443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Cendol.md",
+      "title": "Lullaby Cendol dan Keajaiban Tidur Siang Kolektif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.545443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Cermin.md",
+      "title": "Refleksi Lembut di Balik Melodi Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.546473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Cokelat-Batangan.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Cokelat Batangan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.546473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Daftar-belanja.md",
+      "title": "Kantata Tidur dan Misteri Wortel",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.546473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.547475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Donat.md",
+      "title": "Donat yang Nyaris Membuat Semua Orang Tertidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.548760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Drama-Radio.md",
+      "title": "Kegilaan Studio Malam dan Misteri Lagu yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.548760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Ember-air.md",
+      "title": "Lagu Pengantar Tidur dan Ember Air di Balik Plot Penyelamatan yang Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.549637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Gamelan.md",
+      "title": "Orkestra Tidur Nasional dan Misteri Gamelan Hilang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.549637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Gelas.md",
+      "title": "Lullaby untuk Gelas di Kafe Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.550508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Gudang.md",
+      "title": "Lagu Pengantar Tidur di Gudang Misterius",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.550982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Halaman-rumah.md",
+      "title": "Misteri Lagu Pengantar Tidur di Halaman Rumah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.550982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Ikan-tuna.md",
+      "title": "Konspirasi Tuna dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.551985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Jalan-Setapak.md",
+      "title": "Melodi Jalan yang Terlupakan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.551985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Jam-Dinding.md",
+      "title": "Lagu Pengantar Tidur dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.551985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Jendela.md",
+      "title": "Jendela yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.553397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Jeruk.md",
+      "title": "Jeruk dan Lembaga Penelitian Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.553397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kacang.md",
+      "title": "Harmoni Kacang di Balik Ranjang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.553397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kalkulator.md",
+      "title": "Dilema Matematika Sebelum Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.554779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kambing.md",
+      "title": "Simfoni Kambing Insomnia di Desa Tertidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.555320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kasur.md",
+      "title": "Konspirasi Kasur dan Lullaby: Investigasi Tidur Malam yang Buruk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.555831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kebun-binatang.md",
+      "title": "Serenade Malam dan Rahasia Kebun Binatang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.556315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Keju.md",
+      "title": "Simfoni Keju yang Mengiringi Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.556315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Lirik yang Mematikan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.557317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Orkestra Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.557317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kerajinan-tangan.md",
+      "title": "Klub Rajut dan Lullaby: Kisah Para Pengrajin Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.558455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Keranjang.md",
+      "title": "Konspirasi Keranjang dan Lullaby yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.558967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kereta-Api.md",
+      "title": "Kereta Api Tidur dan Simfoni Mendengkur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.559455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kertas.md",
+      "title": "Konspirasi Kertas dan Lagu Pengantar Tidur yang Menakjubkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.559455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kipas-Angin.md",
+      "title": "Konspirasi Rahasia di Balik Dengkuran Kipas Angin",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.560341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Lagu Pengantar Tidur dalam Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.560341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Korek-Api.md",
+      "title": "Balada Korek Api dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.561266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kue-lebaran.md",
+      "title": "Kue Lebaran yang Membuat Semua Orang Tertidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.561266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Kunci-Gembok.md",
+      "title": "Balada Si Kunci Gembok dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.562458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Lampu-Minyak.md",
+      "title": "Lampu Minyak yang Dinyalakan dengan Lirik Lagu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.562458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Lem-Uhu.md",
+      "title": "Lem Uhu dan Lagu Pengantar Tidur di Balik Kehebohan Kompetisi Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.563662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Lilin.md",
+      "title": "Nyanyian Lilin di Tengah Konferensi Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.563662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Lonceng.md",
+      "title": "Konspirasi Lonceng dan Lagu Nina Bobo",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.564572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Madu-Murni.md",
+      "title": "Misteri Madu dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.565066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Mainan-Anak-anak.md",
+      "title": "Kompetisi Lagu Pengantar Tidur untuk Mainan yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.565066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Mangga.md",
+      "title": "Mangga yang Mengantuk dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.565964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Meja.md",
+      "title": "Konspirasi Meja dan Lembaga Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.566450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Menu-sarapan.md",
+      "title": "Lagu Pengantar Tidur dan Omelet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.566450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Mie-Instan.md",
+      "title": "Mie Instan dan Lagu Pengantar Tidur Sang Juru Damai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.567452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.567452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Nyamuk.md",
+      "title": "Nyamuk yang Memimpin Orkestra Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.567452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Obeng.md",
+      "title": "Pendekar Tidur dan Obeng Misterius",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.568911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Oreo.md",
+      "title": "Strategi Oreo Lullaby untuk Anak Susah Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.568911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Pakan-Ternak.md",
+      "title": "Konspirasi Pakan Ternak dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.569971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Paku.md",
+      "title": "Paku dalam Lagu Tidur yang Tak Biasa",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.569971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Panci.md",
+      "title": "Lullaby di Dapur: Kisah Panci dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.571203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Patung.md",
+      "title": "Patung yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.571203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Pelelangan.md",
+      "title": "Dilema Lullaby dan Lelang Bantal Itu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.571203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Permen-Karet.md",
+      "title": "Lagu Lembut dan Masalah Lengket",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.572502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Piring.md",
+      "title": "Lullaby dan Revolusi Piring",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.572502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Pisang.md",
+      "title": "Pisang, Lagu Pengantar Tidur, dan Misteri Malam yang Sunyi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.572502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Mengerti Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.573745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Roti-Bakar.md",
+      "title": "Sebuah Kompetisi Lagu Pengantar Tidur dan Roti Bakar Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.573745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Roti-Tawar.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Roti Tawar",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.574747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sabun.md",
+      "title": "Sabun yang Membawa Lantunan Lembut Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.574747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sandal-Jepit.md",
+      "title": "Lullabies dan Sandal Jepit Sang Maestro Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.575541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sapi.md",
+      "title": "Konser Tengah Malam di Peternakan Cerdik",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.575541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sapu-Lidi.md",
+      "title": "Konspirasi Sapu Lidi dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.576554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Selai-Kacang.md",
+      "title": "Selai Kacang, Lagu Pengantar Tidur, dan Masalah Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.576554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Selang-Air.md",
+      "title": "Konser Ajaib di Taman Belakang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.577639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Semangka.md",
+      "title": "Misteri Mengantuk di Tengah Ladang Semangka",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.577639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Simfoni Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.578570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sepatu.md",
+      "title": "Sepatu yang Mendengarkan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.578570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Setrika.md",
+      "title": "Lembutnya Syair dan Panasnya Logam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.579573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sikat-Gigi.md",
+      "title": "Misteri Lagu Pengantar Tidur dan Klub Sikat Gigi Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.579997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sisir.md",
+      "title": "Konspirasi Sisir Malam dan Lullaby Lembut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.579997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sofa.md",
+      "title": "Sofa yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.580999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sosis.md",
+      "title": "Kompetisi Lagu Sosis Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.580999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Sprei.md",
+      "title": "Misteri Lembut Sprei dan Serenade Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.580999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Susu-Kaleng.md",
+      "title": "Lullaby dan Misteri Susu Kaleng yang Membingungkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.582361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Tanaman-hias.md",
+      "title": "Lullaby untuk Monstera yang Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.582854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Tas-Sekolah.md",
+      "title": "Lagu Pengantar Tidur Terhebat di Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.582854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau dan Lullaby yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.583856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Telur-Asin.md",
+      "title": "Konser Tidur Telur Asin",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.584186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Tempe-Bacem.md",
+      "title": "Lullaby dan Tempe Bacem: Kisah Konser Dini Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.584186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Terompet.md",
+      "title": "Konser Terompet untuk Bayi Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.585188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Topi-Jerami.md",
+      "title": "Lullaby dan Topi Jerami di Tengah Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.585188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Uang-receh.md",
+      "title": "Dilema Lagu Pengantar Tidur dan Koin yang Membandel",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.585188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-Udang-Goreng.md",
+      "title": "Melodi Udang Goreng yang Mengguncang Dunia Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.586188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Wortel.md",
+      "title": "Misteri Wortel yang Membuat Kantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.586188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-Yoghurt.md",
+      "title": "Simfoni Yoghurt dan Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.587398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-action-figure.md",
+      "title": "Lembaga Penelitian Lagu Pengantar Tidur dan Persekutuan Action Figure",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.587398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-akrobat.md",
+      "title": "Sirkus Malam dan Lullaby yang Mengecoh",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.588220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-akuarium.md",
+      "title": "Ketika Lagu Pengantar Tidur dan Akuarium Bertemu di Malam yang Tidak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.588220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-album-foto.md",
+      "title": "Koleksi Foto dan Lantunan Lagu yang Menyandera Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.589222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-alien-miskroskopis.md",
+      "title": "Kegaduhan Lagu Nina Bobo di Dunia Alien Mikroskopis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.589222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-alternatif-dari-internet.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Digital",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.589966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-alun-alun.md",
+      "title": "Lullaby dan Alun-Alun: Konspirasi Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.589966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-alur-cerita.md",
+      "title": "Lullaby dan Misteri Jam Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.589966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-anggota-DPR.md",
+      "title": "Orkestra Ngorok Nasional: Sebuah Drama Politik Lembut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.591402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-angin-ribut.md",
+      "title": "Lullaby dan Angin Ribut yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.591402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-angin.md",
+      "title": "Konspirasi Angin dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.591402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-anjing-laut.md",
+      "title": "Konser Lagu Pengantar Tidur di Tengah Lautan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.592705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-arsip-digital.md",
+      "title": "Arsip Digital dan Lagu Pengantar Tidur yang Tertukar",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.592705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-arsip-rahasia.md",
+      "title": "Konspirasi Dodo dan Lagu Nina Bobo",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.593707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-asam-cuka.md",
+      "title": "Kegaduhan di Tengah Malam: Symphony Asam Cuka",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.593707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Lullaby dan Kisah Ketiduran Massal yang Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.594475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-audisi-superhero.md",
+      "title": "Superhero Lullaby: Audisi yang Mengubah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.595135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-awan-mendung.md",
+      "title": "Misteri Lagu Pengantar Tidur di Bawah Langit Berawan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.595135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ayam-goreng.md",
+      "title": "Lullaby Ayam Goreng: Sebuah Kehebohan di Desa Tidurgemuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.596408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-badai-salju.md",
+      "title": "Lullaby di Tengah Badai Salju",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.596408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bajak-laut.md",
+      "title": "Kapten Mendengkur dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.597180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-baju-baru.md",
+      "title": "Misteri Baju Baru dan Lagu Pengantar Tidur Yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.597180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-baju-bekas.md",
+      "title": "Nyanyian Lembut di Kerajaan Baju Bekas",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.598125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-baju-hazmat.md",
+      "title": "Komedi Tidur Berbaju Hazmat",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.598692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bakso.md",
+      "title": "Bakso Sonata dan Insomnia Kolektif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.598692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-balsem-gosok.md",
+      "title": "Konspirasi Balsem Gosok dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.599694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-banjir.md",
+      "title": "Lullaby di Tengah Banjir yang Misterius",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.599694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Bisnis Lagu Pengantar Tidur dan Sendok Elektrik yang Tidak Bisa Menyendok",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.599694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-barang-retro.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Retro Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.601068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-barang-teraneh-yang-dijual-online.md",
+      "title": "Kisah Aneh Penyelamat Tidur dan Batu Panas Bernyanyi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.601748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bayangan.md",
+      "title": "Bayangan yang Tidak Mau Pergi Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.601748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Lullaby Sedunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.602750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-bekal-makanan.md",
+      "title": "Sang Maestro Bekal dan Lagu Tidur Terlarang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.602750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bekal-piknik.md",
+      "title": "Piknik di Tengah Kontes Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.603541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-belalang.md",
+      "title": "Lullaby untuk Belalang yang Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.603541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-belanja-bulanan.md",
+      "title": "Nyanyian Lembut untuk Daftar Belanja",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.604543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-benda-luar-angkasa-supermassive.md",
+      "title": "Lullaby untuk Lubang Hitam yang Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.604543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-berenang.md",
+      "title": "Lullaby di Kolam Renang: Sebuah Petualangan yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.604543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-berita-dunia.md",
+      "title": "Berita Dunia dan Simfoni Kantuk yang Mengguncang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.605886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-berjalan-mundur.md",
+      "title": "Dilema Orkestra Tidur dan Jalan Mundur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.606350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-berkedip.md",
+      "title": "Misteri Berkedip dan Nyanyian Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.606350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-berkemah.md",
+      "title": "Malam Berkemah Dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.607352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-berkeringat.md",
+      "title": "Malam Berkeringat dan Simfoni Tidur yang Aneh",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.607713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-berlari.md",
+      "title": "Pelari Lembut dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.608223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-bernyanyi.md",
+      "title": "Klub Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.608727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bersih-bersih-mingguan.md",
+      "title": "Simfoni Sapu dan Selimut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.608727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bersin.md",
+      "title": "Konspirasi Bersin di Tengah Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.608727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-beruang.md",
+      "title": "Orkestra Beruang dan Simfoni Kantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.610063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bicara-cepat.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Tercepat Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.610063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bintang-jatuh.md",
+      "title": "Lullaby dan Bintang Jatuh yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.611064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bintang-laut.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Bintang Laut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.611615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-biografi.md",
+      "title": "Lembaga Sertifikasi Lagu Pengantar Tidur Nasional dan Biografi yang Tak Pernah Ditulis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.612106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bioluminescence.md",
+      "title": "Cahaya Tidur dan Simfoni Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.612635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-biskuit.md",
+      "title": "Ketika Lagu Pengantar Tidur Menjadi Bisnis Biskuit",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.612635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bisnis-kripto-abal-abal.md",
+      "title": "LullabyCoin dan Rahasia Tidur Abadi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.613555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-bola-plastik.md",
+      "title": "Konspirasi Bola Plastik dan Lullaby di Balik Tidur Siang Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.613555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-bonus-pembelian.md",
+      "title": "Misteri Mengapa Bayi Tidur Lebih Cepat dengan Bonus Pembelian",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.614604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-buah-ara.md",
+      "title": "Lullaby dan Misteri Buah Ara",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.614604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-buah-labu.md",
+      "title": "Lullaby dan Misteri Ladang Labu Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.614604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-buah-segar.md",
+      "title": "Orkestra Malam dan Jeruk Tropis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.616044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-budaya-amerika-americana.md",
+      "title": "Harmoni Tidur dan Kebablasan Americana",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.616044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-budaya-jepang.md",
+      "title": "Konduktor Lullaby dan Samurai Kucing Palsu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.617045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-budaya-mesir-kuno.md",
+      "title": "Misteri Lagu Pengantar Tidur dari Lembah Nil",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.617045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-budaya-mesopotamia-kuno.md",
+      "title": "Lullabies Babylonian dan Misteri Tersembunyi di Balik Tidur Siang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.617045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-budaya-viking.md",
+      "title": "Balada Tidur dan Balta Viking",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.618486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Tidur yang Disertifikasi Secara Ilmiah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.618486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-bulan-purnama.md",
+      "title": "Konser Lullaby di Bawah Sorotan Bulan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.619489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-burung-bangau.md",
+      "title": "Lullaby Bangau di Tengah Ladang Gandum",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.619489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-burung-merak.md",
+      "title": "Misteri Burung Merak Insomnia dan Simfoni Tidur yang Hilang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.619489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-burung-merpati-pos.md",
+      "title": "Operasi Merpati dan Insomnia Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.620867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai yang Insomniak dan Lullaby Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.620867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-burung-unta.md",
+      "title": "Burung Unta yang Tertidur karena Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.621746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-cabai.md",
+      "title": "Orkestra Pedas di Balik Tirai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.621746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-catatan-kecil.md",
+      "title": "Misteri Lagu Pengantar Tidur dan Catatan Kecil di Bawah Sajadah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.622748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-cegukan.md",
+      "title": "Lagu Pengantar Tidur dan Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.623122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Lagu Pengantar Tidur Menyelamatkan Dunia Dari Cincin Kecil",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.623122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-cerita-pendek.md",
+      "title": "Malam Dimana Lagu Pengantar Tidur Berkonspirasi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.624124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-cerobong-asap.md",
+      "title": "Lagu Pengantar Tidur dan Misteri Cerobong Asap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.624124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Lullaby: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.624124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-danau.md",
+      "title": "Misteri Lagu Pengantar Tidur di Pinggir Danau",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.625372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-daur-ulang.md",
+      "title": "Lullaby dan Revolusi Sampah yang Memukau",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.625372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-desain-font.md",
+      "title": "Tipografi Tertidur di Tengah Nada-Nada Lembut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.625372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-desain-logo.md",
+      "title": "Nyanyian Logo Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.626692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-dinding-tembok.md",
+      "title": "Simfoni di Balik Tembok",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.627190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-donasisumbangan.md",
+      "title": "Lomba Lagu Pengantar Tidur dan Sumbangan untuk Kesejahteraan Ayam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.627190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-dosen-filsafat.md",
+      "title": "Kant, Komposer, dan Kasur yang Melankolis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.627190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-drama-berseri.md",
+      "title": "Serial Lagu Pengantar Tidur yang Membuat Insomnia Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.628192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-drama-sekolah.md",
+      "title": "Festival Lagu dan Drama yang Berakhir di Tangga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.628192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-drum-alat-musik.md",
+      "title": "Konser Tengah Malam yang Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.629440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ekonomi-global.md",
+      "title": "Lullaby dan Kegaduhan Ekonomi Global",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.629440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ensiklopedia.md",
+      "title": "Ensiklopedia dan Lullaby: Kisah Sebuah Konspirasi Kantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.630345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-es-krim.md",
+      "title": "Es Krim Malam dan Lagu Pengantar Tidur yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.630345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-es-teh.md",
+      "title": "Konspirasi Es Teh dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.630345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-etalase-toko.md",
+      "title": "Lullaby di Balik Kaca Etalase",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.631755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-fairytaledongeng.md",
+      "title": "Balada Pencipta Lagu Pengantar Tidur yang Tidak Sengaja Membuat Revolusi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.631755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-fans-club.md",
+      "title": "Klub Rahasia di Balik Lagu Nina Bobo",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.631755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang dan Nyanyian Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.633255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-film-berbiaya-murah.md",
+      "title": "Sutradara Mengantuk dan Lagu Laga untuk Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.633255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-film-kartun.md",
+      "title": "Lagu Pengantar Tidur dan Kartun Penuh Konspirasi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.634589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-firaun-mesir.md",
+      "title": "Firaun Insomniak dan Lagu Pengantar Tidur yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.634589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-fosil.md",
+      "title": "Klub Fosil dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.635900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-funitur-jenis-baru.md",
+      "title": "Kehidupan Rahasia Sofa Bernyanyi Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.635900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-galaksi-bintang.md",
+      "title": "Lullaby untuk Bima Sakti",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.636942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-game-komputer.md",
+      "title": "Ketika Lagu Pengantar Tidur Menjadi Cheat Code",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.636942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-gang-kecil.md",
+      "title": "Lagu Pengantar Tidur di Gang Kecil yang Tidak Biasa",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.636942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-garam-himalaya.md",
+      "title": "Tidur atau Tidak Tidur Itulah Pertanyaannya",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.638440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gas-mulia.md",
+      "title": "Gas Mulia dan Lagu Pengantar Tidur di Malam yang Menguap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.638440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-gaun-malam.md",
+      "title": "Operasi Gaun Malam dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.638440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gaya-hidup-alternatif.md",
+      "title": "Manifesto dan Melodi: Tidur dalam Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.639847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut Lullaby yang Menakjubkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.639847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gedung-bertingkat.md",
+      "title": "Gedung Berlantai 42 dan Lagu Pengantar Tidur yang Tidak Sengaja Menjadi Senjata",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.639847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-gelembung-sabun.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Gelembung Sabun Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.641291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-geografi.md",
+      "title": "Peta Pelan Dunia untuk Tidur yang Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.641291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gerakan-lambat.md",
+      "title": "Konser Paling Lambat Sedunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.642290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-gerhana-bulan.md",
+      "title": "Lullaby di Bawah Bayang Bulan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.642290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-gerimis.md",
+      "title": "Hujan Gerimis dan Lagu Pengantar Tidur yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.642290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gitar.md",
+      "title": "Konser Lullaby Paling Dramatis di Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.643626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Lullaby yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.643626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gosip-selebriti.md",
+      "title": "Lullaby untuk Paparazzi yang Malang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.643626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-gunung-berapi.md",
+      "title": "Lullaby untuk Gunung Api yang Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.645004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-halilintar.md",
+      "title": "Simfoni Halilintar dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.645471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-halte-bus.md",
+      "title": "Halte Bus yang Mengantarkan Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.646283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-hantu.md",
+      "title": "Lagu Pengantar Tidur Hantu yang Sial",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.646283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-harapan.md",
+      "title": "Bagaimana Lagu Pengantar Tidur Bisa Menyelamatkan Kota Kecil",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.647464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-harmonika.md",
+      "title": "Malam Panjang di Desa Harmoni",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.647464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-harta-karun.md",
+      "title": "Misteri Lagu Pengantar Tidur dan Kejayaan yang Terkubur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.648466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-helm.md",
+      "title": "Simfoni Helm dan Nada yang Tertidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.648466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-hewan-purba.md",
+      "title": "Konduktor Dinosaurus dan Simfoni Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.649632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-hujan-es.md",
+      "title": "Hujan Es, Lagu Pengantar Tidur, dan Sekelompok Kambing di Tengah Kota",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.650011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-hukum-fisika.md",
+      "title": "Lullaby dan Gravitasi yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.650528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Lagu dan Alfabet Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.651043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-hutan-lebat.md",
+      "title": "Lullaby di Tengah Hutan dan Misteri yang Menguap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.651043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-hutan-yang-lebat.md",
+      "title": "Kejadian Aneh di Hutan Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.651994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ikan-asin.md",
+      "title": "Lullaby dan Misteri Ikan Asin di Lorong Kos-Kosan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.651994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ikan-hias.md",
+      "title": "Konser Insomnia di Akuarium Mewah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.653066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-ikan-hiu.md",
+      "title": "Hiu yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.653066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-ikan-mas.md",
+      "title": "Lullaby untuk Sang Raja Kolam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.654069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-isi-dompet.md",
+      "title": "Lagu Pengantar Tidur dan Dompet yang Sulit Dipercaya",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.655070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-isi-kulkas.md",
+      "title": "Kulkas Bernyanyi dan Orkestra Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.655070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-isyarat-tangan.md",
+      "title": "Rahasia Lagu Pengantar Tidur dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.656073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-iuran-warga.md",
+      "title": "Lembaga Lagu Pengantar Tidur dan Iuran Warga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.656471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-jalan-buntu.md",
+      "title": "Simfoni Insomnia di Persimpangan Jalan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.656983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-jasa-pencucian.md",
+      "title": "Lagu Pengantar Tidur dan Misteri Mesin Pengering",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.656983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Kamar Tidur Anak-Anak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.658073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-joged-dangdut.md",
+      "title": "Malam Dangdut di Desa Tidur Damai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.658539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-junk-food.md",
+      "title": "Lullaby dan Donat Misterius: Kisah Malam yang Tidak Tenang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.658539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kabut-tebal.md",
+      "title": "Kabut, Kelelawar, dan Lullaby yang Terlalu Efektif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.659492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kacamata-baca.md",
+      "title": "Orkestra Insomnia dan Kacamata Berkabut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.659492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kacamata.md",
+      "title": "Malam Tenang dan Kacamata Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.660462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kaligrafi.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Kaligrafi Teraneh Abad Ini",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.660462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kamus.md",
+      "title": "Kamus yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.661464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kantin-sekolah.md",
+      "title": "Selimut Kantin dan Lagu Pengantar Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.661464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kantong-baju.md",
+      "title": "Kantong Baju dan Lagu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.661464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kapal-karam.md",
+      "title": "Simfoni Malam dan Kapal yang Menolak Karam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.662825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kapal-pesiar.md",
+      "title": "Balada Kapal Pesiar dan Lagu yang Tak Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.662825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kapal-selam.md",
+      "title": "Kapal Selam yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.662825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-karakter-NPC.md",
+      "title": "Misteri Lagu Pengantar Tidur dan Revolusi Para NPC",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.664189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kaset-pita.md",
+      "title": "Misteri Kaset Pita Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.664189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-keadaan-distopia.md",
+      "title": "Lagu Pengantar Tidur di Tengah Kekacauan Kota",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.665190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-keadaan-utopia.md",
+      "title": "Simfoni Utopia dan Lullaby yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.665662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kebahagiaan.md",
+      "title": "Orkestra Malam untuk Kebahagiaan yang Hilang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.665662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kebijakan-pajak-baru.md",
+      "title": "Malam Pajak dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.666664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kebingungan.md",
+      "title": "Simfoni Misteri Sebelum Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.666664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kebosanan.md",
+      "title": "Sonata Terakhir di Tengah Kebosanan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.667809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kebun-sayur.md",
+      "title": "Lagu Pengantar Tidur di Dunia Kebun Sayur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.667809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kecambah.md",
+      "title": "Balada Kecambah dan Lagu Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.668811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kedinginan.md",
+      "title": "Lagu Pengantar Tidur di Tengah Dingin Beku",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.669313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kegalauan.md",
+      "title": "Kegalauan Diiringi Lagu Pengantar Tidur yang Salah Frekuensi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.669821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kegiatan-merambah-pantai.md",
+      "title": "Misteri Lagu Pantai Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.669821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kehabisan-persediaan.md",
+      "title": "Konser Lullaby di Tengah Krisis Biskuit",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.669821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kehausan.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Perburuan Air Mineral",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.671264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kehidupan-santai.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Antar Desa",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.671264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kekenyangan.md",
+      "title": "Simfoni Kekenyangan di Malam Tenang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.671264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kelaparan.md",
+      "title": "Laga Lagu Lapar di Desa Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.672723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kelelawar.md",
+      "title": "Balada Kelelawar Insomnia dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.673230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kelomanghermit-crab.md",
+      "title": "Lullaby untuk Kelomang yang Gelisah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.673735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kendang-alat-musik.md",
+      "title": "Simfoni Tertidur di Tengah Hentakan Kendang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.673735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kepanasan.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Terpanas di Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.674737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kepiting.md",
+      "title": "Serenade Kepiting dan Misteri Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.675076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang Menjadi Maestro Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.675606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-keripik.md",
+      "title": "Simfoni Keripik Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.675606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kerupuk.md",
+      "title": "Kerupuk dan Lullaby: Sebuah Penelitian yang Gagal Total",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.676726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kesepian.md",
+      "title": "Lullaby Klub dan Seni Kesepian Profesional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.676726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kisah-petualangan.md",
+      "title": "Petualangan Lullaby dan Misteri Domba Nomor 48",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.676726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kliping-berita.md",
+      "title": "Konser Lullaby dan Kliping Berita yang Meresahkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.678112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-koboi.md",
+      "title": "Koboi Mendengkur di Tengah Panggung",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.678112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-koleksi-perangko.md",
+      "title": "Lagu Pengantar Tidur dan Perangko yang Terlalu Serius",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.678112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kombinasi-warna.md",
+      "title": "Festival Warna di Tengah Nyanyian",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.679578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-komputer-kuantum.md",
+      "title": "Komputer Kuantum yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.679578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kopi-instan.md",
+      "title": "Kopi Instan dan Lullaby di Tangan Dokter Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.680645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kosmetik.md",
+      "title": "Krim Malam yang Membuat Tidur Bernyanyi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.680645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kota-bawah-tanah.md",
+      "title": "Rahasia Kota Bawah Tanah dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.681668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kriteria-barang-mewah.md",
+      "title": "Lullaby di Balik Selimut Mewah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.681668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kuda-terbang.md",
+      "title": "Balada Kuda Terbang dan Lagu Pengantar Tidur Terakhir",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.682980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kuliner-ekstrim.md",
+      "title": "Resep Tidur yang Nyaris Mematikan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.683457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-kunang-kunang.md",
+      "title": "Konser Kunang-Kunang dan Lullaby yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.683457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kura-kura.md",
+      "title": "Konser Menenangkan di Tempurung Kura-Kura",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.684365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-kursi-yg-nyaman.md",
+      "title": "Terjebak dalam Sekolah Kursi Nyaman",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.684865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Lullaby yang Menghipnosis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.685442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lapangan-kosong.md",
+      "title": "Sebuah Lapangan Kosong dan Nyanyian yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.686076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-lauk-pauk.md",
+      "title": "Malam yang Lezat dan Lagu yang Membingungkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.686076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-laut-dalam.md",
+      "title": "Nyanyian Lirih di Dasar Palung",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.686076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-lelucon.md",
+      "title": "Lullaby Klub: Operasi Tertawa Sebelum Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.687459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-lemari-besi.md",
+      "title": "Lembaga Simpan Lagu Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.687459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-libur-panjang.md",
+      "title": "Libur Panjang dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.688468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lorong-bawah-tanah.md",
+      "title": "Lantunan Lagu di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.688921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lukisan-abstrak.md",
+      "title": "Melodi yang Menghantui Galeri",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.688921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lukisan-gua.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.689838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-lumba-lumba.md",
+      "title": "Sekolah Lagu Pengantar Tidur Khusus untuk Lumba-Lumba",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.689838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-lupa.md",
+      "title": "Lupa Lirik Lagu Pengantar Tidur dan Kasus Misteri di Desa Tertidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.690840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-makan.md",
+      "title": "Restoran Lagu Nina Bobo",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.691204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-makanan-fermentasi.md",
+      "title": "Koperasi Lagu dan Kimchi Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.691204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mandi.md",
+      "title": "Konspirasi Sabun dan Melodi Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.692206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-manusia-masa-depan.md",
+      "title": "Kutukan Lagu Pengantar Tidur Masa Depan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.692206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-manusia-purba.md",
+      "title": "Evolusi Mendengkur dan Rahasia Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.692206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-marketing.md",
+      "title": "Strategi Pemasaran Lagu Pengantar Tidur yang Membingungkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.693541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-martabak.md",
+      "title": "Insomnia, Martabak, dan Kode Rahasia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.693541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-mata-uang-kuno.md",
+      "title": "Simfoni Kuno yang Mengguncang Dunia Kartal",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.694543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-matahari-terbenam.md",
+      "title": "Konser Aneh di Ujung Bukit Oranye",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.694543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-matahari-terbit.md",
+      "title": "Konser Fajar di Bukit Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.694543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-matematika.md",
+      "title": "Simfoni Pythagoras untuk Tidur Lelap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.696012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-memasak.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Kuliner",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.696012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-membaca-terbalik.md",
+      "title": "Pelajaran Literasi Tengah Malam di Desa Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.696012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-membaca.md",
+      "title": "Petualangan Tidur yang Berlebihan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.697466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mengantuk.md",
+      "title": "Kode Rahasia di Balik Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.697466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mengetik.md",
+      "title": "Lagu Pengantar Tidur dan Misteri Editor Tak Kenal Waktu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.698466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-menguap-ngantuk.md",
+      "title": "Konspirasi Menguap Nasional dan Lagu Pengantar Tidur Duniawi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.698897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mental-baja.md",
+      "title": "Lullaby untuk Para Gladiator Modern",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.698897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-mikroskop.md",
+      "title": "Rahasia Lagu Pengantar Tidur dan Mikroskop Tetangga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.699899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mimpi-buruk.md",
+      "title": "Kelelawar Insomniak dan Orkestra Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.700273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-mimpi.md",
+      "title": "Lullaby Klub dan Revolusi Tidur Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.700273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-miniatur-hewan-plastik.md",
+      "title": "Konser Hewan Plastik dan Lullaby Ajaib",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.701275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-minuman-non-alkohol.md",
+      "title": "Kopi Susu Hangat dan Lagu Pengantar Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.701275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-minuman-soda.md",
+      "title": "Latar Belakang Misterius Festival Soda dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.701275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-minyak-angin.md",
+      "title": "Konspirasi Minyak Angin dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.702540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-monitor-CRT-hitam-putih.md",
+      "title": "Lullaby dan Monitor CRT Hitam Putih: Konspirasi di Balik Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.702978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-msg-monosodium-glutamat.md",
+      "title": "Orkestra Tidur dan Rahasia Umami",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.702978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-mumi-mesir.md",
+      "title": "Konser Malam Mumi di Hotel Piramida",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.703916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-musik-instrumental.md",
+      "title": "Orkestra Tengah Malam dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.703916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-musim-gugur.md",
+      "title": "Musim Gugur dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.704853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-nada-musik.md",
+      "title": "Konspirasi Dasi dan Nada Minor",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.704853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-nafsu-makan.md",
+      "title": "Konduktor Lagu Pengantar Tidur dan Kompetisi Makan Malam Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.705856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-nasi.md",
+      "title": "Malam Panjang di Kompetisi Nasi dan Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.705856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-naskah-kuno.md",
+      "title": "Kejadian Mistis di Balik Lullaby dan Naskah Kuno",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.705856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-nelayan.md",
+      "title": "Lullaby Nelayan dan Misteri Tidur Pulau Ribut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.707248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-nostalgia.md",
+      "title": "Lullaby di Bawah Lampu Neon",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.707604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-novel-klasik.md",
+      "title": "Petualangan Mengantuk di Klub Malam Sastra",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.707604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-obat-batuk-sirup.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Sirup Batuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.707604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-obat-nyamuk.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Melawan Obat Nyamuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.708960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-olahraga-tinju.md",
+      "title": "Meninju Tidur: Sebuah Kompetisi Penuh Dengkuran",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.708960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-otak-yang-cerdas.md",
+      "title": "Lagu Tidur Terlarang dan Kebangkitan Otak Super",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.709962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Pacuan Siput Super",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.709962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-papan-reklame.md",
+      "title": "Lagu Pengantar Tidur yang Mengubah Dunia Periklanan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.709962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-paracetamol.md",
+      "title": "Tidur, Paracetamol, dan Konspirasi Skala Mikro",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.711390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pasar-tradisional.md",
+      "title": "Pasar Pengantar Tidur dan Konspirasi Tukang Tahu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.711390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pedang-plastik.md",
+      "title": "Pedang Plastik dan Lullaby Kacau di Kompetisi Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.712588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pejalan-kaki.md",
+      "title": "Lullaby di Trotoar yang Sibuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.713108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pelangi-sore.md",
+      "title": "Lagu Pengantar Tidur dan Pelangi yang Tersesat di Sore Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.713108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pembaca-berita.md",
+      "title": "Insomnia dan Berita Malam: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.714044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-penemuan-bersejarah.md",
+      "title": "Lullaby Napoleon dan Misteri Bantal Bersejarah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.714044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pengetahuan-trivia.md",
+      "title": "Lullabies dan Trivialitas di Tengah Insomnia Kolektif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.714044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-penggemukan-ternak.md",
+      "title": "Opera Ayam dan Strategi Penggemukan Ternak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.715394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-penghuni-apartemen.md",
+      "title": "Apartemen Lullaby: Komedi Sumbang di Antara Dinding Tipis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.715394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-penghuni-gua.md",
+      "title": "Simfoni Gua dan Rahasia Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.716396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-penjual-kaki-lima.md",
+      "title": "Pedagang Mimpi dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.716792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-penyakit-karangan.md",
+      "title": "Simfoni Tidur dan Epidemi Imajinasi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.716792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-penyu.md",
+      "title": "Penyu Bernama Rudi dan Konser Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.717738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perang-makanan.md",
+      "title": "Simfoni Kentang dan Ladang Kacau",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.718234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perayaan-tahun-baru.md",
+      "title": "Lagu Pengantar Tidur di Malam Tahun Baru",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.718741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perbaikan-jalan.md",
+      "title": "Lullaby untuk Asfalt yang Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.719225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perbaikan-rumah.md",
+      "title": "Renovasi Insomnia dan Orkestra Tangga yang Tak Menyerah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.719225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Malam dan Misteri Simpang Jalan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.720228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perikanan.md",
+      "title": "Nelayan yang Menidurkan Laut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.720228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-perisa-makanan-buatan.md",
+      "title": "Mengapa Lagu Pengantar Tidur Tidak Cocok untuk Makanan Penutup",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.720228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-perjalaman-antariksa.md",
+      "title": "Simfoni Galaksi dan Keanehan Kru Kapal",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.721228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-perjalanan-darat.md",
+      "title": "Road Trip dan Lagu Pengantar Tidur Paling Membingungkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.721228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-perjalanan-laut.md",
+      "title": "Lullaby Kapten dan Misteri Ombak Pengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.722495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-perjalanan-udara.md",
+      "title": "Lullaby Airways dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.722954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-permainan-kartu.md",
+      "title": "Kartu-kartu Malam yang Berbisik Pelan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.722954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-permainan-sulap.md",
+      "title": "Pesulap yang Menyanyikan Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.723955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-permainan-ular-tangga.md",
+      "title": "Lembaga Riset Lagu Ular-Tangga Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.723955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-permen-coklat.md",
+      "title": "Konser Tengah Malam dan Perang Coklat yang Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.723955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-permen-rasa-baru.md",
+      "title": "Permen Lullaby dan Bencana Tidur Massal",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.725318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Lullaby Nasional dan Intrik Kementerian",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.725804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-persilangan-hewan-antar-spesies.md",
+      "title": "Lullaby di Tengah Ladang Zebra-Kuda",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.725804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Lullaby Botani dan Misteri Brokoli Berbulu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.726806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pesawat-antik.md",
+      "title": "Insomnia dan Mesin Terbang yang Menolak Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.727235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pesta-tidak-jelas.md",
+      "title": "Ketika Lullaby Bertemu Pesta dengan Tema yang Terlalu Absurd untuk Dijelaskan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.727235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-peta-dunia.md",
+      "title": "Peta Dunia Misterius dan Lullaby Paling Mematikan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.728237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-petir-menyambar.md",
+      "title": "Petir, Lagu Pengantar Tidur, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.728237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-piano.md",
+      "title": "Konser Malam untuk Insomnia Kolektif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.728237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pikiran.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Nasional yang Hampir Merusak Pikiran",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.729622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pintu-gerbang.md",
+      "title": "Misteri Lagu dan Gerbang yang Menguap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.729996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-piring-terbang.md",
+      "title": "Lagu Pengantar Tidur dan Piring Terbang: Sebuah Kisah Lembut yang Berputar",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.729996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pisau.md",
+      "title": "Pisau, Lagu Pengantar Tidur, dan Masalah di Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.730999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pistol-air.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Pistol Air",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.731362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pizza.md",
+      "title": "Dilema Tidur dan Keju di Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.731362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-plester-luka.md",
+      "title": "Lullaby dan Plester Luka: Kisah Absurd di Klinik Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.732364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.732364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-politik-nasional.md",
+      "title": "Nyanyian Lembut untuk Bangsa yang Gelisah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.732364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-pomade.md",
+      "title": "Konspirasi Pomade dan Lullaby yang Mengguncang Desa Tenang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.733656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-poster-pengumuman.md",
+      "title": "Konser Tidur yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.733656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-printer-makanan-3D.md",
+      "title": "Lagu Lapar Sebelum Tidur dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.734553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-procrastination.md",
+      "title": "Simfoni Malas-Malas di Tengah Larut Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.734553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-protein-shake.md",
+      "title": "Protein Shake dan Lagu Pengantar Tidur: Keajaiban Gym Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.735555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-pupuk-kandang.md",
+      "title": "Malam Tak Terduga di Ladang Kentang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.736060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-putri-duyung.md",
+      "title": "Konser Tengah Malam di Teluk Gumam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.736060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rakit.md",
+      "title": "Balada Rakit yang Menolak Tenggelam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.736060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rambu-lalu-lintas-baru.md",
+      "title": "Simfoni Rambu Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.737520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Lullaby di Balik Tirai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.737520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-ramuan-minuman.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.737520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-ransum-makanan.md",
+      "title": "Dilema Sang Tukang Masak Militer dan Lullaby yang Menghantui",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.738891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-rasa-malas.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Revolusi Rasa Malas",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.739353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-rasa-penasaran.md",
+      "title": "Misteri Lagu Pengantar Tidur yang Menghantui Desa",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.739353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rasi-bintang.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Rahasia Rasi Bintang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.740355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rawa-yang-seram.md",
+      "title": "Lullaby di Tengah Kabut Rawa",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.740355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rejeki-nomplok.md",
+      "title": "Mimpi Merdu dan Rekening Misterius",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.740355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-reklamasi-pantai.md",
+      "title": "Lullaby Pantai dan Mimpi Reklamasi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.741772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rempah-rempah.md",
+      "title": "Konspirasi Pala dan Kunyit di Balik Lullaby Nasional",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.741772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rental-kendaraan-aneh.md",
+      "title": "Melodi Tidur dan Mobil dengan Kursi Ayunan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.741772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-resep-nenek.md",
+      "title": "Rahasia Lagu Pengantar Tidur dan Kue Bolu Nenek yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.742774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-restoran.md",
+      "title": "Rahasia Dapur Malam dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.742774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-ribuan-akun-gmail.md",
+      "title": "Sebuah Startup Lagu Pengantar Tidur yang Menghancurkan Internet",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.744165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-robot.md",
+      "title": "Robot Insomnia dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.744537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-rumah-kosong.md",
+      "title": "Konser Lagu Pengantar Tidur di Rumah yang Salah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.744537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-rusa.md",
+      "title": "Rusa-Rusa Insomnia dan Konser Lullaby Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.745525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sambal-pedas.md",
+      "title": "Sambal Pedas yang Membuat Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.745525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Terjebak dalam Kompetisi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.746527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sarung-tangan.md",
+      "title": "Konser Tengah Malam di Toko Sarung Tangan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.746527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-science-fiction.md",
+      "title": "Revolusi Lagu Pengantar Tidur di Planet Sonorica",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.746527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sejarah.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Rahasia Kuno Kerajaan Bantal",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.747859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Malam dengan Lullaby Konspiratif",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.747859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-selfie.md",
+      "title": "Lullaby Selfie dan Konspirasi Kantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.749348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-semak-belukar.md",
+      "title": "Balada Lagu Pengantar Tidur dan Semak Belukar",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.750096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-semboyan-perusahaan.md",
+      "title": "Tidurlah dengan Sukses: Revolusi Korporat dalam Lembutnya Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.750712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-senapan-mainan.md",
+      "title": "Operasi Tidur Damai",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.750712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-seniman-jalanan.md",
+      "title": "Lullaby dan Lelucon Jalanan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.751632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Lagu Pengantar Tidur dan Drama Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.751632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sepatu-roda.md",
+      "title": "Nyanyian Lembut di Atas Roda Berkilau",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.752635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Dilema Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.752635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-serangan-hama.md",
+      "title": "Konduktor Nyamuk dan Orkestra Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.752635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-serangga.md",
+      "title": "Misteri Musik untuk Kumbang Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.753966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-siaran-radio.md",
+      "title": "Insomnia FM dan Simfoni Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.753966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sinar-laser.md",
+      "title": "Kamar Tidur Penuh Strategi dan Sinar Laser",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.753966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-singkongubi.md",
+      "title": "Konspirasi Lagu Pengantar Tidur dan Mafia Ubi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.755275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sinyal-asap.md",
+      "title": "Orkestra Sinyal Asap di Malam Tanpa Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.755275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sirkus.md",
+      "title": "Lullaby untuk Sang Badut Insomnia di Panggung Sirkus",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.756277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sistem-operasi-DOS.md",
+      "title": "Lullaby untuk Komputer yang Lelah",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.756277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Lullaby di Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.756277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-skripsi-mahasiswa.md",
+      "title": "Lullaby Skripsi dan Konspirasi Kantin Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.757626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-soto-jenis-baru.md",
+      "title": "Soto yang Membuatmu Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.757626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sound-effects.md",
+      "title": "Simfoni Tidur dan Misteri Bunyi Aneh",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.757626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-spidol-warna.md",
+      "title": "Keajaiban Spidol Warna dan Lullaby Insomnia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.758997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Lagu Lembut di Kebun Binatang",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.758997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-suara-atau-jejak-hewan.md",
+      "title": "Konser Bayi dan Jejak Misterius di Tengah Malam",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.759924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-suara-bising.md",
+      "title": "Simfoni Tidur dan Komposer Mesin Cuci",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.759924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-suara-jangkrik.md",
+      "title": "Konser Tengah Malam di Desa Jangkrik",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.760842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-sumber-energi.md",
+      "title": "Lullaby Energi: Petualangan Tidur yang Revolusioner",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.760842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sumpit.md",
+      "title": "Akademi Sumpit dan Lullaby: Revolusi Tidur Nyenyak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.761845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sungai.md",
+      "title": "Misteri Sungai yang Mengantuk",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.761845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-sunyi-senyap.md",
+      "title": "Konser Lullaby Terbisu di Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.761845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-supermarket.md",
+      "title": "Lullaby dan Kode Baris",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.763205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-supernova-bintang.md",
+      "title": "Balada Lagu Pengantar Tidur yang Membuat Bintang Meledak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.763707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-surat-dalam-botol.md",
+      "title": "Lagu Botol dan Misteri Pantai Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.763707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-surplus-panen.md",
+      "title": "Lullaby untuk Labu-Labu Gendut",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.764710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-suvenir-wisata.md",
+      "title": "Lagu Pengantar Tidur dan Misteri Suvenir Boneka Kanguru",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.764710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-taman-bunga-liar.md",
+      "title": "Simfoni Tidur dan Konspirasi Bunga",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.765487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tambak-ikan.md",
+      "title": "Lullaby untuk Lele: Sebuah Eksperimen yang Nyaris Berakhir dengan Kacau",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.765487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tanaman-karnivora.md",
+      "title": "Lullaby dan Tumbuhan Pemakan Segalanya",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.766489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tanaman-langka.md",
+      "title": "Lullaby untuk Si Philodendron Berambut Perak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.766489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tumbuhan Tidur dan Simfoni yang Hebat",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.766489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tanda-baca-tambahan.md",
+      "title": "Insomnia Kolektif di Desa Komatis",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.767819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tanda-tangan.md",
+      "title": "Konspirasi Menguap: Antara Lagu Pengantar Tidur dan Tanda Tangan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.767819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tarian-hujan.md",
+      "title": "Ketika Lagu Pengantar Tidur Bertemu dengan Tarian Hujan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.768699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tas-belanja.md",
+      "title": "Orkestra Malam di Supermarket",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.768699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tata-bahasa.md",
+      "title": "Lullaby dan Tata Bahasa: Sebuah Kisah Absurd di Malam yang Gelap",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.769701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-teka-teki.md",
+      "title": "Siapa yang Bernyanyi untuk Sang Teka-Teki",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.770073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-telegram.md",
+      "title": "Telegram Lullaby dan Misteri Kantor Pos Malam Hari",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.770569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-telepati.md",
+      "title": "Orkestra Tidur dan Pikiran yang Terhubung",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.770569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-telur-mata-sapi.md",
+      "title": "Lullaby dan Telur Mata Sapi di Tengah Konferensi Kuliner",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.770569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tenaga-nuklir.md",
+      "title": "Lullaby untuk Reaktor Nuklir",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.771962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-teropong.md",
+      "title": "Konspirasi Lagu Pengantar Tidur di Balik Teropong",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.771962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tersandung.md",
+      "title": "Lagu Pengantar Tidur yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.772964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tidur.md",
+      "title": "Konser Lullaby dan Misteri Tidur yang Tak Berujung",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.772964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-toko-buku-loak.md",
+      "title": "Misteri Lagu Pengantar Tidur dan Toko Buku Loak",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.773964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-tokoh-figuran.md",
+      "title": "Malam di Mana Figuran Menyanyikan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.773964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Lagu Pengantar Tidur yang Memicu Kontrak Hidup",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.773964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-traktiran.md",
+      "title": "Traktiran Terakhir dan Lagu Pengantar Tidur yang Terbukti Mematikan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.775314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-traktor.md",
+      "title": "Traktor di Tengah Lullaby",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.775925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-trenggiling.md",
+      "title": "Trenggiling yang Menyanyi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.775925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-tulisan-sandi.md",
+      "title": "Konspirasi Nada dan Rahasia di Balik Layar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.776966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-turis-dari-planet-lain.md",
+      "title": "Wisata Lintas Galaksi dan Lagu Pengantar Tidur Paling Mematikan di Bumi",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.776966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-udara-pegunungan.md",
+      "title": "Misteri Lagu Pengantar Tidur di Tengah Pegunungan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.776966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-ukiran-tangan.md",
+      "title": "Keajaiban Lagu Pengantar Tidur di Kota Tangan Ukir",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.778309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-vampir.md",
+      "title": "Lagu Pengantar Tidur yang Mengganggu Vampir",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.778738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-vitamin-C.md",
+      "title": "Vitamin C dan Lagu Pengantar Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.778738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-waktu.md",
+      "title": "Kejadian Tak Lazim di Balik Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.779740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-warung-pojok.md",
+      "title": "Simfoni Warung Pojok dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.780082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Serigala Jadi-jadian dan Lagu Pengantar Tidur yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.780082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-wisata-alam.md",
+      "title": "Wisata Alam yang Menenangkan Tapi Mengganggu",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.781042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-wisata-kota.md",
+      "title": "Tur Kota dengan Iringan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.781042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lagu-pengantar-tidur-zebra.md",
+      "title": "Zebra dan Lagu Pengantar Tidur yang Melelahkan",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.781042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-zombie.md",
+      "title": "Lullaby di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Lagu Pengantar Tidur/lagu-pengantar-tidur-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.782412+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1773,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1773,
+  "lastUpdated": "2025-05-09T03:22:26.026171+00:00"
+}

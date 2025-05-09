@@ -1,0 +1,3526 @@
+{
+  "name": "Gudang",
+  "path": "chatgpt/benda/Gudang",
+  "files": [
+    {
+      "name": "Gudang-Ayam.md",
+      "title": "Gudang Rahasia Ayam Berbulu Ganjil",
+      "path": "chatgpt/benda/Gudang/Gudang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.990645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Balon-Udara.md",
+      "title": "Gudang Misterius dan Balon Udara yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gudang/Gudang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.991646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Ban-Bekas.md",
+      "title": "Gudang Ban Bekas dan Misteri Persekutuan Velg Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.991646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Bantal-Guling.md",
+      "title": "Misteri Gudang dan Konspirasi Bantal Guling",
+      "path": "chatgpt/benda/Gudang/Gudang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.993082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Batu-Bata.md",
+      "title": "Gudang Penuh Batu Bata dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.993082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Bawang-Putih.md",
+      "title": "Misteri Gudang Aroma dan Klub Rahasia Bawang Putih",
+      "path": "chatgpt/benda/Gudang/Gudang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.993082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Bebek.md",
+      "title": "Misteri Gudang Bebek dan Konspirasi Siram Kolam",
+      "path": "chatgpt/benda/Gudang/Gudang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.994375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Beras.md",
+      "title": "Misteri Gudang Beras dan Mesin Penghitung Ketidakrasionalan",
+      "path": "chatgpt/benda/Gudang/Gudang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.994375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Botol-Kaca.md",
+      "title": "Gudang Botol Kaca dan Misteri Tetesan yang Membandel",
+      "path": "chatgpt/benda/Gudang/Gudang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.994375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Buku-Catatan.md",
+      "title": "Gudang, Buku Catatan, dan Misteri Kertas yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Gudang/Gudang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.995648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Bunga-Mawar.md",
+      "title": "Gudang Rahasia dan Konspirasi Bunga Mawar",
+      "path": "chatgpt/benda/Gudang/Gudang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.995648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Cendol.md",
+      "title": "Gudang Rahasia dan Cendol yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.996650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Cermin.md",
+      "title": "Gudang Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.996650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Cokelat-Batangan.md",
+      "title": "Misteri Gudang Cokelat dan Kode Rahasia yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Gudang/Gudang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.997710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Daftar-belanja.md",
+      "title": "Panduan Belanja yang Melepaskan Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.997710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Dasi-Kupu-kupu.md",
+      "title": "Gudang Rahasia dan Revolusi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Gudang/Gudang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.998490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Donat.md",
+      "title": "Gudang Rahasia dan Donat Berduri",
+      "path": "chatgpt/benda/Gudang/Gudang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.998490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Drama-Radio.md",
+      "title": "Gudang Suara dan Kehebohan Drama Radio",
+      "path": "chatgpt/benda/Gudang/Gudang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.999767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Ember-air.md",
+      "title": "Misteri Gudang dan Persekongkolan Ember Air",
+      "path": "chatgpt/benda/Gudang/Gudang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:36.999767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Gamelan.md",
+      "title": "Gudang Gamelan dan Misteri Sebuah Nada yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.000783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Gelas.md",
+      "title": "Misteri Gelas yang Menghantui Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.000783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Halaman-rumah.md",
+      "title": "Gudang Halaman dan Misteri Piring Kucing yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.001723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Ikan-tuna.md",
+      "title": "Misteri Gudang dan Konspirasi Ikan Tuna",
+      "path": "chatgpt/benda/Gudang/Gudang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.001723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Jalan-Setapak.md",
+      "title": "Misteri Gudang yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Gudang/Gudang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.001723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Gudang Pak Gondrong",
+      "path": "chatgpt/benda/Gudang/Gudang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.002748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Jendela.md",
+      "title": "Gudang Jendela dan Konspirasi yang Tidak Pasti",
+      "path": "chatgpt/benda/Gudang/Gudang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.002748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Jeruk.md",
+      "title": "Gudang Jeruk dan Misteri di Balik Stempel Kadal",
+      "path": "chatgpt/benda/Gudang/Gudang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.003780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kacang.md",
+      "title": "Misteri Gudang Kacang dan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.003780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kalkulator.md",
+      "title": "Kalkulator yang Menghitung Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.003780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kambing.md",
+      "title": "Gudang Rahasia dan Kambing yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Gudang/Gudang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.004804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kasur.md",
+      "title": "Gudang Kasur dan Anggapan yang Paling Salah di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.004804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kebun-binatang.md",
+      "title": "Gudang Rahasia dan Kebun Binatang Penuh Konspirasi",
+      "path": "chatgpt/benda/Gudang/Gudang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.005828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Keju.md",
+      "title": "Gudang Keju dan Misteri yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Gudang/Gudang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.006813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kendi-Tanah-Liat.md",
+      "title": "Misteri Gudang dan Konspirasi Kendi Tanah Liat",
+      "path": "chatgpt/benda/Gudang/Gudang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.007945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kentang-Goreng.md",
+      "title": "Misteri Gudang Kentang Goreng dan Konspirasi Mayonnaise",
+      "path": "chatgpt/benda/Gudang/Gudang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.007945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kerajinan-tangan.md",
+      "title": "Gudang Kerajinan Tangan dan Misteri Rantai Kertas Tak Berujung",
+      "path": "chatgpt/benda/Gudang/Gudang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.008956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Keranjang.md",
+      "title": "Gudang Keranjang dan Misteri Tumpukan Produk",
+      "path": "chatgpt/benda/Gudang/Gudang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.009506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kereta-Api.md",
+      "title": "Gudang Misterius dan Kereta Api Tanpa Penumpang",
+      "path": "chatgpt/benda/Gudang/Gudang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.010527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kertas.md",
+      "title": "Gudang Kertas dan Misteri yang Tak Terlipat",
+      "path": "chatgpt/benda/Gudang/Gudang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.010527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kipas-Angin.md",
+      "title": "Gudang Rahasia dan Revolusi Kipas Angin",
+      "path": "chatgpt/benda/Gudang/Gudang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.011663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Kopi-Bubuk.md",
+      "title": "Misteri Gudang Kopi Bubuk yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.011663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Korek-Api.md",
+      "title": "Gudang Korek Api dan Misteri yang Tak Terbakar",
+      "path": "chatgpt/benda/Gudang/Gudang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.012451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kue-lebaran.md",
+      "title": "Gudang Kue dan Konspirasi Tepung Terigu",
+      "path": "chatgpt/benda/Gudang/Gudang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.012914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kunci-Gembok.md",
+      "title": "Gudang Misterius dan Kunci Gembok yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Gudang/Gudang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.012914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Lampu-Minyak.md",
+      "title": "Gudang Rahasia dan Misteri Lampu Minyak",
+      "path": "chatgpt/benda/Gudang/Gudang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.013763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Lem-Uhu.md",
+      "title": "Misteri Gudang dan Lem Uhu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gudang/Gudang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.013763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Lilin.md",
+      "title": "Misteri Gudang Lilin yang Mengguncang",
+      "path": "chatgpt/benda/Gudang/Gudang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.014620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Lonceng.md",
+      "title": "Misteri Lonceng Gudang yang Tak Pernah Berbunyi",
+      "path": "chatgpt/benda/Gudang/Gudang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.014620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Madu-Murni.md",
+      "title": "Gudang Madu dan Misteri Lebah yang Tak Pernah Pulang",
+      "path": "chatgpt/benda/Gudang/Gudang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.014620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Mainan-Anak-anak.md",
+      "title": "Gudang Mainan Dan Misteri Lima Puluh Kunci",
+      "path": "chatgpt/benda/Gudang/Gudang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.015976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Mangga.md",
+      "title": "Misteri Mangga di Gudang Tua",
+      "path": "chatgpt/benda/Gudang/Gudang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.016439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Meja.md",
+      "title": "Gudang Tersembunyi dan Meja yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gudang/Gudang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.016439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Menu-sarapan.md",
+      "title": "Gudang Sarapan dan Misteri Sereal Tanpa Susu",
+      "path": "chatgpt/benda/Gudang/Gudang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.017301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Mie-Instan.md",
+      "title": "Misteri Gudang dan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Gudang/Gudang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.017786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Nanas-Kaleng.md",
+      "title": "Misteri Gudang Nanas Kaleng",
+      "path": "chatgpt/benda/Gudang/Gudang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.017786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Nyamuk.md",
+      "title": "Gudang Misterius dan Nyamuk yang Terorganisir",
+      "path": "chatgpt/benda/Gudang/Gudang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.018788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Obeng.md",
+      "title": "Gudang Rahasia dan Obeng Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.018788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Oreo.md",
+      "title": "Gudang Oreo dan Konspirasi Sebuah Kota",
+      "path": "chatgpt/benda/Gudang/Gudang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.018788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Pakan-Ternak.md",
+      "title": "Revolusi Besar di Gudang Pakan Ternak",
+      "path": "chatgpt/benda/Gudang/Gudang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.020156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Paku.md",
+      "title": "Misteri Gudang yang Menyimpan Paku Termahal Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.020156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Panci.md",
+      "title": "Gudang Panci dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Gudang/Gudang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.020156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Patung.md",
+      "title": "Gudang dan Patung di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Gudang/Gudang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.021519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Pelelangan.md",
+      "title": "Misteri Gudang Lot 42",
+      "path": "chatgpt/benda/Gudang/Gudang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.022943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Permen-Karet.md",
+      "title": "Misteri Gudang Permen Karet yang Tak Pernah Lengket",
+      "path": "chatgpt/benda/Gudang/Gudang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.023961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Piring.md",
+      "title": "Misteri Gudang Piring yang Tak Pernah Kotor",
+      "path": "chatgpt/benda/Gudang/Gudang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.023961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Pisang.md",
+      "title": "Misteri Gudang Pisang yang Terlalu Strategis",
+      "path": "chatgpt/benda/Gudang/Gudang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.024984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Pohon-kelapa.md",
+      "title": "Misteri Gudang Kelapa Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.024984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Roti-Bakar.md",
+      "title": "Gudang Rahasia Dan Roti Bakar Yang Tidak Pernah Gosong",
+      "path": "chatgpt/benda/Gudang/Gudang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.026011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Roti-Tawar.md",
+      "title": "Roti Tawar dan Misteri Gudang Nomor 7",
+      "path": "chatgpt/benda/Gudang/Gudang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.026011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sabun.md",
+      "title": "Sabun yang Terlalu Bersih untuk Gudang yang Terlalu Kotor",
+      "path": "chatgpt/benda/Gudang/Gudang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.026978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Sandal-Jepit.md",
+      "title": "Gudang Misterius dan Konspirasi Sandal Jepit",
+      "path": "chatgpt/benda/Gudang/Gudang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.026978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sapi.md",
+      "title": "Misteri Gudang dan Sapi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Gudang/Gudang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.027855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Sapu-Lidi.md",
+      "title": "Misteri Gudang yang Selalu Rapi",
+      "path": "chatgpt/benda/Gudang/Gudang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.027855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Selai-Kacang.md",
+      "title": "Gudang Selai Kacang dan Misteri Kehidupan yang Tidak Begitu Dalam",
+      "path": "chatgpt/benda/Gudang/Gudang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.027855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Selang-Air.md",
+      "title": "Gudang Misterius dan Selang Air Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.028988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Semangka.md",
+      "title": "Misteri Gudang Semangka Yang Mengundang Tawa",
+      "path": "chatgpt/benda/Gudang/Gudang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.029643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sendok-garpu.md",
+      "title": "Misteri Gudang Sendok Garpu",
+      "path": "chatgpt/benda/Gudang/Gudang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.030106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Sepatu.md",
+      "title": "Misteri Gudang dan Sepatu Terbesar di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.030582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Sepeda.md",
+      "title": "Gudang Rahasia Sepeda yang Tidak Pernah Terkunci",
+      "path": "chatgpt/benda/Gudang/Gudang-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.031071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Setrika.md",
+      "title": "Gudang Setrika dan Misteri Kain Tak Terlipat",
+      "path": "chatgpt/benda/Gudang/Gudang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.031539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sikat-Gigi.md",
+      "title": "Gudang Rahasia dan Konspirasi Pasta Gigi",
+      "path": "chatgpt/benda/Gudang/Gudang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.031539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sisir.md",
+      "title": "Gudang Sisir dan Rahasia yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.031539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Sofa.md",
+      "title": "Misteri Sofa di Gudang Nomor 17",
+      "path": "chatgpt/benda/Gudang/Gudang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.032990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sosis.md",
+      "title": "Misteri Sosis yang Menghilang di Gudang Nomor 7",
+      "path": "chatgpt/benda/Gudang/Gudang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.032990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Sprei.md",
+      "title": "Misteri Gudang Sprei dan Misi yang Hampir Mustahil",
+      "path": "chatgpt/benda/Gudang/Gudang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.033758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Susu-Kaleng.md",
+      "title": "Gudang Misterius dan Konspirasi Susu Kaleng",
+      "path": "chatgpt/benda/Gudang/Gudang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.033758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Tanaman-hias.md",
+      "title": "Gudang Misterius dan Konspirasi Tanaman Hias",
+      "path": "chatgpt/benda/Gudang/Gudang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.034623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Tas-Sekolah.md",
+      "title": "Misteri Gudang dan Tas Sekolah yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.034623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Teh-Hijau.md",
+      "title": "Gudang Rahasia dan Konspirasi Daun Teh",
+      "path": "chatgpt/benda/Gudang/Gudang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.035496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Telur-Asin.md",
+      "title": "Misteri Gudang dan Revolusi Telur Asin",
+      "path": "chatgpt/benda/Gudang/Gudang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.035976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Tempe-Bacem.md",
+      "title": "Gudang Misterius dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Gudang/Gudang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.036993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Terompet.md",
+      "title": "Rahasia Gudang dan Terompet Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.036993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Topi-Jerami.md",
+      "title": "Misteri Gudang Jerami dan Klub Pecinta Topi",
+      "path": "chatgpt/benda/Gudang/Gudang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.037784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Uang-receh.md",
+      "title": "Gudang Rahasia dan Misi Uang Receh",
+      "path": "chatgpt/benda/Gudang/Gudang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.037784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Udang-Goreng.md",
+      "title": "Gudang Rahasia dan Udang Goreng Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.038693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Wortel.md",
+      "title": "Gudang Misterius dan Klub Wortel Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.038693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-Yoghurt.md",
+      "title": "Gudang Rahasia dan Konspirasi Yoghurt",
+      "path": "chatgpt/benda/Gudang/Gudang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.038693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-action-figure.md",
+      "title": "Gudang Rahasia dan Revolusi Action Figure",
+      "path": "chatgpt/benda/Gudang/Gudang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.039983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-akrobat.md",
+      "title": "Gudang Ilmu Akrobatik dan Misteri Tali Kusut",
+      "path": "chatgpt/benda/Gudang/Gudang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.039983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-akuarium.md",
+      "title": "Misteri Gudang Beraroma Laut",
+      "path": "chatgpt/benda/Gudang/Gudang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.039983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-album-foto.md",
+      "title": "Misteri Album Foto yang Muncul di Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.040998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-alien-miskroskopis.md",
+      "title": "Gudang Misterius dan Koloni Alien Berukuran Nano",
+      "path": "chatgpt/benda/Gudang/Gudang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.040998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-alternatif-dari-internet.md",
+      "title": "Gudang Rahasia dan Alternatif Internet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.042269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-alun-alun.md",
+      "title": "Misteri Alun-Alun dan Gudang yang Tak Terlihat",
+      "path": "chatgpt/benda/Gudang/Gudang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.042269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-alur-cerita.md",
+      "title": "Misteri Gudang dan Rahasia Rak Nomor Tiga Belas",
+      "path": "chatgpt/benda/Gudang/Gudang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.043352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-anggota-DPR.md",
+      "title": "Gudang Rahasia di Balik Sidang Anggaran",
+      "path": "chatgpt/benda/Gudang/Gudang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.043352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-angin-ribut.md",
+      "title": "Kehebohan di Gudang Kertas Bekas",
+      "path": "chatgpt/benda/Gudang/Gudang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.044380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-angin.md",
+      "title": "Misteri Gudang Angin yang Sangat Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.044380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-anjing-laut.md",
+      "title": "Misteri Gudang dan Kebisingan Anjing Laut",
+      "path": "chatgpt/benda/Gudang/Gudang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.045460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-arsip-digital.md",
+      "title": "Gudang X37 dan Kekacauan Arsip yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.045460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-arsip-rahasia.md",
+      "title": "Gudang Rahasia dan Kekacauan Simpanan Abadi",
+      "path": "chatgpt/benda/Gudang/Gudang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.046460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-asam-cuka.md",
+      "title": "Gudang Asam Cuka dan Misteri Pekerjaan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Gudang/Gudang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.046863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-asuransi-yang-tidak-umum.md",
+      "title": "Gudang Misterius dan Asuransi Anti-Kehilangan",
+      "path": "chatgpt/benda/Gudang/Gudang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.046863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-audisi-superhero.md",
+      "title": "Gudang Rahasia dan Audisi Pahlawan Super Terbesar di Kecamatan",
+      "path": "chatgpt/benda/Gudang/Gudang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.047762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-awan-mendung.md",
+      "title": "Gudang Misterius dan Strategi Bisnis Awan",
+      "path": "chatgpt/benda/Gudang/Gudang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.047762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-ayam-goreng.md",
+      "title": "Gudang Rasa Rahasia Ayam Goreng",
+      "path": "chatgpt/benda/Gudang/Gudang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.048939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-badai-salju.md",
+      "title": "Gudang Salju dan Misteri Kipas Angin Besar",
+      "path": "chatgpt/benda/Gudang/Gudang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.049479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bajak-laut.md",
+      "title": "Bajak Laut dan Gudang yang Sangat Tidak Strategis",
+      "path": "chatgpt/benda/Gudang/Gudang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.049479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-baju-baru.md",
+      "title": "Gudang Rahasia dan Baju Baru yang Tidak Terlalu Baru",
+      "path": "chatgpt/benda/Gudang/Gudang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.049479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-baju-bekas.md",
+      "title": "Gudang Rahasia dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Gudang/Gudang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.050960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-baju-hazmat.md",
+      "title": "Operasi Gudang dan Baju Hazmat yang (Tidak) Brilian",
+      "path": "chatgpt/benda/Gudang/Gudang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.050960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-bakso.md",
+      "title": "Misteri Gudang Bakso Gigih",
+      "path": "chatgpt/benda/Gudang/Gudang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.052120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-balsem-gosok.md",
+      "title": "Gudang Misterius dan Balsem Gosok yang Terlalu Serius",
+      "path": "chatgpt/benda/Gudang/Gudang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.052634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-banjir.md",
+      "title": "Gudang Misterius dan Banjir yang Bukan Sembarangan",
+      "path": "chatgpt/benda/Gudang/Gudang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.052634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Gudang Rahasia dan Kebangkitan Ekonomi Barang Tak Berguna",
+      "path": "chatgpt/benda/Gudang/Gudang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.053531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-barang-retro.md",
+      "title": "Gudang Rahasia dan Revolusi Barang Retro",
+      "path": "chatgpt/benda/Gudang/Gudang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.053531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-barang-teraneh-yang-dijual-online.md",
+      "title": "Gudang Keajaiban yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Gudang/Gudang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.053531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-bayangan.md",
+      "title": "Misteri Gudang Bayangan",
+      "path": "chatgpt/benda/Gudang/Gudang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.053531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bedak-talkum.md",
+      "title": "Operasi Rahasia Gudang Bedak Talkum",
+      "path": "chatgpt/benda/Gudang/Gudang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.054964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bekal-makanan.md",
+      "title": "Gudang Misterius dan Bekal yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gudang/Gudang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.054964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bekal-piknik.md",
+      "title": "Misteri Bekal Piknik yang Hilang di Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.056198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-belalang.md",
+      "title": "Gudang yang Diserbu Pasukan Belalang",
+      "path": "chatgpt/benda/Gudang/Gudang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.056198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-belanja-bulanan.md",
+      "title": "Misteri Gudang dan Keajaiban Diskon 90 Persen",
+      "path": "chatgpt/benda/Gudang/Gudang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.056996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-benda-luar-angkasa-supermassive.md",
+      "title": "Gudang Misterius dan Benda Luar Angkasa yang Terlalu Besar untuk Diabaikan",
+      "path": "chatgpt/benda/Gudang/Gudang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.057465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berenang.md",
+      "title": "Misteri Gudang Kolam Renang",
+      "path": "chatgpt/benda/Gudang/Gudang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.057465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-berita-dunia.md",
+      "title": "Gudang Rahasia dan Perubahan Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.057465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berjalan-mundur.md",
+      "title": "Gudang Misterius dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Gudang/Gudang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.058760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berkedip.md",
+      "title": "Gudang Misterius dan Kompetisi Berkedip Terbesar Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.058760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berkemah.md",
+      "title": "Perkemahan Gudang dan Rahasia Logistik yang Absurd",
+      "path": "chatgpt/benda/Gudang/Gudang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.058760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berkeringat.md",
+      "title": "Gudang Berkeringat dan Misteri Di Baliknya",
+      "path": "chatgpt/benda/Gudang/Gudang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.059762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-berlari.md",
+      "title": "Gudang Pelarian dan Strategi Kopi Instan",
+      "path": "chatgpt/benda/Gudang/Gudang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.059762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bernyanyi.md",
+      "title": "Gudang Tempat Para Penyanyi Bayangan",
+      "path": "chatgpt/benda/Gudang/Gudang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.061072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bersih-bersih-mingguan.md",
+      "title": "Misi Bersih-Bersih yang Hampir Membawa Revolusi Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.061682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-bersin.md",
+      "title": "Gudang Misterius dan Konspirasi Bersin",
+      "path": "chatgpt/benda/Gudang/Gudang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.061682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-beruang.md",
+      "title": "Gudang Misterius dan Beruang yang Tidak Diundang",
+      "path": "chatgpt/benda/Gudang/Gudang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.061682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bicara-cepat.md",
+      "title": "Gudang Misteri dan Debat Orkestra Kardus",
+      "path": "chatgpt/benda/Gudang/Gudang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.062993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bintang-jatuh.md",
+      "title": "Gudang Misterius Dan Bintang Jatuh Yang Salah Paham",
+      "path": "chatgpt/benda/Gudang/Gudang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.062993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-bintang-laut.md",
+      "title": "Gudang Misterius dan Bintang Laut yang Tidak Tepat Waktu",
+      "path": "chatgpt/benda/Gudang/Gudang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.063868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-biografi.md",
+      "title": "Misteri Gudang dan Biografi yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Gudang/Gudang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.063868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bioluminescence.md",
+      "title": "Gudang Cahaya Hijau yang Menentang Logika",
+      "path": "chatgpt/benda/Gudang/Gudang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.063868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-biskuit.md",
+      "title": "Misteri Gudang Rasa Biskuit",
+      "path": "chatgpt/benda/Gudang/Gudang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.065258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bisnis-kripto-abal-abal.md",
+      "title": "Gudang Misterius dan Revolusi Kripto Palsu",
+      "path": "chatgpt/benda/Gudang/Gudang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.065258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bola-plastik.md",
+      "title": "Misteri Gudang Bola Plastik dan Kegagalan Logistik",
+      "path": "chatgpt/benda/Gudang/Gudang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.066259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bonus-pembelian.md",
+      "title": "Kejutan Gudang dan Bonus yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Gudang/Gudang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.066259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-buah-ara.md",
+      "title": "Misteri Gudang Buah Ara dan Konspirasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.066259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-buah-labu.md",
+      "title": "Gudang Misterius dan Konspirasi Labu",
+      "path": "chatgpt/benda/Gudang/Gudang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.067664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-buah-segar.md",
+      "title": "Gudang Tak Berujung dan Persaingan Jeruk",
+      "path": "chatgpt/benda/Gudang/Gudang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.067664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-budaya-amerika-americana.md",
+      "title": "Misteri Gudang dan Kegagalan Nasionalisme Kentang Goreng",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.067664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-budaya-jepang.md",
+      "title": "Gudang Samurai yang Kehabisan Ruang",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.069052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-budaya-mesir-kuno.md",
+      "title": "Misteri Gudang Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.069052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Gudang dan Peradaban Mesopotamia",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.069052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-budaya-mseopotamia-kuno.md",
+      "title": "Gudang Rahasia dan Administrasi Mesopotamia Kuno",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.069052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-budaya-viking.md",
+      "title": "Saga Gudang Viking yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.070453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Petunjuk Cara Pakai di Gudang Nomor 7",
+      "path": "chatgpt/benda/Gudang/Gudang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.070453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-bulan-purnama.md",
+      "title": "Gudang Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Gudang/Gudang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.071730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-burung-bangau.md",
+      "title": "Operasi Gudang Burung Bangau",
+      "path": "chatgpt/benda/Gudang/Gudang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.071730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-burung-merak.md",
+      "title": "Gudang Tua dan Burung Merak yang Merasa Dirinya Detektif",
+      "path": "chatgpt/benda/Gudang/Gudang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.072899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-burung-merpati-pos.md",
+      "title": "Gudang Misterius dan Burung Merpati Pos Terburuk di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.072899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-burung-pemakan-bangkai.md",
+      "title": "Gudang Misterius dan Seminar Motivasi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Gudang/Gudang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.072899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-burung-unta.md",
+      "title": "Gudang Rahasia dan Burung Unta yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Gudang/Gudang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.074321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-cabai.md",
+      "title": "Misteri Gudang Cabai yang Menggugah Penasaran",
+      "path": "chatgpt/benda/Gudang/Gudang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.074321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-catatan-kecil.md",
+      "title": "Misteri Gudang dan Catatan Bertulis \"Tolong Jangan Duduk\"",
+      "path": "chatgpt/benda/Gudang/Gudang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.074321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-cegukan.md",
+      "title": "Gudang Hanya untuk Mereka yang Tidak Cegukan",
+      "path": "chatgpt/benda/Gudang/Gudang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.075585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gudang Rahasia dan Pusaka yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.075585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-cerita-pendek.md",
+      "title": "Gudang Rahasia yang Menyimpan Masalah",
+      "path": "chatgpt/benda/Gudang/Gudang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.075585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-cerobong-asap.md",
+      "title": "Hari Gudang dan Cerobong Asap Nasional",
+      "path": "chatgpt/benda/Gudang/Gudang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.076998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Hilangnya Wagyu di Gudang Nomor Tujuh",
+      "path": "chatgpt/benda/Gudang/Gudang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.076998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-danau.md",
+      "title": "Misteri Gudang yang Tidak Basah",
+      "path": "chatgpt/benda/Gudang/Gudang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.076998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-daur-ulang.md",
+      "title": "Gudang Misterius dan Seni Daur Ulang",
+      "path": "chatgpt/benda/Gudang/Gudang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.078477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-desain-font.md",
+      "title": "Misteri Gudang Tipografi yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.078477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-desain-logo.md",
+      "title": "Gudang yang Secara Tak Sengaja Menginspirasi Revolusi Desain Logo",
+      "path": "chatgpt/benda/Gudang/Gudang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.078477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-dinding-tembok.md",
+      "title": "Misteri Tembok Gudang yang Tak Tertembus",
+      "path": "chatgpt/benda/Gudang/Gudang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.079834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-donasisumbangan.md",
+      "title": "Gudang Donasi dan Misteri Kardus Tak Berujung",
+      "path": "chatgpt/benda/Gudang/Gudang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.079834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-dosen-filsafat.md",
+      "title": "Misteri Gudang dan Dosen Filsafat yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Gudang/Gudang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.079834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-drama-berseri.md",
+      "title": "Misteri Gudang Episode 12: Operasi Kunci Pas yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.081146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-drama-sekolah.md",
+      "title": "Gudang Misterius dan Kompetisi Drama Paling Absurd",
+      "path": "chatgpt/benda/Gudang/Gudang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.081146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-drum-alat-musik.md",
+      "title": "Gudang Rahasia dan Konspirasi Drum",
+      "path": "chatgpt/benda/Gudang/Gudang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.081146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ekonomi-global.md",
+      "title": "Ekonomi Global dan Gudang Misterius: Drama Sebuah Palet Kosmetik",
+      "path": "chatgpt/benda/Gudang/Gudang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.082149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ensiklopedia.md",
+      "title": "Gudang Pengetahuan yang Tidak Sengaja Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.082149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-es-krim.md",
+      "title": "Konspirasi Gudang dan Es Krim yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.083341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-es-teh.md",
+      "title": "Misteri Gudang dan Konspirasi Es Teh",
+      "path": "chatgpt/benda/Gudang/Gudang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.083341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-etalase-toko.md",
+      "title": "Dilema Etalase dan Gudang yang Melampaui Logika",
+      "path": "chatgpt/benda/Gudang/Gudang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.083341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-fairytaledongeng.md",
+      "title": "Gudang Keajaiban yang Tidak Pernah Rapi",
+      "path": "chatgpt/benda/Gudang/Gudang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.084836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-fans-club.md",
+      "title": "Klub Penggemar Gudang yang Misterius dan Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.085846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-fenomena-pasang-surut.md",
+      "title": "Gudang Pasang Surut dan Misteri Sepatu Basah",
+      "path": "chatgpt/benda/Gudang/Gudang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.086336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-film-berbiaya-murah.md",
+      "title": "Gudang Rahasia Produksi Film Terburuk Sepanjang Masa",
+      "path": "chatgpt/benda/Gudang/Gudang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.086836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-film-kartun.md",
+      "title": "Gudang Animasi Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.086836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-firaun-mesir.md",
+      "title": "Gudang Rahasia Firaun dan Misteri Pengiriman yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.087750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-fosil.md",
+      "title": "Misteri Gudang Fosil: Tulang Belulang dan Pengusaha Cerdik",
+      "path": "chatgpt/benda/Gudang/Gudang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.087750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-funitur-jenis-baru.md",
+      "title": "Gudang dan Revolusi Furnitur yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.088839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-galaksi-bintang.md",
+      "title": "Gudang Kosmik dan Kompetisi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.088839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-game-komputer.md",
+      "title": "Gudang Rahasia Game Terburuk Sepanjang Masa",
+      "path": "chatgpt/benda/Gudang/Gudang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.088839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gang-kecil.md",
+      "title": "Gudang Misteri dan Gang yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Gudang/Gudang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.090132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-garam-himalaya.md",
+      "title": "Misteri Gudang dan Garam Himalaya",
+      "path": "chatgpt/benda/Gudang/Gudang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.090132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gas-mulia.md",
+      "title": "Gudang Gas Mulia dan Misteri Penghitung Neon",
+      "path": "chatgpt/benda/Gudang/Gudang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.090132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gaun-malam.md",
+      "title": "Gaun Malam yang Tersesat di Gudang Misteri",
+      "path": "chatgpt/benda/Gudang/Gudang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.091761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gaya-hidup-alternatif.md",
+      "title": "Gudang Penuh Meditasi dan Jamur Kombucha",
+      "path": "chatgpt/benda/Gudang/Gudang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.091761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Terakhir di Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.092842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gedung-bertingkat.md",
+      "title": "Gudang, Gedung, dan Strategi Parkir Tingkat Lanjut",
+      "path": "chatgpt/benda/Gudang/Gudang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.092842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gelembung-sabun.md",
+      "title": "Gudang Sabun Dan Gelembung Yang Meledak-ledak",
+      "path": "chatgpt/benda/Gudang/Gudang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.092842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-geografi.md",
+      "title": "Gudang Misterius dan Perburuan Garis Bujur",
+      "path": "chatgpt/benda/Gudang/Gudang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.094185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gerakan-lambat.md",
+      "title": "Gudang Misterius dan Seni Gerakan Lambat yang Tak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.094185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gerhana-bulan.md",
+      "title": "Gudang Misterius dan Gerhana Bulan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Gudang/Gudang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.094185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gerimis.md",
+      "title": "Gudang Misterius dan Gerimis Tak Berkesudahan",
+      "path": "chatgpt/benda/Gudang/Gudang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.095492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gitar.md",
+      "title": "Misteri Gudang dan Gitar yang Tak Pernah Dimainkan",
+      "path": "chatgpt/benda/Gudang/Gudang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.095492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Gudang Misterius dan Klub Golf Elit",
+      "path": "chatgpt/benda/Gudang/Gudang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.095492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-gosip-selebriti.md",
+      "title": "Gudang Rahasia dan Skandal Selebrity",
+      "path": "chatgpt/benda/Gudang/Gudang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.096494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-gunung-berapi.md",
+      "title": "Gudang Lava dan Strategi Licik Pak Guntur",
+      "path": "chatgpt/benda/Gudang/Gudang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.096494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-halilintar.md",
+      "title": "Gudang Halilintar dan Bencana Logistik yang Menyengat",
+      "path": "chatgpt/benda/Gudang/Gudang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.097725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-halte-bus.md",
+      "title": "Halte Bus dan Gudang dengan Rahasia Kecilnya",
+      "path": "chatgpt/benda/Gudang/Gudang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.097725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-hantu.md",
+      "title": "Gudang Meringis dan Hantu yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Gudang/Gudang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.097725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-harapan.md",
+      "title": "Gudang Harapan dan Logika yang Tertinggal di Parkiran",
+      "path": "chatgpt/benda/Gudang/Gudang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.099224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-harmonika.md",
+      "title": "Simfoni Gudang yang Terselip di Antara Kardus",
+      "path": "chatgpt/benda/Gudang/Gudang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.099946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-harta-karun.md",
+      "title": "Misteri Gudang 87 dan Harta Karun yang Tidak Sengaja Terungkap",
+      "path": "chatgpt/benda/Gudang/Gudang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.099946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-helm.md",
+      "title": "Helm Terakhir di Gudang Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.099946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-hewan-purba.md",
+      "title": "Gudang Fosil dan Dinosaurus yang Terlalu Giat",
+      "path": "chatgpt/benda/Gudang/Gudang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.100949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-hujan-es.md",
+      "title": "Gudang Misterius dan Hujan Es yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Gudang/Gudang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.101646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-hukum-fisika.md",
+      "title": "Gudang Gravitasi dan Misteri Roti Melayang",
+      "path": "chatgpt/benda/Gudang/Gudang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.101646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Gudang dan Kode Rahasia Huruf Baru",
+      "path": "chatgpt/benda/Gudang/Gudang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.102649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-hutan-lebat.md",
+      "title": "Gudang Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Gudang/Gudang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.102649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-hutan-yang-lebat.md",
+      "title": "Gudang Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Gudang/Gudang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.103831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ikan-asin.md",
+      "title": "Misteri Gudang Ikan Asin yang Beraroma Sabun Mandi",
+      "path": "chatgpt/benda/Gudang/Gudang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.103831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-ikan-hias.md",
+      "title": "Gudang Terlarang dan Ikan Hias yang Menuntut Kompensasi",
+      "path": "chatgpt/benda/Gudang/Gudang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.104604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ikan-hiu.md",
+      "title": "Gudang Hiu dan Konspirasi Sirip yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.104604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ikan-mas.md",
+      "title": "Misteri Gudang Ikan Mas yang Tidak Pernah Digerakkan",
+      "path": "chatgpt/benda/Gudang/Gudang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.105606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-isi-dompet.md",
+      "title": "Petualangan Dompet di Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.106010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-isi-kulkas.md",
+      "title": "Gudang Misteri dan Salad yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Gudang/Gudang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.106010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-isyarat-tangan.md",
+      "title": "Misteri Gudang dan Isyarat Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gudang/Gudang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.107011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-iuran-warga.md",
+      "title": "Gudang Rahasia dan Komite Iuran yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Gudang/Gudang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.107011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-jalan-buntu.md",
+      "title": "Gudang Misterius dan Jalan Buntu Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.107011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-jasa-pencucian.md",
+      "title": "Gudang Misterius dan Kehebohan Jasa Pencucian",
+      "path": "chatgpt/benda/Gudang/Gudang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.108371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Gudang Paling Tidak Produktif di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.108371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-joged-dangdut.md",
+      "title": "Gudang Milik Pak Sabar dan Misteri Joged Dangdut yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Gudang/Gudang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.109163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-junk-food.md",
+      "title": "Misteri Gudang Berisi Junk Food yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Gudang/Gudang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.109163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kabut-tebal.md",
+      "title": "Gudang, Kabut, dan Konspirasi Kardus yang Tidak Berguna",
+      "path": "chatgpt/benda/Gudang/Gudang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.109163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kacamata-baca.md",
+      "title": "Misteri Gudang dan Kacamata Baca yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.110817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kacamata.md",
+      "title": "Gudang Kacamata dan Misteri Lensa yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.111315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kaligrafi.md",
+      "title": "Misteri Gudang Kaligrafi dan Tinta yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.111315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kamus.md",
+      "title": "Misteri Gudang Kata yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.112317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kantin-sekolah.md",
+      "title": "Persekongkolan Nasi Goreng dan Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.112317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kantong-baju.md",
+      "title": "Gudang Sempurna dan Kantong yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.112317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kapal-karam.md",
+      "title": "Misteri Gudang dan Kapal Karam yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Gudang/Gudang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.113690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kapal-pesiar.md",
+      "title": "Gudang Misterius dan Kapal Pesiar yang Tak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.113690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kapal-selam.md",
+      "title": "Gudang Berair dan Kapal Selam yang Keliru",
+      "path": "chatgpt/benda/Gudang/Gudang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.114767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-karakter-NPC.md",
+      "title": "Gudang Misterius dan NPC yang Terlalu Kompeten",
+      "path": "chatgpt/benda/Gudang/Gudang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.114767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kaset-pita.md",
+      "title": "Misteri Gudang Terkutuk dan Kaset Pita Pengakuan",
+      "path": "chatgpt/benda/Gudang/Gudang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.115768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-keadaan-distopia.md",
+      "title": "Gudang Tersenyum di Tengah Distopia",
+      "path": "chatgpt/benda/Gudang/Gudang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.115768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-keadaan-utopia.md",
+      "title": "Gudang Keajaiban Kota Utopiana",
+      "path": "chatgpt/benda/Gudang/Gudang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.116620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kebahagiaan.md",
+      "title": "Gudang Kebahagiaan yang Tak Pernah Sengaja Ditemukan",
+      "path": "chatgpt/benda/Gudang/Gudang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.116620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kebijakan-pajak-baru.md",
+      "title": "Pajak Gudang dan Misteri Sepatu Kiri yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.116620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kebingungan.md",
+      "title": "Misteri Gudang Besar dan Kursi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Gudang/Gudang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.117693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kebosanan.md",
+      "title": "Gudang Kebosanan dan Sekelompok Pemikir yang Salah Kaprah",
+      "path": "chatgpt/benda/Gudang/Gudang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.117693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kebun-sayur.md",
+      "title": "Misteri Gudang Lobak dan Kode Rahasia Wortel",
+      "path": "chatgpt/benda/Gudang/Gudang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.117693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kecambah.md",
+      "title": "Gudang Rahasia dan Kecambah yang Tak Diundang",
+      "path": "chatgpt/benda/Gudang/Gudang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.119254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kedinginan.md",
+      "title": "Gudang Beku dan Konspirasi Kartu Nama",
+      "path": "chatgpt/benda/Gudang/Gudang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.119254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kegalauan.md",
+      "title": "Gudang Galau dan Kebutuhan Akan Sepatu",
+      "path": "chatgpt/benda/Gudang/Gudang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.119254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kegiatan-merambah-pantai.md",
+      "title": "Gudang Pasir dan Misteri Kegiatan Merambah Pantai",
+      "path": "chatgpt/benda/Gudang/Gudang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.120525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kehabisan-persediaan.md",
+      "title": "Inventaris Gudang yang Melewati Batas Logika",
+      "path": "chatgpt/benda/Gudang/Gudang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.120525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kehausan.md",
+      "title": "Gudang Misterius dan Kehausan yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Gudang/Gudang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.121490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kehidupan-santai.md",
+      "title": "Gudang dan Kehidupan Santai",
+      "path": "chatgpt/benda/Gudang/Gudang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.121490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kekenyangan.md",
+      "title": "Gudang yang Selalu Lapar",
+      "path": "chatgpt/benda/Gudang/Gudang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.121490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kelaparan.md",
+      "title": "Gudang Berisi Segala Hal Kecuali Makanan",
+      "path": "chatgpt/benda/Gudang/Gudang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.122951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kelelawar.md",
+      "title": "Gudang Rahasia dan Konspirasi Kelelawar",
+      "path": "chatgpt/benda/Gudang/Gudang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.123530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang di Gudang yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Gudang/Gudang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.123530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kendang-alat-musik.md",
+      "title": "Gudang Kendang dan Konspirasi Suara Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.123530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kepanasan.md",
+      "title": "Gudang Panas dan Konspirasi Penghisap Keringat",
+      "path": "chatgpt/benda/Gudang/Gudang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.124849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kepiting.md",
+      "title": "Gudang Misterius dan Revolusi Kepiting",
+      "path": "chatgpt/benda/Gudang/Gudang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.124849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Gudang Kerang Terlarang",
+      "path": "chatgpt/benda/Gudang/Gudang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.124849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-keripik.md",
+      "title": "Gudang Misterius dan Keripik Terselubung",
+      "path": "chatgpt/benda/Gudang/Gudang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.125851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kerupuk.md",
+      "title": "Misteri Gudang Penggemar Kerupuk",
+      "path": "chatgpt/benda/Gudang/Gudang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.125851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kesepian.md",
+      "title": "Gudang Kesepian dan Misteri Sepatu Tertinggal",
+      "path": "chatgpt/benda/Gudang/Gudang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.125851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kisah-petualangan.md",
+      "title": "Petualangan di Gudang Paling Misterius di Timur Jalan Raya",
+      "path": "chatgpt/benda/Gudang/Gudang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.127527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kliping-berita.md",
+      "title": "Gudang Misteri dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.127527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-koboi.md",
+      "title": "Gudang Misterius dan Koboi yang Malang",
+      "path": "chatgpt/benda/Gudang/Gudang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.127527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-koleksi-perangko.md",
+      "title": "Misteri Gudang Perangko dan Keberadaan Tukang Kunci yang Selalu Sibuk",
+      "path": "chatgpt/benda/Gudang/Gudang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.128840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kombinasi-warna.md",
+      "title": "Gudang Palet Warna yang Membingungkan",
+      "path": "chatgpt/benda/Gudang/Gudang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.128840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-komputer-kuantum.md",
+      "title": "Misteri Gudang Kuantum yang Tak Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.129841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kopi-instan.md",
+      "title": "Gudang Rahasia Kopi Instan",
+      "path": "chatgpt/benda/Gudang/Gudang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.129841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kosmetik.md",
+      "title": "Gudang Misterius dan Drama Lipstik Tak Berujung",
+      "path": "chatgpt/benda/Gudang/Gudang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.129841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kota-bawah-tanah.md",
+      "title": "Gudang Rahasia dan Konspirasi Gorong-Gorong",
+      "path": "chatgpt/benda/Gudang/Gudang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.131139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kriteria-barang-mewah.md",
+      "title": "Perburuan Sofa Emas di Gudang Megah",
+      "path": "chatgpt/benda/Gudang/Gudang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.131139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kuda-terbang.md",
+      "title": "Gudang Rahasia dan Kuda Terbang yang Malas",
+      "path": "chatgpt/benda/Gudang/Gudang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.132243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kuliner-ekstrim.md",
+      "title": "Misteri Gudang dan Ramen Paling Mematikan di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.132243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-kunang-kunang.md",
+      "title": "Gudang Kunang-Kunang dan Konspirasi Cahaya",
+      "path": "chatgpt/benda/Gudang/Gudang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.133299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kura-kura.md",
+      "title": "Kura-Kura dan Gudang yang Terlalu Banyak Pintu",
+      "path": "chatgpt/benda/Gudang/Gudang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.133299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Gudang yang Mengubah Nasib",
+      "path": "chatgpt/benda/Gudang/Gudang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.133299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lagu-pengantar-tidur.md",
+      "title": "Gudang Kantata dan Simfoni Tidur Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.134718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-lampu-hemat-energi.md",
+      "title": "Gudang Misterius dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Gudang/Gudang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.135091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lapangan-kosong.md",
+      "title": "Misteri Gudang dan Lapangan Kosong yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.135091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lauk-pauk.md",
+      "title": "Gudang Misterius dan Konspirasi Lauk Pauk",
+      "path": "chatgpt/benda/Gudang/Gudang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.136093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-laut-dalam.md",
+      "title": "Misteri Gudang di Dasar Laut",
+      "path": "chatgpt/benda/Gudang/Gudang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.136093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-lelucon.md",
+      "title": "Gudang Teka-Teki dan Lelucon yang Tak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.137099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-lemari-besi.md",
+      "title": "Gudang Rahasia dan Lemari Besi yang Selalu Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.137099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-libur-panjang.md",
+      "title": "Gudang Misterius dan Libur Panjang yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Gudang/Gudang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.138093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lorong-bawah-tanah.md",
+      "title": "Gudang Misterius dan Lorong Bawah Tanah yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Gudang/Gudang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.138427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lukisan-abstrak.md",
+      "title": "Gudang Misterius dan Seni yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Gudang/Gudang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.138427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lukisan-gua.md",
+      "title": "Gudang Misteri dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.139429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lumba-lumba.md",
+      "title": "Gudang Rahasia dan Lumba-Lumba Profesional",
+      "path": "chatgpt/benda/Gudang/Gudang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.139800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-lupa.md",
+      "title": "Gudang yang Melupakan Segalanya",
+      "path": "chatgpt/benda/Gudang/Gudang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.139800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-makan.md",
+      "title": "Gudang Spesialis Jamur yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Gudang/Gudang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.140801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-makanan-fermentasi.md",
+      "title": "Gudang Rahasia dan Fermentasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.140801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-mandi.md",
+      "title": "Pergulatan Epik Sabun dan Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.140801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-manusia-masa-depan.md",
+      "title": "Gudang Masa Depan dan Misi Sepatu yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.141802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-manusia-purba.md",
+      "title": "Gudang Purba dan Strategi Bertahan Hidup",
+      "path": "chatgpt/benda/Gudang/Gudang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.141802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-marketing.md",
+      "title": "Misteri Gudang yang Menjual Udara",
+      "path": "chatgpt/benda/Gudang/Gudang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.141802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-martabak.md",
+      "title": "Konspirasi Gudang dan Rahasia Martabak",
+      "path": "chatgpt/benda/Gudang/Gudang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.143348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mata-uang-kuno.md",
+      "title": "Gudang Rahasia dan Koin Emas Bermuka Dua",
+      "path": "chatgpt/benda/Gudang/Gudang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.143348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-matahari-terbenam.md",
+      "title": "Gudang Misterius dan Seni Matahari Terbenam Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.143348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-matahari-terbit.md",
+      "title": "Matahari Terbit di Gudang Keajaiban",
+      "path": "chatgpt/benda/Gudang/Gudang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.144660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-matematika.md",
+      "title": "Gudang Angka-Angka Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.144660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-memasak.md",
+      "title": "Gudang Misterius dan Resep Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.144660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-membaca-terbalik.md",
+      "title": "Gudang Misterius dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Gudang/Gudang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.145806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-membaca.md",
+      "title": "Gudang Misterius dan Seni Membaca yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.145806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mengantuk.md",
+      "title": "Gudang yang Mengantuk dan Misteri yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.146975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mengetik.md",
+      "title": "Cara Gudang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.147535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-menguap-ngantuk.md",
+      "title": "Gudang Yang Membuat Orang Menguap",
+      "path": "chatgpt/benda/Gudang/Gudang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.147535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mental-baja.md",
+      "title": "Gudang Sebagai Titik Balik Psikologis",
+      "path": "chatgpt/benda/Gudang/Gudang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.148537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mikroskop.md",
+      "title": "Konspirasi Gudang dan Mikroskop yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.148537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-mimpi-buruk.md",
+      "title": "Gudang Misterius dan Kursus Mengelola Mimpi Buruk",
+      "path": "chatgpt/benda/Gudang/Gudang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.149570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-mimpi.md",
+      "title": "Gudang Mimpi dan Misteri Kopi Dingin",
+      "path": "chatgpt/benda/Gudang/Gudang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.149570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-miniatur-hewan-plastik.md",
+      "title": "Misteri Gudang dan Kekacauan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Gudang/Gudang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.149570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-minuman-non-alkohol.md",
+      "title": "Gudang Rahasia dan Perburuan Sirup yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Gudang/Gudang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.151042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-minuman-soda.md",
+      "title": "Gudang Misterius dan Konspirasi Soda Terselubung",
+      "path": "chatgpt/benda/Gudang/Gudang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.151042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-minyak-angin.md",
+      "title": "Minyak Angin di Gudang yang Terlalu Strategis",
+      "path": "chatgpt/benda/Gudang/Gudang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.151896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-monitor-CRT-hitam-putih.md",
+      "title": "Gudang Rahasia dan Monitor CRT yang Mencatat Dosa",
+      "path": "chatgpt/benda/Gudang/Gudang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.152428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-msg-monosodium-glutamat.md",
+      "title": "Misteri di Gudang MSG",
+      "path": "chatgpt/benda/Gudang/Gudang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.152428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-mumi-mesir.md",
+      "title": "Gudang Misterius dan Rahasia Mumi yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.153423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-musik-instrumental.md",
+      "title": "Orkestra Gudang dan Simfoni Kardus",
+      "path": "chatgpt/benda/Gudang/Gudang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.153423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-musim-gugur.md",
+      "title": "Misteri Gudang Daun Kering",
+      "path": "chatgpt/benda/Gudang/Gudang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.153423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-nada-musik.md",
+      "title": "Gudang Simfoni di Tengah Kekacauan Industri",
+      "path": "chatgpt/benda/Gudang/Gudang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.154425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-nafsu-makan.md",
+      "title": "Gudang Raksasa dan Diet yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.154425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-nasi.md",
+      "title": "Misteri Gudang Nasi yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Gudang/Gudang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.155722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-naskah-kuno.md",
+      "title": "Misteri Gudang yang Ditempati Naskah Kuno",
+      "path": "chatgpt/benda/Gudang/Gudang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.155722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-nelayan.md",
+      "title": "Gudang Rahasia dan Rahasia Nelayan",
+      "path": "chatgpt/benda/Gudang/Gudang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.156487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-nostalgia.md",
+      "title": "Gudang Kenangan yang Penuh dengan Kesalahpahaman",
+      "path": "chatgpt/benda/Gudang/Gudang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.156487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-novel-klasik.md",
+      "title": "Petualangan Novel Klasik di Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.157489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi Gudang Terlarang",
+      "path": "chatgpt/benda/Gudang/Gudang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.157489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-obat-nyamuk.md",
+      "title": "Gudang yang Terlalu Harum untuk Nyamuk",
+      "path": "chatgpt/benda/Gudang/Gudang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.158256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-olahraga-tinju.md",
+      "title": "Kompetisi Tinju Gudang Terbesar",
+      "path": "chatgpt/benda/Gudang/Gudang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.158256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-otak-yang-cerdas.md",
+      "title": "Gudang Rahasia dan Kepala Jenius di Tengah Kekacauan",
+      "path": "chatgpt/benda/Gudang/Gudang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.158256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Gudang Misterius dan Pacuan Siput Super",
+      "path": "chatgpt/benda/Gudang/Gudang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.159726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-papan-reklame.md",
+      "title": "Strategi Gudang dan Papan Reklame yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.159726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-paracetamol.md",
+      "title": "Gudang Misterius dan Konspirasi Paracetamol",
+      "path": "chatgpt/benda/Gudang/Gudang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.160861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pasar-tradisional.md",
+      "title": "Komplotan Bawang Merah di Gudang Kecil",
+      "path": "chatgpt/benda/Gudang/Gudang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.161330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pedang-plastik.md",
+      "title": "Duel Akbar di Gudang Penuh Kardus",
+      "path": "chatgpt/benda/Gudang/Gudang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.161330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-pejalan-kaki.md",
+      "title": "Gudang dan Misteri Pejalan Kaki yang Terjebak",
+      "path": "chatgpt/benda/Gudang/Gudang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.162332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pelangi-sore.md",
+      "title": "Gudang Rahasia dan Fenomena Pelangi yang Tidak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.162332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pembaca-berita.md",
+      "title": "Gudang Rahasia dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Gudang/Gudang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.162332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-penemuan-bersejarah.md",
+      "title": "Misteri Gudang dan Penemuan yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.163611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pengetahuan-trivia.md",
+      "title": "Gudang Rahasia dan Kompetisi Trivia Paling Absurd",
+      "path": "chatgpt/benda/Gudang/Gudang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.163611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-penggemukan-ternak.md",
+      "title": "Gudang Besar dan Konspirasi Sapi Super",
+      "path": "chatgpt/benda/Gudang/Gudang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.164613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-penghuni-apartemen.md",
+      "title": "Misteri Gudang dan Penghuni yang Terjebak di Senja Hari",
+      "path": "chatgpt/benda/Gudang/Gudang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.164613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-penghuni-gua.md",
+      "title": "Gudang Perabot dan Filosofi Hidup ala Penghuni Gua",
+      "path": "chatgpt/benda/Gudang/Gudang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.164613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-penjual-kaki-lima.md",
+      "title": "Misteri Gudang dan Si Penjual Martabak Keju yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.165613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-penyakit-karangan.md",
+      "title": "Gudang Penyakit Karangan dan Kekacauan di Dalamnya",
+      "path": "chatgpt/benda/Gudang/Gudang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.165613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-penyu.md",
+      "title": "Gudang Misterius dan Konspirasi Penyu Sangat Lambat",
+      "path": "chatgpt/benda/Gudang/Gudang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.166849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perang-makanan.md",
+      "title": "Gudang Strategis dan Perang Besar Mayones",
+      "path": "chatgpt/benda/Gudang/Gudang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.166849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Gudang 47",
+      "path": "chatgpt/benda/Gudang/Gudang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.167572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-perbaikan-jalan.md",
+      "title": "Gudang Beton dan Misteri Aspal yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Gudang/Gudang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.167572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perbaikan-rumah.md",
+      "title": "Petualangan Gudang dan Misteri Sekrup yang Tidak Pernah Pas",
+      "path": "chatgpt/benda/Gudang/Gudang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.167572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Gudang dan Misteri Jalan Berkabut",
+      "path": "chatgpt/benda/Gudang/Gudang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.168573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-perikanan.md",
+      "title": "Gudang Ikan dan Misteri Tangkapan Hari Ini",
+      "path": "chatgpt/benda/Gudang/Gudang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.168573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perisa-makanan-buatan.md",
+      "title": "Gudang Misterius dan Rahasia Perisa Rasa Ayam yang Tak Pernah Ada Ayamnya",
+      "path": "chatgpt/benda/Gudang/Gudang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.169894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perjalaman-antariksa.md",
+      "title": "Gudang Akhir Galaksi",
+      "path": "chatgpt/benda/Gudang/Gudang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.169894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perjalanan-darat.md",
+      "title": "Gudang Tua dan Kejutan di Kilometer 72",
+      "path": "chatgpt/benda/Gudang/Gudang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.170883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perjalanan-laut.md",
+      "title": "Gudang Penuh Misteri dan Kapal yang Tak Pernah Berlayar",
+      "path": "chatgpt/benda/Gudang/Gudang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.170883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-perjalanan-udara.md",
+      "title": "Misteri Gudang Kargo dan Kursi Pesawat 13B",
+      "path": "chatgpt/benda/Gudang/Gudang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.171794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-permainan-kartu.md",
+      "title": "Gudang Misterius Tempat Semua Kartu Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.171794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-permainan-sulap.md",
+      "title": "Gudang Rahasia dan Trik Sulap Terburuk Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.172937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-permainan-ular-tangga.md",
+      "title": "Gudang Rahasia dan Pertaruhan Ular Tangga",
+      "path": "chatgpt/benda/Gudang/Gudang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.172937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-permen-coklat.md",
+      "title": "Gudang Misterius dan Dilema Coklat Terlarang",
+      "path": "chatgpt/benda/Gudang/Gudang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.173896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-permen-rasa-baru.md",
+      "title": "Petualangan Gudang dan Permen Rasa Baru yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.173896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-persaingan-antar-kementrian.md",
+      "title": "Gudang Misterius dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Gudang/Gudang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.174702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-persilangan-hewan-antar-spesies.md",
+      "title": "Gudang Misterius dan Dilema Ayam-Zebra",
+      "path": "chatgpt/benda/Gudang/Gudang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.174702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani di Gudang Tua",
+      "path": "chatgpt/benda/Gudang/Gudang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.174702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-pesawat-antik.md",
+      "title": "Misteri Gudang Pesawat Antik dan Kunci Emas yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.175997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pesta-tidak-jelas.md",
+      "title": "Gudang Misterius dan Pesta dengan Tujuan yang Dipertanyakan",
+      "path": "chatgpt/benda/Gudang/Gudang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.175997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-peta-dunia.md",
+      "title": "Gudang Peta Dunia yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Gudang/Gudang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.175997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-petir-menyambar.md",
+      "title": "Gudang dan Petir yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Gudang/Gudang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.176999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-piano.md",
+      "title": "Konser Tak Terduga di Gudang Tua",
+      "path": "chatgpt/benda/Gudang/Gudang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.176999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-pikiran.md",
+      "title": "Gudang Pikiran dan Sekotak Kekeliruan",
+      "path": "chatgpt/benda/Gudang/Gudang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.176999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pintu-gerbang.md",
+      "title": "Gudang Rahasia di Balik Pintu Gerbang yang Tak Mau Dibuka",
+      "path": "chatgpt/benda/Gudang/Gudang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.178276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-piring-terbang.md",
+      "title": "Gudang Misterius dan Insiden Piring Terbang",
+      "path": "chatgpt/benda/Gudang/Gudang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.179077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pisau.md",
+      "title": "Rahasia Gudang dan Pisau yang Berstandar ISO",
+      "path": "chatgpt/benda/Gudang/Gudang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.179077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-pistol-air.md",
+      "title": "Operasi Pistol Air di Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.179077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pizza.md",
+      "title": "Gudang Rahasia dan Teori Konspirasi Pizza",
+      "path": "chatgpt/benda/Gudang/Gudang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.180079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-plester-luka.md",
+      "title": "Gudang Misterius dan Keajaiban Plester Luka",
+      "path": "chatgpt/benda/Gudang/Gudang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.180795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pohon-tertinggi.md",
+      "title": "Gudang dan Pohon yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.180795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-politik-nasional.md",
+      "title": "Gudang Rahasia dan Konstitusi yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.180795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pomade.md",
+      "title": "Rahasia Gudang Pomade yang Membuat Pusing",
+      "path": "chatgpt/benda/Gudang/Gudang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.182280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-poster-pengumuman.md",
+      "title": "Gudang Misterius dan Poster Pengumuman yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Gudang/Gudang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.182280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-printer-makanan-3D.md",
+      "title": "Gudang Misterius dan Printer Makanan 3D yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Gudang/Gudang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.182280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-procrastination.md",
+      "title": "Gudang Misterius yang Tak Pernah Beres",
+      "path": "chatgpt/benda/Gudang/Gudang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.183800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-protein-shake.md",
+      "title": "Gudang Misteri dan Protein Shake Abadi",
+      "path": "chatgpt/benda/Gudang/Gudang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.184338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-pupuk-kandang.md",
+      "title": "Konspirasi Gudang dan Pupuk Kandang",
+      "path": "chatgpt/benda/Gudang/Gudang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.184338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-putri-duyung.md",
+      "title": "Mitos Distribusi dan Ekor Putri Duyung",
+      "path": "chatgpt/benda/Gudang/Gudang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.184338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-rakit.md",
+      "title": "Misteri Gudang dan Rakit yang Salah Kaprah",
+      "path": "chatgpt/benda/Gudang/Gudang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.185696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rambu-lalu-lintas-baru.md",
+      "title": "Teka-Teki Gudang dan Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Gudang/Gudang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.185696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-rambut-palsu.md",
+      "title": "Misteri Gudang Rambut Palsu",
+      "path": "chatgpt/benda/Gudang/Gudang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.186697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-ramuan-minuman.md",
+      "title": "Konspirasi Gudang dan Ramuan Minuman Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.186697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-ransum-makanan.md",
+      "title": "Gudang Misterius dan Konspirasi Ransum yang Tak Berujung",
+      "path": "chatgpt/benda/Gudang/Gudang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.186697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-rasa-malas.md",
+      "title": "Petualangan Gudang dan Sebuah Kursi Lipat",
+      "path": "chatgpt/benda/Gudang/Gudang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.188079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rasa-penasaran.md",
+      "title": "Misteri Gudang Nomor 17 dan Klub Penasaran",
+      "path": "chatgpt/benda/Gudang/Gudang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.188079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rasi-bintang.md",
+      "title": "Gudang Astronomi dan Konspirasi Rasi Bintang",
+      "path": "chatgpt/benda/Gudang/Gudang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.188079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-rawa-yang-seram.md",
+      "title": "Misteri Gudang di Atas Rawa",
+      "path": "chatgpt/benda/Gudang/Gudang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.189080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-rejeki-nomplok.md",
+      "title": "Gudang Rejeki dan Perkara 10.000 Kaos Bertuliskan \"Saya Suka Kuda Nil\"",
+      "path": "chatgpt/benda/Gudang/Gudang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.189703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-reklamasi-pantai.md",
+      "title": "Misteri Gudang yang Mengirim Pasir ke Pantai",
+      "path": "chatgpt/benda/Gudang/Gudang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.189703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rempah-rempah.md",
+      "title": "Konspirasi Gudang Rempah Terlarang",
+      "path": "chatgpt/benda/Gudang/Gudang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.190634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rental-kendaraan-aneh.md",
+      "title": "Gudang Rental dan Misteri Kendaraan Terlalu Spesifik",
+      "path": "chatgpt/benda/Gudang/Gudang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.190634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-resep-nenek.md",
+      "title": "Gudang Rahasia dan Resep Nenek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.190634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-restoran.md",
+      "title": "Restoran dengan Gudang yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gudang/Gudang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.190634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-ribuan-akun-gmail.md",
+      "title": "Gudang Misterius dan Fenomena Gmail Massal",
+      "path": "chatgpt/benda/Gudang/Gudang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.192083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-robot.md",
+      "title": "Gudang Misterius dan Persekongkolan Robot yang Irasional",
+      "path": "chatgpt/benda/Gudang/Gudang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.192083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rumah-kosong.md",
+      "title": "Misteri Gudang dan Rumah Kosong yang Tak Sengaja Terkait",
+      "path": "chatgpt/benda/Gudang/Gudang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.193085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-rusa.md",
+      "title": "Gudang Rusa dan Misteri Tanduk yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.193085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sambal-pedas.md",
+      "title": "Gudang Rahasia dan Sambal Pedas Abadi",
+      "path": "chatgpt/benda/Gudang/Gudang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.193085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Gudang dan Misteri Kardus yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.194699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sarung-tangan.md",
+      "title": "Sarung Tangan dan Misteri Gudang 17B",
+      "path": "chatgpt/benda/Gudang/Gudang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.194699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-science-fiction.md",
+      "title": "Gudang Kosmik dan Misteri Palet Tak Terlihat",
+      "path": "chatgpt/benda/Gudang/Gudang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.195623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sejarah.md",
+      "title": "Konspirasi Gudang 17",
+      "path": "chatgpt/benda/Gudang/Gudang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.195623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Gudang yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.195623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-selfie.md",
+      "title": "Gudang Selfie dan Misteri Kode Barcode",
+      "path": "chatgpt/benda/Gudang/Gudang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.197090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-semak-belukar.md",
+      "title": "Gudang di Tengah Semak Belukar dan Misteri Tikungan Kiri",
+      "path": "chatgpt/benda/Gudang/Gudang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.197090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-semboyan-perusahaan.md",
+      "title": "Gudang Terakhir dan Semboyan yang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.198225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-senapan-mainan.md",
+      "title": "Gudang Misterius dan Senapan Mainan",
+      "path": "chatgpt/benda/Gudang/Gudang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.199232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-seniman-jalanan.md",
+      "title": "Gudang yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Gudang/Gudang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.199232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sepatu-berhak-tinggi.md",
+      "title": "Gudang Misterius dan Sepatu Berhak Tinggi yang Menentukan Takdir",
+      "path": "chatgpt/benda/Gudang/Gudang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.200252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sepatu-roda.md",
+      "title": "Gudang Sepatu Roda dan Misteri Berputar",
+      "path": "chatgpt/benda/Gudang/Gudang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.200252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sepeda-onthel.md",
+      "title": "Misteri Gudang dan Sepeda Onthel yang Bersepeda Lebih Baik dari Pengendaranya",
+      "path": "chatgpt/benda/Gudang/Gudang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.201747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-serangan-hama.md",
+      "title": "Misteri Gudang dan Para Hama yang Sangat Berorganisasi",
+      "path": "chatgpt/benda/Gudang/Gudang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.201747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-serangga.md",
+      "title": "Gudang Misterius dan Serangga Konsultan",
+      "path": "chatgpt/benda/Gudang/Gudang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.202804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-siaran-radio.md",
+      "title": "Misteri Gudang FM dan Frekuensi Tersesat",
+      "path": "chatgpt/benda/Gudang/Gudang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.202804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sinar-laser.md",
+      "title": "Gudang Tua dan Operasi Sinar Laser yang Hampir Membakar Segalanya",
+      "path": "chatgpt/benda/Gudang/Gudang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.203901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-singkongubi.md",
+      "title": "Gudang Misterius dan Konspirasi Ubi Nasional",
+      "path": "chatgpt/benda/Gudang/Gudang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.204453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sinyal-asap.md",
+      "title": "Gudang yang Merokok dengan Gaya Berlebihan",
+      "path": "chatgpt/benda/Gudang/Gudang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.204453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sirkus.md",
+      "title": "Gudang Rahasia di Balik Sirkus Besar",
+      "path": "chatgpt/benda/Gudang/Gudang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.204453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sistem-operasi-DOS.md",
+      "title": "Gudang Misterius Dan Kisah Sistem Operasi DOS",
+      "path": "chatgpt/benda/Gudang/Gudang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.205615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sketsa-wajah.md",
+      "title": "Gudang Misterius dan Sketsa Wajah yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gudang/Gudang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.206357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-skripsi-mahasiswa.md",
+      "title": "Gudang Misterius dan Skripsi Mahasiswa yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Gudang/Gudang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.206843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-soto-jenis-baru.md",
+      "title": "Misteri Gudang Soto-Sotoan",
+      "path": "chatgpt/benda/Gudang/Gudang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.207314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sound-effects.md",
+      "title": "Misteri Gudang dengan Efek Suara Aneh",
+      "path": "chatgpt/benda/Gudang/Gudang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.207314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Gudang Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.208202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-studi-tur-murid-murid-SD.md",
+      "title": "Wisata Edukasi Gudang Misterius",
+      "path": "chatgpt/benda/Gudang/Gudang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.208202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-suara-atau-jejak-hewan.md",
+      "title": "Gudang Suram dan Jejak Tak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.208202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-suara-bising.md",
+      "title": "Gudang Suara dan Misteri Panci Tekanan",
+      "path": "chatgpt/benda/Gudang/Gudang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.209618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-suara-jangkrik.md",
+      "title": "Gudang Misterius dan Konferensi Jangkrik Internasional",
+      "path": "chatgpt/benda/Gudang/Gudang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.210621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-sumber-energi.md",
+      "title": "Gudang Misterius dan Mesin Penghisap Energi Muka",
+      "path": "chatgpt/benda/Gudang/Gudang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.210621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sumpit.md",
+      "title": "Misteri Gudang Sumpit dan Teori Konyol di Baliknya",
+      "path": "chatgpt/benda/Gudang/Gudang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.210621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sungai.md",
+      "title": "Misteri Sungai yang Tiba-tiba Berhenti di Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.212037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-sunyi-senyap.md",
+      "title": "Gudang Misterius dan Misteri Kesunyian yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Gudang/Gudang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.212037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-supermarket.md",
+      "title": "Dilema Gudang dan Supermarket",
+      "path": "chatgpt/benda/Gudang/Gudang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.212037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-supernova-bintang.md",
+      "title": "Gudang Tua dan Supernova yang Salah Paham",
+      "path": "chatgpt/benda/Gudang/Gudang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.213449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-surat-dalam-botol.md",
+      "title": "Gudang Rahasia dan Misteri Surat dalam Botol",
+      "path": "chatgpt/benda/Gudang/Gudang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.213449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-surplus-panen.md",
+      "title": "Petualangan Gudang Surplus dan Misteri Wortel Tak Terlihat",
+      "path": "chatgpt/benda/Gudang/Gudang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.213449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-suvenir-wisata.md",
+      "title": "Gudang Misterius dan Bisnis Suvenir Teraneh di Dunia",
+      "path": "chatgpt/benda/Gudang/Gudang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.214780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-taman-bunga-liar.md",
+      "title": "Gudang Rahasia dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Gudang/Gudang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.215256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tambak-ikan.md",
+      "title": "Misteri Gudang Ikan dan Perjanjian yang Aneh",
+      "path": "chatgpt/benda/Gudang/Gudang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.215256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tanaman-karnivora.md",
+      "title": "Gudang Misterius dan Tanaman Karnivora yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Gudang/Gudang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.216238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tanaman-langka.md",
+      "title": "Gudang Misterius dan Revolusi Tanaman Langka",
+      "path": "chatgpt/benda/Gudang/Gudang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.216726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Gudang Rahasia dan Revolusi Tanaman Super",
+      "path": "chatgpt/benda/Gudang/Gudang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.217207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tanda-baca-tambahan.md",
+      "title": "Gudang Ajaib Tanda Baca yang Lupa Tata Bahasa",
+      "path": "chatgpt/benda/Gudang/Gudang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.217207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tanda-tangan.md",
+      "title": "Gudang Misterius dan Tanda Tangan yang Menghilang",
+      "path": "chatgpt/benda/Gudang/Gudang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.217207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tarian-hujan.md",
+      "title": "Gudang dan Tarian Hujan",
+      "path": "chatgpt/benda/Gudang/Gudang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.218209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tas-belanja.md",
+      "title": "Gudang yang Terlalu Pintar untuk Tas Belanja",
+      "path": "chatgpt/benda/Gudang/Gudang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.218209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tata-bahasa.md",
+      "title": "Gudang Kata-Kata dan Konspirasi Tanda Baca",
+      "path": "chatgpt/benda/Gudang/Gudang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.219542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-teka-teki.md",
+      "title": "Gudang Misterius dan Teka-Teki Kunci Pintu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Gudang/Gudang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.219542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-telegram.md",
+      "title": "Misteri Gudang Telegram yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.219542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-telepati.md",
+      "title": "Gudang Rahasia dan Telepati yang Tidak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.220763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-telur-mata-sapi.md",
+      "title": "Gudang Misterius dan Problematika Telur Mata Sapi",
+      "path": "chatgpt/benda/Gudang/Gudang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.221259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tenaga-nuklir.md",
+      "title": "Gudang Rahasia dan Masalah Nuklir yang Tak Terduga",
+      "path": "chatgpt/benda/Gudang/Gudang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.222022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-teropong.md",
+      "title": "Misteri Teropong di Gudang Tua",
+      "path": "chatgpt/benda/Gudang/Gudang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.222022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tersandung.md",
+      "title": "Gudang Rahasia dan Misteri Sepatu Licin",
+      "path": "chatgpt/benda/Gudang/Gudang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.223024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tidur.md",
+      "title": "Gudang Misterius dan Seni Tidur Profesional",
+      "path": "chatgpt/benda/Gudang/Gudang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.223024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tersimpan di Gudang",
+      "path": "chatgpt/benda/Gudang/Gudang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.223024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tokoh-figuran.md",
+      "title": "Gudang Rahasia dan Para Figuran yang Terlalu Profesional",
+      "path": "chatgpt/benda/Gudang/Gudang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.224370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Gudang Tombol Setuju dan Misteri Akuntabilitas yang Menggelikan",
+      "path": "chatgpt/benda/Gudang/Gudang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.224370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-traktiran.md",
+      "title": "Gudang Rahasia dan Traktiran Makan Siang Terlupakan",
+      "path": "chatgpt/benda/Gudang/Gudang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.224370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-traktor.md",
+      "title": "Traktor yang Selalu Berbelok ke Kiri",
+      "path": "chatgpt/benda/Gudang/Gudang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.225656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-trenggiling.md",
+      "title": "Kehebohan Gudang dan Trenggiling yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Gudang/Gudang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.225656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-tulisan-sandi.md",
+      "title": "Misteri Gudang Nomor 47",
+      "path": "chatgpt/benda/Gudang/Gudang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.226658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Gudang Penghasil Kebetulan",
+      "path": "chatgpt/benda/Gudang/Gudang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.227042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-udara-pegunungan.md",
+      "title": "Gudang Rahasia di Puncak Pegunungan",
+      "path": "chatgpt/benda/Gudang/Gudang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.227042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-ukiran-tangan.md",
+      "title": "Misteri Gudang dan Ukiran Tangan Rahasia",
+      "path": "chatgpt/benda/Gudang/Gudang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.228044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-vampir.md",
+      "title": "Gudang Terlarang dan Vampir yang Tak Pandai Bersembunyi",
+      "path": "chatgpt/benda/Gudang/Gudang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.228044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-vitamin-C.md",
+      "title": "Gudang Vitamin C dan Misteri Jeruk yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.228044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-waktu.md",
+      "title": "Gudang Waktu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.229529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-warung-pojok.md",
+      "title": "Misteri Stok Kopi dan Kunci Gudang yang Hilang",
+      "path": "chatgpt/benda/Gudang/Gudang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.229529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Gudang, Ayam Jadi-jadian, dan Konspirasi 24 Jam",
+      "path": "chatgpt/benda/Gudang/Gudang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.230345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-wisata-alam.md",
+      "title": "Gudang Rahasia dan Wisata Alam yang Terlalu Alami",
+      "path": "chatgpt/benda/Gudang/Gudang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.230345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-wisata-kota.md",
+      "title": "Wisata Misterius di Gudang Kota",
+      "path": "chatgpt/benda/Gudang/Gudang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.231294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-zebra.md",
+      "title": "Gudang Rahasia dan Zebra yang Tidak Begitu Biasa",
+      "path": "chatgpt/benda/Gudang/Gudang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.231294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gudang-zombie.md",
+      "title": "Gudang Dua Puluh Enam dan Insiden Zombie yang Tidak Disengaja",
+      "path": "chatgpt/benda/Gudang/Gudang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.231294+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1844,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1844,
+  "lastUpdated": "2025-05-09T03:21:32.843618+00:00"
+}

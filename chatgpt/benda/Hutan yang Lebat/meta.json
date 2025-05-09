@@ -1,0 +1,3512 @@
+{
+  "name": "Hutan yang Lebat",
+  "path": "chatgpt/benda/Hutan yang Lebat",
+  "files": [
+    {
+      "name": "hutan-yang-lebat-Ayam.md",
+      "title": "Misteri Ayam di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.008403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Botani Perkasa",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.010072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.010618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Bantal-Guling.md",
+      "title": "Bantal Guling dan Hutan yang Tidak Begitu Lembut",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.011096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.011096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Bawang-Putih.md",
+      "title": "Persekutuan Rahasia Bawang Putih di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.012098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Bebek.md",
+      "title": "Misteri Bebek yang Tersesat di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.012098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Beras.md",
+      "title": "Misteri Beras Abadi di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.012098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.013360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Hutan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.013799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Bunga-Mawar.md",
+      "title": "Misteri Mawar Merah di Hutan yang Salah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.014282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Cendol.md",
+      "title": "Misteri Cendol di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.014282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Cermin.md",
+      "title": "Misteri Refleksi Hutan yang Tidak Refleksif",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.014282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan di Tengah Rimba",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.015284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Daftar-belanja.md",
+      "title": "Ekspedisi Belanja di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.015960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Dasi-Kupu-kupu.md",
+      "title": "Misteri Perburuan Dasi Kupu-Kupu di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.015960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Donat.md",
+      "title": "Misteri Donat di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.015960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Drama-Radio.md",
+      "title": "Hutan Radio dan Drama yang Bergetar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.017365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Ember-air.md",
+      "title": "Rahasia Ember Air di Balik Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.017861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Gamelan.md",
+      "title": "Suara Gamelan di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.018590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Gelas.md",
+      "title": "Misteri Gelas Tak Terpecahkan di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.018590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Gudang.md",
+      "title": "Misteri Gudang Tersembunyi di Tengah Hutan Misterius",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.019593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Halaman-rumah.md",
+      "title": "Misteri Halaman yang Memakan Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.019933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Ikan-tuna.md",
+      "title": "Misteri Tuna di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.019933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.020934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Jam-Dinding.md",
+      "title": "Perburuan Jam Dinding di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.020934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Jendela.md",
+      "title": "Keajaiban Jendela di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.020934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Jeruk.md",
+      "title": "Misteri Jeruk di Tengah Kepadatan Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.022183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kacang.md",
+      "title": "Operasi Rahasia di Hutan Kacang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.022771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kalkulator.md",
+      "title": "Perhitungan Liar di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.022771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kambing.md",
+      "title": "Kambing yang Selalu Benar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.022771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kasur.md",
+      "title": "Kasur yang Hilang di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.024048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kebun-binatang.md",
+      "title": "Ketika Kebun Binatang dan Hutan Berdebat Soal Lokasi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.024048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Keju.md",
+      "title": "Misteri Keju yang Hilang di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.025049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.025049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.025049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kerajinan-tangan.md",
+      "title": "Klub Kerajinan Tangan dan Misteri Hutan Tak Berujung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.026500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Keranjang.md",
+      "title": "Keranjang Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.026930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kereta-Api.md",
+      "title": "Kereta Api Menuju Tidak ke Mana-Mana",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.026930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kertas.md",
+      "title": "Perburuan Arsip yang Terlupakan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.026930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Kipas-Angin.md",
+      "title": "Kipas Angin, Hutan Lebat, dan Konspirasi Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.028250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Misi Penyelamatan di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.028723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Korek-Api.md",
+      "title": "Misteri Korek Api di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.028723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Hutan Paling Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.028723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.029726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Lampu-Minyak.md",
+      "title": "Petualangan Membingungkan di Hutan Minyak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.029726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Lem-Uhu.md",
+      "title": "Lem Uhu dan Hutan Lebat yang Menjebak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.031144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Lilin.md",
+      "title": "Misteri Lilin di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.031144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Lonceng.md",
+      "title": "Lonceng Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.032146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Madu-Murni.md",
+      "title": "Misteri Lebah yang Tidak Mau Pulang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.032486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Mainan-Anak-anak.md",
+      "title": "Perburuan Boneka Misterius di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.032486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Mangga.md",
+      "title": "Petualangan Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.032486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Meja.md",
+      "title": "Misteri Kursi Tak Pernah Ada di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.033797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Hutan dengan Panduan yang Salah Kaprah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.033797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Mie-Instan.md",
+      "title": "Mie Instan dan Misteri Hutan yang Tak Pernah Terjelaskan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.034798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Nanas-Kaleng.md",
+      "title": "Rahasia Hutan Lebat dan Komplotan Nanas Kaleng",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.034798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Nyamuk.md",
+      "title": "Peradaban Nyamuk dan Kursus Survival Di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.034798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Obeng.md",
+      "title": "Misteri di Tengah Hutan dan Obeng yang Terlupakan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.036139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Oreo.md",
+      "title": "Misteri Hutan, Biskuit, dan Keberadaan yang Terlalu Rumit",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.036139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Hutan yang Mengatur Diri",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.037037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Paku.md",
+      "title": "Paku, Hutan, dan Konferensi Rahasia untuk Menghindari Kiamat Kecil",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.037037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Panci.md",
+      "title": "Misteri Panci di Tengah Hutan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.037961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Patung.md",
+      "title": "Hutan Lebat dan Misteri Patung yang Tak Terlihat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.037961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Pelelangan.md",
+      "title": "Pelelangan Pohon Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.037961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Permen-Karet.md",
+      "title": "Permen Karet dan Misteri Hutan yang Tidak Pernah Ditebang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.038963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Piring.md",
+      "title": "Misteri Piring dan Hutan yang Tak Pernah Berhenti Tumbuh",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.038963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Pisang.md",
+      "title": "Petualangan Pisang Terlarang di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.040140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Tidak Mau Jatuh",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.040140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Roti-Bakar.md",
+      "title": "Roti Bakar dan Hutan yang Lebat: Perjalanan Sarapan yang Epik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.040140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Roti-Tawar.md",
+      "title": "Misteri Hutan dan Roti Tawar yang Tak Pernah Usang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.041552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Sabun.md",
+      "title": "Rahasia Hutan Sabun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.041552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.042428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Sapi.md",
+      "title": "Misteri Sapi Tersesat di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.042918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sapu-Lidi.md",
+      "title": "Rahasia di Balik Sapu Lidi dan Hutan yang Terlupakan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.042918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Selai-Kacang.md",
+      "title": "Perburuan Selai Kacang di Tengah Hutan Terlebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.043904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Selang-Air.md",
+      "title": "Misteri Selang Air di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.044457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Semangka.md",
+      "title": "Misteri Semangka di Hutan Lembab",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.044457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sendok-garpu.md",
+      "title": "Perjamuan Ajaib di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.045555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sepatu.md",
+      "title": "Sepatu yang Selalu Tahu Jalan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.045555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Setrika.md",
+      "title": "Misteri Setrika di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.046544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Sikat-Gigi.md",
+      "title": "Operasi Pembersihan Gigi Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.047025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sisir.md",
+      "title": "Misteri Sisir Emas di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.047499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sofa.md",
+      "title": "Sofa dan Sekoci di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.047987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Sosis.md",
+      "title": "Hutan Sosis dan Misteri Aroma yang Tak Terjawab",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.047987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Sprei.md",
+      "title": "Misteri Sprei di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.048990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng di Hutan Lehiruk",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.048990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Tanaman-hias.md",
+      "title": "Persekongkolan Tanaman Hias di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.048990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.049990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Teh-Hijau.md",
+      "title": "Hutan Teh Hijau dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.050723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Telur-Asin.md",
+      "title": "Telur Asin dan Misteri Hutan Berminyak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.051389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.051877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Terompet.md",
+      "title": "Petualangan Terompet di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.052361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.052886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-Uang-receh.md",
+      "title": "Misteri Uang Receh di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.052886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Udang-Goreng.md",
+      "title": "Hutan Lezat dan Misteri Udang Goreng",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.052886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Wortel.md",
+      "title": "Misteri Wortel Gergasi di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.053993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-Yoghurt.md",
+      "title": "Misteri Pabrik Yoghurt di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.053993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-action-figure.md",
+      "title": "Petualangan di Hutan Plastik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.055228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-akrobat.md",
+      "title": "Akrobat yang Terjebak dalam Konspirasi Pohon",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.055228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-akuarium.md",
+      "title": "Petualangan Aneh di Hutan Akuarium",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.055228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-album-foto.md",
+      "title": "Rahasia Album Foto Perjalanan Ke Hutan yang Salah Alamat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.056678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-alien-miskroskopis.md",
+      "title": "Misteri Hutan Tropis dan Koloni Alien Miniatur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.056678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-alternatif-dari-internet.md",
+      "title": "Peradaban Dedaunan dan WiFi Akar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.057679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-alun-alun.md",
+      "title": "Misteri Hutan Lebat di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.058059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-alur-cerita.md",
+      "title": "Misteri Celana Hilang di Hutan Terlarang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.058059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-anggota-DPR.md",
+      "title": "Petualangan Tak Terduga di Hutan Legislasi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.059061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-angin-ribut.md",
+      "title": "Perjalanan Tak Terduga Sepasang Ahli Feng Shui di Tengah Hutan Ribut",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.059061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-angin.md",
+      "title": "Misteri Angin yang Tahu Segalanya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.059061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-anjing-laut.md",
+      "title": "Anjing Laut di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.060061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-arsip-digital.md",
+      "title": "Arsip Digital Hutan Berdaun Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.060811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia di Hutan yang Tak Pernah Mau Menyelesaikan Kalimat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.061292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-asam-cuka.md",
+      "title": "Misteri Asam Cuka di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.061292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Kehilangan Jejak di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.062256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-audisi-superhero.md",
+      "title": "Pahlawan Daun Gugur dan Audisi Teraneh di Hutan Kipas",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.062743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-awan-mendung.md",
+      "title": "Strategi Absurd di Tengah Hutan yang Mendung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.062743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ayam-goreng.md",
+      "title": "Petualangan Ayam Goreng di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.063745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-badai-salju.md",
+      "title": "Petualangan Musim Dingin di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.063745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bajak-laut.md",
+      "title": "Bajak Laut di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.063745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-baju-baru.md",
+      "title": "Perburuan Baju Baru di Hutan Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.065144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-baju-bekas.md",
+      "title": "Petualangan Tukang Cuci Baju di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.065144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-baju-hazmat.md",
+      "title": "Operasi Terlarang di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.066127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bakso.md",
+      "title": "Hutan Bakso dan Misteri Lezatnya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.066127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-balsem-gosok.md",
+      "title": "Misteri Aroma di Hutan Tersembunyi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.067043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-banjir.md",
+      "title": "Misteri Banjir Sepatu di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.067587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keajaiban Hutan dan Raket Nyamuk USB Tanpa Kabel",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.067587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-barang-retro.md",
+      "title": "Safari Vinyl di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.067587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Rakun Magnet dan Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.068990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bayangan.md",
+      "title": "Misteri Bayangan di Hutan Raksasa",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.068990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Hutan Tropis Lemboan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.070011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bekal-makanan.md",
+      "title": "Petualangan Makan Siang di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.070011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bekal-piknik.md",
+      "title": "Piknik yang Tersesat dalam Logika",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.070011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-belalang.md",
+      "title": "Operasi Rahasia Belalang-Belalang di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.071320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-belanja-bulanan.md",
+      "title": "Jurnalisme Belanja di Tengah Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.071320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Lubang Hitam di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.072385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-berenang.md",
+      "title": "Perkara Kacamata Gogol yang Hilang di Hutan Lezat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.072385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-berita-dunia.md",
+      "title": "Konferensi Pers di Tengah Hutan yang Tidak Tahu Malu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.072385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-berjalan-mundur.md",
+      "title": "Sepatu Terbalik dan Hutan yang Pemalu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.073785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-berkedip.md",
+      "title": "Ketika Hutan Mulai Berkedip",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.073785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-berkemah.md",
+      "title": "Malam Mengejutkan di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.073785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-berkeringat.md",
+      "title": "Misteri Keringat Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.075213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-berlari.md",
+      "title": "Pelarian Penuh Filosofi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.075558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bernyanyi.md",
+      "title": "Konser Hutan dan Pemimpin Paduan Suara yang Tak Sengaja",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.075558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan Hutan dan Misteri Daun Ketidakhadiran",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.076560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bersin.md",
+      "title": "Konspirasi Hutan dan Bersin yang Tak Terlupakan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.076916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-beruang.md",
+      "title": "Beruang yang Terobsesi dengan Keju",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.077413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bicara-cepat.md",
+      "title": "Petualangan Panduan Wisata yang Terlalu Cepat Bicara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.077413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bintang-jatuh.md",
+      "title": "Misteri Bintang Jatuh dan Hutan yang Penuh Rahasia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.077413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bintang-laut.md",
+      "title": "Misteri Biologi di Balik Daun dan Laut",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.078829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-biografi.md",
+      "title": "Biografi Seorang Ahli Botani yang Terjebak di Hutan Paling Banyak Mengeluh di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.078829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bioluminescence.md",
+      "title": "Cahaya Ajaib yang Mengecoh Logika",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.079839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-biskuit.md",
+      "title": "Operasi Biskuit Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.079839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bisnis-kripto-abal-abal.md",
+      "title": "Hutan Lebat dan Token Rimba yang Meragukan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.080787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Hutan yang Tak Terpikirkan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.081330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-bonus-pembelian.md",
+      "title": "Diskon Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.081330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-buah-ara.md",
+      "title": "Misteri Ara dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.082251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-buah-labu.md",
+      "title": "Misteri Labu di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.082825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-buah-segar.md",
+      "title": "Misteri Buah Segar dan Hutan yang Berbisik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.082825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-budaya-amerika-americana.md",
+      "title": "Festival Pancake di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.084027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-budaya-jepang.md",
+      "title": "Samurai yang Tersesat di Tengah Ritual Teh yang Salah Kaprah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.084532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-budaya-mesir-kuno.md",
+      "title": "Misteri Kucing Firaun di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.085022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-budaya-mesopotamia-kuno.md",
+      "title": "Ekspedisi yang Terjebak Tradisi Kuno",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.085022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-budaya-viking.md",
+      "title": "Strategi Melarikan Diri dari Hutan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.086024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bertahan Hidup di Hutan yang Tidak Sepenuhnya Paham Konsep Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.086406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-bulan-purnama.md",
+      "title": "Petualangan Misterius di Hutan Bulan Purnama",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.086406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-burung-bangau.md",
+      "title": "Koperasi Bangau dan Hutan yang Nyaris Tidak Terlihat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.087407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-burung-merak.md",
+      "title": "Misteri Burung Merak dan Hutan yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.087407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Burung Merpati di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.087407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-burung-pemakan-bangkai.md",
+      "title": "Misteri Burung Pemakan Bangkai dan Hutan yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.088779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-burung-unta.md",
+      "title": "Misteri Hutan Tropis dan Burung Unta yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.088779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-cabai.md",
+      "title": "Misteri Cabai di Tengah Rimba Liar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.089857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Tengah Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.090308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-cegukan.md",
+      "title": "Cegukan di Tengah Hutan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.090841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kejadian Tak Terduga di Hutan Lebat Melahirkan Pertanyaan Besar Tentang Cincin",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.090841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-cerita-pendek.md",
+      "title": "Misteri Klub Cerita Pendek di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.091762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-cerobong-asap.md",
+      "title": "Cerobong Asap di Tengah Hutan yang Mengkhawatirkan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.091762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Misteri Hutan Lezat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.092782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-danau.md",
+      "title": "Misteri Danau Gembung di Tengah Hutan Konyol",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.092782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-daur-ulang.md",
+      "title": "Operasi Rahasia Tukang Sampah di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.092782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-desain-font.md",
+      "title": "Misteri Hutan Sans-Serif",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.094191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-desain-logo.md",
+      "title": "Logo Burung Hantu di Tengah Hutan Salah Alamat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.094670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-dinding-tembok.md",
+      "title": "Misteri Tembok yang Tidak Berdiskusi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.095166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-donasisumbangan.md",
+      "title": "Filantropi Di Tengah Rimbunnya Misteri Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.095652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-dosen-filsafat.md",
+      "title": "Filosofi di Tengah Hutan: Antara Cabang Pohon dan Cabang Pikiran",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.096156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-drama-berseri.md",
+      "title": "Teka-Teki Bulu Kasuari di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.096156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-drama-sekolah.md",
+      "title": "Perkemahan Sekolah dan Misteri Kertas Ulangan yang Hilang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.097102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-drum-alat-musik.md",
+      "title": "Konser Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.097102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ekonomi-global.md",
+      "title": "Ekonomi Global dan Hutan yang Tiba-Tiba Jadi Pemain Utama",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.097102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ensiklopedia.md",
+      "title": "Misteri Hutan Lebat dan Ensiklopedia Pengetahuan Tak Berguna",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.098195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-es-krim.md",
+      "title": "Misteri Hutan Lembab dan Mesin Es Krim Terakhir di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.098195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-es-teh.md",
+      "title": "Misteri Es Teh yang Membawa Malapetaka dalam Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.099374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-etalase-toko.md",
+      "title": "Toko Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.099374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-fairytaledongeng.md",
+      "title": "Misteri Pemandu Tur Hutan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.100296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-fans-club.md",
+      "title": "Klub Penggemar Daun Terakhir",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.100296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.101299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-film-berbiaya-murah.md",
+      "title": "Kiamat Film Murah di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.101299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-film-kartun.md",
+      "title": "Festival Animasi di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.101299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-firaun-mesir.md",
+      "title": "Firaun Tersesat di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.102712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-fosil.md",
+      "title": "Fosil Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.103179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.103179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-galaksi-bintang.md",
+      "title": "Konspirasi Galaksi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.104180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-game-komputer.md",
+      "title": "Komunitas Gamer Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.104777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-gang-kecil.md",
+      "title": "Misteri Hutan dan Gang yang Berujung Buntu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.104777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-garam-himalaya.md",
+      "title": "Misteri Hutan Lebat dan Garam Himalaya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.104777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-gas-mulia.md",
+      "title": "Perburuan Gas Mulia di Tengah Hutan yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.106230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gaun-malam.md",
+      "title": "Pesta Malam di Tengah Hutan Rimbun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.106230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gaya-hidup-alternatif.md",
+      "title": "Komune Pohon Berbuah Wifi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.106230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gaya-potongan-rambut.md",
+      "title": "Misteri Tukang Rambut di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.107730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gedung-bertingkat.md",
+      "title": "Ketika Hutan Tumbuh di Gedung Bertingkat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.107730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gelembung-sabun.md",
+      "title": "Hutan Sabun yang Melembung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.108571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-geografi.md",
+      "title": "Peristiwa Ajaib di Peta yang Salah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.109088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-gerakan-lambat.md",
+      "title": "Perjalanan Luar Biasa Melalui Hutan yang Melambat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.109591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.110184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-gerimis.md",
+      "title": "Misteri Gerimis dan Hutan Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.110184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gitar.md",
+      "title": "Konser Rahasia di Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.110184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf di Tengah Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.111653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gosip-selebriti.md",
+      "title": "Ketika Hutan Lebat Menjadi Tabloid Terbesar Alam",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.111653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-gunung-berapi.md",
+      "title": "Survei Geologi yang Hampir Memusnahkan Kehidupan Sosial",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.111653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-halilintar.md",
+      "title": "Petualangan Suram di Tengah Hutan dengan Sepatu Kedap Air",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.113095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-halte-bus.md",
+      "title": "Kehidupan Rahasia Halte Bus di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.113574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-hantu.md",
+      "title": "Hantu di Hutan yang Sangat Sibuk",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.114066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-harapan.md",
+      "title": "Harapan yang Tersesat di Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.114566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-harmonika.md",
+      "title": "Konser Rahasia di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.115070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-harta-karun.md",
+      "title": "Misteri Peta Harta dan Hutan yang Tak Pernah Membosankan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.115570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-helm.md",
+      "title": "Petualangan Helm di Hutan yang Menolak Kehidupan Modern",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.115570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-hewan-purba.md",
+      "title": "Petualangan Tersesat di Jurassic Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.116572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-hujan-es.md",
+      "title": "Perburuan Es Abadi di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.116572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-hukum-fisika.md",
+      "title": "Petualangan Fisika di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.116572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf yang Hilang di Hutan Tersembunyi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.117911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-hutan-lebat.md",
+      "title": "Misi Tersesat Dua Kali di Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.117911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ikan-asin.md",
+      "title": "Misteri Bau Asin di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.118913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ikan-hias.md",
+      "title": "Misteri Hutan dan Sekte Ikan Hias",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.118913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ikan-hiu.md",
+      "title": "Rahasia di Balik Hutan yang Mengunyah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.119914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-ikan-mas.md",
+      "title": "Perburuan Ikan Mas di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.120276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-isi-dompet.md",
+      "title": "Misteri Dompet yang Hilang di Hutan Paling Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.120276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-isi-kulkas.md",
+      "title": "Kejadian Aneh di Hutan dan Kulkas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.121278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-isyarat-tangan.md",
+      "title": "Teka-Teki Isyarat Tangan di Tengah Hutan Rimbun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.121278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-iuran-warga.md",
+      "title": "Komite Sekoci dan Hutan yang Menuntut Haknya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.121278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-jalan-buntu.md",
+      "title": "Misteri Jalan Setapak yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.122687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-jasa-pencucian.md",
+      "title": "Bisnis Cuci Hutan yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.122687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Hutan Paling Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.123535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-joged-dangdut.md",
+      "title": "Hutan Dangdut dan Misteri Langkah Patah-Patah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.123535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-junk-food.md",
+      "title": "Strategi Menyelamatkan Hutan Lewat Junk Food",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.124474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kabut-tebal.md",
+      "title": "Kabut Misterius dan Teror Lomba Lari Malam",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.125002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kacamata-baca.md",
+      "title": "Kacamata Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.125002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kacamata.md",
+      "title": "Misteri Kacamata di Balik Hutan yang Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.125002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kaligrafi.md",
+      "title": "Misteri Hutan dan Seni Tulisan yang Menggila",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.126421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kamus.md",
+      "title": "Kamus yang Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.126421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kantin-sekolah.md",
+      "title": "Rapat Rahasia di Tengah Hutan dan Kantin yang Tak Sepenuhnya Jelas",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.127503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kantong-baju.md",
+      "title": "Kegelisahan Sang Penjaga Kantong di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.127889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kapal-karam.md",
+      "title": "Petualangan Kapal Karam di Tengah Hutan yang Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.128383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kapal-pesiar.md",
+      "title": "Pelarian Kapal Pesiar di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.128383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kapal-selam.md",
+      "title": "Misteri Kapal Selam di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.129386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-karakter-NPC.md",
+      "title": "Petualangan Absurd di Hutan Tanpa Nama",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.129736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.129736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-keadaan-distopia.md",
+      "title": "Hutan yang Melarang Orang Berjalan Lurus",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.130738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-keadaan-utopia.md",
+      "title": "Paradoks Utama di Taman Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.130738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kebahagiaan.md",
+      "title": "Ketika Birokrasi Bertemu Hutan yang Bahagia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.130738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kebijakan-pajak-baru.md",
+      "title": "Pajak Hutan dan Revolusi Daun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.132220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kebingungan.md",
+      "title": "Hutan Terlebat di Dunia dan Misteri Kompas yang Terbalik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.132737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kebosanan.md",
+      "title": "Hutan yang Terlalu Sibuk untuk Bosan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.133236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kebun-sayur.md",
+      "title": "Misteri Besar di Perbatasan Hutan dan Kebun Sayur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.133236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kecambah.md",
+      "title": "Misteri Kecambah dan Hutan yang Tak Pernah Bisa Ditembus",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.134237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kedinginan.md",
+      "title": "Petualangan Sepatu Bot di Hutan Beku",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.134237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kegalauan.md",
+      "title": "Lembah Kegalauan dan Misteri Ranting yang Menyerupai Jempol",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.135132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Rombongan Pencinta Peta yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.135132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kehabisan-persediaan.md",
+      "title": "Strategi Survival Absurditas di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.135132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kehausan.md",
+      "title": "Perjalanan Epik dalam Hutan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.136223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kehidupan-santai.md",
+      "title": "Rahasia Pohon Gatal dan Klub Pencinta Santai",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.136969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kekenyangan.md",
+      "title": "Festival Kekenyangan di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.136969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kelaparan.md",
+      "title": "Panduan Bertahan Hidup dalam Hutan yang Tidak Pernah Keluar dari Musim Gugur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.137971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kelelawar.md",
+      "title": "Klub Rahasia Bawah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.138339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kelomanghermit-crab.md",
+      "title": "Persekutuan Rahasia Para Kelomang di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.138339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Bergema di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.139341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kepanasan.md",
+      "title": "Misteri Hutan Kepanasan dan Kursi Lipat yang Hilang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.139341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kepiting.md",
+      "title": "Kepiting-Kepiting Filosofis di Hutan Lezat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.140457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang yang Selalu Tersenyum di Hutan Terlarang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.140852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-keripik.md",
+      "title": "Misteri Keripik yang Tidak Pernah Habis di Hutan Kalimba",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.140852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kerupuk.md",
+      "title": "Rahasia Kerupuk di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.141854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kesepian.md",
+      "title": "Mencari Sinyal di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.142209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kisah-petualangan.md",
+      "title": "Petualangan Arsitek yang Tersesat di Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.142209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kliping-berita.md",
+      "title": "Misteri Kliping Berita di Tengah Hutan yang Tak Bisa Dikarungi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.143211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-koboi.md",
+      "title": "Petualangan Koboi di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.143211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-koleksi-perangko.md",
+      "title": "Perangko, Pemuda, dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.143211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kombinasi-warna.md",
+      "title": "Misteri Warna-Warni di Hutan Falamora",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.144579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-komputer-kuantum.md",
+      "title": "Misteri Hutan Lebat dan Komputer Kuantum yang Terlampau Pintar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.145031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kopi-instan.md",
+      "title": "Konspirasi Kopi Instan di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.145031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kosmetik.md",
+      "title": "Rahasia Kecantikan Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.145967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kota-bawah-tanah.md",
+      "title": "Misteri Hutan dan Kota yang Tidak Pernah Dilihat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.145967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kriteria-barang-mewah.md",
+      "title": "Rapat Rahasia di Hutan Mewah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.146927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang dan Hutan Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.146927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-kuliner-ekstrim.md",
+      "title": "Misteri Rasa Labu Liar di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.146927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kunang-kunang.md",
+      "title": "Hutan Lebat dan Sindikat Rahasia Penghitung Kunang-Kunang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.148350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kura-kura.md",
+      "title": "Misteri Kura-Kura yang Terlalu Lambat untuk Dicurigai",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.148350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.149361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lagu-pengantar-tidur.md",
+      "title": "Lullaby Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.149361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.149361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong di Tengah Hutan yang Banyak Bicara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.150817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lauk-pauk.md",
+      "title": "Ketika Hutan Menjadi Restoran Terbesar Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.150817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-laut-dalam.md",
+      "title": "Misteri Peta yang Terbalik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.150817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-lelucon.md",
+      "title": "Misteri Hutan Bambu dan Burung yang Tidak Pernah Berhenti Ketawa",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.152248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lemari-besi.md",
+      "title": "Misteri Hutan dan Lemari Besi yang Tidak Punya Kunci",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.152248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-libur-panjang.md",
+      "title": "Libur Panjang di Sebuah Hutan yang Kebetulan Punya Aturan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.152248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Kesalahpahaman Botani",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.153677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-lukisan-abstrak.md",
+      "title": "Galeri Seni di Tengah Hutan dengan Tiket Satu Arah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.154190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lukisan-gua.md",
+      "title": "Ekspedisi Rahasia dan Lukisan Gua yang Salah Paham",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.154190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-lumba-lumba.md",
+      "title": "Kejutan Ekologi di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.155193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-lupa.md",
+      "title": "Misteri Hutan yang Tidak Pernah Mengingat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.155534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-makan.md",
+      "title": "Menu Rahasia Restoran di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.155534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-makanan-fermentasi.md",
+      "title": "Misteri Tempe yang Tertelan Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.156536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-mandi.md",
+      "title": "Petualangan Mandi Terlarang di Hutan Kelabu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.156536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-manusia-masa-depan.md",
+      "title": "Masa Depan yang Tersesat di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.156536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-manusia-purba.md",
+      "title": "Ekspedisi yang Tidak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.157783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-marketing.md",
+      "title": "Strategi Pemasaran untuk Menjual Angin di Hutan Terlebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.158288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-martabak.md",
+      "title": "Misteri Martabak di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.158288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-mata-uang-kuno.md",
+      "title": "Harta Karun dan Misteri Koin yang Tidak Mau Dicairkan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.159206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-matahari-terbenam.md",
+      "title": "Misteri Sunset dan Perburuan Sepatu di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.159206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-matahari-terbit.md",
+      "title": "Misteri Fajar di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.160145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-matematika.md",
+      "title": "Penemuan Akar Kuadrat di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.160145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-memasak.md",
+      "title": "Resep Rahasia dari Hutan Paling Lebat Sedunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.161148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-membaca-terbalik.md",
+      "title": "Misteri Klub Literasi Terbalik di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.161148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-membaca.md",
+      "title": "Misteri Buku yang Membaca Pembacanya",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.161148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-mengantuk.md",
+      "title": "Hutan yang Mengantuk dan Sekelompok Peneliti yang Bingung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.162148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-mengetik.md",
+      "title": "Di Tengah Hutan, Ada Mesin Ketik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.162148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-menguap-ngantuk.md",
+      "title": "Misteri Hutan Lembap yang Selalu Menguap",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.163387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-mental-baja.md",
+      "title": "Petualangan Kompas Terkutuk di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.163740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-mikroskop.md",
+      "title": "Hutan yang Menyembunyikan Dunia Mikroskopis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.163740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-mimpi-buruk.md",
+      "title": "Hutan yang Selalu Mengantuk dan Mimpi Buruk yang Lupa Bangun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.164742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-mimpi.md",
+      "title": "Petualangan Surat Izin di Hutan Imajiner",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.164742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-miniatur-hewan-plastik.md",
+      "title": "Safari Plastik dan Misteri Hutan Jati",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.164742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-minuman-non-alkohol.md",
+      "title": "Rahasia Minuman Hijau di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.166155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-minuman-soda.md",
+      "title": "Rahasia Terselubung di Tengah Hutan Berkarbonasi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.167250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-minyak-angin.md",
+      "title": "Minyak Angin dan Rahasia Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.167250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-monitor-CRT-hitam-putih.md",
+      "title": "Hutan Lebat dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.168331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-msg-monosodium-glutamat.md",
+      "title": "Misteri Hutan Lebat dan Bubuk Perasa Legendaris",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.168331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-mumi-mesir.md",
+      "title": "Mumi di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.169331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-musik-instrumental.md",
+      "title": "Orkestra di Tengah Hutan yang Bingung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.169331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-musim-gugur.md",
+      "title": "Musim Gugur yang Terjebak di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.169331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-nada-musik.md",
+      "title": "Orkestra Rahasia di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.170768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-nafsu-makan.md",
+      "title": "Petualangan Serius Mengatasi Perut Lapar di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.170768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-nasi.md",
+      "title": "Misteri Hutan Lebat dan Ramuan Nasi Legendaris",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.170768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-naskah-kuno.md",
+      "title": "Misteri Hutan Lebat dan Naskah yang Tidak Bisa Dibaca",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.172358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-nelayan.md",
+      "title": "Perburuan Nelayan di Hutan yang Salah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.172358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-nostalgia.md",
+      "title": "Nostalgia di Tengah Hutan yang Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.173359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-novel-klasik.md",
+      "title": "Petualangan Sastra di Tengah Rimba",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.173359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-obat-batuk-sirup.md",
+      "title": "Hutan Batuk dan Sirup Legendaris",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.174310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-obat-nyamuk.md",
+      "title": "Misteri Nyamuk dan Hutan Berdaun Seribu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.174310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-olahraga-tinju.md",
+      "title": "Tinju di Tengah Rimbanya Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.175312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-otak-yang-cerdas.md",
+      "title": "Hutan yang Terlalu Terorganisir untuk Menjadi Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.175312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Balap Unik di Tengah Hutan Paling Membingungkan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.175312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-papan-reklame.md",
+      "title": "Misteri Papan Reklame di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.176737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-paracetamol.md",
+      "title": "Hutan yang Menipu dan Pil Biru Penyelamat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.177184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pasar-tradisional.md",
+      "title": "Pasar Tradisional di Tengah Hutan yang Tidak Sengaja Berbisnis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.177679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pedang-plastik.md",
+      "title": "Perjalanan Epik Mencari Camilan di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.177679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pejalan-kaki.md",
+      "title": "Perjalanan Misterius di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.178592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pelangi-sore.md",
+      "title": "Misteri Pelangi yang Tidak Sengaja Ditemukan oleh Klub Pecinta Jamur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.179090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pembaca-berita.md",
+      "title": "Kekacauan Siaran Langsung di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.179588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-penemuan-bersejarah.md",
+      "title": "Misteri Kompas Kujang yang Menolak Utara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.179588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pengetahuan-trivia.md",
+      "title": "Panduan Bertahan Hidup dan Trivia di Hutan dengan Kesalahan Luar Biasa",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.181744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-penggemukan-ternak.md",
+      "title": "Misteri Sapi yang Terobsesi Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.182594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-penghuni-apartemen.md",
+      "title": "Apartemen di Tengah Hutan yang Tumbuh Terlalu Ambisius",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.182594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-penghuni-gua.md",
+      "title": "Misteri Terselubung di Hutan Licin",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.183596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-penjual-kaki-lima.md",
+      "title": "Misteri Penjual Bakso di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.183596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-penyakit-karangan.md",
+      "title": "Epidemi Kutilan Hutan dan Misteri Daun Yang Hilang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.183596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-penyu.md",
+      "title": "Penyu-Penyu yang Terjebak dalam Seminar Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.184900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perang-makanan.md",
+      "title": "Perang Kuliner di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.185344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Suling Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.185344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perbaikan-jalan.md",
+      "title": "Perjalanan Heboh dan Tikus-tikus yang Tidak Ada",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.186346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-perbaikan-rumah.md",
+      "title": "Renovasi Ajaib di Tengah Rimba Misterius",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.186708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-percabangan-jalan-yang-membingungkan.md",
+      "title": "Perjalanan Filosofis di Hutan Berjuta Cabang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.187242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perikanan.md",
+      "title": "Rahasia Ikan yang Gemar Berburu di Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.187242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-perisa-makanan-buatan.md",
+      "title": "Aroma Hutan dan Rahasia Perisa Buatan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.187242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perjalaman-antariksa.md",
+      "title": "Hutan Lebat, Pesawat Antariksa, dan Cacing yang Suka Berdiskusi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.188686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Seminar Pepohonan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.188686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-perjalanan-laut.md",
+      "title": "Misteri Hutan Lebat dan Laut yang Gelisah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.189707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-perjalanan-udara.md",
+      "title": "Pilot, Hutan, dan Kode Rahasia Sandwich Ayam",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.189707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-permainan-kartu.md",
+      "title": "Persekutuan Hutan dan Kartu",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.189707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-permainan-sulap.md",
+      "title": "Pesulap di Hutan yang Salah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.191137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-permainan-ular-tangga.md",
+      "title": "Ular Tangga di Tengah Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.191571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-permen-coklat.md",
+      "title": "Petualangan Rasa Gula di Hutan Paling Manis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.191571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-permen-rasa-baru.md",
+      "title": "Misteri Permen Rasa Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.192496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-persaingan-antar-kementrian.md",
+      "title": "Perang Rencana Strategis di Hutan Lembah Raksasa",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.192496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Laboratorium Rahasia di Hutan Seribu Daun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.192496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan Botanis dan Akhir Pekan yang Nyaris Meledak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.193711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pesawat-antik.md",
+      "title": "Misteri Sepatu Kulit Di Dalam Pesawat Antik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.194436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pesta-tidak-jelas.md",
+      "title": "Pesta Topeng di Tengah Hutan yang Tidak Pernah Ditemukan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.194436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-peta-dunia.md",
+      "title": "Peta Dunia yang Membingungkan dan Hutan Tak Berujung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.195358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-petir-menyambar.md",
+      "title": "Sebuah Petualangan yang Nyaris Membuat Akal Sehat Menyerah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.195358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-piano.md",
+      "title": "Konser Satu Malam di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.196505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pikiran.md",
+      "title": "Pikiran yang Hilang di Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.196505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pintu-gerbang.md",
+      "title": "Gerbang Misterius di Tengah Hutan Semak Belukar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.196505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-piring-terbang.md",
+      "title": "Perjalanan Misterius Komunitas Peneliti Piring Terbang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.197921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pisau.md",
+      "title": "Pisau, Hutan, dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.198540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pistol-air.md",
+      "title": "Kejadian Aneh di Hutan Misterius",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.198540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pizza.md",
+      "title": "Perjuangan Pizza di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.199553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-plester-luka.md",
+      "title": "Operasi Plester Epik di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.199553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pohon-tertinggi.md",
+      "title": "Petualangan Mencari Pohon yang Tidak Mau Ditemukan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.200554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-politik-nasional.md",
+      "title": "Rapat Rahasia di Tengah Rimba",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.200554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-pomade.md",
+      "title": "Kisah Pomade yang Membawa Bencana",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.200554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-poster-pengumuman.md",
+      "title": "Poster Pengumuman di Tengah Hutan yang Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.202019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-printer-makanan-3D.md",
+      "title": "Misteri Hutan dan Printer yang Selalu Lapar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.202019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-procrastination.md",
+      "title": "Seminar yang Tak Pernah Dimulai di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.202936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-protein-shake.md",
+      "title": "Petualangan Mencari Protein Shake di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.203430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-pupuk-kandang.md",
+      "title": "Misteri Pupuk Kandang dan Hutan Paling Lebat di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.203430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-putri-duyung.md",
+      "title": "Putri Duyung dan Hutan yang Salah Tempat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.204432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rakit.md",
+      "title": "Rakit Kehidupan dan Filosofi Daun-daun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.204779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru di Hutan Tanpa Jalan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.204779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rambut-palsu.md",
+      "title": "Rahasia Rambut Palsu di Belantara Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.205781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-ramuan-minuman.md",
+      "title": "Ramuan Rahasia di Hutan Tanpa Nama",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.205781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ransum-makanan.md",
+      "title": "Ekspedisi Gourmet di Tengah Rimba Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.206977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rasa-malas.md",
+      "title": "Petualangan Hutan yang Malas",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.206977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rasa-penasaran.md",
+      "title": "Misteri Jamur dengan Rasa Stroberi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.207978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rasi-bintang.md",
+      "title": "Malam Berbintang di Hutan Paling Lebat Sedunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.208557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rawa-yang-seram.md",
+      "title": "Klub Pendaki dan Misteri Sepatu yang Hilang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.208557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rejeki-nomplok.md",
+      "title": "Petualangan Gila Paket Warisan Misterius",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.209475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-reklamasi-pantai.md",
+      "title": "Operasi Rahasia Mangrove dan Pasir yang Hilang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.209981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rempah-rempah.md",
+      "title": "Aroma Kacau di Jantung Hutan Rempah",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.209981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-rental-kendaraan-aneh.md",
+      "title": "Petualangan Tak Terduga di Hutan Lezat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.209981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-resep-nenek.md",
+      "title": "Petualangan Kue Bolu di Tengah Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.211401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-restoran.md",
+      "title": "Restoran Tersembunyi di Hutan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.211401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ribuan-akun-gmail.md",
+      "title": "Operasi Gmail di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.211401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-robot.md",
+      "title": "Robot di Tengah Hutan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.212404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rumah-kosong.md",
+      "title": "Misteri Lantai Tiga Belas di Hutan Tanpa Jalan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.212404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-rusa.md",
+      "title": "Rusa yang Ingin Menjadi Tour Guide",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.213707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas Legendaris di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.213707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjalanan Konyol Seorang Samurai dan Pohon yang Terlalu Banyak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.213707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sarung-tangan.md",
+      "title": "Sarung Tangan Penyelamat Ekologi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.215152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-science-fiction.md",
+      "title": "Kebun Binatang Hutan dan Robot Tukang Kebun",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.215152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sejarah.md",
+      "title": "Misteri Gila Museum Pohon dan Sejarah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.215152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Keburukan dan Hutan yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.216595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-selfie.md",
+      "title": "Petualangan Selfie di Tengah Hutan yang Tidak Berhenti Berbisik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.216595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-semak-belukar.md",
+      "title": "Misteri Hilangnya Panduan Survival di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.217468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-semboyan-perusahaan.md",
+      "title": "Strategi Pemasaran di Hutan yang Salah Paham",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.217468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-senapan-mainan.md",
+      "title": "Misi Rahasia dan Kebodohan di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.218469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-seniman-jalanan.md",
+      "title": "Karya Agung yang Terjebak di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.218896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.218896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sepatu-roda.md",
+      "title": "Petualangan Sepatu Roda di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.219898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Hutan yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.219898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-serangan-hama.md",
+      "title": "Strategi Melawan Hama Hutan dan Pawang Lebah yang Lupa Password",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.219898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-serangga.md",
+      "title": "Perang Dingin Antara Semut dan Nyamuk",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.221123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-siaran-radio.md",
+      "title": "Radio Hutan Frekuensi 97.5 FM",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.221905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sinar-laser.md",
+      "title": "Teka-Teki Laser di Hutan Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.221905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-singkongubi.md",
+      "title": "Misteri Singkong Pamungkas di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.222907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sinyal-asap.md",
+      "title": "Petualangan Sinyal Asap di Hutan Bingung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.223289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-sirkus.md",
+      "title": "Misteri Sirkus di Tengah Belantara",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.223790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sistem-operasi-DOS.md",
+      "title": "Manual Hutan Tersembunyi Versi 6.22",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.223790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.223790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-skripsi-mahasiswa.md",
+      "title": "Skripsi Terjebak di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.225211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-soto-jenis-baru.md",
+      "title": "Resep Rahasia di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.225211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sound-effects.md",
+      "title": "Misteri Hutan Berbunyi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.226212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-spidol-warna.md",
+      "title": "Pencarian Spidol Warna di Hutan Larangan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.226766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Tak Terduga di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.226766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir dan Teori Konspirasi Sepatu Anak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.227697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-suara-bising.md",
+      "title": "Misteri di Tengah Rimba Berisik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.227697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dalam Hutan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.228725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-sumber-energi.md",
+      "title": "Misteri Hutan Lebat dan Energi dari Daun Berdesis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.228725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sumpit.md",
+      "title": "Misteri Sumpit dan Hutan Bambu Tak Berujung",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.228725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-sungai.md",
+      "title": "Rahasia Sungai yang Tidak Pernah Mengalir ke Hilir",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.230203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-sunyi-senyap.md",
+      "title": "Panduan Bertahan Hidup yang Tidak Terlalu Berguna di Hutan Sunyi",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.230203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-supermarket.md",
+      "title": "Petualangan Menemukan Diskon di Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.230203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-supernova-bintang.md",
+      "title": "Hutan Lebat, Supernova, dan Konspirasi Makan Siang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.231683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.231683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-surplus-panen.md",
+      "title": "Panen yang Tak Pernah Habis di Hutan Cengkareng",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.232723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-suvenir-wisata.md",
+      "title": "Misteri Suvenir Kayu Bertuliskan \"Aku Pernah Hilang di Sini\"",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.232723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-taman-bunga-liar.md",
+      "title": "Misteri di Hutan Lebat dan Taman Bunga Paling Licik di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.233945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Hutan Berbisik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.233945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tanaman-karnivora.md",
+      "title": "Ekspedisi Paling Tidak Profesional di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.234946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tanaman-langka.md",
+      "title": "Perjalanan Misterius untuk Menemukan Pohon Kaktus Paling Anti-Sosial di Dunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.234946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pertanian Revolusioner di Tengah Hutan Paling Tersesat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.234946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Hutan Komat-Kamit",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.236394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.236394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tarian-hujan.md",
+      "title": "Rahasia Tarian Hujan di Hutan Berlumut",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.237368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tas-belanja.md",
+      "title": "Petualangan Belanja di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.237894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tata-bahasa.md",
+      "title": "Hutan Gramatika dan Koma yang Tersesat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.238385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-teka-teki.md",
+      "title": "Misteri Lantai Hutan yang Mencoret-Coret Sendiri",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.238385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-telegram.md",
+      "title": "Telegram yang Tersesat di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.239355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-telepati.md",
+      "title": "Misteri Telepati dan Kompetisi Berburu Jamur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.239355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.240397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tenaga-nuklir.md",
+      "title": "Misteri Reaktor Nuklir di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.240960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-teropong.md",
+      "title": "Rahasia Pemantauan Burung di Hutan Buru-Buru",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.240960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tersandung.md",
+      "title": "Perjalanan Penuh Tersandung di Hutan yang Tidak Sesuai Harapan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.241962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tidur.md",
+      "title": "Misteri Tidur Kolektif di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.242357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-toko-buku-loak.md",
+      "title": "Misteri Buku Loak di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.242357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tokoh-figuran.md",
+      "title": "Hutan Lebat dan Kompetisi Figuran Teraneh Sedunia",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.243291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Misteri Tombol Setuju di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.243291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-traktiran.md",
+      "title": "Perang Makan-Makan di Tengah Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.243291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-traktor.md",
+      "title": "Misteri Traktor yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.244401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-trenggiling.md",
+      "title": "Misteri Trenggiling dan Hutan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.244401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-tulisan-sandi.md",
+      "title": "Sandi Misterius di Tengah Hutan Kebingungan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.245656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.246268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-udara-pegunungan.md",
+      "title": "Misteri Hutan dan Udara Pegunungan yang Sangat Tidak Cocok",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.247140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-ukiran-tangan.md",
+      "title": "Rahasia Ukiran yang Tak Selesai di Hutan Terlarang",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.247791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-vampir.md",
+      "title": "Festival Vampir Dan Hutan yang Terlalu Penuh",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.247791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-vitamin-C.md",
+      "title": "Misteri Hutan Jeruk yang Tidak Bisa Dipetik",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.248793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-waktu.md",
+      "title": "Hutan Jam Berdetak",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.248793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-warung-pojok.md",
+      "title": "Penemuan Besar di Warung Pojok Hutan",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.248793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Seminar Pelatihan Werewolf di Hutan Lebat",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.250139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-wisata-alam.md",
+      "title": "Tur Wisata Alam dan Misteri Kursi Lipat Hutan Tropis",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.250640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-wisata-kota.md",
+      "title": "Wisata Rimba di Tengah Kota",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.251145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-zebra.md",
+      "title": "Zebra dan Sekte Daun Jatuh",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.251145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hutan-yang-lebat-zombie.md",
+      "title": "Petualangan Gila di Hutan Kacau",
+      "path": "chatgpt/benda/Hutan yang Lebat/hutan-yang-lebat-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.252068+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1827,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1827,
+  "lastUpdated": "2025-05-09T03:21:40.967960+00:00"
+}

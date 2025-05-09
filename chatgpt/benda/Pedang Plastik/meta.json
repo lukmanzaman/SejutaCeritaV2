@@ -1,0 +1,3512 @@
+{
+  "name": "Pedang Plastik",
+  "path": "chatgpt/benda/Pedang Plastik",
+  "files": [
+    {
+      "name": "pedang-plastik-Ayam.md",
+      "title": "Ayam, Pedang Plastik, dan Kejuaraan yang Membingungkan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.302703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Balon-Udara.md",
+      "title": "Duel di Atas Angin: Pedang Plastik dan Balon Udara",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.303219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Ban-Bekas.md",
+      "title": "Perang Ban dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.303714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Bantal-Guling.md",
+      "title": "Turnamen Bantal Guling dan Pedang Plastik Terbesar di Desa Kalung Kentang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.303714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Batu-Bata.md",
+      "title": "Duel Terakhir di Arena Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.304812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Bawang-Putih.md",
+      "title": "Pedang Plastik dan Bawang Putih di Tengah Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.304812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Bebek.md",
+      "title": "Pahlawan Pedang Plastik dan Kekacauan Bebek",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.305815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Beras.md",
+      "title": "Duel di Warung Nasi: Legenda Pedang Plastik dan Beras",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.305815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Botol-Kaca.md",
+      "title": "Kompetisi Agung Pedang Plastik dan Botol Kaca",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.307128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Buku-Catatan.md",
+      "title": "Kompetisi Duel Terbesar Sejagat Kantor",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.307128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Bunga-Mawar.md",
+      "title": "Duel Romantis di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.308129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Cendol.md",
+      "title": "Duel Pedang Plastik dan Kejuaraan Cendol",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.308129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Cermin.md",
+      "title": "Pedang Plastik dan Cermin di Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.308129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Cokelat-Batangan.md",
+      "title": "Duel Terakhir di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.309517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Daftar-belanja.md",
+      "title": "Duel di Lorong Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.309517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Dasi-Kupu-kupu.md",
+      "title": "Duel Terbesar dalam Sejarah Kantor",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.310724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Donat.md",
+      "title": "Duel Terakhir di Kedai Donat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.310724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Drama-Radio.md",
+      "title": "Pedang Plastik dan Drama Radio di Balik Layar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.312351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Ember-air.md",
+      "title": "Akademi Bela Diri Ember & Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.313002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Gamelan.md",
+      "title": "Kompetisi Gamelan dan Pedang Plastik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.313002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Gelas.md",
+      "title": "Duel Akbar di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.314002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Gudang.md",
+      "title": "Ketika Pedang Plastik Menjadi Kunci Gudang Terlarang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.314564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Halaman-rumah.md",
+      "title": "Duel Epik di Tengah Kegilaan Halaman",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.314564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Ikan-tuna.md",
+      "title": "Duel Terakhir di Pasar Ikan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.314564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Jalan-Setapak.md",
+      "title": "Duel di Jalan Setapak: Sebuah Epos yang Tidak Ada di Buku Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.316265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Jam-Dinding.md",
+      "title": "Duel Terhormat di Ruang Tamu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.316807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Jendela.md",
+      "title": "Klub Pedang Plastik dan Dilema Jendela",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.317344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Jeruk.md",
+      "title": "Duel Jeruk dan Pedang Plastik di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.317904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kacang.md",
+      "title": "Duel Terhebat di Sebuah Kafetaria Sekolah Dasar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.318438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kalkulator.md",
+      "title": "Duel Akbar di Toko Alat Tulis",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.318987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kambing.md",
+      "title": "Pedang Plastik dan Konspirasi Kambing di Desa Lempung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.318987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Kasur.md",
+      "title": "Duel Epik di Toko Kasur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.318987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Kebun-binatang.md",
+      "title": "Duel Epik di Kebun Binatang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.320836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Keju.md",
+      "title": "Kompetisi Agung Pedang Plastik Keju",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.321349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kendi-Tanah-Liat.md",
+      "title": "Duel di Pasar Loak dengan Pedang Plastik dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.321901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kentang-Goreng.md",
+      "title": "Duel Epik di Tengah Festival Kentang Goreng",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.322428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kerajinan-tangan.md",
+      "title": "Klub Kerajinan Tangan dan Duel Terbesar di Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.322970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Keranjang.md",
+      "title": "Duel di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.323459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kereta-Api.md",
+      "title": "Duel Epik di Peron 3",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.323459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kertas.md",
+      "title": "Duel Plastik dan Diplomasi Kertas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.324461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kipas-Angin.md",
+      "title": "Duel Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.325638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Kopi-Bubuk.md",
+      "title": "Duel Kopi di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.326145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Korek-Api.md",
+      "title": "Duel Terakhir di Tengah Lapangan Parkir",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.326711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Kue-lebaran.md",
+      "title": "Duel Epik di Tengah Open House Lebaran",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.327454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Kunci-Gembok.md",
+      "title": "Duel Epik di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.328325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Lampu-Minyak.md",
+      "title": "Duel Paling Tidak Masuk Akal di Sejarah Desa Lempung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.328325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Lem-Uhu.md",
+      "title": "Pedang Plastik di Balik Revolusi Hobi DIY",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.329344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Lilin.md",
+      "title": "Duel Epik di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.329344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Lonceng.md",
+      "title": "Duel Epik dengan Pedang Plastik di Tengah Lonceng yang Berdentang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.330643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Madu-Murni.md",
+      "title": "Ketika Pedang Plastik Bertemu dengan Madu Murni",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.331179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Mainan-Anak-anak.md",
+      "title": "Pertempuran Terakhir di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.331179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Mangga.md",
+      "title": "Duel Mangga dan Pedang Plastik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.332150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Meja.md",
+      "title": "Duel Epik di Ruang Rapat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.332726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Menu-sarapan.md",
+      "title": "Duel Sarapan Terakhir di Kantin SD",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.333264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Mie-Instan.md",
+      "title": "Duel Pedang Plastik di Festival Mie Instan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.333264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Nanas-Kaleng.md",
+      "title": "Duel Terbesar di Supermarket Tropis",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.334372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Nyamuk.md",
+      "title": "Duel Akbar di Lapangan Belakang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.334918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Obeng.md",
+      "title": "Duel Epik di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.335455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Oreo.md",
+      "title": "Perang Kudapan dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.336368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Pakan-Ternak.md",
+      "title": "Perang Besar di Ladang Pakan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.337278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Paku.md",
+      "title": "Para Penantang di Turnamen Pedang Plastik dan Paku",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.337278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Panci.md",
+      "title": "Duel Epik di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.338378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Patung.md",
+      "title": "Museum Palsu dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.338378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Pelelangan.md",
+      "title": "Lelang Pedang Plastik dan Drama yang Tidak Terkendali",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.339392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Permen-Karet.md",
+      "title": "Festival Duel Pedang Plastik dan Permen Karet",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.339975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Piring.md",
+      "title": "Duel Epik di Festival Antik Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.339975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Pisang.md",
+      "title": "Duel Epik di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.341316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Pohon-kelapa.md",
+      "title": "Duel Epik di Tengah Kebun Kelapa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.341316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Roti-Bakar.md",
+      "title": "Duel Epik di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.342319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Roti-Tawar.md",
+      "title": "Duel Epik di Toko Kelontong Pak Gino",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.342319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sabun.md",
+      "title": "Turnamen Pedang Plastik dan Sabun di Desa Sempurna",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.343345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Sandal-Jepit.md",
+      "title": "Turnamen Epik di Lapangan Futsal",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.343950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sapi.md",
+      "title": "Duel Terbesar di Ladang Ternak",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.344451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sapu-Lidi.md",
+      "title": "Duel Epik di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.344451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Selai-Kacang.md",
+      "title": "Persekutuan Pedang Plastik dan Selai Kacang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.345424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Selang-Air.md",
+      "title": "Duel Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.345424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Semangka.md",
+      "title": "Duel Epik di Supermarket Minggu Pagi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.346318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Sendok-garpu.md",
+      "title": "Perang Besar Restoran Makan Cepat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.346318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Sepatu.md",
+      "title": "Turnamen Pedang Plastik dan Diplomasi Sepatu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.346318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Setrika.md",
+      "title": "Duel Terakhir di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.347749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sikat-Gigi.md",
+      "title": "Duel Terakhir di Lorong Pasta Gigi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.348335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sisir.md",
+      "title": "Duel Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.348829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Sofa.md",
+      "title": "Pertempuran Epik di Ruang Tamu: Ketika Pedang Plastik Bertemu Sofa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.349369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Sosis.md",
+      "title": "Perang Besar di Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.349943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Sprei.md",
+      "title": "Duel di Taman Belakang dengan Pedang Plastik dan Sprei",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.349943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Susu-Kaleng.md",
+      "title": "Duel Epik di Toko Kelontong",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.351352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Tanaman-hias.md",
+      "title": "Kompetisi Gladiator Tanaman Hias",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.351352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Tas-Sekolah.md",
+      "title": "Strategi Heboh di Tengah Pertempuran Kantin",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.351352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Teh-Hijau.md",
+      "title": "Pedang Plastik dan Teh Hijau Membawa Kedamaian Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.353029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Telur-Asin.md",
+      "title": "Duel Epik di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.353512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Tempe-Bacem.md",
+      "title": "Duel Terakhir di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.353512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Terompet.md",
+      "title": "Turnamen Pedang Plastik dan Terompet Termegah di Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.353512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Topi-Jerami.md",
+      "title": "Duel di Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.354514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Uang-receh.md",
+      "title": "Duel Terbesar Abad Ini di Halaman Belakang Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.354514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-Udang-Goreng.md",
+      "title": "Duel Epik di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.355746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Wortel.md",
+      "title": "Duel Epik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.355746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-Yoghurt.md",
+      "title": "Pertempuran Epik di Supermarket Lokal",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.357129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-action-figure.md",
+      "title": "Duel di Tengah Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.357874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-akrobat.md",
+      "title": "Pertarungan Akrobatik di Festival Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.357874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-akuarium.md",
+      "title": "Duel di Tengah Akuarium Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.359006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-album-foto.md",
+      "title": "Pedang Plastik, Album Foto, dan Turnamen Keluarga yang Melelahkan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.359006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-alien-miskroskopis.md",
+      "title": "Duel Epik di Laboratorium Sains",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.360008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-alternatif-dari-internet.md",
+      "title": "Pedang Plastik dan Jaringan Alternatif yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.361021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-alun-alun.md",
+      "title": "Duel Agung Pedang Plastik di Alun-Alun",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.361021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-alur-cerita.md",
+      "title": "Pahlawan Pedang Plastik di Tengah Konspirasi Minuman Ringan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.362058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-anggota-DPR.md",
+      "title": "Duel Pedang Plastik di Balik Sidang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.362058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-angin-ribut.md",
+      "title": "Turnamen Angin Ribut dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.363091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-angin.md",
+      "title": "Duel Angin dan Pedang Plastik di Puncak Bukit Terlupakan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.363091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-anjing-laut.md",
+      "title": "Kompetisi Pedang Plastik di Pantai Anjing Laut",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.364117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-arsip-digital.md",
+      "title": "Arsip Digital dan Pedang Plastik: Kisah Para Ksatria Administrasi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.364672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-arsip-rahasia.md",
+      "title": "Persekutuan Pedang Plastik dan Arsip Rahasia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.364672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-asam-cuka.md",
+      "title": "Duel Epik di Toko Kelontong Pak Sabar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.364672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-asuransi-yang-tidak-umum.md",
+      "title": "Keajaiban Pedang Plastik dan Polis Asuransi Anti-Monoton",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.366325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-audisi-superhero.md",
+      "title": "Audisi Superhero dan Pedang Plastik Terhebat Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.366829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-awan-mendung.md",
+      "title": "Duel Epik di Taman Bermain Sehabis Hujan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.367415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ayam-goreng.md",
+      "title": "Kompetisi Pedang Plastik dan Ayam Goreng Misterius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.367963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-badai-salju.md",
+      "title": "Duel Plastik di Tengah Badai Salju",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.368509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bajak-laut.md",
+      "title": "Bajak Laut Plastik dan Duel Teraneh di Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.368998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-baju-baru.md",
+      "title": "Satria Plastik dan Dilema Baju Baru",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.368998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-baju-bekas.md",
+      "title": "Duel Akbar di Pasar Amal Hari Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.370000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-baju-hazmat.md",
+      "title": "Duel Plastik di Tengah Karantina",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.370000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bakso.md",
+      "title": "Duel di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.371019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-balsem-gosok.md",
+      "title": "Pedang Plastik di Antara Aroma Menthol",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.372107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-banjir.md",
+      "title": "Duel Epik di Tengah Banjir",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.373116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pedang Plastik dan Keajaiban Sumpit Pemanas Baterai",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.374138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-barang-retro.md",
+      "title": "Turnamen Agung di Toko Barang Bekas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.375166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-barang-teraneh-yang-dijual-online.md",
+      "title": "Duel di Toko Online: Pedang Plastik dan Sandal Berbentuk Alpukat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.376220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bayangan.md",
+      "title": "Seminar Pedang Plastik dan Bayangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.377278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bedak-talkum.md",
+      "title": "Duel Terakhir di Pusat Kebugaran",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.378305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bekal-makanan.md",
+      "title": "Duel Bekal Terhebat di Kantin Sekolah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.378305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bekal-piknik.md",
+      "title": "Piknik Strategis dan Pedang Plastik yang Heroik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.379333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-belalang.md",
+      "title": "Pedang Plastik dan Belalang yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.380661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-belanja-bulanan.md",
+      "title": "Kejutan di Lorong 5",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.381703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-benda-luar-angkasa-supermassive.md",
+      "title": "Duel Kolosal di Bayang-Bayang Gravitasi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.382718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-berenang.md",
+      "title": "Pertarungan Pedang Plastik di Kolam Renang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.382718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-berita-dunia.md",
+      "title": "Duel Plastik di Tengah Krisis Global",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.383841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-berjalan-mundur.md",
+      "title": "Turnamen Pedang Plastik dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.385101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-berkedip.md",
+      "title": "Pedang Plastik Berkedip yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.386138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-berkemah.md",
+      "title": "Legenda Pedang Plastik di Perkemahan Gunung Kacau",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.387161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-berkeringat.md",
+      "title": "Kompetisi Pedang Plastik dan Kehormatan yang Berkeringat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.388211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-berlari.md",
+      "title": "Duel Terakhir di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.389224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bernyanyi.md",
+      "title": "Kompetisi Pedang Plastik dan Orkestra Suara Sumbang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.390284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bersih-bersih-mingguan.md",
+      "title": "Turnamen Agung Pedang Plastik dan Debu Mingguan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.391308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bersin.md",
+      "title": "Duel di Tengah Festival Bersin Nasional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.391308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-beruang.md",
+      "title": "Konspirasi Beruang dan Pedang Plastik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.392425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bicara-cepat.md",
+      "title": "Kompetisi Duel Pedang Plastik yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.393445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bintang-jatuh.md",
+      "title": "Pedang Plastik dan Keajaiban Bintang Jatuh",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.394485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bintang-laut.md",
+      "title": "Duel di Pantai Penyelamat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.395513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-biografi.md",
+      "title": "Pedang Plastik dan Biografi Sang Pendekar Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.396518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bioluminescence.md",
+      "title": "Kompetisi Cahaya Malam di Desa Gelapgulita",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.396518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-biskuit.md",
+      "title": "Duel Agung di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.397572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bisnis-kripto-abal-abal.md",
+      "title": "Pedang Plastik dan Rahasia Di Balik Kripto \"Cepat Kaya\"",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.398592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bola-plastik.md",
+      "title": "Duel Epik di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.399695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-bonus-pembelian.md",
+      "title": "Kompetisi Pedang Plastik dan Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.400725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-buah-ara.md",
+      "title": "Duel Terbesar Dalam Sejarah Buah Ara",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.402160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-buah-labu.md",
+      "title": "Duel Terbesar di Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.403165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-buah-segar.md",
+      "title": "Duel Epik di Pasar Buah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.403165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-budaya-amerika-americana.md",
+      "title": "Kejuaraan Pedang Plastik Nasional dan Misteri Besar BBQ",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.405401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-budaya-jepang.md",
+      "title": "Samurai Plastik di Era Modern",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.405401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-budaya-mesir-kuno.md",
+      "title": "Pedang Plastik dan Rahasia Pyramidu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.407719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-budaya-mesopotamia-kuno.md",
+      "title": "Akademi Pedang Plastik dan Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.407719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-budaya-viking.md",
+      "title": "Perang Plastik di Festival Viking Modern",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.408794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Pedang Plastik dan Seni Memahami Buku Manual",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.409817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-bulan-purnama.md",
+      "title": "Kompetisi Duel di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.410965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-burung-bangau.md",
+      "title": "Pedang Plastik dan Burung Bangau: Misi Penyelamatan yang Tak Terduga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.412000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-burung-merak.md",
+      "title": "Duel Elegan di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.413158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-burung-merpati-pos.md",
+      "title": "Kompetisi Duel Pedang Plastik dan Burung Merpati Pos yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.414657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-burung-pemakan-bangkai.md",
+      "title": "Pedang Plastik dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.415707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-burung-unta.md",
+      "title": "Duel Burung Unta di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.416761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-cabai.md",
+      "title": "Duel Epik di Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.417778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-catatan-kecil.md",
+      "title": "Sang Ksatria Pedang Plastik dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.417778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-cegukan.md",
+      "title": "Duel Paling Konyol di Toko Mainan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.418854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pedang Plastik dan Para Penggemar Cincin",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.419980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-cerita-pendek.md",
+      "title": "Kejadian di Turnamen Pedang Plastik Terbesar Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.421019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-cerobong-asap.md",
+      "title": "Pedang Plastik dan Cerobong Asap Dalam Perebutan Gelar Raja Barbekyu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.427164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-daging-sapi-wagyu-termahal.md",
+      "title": "Duel Wagyu di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.428671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-danau.md",
+      "title": "Misteri Pedang Plastik di Danau",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.429565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-daur-ulang.md",
+      "title": "Misi Pedang Plastik dan Kiamat Daur Ulang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.430152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-desain-font.md",
+      "title": "Duel Font dan Pedang Plastik di Tepi Kejayaan Tipografi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.430719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-desain-logo.md",
+      "title": "Pedang Plastik dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.430719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-dinding-tembok.md",
+      "title": "Duel Tanpa Logika di Tembok Blok C",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.430719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-donasisumbangan.md",
+      "title": "Pertempuran Amal dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.432200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-dosen-filsafat.md",
+      "title": "Duel Agung di Ruang Seminar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.432200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-drama-berseri.md",
+      "title": "Kejayaan Ksatria Berkostum Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.433280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-drama-sekolah.md",
+      "title": "Duel Pedang Plastik di Tengah Skandal Teater Sekolah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.434291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-drum-alat-musik.md",
+      "title": "Duel Epik di Taman Kota dengan Pedang Plastik dan Drum",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.434990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-ekonomi-global.md",
+      "title": "Pedang Plastik dan Ekonomi yang Terguling",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.435482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ensiklopedia.md",
+      "title": "Duel Ensiklopedis di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.435993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-es-krim.md",
+      "title": "Duel Terakhir di Toko Es Krim",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.435993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-es-teh.md",
+      "title": "Duel Paling Membingungkan di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.437283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-etalase-toko.md",
+      "title": "Pertarungan Terakhir di Etalase Toko Mainan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.437661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-fairytaledongeng.md",
+      "title": "Perang Pedang Plastik di Kerajaan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.438235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-fans-club.md",
+      "title": "Klub Pedang Plastik dan Konspirasi Terselubung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.438811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-fenomena-pasang-surut.md",
+      "title": "Duel Pedang Plastik di Tengah Laut",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.439366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-film-berbiaya-murah.md",
+      "title": "Pedang Plastik dan Sutradara yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.439868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-film-kartun.md",
+      "title": "Duel Pedang Plastik di Tengah Pemutaran Film Kartun",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.439868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-firaun-mesir.md",
+      "title": "Firaun dan Pedang Plastik yang Memalukan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.439868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-fosil.md",
+      "title": "Perburuan Fosil yang Berujung pada Duel Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.441286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-funitur-jenis-baru.md",
+      "title": "Pertarungan Besar di Toko Furnitur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.441286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-galaksi-bintang.md",
+      "title": "Duel Agung Antar Bintang dan Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.442575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-game-komputer.md",
+      "title": "Pedang Plastik dan Dunia Yang Tak Pernah Diupdate",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.443090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-gang-kecil.md",
+      "title": "Duel Terbesar di Gang Terkecil",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.443670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-garam-himalaya.md",
+      "title": "Pedang Plastik dan Garam Himalaya dalam Misi Penuh Ketegangan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.443670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gas-mulia.md",
+      "title": "Duel Terakhir di Kompetisi Pedang Plastik Nasional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.444794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gaun-malam.md",
+      "title": "Duel Elegan di Tengah Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.444794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gaya-hidup-alternatif.md",
+      "title": "Kebangkitan Ksatria Plastik di Festival Vegan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.445795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gaya-potongan-rambut.md",
+      "title": "Kompetisi Potongan Rambut dan Duel Pedang Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.445795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gedung-bertingkat.md",
+      "title": "Duel Epik di Tengah Gedung Kantor",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.445795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-gelembung-sabun.md",
+      "title": "Duel Epik di Tengah Festival Sabun",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.447367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-geografi.md",
+      "title": "Peta Misterius dan Pedang Plastik di Tengah Simposium Geografi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.448189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gerakan-lambat.md",
+      "title": "Duel Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.448189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Pedang Plastik yang Hampir Legendaris",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.449317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-gerimis.md",
+      "title": "Duel Agung di Tengah Gerimis",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.449898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gitar.md",
+      "title": "Duel Epik di Taman Hiburan Pancuran Nada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.449898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-golf-atau-olahraga-mahal-lain.md",
+      "title": "Duel Gengsi di Lapangan Hijau",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.449898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gosip-selebriti.md",
+      "title": "Pedang Plastik Dan Gosip Selebriti di Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.451574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-gunung-berapi.md",
+      "title": "Duel Epik di Gunung Berapi Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.452151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-halilintar.md",
+      "title": "Kompetisi Pedang Plastik dan Halilintar di Lapangan Sekolah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.452151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-halte-bus.md",
+      "title": "Duel Epik di Halte Bus",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.452151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-hantu.md",
+      "title": "Pedang Plastik dan Hantu di Ruang Latihan Karate",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.453153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-harapan.md",
+      "title": "Pedang Plastik di Tengah Pertempuran Harapan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.453904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-harmonika.md",
+      "title": "Kompetisi Pedang Plastik Nasional dan Harmonika Ambisius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.453904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-harta-karun.md",
+      "title": "Pedang Plastik dan Harta Karun di Tengah Kompetisi Sabtu Pagi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.453904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-helm.md",
+      "title": "Kompetisi Duel di Arena Parkir Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.455296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-hewan-purba.md",
+      "title": "Duel di Taman Purbakala",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.455296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-hujan-es.md",
+      "title": "Duel Epik di Tengah Hujan Es",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.455296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-hukum-fisika.md",
+      "title": "Duel Terhebat Antara Fisika dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.456788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-huruf-huruf-baru-di-alfabet.md",
+      "title": "Pedang Plastik dan Alfabet yang Hilang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.457150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-hutan-lebat.md",
+      "title": "Perang Plastik di Hutan Tropis",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.457726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-hutan-yang-lebat.md",
+      "title": "Pedang Plastik dan Misteri Hutan Bimbang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.458298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-ikan-asin.md",
+      "title": "Duel Epik di Pasar Ikan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.458923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ikan-hias.md",
+      "title": "Duel di Akuarium Nasional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.459421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ikan-hiu.md",
+      "title": "Duel Epik di Arena Kolam Renang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.459421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ikan-mas.md",
+      "title": "Turnamen Pedang Plastik dan Konspirasi Kolam Ikan Mas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.459421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-isi-dompet.md",
+      "title": "Pedang Plastik dan Dompet Penuh Misteri",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.460790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-isi-kulkas.md",
+      "title": "Duel Agung di Lorong Apartemen",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.461855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-isyarat-tangan.md",
+      "title": "Persekutuan Pedang Plastik dan Kebijakan Isyarat Tangan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.462296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-iuran-warga.md",
+      "title": "Pedang Plastik dan Kisah Iuran Warga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.462296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-jalan-buntu.md",
+      "title": "Duel Epik di Jalan Buntu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.463298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-jasa-pencucian.md",
+      "title": "Duel Plastik di Tengah Busa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.463298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.463298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Filosofi Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.464869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-junk-food.md",
+      "title": "Perang Camilan Besar di Lapangan Parkir Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.464869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kabut-tebal.md",
+      "title": "Duel di Tengah Kabut Festival Tahu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.465858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kacamata-baca.md",
+      "title": "Strategi Hebat Klub Pedang Plastik dan Kacamata Baca",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.465858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kacamata.md",
+      "title": "Duel Epik di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.466996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kaligrafi.md",
+      "title": "Kejuaraan Kaligrafi dan Duel Plastik di Desa Tualang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.466996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kamus.md",
+      "title": "Duel Epik di Taman Kota: Pedang Plastik, Kamus, dan Kehormatan yang Dipertaruhkan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.467985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kantin-sekolah.md",
+      "title": "Duel Terlarang di Balik Nasi Goreng",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.467985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kantong-baju.md",
+      "title": "Duel Epik di Parkiran Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.468932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kapal-karam.md",
+      "title": "Pedang Plastik Kapten dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.468932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kapal-pesiar.md",
+      "title": "Duel Plastik di Tengah Laut",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.469922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kapal-selam.md",
+      "title": "Duel Plastik di Dasar Laut",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.469922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-karakter-NPC.md",
+      "title": "Ksatria Pedang Plastik dan Rahasia NPC yang Lupa Skrip",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.471000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kaset-pita.md",
+      "title": "Duel Paling Agung di Parkiran Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.471000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-keadaan-distopia.md",
+      "title": "Perang Plastik di Kota Tanpa Harapan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.471000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-keadaan-utopia.md",
+      "title": "Utopia Plastik dan Dilema Ksatria Palsu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.472281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kebahagiaan.md",
+      "title": "Kompetisi Pedang Plastik dan Rahasia Kebahagiaan Abadi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.472281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kebijakan-pajak-baru.md",
+      "title": "Pedang Plastik dan Reformasi Pajak yang Nyaris Membelah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.472281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kebingungan.md",
+      "title": "Duel Terbesar di Parkiran Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.473659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kebosanan.md",
+      "title": "Pertarungan Terbesar dalam Sejarah Ruang Tamu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.473659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kebun-sayur.md",
+      "title": "Persekongkolan Kebun Sayur dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.474585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kecambah.md",
+      "title": "Duel Terbesar yang Tidak Pernah Masuk Buku Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.475240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kedinginan.md",
+      "title": "Duel Plastik di Antara Hembusan Angin Dingin",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.475240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kegalauan.md",
+      "title": "Persekutuan Pedang Plastik dan Kegalauan Warga Jalan Melati",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.475240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Pedang Plastik di Pantai Pasir Imaginasi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.476618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kehabisan-persediaan.md",
+      "title": "Festival Kesatria dan Keajaiban Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.476618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kehausan.md",
+      "title": "Duel Pedang Plastik di Tengah Kekeringan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.476618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kehidupan-santai.md",
+      "title": "Pedang Plastik dan Persekutuan Teh Hijau",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.477995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kekenyangan.md",
+      "title": "Duel Pedang Plastik di Festival Makan Semur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.478563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kelaparan.md",
+      "title": "Akademi Pedang Plastik dan Restoran Kosong",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.478563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kelelawar.md",
+      "title": "Klub Pedang Plastik dan Kelelawar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.478563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kelomanghermit-crab.md",
+      "title": "Duel Terakhir di Pantai Kelomang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.479998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kendang-alat-musik.md",
+      "title": "Duel Epik di Festival Kendang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.481315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kepanasan.md",
+      "title": "Duel Plastik di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.482270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kepiting.md",
+      "title": "Duel Epik di Pantai Krustasia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.482943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Petualangan Pedang Plastik dan Kerang yang Terlalu Serius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.483488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-keripik.md",
+      "title": "Turnamen Pedang Plastik dan Keripik Krispi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.483488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kerupuk.md",
+      "title": "Duel di Balik Etalase Minimarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.483488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kesepian.md",
+      "title": "Kisah Perang Plastik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.484935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kisah-petualangan.md",
+      "title": "Legenda Pedang Plastik dan Rahasia Taman Perumahan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.484935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kliping-berita.md",
+      "title": "Konspirasi Pedang Plastik dan Kliping Berita",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.485938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-koboi.md",
+      "title": "Duel Konyol di Ladang Jagung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.486617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-koleksi-perangko.md",
+      "title": "Pedang Plastik, Perangko, dan Misteri Klub Filateli",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.487131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kombinasi-warna.md",
+      "title": "Perjuangan Epik di Festival Warna-Warni Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.487658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-komputer-kuantum.md",
+      "title": "Duel di Laboratorium Komputasi Kuantum",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.488190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kopi-instan.md",
+      "title": "Duel Kopi di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.488784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kosmetik.md",
+      "title": "Strategi Pedang Plastik dan Bedak Wajah dalam Kompetisi Kecantikan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.488784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kota-bawah-tanah.md",
+      "title": "Pedang Plastik dan Sekte Kota Bawah Tanah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.489941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kriteria-barang-mewah.md",
+      "title": "Kerajaan Pedang Plastik dan Standar Mewah yang Mustahil",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.489941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kuda-terbang.md",
+      "title": "Kejuaraan Duel Plastik dan Nasib Seekor Kuda Terbang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.491209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kuliner-ekstrim.md",
+      "title": "Duel Maut di Festival Pedang Plastik dan Sushi Lava",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.491733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kunang-kunang.md",
+      "title": "Duel di Ladang Kunang-Kunang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.492321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-kura-kura.md",
+      "title": "Duel Epik di Lapangan Parkir Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.492868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-kursi-yg-nyaman.md",
+      "title": "Persekutuan Para Penyandang Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.493415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lagu-pengantar-tidur.md",
+      "title": "Duel Tengah Malam di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.494006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lampu-hemat-energi.md",
+      "title": "Duel Epik di Toko Serba Ada",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.494006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lapangan-kosong.md",
+      "title": "Duel Epik di Lapangan Kosong",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.495010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-lauk-pauk.md",
+      "title": "Duel Epik di Tengah Warung Nasi Padang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.495010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-laut-dalam.md",
+      "title": "Duel Pedang Plastik di Dasar Laut",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.496049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lelucon.md",
+      "title": "Akademi Duel Pedang Plastik dan Filosofi Canda",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.497038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-lemari-besi.md",
+      "title": "Pedang Plastik Versus Lemari Besi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.497038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-libur-panjang.md",
+      "title": "Perayaan Pedang Plastik di Negeri Libur Panjang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.498040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lorong-bawah-tanah.md",
+      "title": "Kejutan di Balik Pintu Lorong Kuning",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.498040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lukisan-abstrak.md",
+      "title": "Duel Seni di Galeri Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.499395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lukisan-gua.md",
+      "title": "Pedang Plastik di Museum Peradaban Purba",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.499944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-lumba-lumba.md",
+      "title": "Kode Pedang Plastik dan Lumba-Lumba",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.500450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-lupa.md",
+      "title": "Duel Tanpa Ingatan di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.500961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-makan.md",
+      "title": "Perjamuan Ksatria Plastik dan Kompetisi Makan Tanpa Akhir",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.501469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-makanan-fermentasi.md",
+      "title": "Duel Asem Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.501964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mandi.md",
+      "title": "Duel Kamar Mandi dan Epik Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.501964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-manusia-masa-depan.md",
+      "title": "Pedang Plastik dan Revolusi yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.502973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-manusia-purba.md",
+      "title": "Dilema Pedang Plastik di Tengah Peradaban Gua",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.502973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-marketing.md",
+      "title": "Fenomena Bisnis Pedang Plastik Paling Tajam di Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.504089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-martabak.md",
+      "title": "Pedang Plastik dan Martabak: Kisah Kejuaraan yang Tak Terduga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.504804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-mata-uang-kuno.md",
+      "title": "Pedang Plastik dan Misteri Koin Dinasti Kuno",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.505337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-matahari-terbenam.md",
+      "title": "Duel Epik di Tepi Matahari Terbenam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.505337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-matahari-terbit.md",
+      "title": "Duel Matahari Terbit dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.506351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-matematika.md",
+      "title": "Kompetisi Matematika dan Duel Pedang Plastik di Festival Tahunan Kartamatika",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.507365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-memasak.md",
+      "title": "Akademi Pedang Plastik dan Seni Kuliner",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.507365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-membaca-terbalik.md",
+      "title": "Duel Agung di Perpustakaan Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.508566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-membaca.md",
+      "title": "Kejayaan Akademi Membaca Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.508566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mengantuk.md",
+      "title": "Duel Terhebat di Antara Dua Orang yang Mengantuk",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.509907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mengetik.md",
+      "title": "Duel Epik di Balik Meja Kantor",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.509907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-menguap-ngantuk.md",
+      "title": "Duel di Tengah Rapat Tim yang Membosankan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.510919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mental-baja.md",
+      "title": "Perang Besar Para Pekerja Kantoran di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.511970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mikroskop.md",
+      "title": "Duel Akademik di Laboratorium Biologi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.511970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mimpi-buruk.md",
+      "title": "Sebuah Kompetisi yang Terlalu Serius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.513132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-mimpi.md",
+      "title": "Duel Plastik dan Mimpi di Tengah Keheningan Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.513715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-miniatur-hewan-plastik.md",
+      "title": "Perang Epik di Taman Miniatur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.514299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-minuman-non-alkohol.md",
+      "title": "Duel Epik di Tengah Festival Jus Jeruk",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.514822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-minuman-soda.md",
+      "title": "Perang Luar Biasa di Festival Minuman Soda",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.515329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-minyak-angin.md",
+      "title": "Duel Terhormat di Tengah Aroma Menthol",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.515859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-monitor-CRT-hitam-putih.md",
+      "title": "Hari Di Mana Pedang Plastik Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.515859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-msg-monosodium-glutamat.md",
+      "title": "Duel Rasa dan Plastik di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.516993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-mumi-mesir.md",
+      "title": "Misteri Pedang Plastik di Museum Firaun",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.516993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-musik-instrumental.md",
+      "title": "Duel Klasik di Festival Musik dan Keju",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.516993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-musim-gugur.md",
+      "title": "Kekonyolan Turnamen Daun Gugur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.517996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-nada-musik.md",
+      "title": "Kompetisi Duel Nada Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.518733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-nafsu-makan.md",
+      "title": "Duel Epik di Antara Mie Instan dan Logika Diet",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.519285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-nasi.md",
+      "title": "Duel Kuliner di Tengah Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.519828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-naskah-kuno.md",
+      "title": "Pedang Plastik dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.519828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-nelayan.md",
+      "title": "Sebuah Pedang Plastik dan Nelayan Berburu Legenda",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.520997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-nostalgia.md",
+      "title": "Pedang Plastik dan Turnamen Kenangan Masa Kecil",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.520997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-novel-klasik.md",
+      "title": "Pedang Plastik dan Filosofi Perpustakaan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.522182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-obat-batuk-sirup.md",
+      "title": "Duel Sirup dan Pedang Plastik di Balik Misteri Klub Minum Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.522182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-obat-nyamuk.md",
+      "title": "Perang Epik di Malam Nyamuk",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.523202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-olahraga-tinju.md",
+      "title": "Tinju Plastik dan Seni Bela Diri Tanpa Logika",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.523669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-otak-yang-cerdas.md",
+      "title": "Duel Pedang Plastik di Tengah Konferensi Otak",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.523669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Pacuan Aneh dan Pedang Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.524630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-papan-reklame.md",
+      "title": "Duel Paling Konyol di Tengah Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.525214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-paracetamol.md",
+      "title": "Klinik Sakit Kepala dan Duel Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.525214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pasar-tradisional.md",
+      "title": "Duel Pedang Plastik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.525214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pejalan-kaki.md",
+      "title": "Duel Terakhir Sang Ksatria Zebra",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.526716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pelangi-sore.md",
+      "title": "Duel Epik di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.526716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pembaca-berita.md",
+      "title": "Duel Pedang Plastik di Studio Berita",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.527890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-penemuan-bersejarah.md",
+      "title": "Rahasia Pedang Plastik Sang Ksatria Terakhir",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.528566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pengetahuan-trivia.md",
+      "title": "Pertempuran Akbar di Kelas Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.529072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-penggemukan-ternak.md",
+      "title": "Duel di Ladang Impian",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.529630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-penghuni-apartemen.md",
+      "title": "Perang Plastik di Lantai Empat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.529630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-penghuni-gua.md",
+      "title": "Revolusi Pedang Plastik di Gua Terpencil",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.529630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-penjual-kaki-lima.md",
+      "title": "Pedang Plastik dan Kebijakan Waralaba",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.530719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-penyakit-karangan.md",
+      "title": "Klinik Penyakit Karangan dan Perang Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.530719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-penyu.md",
+      "title": "Perang Penyu dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.532053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-perang-makanan.md",
+      "title": "Turnamen Agung Pedang Plastik dan Ravioli Terbang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.532717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Pedang Plastik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.533286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perbaikan-jalan.md",
+      "title": "Kontraktor Jalan dan Legenda Pedang Plastik Super",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.533833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perbaikan-rumah.md",
+      "title": "Misi Renovasi Dapur dan Pedang Plastik Legendaris",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.534735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-percabangan-jalan-yang-membingungkan.md",
+      "title": "Perjalanan Epik Si Pendekar Pedang Plastik di Labirin Jalan Kampung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.534735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-perikanan.md",
+      "title": "Kompetisi Pedang Plastik dan Perikanan Paling Bergengsi di Desa Karang Lata",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.535737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-perisa-makanan-buatan.md",
+      "title": "Duel Gastronomi di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.535737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perjalaman-antariksa.md",
+      "title": "Pedang Plastik di Antariksa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.537084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perjalanan-darat.md",
+      "title": "Petualangan Besar Bertema Pedang Plastik di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.537613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-perjalanan-laut.md",
+      "title": "Pedang Plastik di Tengah Samudra",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.538159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-perjalanan-udara.md",
+      "title": "Duel di Udara dengan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.538723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-permainan-kartu.md",
+      "title": "Duel Terbesar di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.539296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-permainan-sulap.md",
+      "title": "Duel Ajaib di Lapangan Parkir Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.539822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-permainan-ular-tangga.md",
+      "title": "Kompetisi Duel Tangga Plastik yang Paling Tragis Sedunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.539822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-permen-coklat.md",
+      "title": "Turnamen Pedang Plastik dan Perang Coklat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.540851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-permen-rasa-baru.md",
+      "title": "Duel Manis di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.540851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-persaingan-antar-kementrian.md",
+      "title": "Duel Terakhir di Ruang Rapat Kementerian",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.542114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-persilangan-hewan-antar-spesies.md",
+      "title": "Turnamen Pedang Plastik di Desa Antara-Spesies",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.542114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Para Petani dengan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.543368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pesawat-antik.md",
+      "title": "Duel Klasik di Hangar Tua",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.544393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pesta-tidak-jelas.md",
+      "title": "Legenda Pedang Plastik di Pesta Misterius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.544393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-peta-dunia.md",
+      "title": "Konferensi Para Ksatria Plastik dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.545413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-petir-menyambar.md",
+      "title": "Kompetisi Pedang Plastik dan Fenomena Langit yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.545413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-piano.md",
+      "title": "Duel Terakhir di Aula Musik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.546667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pikiran.md",
+      "title": "Pedang Plastik, Pikiran, dan Seminar Kepemimpinan yang Berantakan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.547188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pintu-gerbang.md",
+      "title": "Duel Agung di Pintu Gerbang Kantor Kelurahan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.547767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-piring-terbang.md",
+      "title": "Duel Plastik di Bawah Bayangan Piring Terbang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.547767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pisau.md",
+      "title": "Duel Paling Memalukan di Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.548743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pistol-air.md",
+      "title": "Duel Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.549436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-pizza.md",
+      "title": "Turnamen Pedang Plastik dan Pizza di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.550429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-plester-luka.md",
+      "title": "Sekolah Bela Diri untuk Pertempuran Simulasi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.550841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pohon-tertinggi.md",
+      "title": "Duel Epik di Bawah Bayang-Bayang Pohon Tertinggi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.551421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-politik-nasional.md",
+      "title": "Pedang Plastik dan Intrik Politik di Balik Layar Kaukus",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.551421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pomade.md",
+      "title": "Duel Suci di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.552361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-poster-pengumuman.md",
+      "title": "Perang Poster dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.552915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-printer-makanan-3D.md",
+      "title": "Duel Dapur Kompetitif dengan Pedang Plastik dan Printer 3D",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.553465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-procrastination.md",
+      "title": "Duel Epik Para Penunda",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.553465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-protein-shake.md",
+      "title": "Sekte Pedang Plastik dan Rahasia Protein Shake",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.554725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-pupuk-kandang.md",
+      "title": "Duel Epik di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.555238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-putri-duyung.md",
+      "title": "Kompetisi Pedang Plastik dan Misteri Putri Duyung di Kolam Renang Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.555827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rakit.md",
+      "title": "Duel Agung di Tengah Sungai",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.556373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rambu-lalu-lintas-baru.md",
+      "title": "Pedang Plastik dan Revolusi Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.556956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rambut-palsu.md",
+      "title": "Duel Agung di Hari Minggu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.557544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-ramuan-minuman.md",
+      "title": "Duel di Kafe Rahasia dengan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.557544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-ransum-makanan.md",
+      "title": "Kompetisi Pedang Plastik dan Ransum Lezat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.557544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rasa-malas.md",
+      "title": "Petualangan Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.558546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-rasa-penasaran.md",
+      "title": "Turnamen Pedang Plastik dan Misteri di Balik Pagar Hijau",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.558546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-rasi-bintang.md",
+      "title": "Langit Malam dan Pedang Plastik Keramat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.560189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-rawa-yang-seram.md",
+      "title": "Petualangan Pedang Plastik di Tengah Rawa yang Menyeramkan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.560189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rejeki-nomplok.md",
+      "title": "Pedang Plastik Sebagai Warisan Keluarga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.561193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Pedang Plastik Sang Penyelamat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.561193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rempah-rempah.md",
+      "title": "Duel Epik di Pasar Rempah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.562132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rental-kendaraan-aneh.md",
+      "title": "Pedang Plastik dan Misteri Rental Tuk-Tuk yang Memanas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.562688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-resep-nenek.md",
+      "title": "Duel Kuliner di Tengah Pekarangan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.562688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-restoran.md",
+      "title": "Duel Pedang Plastik di Restoran Elegan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.564037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-ribuan-akun-gmail.md",
+      "title": "Startup Pedang Plastik dan Skandal Ribuan Gmail",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.564534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-robot.md",
+      "title": "Duel Robot di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.565123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-rumah-kosong.md",
+      "title": "Pedang Plastik dan Rahasia Rumah Kosong",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.565624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-rusa.md",
+      "title": "Duel di Hutan Pinus dengan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.566217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sambal-pedas.md",
+      "title": "Duel Sambal di Festival Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.566217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Plastik Sang Samurai Kehormatan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.567220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sarung-tangan.md",
+      "title": "Duel Epik di Tengah Kompetisi Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.567220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-science-fiction.md",
+      "title": "Kompetisi Duel Pedang Plastik Antarplanet",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.567220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sejarah.md",
+      "title": "Duel Terselubung di Balik Toko Mainan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.568715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Seni Bertarung dengan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.569381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-selfie.md",
+      "title": "Duel Pedang Plastik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.569938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-semak-belukar.md",
+      "title": "Perang Epik di Antara Semak Belukar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.570492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-semboyan-perusahaan.md",
+      "title": "Korporat Pedang Plastik dan Semboyan yang Terlalu Serius",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.571086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-senapan-mainan.md",
+      "title": "Duel Agung di Halaman Belakang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.571086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-seniman-jalanan.md",
+      "title": "Pedang Plastik dan Keajaiban Jalanan yang Tak Terduga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.572089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sepatu-berhak-tinggi.md",
+      "title": "Duel Elegan di Tengah Mall",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.572089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sepatu-roda.md",
+      "title": "Kompetisi Skating Pedang Plastik Antar Warga Desa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.572089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sepeda-onthel.md",
+      "title": "Pertempuran Epik di Tanjakan Pasar Senen",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.573404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-serangan-hama.md",
+      "title": "Pertempuran Akbar di Ladang Kentang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.573404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-serangga.md",
+      "title": "Kompetisi Duel Pedang Plastik dan Serangan Koloni Serangga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.573404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-siaran-radio.md",
+      "title": "Siaran Radio dan Pedang Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.574826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sinar-laser.md",
+      "title": "Pertarungan Epik di Arena Parkir Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.574826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-singkongubi.md",
+      "title": "Duel Akbar Ubi Plastik di Pusat Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.575799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sinyal-asap.md",
+      "title": "Strategi Sinyal Asap dan Pedang Plastik di Tengah Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.575799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sirkus.md",
+      "title": "Pedang Plastik di Panggung Sirkus",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.575799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sistem-operasi-DOS.md",
+      "title": "Duel Epik di Dunia DOS",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.577208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sketsa-wajah.md",
+      "title": "Misteri Pedang Plastik dan Sketsa Wajah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.577208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-skripsi-mahasiswa.md",
+      "title": "Rahasia Skripsi Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.578584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-soto-jenis-baru.md",
+      "title": "Perang Soto Plastik di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.578584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sound-effects.md",
+      "title": "Duel Epik Pemimpin RT dan Pedang Plastik Warisan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.579567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-spidol-warna.md",
+      "title": "Duel Epik di Taman Bermain",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.580069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-studi-tur-murid-murid-SD.md",
+      "title": "Pedang Plastik dan Misteri di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.580577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-suara-atau-jejak-hewan.md",
+      "title": "Petualangan Pedang Plastik dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.581091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-suara-bising.md",
+      "title": "Turnamen Pedang Plastik Terbising Sepanjang Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.581091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-suara-jangkrik.md",
+      "title": "Kompetisi Duel Gladiator Plastik di Desa Sunyi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.581091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sumber-energi.md",
+      "title": "Duel Plastik di Tengah Krisis Energi",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.582416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sumpit.md",
+      "title": "Akademi Duel Masakan: Seni Memasak dan Bertarung dengan Pedang Plastik dan Sumpit",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.582416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-sungai.md",
+      "title": "Duel Epik di Tepian Sungai Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.583773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-sunyi-senyap.md",
+      "title": "Duel Diam di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.584402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-supermarket.md",
+      "title": "Penyelamatan Dunia dengan Pedang Plastik di Lorong Diskon Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.584958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-supernova-bintang.md",
+      "title": "Pedang Plastik dan Supernova: Panduan Menyelamatkan Tata Surya dengan Anggaran Minimal",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.585487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-surat-dalam-botol.md",
+      "title": "Duel Agung di Pantai Tanjung Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.585984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-surplus-panen.md",
+      "title": "Festival Pedang Plastik dan Banjir Labu: Sebuah Epos Absurd",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.585984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-suvenir-wisata.md",
+      "title": "Pedang Plastik di Tengah Kekacauan Wisata",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.586985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-taman-bunga-liar.md",
+      "title": "Pedang Plastik dan Strategi Taman Bunga",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.586985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tambak-ikan.md",
+      "title": "Persekutuan Rahasia Pedang Plastik dan Tambak Ikan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.586985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tanaman-karnivora.md",
+      "title": "Duel Pedang Plastik di Tengah Ladang Tanaman Karnivora",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.588463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tanaman-langka.md",
+      "title": "Duel Epik di Kebun Botani",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.588975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Duel Agung di Pusat Penelitian Agroplastis",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.588975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tanda-baca-tambahan.md",
+      "title": "Duel di Balik Tanda Baca",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.589998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tanda-tangan.md",
+      "title": "Duel Pedang Plastik dan Kontrak Absurditas",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.589998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tarian-hujan.md",
+      "title": "Duel Di Tengah Hujan: Mahakarya Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.591139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tas-belanja.md",
+      "title": "Duel Epik di Lorong Diskon",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.591139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tata-bahasa.md",
+      "title": "Akademi Pedang Plastik dan Kekacauan Tata Bahasa",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.592162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-teka-teki.md",
+      "title": "Duel Pedang Plastik di Tengah Kompetisi Teka-Teki",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.592162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-telegram.md",
+      "title": "Pedang Plastik dan Telegram yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.593514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-telepati.md",
+      "title": "Pertarungan Logis di Balik Kegiatan Posyandu",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.594075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-telur-mata-sapi.md",
+      "title": "Duel Epik di Meja Sarapan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.594635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tenaga-nuklir.md",
+      "title": "Kompetisi Duel Pedang Plastik Berdaya Nuklir di Pusat Kebugaran Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.595138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-teropong.md",
+      "title": "Pedang Plastik dan Teropong: Perang Epik di Taman Kota",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.595138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-tersandung.md",
+      "title": "Perang Tanpa Pedang dan Petualangan Tersandung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.596085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tidur.md",
+      "title": "Duel di Antara Dengkuran",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.596085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-toko-buku-loak.md",
+      "title": "Perang Diskon di Toko Buku Loak",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.596085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tokoh-figuran.md",
+      "title": "Pertarungan Kolosal di Tempat Parkir Supermarket",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.597306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Pedang Plastik dan Aplikasi Kencan Terlarang",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.597306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-traktiran.md",
+      "title": "Misteri Terselubung di Restoran All You Can Eat",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.598621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-traktor.md",
+      "title": "Perang Epik di Ladang Jagung",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.599134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-trenggiling.md",
+      "title": "Seminar Pedang Plastik Dan Pertemuan Trenggiling",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.599639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-tulisan-sandi.md",
+      "title": "Kode Rahasia dan Pedang Plastik di Balik Kasus Klub Catur",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.600204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-turis-dari-planet-lain.md",
+      "title": "Pedang Plastik dan Wisata Galaksi Terbaik di Desa Borington",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.600794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-udara-pegunungan.md",
+      "title": "Duel Plastik di Puncak Pegunungan Kembar",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.601298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-ukiran-tangan.md",
+      "title": "Pertandingan Pedang Plastik dan Filosofi Ukiran Tangan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.601298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-vampir.md",
+      "title": "Duel Terakhir di Malam Karaoke",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.601298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-vitamin-C.md",
+      "title": "Misi Rahasia Pedang Plastik dan Vitamin C",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.602521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-waktu.md",
+      "title": "Klub Waktu dan Pedang Plastik",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.602521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-warung-pojok.md",
+      "title": "Duel Bersejarah di Warung Pojok",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.603890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Panas di Balik Layar Festival Kostum",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.604452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-wisata-alam.md",
+      "title": "Duel Pedang Plastik di Tengah Wisata Alam",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.604452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-wisata-kota.md",
+      "title": "Wisata Kota dan Pedang Plastik yang Menyelamatkan Hari",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.605739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pedang-plastik-zebra.md",
+      "title": "Pedang Plastik dan Zebra di Hari Pasar Hewan",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.606340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-zombie.md",
+      "title": "Kompetisi Akbar Pedang Plastik di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Pedang Plastik/pedang-plastik-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.606340+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1731,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1731,
+  "lastUpdated": "2025-05-09T03:23:05.289542+00:00"
+}

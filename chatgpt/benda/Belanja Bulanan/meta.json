@@ -1,0 +1,3512 @@
+{
+  "name": "Belanja Bulanan",
+  "path": "chatgpt/benda/Belanja Bulanan",
+  "files": [
+    {
+      "name": "belanja-bulanan-Ayam.md",
+      "title": "Ketika Ayam Menjadi Mata Uang Utama di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.822601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Balon-Udara.md",
+      "title": "Balon Udara dan Supermarket di Langit",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.822601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Ban-Bekas.md",
+      "title": "Lelang Ban Bekas dan Dilema Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.823624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Bantal-Guling.md",
+      "title": "Tragedi Diskon Bantal Guling di Pasar Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.823624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Trolley Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.824652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Bawang-Putih.md",
+      "title": "Misteri di Lorong Bawang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.824652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Bebek.md",
+      "title": "Bebek dan Keajaiban Diskon yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.825686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Beras.md",
+      "title": "Kejadian Beras di Lorong 3",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.826386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Botol-Kaca.md",
+      "title": "Rahasia Botol Kaca dan Dilema Belanja Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.826836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Buku-Catatan.md",
+      "title": "Petualangan Belanja Bulanan dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.827550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Bunga-Mawar.md",
+      "title": "Keajaiban Promo Belanja dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.827550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Cendol.md",
+      "title": "Ketika Belanja Bulanan Bertemu Cendol dalam Kesalahpahaman yang Epik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.828479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Cermin.md",
+      "title": "Cermin di Lorong 9 dan Rahasia Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.828479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Cokelat-Batangan.md",
+      "title": "Petualangan Belanja Bulanan dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.829690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Memecahkan Masalah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.829690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Belanja Bulanan dan Dasi Kupu-kupu yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.829690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Donat.md",
+      "title": "Misteri Donat yang Selalu Hilang Saat Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.830692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Drama-Radio.md",
+      "title": "Belanja Mingguan Konspiratif dan Radio yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.830692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Ember-air.md",
+      "title": "Belanja Bulanan dan Misteri Ember Air",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.832217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Gamelan.md",
+      "title": "Simfoni Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.832217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Gelas.md",
+      "title": "Ketika Gelas Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.833219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Gudang.md",
+      "title": "Perburuan Diskon Gudang dan Kecelakaan Strategis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.833219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Halaman-rumah.md",
+      "title": "Keajaiban Diskon di Halaman Belakang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.833219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Ikan-tuna.md",
+      "title": "Sebuah Misi Tuna yang Tak Terlupakan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.834467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Ikan Kalengan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.835037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Jam-Dinding.md",
+      "title": "Jam Dinding yang Menentukan Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.835037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Jendela.md",
+      "title": "Ketika Jendela Menjadi Pengamat Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.835982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Jeruk.md",
+      "title": "Jeruk yang Terlalu Mewah untuk Dijadikan Jus",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.836546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kacang.md",
+      "title": "Kekacauan Kacang dan Kuota Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.837029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kalkulator.md",
+      "title": "Petualangan Angka dalam Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.837029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kambing.md",
+      "title": "Strategi Belanja Bulanan Kambing Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.838031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kasur.md",
+      "title": "Sebuah Kasur dan Belanja Bulanan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.838031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kebun-binatang.md",
+      "title": "Belanja Bulanan di Kebun Binatang yang Penuh Kejutan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.839047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Keju.md",
+      "title": "Keju, Kartu Diskon, dan Misteri Rak Kosong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.839047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Kendi-Tanah-Liat.md",
+      "title": "Petualangan Belanja Bulanan dan Kendi Tanah Liat yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.840048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Rahasia di Balik Lorong Sembilan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.841311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kerajinan-tangan.md",
+      "title": "Kompetisi Belanja Bulanan dan Seni Merakit Tisu Toilet",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.841949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Keranjang.md",
+      "title": "Keranjang yang Tak Pernah Terisi Penuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.841949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Kereta-Api.md",
+      "title": "Koper Misterius di Gerbong Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.841949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kertas.md",
+      "title": "Krisis Kertas di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.843314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kipas-Angin.md",
+      "title": "Kipas Angin yang Membuat Belanja Jadi Kompetisi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.843804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Insiden Troli Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.844386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Korek-Api.md",
+      "title": "Diskon Korek Api yang Mengubah Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.844936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Misteri Sabun Pencuci Piring",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.845439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Kunci-Gembok.md",
+      "title": "Ketika Kunci Gembok Menjadi Tiket Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.845979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Lampu-Minyak.md",
+      "title": "Petualangan Belanja Bulanan dan Lampu Minyak yang Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.845979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Lem-Uhu.md",
+      "title": "Perjalanan Epik Mencari Lem Uhu di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.845979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Lilin.md",
+      "title": "Lilin, Diskon, dan Misteri di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.847317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Lonceng.md",
+      "title": "Lonceng Misterius di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.847317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Madu-Murni.md",
+      "title": "Perjalanan Epik Mencari Madu Murni di Tengah Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.848480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Mainan-Anak-anak.md",
+      "title": "Perburuan Mainan Epik di Tengah Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.849017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Mangga.md",
+      "title": "Rencana Belanja Bulanan dan Dilema Mangga yang Menggelitik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.849576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Meja.md",
+      "title": "Meja yang Terlalu Baik untuk Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.850066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Menu-sarapan.md",
+      "title": "Sarapan Pagi dan Teka-Teki Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.850623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Mie-Instan.md",
+      "title": "Drama Trolley dan Mie Instan di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.851116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Lorong Tiga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.851116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Nyamuk.md",
+      "title": "Operasi Pasar dan Persengkongkolan Nyamuk",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.852121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Obeng.md",
+      "title": "Satu Obeng untuk Bertahan Hidup di Tengah Tumpukan Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.852121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Oreo.md",
+      "title": "Misteri Oreo yang Tak Pernah Ada di Rak",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.853268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Pakan-Ternak.md",
+      "title": "Sapi yang Memesan via Aplikasi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.853842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Paku.md",
+      "title": "Strategi Paku dalam Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.853842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Panci.md",
+      "title": "Kejadian Tak Terduga di Aisle Tiga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.854925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Patung.md",
+      "title": "Patung di Lorong Minuman Bersoda",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.855417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Pelelangan.md",
+      "title": "Pelelangan Barang Belanja Bulanan di Tengah Pasar Super",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.855417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Permen-Karet.md",
+      "title": "Kisah Perjuangan Epik di Lorong 8",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.856572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Piring.md",
+      "title": "Misteri Piring yang Tak Pernah Cukup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.856572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Pisang.md",
+      "title": "Pisang Eksklusif dan Dilema Troli Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.857763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Kupon Diskon yang Membingungkan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.857763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Roti-Bakar.md",
+      "title": "Fenomena Kartu Diskon dan Roti Bakar Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.858987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Roti-Tawar.md",
+      "title": "Petualangan Roti Tawar dan Kupon Diskon Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.859594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Sabun.md",
+      "title": "Petualangan Sabun di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.860146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Konspirasi Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.860695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sapi.md",
+      "title": "Sapi dan Belanja Bulanan di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.860695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Sapu-Lidi.md",
+      "title": "Rahasia Supermarket dan Sapu Lidi Terlarang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.861766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Selai-Kacang.md",
+      "title": "Petualangan Epik Sebotol Selai Kacang di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.862355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Selang-Air.md",
+      "title": "Strategi Terakhir di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.862355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Semangka.md",
+      "title": "Strategi Semangka di Tengah Krisis Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.863440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Sendok-garpu.md",
+      "title": "Strategi Belanja dan Konspirasi Sendok Garpu",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.863957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sepatu.md",
+      "title": "Perburuan Sepatu di Gang Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.864443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Setrika.md",
+      "title": "Ketika Belanja Bulanan Bertemu Setrika",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.864443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sikat-Gigi.md",
+      "title": "Perburuan Sikat Gigi yang Hilang di Pasar Swalayan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.865445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sisir.md",
+      "title": "Perjalanan Epik Mencari Sisir yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.865445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Sofa.md",
+      "title": "Sofa dan Belanja Bulanan sebagai Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.866644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Sosis.md",
+      "title": "Sosis dan Keranjang Belanja yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.867126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Sprei.md",
+      "title": "Sprei dan Sekantong Detergen di Ujung Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.867126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Susu-Kaleng.md",
+      "title": "Sebuah Misteri di Lorong Susu Kaleng",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.867126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Tanaman-hias.md",
+      "title": "Tanaman Hias, Belanja Bulanan, dan Sebuah Konspirasi Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.868473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Perburuan Detergen yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.869034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Teh-Hijau.md",
+      "title": "Ketika Teh Hijau Menjadi Barang Langka di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.869640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Telur-Asin.md",
+      "title": "Kejadian Tak Terduga di Lorong Telur Asin",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.869640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Tempe-Bacem.md",
+      "title": "Tempe Bacem yang Hilang dan Keranjang Belanja yang Menyesatkan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.870973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Terompet.md",
+      "title": "Hari Minggu Ketika Terompet Menjadi Solusi Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.870973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Topi-Jerami.md",
+      "title": "Operasi Belanja dan Topi Jerami yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.871975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Uang-receh.md",
+      "title": "Pertemuan Aneh di Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.871975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Keranjang Belanja yang Tidak Pernah Penuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.873024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Wortel.md",
+      "title": "Rahasia Wortel yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.873024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-Yoghurt.md",
+      "title": "Petualangan Epik di Lorong Produk Susu",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.874026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-action-figure.md",
+      "title": "Sebuah Rencana Belanja yang Hampir Mengakibatkan Perang Dunia Mini",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.874026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-akrobat.md",
+      "title": "Akrobatik Belanja di Gang 5",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.874026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-akuarium.md",
+      "title": "Petualangan Konyol di Toko dan Akuarium",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.875556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-album-foto.md",
+      "title": "Foto Kenangan dan Keranjang Belanja yang Melawan Arus Logika",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.875556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-alien-miskroskopis.md",
+      "title": "Pertemuan Aneh di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.876537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-alternatif-dari-internet.md",
+      "title": "Klub Belanja Bulanan dan Filosofi Kantong Plastik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.876537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-alun-alun.md",
+      "title": "Hari di Mana Belanja Bulanan Mengubah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.877469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-alur-cerita.md",
+      "title": "Misi Mustahil di Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.877469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-anggota-DPR.md",
+      "title": "Ketika Anggaran Belanja Bertemu Anggaran Negara",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.877469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-angin-ribut.md",
+      "title": "Petualangan Belanja Bulanan dan Angin Ribut yang Tidak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.878471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-angin.md",
+      "title": "Belanja Bulanan dan Angin yang Mengerti Ekonomi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.878471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-anjing-laut.md",
+      "title": "Klub Diskon dan Seekor Anjing Laut yang Salah Tempat",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.879470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-arsip-digital.md",
+      "title": "Arsip Digital dan Keranjang Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.879470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-arsip-rahasia.md",
+      "title": "Rahasia di Balik Tumpukan Pasta Gigi Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.880567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-asam-cuka.md",
+      "title": "Kisah Cuka dan Keranjang Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.880567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-asuransi-yang-tidak-umum.md",
+      "title": "Ketika Belanja Bulanan Bertemu Asuransi Anti-Bosanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.881640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-audisi-superhero.md",
+      "title": "Diskon Superhero dan Keranjang Belanja Ajaib yang Bukan Ajaib",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.881640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-awan-mendung.md",
+      "title": "Ketika Awan Mendung Mengambil Alih Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.882449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-ayam-goreng.md",
+      "title": "Rahasia di Balik Ayam Goreng dan Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.883198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-badai-salju.md",
+      "title": "Supermarket di Tengah Badai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.883198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bajak-laut.md",
+      "title": "Bajak Laut dan Diskon Sabun Cair",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.883198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-baju-baru.md",
+      "title": "Perburuan Baju Baru di Tengah Krisis Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.884571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-baju-bekas.md",
+      "title": "Pasar Swalayan dan Konspirasi Kardigan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.884571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-baju-hazmat.md",
+      "title": "Supermarket dan Kode Hazmat: Sebuah Komedi Taktis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.885761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bakso.md",
+      "title": "Bakso dan Kebijakan Belanja Paling Aneh di Dunia Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.886160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-balsem-gosok.md",
+      "title": "Perjalanan Epik Menuju Lorong Balsem Gosok",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.886160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-banjir.md",
+      "title": "Supermarket Terapung dan Perburuan Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.887163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Belanja Bulanan Menjadi Petualangan Filosofis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.887163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-barang-retro.md",
+      "title": "Diskon Retro dan Perburuan Kartu Anggota yang Hilang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.888162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-barang-teraneh-yang-dijual-online.md",
+      "title": "Perjalanan Belanja Bulanan yang Berujung pada Kursi Pemimpin Peradaban Serangga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.888725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bayangan.md",
+      "title": "Bayangan yang Membandingkan Harga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.888725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bedak-talkum.md",
+      "title": "Keajaiban Diskon dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.888725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bekal-makanan.md",
+      "title": "Misi Epik Memenuhi Daftar Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.890082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bekal-piknik.md",
+      "title": "Strategi Belanja dan Piknik yang Berujung pada Kekacauan Logis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.890082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-belalang.md",
+      "title": "Belalang dan Keranjang Belanja yang Penuh Drama",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.890082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-benda-luar-angkasa-supermassive.md",
+      "title": "Bencana Kosmik di Antrean Kasir Minimarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.891515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-berenang.md",
+      "title": "Kartu Loyalitas Kolam Renang dan Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.891515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-berita-dunia.md",
+      "title": "Kantong Belanja dan Perang Dunia Tiga yang Tertunda",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.892518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-berjalan-mundur.md",
+      "title": "Pasar Swalayan dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.892518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-berkedip.md",
+      "title": "Toko Kelontong dan Kebiasaan Berkedip yang Fatal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.892518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-berkemah.md",
+      "title": "Perjalanan Epik Supermarket ke Hutan Belantara",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.893885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-berkeringat.md",
+      "title": "Petualangan Keringat dan Belanja di Antara Rak-Rak Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.894307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-berlari.md",
+      "title": "Lari-lari Karena Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.894307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bernyanyi.md",
+      "title": "Simfoni di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.894307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bersih-bersih-mingguan.md",
+      "title": "Drama Pembersihan dan Belanja yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.895894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bersin.md",
+      "title": "Ketika Bersin Menjadi Kunci Diskon di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.895894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-beruang.md",
+      "title": "Drama Beruang dan Diskon Berbelit",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.896896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bicara-cepat.md",
+      "title": "Drama Tak Terduga di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.896896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bintang-jatuh.md",
+      "title": "Diskon Kosmik di Supermarket Serba Ada",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.896896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bintang-laut.md",
+      "title": "Pasar dan Rencana Besar Bintang Laut",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.898260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-biografi.md",
+      "title": "Biografi yang Terselip di Troli Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.898603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bioluminescence.md",
+      "title": "Cahaya Ajaib di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.898603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-biskuit.md",
+      "title": "Biskuit Terlarang di Rak Nomor Tiga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.899523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bisnis-kripto-abal-abal.md",
+      "title": "Strategi Diskon dan Blockchain yang Salah Tempat",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.899523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-bola-plastik.md",
+      "title": "Petualangan Belanja Bulanan dan Misteri Bola Plastik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.899523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bonus-pembelian.md",
+      "title": "Strategi Belanja Bulanan dan Misteri Bonus Sabun Mandi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.900921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-buah-ara.md",
+      "title": "Pengejaran Buah Ara Terakhir di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.900921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-buah-labu.md",
+      "title": "Seorang Ibu, Sebuah Labu, dan Drama di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.900921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-buah-segar.md",
+      "title": "Toko Buah Segar dengan Sistem Keanggotaan yang Tidak Bisa Dipahami",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.902342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-budaya-amerika-americana.md",
+      "title": "Simfoni Keranjang Belanja di Negeri Cheeseburger",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.902342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-budaya-jepang.md",
+      "title": "Petualangan Belanja Bulanan di Minimarket Samurai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.903801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-budaya-mesir-kuno.md",
+      "title": "Piramida Diskon dan Kutukan Keranjang Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.903801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-budaya-mesopotamia-kuno.md",
+      "title": "Pasar Modern dan Rahasia Tablet Mesopotamia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.904844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-budaya-viking.md",
+      "title": "Diskon Besar di Pasar Viking Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.904844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Belanja Bulanan dan Buku Manual: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.904844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-bulan-purnama.md",
+      "title": "Malam Purnama dan Drama Rak Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.906291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-burung-bangau.md",
+      "title": "Perjalanan Belanja dan Teori Evolusi Burung Bangau",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.906771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-burung-merak.md",
+      "title": "Merak dan Diskon Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.906771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-burung-merpati-pos.md",
+      "title": "Belanja Bulanan dan Burung Merpati Pos Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.907773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-burung-pemakan-bangkai.md",
+      "title": "Ketika Belanja Bulanan Jadi Ajang Diskusi dengan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.907773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-burung-unta.md",
+      "title": "Burung Unta dan Dilema Tisu Toilet",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.907773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-cabai.md",
+      "title": "Misteri Cabai yang Hilang di Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.909317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-catatan-kecil.md",
+      "title": "Catatan Kecil dan Belanja Bulanan yang Nyaris Mengakhiri Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.909317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-cegukan.md",
+      "title": "Strategi Belanja dan Teori Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.910319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Keranjang Belanja dan Cincin Diskon Abadi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.910945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-cerita-pendek.md",
+      "title": "Drama Sepatu Hilang di Lorong Deterjen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.910945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-cerobong-asap.md",
+      "title": "Misteri Kupon Diskon dan Cerobong Asap Berasap",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.911872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu dan Keranjang Belanjaan yang Nyaris Meledak",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.911872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-danau.md",
+      "title": "Misteri Trolley dan Rahasia Danau",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.913061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-daur-ulang.md",
+      "title": "Petualangan Keranjang Belanja dan Botol Plastik Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.913061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-desain-font.md",
+      "title": "Font Helvetica dan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.914338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-desain-logo.md",
+      "title": "Perjuangan Logo di Lorong Tisu Toilet",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.914338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-dinding-tembok.md",
+      "title": "Ketika Dinding Tembok Menjadi Inspektur Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.915323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-donasisumbangan.md",
+      "title": "Pertemuan Ajaib di Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.915931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-dosen-filsafat.md",
+      "title": "Keranjang Belanja dan Kebebasan yang Tertunda",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.916466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-drama-berseri.md",
+      "title": "Supermarket dan Episode Kehidupan Penuh Intrik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.917019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-drama-sekolah.md",
+      "title": "Toko Serba Ada dan Misteri Kompetisi Sekolah",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.917019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-drum-alat-musik.md",
+      "title": "Strategi Belanja dan Drum yang Mengubah Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.917019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ekonomi-global.md",
+      "title": "Ketika Belanja Bulanan Mengguncang Ekonomi Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.918516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ensiklopedia.md",
+      "title": "Ketika Belanja Bulanan Menjadi Sebuah Penelitian Ensiklopedis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.919272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-es-krim.md",
+      "title": "Sebuah Strategi Belanja dan Es Krim yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.919272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-es-teh.md",
+      "title": "Ketika Es Teh Menjadi Tokoh Utama dalam Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.920288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-etalase-toko.md",
+      "title": "Ketika Keranjang Belanja Menemukan Kedamaian",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.920795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-fairytaledongeng.md",
+      "title": "Keranjang Belanja dan Kerajaan Fantasi yang Lupa Inventaris",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.921354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-fans-club.md",
+      "title": "Klub Penggemar Diskon dan Misteri Roti Gandum",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.921354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-fenomena-pasang-surut.md",
+      "title": "Toko Super dan Ramalan Pasang Surut",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.922519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-film-berbiaya-murah.md",
+      "title": "Hari-Hari di Antara Rak dan Layar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.922519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-film-kartun.md",
+      "title": "Petualangan Trolley yang Salah Arah",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.923376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-firaun-mesir.md",
+      "title": "Petualangan Keranjang Belanja Sang Firaun",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.924151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-fosil.md",
+      "title": "Misteri Fosil di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.924739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-funitur-jenis-baru.md",
+      "title": "Kursi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.924739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-galaksi-bintang.md",
+      "title": "Lelang Antara Planet dan Diskon Sabun Cair",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.925740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-game-komputer.md",
+      "title": "Diskon Ajaib di Supermarket Level 99",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.925740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gang-kecil.md",
+      "title": "Petualangan Sereal di Gang Penuh Misteri",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.925740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-garam-himalaya.md",
+      "title": "Ketika Garam Himalaya Jadi Pusat Drama Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.927014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gas-mulia.md",
+      "title": "Ketika Helium Menjadi Bagian dari Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.927014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gaun-malam.md",
+      "title": "Gaun Malam, Belanja Bulanan, dan Rahasia di Balik Susu Full-Cream",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.927866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gaya-hidup-alternatif.md",
+      "title": "Supermarket Paradoks dan Filosofi Brokoli Organik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.928429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gaya-potongan-rambut.md",
+      "title": "Diskon, Rambut, dan Rahasia di Balik Rak Susu",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.928957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gedung-bertingkat.md",
+      "title": "Lift yang Membawa Belanja Bulanan ke Dimensi Kebingungan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.929512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gelembung-sabun.md",
+      "title": "Petualangan Belanja yang Berbusa",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.930003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-geografi.md",
+      "title": "Peta Dunia Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.930003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gerakan-lambat.md",
+      "title": "Pertarungan Epik di Lorong Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.931007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gerhana-bulan.md",
+      "title": "Diskon Supermarket dan Ramalan Gerhana",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.931007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gerimis.md",
+      "title": "Petualangan Payung dan Keranjang Belanja yang Direncanakan Alam Semesta",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.932430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-gitar.md",
+      "title": "Harmonisasi Belanja Bulanan dan Sebuah Gitar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.932430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Keajaiban Kupon Diskon di Lapangan Golf",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.933432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gosip-selebriti.md",
+      "title": "Strategi Belanja Bulanan dan Skandal Selebriti di Balik Rak Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.933432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-gunung-berapi.md",
+      "title": "Pergulatan Antara Diskon dan Lava Panas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.934656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-halilintar.md",
+      "title": "Ketika Halilintar Menjadi Kupon Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.934656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-halte-bus.md",
+      "title": "Pengakuan di Halte Bus dan Keranjang Belanja yang Penuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.935614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-hantu.md",
+      "title": "Hantu di Tengah Tumpukan Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.935614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-harapan.md",
+      "title": "Trolley Harapan di Pasar Swalayan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.936660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-harmonika.md",
+      "title": "Harmoni dalam Keranjang Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.937189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-harta-karun.md",
+      "title": "Perburuan Harta Karun di Supermarket Bahagia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.937900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-helm.md",
+      "title": "Helm Belanja dan Keajaiban Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.938468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-hewan-purba.md",
+      "title": "Dinosaurus di Antrean Kasir",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.939042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-hujan-es.md",
+      "title": "Trolley dan Butiran Es Ajaib",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.939547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-hukum-fisika.md",
+      "title": "Ketika Belanja Bulanan Menjadi Ujian Fisika Tingkat Lanjut",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.939547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.940663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-hutan-lebat.md",
+      "title": "Perjalanan Epik ke Supermarket Hutan Tropis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.940663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-hutan-yang-lebat.md",
+      "title": "Perjalanan Trolley ke Hutan Belantara",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.940663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-ikan-asin.md",
+      "title": "Ikhlas atau Ikan Asin",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.942373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ikan-hias.md",
+      "title": "Ketika Ikan Cupang Menentukan Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.942373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ikan-hiu.md",
+      "title": "Diskon Bulanan dan Hiu di Tengah Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.943382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ikan-mas.md",
+      "title": "Pekan Belanja dan Kebangkitan Ikan Mas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.943941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-isi-dompet.md",
+      "title": "Sebuah Dompet yang Menuntut Hakikat Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.944446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-isi-kulkas.md",
+      "title": "Sebuah Sabtu Penuh Strategi dan Keju",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.944951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-isyarat-tangan.md",
+      "title": "Koreografi Belanja dan Misteri Isyarat Tangan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.944951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-iuran-warga.md",
+      "title": "Pertemuan Rahasia di Balik Belanja dan Iuran",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.946376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-jalan-buntu.md",
+      "title": "Ketika Belanja Bulanan Berujung di Jalan Buntu",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.946831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-jasa-pencucian.md",
+      "title": "Diskon Sabun yang Mengubah Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.947336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-jejak-kaki.md",
+      "title": "Kejadian Aneh di Lorong Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.947825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-joged-dangdut.md",
+      "title": "Ketika Diskon Bantal Mengubah Segalanya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.947825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-junk-food.md",
+      "title": "Strategi Rahasia di Balik Lorong Junk Food",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.948827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kabut-tebal.md",
+      "title": "Misteri Kabut di Antara Rak Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.948827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kacamata-baca.md",
+      "title": "Strategi Belanja dan Kacamata yang Mendadak Pemberontak",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.948827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kacamata.md",
+      "title": "Petualangan Belanja dan Kacamata yang Terlalu Pintar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.950201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kaligrafi.md",
+      "title": "Seni Belanja Bulanan dan Kaligrafi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.950201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kamus.md",
+      "title": "Kamus yang Mengubah Hidup di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.951459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kantin-sekolah.md",
+      "title": "Misteri Kentang Goreng dan Belanja Bulanan Kepala Kantin",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.951977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kantong-baju.md",
+      "title": "Kebingungan Kantong di Supermarket Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.952773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kapal-karam.md",
+      "title": "Diskon Kapal Karam dan Keranjang Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.953351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kapal-pesiar.md",
+      "title": "Petualangan Belanja Bulanan di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.953853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kapal-selam.md",
+      "title": "Kapal Selam dan Kupon Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.953853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-karakter-NPC.md",
+      "title": "Belanja Bulanan dan Misteri Para NPC di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.953853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kaset-pita.md",
+      "title": "Perburuan Kaset Pita di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.955505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-keadaan-distopia.md",
+      "title": "Memasukkan Kentang dalam Keadaan Darurat Pangan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.956066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-keadaan-utopia.md",
+      "title": "Pernikahan Birokrasi dan Diskon 80 Persen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.956572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kebahagiaan.md",
+      "title": "Strategi Kebahagiaan di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.957061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kebijakan-pajak-baru.md",
+      "title": "Pajak Gula dan Perang Diskon di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.957622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kebingungan.md",
+      "title": "Hari di Mana Belanja Bulanan Berubah Menjadi Perjalanan Epik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.958194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kebosanan.md",
+      "title": "Strategi Belanja Agar Tidak Membosankan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.958194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kebun-sayur.md",
+      "title": "Revolusi Belanja dan Sayur-Sayuran",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.958194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kecambah.md",
+      "title": "Revolusi Kecambah di Supermarket Harapan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.959862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kedinginan.md",
+      "title": "Keranjang Belanja dan Mantel Beku",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.960383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kegalauan.md",
+      "title": "Diskon, Dilema, dan Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.960985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kegiatan-merambah-pantai.md",
+      "title": "Kekacauan Belanja Bulanan dan Penemuan Pasir Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.961494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kehabisan-persediaan.md",
+      "title": "Kereta Belanja yang Menuntun Takdir",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.961494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kehausan.md",
+      "title": "Ketika Kehausan Mengubah Belanja Bulanan Menjadi Drama Epik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.961494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kehidupan-santai.md",
+      "title": "Sebuah Keranjang dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.962948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kekenyangan.md",
+      "title": "Diskon Palsu dan Kekenyangan yang Tak Direncanakan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.964112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kelaparan.md",
+      "title": "Strategi Belanja Bulananku yang Nyaris Membunuhku",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.965183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kelelawar.md",
+      "title": "Kelelawar yang Terjebak di Supermarket Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.965183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.966239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kendang-alat-musik.md",
+      "title": "Belanja Bulanan dan Kendang yang Menciptakan Kiamat Mini di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.967301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kepanasan.md",
+      "title": "Pengalaman Belanja Bulanan di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.967301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kepiting.md",
+      "title": "Kepiting dalam Troli Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.968307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Diskon dan Dilema Duniawi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.969098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-keripik.md",
+      "title": "Senyuman Misterius di Lorong Keripik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.969757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kerupuk.md",
+      "title": "Misteri Kerupuk yang Tak Pernah Sampai di Troli",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.970304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kesepian.md",
+      "title": "Akhir Pekan di Lorong 9",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.970881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kisah-petualangan.md",
+      "title": "Petualangan di Pasar Swalayan Empat Lantai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.970881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kliping-berita.md",
+      "title": "Misi Belanja Bulanan dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.970881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-koboi.md",
+      "title": "Cowboy dan Keranjang Belanja Penuh Rahasia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.972355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-koleksi-perangko.md",
+      "title": "Perangko Kolektor dan Belanja Bulanan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.972920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kombinasi-warna.md",
+      "title": "Belanja Bulanan dan Misteri Palet Warna Kaus Kaki",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.973445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-komputer-kuantum.md",
+      "title": "Kuantum Keranjang Belanja dan Kejutan Diskon Kosmik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.973949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kopi-instan.md",
+      "title": "Kopi Instan dan Strategi Belanja Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.974510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kosmetik.md",
+      "title": "Pertempuran Epik di Aisle Kosmetik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.975066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kota-bawah-tanah.md",
+      "title": "Petualangan Konyol di Pasar Bawah Tanah",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.975066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kriteria-barang-mewah.md",
+      "title": "Diskon Mewah dan Keistimewaan Sabun Beraroma Emas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.975066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kuda-terbang.md",
+      "title": "Belanja Bulanan dan Masalah Kuda Terbang di Atas Atap",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.976665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kuliner-ekstrim.md",
+      "title": "Petualangan Belanja Bulanan dan Mitos Sup Kepiting Luar Biasa",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.977176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kunang-kunang.md",
+      "title": "Strategi Belanja dan Kunang-Kunang yang Aneh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.977743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-kura-kura.md",
+      "title": "Kura-Kura dan Kalkulasi Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.977743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-kursi-yg-nyaman.md",
+      "title": "Perburuan Kursi Nyaman di Tengah Belanja Bulanan yang Tak Berujung",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.978745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lagu-pengantar-tidur.md",
+      "title": "Simfoni Keranjang Belanja dan Lullaby yang Gagal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.979337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lampu-hemat-energi.md",
+      "title": "Ketika Belanja Bulanan Menjadi Kontes Olimpiade Hemat Energi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.979337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lapangan-kosong.md",
+      "title": "Strategi Kejutan di Lapangan Kosong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.980484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lauk-pauk.md",
+      "title": "Petualangan Tak Terduga di Antara Rak dan Daging Ayam",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.980484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-laut-dalam.md",
+      "title": "Supermarket Kedalaman Laut dan Diskon Tiga Puluh Ribu Meter",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.981486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lelucon.md",
+      "title": "Pengalaman Belanja Bulanan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.982106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lemari-besi.md",
+      "title": "Lemari Besi dan Kupon Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.982809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-libur-panjang.md",
+      "title": "Drama Belanja Bulanan di Tengah Libur Panjang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.983354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lorong-bawah-tanah.md",
+      "title": "Belanja Bulanan dan Konspirasi Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.984087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Detergen Terkutuk",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.984087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lukisan-gua.md",
+      "title": "Rahasia Lukisan Gua di Toko Kelontong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.984087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.985603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-lupa.md",
+      "title": "Misteri Keranjang Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.986102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-makan.md",
+      "title": "Strategi Belanja Bulanan di Dunia yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.986664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-makanan-fermentasi.md",
+      "title": "Perburuan Diskon dan Misteri Fermentasi yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.987217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mandi.md",
+      "title": "Kesalahan Strategis di Toko dan Kamar Mandi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.987217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-manusia-masa-depan.md",
+      "title": "Supermarket Masa Depan dan Revolusi Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.988183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-manusia-purba.md",
+      "title": "Promosi Diskon dan Evolusi Neanderthal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.988183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-marketing.md",
+      "title": "Ketika Belanja Bulanan Menjadi Kompetisi Antar Marketing",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.988183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-martabak.md",
+      "title": "Diskon Martabak dan Kebijakan Kartu Member Aneh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.989606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mata-uang-kuno.md",
+      "title": "Kalender Raja dan Toko Grosir",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.989606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-matahari-terbenam.md",
+      "title": "Sebuah Petualangan Belanja yang Diterangi Matahari Terbenam",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.990922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-matahari-terbit.md",
+      "title": "Semesta Belanja dan Matahari Terbit yang Tak Kenal Ampun",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.991440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-matematika.md",
+      "title": "Formula Rahasia Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.992000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-memasak.md",
+      "title": "Festival Belanja Bulanan dan Pertarungan dengan Resep Rahasia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.992578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-membaca-terbalik.md",
+      "title": "Bulan Diskon dan Buku Terbalik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.993085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-membaca.md",
+      "title": "Drama Belanja Bulanan dan Buku Panduan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.993725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-mengantuk.md",
+      "title": "Perjalanan Belanja Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.993725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mengetik.md",
+      "title": "Perang Harga dan Keyboard Ajaib di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.994808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-menguap-ngantuk.md",
+      "title": "Koper Belanja yang Terlalu Penuh dan Kepala yang Terlalu Berat",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.994808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mental-baja.md",
+      "title": "Strategi Belanja dan Mental Baja: Sebuah Simulasi Perang Modern",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.994808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mikroskop.md",
+      "title": "Penemuan Mikroskop di Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.995811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-mimpi-buruk.md",
+      "title": "Hari Belanja yang Tidak Ada Akhirnya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.995811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mimpi.md",
+      "title": "Persediaan Sabun dan Makna Kehidupan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.997154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-miniatur-hewan-plastik.md",
+      "title": "Kebiasaan Belanja Yang Membingungkan dan Keajaiban Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.997965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-minuman-non-alkohol.md",
+      "title": "Pergulatan Karton Susu dan Diskon Abadi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.997965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-minuman-soda.md",
+      "title": "Strategi Soda dan Belanja Bulanan Terbaik yang Pernah Gagal",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.999357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-minyak-angin.md",
+      "title": "Drama Sehari-hari di Lorong Minyak Angin",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.999856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Keajaiban Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:10.999856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-msg-monosodium-glutamat.md",
+      "title": "Misteri di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.000772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-mumi-mesir.md",
+      "title": "Mumi Mesir dan Kupon Diskon Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.001304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-musik-instrumental.md",
+      "title": "Simfoni di Lorong Keju",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.001304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-musim-gugur.md",
+      "title": "Kompetisi Belanja Dengan Daun Gugur",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.001304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-nada-musik.md",
+      "title": "Sonata di Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.002750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-nafsu-makan.md",
+      "title": "Perjalanan Epik ke Supermarket: Kisah Perjuangan Melawan Nafsu Makan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.003754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-nasi.md",
+      "title": "Kejadian Aneh di Toko Serba Ada",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.004198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-naskah-kuno.md",
+      "title": "Ketika Diskon Sabun Cair Membawa Rahasia Abad Pertengahan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.004758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-nelayan.md",
+      "title": "Kejadian Aneh di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.005280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-nostalgia.md",
+      "title": "Diskon Masa Lalu di Lorong Tujuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.005280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-novel-klasik.md",
+      "title": "Toko Grosir dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.006241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-obat-batuk-sirup.md",
+      "title": "Misteri Kupon Diskon dan Sirup Batuk Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.006801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-obat-nyamuk.md",
+      "title": "Petualangan Belanja dan Obat Nyamuk yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.006801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-olahraga-tinju.md",
+      "title": "Seorang Petinju, Sepasang Keranjang, dan Rahasia Diskon Sabtu Malam",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.006801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-otak-yang-cerdas.md",
+      "title": "Belanja Bulanan dan Otak yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.008399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lari Siput dan Kupon Diskon Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.008957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-papan-reklame.md",
+      "title": "Promo Heboh dan Strategi Belanja Strategis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.009537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-paracetamol.md",
+      "title": "Kegilaan di Pasar Swalayan: Antara Susu, Sabun, dan Paracetamol",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.009537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pasar-tradisional.md",
+      "title": "Strategi Belanja Bulanan yang Membingungkan di Pasar Tradisional",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.010490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Diskon Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.011083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pejalan-kaki.md",
+      "title": "Strategi Belanja dan Pejalan Kaki yang Terjebak dalam Labirin Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.011083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pelangi-sore.md",
+      "title": "Strategi Menaklukkan Pelangi di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.011083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pembaca-berita.md",
+      "title": "Pembawa Berita dan Drama Mie Instan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.012402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-penemuan-bersejarah.md",
+      "title": "Penemuan Kentang yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.013238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pengetahuan-trivia.md",
+      "title": "Klub Trivia di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.013812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-penggemukan-ternak.md",
+      "title": "Ketika Belanja Bulanan Menjadi Strategi Penggemukan Ternak",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.014304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-penghuni-apartemen.md",
+      "title": "Drama Hemat di Apartemen Sederhana",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.014808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-penghuni-gua.md",
+      "title": "Rapat Strategi Hidup Modern di Gua Primitif",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.015308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-penjual-kaki-lima.md",
+      "title": "Strategi Belanja Bulanan yang Terjebak dalam Labirin Logika",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.015308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-penyakit-karangan.md",
+      "title": "Strategi Belanja dan Sindrom Keranjang Kosong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.016406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-penyu.md",
+      "title": "Diskon Penyu di Pasar Mingguan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.016406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-perang-makanan.md",
+      "title": "Perang Diskon dan Strategi Belanja Mingguan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.016406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-perayaan-tahun-baru.md",
+      "title": "Diskon Tahun Baru dan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.018055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-perbaikan-jalan.md",
+      "title": "Perang Belanja Bulanan di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.018563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-perbaikan-rumah.md",
+      "title": "Renovasi Dapur yang Berujung pada Perburuan Keju di Tengah Malam",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.019110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Toko Grosir dan Labirin Jalan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.019688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-perikanan.md",
+      "title": "Kesalahpahaman di Lorong Makanan Beku",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.020502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-perisa-makanan-buatan.md",
+      "title": "Aroma Stroberi dan Diskon Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.020502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-perjalaman-antariksa.md",
+      "title": "Petualangan Belanja di Supermarket Antariksa",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.020502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-perjalanan-darat.md",
+      "title": "Perjalanan Epik Menuju Supermarket Sempurna",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.022056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-perjalanan-laut.md",
+      "title": "Ketika Belanja Bulanan Berujung Perjalanan Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.022056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-perjalanan-udara.md",
+      "title": "Trolley, Terminal, dan Misteri Barang Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.023092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-permainan-kartu.md",
+      "title": "Klub Kartu dan Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.023720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-permainan-sulap.md",
+      "title": "Trik Sulap di Lorong Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.024246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-permainan-ular-tangga.md",
+      "title": "Pertarungan Epik di Supermarket: Ular-Tangga dan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.024858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-permen-coklat.md",
+      "title": "Perburuan Permen Coklat yang Nyaris Menggulingkan Peradaban",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.024858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-permen-rasa-baru.md",
+      "title": "Petualangan Belanja Bulanan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.026178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-persaingan-antar-kementrian.md",
+      "title": "Perang Belanja Bulanan di Antara Kementerian",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.026178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-persilangan-hewan-antar-spesies.md",
+      "title": "Eksperimen Genetik di Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.027180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Belanja dan Kacang Hijau Berkepala Ganda",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.028723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pesawat-antik.md",
+      "title": "Belanja Bulanan dan Pesawat Antik: Sebuah Petualangan Logis yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.028723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pesta-tidak-jelas.md",
+      "title": "Belanja Bulanan dan Pesta yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.029725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-peta-dunia.md",
+      "title": "Peta Dunia dan Keajaiban Roti Tawar",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.029725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-petir-menyambar.md",
+      "title": "Petir Diskon dan Tas Belanja yang Meleleh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.031097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-piano.md",
+      "title": "Rahasia Piano di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.031671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pikiran.md",
+      "title": "Pikiran dan Keranjang Belanja yang Penuh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.031671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pintu-gerbang.md",
+      "title": "Pintu Gerbang, Belanja Bulanan, dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.032653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-piring-terbang.md",
+      "title": "Pasar Swalayan dan Piring Terbang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.033207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pisau.md",
+      "title": "Pisau yang Selalu Salah Hitung",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.033207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pistol-air.md",
+      "title": "Petualangan Belanja Bulanan dan Pistol Air di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.033207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pizza.md",
+      "title": "Perburuan Keju Parmesan dan Pizza yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.034622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-plester-luka.md",
+      "title": "Strategi Plester dan Belanja Bulanan yang Revolusioner",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.034622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pohon-tertinggi.md",
+      "title": "Diskon Besar di Puncak Pohon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.035765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-politik-nasional.md",
+      "title": "Revolusi Keranjang Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.036318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-pomade.md",
+      "title": "Strategi Belanja Bulanan yang Mengubah Dunia (dan Pomade yang Mengkhianati)",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.036888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-poster-pengumuman.md",
+      "title": "Ketika Poster Pengumuman Mengubah Nasib Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.037465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-printer-makanan-3D.md",
+      "title": "Printer Makanan dan Bencana Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.038029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-procrastination.md",
+      "title": "Perhitungan Rumit di Balik Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.038535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-protein-shake.md",
+      "title": "Protein Shake dan Belanja Bulanan yang Berujung di Kantor Polisi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.038535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-pupuk-kandang.md",
+      "title": "Ketika Belanja Bulanan Berakhir di Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.038535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-putri-duyung.md",
+      "title": "Diskon Dingin di Lorong Makanan Laut",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.040110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rakit.md",
+      "title": "Panduan Merakit Belanja Bulanan yang Sempurna",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.040110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rambu-lalu-lintas-baru.md",
+      "title": "Peraturan Baru di Persimpangan Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.041137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rambut-palsu.md",
+      "title": "Hari Ketika Rambut Palsu Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.041137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ramuan-minuman.md",
+      "title": "Petualangan Belanja Bulanan dan Ramuan Minuman Ajaib",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.042159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-ransum-makanan.md",
+      "title": "Diskon Misterius dan Ransum yang Tak Pernah Ada di Rak",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.042159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rasa-malas.md",
+      "title": "Rahasia di Balik Troli Belanja yang Selalu Terisi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.043236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rasa-penasaran.md",
+      "title": "Misteri Besar di Aisle Tiga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.043236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rasi-bintang.md",
+      "title": "Pertemuan Tak Terduga di Lorong Zodiak Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.043236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rawa-yang-seram.md",
+      "title": "Petualangan Belanja dan Rawa Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.044674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rejeki-nomplok.md",
+      "title": "Perjalanan Ajaib ke Toko Kelontong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.044674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-reklamasi-pantai.md",
+      "title": "Ketika Belanja Bulanan Menjadi Proyek Reklamasi Pantai",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.045777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rempah-rempah.md",
+      "title": "Misteri Rempah-Rempah yang Hilang di Pasar Swalayan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.046289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Belanja Bulanan dan Truk Es Krim yang Aneh",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.046854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-resep-nenek.md",
+      "title": "Keajaiban Kupon Diskon dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.046854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-restoran.md",
+      "title": "Belanja Bulanan yang Membingungkan dan Restoran dengan Kejutan Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.047857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ribuan-akun-gmail.md",
+      "title": "Strategi Akun Gmail untuk Diskon Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.047857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-robot.md",
+      "title": "Koperatif Robot dan Drama Belanja Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.047857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-rumah-kosong.md",
+      "title": "Belanja Bulanan dan Misteri Rumah Kosong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.048856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-rusa.md",
+      "title": "Belanja Bulanan dan Rusa yang Terlalu Ramah",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.048856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sambal-pedas.md",
+      "title": "Ketika Belanja Bulanan Menjadi Ajang Kompetisi Sambal Pedas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.050054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Rahasia Diskon di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.050503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sarung-tangan.md",
+      "title": "Sarung Tangan dan Insiden Belanja Bulanan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.050503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-science-fiction.md",
+      "title": "Rencana Belanja yang Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.051505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sejarah.md",
+      "title": "Misteri Sejarah di Aisle Nomor Lima",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.051505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Dilema Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.051505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-selfie.md",
+      "title": "Selfie di Antara Rak Promo Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.052980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-semak-belukar.md",
+      "title": "Ketika Belanja Bulanan Bertemu Semak Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.052980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-semboyan-perusahaan.md",
+      "title": "Strategi Belanja Bulanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.053969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-senapan-mainan.md",
+      "title": "Perang Diskon dan Senapan Mainan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.053969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-seniman-jalanan.md",
+      "title": "Trolley, Kanvas, dan Keajaiban Harga Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.054967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Keranjang Belanja Plastik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.055517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sepatu-roda.md",
+      "title": "Sepatu Roda di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.055517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Belanja Bulanan, dan Misteri Harga Sabun",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.055517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-serangan-hama.md",
+      "title": "Strategi Melawan Hama di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.056985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-serangga.md",
+      "title": "Drama Belanja Bulanan dan Koloni Kecoak yang Terorganisasi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.057436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-siaran-radio.md",
+      "title": "Belanja Bulanan dan Siaran Radio yang Mengubah Kota",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.057436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sinar-laser.md",
+      "title": "Diskon Laser dan Rahasia di Balik Rak Susu",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.058438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-singkongubi.md",
+      "title": "Perdagangan Ubi yang Penuh Intrik di Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.058854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sinyal-asap.md",
+      "title": "Strategi Belanja Bulanan dan Sinyal Asap di Tengah Kota",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.058854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sirkus.md",
+      "title": "Ketika Sirkus dan Belanja Bulanan Bertabrakan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.059856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sistem-operasi-DOS.md",
+      "title": "Toko Grosir Disket dan Paradoks Belanja DOS",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.060479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sketsa-wajah.md",
+      "title": "Misteri Tisu Toilet dan Sketsa Wajah yang Mengejutkan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.060479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-skripsi-mahasiswa.md",
+      "title": "Diskon Besar dan Bab IV yang Menghancurkan Jiwa",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.060479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-soto-jenis-baru.md",
+      "title": "Ketika Belanja Bulanan Berujung pada Konspirasi Soto",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.062036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sound-effects.md",
+      "title": "Belanja Bulanan dan Orkestra Efek Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.062554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-spidol-warna.md",
+      "title": "Kisah Aneh di Toko Serba Ada",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.062554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Murid SD ke Dunia Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.063557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-suara-atau-jejak-hewan.md",
+      "title": "Kisah Kasir, Jejak Misterius, dan Perburuan Keju yang Epik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.063557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-suara-bising.md",
+      "title": "Belanja Bulanan dan Rahasia Suara Misterius di Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.064359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-suara-jangkrik.md",
+      "title": "Belanja Mingguan dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.064359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sumber-energi.md",
+      "title": "Diskon Listrik dan Pemberontakan di Aisle 7",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.065362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sumpit.md",
+      "title": "Ketika Belanja Bulanan Bertemu Sumpit yang Licin",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.065362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-sungai.md",
+      "title": "Sungai Yang Menyimpan Diskon Rahasia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.065362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-sunyi-senyap.md",
+      "title": "Supermarket Hening Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.066361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-supermarket.md",
+      "title": "Keranjang Belanja dan Drama Bubuk Kayu Manis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.066361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-supernova-bintang.md",
+      "title": "Pasar Swalayan dan Fenomena Kosmik",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.067361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-surat-dalam-botol.md",
+      "title": "Surat Rahasia di Antara Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.067361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-surplus-panen.md",
+      "title": "Panen yang Mengancam Kehidupan Dompet",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.067361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-suvenir-wisata.md",
+      "title": "Misteri Kupon Diskon dan Magnet Kulkas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.068362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar yang Tidak Sengaja Menjadi Pasar Swalayan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.068362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tambak-ikan.md",
+      "title": "Petualangan Belanja Bulanan dan Tambak Ikan yang Tak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.069362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Diskon Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.069362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tanaman-langka.md",
+      "title": "Tanaman Langka yang Mengubah Daftar Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.070362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Belanja Bulanan Menjadi Kompetisi yang Tidak Disengaja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.070362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tanda-baca-tambahan.md",
+      "title": "Perdebatan Genetik di Lorong Rak Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.070362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tanda-tangan.md",
+      "title": "Misteri Langka di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.071857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tarian-hujan.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.072310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tas-belanja.md",
+      "title": "Strategi Belanja dan Tas Belanja yang Melibatkan Kompetisi Internasional",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.072310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tata-bahasa.md",
+      "title": "Diskon Tata Bahasa di Supermarket Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.072310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-teka-teki.md",
+      "title": "Misteri Kupon Diskon di Supermarket Hijau Ceria",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.073313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-telegram.md",
+      "title": "Belanja Bulanan dan Telegram dalam Kekacauan yang Tidak Terduga",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.073313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-telepati.md",
+      "title": "Diskon Telepati di Lorong 9",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.074312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Lorong Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.074312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-tenaga-nuklir.md",
+      "title": "Ketika Belanja Bulanan dan Tenaga Nuklir Bertabrakan di Tengah Supermarket",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.075525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-teropong.md",
+      "title": "Misteri Belanja Bulanan dan Teropong yang Ajaib",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.075525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-tersandung.md",
+      "title": "Kartu Loyalitas dan Kerikil Misterius",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.076663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tidur.md",
+      "title": "Pengalaman Tidur di Supermarket yang Tak Terlupakan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.076663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-toko-buku-loak.md",
+      "title": "Keajaiban Kupon Diskon dan Novel Bekas",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.077666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tokoh-figuran.md",
+      "title": "Perjalanan Epik ke Toko Kelontong",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.077666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Keajaiban Belanja Bulanan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.078522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-traktiran.md",
+      "title": "Perdebatan Epik di Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.079088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-traktor.md",
+      "title": "Traktor, Belanja Bulanan, dan Kekacauan di Pinggir Jalan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.079659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-trenggiling.md",
+      "title": "Trenggiling di Tengah Diskon Mingguan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.079659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-tulisan-sandi.md",
+      "title": "Persekutuan Rahasia di Lorong Detergen",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.080712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-turis-dari-planet-lain.md",
+      "title": "Pasaraya Antarplanet dan Kejutan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.080712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-udara-pegunungan.md",
+      "title": "Kabar Belanja Bulanan di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.081713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-ukiran-tangan.md",
+      "title": "Drama Belanja Bulanan dan Ukiran Misteri",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.082191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-vampir.md",
+      "title": "Diskon Berdarah di Toko Serba Ada",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.082688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-vitamin-C.md",
+      "title": "Vitamin C dan Misteri Keranjang Belanja",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.082688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-waktu.md",
+      "title": "Rapat Darurat di Lorong Minyak Goreng",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.083690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-warung-pojok.md",
+      "title": "Ketika Belanja Bulanan Menjadi Misi Rahasia",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.083690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kasir Supermarket dan Masalah Bulu di Malam Purnama",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.083690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-wisata-alam.md",
+      "title": "Diskon dan Trekking: Petualangan Belanja Bulanan di Hutan Tropis",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.085019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-wisata-kota.md",
+      "title": "Wisata Kota dan Belanja Bulanan yang Penuh Strategi",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.085019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-zebra.md",
+      "title": "Zebra di Lorong Diskon",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.086022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belanja-bulanan-zombie.md",
+      "title": "Supermarket di Tengah Kiamat Zombie",
+      "path": "chatgpt/benda/Belanja Bulanan/belanja-bulanan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:11.086022+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1716,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1716,
+  "lastUpdated": "2025-05-09T03:20:43.093863+00:00"
+}

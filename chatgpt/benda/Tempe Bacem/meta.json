@@ -1,0 +1,3512 @@
+{
+  "name": "Tempe Bacem",
+  "path": "chatgpt/benda/Tempe Bacem",
+  "files": [
+    {
+      "name": "Tempe-Bacem-Ayam.md",
+      "title": "Perang Dingin di Kantin Desa Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.348769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.349794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Ban-Bekas.md",
+      "title": "Konspirasi Tempe Bacem dan Ban Bekas",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.349794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Bantal-Guling.md",
+      "title": "Tempe Bacem yang Tak Tergulingkan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.350824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Batu-Bata.md",
+      "title": "Misteri Tempe Bacem di Toko Bangunan Pak Joko",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.350824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Bawang-Putih.md",
+      "title": "Duel Kuliner di Pasar Tumpah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.351867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Bebek.md",
+      "title": "Misteri Tempe Bacem yang Mengubah Nasib Bebek-Bebek Desa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.351867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Beras.md",
+      "title": "Konspirasi Rahasia di Balik Tempe Bacem dan Beras",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.352891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Botol-Kaca.md",
+      "title": "Misteri Tempe Bacem di Tengah Kaca yang Pecah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.353933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Buku-Catatan.md",
+      "title": "Misteri Besar di Balik Resep Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.353933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Bunga-Mawar.md",
+      "title": "Kompetisi Tempe Bacem dan Bunga Mawar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.354972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Cendol.md",
+      "title": "Persekutuan Rahasia Tempe Bacem dan Cendol",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.354972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Cermin.md",
+      "title": "Misteri Tempe Bacem dan Cermin Ajaib",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.356024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Cokelat-Batangan.md",
+      "title": "Konspirasi Tempe Bacem dan Cokelat Batangan di Balik Kompetisi Kuliner Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.356024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Daftar-belanja.md",
+      "title": "Strategi Kuliner dan Daftar Belanja yang Luar Biasa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.357037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Dasi-Kupu-kupu.md",
+      "title": "Tempe Bacem dan Konspirasi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.357037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Donat.md",
+      "title": "Konspirasi Tempe Bacem dan Donat di Balik Meja Kantin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.358050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Drama-Radio.md",
+      "title": "Rahasia Tempe Bacem dan Drama Radio yang Mendunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.358050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Ember-air.md",
+      "title": "Persekutuan Rahasia Tempe Bacem dan Ember Air",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.359074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Gamelan.md",
+      "title": "Resital Tempe Bacem di Balairung Gamelan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.359074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Gelas.md",
+      "title": "Misteri Tempe Bacem dan Gelas dalam Kompetisi Kuliner Kota",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.360099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Gudang.md",
+      "title": "Gudang Misterius dan Tempe Bacem yang Terlalu Populer",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.360099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Halaman-rumah.md",
+      "title": "Konspirasi Tempe Bacem dan Rumput yang Tak Pernah Dipotong",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.361123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Ikan-tuna.md",
+      "title": "Konspirasi Dapur: Tempe Bacem dan Ikan Tuna",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.361123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Tempe Bacem yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.362148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Jam-Dinding.md",
+      "title": "Misteri di Balik Resep Tempe Bacem Waktu",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.362148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Jendela.md",
+      "title": "Tempe Bacem dan Jendela yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.362148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Jeruk.md",
+      "title": "Misteri Manis Tempe Bacem dan Jeruk di Dapur Pak Gunadi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.363178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kacang.md",
+      "title": "Persekongkolan Besar Tempe Bacem dan Kacang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.363178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Kalkulator.md",
+      "title": "Perkara Tempe Bacem dan Kalkulator dalam Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.364202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kambing.md",
+      "title": "Tempe Bacem dan Kambing dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.364202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Kasur.md",
+      "title": "Kasur Tempe Bacem Club",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.365227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kebun-binatang.md",
+      "title": "Misteri Di Balik Tempe Bacem dan Kebun Binatang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.366256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Keju.md",
+      "title": "Misteri Tempe Bacem Keju yang Menggemparkan Desa SukaBacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.366256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kendi-Tanah-Liat.md",
+      "title": "Konspirasi Kendi Tanah Liat dan Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.367288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Kentang-Goreng.md",
+      "title": "Tempe Bacem dan Kentang Goreng dalam Kompetisi Kuliner yang Tidak Biasa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.367288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kerajinan-tangan.md",
+      "title": "Misteri Tempe Bacem Hias yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.368313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Keranjang.md",
+      "title": "Tempe Bacem dan Keranjang di Tengah Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.368313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kereta-Api.md",
+      "title": "Misteri Kereta Api Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.369424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kertas.md",
+      "title": "Misteri Tempe Bacem dan Kertas yang Terlupakan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.369424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin dan Kejatuhan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.370453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Kopi-Bubuk.md",
+      "title": "Misteri Kompetisi Kuliner dan Kopi Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.370453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Korek-Api.md",
+      "title": "Tempe Bacem dan Korek Api dalam Misi Nasional yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.371496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Kue-lebaran.md",
+      "title": "Misteri Kompetisi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.371496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Tempe Bacem yang Terlalu Manis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.372509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Lampu-Minyak.md",
+      "title": "Misteri Tempe Bacem dan Lampu Minyak yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.372509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Lem-Uhu.md",
+      "title": "Misteri Tempe Bacem yang Tak Tertempel",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.373522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Lilin.md",
+      "title": "Misteri Tempe Bacem di Ruang Lilin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.373522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Lonceng.md",
+      "title": "Misi Rahasia Tempe Bacem dan Lonceng yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.374543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Madu-Murni.md",
+      "title": "Tempe Bacem dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.375573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Tempe Bacem dan Robot Mainan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.375573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Mangga.md",
+      "title": "Dilema Festival Kuliner: Tempe Bacem dan Mangga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.375573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Meja.md",
+      "title": "Konferensi Tempe Bacem Internasional di Meja Bundar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.376598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Menu-sarapan.md",
+      "title": "Tempe Bacem dan Misteri Sarapan Terbesar di Kampung Waringin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.376598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Mie-Instan.md",
+      "title": "Tempe Bacem dan Mie Instan dalam Diplomasi Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.377623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Nanas-Kaleng.md",
+      "title": "Kasus Misterius di Festival Kuliner Tropis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.377623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Nyamuk.md",
+      "title": "Tempe Bacem dan Nyamuk yang Memecahkan Misteri",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.378647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Obeng.md",
+      "title": "Tempe Bacem Konspirasi dan Obeng yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.378647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Oreo.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.379678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Pakan-Ternak.md",
+      "title": "Konspirasi Tempe Bacem dan Pakan Ternak di Desa Geblek",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.379678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Paku.md",
+      "title": "Misteri Paku yang Hilang di Tengah Festival Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.380702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Panci.md",
+      "title": "Rahasia Tempe Bacem yang Hampir Menghancurkan Dunia Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.380702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Patung.md",
+      "title": "Patung yang Menghakimi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.380702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Pelelangan.md",
+      "title": "Pelelangan Tempe Bacem Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.381744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Permen-Karet.md",
+      "title": "Misteri Resep Rahasia di Balik Warung Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.382769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Piring.md",
+      "title": "Misteri Tempe Bacem dan Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.382769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Pisang.md",
+      "title": "Pisang Bacem dan Konspirasi Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.383799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Menolak Menjatuhkan Buahnya",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.383799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Roti-Bakar.md",
+      "title": "Warisan Rahasia Klub Filantropi Tempe dan Roti",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.384890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar yang Hilang di Balik Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.384890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Sabun.md",
+      "title": "Tempe Bacem dan Sabun dalam Kompetisi Kuliner yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.385905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sandal-Jepit.md",
+      "title": "Konspirasi Besar di Balik Tempe Bacem dan Sandal Jepit",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.385905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sapi.md",
+      "title": "Misteri Tempe Bacem yang Hilang di Tengah Ladang Sapi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.386935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sapu-Lidi.md",
+      "title": "Persekongkolan Tempe Bacem dan Sapu Lidi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.387950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Selai-Kacang.md",
+      "title": "Misteri Tempe Bacem yang Hilang dan Keajaiban Selai Kacang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.387950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Selang-Air.md",
+      "title": "Insiden Tempe Bacem dan Selang Air di Pasar Malam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.388963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Semangka.md",
+      "title": "Tempe Bacem dan Semangka dalam Kasus Kompetisi Kuliner Paling Gagal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.388963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu dan Tempe Bacem yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.389991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Sepatu.md",
+      "title": "Operasi Rahasia Sepatu dan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.389991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Setrika.md",
+      "title": "Ketika Tempe Bacem Jadi Kunci Revolusi Setrika",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.391018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Sikat-Gigi.md",
+      "title": "Misteri Tempe Bacem yang Hilang di Kamar Mandi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.392048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Sisir.md",
+      "title": "Perkara Tempe Bacem dan Sisir di Warung Kopi Pak Tarno",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.392048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sofa.md",
+      "title": "Misteri Lomba Tempe Bacem di Toko Sofa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.393073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Sosis.md",
+      "title": "Konferensi Perdamaian Antara Tempe Bacem dan Sosis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.393073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Sprei.md",
+      "title": "Misteri Sprei yang Hilang dan Tempe Bacem yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.394097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Susu-Kaleng.md",
+      "title": "Misteri di Balik Resep Rahasia Tempe Bacem dan Susu Kaleng",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.394097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Tanaman-hias.md",
+      "title": "Misteri Tempe Bacem Hilang dan Tanaman Hias yang Over Protektif",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.395122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Tas-Sekolah.md",
+      "title": "Tempe Bacem dan Revolusi Tas Sekolah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.395122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Teh-Hijau.md",
+      "title": "Persekongkolan Tempe Bacem dan Teh Hijau di Warung \"Dunia Rasa\"",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.396169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Telur-Asin.md",
+      "title": "Telur Asin Konspirasi di Balik Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.396169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Terompet.md",
+      "title": "Misteri Tempe Bacem dan Terompet yang Menggelegar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.396169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Tempe Bacem Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.397193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Uang-receh.md",
+      "title": "Konspirasi Tersembunyi di Balik Tempe Bacem dan Uang Receh",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.397193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Udang-Goreng.md",
+      "title": "Misteri Kejadian di Warung Makan Pak Sabar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.398218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-Wortel.md",
+      "title": "Misteri Resep Terlarang di Kampung Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.399230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-Yoghurt.md",
+      "title": "Tempe Bacem dan Yoghurt di Balik Revolusi Kuliner Desa Kalibacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.399230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-action-figure.md",
+      "title": "Operasi Rahasia Tempe Bacem dan Krisis Action Figure",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.400475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-akrobat.md",
+      "title": "Tempe Bacem dan Akrobat yang Terjebak dalam Dilema Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.400475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-akuarium.md",
+      "title": "Rencana Besar Tempe Bacem di Akuarium Tropis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.401488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-album-foto.md",
+      "title": "Pertemuan Tempe Bacem dan Album Foto di Acara Reuni yang Luar Biasa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.402520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-alien-miskroskopis.md",
+      "title": "Misteri Tempe Bacem dan Koloni \"Penyewa\" Mikroskopis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.402520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-alternatif-dari-internet.md",
+      "title": "Misteri Tempe Bacem yang Menghilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.403533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-alun-alun.md",
+      "title": "Misteri Tempe Bacem dan Alun-Alun yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.403533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-alur-cerita.md",
+      "title": "Misteri Hilangnya Tempe Bacem di Pasar Kemarin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.404546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-anggota-DPR.md",
+      "title": "Tempe Bacem dan Polemik di Gedung DPR",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.405561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-angin-ribut.md",
+      "title": "Tempe Bacem dan Angin Ribut yang Menciptakan Malapetaka Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.406565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-angin.md",
+      "title": "Konspirasi Tempe Bacem dan Rahasia Angin Arah Selatan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.407634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-anjing-laut.md",
+      "title": "Kejadian Aneh di Festival Kuliner dan Anjing Laut",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.408765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Tempe Bacem Abadi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.409820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Tempe Bacem yang Dingin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.409820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-asam-cuka.md",
+      "title": "Misteri Kompetisi Kuliner dan Ramuan Asam Cuka",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.410824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-asuransi-yang-tidak-umum.md",
+      "title": "Tempe Bacem dan Polis Asuransi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.410824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-audisi-superhero.md",
+      "title": "Tempe Bacem dan Audisi Superhero Teraneh di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.411840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-awan-mendung.md",
+      "title": "Tempe Bacem Langit Mendung dan Konspirasi Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.411840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-ayam-goreng.md",
+      "title": "Perang Dingin di Meja Makan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.412846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-badai-salju.md",
+      "title": "Persekongkolan Tempe Bacem di Tengah Badai Salju",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.413850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bajak-laut.md",
+      "title": "Bajak Laut dan Dilema Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.413850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-baju-baru.md",
+      "title": "Misteri Tempe Bacem dan Baju Baru",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.414855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-baju-bekas.md",
+      "title": "Misteri Tempe Bacem dan Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.414855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-baju-hazmat.md",
+      "title": "Operasi Tempe Bacem dan Baju Hazmat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.415998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bakso.md",
+      "title": "Kompetisi Kuliner Paling Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.415998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-balsem-gosok.md",
+      "title": "Misteri Resep Rahasia di Warung Simbok",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.417039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-banjir.md",
+      "title": "Banjir dan Tempe Bacem yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.417039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Tempe Bacem dan Kursi Lipat Miniatur Anti-Gravitasi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.418086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-barang-retro.md",
+      "title": "Tempe Bacem dan Misteri Radio Antik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.418086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-barang-teraneh-yang-dijual-online.md",
+      "title": "Tempe Bacem dan Seprai Berbentuk Peta Dunia dalam Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.419089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bayangan.md",
+      "title": "Tempe Bacem dan Bayangan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.419089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bedak-talkum.md",
+      "title": "Misteri Tempe Bacem dan Bedak Talkum di Pesta Pensiun Pak Joko",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.420092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bekal-makanan.md",
+      "title": "Tempe Bacem dan Misi Rahasia Kantin Sekolah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.420092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bekal-piknik.md",
+      "title": "Piknik Dadakan dan Tempe Bacem Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.421098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-belalang.md",
+      "title": "Persaingan Sengit Tempe Bacem dan Belalang Goreng",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.422103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-belanja-bulanan.md",
+      "title": "Strategi Belanja Tempe Bacem dan Persekongkolan Supermarket",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.422103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-benda-luar-angkasa-supermassive.md",
+      "title": "Tempe Bacem dan Rahasia Gravitasi Supermassive",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.423109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-berenang.md",
+      "title": "Petualangan Kolam Renang dan Tempe Bacem Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.424129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berita-dunia.md",
+      "title": "Tempe Bacem dan Krisis Persatuan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.424129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berjalan-mundur.md",
+      "title": "Misteri Tempe Bacem Berjalan Mundur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.425160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berkedip.md",
+      "title": "Misteri Kedipan Tempe Bacem di Warung Bu Jum",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.425160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berkemah.md",
+      "title": "Misteri Tempe Bacem di Tengah Hutan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.426202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berkeringat.md",
+      "title": "Misteri Tempe Bacem yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.426202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-berlari.md",
+      "title": "Pelatihan Lari dan Misteri Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.427227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bernyanyi.md",
+      "title": "Pesta Tempe Bacem Bernyanyi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.427227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bersih-bersih-mingguan.md",
+      "title": "Revolusi Tempe Bacem dalam Dunia Kebersihan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.428251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bersin.md",
+      "title": "Tempe Bacem dan Konspirasi Bersin di Pasar Mojo",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.428251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-beruang.md",
+      "title": "Beruang yang Mengimpor Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.429283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bicara-cepat.md",
+      "title": "Misteri Tempe Bacem dan Festival Bicara Cepat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.429283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-bintang-jatuh.md",
+      "title": "Tempe Bacem dan Bintang Jatuh di Luar Logika",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.430308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bintang-laut.md",
+      "title": "Misi Besar Tempe Bacem dan Bintang Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.430308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-biografi.md",
+      "title": "Biografi Seorang Penemu Tempe Bacem Tersembunyi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.431438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bioluminescence.md",
+      "title": "Malam Panjang di Warung Tempe Bacem Bioluminescent",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.432520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-biskuit.md",
+      "title": "Sekolah Kuliner Dengan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.432520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bisnis-kripto-abal-abal.md",
+      "title": "Tempe Bacem dan Bisnis Kripto yang Menggoyang Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.433539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bola-plastik.md",
+      "title": "Kompetisi Tempe Bacem Internasional dan Misteri Bola Plastik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.434542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bonus-pembelian.md",
+      "title": "Strategi Tempe Bacem dan Rahasia Bonus Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.434542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-buah-ara.md",
+      "title": "Misteri Tempe Bacem dan Buah Ara yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.435556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-buah-labu.md",
+      "title": "Misteri Labu yang Menolak Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.435556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-buah-segar.md",
+      "title": "Misi Rahasia Klub Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.436569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-budaya-amerika-americana.md",
+      "title": "Misteri Tempe Bacem di Festival Americana",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.437597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-budaya-jepang.md",
+      "title": "Misi Tempe Bacem di Tanah Sakura",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.437597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-budaya-mesir-kuno.md",
+      "title": "Misteri Tempe Bacem Firaun yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.438622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-budaya-mesopotamia-kuno.md",
+      "title": "Tempe Bacem dan Rahasia Ziggurat Rempah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.439646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-budaya-viking.md",
+      "title": "Viking dan Tempe Bacem yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.439646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Lebih Baik dengan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.440678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bulan-purnama.md",
+      "title": "Malam Purnama dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.440678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-burung-bangau.md",
+      "title": "Bangau Filosofis dan Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.441741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-burung-merak.md",
+      "title": "Misteri Tempe Bacem dan Burung Merak di Festival Kuliner Internasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.442765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-burung-merpati-pos.md",
+      "title": "Tempe Bacem Rahasia dan Burung Merpati Pos yang Bingung",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.442765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-burung-pemakan-bangkai.md",
+      "title": "Misteri Tempe Bacem dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.443790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-burung-unta.md",
+      "title": "Burung Unta, Tempe Bacem, dan Kafe yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.443790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-cabai.md",
+      "title": "Misteri Katering Tempe Bacem dan Cabai yang Terlalu Pedas",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.444814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-catatan-kecil.md",
+      "title": "Misteri Tempe Bacem dan Catatan Kecil yang Mengguncang Warteg",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.444814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-cegukan.md",
+      "title": "Misteri Tempe Bacem dan Cegukan Tanpa Akhir",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.445845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-cerita-The-Lord-of-the-Rings.md",
+      "title": "Tempe Bacem dan Rahasia Cincin Warisan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.445845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-cerita-pendek.md",
+      "title": "Misteri Tempe Bacem Hilang di Hari Jumat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.447005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-cerobong-asap.md",
+      "title": "Misteri Tempe Bacem Cerobong Asap",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.447005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Restoran Paling Eksklusif di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.448047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-danau.md",
+      "title": "Misteri Danau Bacem: Kembalinya Tempe yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.449075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-daur-ulang.md",
+      "title": "Revolusi Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.449075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-desain-font.md",
+      "title": "Pertemuan Rahasia Klub Desain Font dan Keajaiban Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.450092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-desain-logo.md",
+      "title": "Tempe Bacem dan Revolusi Logo yang Terjadi di Sebuah Warung",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.450092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-dinding-tembok.md",
+      "title": "Misteri di Balik Tembok dan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.451113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-donasisumbangan.md",
+      "title": "Tempe Bacem dan Perjuangan Amal yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.451113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Rahasia Tempe Bacem Yang Membingungkan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.452138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-drama-berseri.md",
+      "title": "Tempe Bacem dan Rahasia Drama Berseri",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.452138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-drama-sekolah.md",
+      "title": "Tempe Bacem dan Kudeta Kafetaria",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.453162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-drum-alat-musik.md",
+      "title": "Festival Tempe dan Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.453162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-ekonomi-global.md",
+      "title": "Tempe Bacem dan Krisis Ekonomi Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.454193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ensiklopedia.md",
+      "title": "Misteri Tempe Bacem Hilang di Perpustakaan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.454193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-es-krim.md",
+      "title": "Konspirasi Pencuci Mulut di Kota Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.455217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-es-teh.md",
+      "title": "Tempe Bacem dan Es Teh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.455217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-etalase-toko.md",
+      "title": "Revolusi Tempe Bacem di Etalase Kaca",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.456260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-fairytaledongeng.md",
+      "title": "Raja yang Kecewa dengan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.456260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-fans-club.md",
+      "title": "Perjuangan Tempe Bacem Klub: Kisah Kepentingan yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.457285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-fenomena-pasang-surut.md",
+      "title": "Misteri Tempe Bacem dan Pasang Surut Laut",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.457285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-film-berbiaya-murah.md",
+      "title": "Tempe Bacem dan Film Berbiaya Murah di Balik Kejayaan Hollywood Lokal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.458315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-film-kartun.md",
+      "title": "Konspirasi Tempe Bacem Kartun yang Menggegerkan Dunia Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.458315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-firaun-mesir.md",
+      "title": "Misteri Resep Terakhir Sang Firaun",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.459340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-fosil.md",
+      "title": "Fosil Tempe Bacem dan Misteri Khas Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.459340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-funitur-jenis-baru.md",
+      "title": "Misteri Tempe Bacem dan Sofa Multiguna",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.460364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-galaksi-bintang.md",
+      "title": "Perjalanan Tempe Bacem Menuju Bintang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.460364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-game-komputer.md",
+      "title": "Revolusi Tempe Bacem di Dunia Game",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.461389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gang-kecil.md",
+      "title": "Rahasia Tempe Bacem dan Gang Kecil yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.461389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-garam-himalaya.md",
+      "title": "Persekongkolan Tempe Bacem dan Garam Himalaya di Festival Kuliner Nusantara",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.462445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gas-mulia.md",
+      "title": "Tempe Bacem dan Revolusi Gas Mulia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.462445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gaun-malam.md",
+      "title": "Gaun Malam dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.463474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gaya-hidup-alternatif.md",
+      "title": "Tempe Bacem Dan Rahasia Klub Vegan Paling Radikal di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.464490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gaya-potongan-rambut.md",
+      "title": "Rahasia Di Balik Salon dan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.464490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gedung-bertingkat.md",
+      "title": "Misteri Tempe Bacem Gedung Tertinggi di Kota",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.465533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gelembung-sabun.md",
+      "title": "Konspirasi Tempe Bacem dan Gelembung Sabun",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.465533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-geografi.md",
+      "title": "Misteri Peta Topografi dan Tempe Bacem Abadi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.466549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gerakan-lambat.md",
+      "title": "Misteri Gerakan Lambat di Festival Kuliner Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.467570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gerhana-bulan.md",
+      "title": "Malam Saat Tempe Bacem Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.467570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gerimis.md",
+      "title": "Tempe Bacem dan Misteri Gerimis Tak Berkesudahan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.468595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gitar.md",
+      "title": "Konser Amal dan Tempe Bacem yang Meledak",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.468595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Tempe Bacem di Padang Golf",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.469623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-gosip-selebriti.md",
+      "title": "Tempe Bacem dan Gosip Selebriti dalam Konspirasi Kacau di Sebuah Desa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.469623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-gunung-berapi.md",
+      "title": "Misteri Tempe Bacem Vulkanik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.470655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-halilintar.md",
+      "title": "Petualangan Satu Hari di Kompi Tempe Bacem dan Halilintar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.470655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-halte-bus.md",
+      "title": "Tempe Bacem dan Halte Bus yang Mengubah Sejarah Transportasi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.471698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-hantu.md",
+      "title": "Tempe Bacem dan Misteri di Warung Mbok Sumi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.471698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-harapan.md",
+      "title": "Tempe Bacem dan Proyek Harapan Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.472723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-harmonika.md",
+      "title": "Misteri Tempe Bacem dan Harmonika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.472723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-harta-karun.md",
+      "title": "Harta Karun di Balik Resep Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.473748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-helm.md",
+      "title": "Rahasia Tempe Bacem dan Helm Penghancur Hukum Parkir",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.473748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-hewan-purba.md",
+      "title": "Tempe Bacem dan Dinosaurus di Pusaran Kuliner Purba",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.474778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-hujan-es.md",
+      "title": "Misteri Hujan Es dan Tempe Bacem Terbang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.475803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-hukum-fisika.md",
+      "title": "Tempe Bacem dan Misteri Gravitasi yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.475803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sebuah Revolusi Tempe Bacem dan Alfabet Baru",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.476828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-hutan-lebat.md",
+      "title": "Tempe Bacem dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.477951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-hutan-yang-lebat.md",
+      "title": "Misteri Tempe Bacem di Hutan Lebat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.478964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-ikan-asin.md",
+      "title": "Perang Tempe Bacem vs Ikan Asin di Balik Bumbu Dapur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.478964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ikan-hias.md",
+      "title": "Tempe Bacem dan Teori Konspirasi di Dalam Akuarium",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.479968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ikan-hiu.md",
+      "title": "Misteri Tempe Bacem di Tengah Laut",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.479968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ikan-mas.md",
+      "title": "Strategi Licik Restoran Tempe Bacem dan Kompetisi Ikan Mas",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.480972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-isi-dompet.md",
+      "title": "Misteri Tempe Bacem dan Teori Dompet Kosong",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.480972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-isi-kulkas.md",
+      "title": "Strategi Licik Seorang Detektif Tempe",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.481975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-isyarat-tangan.md",
+      "title": "Konspirasi Tempe Bacem dan Jari-Jari Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.481975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-iuran-warga.md",
+      "title": "Misteri Tempe Bacem Langganan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.482980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-jalan-buntu.md",
+      "title": "Jalan Buntu di Balik Tempe Bacem Rahasia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.482980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-jasa-pencucian.md",
+      "title": "Misteri Tempe Bacem di Balik Layanan Cuci Kilat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.483985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Atas Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.484989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-joged-dangdut.md",
+      "title": "Kompetisi Tempe Bacem dan Joged Dangdut Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.484989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-junk-food.md",
+      "title": "Perang Tempe Bacem dan Junk Food: Sebuah Konspirasi Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.485992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kabut-tebal.md",
+      "title": "Misteri Tempe Bacem di Tengah Kabut Tebal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.485992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kacamata-baca.md",
+      "title": "Misteri Resep Rahasia dan Kacamata Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.487008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kacamata.md",
+      "title": "Misteri Kacamata dan Tempe Bacem yang Mengguncang Desa Sumber Rejeki",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.487008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kaligrafi.md",
+      "title": "Misteri Kaligrafi Tempe Bacem yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.488013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kamus.md",
+      "title": "Misteri Tempe Bacem Hilang di Balik Kamus Besar Bahasa Indonesia Edisi Khusus",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.488013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kantin-sekolah.md",
+      "title": "Misteri Tempe Bacem Tak Terlihat di Kantin Sekolah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.489017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kantong-baju.md",
+      "title": "Kantong Misterius dan Tempe Bacem Terkutuk",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.489017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Tempe Bacem Abadi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.490020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kapal-pesiar.md",
+      "title": "Tempe Bacem dan Pelayaran Paling Filosofis Sedunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.490020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kapal-selam.md",
+      "title": "Konspirasi Tempe Bacem di Kedalaman Laut",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.491023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-karakter-NPC.md",
+      "title": "Tempe Bacem dan Kejadian Tak Terduga di Kafe Pixel",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.491023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kaset-pita.md",
+      "title": "Misteri Resep Tempe Bacem yang Mengubah Dunia Musik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.492028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-keadaan-distopia.md",
+      "title": "Revolusi Tempe Bacem di Era Kekacauan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.492028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-keadaan-utopia.md",
+      "title": "Komedi di Negeri Tempe Bacem Utopis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.493147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kebahagiaan.md",
+      "title": "Misi Besar Tempe Bacem dan Rahasia Kebahagiaan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.494170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kebijakan-pajak-baru.md",
+      "title": "Revolusi Tempe dan Tarif Pajak yang Menggigit",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.494170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kebingungan.md",
+      "title": "Tempe Bacem dan Misteri Besar Kantin Fakultas",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.495213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kebosanan.md",
+      "title": "Tempe Bacem dan Kebosanan di Balik Fenomena Klub Anti-Monoton",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.495213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kebun-sayur.md",
+      "title": "Misteri Kebun Sayur dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.496226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kecambah.md",
+      "title": "Misi Rahasia Tempe Bacem dan Kecambah yang Terlupakan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.496226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kedinginan.md",
+      "title": "Tempe Bacem dan Dilema Jaket Berbulu Angsa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.497242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kegalauan.md",
+      "title": "Misteri Kehilangan Tempe Bacem di Warung Sederhana",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.498264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Kuliner dan Pasir yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.498264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kehabisan-persediaan.md",
+      "title": "Petualangan Tempe Bacem di Tengah Krisis Logistik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.499289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kehausan.md",
+      "title": "Tempe Bacem dan Konspirasi Kehausan di Desa Baceman",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.499289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kehidupan-santai.md",
+      "title": "Filosofi Tempe Bacem dan Klub Santai Tepi Sungai",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.500313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kekenyangan.md",
+      "title": "Misteri Tempe Bacem yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.501363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kelaparan.md",
+      "title": "Tempe Bacem dan Persekutuan Para Lapar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.501363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kelelawar.md",
+      "title": "Misteri Tempe Bacem dan Kelelawar di Festival Kuliner Malam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.502379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Tempe Bacem di Pantai Pasir Kacang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.502379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kendang-alat-musik.md",
+      "title": "Kompetisi Tempe Bacem Kendang Paling Absurd",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.503407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kepanasan.md",
+      "title": "Misteri Besar di Warung Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.503407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kepiting.md",
+      "title": "Persekutuan Tempe Bacem dan Kepiting: Sebuah Kisah Tak Terduga di Warung Pinggir Pantai",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.504434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Tempe Bacem dan Kerang yang Tidak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.504434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-keripik.md",
+      "title": "Misteri Besar di Balik Kontes Keripik Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.505464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kerupuk.md",
+      "title": "Pertarungan Kuliner di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.505464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kesepian.md",
+      "title": "Tempe Bacem dan Kesepian di Pojokan Warung",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.506489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kisah-petualangan.md",
+      "title": "Misteri Legendaris Resep Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.506489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kliping-berita.md",
+      "title": "Misteri Besar Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.507514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-koboi.md",
+      "title": "Duel Tempe Bacem di Padang Savana",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.507514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-koleksi-perangko.md",
+      "title": "Misteri Tempe Bacem dan Perangko Sejuta Rupiah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.508773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kombinasi-warna.md",
+      "title": "Tempe Bacem dan Rahasia Warna-Warni di Balik Kehidupan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.509840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-komputer-kuantum.md",
+      "title": "Tempe Bacem dan Komputer Kuantum yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.510882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kopi-instan.md",
+      "title": "Strategi Pemasaran Kafe Tempe Bacem dan Kopi Instan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.510882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kosmetik.md",
+      "title": "Rahasia Kecantikan di Balik Ubi dan Kedelai",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.511895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kota-bawah-tanah.md",
+      "title": "Tempe Bacem dan Revolusi Kota Bawah Tanah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.511895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kriteria-barang-mewah.md",
+      "title": "Tempe Bacem dan Paradoks Barang Mewah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.512908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kuda-terbang.md",
+      "title": "Kuda Terbang dan Keajaiban Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.512908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kuliner-ekstrim.md",
+      "title": "Misteri Tempe Bacem Berlapis Emas dan Kompetisi Kuliner Ekstrem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.513933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-kunang-kunang.md",
+      "title": "Malam Tempe Bacem dan Para Kunang-Kunang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.514958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kura-kura.md",
+      "title": "Resep Rahasia Tempe Bacem dan Konspirasi Kura-Kura",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.514958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk, Tempe Bacem, dan Konspirasi Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.515983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Lembut: Tempe Bacem dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.515983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Tempe Bacem di Balik Layar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.517026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lapangan-kosong.md",
+      "title": "Persekongkolan Tempe Bacem dan Lapangan Kosong",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.517026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lauk-pauk.md",
+      "title": "Tempe Bacem dan Misteri Katering Negeri Sebelah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.518056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-laut-dalam.md",
+      "title": "Misteri Tempe Bacem di Laut Dalam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.518056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lelucon.md",
+      "title": "Misteri Tempe Bacem yang Tertukar di Festival Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.519082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lemari-besi.md",
+      "title": "Misteri Tempe Bacem dan Lemari Besi yang Tak Bisa Dibuka",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.519082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-libur-panjang.md",
+      "title": "Misteri Restoran Tempe Bacem Terakhir",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.520106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tempe Bacem yang Menggetarkan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.520106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lukisan-abstrak.md",
+      "title": "Pameran Tempe Bacem Abstrak dan Kehebohan di Galeri",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.521131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-lukisan-gua.md",
+      "title": "Misteri Besar Tempe Bacem dan Warisan Prasejarah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.521131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Tempe Bacem: Konspirasi di Laut Seribu Aroma",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.522162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-lupa.md",
+      "title": "Misteri Di Balik Tempe Bacem yang Hilang Ingatan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.522162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-makan.md",
+      "title": "Dilema Tempe Bacem dan Kompetisi Makan Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.523187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-makanan-fermentasi.md",
+      "title": "Persekutuan Rahasia Tempe Bacem dan Kimchi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.523187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-mandi.md",
+      "title": "Misteri Mandi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.524288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-manusia-masa-depan.md",
+      "title": "Strategi Kuliner yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.524288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-manusia-purba.md",
+      "title": "Sebuah Penemuan Kuliner yang Mengubah Zaman",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.525307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-marketing.md",
+      "title": "Strategi Marketing Jenius untuk Tempe Bacem yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.525307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-martabak.md",
+      "title": "Perjuangan Filosofis Antara Tempe Bacem dan Martabak",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.526337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-mata-uang-kuno.md",
+      "title": "Misteri Tempe Bacem di Balik Perburuan Koin Kuno",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.526337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-matahari-terbenam.md",
+      "title": "Kejadian Aneh di Kompetisi Tempe Bacem Terbaik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.527340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-matahari-terbit.md",
+      "title": "Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.528352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-matematika.md",
+      "title": "Tempe Bacem dan Persamaan X yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.528352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-memasak.md",
+      "title": "Misteri Resep Tempe Bacem Terakhir",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.529365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-membaca-terbalik.md",
+      "title": "Konspirasi Tempe Bacem dan Klub Membaca Terbalik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.529365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-membaca.md",
+      "title": "Misteri Kuliner Tempe Bacem yang Mengajari Membaca",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.530397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-mengantuk.md",
+      "title": "Tempe Bacem dan Misteri Kantuk yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.530397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-mengetik.md",
+      "title": "Tempe Bacem dan Misteri Ketikan Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.531446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-menguap-ngantuk.md",
+      "title": "Tempe Bacem dan Kejadian Menguap yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.531446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-mental-baja.md",
+      "title": "Rahasia Tempe Bacem dan Kejayaan Mental Baja",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.532467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-mikroskop.md",
+      "title": "Misteri Mikroskop dan Tempe Bacem Tersuci di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.532467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-mimpi-buruk.md",
+      "title": "Tempe Bacem dan Komplotan Penggali Rahasia di Balik Mimpi Buruk",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.533495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-mimpi.md",
+      "title": "Misteri Resep Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.533495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-miniatur-hewan-plastik.md",
+      "title": "Misteri Bumbu Rahasia dan Koleksi Hewan Plastik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.534532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-minuman-non-alkohol.md",
+      "title": "Revolusi Kuliner di Warung Mbok Sumi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.534532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-minuman-soda.md",
+      "title": "Misteri Tempe Bacem yang Berbuih",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.535557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-minyak-angin.md",
+      "title": "Misteri Tempe Bacem Beraroma Minyak Angin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.535557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-monitor-CRT-hitam-putih.md",
+      "title": "Tempe Bacem dan Monitor CRT yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.535557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-msg-monosodium-glutamat.md",
+      "title": "Monosodium Glutamat dan Tempe Bacem dalam Kompetisi Masak Rahasia Desa Pojoktelo",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.536582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-mumi-mesir.md",
+      "title": "Misteri Festival Tempe Bacem dan Kutukan Firaun",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.536582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-musik-instrumental.md",
+      "title": "Orkestra Tempe Bacem dan Konspirasi Gitar Spanyol",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.537606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-musim-gugur.md",
+      "title": "Petualangan Tempe Bacem di Tengah Daun Gugur",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.537606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-nada-musik.md",
+      "title": "Orkestra Tempe Bacem di Tengah Kekacauan Harmonis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.538637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-nafsu-makan.md",
+      "title": "Tempe Bacem dan Kompetisi Nafsu Makan yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.538637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-nasi.md",
+      "title": "Persekutuan Tempe Bacem dan Nasi dalam Petualangan Lumbung Desa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.539732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-naskah-kuno.md",
+      "title": "Misteri Tempe Bacem dan Naskah Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.539732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-nelayan.md",
+      "title": "Misteri Resep Tempe Bacem yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.540781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-nostalgia.md",
+      "title": "Tempe Bacem dan Rahasia Nostalgia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.540781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-novel-klasik.md",
+      "title": "Misteri Resep Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.541813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-obat-batuk-sirup.md",
+      "title": "Misteri Tempe Bacem dan Sirup Obat Batuk di Warung Bu Ijah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.542827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-obat-nyamuk.md",
+      "title": "Strategi Menangani Nyamuk dengan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.542827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-olahraga-tinju.md",
+      "title": "Kejuaraan Tinju Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.543840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-otak-yang-cerdas.md",
+      "title": "Misteri Kecerdasan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.543840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Tempe Bacem dan Kejuaraan Pacuan Keong Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.544862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-papan-reklame.md",
+      "title": "Revolusi Tempe Bacem dan Papan Reklame di Kota Kecil",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.544862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-paracetamol.md",
+      "title": "Resep Rahasia Tempe Bacem yang Menghilangkan Sakit Kepala",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.545887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pasar-tradisional.md",
+      "title": "Misteri Tempe Bacem yang Menghilang di Pasar Tradisional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.545887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pedang-plastik.md",
+      "title": "Duel Tempe Bacem di Tengah Pasar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.546935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pejalan-kaki.md",
+      "title": "Misteri Tempe Bacem yang Menghilang di Tengah Jalan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.546935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pelangi-sore.md",
+      "title": "Tempe Bacem dan Pelangi yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.547960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pembaca-berita.md",
+      "title": "Tempe Bacem dan Kebohongan yang Tersiar ke Seluruh Negeri",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.547960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-penemuan-bersejarah.md",
+      "title": "Misteri Tempe Bacem dan Manuskrip Kuno yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.548985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pengetahuan-trivia.md",
+      "title": "Misteri Tempe Bacem dan Rahasia Trivia yang Terlupakan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.548985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-penggemukan-ternak.md",
+      "title": "Tempe Bacem dan Revolusi Ternak Gemuk",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.548985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-penghuni-apartemen.md",
+      "title": "Misteri Aroma Tempe Bacem di Lorong Apartemen",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.550009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-penghuni-gua.md",
+      "title": "Kisah Penghuni Gua dan Tempe Bacem yang Terlalu Inovatif",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.550009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-penjual-kaki-lima.md",
+      "title": "Misteri Penghancur Tempe Bacem di Tengah Kerumunan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.551040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-penyakit-karangan.md",
+      "title": "Misteri Epidemi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.551040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-penyu.md",
+      "title": "Penyu yang Menghisap Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.552065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-perang-makanan.md",
+      "title": "Perang Tempe Bacem di Festival Kuliner",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.552065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Tempe Bacem Terlarang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.553089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perbaikan-jalan.md",
+      "title": "Kontraktor Jalan dan Tempe Bacem Bersejarah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.553089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Tempe Bacem yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.554114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Tempe Bacem dan Persimpangan Jalan yang Absurditasnya Tak Tertandingi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.554114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-perikanan.md",
+      "title": "Misteri Resep Rahasia Tempe Bacem di Tengah Lautan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.555249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-perisa-makanan-buatan.md",
+      "title": "Perang Tempe Bacem di Balik Rasa Buatan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.556309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perjalaman-antariksa.md",
+      "title": "Bencana Tempe Bacem di Kapal Luar Angkasa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.557353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perjalanan-darat.md",
+      "title": "Perjalanan Darat Tempe Bacem dan Misteri Restoran Lintas Provinsi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.557353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-perjalanan-laut.md",
+      "title": "Petualangan Tempe Bacem di Laut Lepas",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.558366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-perjalanan-udara.md",
+      "title": "Maskapai Bacem Airways dan Misteri Kabin Kelas Ekonomi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.558366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-permainan-kartu.md",
+      "title": "Persekutuan Tempe Bacem dan Raja Sekop",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.559382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-permainan-sulap.md",
+      "title": "Misteri Tempe Bacem dan Pesulap dengan Trik yang Gagal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.560409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-permainan-ular-tangga.md",
+      "title": "Kejuaraan Tempe Bacem Nasional dan Strategi Ular-Tangga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.560409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-permen-coklat.md",
+      "title": "Klub Rahasia Tempe Bacem dan Permen Coklat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.561460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-permen-rasa-baru.md",
+      "title": "Ketika Tempe Bacem Bertemu Permen Rasa Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.561460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-persaingan-antar-kementrian.md",
+      "title": "Tempe Bacem dan Konspirasi Besar di Balik Meja Rapat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.562485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Tempe Bacem dan Ayam Berbulu Sisik Ikan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.562485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Tempe Bacem Transgenik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.563515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pesawat-antik.md",
+      "title": "Misteri Tempe Bacem dan Pesawat Antik di Dusun Rengket",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.563515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pesta-tidak-jelas.md",
+      "title": "Ketika Tempe Bacem Menjadi Pusat Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.563515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-peta-dunia.md",
+      "title": "Konspirasi Tempe Bacem Internasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.564540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-petir-menyambar.md",
+      "title": "Tempe Bacem dan Rahasia Sambaran Petir di Warung Bu Lasmi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.564540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-piano.md",
+      "title": "Kompetisi Musik dan Tempe Bacem Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.565564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pikiran.md",
+      "title": "Tempe Bacem dan Pikiran di Balik Konferensi Kuliner Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.565564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pintu-gerbang.md",
+      "title": "Tempe Bacem dan Kunci Gerbang yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.566589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-piring-terbang.md",
+      "title": "Tempe Bacem dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.566589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pisau.md",
+      "title": "Misteri Pisau dan Tempe Bacem yang Tak Terduga",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.567619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pistol-air.md",
+      "title": "Operasi Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.567619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pizza.md",
+      "title": "Perseteruan Epik di Antara Tempe Bacem dan Pizza",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.568644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-plester-luka.md",
+      "title": "Misteri Tempe Bacem yang Membingungkan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.568644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pohon-tertinggi.md",
+      "title": "Misteri Tempe Bacem dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.569668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-politik-nasional.md",
+      "title": "Tempe Bacem dan Intrik Politik Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.570733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-pomade.md",
+      "title": "Misteri Tempe Bacem yang Mengilap",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.571846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman dan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.572917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-printer-makanan-3D.md",
+      "title": "Revolusi Tempe Bacem dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.572917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-procrastination.md",
+      "title": "Tempe Bacem dan Seni Menunda-nunda yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.573921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-protein-shake.md",
+      "title": "Kompetisi Kuliner dengan Aturan Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.574938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-pupuk-kandang.md",
+      "title": "Revolusi Kuliner di Ladang Pupuk",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.574938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-putri-duyung.md",
+      "title": "Legenda Tempe Bacem dan Putri Duyung di Warung Pesisir",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.575998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-rakit.md",
+      "title": "Misteri Tempe Bacem dan Rakit yang Terlalu Hebat untuk Dunia Ini",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.577044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rambu-lalu-lintas-baru.md",
+      "title": "Tempe Bacem dan Misteri Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.578071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rambut-palsu.md",
+      "title": "Kompetisi Mewarnai Tempe Bacem Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.579077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ramuan-minuman.md",
+      "title": "Dilema Tempe Bacem dan Ramuan Rahasia Klub Minuman",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.579077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ransum-makanan.md",
+      "title": "Tempe Bacem, Ransum, dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.580089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rasa-malas.md",
+      "title": "Misteri Tempe Bacem yang Hilang di Tengah Kemalasan Kolektif",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.581093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-rasa-penasaran.md",
+      "title": "Misteri Tempe Bacem: Penyebab dari Semua Kekacauan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.581093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rasi-bintang.md",
+      "title": "Ramalan Tempe Bacem dan Zodiak yang Terlalu Tepat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.582096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rawa-yang-seram.md",
+      "title": "Misteri Tempe Bacem di Tengah Rawa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.583101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-rejeki-nomplok.md",
+      "title": "Tempe Bacem dan Misteri Rejeki Nomplok di Pasar Kaget",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.583101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-reklamasi-pantai.md",
+      "title": "Tempe Bacem dan Konspirasi Reklamasi Pantai",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.584114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-rempah-rempah.md",
+      "title": "Misteri Tempe Bacem dan Rempah-Rempah yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.585123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rental-kendaraan-aneh.md",
+      "title": "Tempe Bacem dan Revolusi Penyewaan Kendaraan Tersulit di Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.585123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-resep-nenek.md",
+      "title": "Misteri Tempe Bacem Resep Nenek yang Menghilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.586176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-restoran.md",
+      "title": "Restoran Tempe Bacem dan Misteri Resep yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.586176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-ribuan-akun-gmail.md",
+      "title": "Tempe Bacem dan Konspirasi Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.590270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-robot.md",
+      "title": "Tempe Bacem dan Robot yang Lupa Tujuan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.591329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Tempe Bacem yang Mencurigakan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.591329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-rusa.md",
+      "title": "Misteri Rusa dan Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.592362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sambal-pedas.md",
+      "title": "Tempe Bacem dan Sambal Pedas yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.593390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Tempe Bacem yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.598762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Warung Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.599765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-science-fiction.md",
+      "title": "Tempe Bacem dan Misteri Zat Akseleron",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.600768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sejarah.md",
+      "title": "Misteri Resep Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.600768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Tempe Bacem Terlarang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.602007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-selfie.md",
+      "title": "Selfie Tempe Bacem dan Keajaiban Ketidaksengajaan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.603009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-semak-belukar.md",
+      "title": "Rahasia Tempe Bacem yang Terkubur di Semak Belukar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.603009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-semboyan-perusahaan.md",
+      "title": "Tempe Bacem dan Mantra Sukses di Balik Sebuah Bisnis",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.604012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-senapan-mainan.md",
+      "title": "Operasi Bacem dan Senapan Mainan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.605015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-seniman-jalanan.md",
+      "title": "Tempe Bacem dan Revolusi Seni Jalanan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.606020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi di Balik Revolusi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.606020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sepatu-roda.md",
+      "title": "Tempe Bacem dan Sepatu Roda dalam Misi Pasar Minggu",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.607041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sepeda-onthel.md",
+      "title": "Misteri Kampanye Pilkades dan Resep Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.607041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-serangan-hama.md",
+      "title": "Perang Besar Tempe Bacem dan Koloni Belalang Super",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.608044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-serangga.md",
+      "title": "Revolusi Tempe Bacem Hari Sabtu",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.609047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-siaran-radio.md",
+      "title": "Ketika Tempe Bacem Menjadi Wacana Nasional",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.609047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sinar-laser.md",
+      "title": "Tempe Bacem dan Misteri Sinar Laser",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.610053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-singkongubi.md",
+      "title": "Misteri Resep Rahasia di Pasar Pagi",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.611056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sinyal-asap.md",
+      "title": "Tempe Bacem dan Insiden Asap Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.611056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sirkus.md",
+      "title": "Misteri Tempe Bacem di Tengah Sirkus",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.612058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sistem-operasi-DOS.md",
+      "title": "Misteri Tempe Bacem yang Menguasai Komputer DOS",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.613061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sketsa-wajah.md",
+      "title": "Misteri di Balik Tempe Bacem dan Sketsa Wajah",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.613061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-skripsi-mahasiswa.md",
+      "title": "Konspirasi Tempe Bacem dan Skripsi Terlarang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.614066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-soto-jenis-baru.md",
+      "title": "Revolusi Tempe Bacem dan Soto 4D",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.614066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sound-effects.md",
+      "title": "Misteri Bunyi Tempe Bacem di Dapur Pak Karim",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.616073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-spidol-warna.md",
+      "title": "Misteri Spidol Warna dan Fragmentasi Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.616073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur SD dan Misteri Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.617114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kaki di Atas Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.617114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-suara-bising.md",
+      "title": "Misteri Festival Tempe Bacem dan Konser Kompresor",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.618117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-suara-jangkrik.md",
+      "title": "Konspirasi Tempe Bacem dan Orkestra Jangkrik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.619122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sumber-energi.md",
+      "title": "Revolusi Tempe Bacem dan Energi Masa Depan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.619122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-sumpit.md",
+      "title": "Persekutuan Rahasia Tempe Bacem dan Sumpit",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.620125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sungai.md",
+      "title": "Petualangan Tempe Bacem di Sungai Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.621141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-sunyi-senyap.md",
+      "title": "Konspirasi Tempe Bacem di Desa Hening",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.621141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-supermarket.md",
+      "title": "Misteri Tempe Bacem di Aisle 7",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.622144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-supernova-bintang.md",
+      "title": "Tempe Bacem dan Supernova yang Hampir Menghancurkan Segalanya",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.623150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-surat-dalam-botol.md",
+      "title": "Operasi Rahasia Tempe Bacem dan Pesan Misterius di Botol",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.623150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-surplus-panen.md",
+      "title": "Konspirasi Tempe Bacem Surplus dan Komite Rahasia Tahu-Tahu",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.624153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-suvenir-wisata.md",
+      "title": "Misteri Tempe Bacem Legendaris di Pasar Wisata",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.625156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-taman-bunga-liar.md",
+      "title": "Misteri Tempe Bacem yang Tumbuh di Taman Bunga Liar",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.625156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tambak-ikan.md",
+      "title": "Misteri Tempe Bacem di Tambak Ikan Pak Haryono",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.626160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tanaman-karnivora.md",
+      "title": "Misteri Tempe Bacem dan Kompetisi Tanaman Karnivora",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.626160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-tanaman-langka.md",
+      "title": "Misteri Tempe Bacem dan Tanaman Langka di Tepi Hutan Jati",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.627169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Bacem dan Misteri Kedelai Super",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.628174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-tanda-baca-tambahan.md",
+      "title": "Konspirasi Tempe Bacem dan Tanda Baca Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.628174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tanda-tangan.md",
+      "title": "Konspirasi Tempe Bacem dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.629177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tarian-hujan.md",
+      "title": "Misteri Tarian Hujan dan Sekte Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.630180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tas-belanja.md",
+      "title": "Tempe Bacem dan Tas Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.630180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tata-bahasa.md",
+      "title": "Tempe Bacem dan Tata Bahasa dalam Kompetisi Kuliner yang Penuh Intrik",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.631183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-teka-teki.md",
+      "title": "Misteri Resep Rahasia di Warung Mbok Surti",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.632233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-telegram.md",
+      "title": "Telegram Misterius di Balik Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.632233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-telepati.md",
+      "title": "Tempe Bacem Dan Pikiran yang Terbaca Secara Tak Sengaja",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.633238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-telur-mata-sapi.md",
+      "title": "Misteri Sarapan di Warung Bu Jum",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.634242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tenaga-nuklir.md",
+      "title": "Rahasia Nuklir di Balik Tempe Bacem Terenak Sedunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.634242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-teropong.md",
+      "title": "Misteri Tempe Bacem yang Terlihat dari Teropong",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.635245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tersandung.md",
+      "title": "Misteri Tempe Bacem dan Sepatu yang Tak Bersahabat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.635245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-tidur.md",
+      "title": "Lomba Tidur Nasional dan Tempe Bacem Misterius",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.636262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-toko-buku-loak.md",
+      "title": "Misteri Tempe Bacem di Toko Buku Loak",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.637266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tokoh-figuran.md",
+      "title": "Tempe Bacem dan Konspirasi Dapur Tengah Malam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.637266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tempe Bacem dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.638269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-traktiran.md",
+      "title": "Traktiran Tempe Bacem dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.639271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-traktor.md",
+      "title": "Traktor Penggali Misteri di Ladang Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.639271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-trenggiling.md",
+      "title": "Misteri Resep Rahasia Tempe Bacem dan Seekor Trenggiling yang Tersesat",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.640275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-tulisan-sandi.md",
+      "title": "Misteri Resep Rahasia di Balik Warung Tempe Bacem Pak Juro",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.640275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-turis-dari-planet-lain.md",
+      "title": "Ketika Tempe Bacem Menjadi Kunci Diplomasi Antarplanet",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.641280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-udara-pegunungan.md",
+      "title": "Misteri Tempe Bacem Udara Pegunungan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.642284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-ukiran-tangan.md",
+      "title": "Misteri Tempe Bacem dan Ukiran Tangan",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.642284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-vampir.md",
+      "title": "Malam di Warung Tempe Bacem",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.643703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-vitamin-C.md",
+      "title": "Persekutuan Rahasia Tempe Bacem dan Vitamin C",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.644705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-waktu.md",
+      "title": "Kronologi Misteri Tempe Bacem dan Jam Karet",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.644705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-warung-pojok.md",
+      "title": "Konspirasi Pahit Manis di Balik Warung Pojok",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.645741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Tempe Bacem dan Rahasia Purnama",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.646767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-wisata-alam.md",
+      "title": "Ketika Tempe Bacem Menyelamatkan Ekowisata Alam",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.646767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-wisata-kota.md",
+      "title": "Tempe Bacem dan Wisata Kota yang Hampir Mengubah Hidup",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.647800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-zebra.md",
+      "title": "Zebra, Tempe Bacem, dan Misi Kuliner yang Tidak Mungkin",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.648809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-zombie.md",
+      "title": "Tempe Bacem dan Zombie di Tengah Kekacauan Desa",
+      "path": "chatgpt/benda/Tempe Bacem/Tempe-Bacem-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:07.649830+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1756,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1756,
+  "lastUpdated": "2025-05-09T03:24:27.432908+00:00"
+}

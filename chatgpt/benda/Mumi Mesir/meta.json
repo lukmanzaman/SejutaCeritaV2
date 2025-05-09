@@ -1,0 +1,3512 @@
+{
+  "name": "Mumi Mesir",
+  "path": "chatgpt/benda/Mumi Mesir",
+  "files": [
+    {
+      "name": "mumi-mesir-Ayam.md",
+      "title": "Misteri Ayam dan Mumi di Pasar Tradisional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.612061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Balon-Udara.md",
+      "title": "Mumi Mesir dan Balon Udara yang Hampir Meledak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.612061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Ban-Bekas.md",
+      "title": "Rahasia Ban Bekas di Museum Berhantu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.613089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Bantal-Guling.md",
+      "title": "Misteri Mumi dan Kompetisi Bantal Guling Sedunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.613089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Batu-Bata.md",
+      "title": "Misteri Batu Bata Fir'aun yang Membingungkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.614479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Bawang-Putih.md",
+      "title": "Misteri Mumi Mesir yang Takut Bawang Putih",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.615512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Bebek.md",
+      "title": "Bebek Kuno dan Misteri Mumi yang Terkapar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.615512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Beras.md",
+      "title": "Misteri Piramida dan Beras Palsu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.616544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Kutukan Mumi Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.616987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Buku-Catatan.md",
+      "title": "Mumi, Buku Catatan, dan Masalah Manajemen Waktu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.616987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Bunga-Mawar.md",
+      "title": "Rahasia Mumi dan Mawar Penghipnotis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.618000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Cendol.md",
+      "title": "Misteri Mumi yang Terjebak di Warung Cendol",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.618564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Cermin.md",
+      "title": "Rahasia Pantulan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.618564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Cokelat-Batangan.md",
+      "title": "Kafe Cokelat dan Kutukan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.618564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Daftar-belanja.md",
+      "title": "Rahasia Mumi dan Daftar Belanja yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.619565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.619565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Donat.md",
+      "title": "Donat, Mumi, dan Rahasia Kebangkitan yang Mengenyangkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.619565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Drama-Radio.md",
+      "title": "Mumi di Studio Radio dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.621521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Ember-air.md",
+      "title": "Ember Air dan Rahasia Mumi Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.621521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Gamelan.md",
+      "title": "Gamelan untuk Sang Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.621521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Gelas.md",
+      "title": "Rahasia Serbet Kuno di Kafe Pyramid Kring",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.622523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Gudang.md",
+      "title": "Gudang Rahasia dan Mumi yang Tidak Sengaja Bangkit",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.623268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Halaman-rumah.md",
+      "title": "Misteri Mumi dan Halaman yang Suka Mencuri Perhatian",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.623268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Ikan-tuna.md",
+      "title": "Misteri Mumi Mesir dan Ikan Tuna yang Tidak Sengaja Terjebak di Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.623268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Jalan-Setapak.md",
+      "title": "Mumi di Jalan Setapak Misteri",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.624271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Jam-Dinding.md",
+      "title": "Mumi, Jam Dinding, dan Kesalahan Arkeologis yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.624271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Jendela.md",
+      "title": "Misteri Jendela dan Mumi yang Punya Tiket Kereta Api",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.625439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Jeruk.md",
+      "title": "Mumi Jeruk dan Misteri Museum Tropis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.625439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kacang.md",
+      "title": "Misteri Mumi dan Kacang yang Mengubah Dunia Arkeologi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.625439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kalkulator.md",
+      "title": "Rahasia Angka-Angka Abadi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.626678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kambing.md",
+      "title": "Misteri Terakhir di Museum Paleontologi dan Peternakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.626678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kasur.md",
+      "title": "Misteri Mumi di Kasur Mewah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.627679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kebun-binatang.md",
+      "title": "Misteri Mumi Mesir di Kebun Binatang Lokal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.628092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Keju.md",
+      "title": "Misteri Keju Firaun dan Kebangkitan Mumi di Kairo Selatan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.628092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kendi-Tanah-Liat.md",
+      "title": "Penemuan Mumi dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.629094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kentang-Goreng.md",
+      "title": "Misteri Mumi dan Restoran Cepat Saji Alexandria",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.629094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kerajinan-tangan.md",
+      "title": "Mumi, Benang Wol, dan Misteri di Balik Warna Neon",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.629094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Keranjang.md",
+      "title": "Misteri Keranjang dan Mumi Penjaga Toko",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.630656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kereta-Api.md",
+      "title": "Rahasia Mumi di Gerbong Tengah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.630656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kertas.md",
+      "title": "Rahasia Mumi dan Kertas Paling Berharga di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.631657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kipas-Angin.md",
+      "title": "Konspirasi Angin di Museum Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.632057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Konspirasi Mumi Mesir di Kafe Tepi Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.632057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Korek-Api.md",
+      "title": "Misteri Korek Api di Museum Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.632057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Kue-lebaran.md",
+      "title": "Antara Mumi, Kue Nastar, dan Kompetisi Internasional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.633060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok Firaun dan Mumi yang Salah Paham",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.633060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Lampu-Minyak.md",
+      "title": "Misteri Mumi dan Lampu Minyak yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.634229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Lem-Uhu.md",
+      "title": "Misteri Perekat Abadi di Museum Nasional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.634229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Lilin.md",
+      "title": "Misteri Lilin Kuno dan Mumi yang Malu-Malu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.634229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Lonceng.md",
+      "title": "Misteri Lonceng Pharaonic dan Klub Sejarah Malam Hari",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.635881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Madu-Murni.md",
+      "title": "Misi Rahasia Madu Sang Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.635881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Mainan-Anak-anak.md",
+      "title": "Mumi di Balik Toko Mainan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.635881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Mangga.md",
+      "title": "Mumi Mesir dan Misteri Mangga yang Sangat Manis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.636883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Meja.md",
+      "title": "Misteri Gaya Mesir di Meja Konferensi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.637663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Menu-sarapan.md",
+      "title": "Mumi Mesir dan Sarapan Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.637663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Mie-Instan.md",
+      "title": "Konspirasi Mie Instan di Balik Kebangkitan Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.637663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Nanas-Kaleng.md",
+      "title": "Misteri Mumi dan Nanas Kaleng",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.638665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Nyamuk.md",
+      "title": "Mumi Mesir dan Nyamuk yang Berambisi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.638665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Obeng.md",
+      "title": "Misteri Mumi dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.639854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Oreo.md",
+      "title": "Misteri Biskuit di Tengah Gurun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.639854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Pakan-Ternak.md",
+      "title": "Mumi Mesir dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.639854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Paku.md",
+      "title": "Misteri Paku yang Merekatkan Peradaban",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.641111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Panci.md",
+      "title": "Mumi Mesir dan Panci yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.641111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Patung.md",
+      "title": "Misteri Mumi dalam Museum Tanpa Pendingin Udara",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.641111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Pelelangan.md",
+      "title": "Lelang Mumi dan Kegagalan Arkeolog Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.642427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Permen-Karet.md",
+      "title": "Misteri Mumi dan Permen Karet yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.642427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Piring.md",
+      "title": "Misteri Mumi Mesir dan Piring Antik yang Tak Pernah Kotor",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.643429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Pisang.md",
+      "title": "Misteri Pisang Firaun yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.643429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Pohon-kelapa.md",
+      "title": "Misteri Kelapa di Gurun Pasir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.644429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar dan Mumi yang Tidak Sengaja Terbangun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.644429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar dan Mumi yang Lapar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.644429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Sabun.md",
+      "title": "Mumi Sabun dan Misteri Terlarang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.644429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Firaun yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.645861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sapi.md",
+      "title": "Misteri Mumi dan Sapi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.645861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sapu-Lidi.md",
+      "title": "Misteri Klub Sapu Bersih di Piramida Gading",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.647106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang di Piramida Kelaparan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.647106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Selang-Air.md",
+      "title": "Mumi Mesir dan Selang Air yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.648244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Semangka.md",
+      "title": "Misteri Semangka di Makam Anubis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.648244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sendok-garpu.md",
+      "title": "Misteri Mumi yang Menyukai Sendok Garpu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.649453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sepatu.md",
+      "title": "Rahasia Museum dan Sepatu Berlapis Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.649862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Setrika.md",
+      "title": "Misteri Setrika Firaun yang Menyetrika Sejarah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.649862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sikat-Gigi.md",
+      "title": "Misteri Mumi dan Sikat Gigi Berukir Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.650834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Sisir.md",
+      "title": "Misteri Sisir Firaun yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.651344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sofa.md",
+      "title": "Rahasia Sofa yang Terlupakan di Balik Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.651822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sosis.md",
+      "title": "Konspirasi Sosis di Museum Pharaoh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.652298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Sprei.md",
+      "title": "Misteri Sprei yang Tak Pernah Tercuci",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.652298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Susu-Kaleng.md",
+      "title": "Misteri Mumi Susu Kaleng",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.652298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Membungkus Rahasia Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.653457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Mumi yang Tersesat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.654174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Teh-Hijau.md",
+      "title": "Klub Teh Hijau dan Kasus Mumi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.654654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Telur-Asin.md",
+      "title": "Telur Asin di Balik Kutukan Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.655369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Tempe-Bacem.md",
+      "title": "Rahasia Mumi dan Tempe Bacem di Museum Nasional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.655843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Terompet.md",
+      "title": "Konservator Mumi dan Terompet Penyelamat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.655843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Piramida Terlarang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.655843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-Uang-receh.md",
+      "title": "Rahasia Koin yang Membuat Mumi Tertawa",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.657223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Udang-Goreng.md",
+      "title": "Rahasia Resep Udang Goreng Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.657223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Wortel.md",
+      "title": "Misteri Diet Sehat Ramses III",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.658226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-Yoghurt.md",
+      "title": "Rahasia Mumi Mesir dan Keajaiban Yogurt",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.658670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-action-figure.md",
+      "title": "Ketika Mumi Bertemu Action Figure di Ruang Bawah Tanah Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.658670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-akrobat.md",
+      "title": "Akrobat dan Mumi dalam Konspirasi Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.658670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-akuarium.md",
+      "title": "Mumi di Balik Kaca Akuarium",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.660020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-album-foto.md",
+      "title": "Mumi Mesir dan Album Foto Rahasia Keluarga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.660020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-alien-miskroskopis.md",
+      "title": "Konspirasi Kecil di Balik Kain Pembungkus Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.660020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-alternatif-dari-internet.md",
+      "title": "Mumi Mesir dan Jaringan Firaunisme Global",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.661023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-alun-alun.md",
+      "title": "Mumi di Alun-Alun: Misteri yang Mengejar Pagi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.661023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-alur-cerita.md",
+      "title": "Dilema di Balik Perban",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.662395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-anggota-DPR.md",
+      "title": "Mumi Mesir di Gedung Wakil Rakyat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.662395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-angin-ribut.md",
+      "title": "Angin Ribut dan Masalah Mumi di Museum Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.662395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-angin.md",
+      "title": "Rahasia Angin Firaun: Misteri di Balik Bandage Kuno",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.663695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-anjing-laut.md",
+      "title": "Anjing Laut yang Menyukai Hieroglif",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.664087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-arsip-digital.md",
+      "title": "Arsip Digital Firaun dan Pencarian Kata Sandi Abadi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.664572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-arsip-rahasia.md",
+      "title": "Mumi Mesir Pencinta Arsip dan Kasus Kode Rahasia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.665054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-asam-cuka.md",
+      "title": "Misteri Aroma yang Menghidupkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.665522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-asuransi-yang-tidak-umum.md",
+      "title": "Mumi Mesir dan Polis Asuransi yang Menjadi Masalah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.665998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-audisi-superhero.md",
+      "title": "Mumi yang Mencari Pekerjaan Pahlawan Super",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.666507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-awan-mendung.md",
+      "title": "Misteri Hujan yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.666507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ayam-goreng.md",
+      "title": "Rahasia Mumi dan Ayam Goreng yang Tak Pernah Dingin",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.667699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-badai-salju.md",
+      "title": "Kutukan Kuno dan Mesin Pembersih Salju",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.668122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bajak-laut.md",
+      "title": "Rahasia Harta Karun yang Salah Paham",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.668122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-baju-baru.md",
+      "title": "Kejadian Lucu di Butik Fashion Pharaoh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.668122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-baju-bekas.md",
+      "title": "Misteri Mumi dan Malapetaka Baju Bekas",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.669410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-baju-hazmat.md",
+      "title": "Operasi Mumi Modern dan Baju Hazmat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.669410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bakso.md",
+      "title": "Mumi Mesir dan Bakso yang Mengubah Dunia Gastronomi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.669410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-balsem-gosok.md",
+      "title": "Dilema Mumi dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.670413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-banjir.md",
+      "title": "Misteri Jejak Basah di Tengah Gurun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.670413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mumi Mesir dan Kisah Barang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.671776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-barang-retro.md",
+      "title": "Klub Jazz, Mumi, dan Mesin Ketik Klasik",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.672355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-barang-teraneh-yang-dijual-online.md",
+      "title": "Mumi Mesir dan Kursi Pijat Berbentuk Buaya: Sebuah Misteri Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.672355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bayangan.md",
+      "title": "Bayangan yang Hilang di Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.672355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bedak-talkum.md",
+      "title": "Bedak Talkum dan Kutukan Mumi yang Salah Sasaran",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.673357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bekal-makanan.md",
+      "title": "Misi Terselubung Bekal Sandwich di Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.674046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bekal-piknik.md",
+      "title": "Piknik Bersama Mumi dan Sandwich Ayam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.674046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-belalang.md",
+      "title": "Belalang Belalang dan Mumi yang Hobi Menulis Memoar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.674046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-belanja-bulanan.md",
+      "title": "Mumi di Antara Rak Mie Instan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.675048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri di Balik Firaun dan Lubang Hitam Raksasa",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.675048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berenang.md",
+      "title": "Rahasia Kolam Renang Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.676251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berita-dunia.md",
+      "title": "Mumi Mesir dan Konferensi Pers Terheboh di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.676251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berjalan-mundur.md",
+      "title": "Misteri Mumi yang Berjalan Mundur di Museum Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.676251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berkedip.md",
+      "title": "Misteri Berkedipnya Mumi yang Mengubah Sejarah Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.677529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berkemah.md",
+      "title": "Petualangan Tenda dan Perban di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.677529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-berkeringat.md",
+      "title": "Rahasia Besar di Balik Mumi yang Berkeringat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.678531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-berlari.md",
+      "title": "Misteri Pelari Mumi di Taman Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.678531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bernyanyi.md",
+      "title": "Konser Mumi di Tengah Pasar Klewer",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.679255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bersih-bersih-mingguan.md",
+      "title": "Mumi di Apartemen Nomor 207",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.679255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bersin.md",
+      "title": "Kutukan Bersin Mumi dan Dilema Arkeolog Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.680457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-beruang.md",
+      "title": "Misteri Mumi Mesir dan Beruang Siberia di Malam yang Hening",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.680457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bicara-cepat.md",
+      "title": "Konferensi Pers Mumi dengan Segelas Teh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.681316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bintang-jatuh.md",
+      "title": "Misteri Mumi dan Bintang yang Jatuh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.681316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bintang-laut.md",
+      "title": "Petualangan Bintang Laut dan Rahasia Mumi Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.681316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-biografi.md",
+      "title": "Rahasia Mumifikasi yang Terlupakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.682319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bioluminescence.md",
+      "title": "Misteri Cahaya Hijau di Makam Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.683038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-biskuit.md",
+      "title": "Misteri Mumi dan Biskuit Tak Terkalahkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.683038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bisnis-kripto-abal-abal.md",
+      "title": "Strategi Kaya Mendadak Ala Firaun Digital",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.683038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bola-plastik.md",
+      "title": "Mumi Mesir dan Misteri Liga Bola Plastik",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.684461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-bonus-pembelian.md",
+      "title": "Promosi Supermarket dan Misteri Mumi Terkutuk",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.684461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-buah-ara.md",
+      "title": "Rahasia Buah Ara dan Mumi yang Terlupakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.684461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-buah-labu.md",
+      "title": "Misteri Mumi Mesir dan Festival Labu Tahunan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.685690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-buah-segar.md",
+      "title": "Mumi, Mangga, dan Misteri di Balik Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.685690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-budaya-amerika-americana.md",
+      "title": "Mumi Mesir dan Kompetisi Pai Apel di Texas",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.686692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-budaya-jepang.md",
+      "title": "Rahasia Mumi di Balik Kompetisi Sushi Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.686692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-budaya-mesir-kuno.md",
+      "title": "Misteri Mesir Kuno dan Kafe Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.687472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Mumi yang Terjebak Administrasi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.687472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-budaya-viking.md",
+      "title": "Kafe Firaun dan Pertempuran Hidangan Viking",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.687472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Pemakaian Mumi untuk Pemula",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.688473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-bulan-purnama.md",
+      "title": "Malam Purnama dan Kasus Mumi yang Lupa Diri",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.688473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-burung-bangau.md",
+      "title": "Klub Ornithologi dan Kasus Mumi yang Terbangun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.689675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-burung-merak.md",
+      "title": "Misteri Merak di Museum Cleopatra",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.689675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-burung-merpati-pos.md",
+      "title": "Konspirasi Layanan Pos dan Mumi Terakhir Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.689675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-burung-pemakan-bangkai.md",
+      "title": "Klub Mumi Mesir dan Burung Pemakan Bangkai yang Salah Paham",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.690677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-burung-unta.md",
+      "title": "Mumi Mesir dan Burung Unta di Balik Misteri Pasir Berbisik",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.690677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-cabai.md",
+      "title": "Misteri Pedas di Museum Lokal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.691888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Balik Perban",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.691888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-cegukan.md",
+      "title": "Mumi Mesir dan Misteri Cegukan Tak Kunjung Henti",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.692888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Cincin dan Mumi yang Salah Paham",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.692888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-cerita-pendek.md",
+      "title": "Mumi dan Misteri Kaset Panduan Bahasa Hieroglif",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.693949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-cerobong-asap.md",
+      "title": "Kejutan Mumi di Atas Atap",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.694377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu di Balik Balutan Linen",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.694377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-danau.md",
+      "title": "Misteri Danau yang Tidak Mau Basah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.694377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-daur-ulang.md",
+      "title": "Mumi Mesir dan Revolusi Hijau di Tengah Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.695379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-desain-font.md",
+      "title": "Misteri Tipografi Mumi Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.696151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-desain-logo.md",
+      "title": "Perusahaan Branding dan Mumi yang Tidak Pernah Tidur Lagi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.696151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-dinding-tembok.md",
+      "title": "Misteri Renovasi dan Mumi Salah Alamat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.697153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-donasisumbangan.md",
+      "title": "Mumi Mesir dan Sumbangan Amal yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.697153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-dosen-filsafat.md",
+      "title": "Dosen Filsafat yang Kebingungan dengan Seminar Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.697153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-drama-berseri.md",
+      "title": "Misteri Firaun dan Sabun Opera",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.698425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-drama-sekolah.md",
+      "title": "Mumi di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.698425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-drum-alat-musik.md",
+      "title": "Mumi Mesir dan Simfoni Ketukan Takdir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.698425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-ekonomi-global.md",
+      "title": "Mumi Mesir dan Pasar Saham yang Kacau",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.699633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ensiklopedia.md",
+      "title": "Mumi Mesir dan Misteri Ensiklopedia Terlarang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.699633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-es-krim.md",
+      "title": "Mumi Mesir dan Misteri Es Krim Vanila Tercuri",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.700634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-es-teh.md",
+      "title": "Mumi yang Haus di Tengah Pasir Panas",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.700634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-etalase-toko.md",
+      "title": "Rahasia Mumi di Balik Etalase Toko",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.701427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-fairytaledongeng.md",
+      "title": "Pangeran Katak dan Mumi yang Kehilangan Perban",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.701427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-fans-club.md",
+      "title": "Klub Penggemar Mumi dan Misteri Kain Perban",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.702429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-fenomena-pasang-surut.md",
+      "title": "Mumi yang Mengkalkulasi Pasang Surut",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.702429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-film-berbiaya-murah.md",
+      "title": "Produksi Megah dengan Harga Pas-pasan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.702429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-film-kartun.md",
+      "title": "Konspirasi Firaun dan Industri Animasi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.703635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-firaun-mesir.md",
+      "title": "Petualangan Arkeolog yang Tertipu Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.703635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-fosil.md",
+      "title": "Teori Evolusi yang Tergelincir di Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.704635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-funitur-jenis-baru.md",
+      "title": "Sofa Pharaoh dan Rahasia Kursi Berlapis Pasir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.705243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-galaksi-bintang.md",
+      "title": "Misteri Lintasan Bintang dan Mumi yang Bersuara Serak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.705243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-game-komputer.md",
+      "title": "Pengelola Game dan Mumi Pemarah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.706244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gang-kecil.md",
+      "title": "Mumi, Gang Sempit, dan Bisnis Laundry yang Aneh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.706244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-garam-himalaya.md",
+      "title": "Mumi Mesir Dan Kasus Garam Himalaya Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.707328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gas-mulia.md",
+      "title": "Mumi Mesir dan Gas Mulia dalam Sebuah Kejadian Luar Biasa di Laboratorium",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.707328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gaun-malam.md",
+      "title": "Gaun Malam dan Mumi yang Suka Menawar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.708330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gaya-hidup-alternatif.md",
+      "title": "Mumi Yoga dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.708330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut Cleopatra yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.709414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gedung-bertingkat.md",
+      "title": "Mumi di Lantai 108",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.709414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gelembung-sabun.md",
+      "title": "Misteri Mumi yang Terjebak di Pabrik Sabun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.710415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-geografi.md",
+      "title": "Peta Kuno dan Mumi yang Kelebihan Ambisi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.710415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gerakan-lambat.md",
+      "title": "Mumi Mesir dan Rahasia Gerakan Lambat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.711166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gerhana-bulan.md",
+      "title": "Mumi Mesir dan Gerhana Bulan di Malam Festival Kebab",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.711166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gerimis.md",
+      "title": "Hujan Gerimis di Antara Bandage dan Peninggalan Kuno",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.711166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gitar.md",
+      "title": "Konser Rock yang Menghidupkan Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.712334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Para Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.712931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-gosip-selebriti.md",
+      "title": "Konspirasi Mumi dan Skandal Hollywood",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.712931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gunung-berapi.md",
+      "title": "Mumi yang Salah Tempat di Zaman yang Salah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.713933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-halilintar.md",
+      "title": "Konferensi Mumi dan Listrik: Sebuah Kisah tentang Halilintar dan Kekacauan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.713933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-halte-bus.md",
+      "title": "Mumi Mesir dan Halte Bus yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.714796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-hantu.md",
+      "title": "Misteri Mumi di Museum Tengah Malam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.715286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-harapan.md",
+      "title": "Rahasia Harapan di Kuil Terlupakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.715286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-harmonika.md",
+      "title": "Misteri Mumi dan Harmonika Ajaib",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.716289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-harta-karun.md",
+      "title": "Ketika Mumi Memiliki Pengacara",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.716289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-helm.md",
+      "title": "Helm Emas dan Kutukan Mumi yang Salah Sasaran",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.717318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-hewan-purba.md",
+      "title": "Misteri Fosil Mumi dan Kadal Raksasa di Balik Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.717318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-hujan-es.md",
+      "title": "Mumi Mesir di Tengah Hujan Es",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.718364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-hukum-fisika.md",
+      "title": "Kafe Firaun dan Misteri Gravitasi Bandel",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.718364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Firaun dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.718364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-hutan-lebat.md",
+      "title": "Mumi yang Tersesat di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.719366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-hutan-yang-lebat.md",
+      "title": "Misteri Mumi Mesir di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.720097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-ikan-asin.md",
+      "title": "Misteri Aroma Formalin dan Ikan Asin",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.720097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-ikan-hias.md",
+      "title": "Misteri Kolam Teratai dan Mumi yang Lapar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.720097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ikan-hiu.md",
+      "title": "Misteri Mumi Mesir dan Hiu yang Terjebak di Akuarium Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.721321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-ikan-mas.md",
+      "title": "Misteri Kolam Kairo",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.721321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-isi-dompet.md",
+      "title": "Misteri Dompet Hilang dan Kutukan Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.722482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Mumi yang Lapar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.722482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-isyarat-tangan.md",
+      "title": "Kursus Tarot Mumi dan Seni Komunikasi dengan Gerakan Tangan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.722482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-iuran-warga.md",
+      "title": "Misteri Iuran Warga dan Bangkitnya Mumi di Kompleks Mawar Indah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.723905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-jalan-buntu.md",
+      "title": "Misteri Mumi Mesir dan Jalan Buntu yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.723905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-jasa-pencucian.md",
+      "title": "Mumi Mesir dan Drama Mesin Cuci: Sebuah Kisah Sabun Tidak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.723905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-jejak-kaki.md",
+      "title": "Misteri Mumi yang Jejaknya Tak Pernah Lurus",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.725378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-joged-dangdut.md",
+      "title": "Mumi Mesir dan Fenomena Joged Dangdut yang Menggegerkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.725378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-junk-food.md",
+      "title": "Rahasia Mumi dan Burger yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.726484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Mumi yang Salah Kirim",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.727023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kacamata-baca.md",
+      "title": "Misteri Lensa Cleopatra",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.727873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kacamata.md",
+      "title": "Misteri Arkeolog yang Tak Sadar Dirinya Rabun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.728672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi di Ruang Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.729241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kamus.md",
+      "title": "Mumi yang Terobsesi dengan Kamus",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.729241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kantin-sekolah.md",
+      "title": "Mumi Mesir dan Revolusi Gorengan Kantin",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.729241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Mumi yang Resah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.730487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kapal-karam.md",
+      "title": "Misteri Mumi Mesir di Dasar Laut",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.730487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kapal-pesiar.md",
+      "title": "Misteri Mumi di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.731908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kapal-selam.md",
+      "title": "Ekskursi Mumi dan Kapal Selam yang Salah Kaprah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.732459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-karakter-NPC.md",
+      "title": "Petualangan Arkeolog dan Pemandu NPC di Antara Mumi yang Sedang Mogok Kerja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.732459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kaset-pita.md",
+      "title": "Misteri Mumi dan Kaset Pita Rahasia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.733399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-keadaan-distopia.md",
+      "title": "Penjual Falafel dan Mumi di Tengah Kota Distopia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.733399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-keadaan-utopia.md",
+      "title": "Mumi Mesir dan Klub Kebugaran Utopia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.734390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kebahagiaan.md",
+      "title": "Rahasia Kebahagiaan Mumi dan Panduan Hidup yang Tidak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.734390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak Baru dan Mumi yang Mengeluh",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.734390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kebingungan.md",
+      "title": "Kebingungan di Balik Tirai Pasir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.735759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kebosanan.md",
+      "title": "Kebosanan di Antara Balutan Linen",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.736304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kebun-sayur.md",
+      "title": "Mumi Koprol di Tengah Ladang Kol",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.736304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kecambah.md",
+      "title": "Misteri Mumi dan Kecambah Aneh di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.736304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kedinginan.md",
+      "title": "Mumi Kedinginan dan Misteri Pemanas Sentral",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.737766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kegalauan.md",
+      "title": "Misteri Mumi dan Kegalauan Seorang Resepsionis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.737766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kegiatan-merambah-pantai.md",
+      "title": "Mumi Mesir dan Keajaiban Pantai Pasir Beku",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.738847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kehabisan-persediaan.md",
+      "title": "Drama di Dunia Arkeologi: Mumi dan Persediaan yang Sirna",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.738847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kehausan.md",
+      "title": "Mumi, Air Mineral, dan Kehidupan Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.739852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kehidupan-santai.md",
+      "title": "Liburan Santai Bersama Mumi yang Kebetulan Bangkit",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.739852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kekenyangan.md",
+      "title": "Mumi yang Terjebak di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.740873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kelaparan.md",
+      "title": "Sekte Mumi dan Diet Ketat 3000 Tahun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.741397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kelelawar.md",
+      "title": "Misteri Kelelawar dan Kutukan Mumi di Balik Restoran 24 Jam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.741397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang Firaun dan Gulingan Pasir Abadi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.742466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kendang-alat-musik.md",
+      "title": "Konspirasi Kendang Kuno di Pameran Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.742466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kepanasan.md",
+      "title": "Mumi Mesir dan Misteri Mesin Pendingin",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.743468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kepiting.md",
+      "title": "Kepiting, Mumi, dan Konferensi Tidak Sengaja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.743468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang Firaun dan Mumi yang Tak Bisa Tidur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.743468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-keripik.md",
+      "title": "Keripik Anubis dan Kasus Mumi yang Tidak Mau Tidur Lagi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.744713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kerupuk.md",
+      "title": "Misteri Kerupuk Terlarang di Museum Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.744713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kesepian.md",
+      "title": "Mumi yang Mencari Teman di Era Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.744713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kisah-petualangan.md",
+      "title": "Mumi yang Tidak Sengaja Menjadi Pemandu Wisata",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.746104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kliping-berita.md",
+      "title": "Mumi Mesir dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.746104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-koboi.md",
+      "title": "Duel di Tengah Gurun: Antara Firaun dan Lasso",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.747107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-koleksi-perangko.md",
+      "title": "Klub Mumi dan Perangko Rahasia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.747516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kombinasi-warna.md",
+      "title": "Mumi, Warna, dan Konspirasi Tak Terduga di Balik Pameran Seni",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.747516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-komputer-kuantum.md",
+      "title": "Mumi Mesir yang Tertunda Quantum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.748518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kopi-instan.md",
+      "title": "Misteri Kafe Mumi dan Kopi Instan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.748518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kosmetik.md",
+      "title": "Rahasia Kecantikan Cleopatra",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.748518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Mumi yang Mengelola Administrasi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.749776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kriteria-barang-mewah.md",
+      "title": "Mumi Mesir dan Sandal Kulit Buaya Seharga 50 Juta",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.749776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kuda-terbang.md",
+      "title": "Misteri Mumi yang Terbang Bersama Pegasus",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.750957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kuliner-ekstrim.md",
+      "title": "Makanan Rahasia di Piramida Kuno",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.750957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-kunang-kunang.md",
+      "title": "Misteri Proyek Cahaya Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.751943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kura-kura.md",
+      "title": "Mumi Mesir dan Kura-Kura: Sebuah Petualangan Arkeologi yang Terpeleset",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.751943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Empuk di Museum Arkeologi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.752961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lagu-pengantar-tidur.md",
+      "title": "Mumi Mesir dan Lullaby di Tengah Malam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.752961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi dan Mumi yang Malang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.752961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lapangan-kosong.md",
+      "title": "Mumi di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.754354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lauk-pauk.md",
+      "title": "Mumi Mesir dan Kasus Rendang yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.754354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-laut-dalam.md",
+      "title": "Mumi Mesir dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.755466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lelucon.md",
+      "title": "Misteri Layanan Laundry Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.755466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-lemari-besi.md",
+      "title": "Misteri Mumi dan Lemari Besi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.756457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-libur-panjang.md",
+      "title": "Mumi Mesir Mencari Liburan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.756457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lorong-bawah-tanah.md",
+      "title": "Kejadian Aneh di Lorong Bawah Tanah Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.757398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri Mumi yang Bingung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.757398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-lukisan-gua.md",
+      "title": "Misteri Klub Arkeolog yang Terlalu Semangat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.758317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-lumba-lumba.md",
+      "title": "Operasi Rahasia di Laut Merah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.758317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-lupa.md",
+      "title": "Misteri Mumi yang Kehilangan Ingatan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.759469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-makan.md",
+      "title": "Restoran Unik Dengan Menu Dari Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.759469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-makanan-fermentasi.md",
+      "title": "Mumi yang Berbisnis Kimchi: Sebuah Petualangan Arkeogastronomis",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.759469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mandi.md",
+      "title": "Rahasia Sabun Cleopatra di Tengah Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.761134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-manusia-masa-depan.md",
+      "title": "Konspirasi Firaun dan Tukang Delivery Masa Depan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.761134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-manusia-purba.md",
+      "title": "Ketika Mumi Mesir Bertemu Manusia Purba di Gua Salah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.762194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-marketing.md",
+      "title": "Rahasia Pemakaman yang Jadi Kampanye Pemasaran Viral",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.762694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-martabak.md",
+      "title": "Misteri Martabak dan Mumi yang Tidak Lapar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.762694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mata-uang-kuno.md",
+      "title": "Misteri Mumi yang Memesan Dua Puluh Lima Koin Perak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.763602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-matahari-terbenam.md",
+      "title": "Misteri Mumi di Pantai Matahari Terbenam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.763602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-matahari-terbit.md",
+      "title": "Matahari Terbit dan Mumi yang Terjebak di Era Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.763602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-matematika.md",
+      "title": "Mumi Mesir yang Alergi Terhadap Angka 7",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.764929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-memasak.md",
+      "title": "Rahasia Resep Abadi Mumi Mesir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.764929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-membaca-terbalik.md",
+      "title": "Fenomena Mumi Baca Terbalik di Perpustakaan Alexandria Baru",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.765906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-membaca.md",
+      "title": "Perpustakaan Rahasia Firaun dan Misteri Buku Tak Terbaca",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.766402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mengantuk.md",
+      "title": "Ketika Mumi Memutuskan untuk Tidur Siang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.766402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mengetik.md",
+      "title": "Rahasia Tombol F3 dan Mumi yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.767404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-menguap-ngantuk.md",
+      "title": "Mumi yang Menguap dan Misteri Museum Tengah Malam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.767404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mental-baja.md",
+      "title": "Mumi Mesir dan Kebijakan Mental Baja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.768521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-mikroskop.md",
+      "title": "Misteri Mumi dan Mikroskop yang Tidak Bisa Fokus",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.768521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-mimpi-buruk.md",
+      "title": "Mumi Mesir dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.769952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-mimpi.md",
+      "title": "Mumi Mesir dan Misteri Seminar Tidur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.770442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-miniatur-hewan-plastik.md",
+      "title": "Rahasia Mumi yang Terjebak di Pameran Miniatur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.770925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-minuman-non-alkohol.md",
+      "title": "Kafe Firaun dan Rahasia Soda Papirus",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.770925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-minuman-soda.md",
+      "title": "Mumi Mesir dan Soda yang Tak Pernah Berhenti Berbuih",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.771926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-minyak-angin.md",
+      "title": "Misteri Mumi yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.772256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-monitor-CRT-hitam-putih.md",
+      "title": "Mumi Firaun dan Monitor CRT yang Menantang Logika",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.772256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-msg-monosodium-glutamat.md",
+      "title": "Misteri Mumi Mesir dan Rahasia MSG",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.773258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-musik-instrumental.md",
+      "title": "Konser Rahasia Raja Ramses",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.773258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-musim-gugur.md",
+      "title": "Musim Gugur dan Mumi yang Terjebak di Festival Labu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.773258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-nada-musik.md",
+      "title": "Konser Mumi di Balik Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.774606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-nafsu-makan.md",
+      "title": "Misteri Mumi Kelaparan di Tengah Bazaar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.774606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-nasi.md",
+      "title": "Misteri Mumi Mesir dan Nasi Keramat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.775493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-naskah-kuno.md",
+      "title": "Misteri Mumi yang Tidak Suka Kafein",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.775493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-nelayan.md",
+      "title": "Nelayan dan Mumi yang Terjebak di Perahu Sempit",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.776381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-nostalgia.md",
+      "title": "Klub Nostalgia dan Mumi yang Lupa Waktunya",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.776381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-novel-klasik.md",
+      "title": "Petualangan Klub Bacaan dan Mumi yang Tersesat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.777277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-obat-batuk-sirup.md",
+      "title": "Mumi, Sirup Batuk, dan Konspirasi Mint-Choco",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.777277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-obat-nyamuk.md",
+      "title": "Persekongkolan Para Mumi dan Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.777277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-olahraga-tinju.md",
+      "title": "Petinju, Mumi, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.778610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-otak-yang-cerdas.md",
+      "title": "Misteri Mumi Mesir dan Otak di Balik Penemuan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.778610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lintasan Pasir dan Seekor Mumi yang Terlupakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.779640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-papan-reklame.md",
+      "title": "Misteri Mumi di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.780142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-paracetamol.md",
+      "title": "Mumi, Paracetamol, dan Seminar Medis yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.780845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pasar-tradisional.md",
+      "title": "Rahasia Mumi dan Pasar Tradisional yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.780845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pedang-plastik.md",
+      "title": "Mumi, Pedang Plastik, dan Kasus Kebetulan yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.781762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pejalan-kaki.md",
+      "title": "Misteri Firaun di Trotoar Kota",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.781762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pelangi-sore.md",
+      "title": "Wisata Mumi dan Festival Pelangi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.781762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pembaca-berita.md",
+      "title": "Mumi di Studio Berita",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.782764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-penemuan-bersejarah.md",
+      "title": "Misteri Syal Firaun dan Arkeolog yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.783839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pengetahuan-trivia.md",
+      "title": "Misteri Mumi yang Pandai Berdebat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.783839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-penggemukan-ternak.md",
+      "title": "Mumi Mesir dan Misteri Peternakan Sapi Super",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.784735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-penghuni-apartemen.md",
+      "title": "Mumi di Apartemen Nomor 42",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.784735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-penghuni-gua.md",
+      "title": "Klub Riset Arkeologi dan Kesalahpahaman Sejarah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.785639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-penjual-kaki-lima.md",
+      "title": "Misteri Bandage dan Bakso Kaki Lima",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.785639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-penyakit-karangan.md",
+      "title": "Mumi Batuk Misterius di Ruang Penyimpanan Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.786598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-penyu.md",
+      "title": "Penyu, Mumi, dan Museum yang Salah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.786598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-perang-makanan.md",
+      "title": "Mumi Mencari Cupcake",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.786598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Museum yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.787843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-perbaikan-jalan.md",
+      "title": "Mumi Mesir dan Lubang Pothole yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.787843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Kebangkitan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.788892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Mumi dan Labirin Jalan Raya yang Membingungkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.788892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-perikanan.md",
+      "title": "Mumi Mesir dan Industri Perikanan Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.789826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-perisa-makanan-buatan.md",
+      "title": "Mumi Mesir dan Keajaiban Rasa Buatan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.789826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-perjalaman-antariksa.md",
+      "title": "Misi Firaun ke Planet Pasir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.790723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-perjalanan-darat.md",
+      "title": "Mumi Mesir dan Misteri Bus Pariwisata yang Hilang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.790723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-perjalanan-laut.md",
+      "title": "Petualangan Mumi Mesir di Lautan Yang Tak Terencana",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.790723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-perjalanan-udara.md",
+      "title": "Misteri Mumi di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.791845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-permainan-kartu.md",
+      "title": "Turnamen Kartu Terselubung di Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.791845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-permainan-sulap.md",
+      "title": "Rahasia Mumi Mesir dan Pesulap Amatir yang Kebingungan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.793298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-permainan-ular-tangga.md",
+      "title": "Ketika Mumi Mesir Bermain Ular Tangga demi Menyelamatkan Warisan Keluarga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.793298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-permen-coklat.md",
+      "title": "Rahasia Manis Firaun dan Coklat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.794237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-permen-rasa-baru.md",
+      "title": "Kembar Misteri di Antara Permen dan Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.794237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-persaingan-antar-kementrian.md",
+      "title": "Rivalitas Serius di Balik Gulungan Kuno",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.794237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-persilangan-hewan-antar-spesies.md",
+      "title": "Mumi Mesir dan Kuda dengan Kepala Ayam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.795556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Botani Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.795556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pesawat-antik.md",
+      "title": "Rahasia di Balik Mesin Terbang Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.795556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pesta-tidak-jelas.md",
+      "title": "Pesta Mumi yang Salah Paham",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.796558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-peta-dunia.md",
+      "title": "Petualangan Peta Dunia dan Mumi yang Terjebak Pajak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.797597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-petir-menyambar.md",
+      "title": "Misteri Tutankhamun dan Fenomena Petir Tak Masuk Akal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.797597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-piano.md",
+      "title": "Konser Paling Sunyi di Lembah Para Raja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.797597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pikiran.md",
+      "title": "Misteri Pikiran dan Kurir Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.798974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pintu-gerbang.md",
+      "title": "Mumi di Balik Pintu Gerbang Eksklusif Kompleks Perumahan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.798974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-piring-terbang.md",
+      "title": "Piring Terbang di Atas Giza",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.800092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pisau.md",
+      "title": "Kursus Tata Boga Misterius di Bawah Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.800092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pistol-air.md",
+      "title": "Mumi, Pistol Air, dan Kompetisi Tahunan di Desa Tiang Pasir",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.800092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-pizza.md",
+      "title": "Rahasia Pizza Firaun yang Terkubur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.801094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-plester-luka.md",
+      "title": "Misteri Mumi dan Plester Luka Supermarket",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.801094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pohon-tertinggi.md",
+      "title": "Misteri Mumi dan Pohon yang Tidak Terlalu Pendek",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.802411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-politik-nasional.md",
+      "title": "Konspirasi Mumi dan Debat Anggaran Nasional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.802411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pomade.md",
+      "title": "Salon Mumi Terbaik di Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.802411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-poster-pengumuman.md",
+      "title": "Poster Lowongan dan Mumi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.803411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-printer-makanan-3D.md",
+      "title": "Mumi, Printer 3D, dan Sandwich Kuno",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.804165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-procrastination.md",
+      "title": "Mumi Mesir dan Seni Menunda-nunda: Sebuah Petualangan di Ruang Arsip",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.804165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-protein-shake.md",
+      "title": "Rahasia Nutrisi Mumi dan Protein Shake Zaman Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.805167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-pupuk-kandang.md",
+      "title": "Misteri Bau Mumi di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.805523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-putri-duyung.md",
+      "title": "Pertemuan Rahasia di Oasis Palsu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.806414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rakit.md",
+      "title": "Operasi Rahasia Rakit Nil",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.806414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rambu-lalu-lintas-baru.md",
+      "title": "Lalu Lintas dan Mumi yang Salah Jalan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.806414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Balik Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.807813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ramuan-minuman.md",
+      "title": "Rahasia Minuman Abadi di Balik Museum Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.807813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ransum-makanan.md",
+      "title": "Misteri di Balik Kantin Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.808815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-rasa-malas.md",
+      "title": "Mumi Mesir yang Tak Ingin Bangun Lagi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.809203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rasa-penasaran.md",
+      "title": "Misteri Mumi di Ruang Staf Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.809203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rasi-bintang.md",
+      "title": "Konstelasi Mumi dan Rahasia Horoskop Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.810131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rawa-yang-seram.md",
+      "title": "Misteri Mumi dan Rawa yang Terlalu Lembab",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.810131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rejeki-nomplok.md",
+      "title": "Kutukan Mumi dan Lotre Salah Cetak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.810131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-reklamasi-pantai.md",
+      "title": "Misteri Pasir Pindahan dan Mumi Berdaya Guna",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.811420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-rempah-rempah.md",
+      "title": "Misteri Kunyit di Balik Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.811965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rental-kendaraan-aneh.md",
+      "title": "Mumi Mesir di Balik Setir Tuk Tuk",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.813138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Mumi yang Gelisah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.813138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-restoran.md",
+      "title": "Misteri Menu Rahasia Restoran Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.814140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-ribuan-akun-gmail.md",
+      "title": "Mumi Mesir dan Konspirasi Email Massal",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.814140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-robot.md",
+      "title": "Robot, Mumi, dan Dilema Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.814140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Mumi yang Tidak Sengaja Tersinggung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.815473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-rusa.md",
+      "title": "Rusa dan Mumi di Antara Proyek Restorasi yang Nyaris Berantakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.815473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sambal-pedas.md",
+      "title": "Rahasia Sambal Firaun yang Mengguncang Dunia Arkeologi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.815473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pertemuan Tak Terduga di Museum Arkeologi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.816938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.816938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-science-fiction.md",
+      "title": "Mumi di Lift Antigravitasi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.817787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sejarah.md",
+      "title": "Misteri Mumi dan Keju Parmesan yang Tak Pernah Digali",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.817787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Rahasia Mumi yang Terbongkar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.817787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-selfie.md",
+      "title": "Selfie Terakhir di Piramida Ketiga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.819103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-semak-belukar.md",
+      "title": "Misteri Mumi dan Semak Belukar yang Tidak Mengerti Privasi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.819103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-semboyan-perusahaan.md",
+      "title": "Rahasia Sukses dalam Gulungan Linen",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.820105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-senapan-mainan.md",
+      "title": "Mumi Mesir dan Operasi Senapan Air",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.820105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-seniman-jalanan.md",
+      "title": "Mumi, Seniman Jalanan, dan Misteri Warna Emas",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.821105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Berhak Tinggi di Makam Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.821105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sepatu-roda.md",
+      "title": "Balapan Sepatu Roda di Piramida Giza",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.822178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sepeda-onthel.md",
+      "title": "Misteri Mumi Bersepeda di Desa Kembang Gading",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.822507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-serangan-hama.md",
+      "title": "Kutukan Mumi dan Invasi Tikus Kopts",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.822507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-serangga.md",
+      "title": "Serangga, Mumi, dan Masalah Layanan Restoran",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.823406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-siaran-radio.md",
+      "title": "Mumi Mesir Membaca Ramalan Cuaca",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.823406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sinar-laser.md",
+      "title": "Laser dan Mumi di Balik Pintu Museum",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.823406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-singkongubi.md",
+      "title": "Misteri Resep Rahasia di Balik Mumi dan Singkong",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.824408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sinyal-asap.md",
+      "title": "Misteri Asap di Lembah Raja-Raja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.824408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sirkus.md",
+      "title": "Misteri Sirkus dan Mumi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.825408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sistem-operasi-DOS.md",
+      "title": "Mumi Mesir dan DOS dalam Misteri IT Arkeologi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.825999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sketsa-wajah.md",
+      "title": "Misteri Wajah Mumi yang Tertawa",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.825999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Kutukan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.827001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-soto-jenis-baru.md",
+      "title": "Mumi Mesir dan Soto Nasional yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.827375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sound-effects.md",
+      "title": "Misteri Mumi dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.827375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-spidol-warna.md",
+      "title": "Spidol Warna dan Rahasia Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.827375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Perban yang Hilang di Museum Nasional",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.828377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-suara-atau-jejak-hewan.md",
+      "title": "Misteri Mumi dan Jejak Kucing Raksasa",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.828377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-suara-bising.md",
+      "title": "Misteri Mumi Mesir dan Mesin Pemotong Rumput Tetangga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.829691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-suara-jangkrik.md",
+      "title": "Misteri Pemakaman Terganggu",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.829691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sumber-energi.md",
+      "title": "Misteri Mumi dan Revolusi Energi di Alexandria",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.830692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sumpit.md",
+      "title": "Operasi Rahasia Sumpit Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.830692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-sungai.md",
+      "title": "Sungai yang Membingungkan dan Mumi yang Lupa",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.830692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-sunyi-senyap.md",
+      "title": "Misteri Diam-Diam Mumi dan Keheningan Perpustakaan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.830692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-supermarket.md",
+      "title": "Mumi Mesir dan Rahasia Diskon 90 Persen",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.832036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-supernova-bintang.md",
+      "title": "Supernova di Tengah Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.832036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-surat-dalam-botol.md",
+      "title": "Surat dalam Botol dan Kutukan Mumi yang Salah Alamat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.833367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-surplus-panen.md",
+      "title": "Klub Panen Agung dan Misteri Mumi Terselubung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.833367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-suvenir-wisata.md",
+      "title": "Suvenir Termahal dan Mumi yang Tersinggung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.833367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-taman-bunga-liar.md",
+      "title": "Mumi di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.834637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tambak-ikan.md",
+      "title": "Misteri Mumi dan Tambak Ikan di Desa Kecil",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.835129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tanaman-karnivora.md",
+      "title": "Kebun Botani Firaun dan Misteri Tanaman Karnivora",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.835129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tanaman-langka.md",
+      "title": "Klub Botani dan Kasus Mumi yang Menanam",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.836123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kegemparan Mumi dan Tempe GMO",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.836123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tanda-baca-tambahan.md",
+      "title": "Misteri Buku Tata Bahasa di Piramida Ketiga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.837125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tanda-tangan.md",
+      "title": "Misteri Kontrak Mumi yang Tak Terduga",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.837125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tarian-hujan.md",
+      "title": "Mumi Mesir dan Ritual Hujan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.838125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tas-belanja.md",
+      "title": "Mumi Mesir dan Tas Belanja yang Dikira Artefak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.838125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tata-bahasa.md",
+      "title": "Kursus Intensif Bahasa Hieroglif untuk Mumi Modern",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.839137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-teka-teki.md",
+      "title": "Petualangan Misteri di Museum Saat Tutup",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.839137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-telegram.md",
+      "title": "Misteri Telegram dan Mumi yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.839909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-telepati.md",
+      "title": "Mumi Mesir yang Tahu Apa yang Kau Pikirkan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.839909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-telur-mata-sapi.md",
+      "title": "Misteri Sarapan Firaun",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.840911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tenaga-nuklir.md",
+      "title": "Mumi, Nuklir, dan Kue Tart yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.841268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-teropong.md",
+      "title": "Misteri Konspirasi Mumi di Balik Optik",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.841268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tersandung.md",
+      "title": "Misteri Sandungan Mumi di Museum Sore Hari",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.842269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tidur.md",
+      "title": "Mumi Mesir di Bumi yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.842269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-toko-buku-loak.md",
+      "title": "Misteri Mumi di Toko Buku Loak",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.842269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-tokoh-figuran.md",
+      "title": "Tokoh Figuran dan Mumi yang Tak Sengaja Ikut Audisi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.843699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tekel Mesir Mumi dan Tombol Setuju",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.844183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-traktiran.md",
+      "title": "Mumi Mesir dan Traktiran Terheboh di Kafe Cleopatra",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.844183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-traktor.md",
+      "title": "Mumi Mesir dan Traktor Misterius di Ladang Kentang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.845184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-trenggiling.md",
+      "title": "Mumi dan Trenggiling Serta Misteri Syal Sutra Hijau",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.845184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-tulisan-sandi.md",
+      "title": "Sandal Jiplak dan Mumi yang Kebingungan",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.846290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-turis-dari-planet-lain.md",
+      "title": "Misteri Turis Luar Angkasa dan Mumi yang Sibuk",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.846290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-udara-pegunungan.md",
+      "title": "Mumi Mesir di Puncak Pegunungan Bernapas Lega",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.846290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Balik Kebangkitan Mumi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.847787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-vampir.md",
+      "title": "Klub Malam Kairo dan Konflik Abadi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.847787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-vitamin-C.md",
+      "title": "Misteri Jeruk dan Mumi yang Terlalu Sehat",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.847787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-waktu.md",
+      "title": "Waktu dan Mumi di Kafe Pojok Piramida",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.849211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-warung-pojok.md",
+      "title": "Kafe Mumi di Ujung Gang",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.849211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Mumi Mesir dan Klub Penyembah Bulan Purnama",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.850252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-wisata-alam.md",
+      "title": "Petualangan Mumi dan Panduan Wisata yang Bingung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.850758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-wisata-kota.md",
+      "title": "Mumi, Turis, dan Panduan Kota yang Bingung",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.850758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-zebra.md",
+      "title": "Mumi Mesir dan Zebra di Taman Rekreasi Safari",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.851760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi-mesir-zombie.md",
+      "title": "Museum Malam dan Revolusi Pekerja Abadi",
+      "path": "chatgpt/benda/Mumi Mesir/mumi-mesir-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.851760+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1771,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1771,
+  "lastUpdated": "2025-05-09T03:22:51.952579+00:00"
+}

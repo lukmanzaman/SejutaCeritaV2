@@ -1,0 +1,3512 @@
+{
+  "name": "Minuman Soda",
+  "path": "chatgpt/benda/Minuman Soda",
+  "files": [
+    {
+      "name": "minuman-soda-Ayam.md",
+      "title": "Ayam Goreng yang Berbuih dan Misteri Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.783724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Balon-Udara.md",
+      "title": "Balon Udara dan Soda yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.784283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Ban-Bekas.md",
+      "title": "Klub Soda dan Ban Bekas: Sebuah Persekutuan yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.784768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Bantal-Guling.md",
+      "title": "Petualangan Gasifikasi dan Keajaiban Tidur",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.785376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Batu-Bata.md",
+      "title": "Kompetisi Batu Bata Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.785376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Bawang-Putih.md",
+      "title": "Kompetisi Soda Bawang Cup Tidak Resmi di Desa Manggarung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.786413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Bebek.md",
+      "title": "Bebek yang Haus dan Soda yang Tidak Bersalah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.786413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Beras.md",
+      "title": "Konspirasi Bubuk Fizzy di Desa Padi Rimbun",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.787472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Botol-Kaca.md",
+      "title": "Akibat Sebuah Kompetisi Soda yang Terlalu Serius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.788072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Buku-Catatan.md",
+      "title": "Kompetisi Soda dan Catatan Rahasia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.788072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Bunga-Mawar.md",
+      "title": "Kompetisi Minuman Soda dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.789031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Cendol.md",
+      "title": "Eksperimen Fusi Rasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.789031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Cermin.md",
+      "title": "Soda dan Cermin dalam Konspirasi Minuman Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.789956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Cokelat-Batangan.md",
+      "title": "Kompetisi Gastronomi dan Misteri Soda Pancung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.790441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Daftar-belanja.md",
+      "title": "Soda Misterius dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.790441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Dasi-Kupu-kupu.md",
+      "title": "Klub Soda dan Dasi Kupu-Kupu yang Terlalu Serius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.791443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Donat.md",
+      "title": "Kompetisi Donat Bersoda dan Kisah Tragis Pak Cipto",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.791443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Drama-Radio.md",
+      "title": "Fizz FM dan Misteri Soda yang Meledak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.791443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Ember-air.md",
+      "title": "Kompetisi Kuliner Soda Beraroma Ember",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.793003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Gamelan.md",
+      "title": "Kompetisi Inovasi Soda dan Gamelan di Desa Pecutan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.793003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Gelas.md",
+      "title": "Kompetisi Soda Gelas Terbesar di Kota Kecil",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.793893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Gudang.md",
+      "title": "Dilema Soda dan Gudang yang Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.794381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Halaman-rumah.md",
+      "title": "Kompetisi Soda dan Misteri Halaman Berlubang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.794381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Ikan-tuna.md",
+      "title": "Sebotol Soda di Tengah Laut Tuna",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.795319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Jalan-Setapak.md",
+      "title": "Sebuah Penemuan di Jalan Setapak yang Mengguncang Dunia Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.795814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Jam-Dinding.md",
+      "title": "Soda Jam yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.795814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Jendela.md",
+      "title": "Soda, Jendela, dan Konspirasi di Kantor Lantai Tiga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.796816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Jeruk.md",
+      "title": "Sebuah Kompetisi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.796816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kacang.md",
+      "title": "Rahasia Kompetisi Kacang Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.796816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kalkulator.md",
+      "title": "Seminar Kalkulator dan Soda: Sebuah Revolusi Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.798174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kambing.md",
+      "title": "Soda, Kambing, dan Konspirasi Festival Gunung Batu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.798174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kasur.md",
+      "title": "Kesalahpahaman Kasur Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.799086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kebun-binatang.md",
+      "title": "Strategi Soda di Kebun Binatang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.800070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Keju.md",
+      "title": "Akademi Soda dan Keju: Sebuah Revolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.800615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kendi-Tanah-Liat.md",
+      "title": "Keajaiban Minuman Soda dan Kendi Tanah Liat di Desa Tumpak Siring",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.800615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kentang-Goreng.md",
+      "title": "Kompetisi Misterius Menuju Kejayaan Rasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.800615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kerajinan-tangan.md",
+      "title": "Pertemuan Ajaib di Festival Soda dan Kerajinan Tangan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.801989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Keranjang.md",
+      "title": "Kegilaan Kompetisi Keranjang Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.801989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kereta-Api.md",
+      "title": "Konduktor Kereta dan Teori Soda Efervesi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.802992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kertas.md",
+      "title": "Minuman Soda Rahasia dan Konspirasi Kertas Tanpa Akhir",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.803615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Kipas-Angin.md",
+      "title": "Kompetisi Kipas Soda Terhebat di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.803615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Kopi-Bubuk.md",
+      "title": "Revolusi Kopi Soda: Sebuah Ramuan yang Nyaris Membawa Peradaban ke Era Baru",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.804617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Korek-Api.md",
+      "title": "Petualangan Soda dan Korek Api di Toko Serba Ada",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.804981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Kue-lebaran.md",
+      "title": "Soda dan Kue dalam Konspirasi Lebaran",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.805462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Kunci-Gembok.md",
+      "title": "Misteri Soda dan Kunci Gembok",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.805945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Lampu-Minyak.md",
+      "title": "Kompetisi Lampu Minyak dan Soda Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.805945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Lem-Uhu.md",
+      "title": "Strategi Soda dan Lem Uhu yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.806947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Lilin.md",
+      "title": "Minuman Soda, Lilin, dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.806947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Lonceng.md",
+      "title": "Lonceng dan Soda di Balik Revolusi Restoran",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.806947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Madu-Murni.md",
+      "title": "Formula Rahasia Tuan Basri",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.808427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Mainan-Anak-anak.md",
+      "title": "Kompetisi Soda dan Mainan Terhebat Sedunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.808427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Mangga.md",
+      "title": "Konspirasi Mangga dan Soda di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.809228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Meja.md",
+      "title": "Kompetisi Soda dan Meja Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.809228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Menu-sarapan.md",
+      "title": "Perjuangan Soda dan Sarapan di Meja Kafe",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.810133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Mie-Instan.md",
+      "title": "Teori Konspirasi Soda dan Mie Instan di Warung Pak Gino",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.810133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Nanas-Kaleng.md",
+      "title": "Konspirasi Fanta Tropis dan Klub Eksklusif Nanas Kaleng",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.810133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Nyamuk.md",
+      "title": "Ketika Soda dan Nyamuk Bertemu di Laboratorium Tropis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.811417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Obeng.md",
+      "title": "Strategi Minuman Soda dan Obeng untuk Keselamatan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.811417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Oreo.md",
+      "title": "Klub Rahasia Pecinta Soda dan Oreo di Kota Paling Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.812430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Pakan-Ternak.md",
+      "title": "Festival Soda dan Pakan Ternak: Sebuah Kekacauan Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.812430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Paku.md",
+      "title": "Kompetisi Soda dan Paku Internasional yang Luar Biasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.813488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Panci.md",
+      "title": "Persekongkolan Rahasia di Balik Soda dan Panci",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.813488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Patung.md",
+      "title": "Patung di Tengah Kota dan Revolusi Soda yang Tidak Sengaja",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.814818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Pelelangan.md",
+      "title": "Soda dan Misteri Lelang Terkocok",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.815372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Permen-Karet.md",
+      "title": "Kompetisi Minuman Soda dan Permen Karet: Sebuah Kekacauan Berbusa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.816241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Piring.md",
+      "title": "Restoran Soda Berpiring",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.816241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Pisang.md",
+      "title": "Klub Pisang dan Soda: Revolusi Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.816241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Pohon-kelapa.md",
+      "title": "Strategi Soda dan Kelapa untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.817492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Roti-Bakar.md",
+      "title": "Konspirasi Besar Roti Bakar dan Soda Bersoda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.817492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Roti-Tawar.md",
+      "title": "Kompetisi Kuliner Soda dan Roti Tawar yang Mengubah Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.818668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sabun.md",
+      "title": "Rahasia Soda Sabun dan Kompetisi Detergen Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.818668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sandal-Jepit.md",
+      "title": "Festival Soda dan Sandal Jepit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.819719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sapi.md",
+      "title": "Sapi dan Soda dalam Kompetisi Paling Mengguncang Desa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.819719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sapu-Lidi.md",
+      "title": "Kompetisi Minuman Soda dan Seni Kebersihan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.819719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Selai-Kacang.md",
+      "title": "Lomba Minuman Soda dan Selai Kacang di Desa Penuh Kejutan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.821116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Selang-Air.md",
+      "title": "Revolusi Soda Terbesar di Taman Belakang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.821116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Semangka.md",
+      "title": "Festival Semangka dan Insiden Soda Berkarbonasi Terhebat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.822490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Sendok-garpu.md",
+      "title": "Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.822490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Sepatu.md",
+      "title": "Sepatu Soda dan Konspirasi Kompetisi Futsal Antar-Rukun Tetangga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.822490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Setrika.md",
+      "title": "Setrika, Soda, dan Rencana Revolusi Kecil di Kampung Halaman",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.823858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Sikat-Gigi.md",
+      "title": "Sikat Gigi Soda: Revolusi yang Tak Diduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.823858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sisir.md",
+      "title": "Strategi Soda dan Sisir untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.825013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sofa.md",
+      "title": "Soda di Sofa: Sebuah Kisah Tentang Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.825013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Sosis.md",
+      "title": "Ramuan Rahasia Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.825013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Sprei.md",
+      "title": "Misteri Soda yang Mengotori Sprei",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.826425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Susu-Kaleng.md",
+      "title": "Keajaiban Minuman Soda dan Susu Kaleng di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.827430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Tanaman-hias.md",
+      "title": "Kompetisi Tanaman Berkarbonasi dan Misteri Soda Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.828438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Soda yang Meletus",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.828438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Teh-Hijau.md",
+      "title": "Kompetisi Paling Konyol di Balik Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.828438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Telur-Asin.md",
+      "title": "Misteri Kompetisi Soda Telur Asin yang Menggetarkan Langit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.829841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Tempe-Bacem.md",
+      "title": "Kompetisi Tempe Bacem dan Soda Paling Epik di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.829841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Terompet.md",
+      "title": "Simfoni Soda dan Kekacauan Karbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.830877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Topi-Jerami.md",
+      "title": "Misteri Minuman Soda dan Topi Jerami",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.830877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Uang-receh.md",
+      "title": "Perang Uang Receh di Warung Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.832036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng dan Soda dalam Dunia Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.832036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-Wortel.md",
+      "title": "Kompetisi Minuman Soda Wortel Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.833081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-Yoghurt.md",
+      "title": "Persaingan Kafe: Antara Soda dan Yoghurt",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.833081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-action-figure.md",
+      "title": "Reuni Aneh di Toko Mainan Bekas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.834286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-akrobat.md",
+      "title": "Festival Soda dan Sirkus: Kisah Perebutan Gelar Akrobatik Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.834286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-akuarium.md",
+      "title": "Ketika Minuman Soda Menjadi Solusi Akuarium",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.835434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-album-foto.md",
+      "title": "Ketika Soda dan Kenangan Meledak Bersamaan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.835434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-alien-miskroskopis.md",
+      "title": "Soda dan Koloni Mikroalien yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.835434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-alternatif-dari-internet.md",
+      "title": "Soda Alternatif dan Internet yang Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.836859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-alun-alun.md",
+      "title": "Soda dan Alun-Alun: Sebuah Misteri Gasifikasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.837458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-alur-cerita.md",
+      "title": "Strategi Soda dan Konspirasi Tersembunyi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.837458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-anggota-DPR.md",
+      "title": "Revolusi Soda di Ruang Sidang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.838368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-angin-ribut.md",
+      "title": "Kompetisi Soda dan Angin Ribut yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.838936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-angin.md",
+      "title": "Soda Angin dan Konspirasi Paling Menggelegar di Desa Kincir",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.839433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-anjing-laut.md",
+      "title": "Minuman Soda dan Anjing Laut di Tengah Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.839433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-arsip-digital.md",
+      "title": "Arsip Digital Rasa Soda: Sebuah Petualangan di Balik Layar",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.840436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-arsip-rahasia.md",
+      "title": "Misteri Soda dan Arsip Rahasia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.841562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-asam-cuka.md",
+      "title": "Perburuan Formula Rahasia Klub Soda dan Asam Cuka",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.842137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-asuransi-yang-tidak-umum.md",
+      "title": "Polis Soda dan Risiko Gelembung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.842727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-audisi-superhero.md",
+      "title": "Kompetisi Soda dan Pahlawan yang Kehilangan Fokus",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.843232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-awan-mendung.md",
+      "title": "Strategi Marketing Soda dan Dilema Cuaca",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.843774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ayam-goreng.md",
+      "title": "Ayam Goreng dan Minuman Soda yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.844290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-badai-salju.md",
+      "title": "Penyelamatan Soda Kuning di Tengah Badai Salju",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.844290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bajak-laut.md",
+      "title": "Pemberontakan Bajak Laut dan Perseteruan Soda Edisi Tropis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.844290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-baju-baru.md",
+      "title": "Konspirasi Soda dan Baju Baru di Malam Penghargaan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.845566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-baju-bekas.md",
+      "title": "Misteri Soda dan Baju Bekas di Toko Amal Tepi Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.846305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-baju-hazmat.md",
+      "title": "Masalah Berbusa di Laboratorium Minuman Bersoda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.846946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bakso.md",
+      "title": "Formula Rahasia Bakso Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.847498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-balsem-gosok.md",
+      "title": "Klub Soda dan Balsem Gosok Rahasia di Balik Sukses",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.847498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-banjir.md",
+      "title": "Banjir Soda dan Misteri Toko Minuman Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.847498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Seminar Soda dan Sandal dengan GPS yang Tidak Berfungsi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.848969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-barang-retro.md",
+      "title": "Klub Soda Retro dan Misi Kacau Memburu Mesin Waktu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.848969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-barang-teraneh-yang-dijual-online.md",
+      "title": "Soda dan Sepatu Berlampu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.850146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bayangan.md",
+      "title": "Kompetisi Bayangan Soda: Revolusi dalam Dunia Minuman Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.850146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bedak-talkum.md",
+      "title": "Kompetisi Ilmiah Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.851251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bekal-makanan.md",
+      "title": "Kompetisi Bekal dan Soda Terspektakuler di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.851251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bekal-piknik.md",
+      "title": "Piknik Bencana dan Soda yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.851251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-belalang.md",
+      "title": "Soda dan Belalang dalam Kompetisi yang Menggila",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.852563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-belanja-bulanan.md",
+      "title": "Soda Insiden di Lorong Tiga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.853051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-benda-luar-angkasa-supermassive.md",
+      "title": "Kehebohan Soda Terakhir di Tepi Lubang Hitam",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.853051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-berenang.md",
+      "title": "Kompetisi Renang Soda Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.854149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-berita-dunia.md",
+      "title": "Strategi Global dan Soda Rasa Lapis Legit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.854149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-berjalan-mundur.md",
+      "title": "Kompetisi Soda Mundur Nasional yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.854149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-berkedip.md",
+      "title": "Rahasia di Balik Kompetisi Berkedip dan Soda Legendaris",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.855883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-berkemah.md",
+      "title": "Soda Hangat dan Tenda yang Tak Berdaya",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.856851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-berkeringat.md",
+      "title": "Kompetisi Minuman Soda dan Keringat: Sebuah Drama yang Meledak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.857355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-berlari.md",
+      "title": "Maraton Soda dan Misteri Luar Dugaan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.857355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-bernyanyi.md",
+      "title": "Kompetisi Minuman Soda dan Lagu Kebangsaan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.857355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bersih-bersih-mingguan.md",
+      "title": "Soda dan Sapu: Sebuah Drama Kebersihan yang Tidak Biasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.858357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bersin.md",
+      "title": "Kompetisi Bersin Soda Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.858357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-beruang.md",
+      "title": "Perang Soda dan Beruang di Hutan Pinus",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.859623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-bicara-cepat.md",
+      "title": "Konspirasi Soda dan Klub Bicara Cepat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.859623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-bintang-jatuh.md",
+      "title": "Soda dan Bintang Jatuh di Tengah Malam",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.859623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-bintang-laut.md",
+      "title": "Misteri Besar Soda dan Bintang Laut di Pantai Utara",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.861098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-biografi.md",
+      "title": "Biografi Seorang Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.861517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bioluminescence.md",
+      "title": "Festival Cahaya Soda yang Aneh",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.862051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-biskuit.md",
+      "title": "Konferensi Nasional Biskuit Basah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.862051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bisnis-kripto-abal-abal.md",
+      "title": "SodaCoin dan Rahasia Gelembung Abadi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.862954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bola-plastik.md",
+      "title": "Kompetisi Soda dan Bola Plastik Terhebat di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.863438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-bonus-pembelian.md",
+      "title": "Keajaiban Soda dan Bonus Misterius di Toko Grosir Pinggir Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.863438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-buah-ara.md",
+      "title": "Rahasia Buah Ara Bersoda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.864441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-buah-labu.md",
+      "title": "Rahasia Resep Soda Labu yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.864441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-buah-segar.md",
+      "title": "Klub Soda dan Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.865455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-budaya-amerika-americana.md",
+      "title": "Revolusi Rasa Soda di Serambi Amerika",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.866497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-budaya-jepang.md",
+      "title": "Festival Soda dan Samurai Modern",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.866988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-budaya-mesir-kuno.md",
+      "title": "Rahasia Firaun Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.866988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-budaya-mesopotamia-kuno.md",
+      "title": "Soda Mesopotamia dan Misteri Resep yang Hilang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.867991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-budaya-viking.md",
+      "title": "Soda Saga dan Rahasia Viking",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.868357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membingungkan dan Soda Berkarbonasi yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.869358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-bulan-purnama.md",
+      "title": "Kompetisi Soda Malam Bulan Purnama",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.869358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-burung-bangau.md",
+      "title": "Persaingan Soda dan Misteri Burung Bangau",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.869358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-burung-merak.md",
+      "title": "Operasi Rahasia di Festival Burung Merak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.870714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-burung-merpati-pos.md",
+      "title": "Revolusi Soda dan Merpati Pos",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.870714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-burung-pemakan-bangkai.md",
+      "title": "Soda dan Burung Pemakan Bangkai dalam Bisnis Revolusioner",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.872011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-burung-unta.md",
+      "title": "Burung Unta, Soda, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.872341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-cabai.md",
+      "title": "Kompetisi Soda Cabai Terpanas di Kota Kecil",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.872341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-catatan-kecil.md",
+      "title": "Misteri Soda Bersoda dan Catatan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.873343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-cegukan.md",
+      "title": "Kafe Soda dan Cegukan Abadi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.873695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Satu Kaleng Soda untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.873695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-cerita-pendek.md",
+      "title": "Kompetisi Soda Paling Serius di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.874718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-cerobong-asap.md",
+      "title": "Cerobong Soda dan Misteri Gas Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.874718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Berbusa dan Keajaiban Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.874718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-danau.md",
+      "title": "Danau Fizzy dan Misteri Gas Karbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.876036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-daur-ulang.md",
+      "title": "Kisah Mesin Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.876036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-desain-font.md",
+      "title": "Rahasia di Balik Font Soda Rasa Misteri",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.877039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-desain-logo.md",
+      "title": "Kompetisi Desain Logo untuk Soda yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.877379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-dinding-tembok.md",
+      "title": "Teori Konspirasi Tembok dan Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.877873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-donasisumbangan.md",
+      "title": "Lelang Legendaris dan Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.878361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Misteri Soda Eksistensial",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.878361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-drama-berseri.md",
+      "title": "Soda dan Rahasia di Balik Episode yang Hilang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.879363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-drama-sekolah.md",
+      "title": "Misteri Soda Khusus dan Rapat OSIS Paling Memusingkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.879363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-drum-alat-musik.md",
+      "title": "Soda dan Drum dalam Kompetisi Musik Paling Kocak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.879363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-ekonomi-global.md",
+      "title": "Keajaiban Soda Global dan Ekonomi Gasifikasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.880788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ensiklopedia.md",
+      "title": "Perburuan Minuman Soda Terselubung di Perpustakaan Kota",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.881444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-es-krim.md",
+      "title": "Rencana Bisnis yang Berbuih dan Membeku",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.882252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-es-teh.md",
+      "title": "Perang Dingin di Kedai Minuman",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.883198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-etalase-toko.md",
+      "title": "Strategi Soda dan Etalase",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.883680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-fairytaledongeng.md",
+      "title": "Rahasia Soda Berbuih dan Kerajaan yang Haus",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.883680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-fans-club.md",
+      "title": "Klub Pecinta Soda yang Memicu Krisis Internasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.884683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-fenomena-pasang-surut.md",
+      "title": "Soda Pasang Surut dan Rahasia di Balik Gelas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.884683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-film-berbiaya-murah.md",
+      "title": "Festival Soda dan Film Paling Murah Sedunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.884683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-film-kartun.md",
+      "title": "Kompetisi Soda dan Kartun di Tepi Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.886081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-firaun-mesir.md",
+      "title": "Kekaisaran Soda dan Rahasia Piramida Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.886081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-fosil.md",
+      "title": "Eksperimen Gelembung Pra-Sejarah yang Tidak Disangka",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.886928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-funitur-jenis-baru.md",
+      "title": "Soda Sofa dan Revolusi Minuman Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.887414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-galaksi-bintang.md",
+      "title": "Petualangan Soda Terakhir di Galaksi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.887998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-game-komputer.md",
+      "title": "Kompetisi Soda dan Game yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.887998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gang-kecil.md",
+      "title": "Gang Soda dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.888999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-garam-himalaya.md",
+      "title": "Misteri Gelembung dan Kristal Merah Jambu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.888999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gas-mulia.md",
+      "title": "Soda, Gas Mulia, dan Kompetisi Minuman Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.888999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gaun-malam.md",
+      "title": "Gala Soda dan Misteri Gaun Malam",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.890359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gaya-hidup-alternatif.md",
+      "title": "Revolusi Soda dan Pengikut Diet Absurd",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.890867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gaya-potongan-rambut.md",
+      "title": "Salon Soda dan Misteri Gaya Rambut Fizzy",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.891362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gedung-bertingkat.md",
+      "title": "Kompetisi Soda Vertikal dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.891855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gelembung-sabun.md",
+      "title": "Festival Soda dan Gelembung Sabun",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.892334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-geografi.md",
+      "title": "Peta Soda dan Misteri Gunung Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.892334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gerakan-lambat.md",
+      "title": "Kompetisi Soda Terlambat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.893227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gerhana-bulan.md",
+      "title": "Malam Soda di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.893227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gerimis.md",
+      "title": "Strategi Soda di Tengah Gerimis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.894362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-gitar.md",
+      "title": "Konser Akbar di Tengah Perang Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.894362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-golf-atau-olahraga-mahal-lain.md",
+      "title": "Rahasia Keberuntungan di Lapangan Hijau yang Buihnya Menggelegak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.895413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gosip-selebriti.md",
+      "title": "Soda Skandal dan Rahasia Karbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.896422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-gunung-berapi.md",
+      "title": "Soda Gunung Berapi: Revolusi Minuman Berkarbonasi yang Meledak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.896422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-halilintar.md",
+      "title": "Petir Cola dan Misteri Minuman Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.897652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-halte-bus.md",
+      "title": "Soda dan Halte Bus yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.897652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-hantu.md",
+      "title": "Soda dan Misteri Hantu di Warung Bubur Pinggir Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.898684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-harapan.md",
+      "title": "Kompetisi Soda dan Harapan di Desa Angin-Pincang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.898684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-harmonika.md",
+      "title": "Kehebohan Kompetisi Soda Harmonik di Jantung Desa Kecil",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.898684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-harta-karun.md",
+      "title": "Rahasia Soda Buatan Paman Sumarni",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.900135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-helm.md",
+      "title": "Helm Soda dan Revolusi Keseimbangan Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.900135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-hewan-purba.md",
+      "title": "Dinosaurus dan Revolusi Soda Tropikal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.901221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-hujan-es.md",
+      "title": "Kompetisi Soda dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.901725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-hukum-fisika.md",
+      "title": "Fisika Bersoda: Petualangan Gas dalam Gelas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.901725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Soda dan Alfabet Baru",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.902663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-hutan-lebat.md",
+      "title": "Misteri Soda dan Hutan Lebat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.902663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-hutan-yang-lebat.md",
+      "title": "Rahasia Gelembung di Tengah Hutan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.902663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ikan-asin.md",
+      "title": "Konspirasi Ikan Asin dan Soda di Kantin Pak Tohir",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.904138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ikan-hias.md",
+      "title": "Misteri Soda yang Membuat Ikan Berbicara",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.904642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-ikan-hiu.md",
+      "title": "Misteri Soda Berkarbonasi dan Hiu yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.905132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ikan-mas.md",
+      "title": "Bubbling Fish dan Kompetisi Soda Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.905634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-isi-dompet.md",
+      "title": "Dompet Misterius dan Rahasia Soda Berbusa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.905634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-isi-kulkas.md",
+      "title": "Persekutuan Rahasia Soda dan Kulkas yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.906556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-isyarat-tangan.md",
+      "title": "Seminar Rahasia: Seni Berkomunikasi dengan Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.907040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-iuran-warga.md",
+      "title": "Soda dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.907040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-jalan-buntu.md",
+      "title": "Jalan Buntu Berasa Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.908043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-jasa-pencucian.md",
+      "title": "Soda dan Rahasia Mesin Cuci Mitos",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.908043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lantai Dapur Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.909324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut Berbuih Gas Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.909324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-junk-food.md",
+      "title": "Strategi Gila Para Ilmuwan Fast Food",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.910384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kabut-tebal.md",
+      "title": "Kabut Soda dan Misteri di Kota Pinggir Laut",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.910384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kacamata-baca.md",
+      "title": "Seminar Rahasia di Balik Soda dan Kacamata Baca",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.911386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kacamata.md",
+      "title": "Ketika Minuman Soda Mengubah Dunia Optik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.911386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi dan Soda Paling Gila di Kota",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.912416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kamus.md",
+      "title": "Kompetisi Kamus Fizz: Soda, Kata, dan Keabsurdan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.912416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kantin-sekolah.md",
+      "title": "Revolusi Minuman Soda di Kantin Sekolah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.913786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kantong-baju.md",
+      "title": "Soda dalam Kantong Misterius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.914359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kapal-karam.md",
+      "title": "Misteri Soda dan Kapal Karang yang Tak Sengaja Ditenggelamkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.914359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Revolusi Soda Berkarbonasi Tingkat Tinggi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.915313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kapal-selam.md",
+      "title": "Kapal Selam Soda dan Misteri Gelembung Raksasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.915825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-karakter-NPC.md",
+      "title": "Persekongkolan Soda dan NPC di Kafe Pixel",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.916398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kaset-pita.md",
+      "title": "Petualangan Soda dan Kaset yang Tak Terlupakan di Tengah Kompetisi Retro",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.916398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-keadaan-distopia.md",
+      "title": "Soda yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.917513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-keadaan-utopia.md",
+      "title": "Utopia Soda: Kisah Sebuah Kota yang Terguncang oleh Gelembung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.917513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kebahagiaan.md",
+      "title": "Keajaiban Soda Kebahagiaan yang Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.918516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kebijakan-pajak-baru.md",
+      "title": "Revolusi Soda dan Kebijakan Pajak Berbusa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.918516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kebingungan.md",
+      "title": "Soda Misterius dan Konspirasi di Balik Mesin Minuman",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.919563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kebosanan.md",
+      "title": "Strategi Soda untuk Melawan Bosan Universal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.920115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kebun-sayur.md",
+      "title": "Kebun Sayur dan Revolusi Soda: Sebuah Kisah Absurd di Desa Cempluk",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.920695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kecambah.md",
+      "title": "Kompetisi Kuliner Soda dan Kecambah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.920695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kedinginan.md",
+      "title": "Kompetisi Soda Beku di Balik Lemari Es",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.920695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kegalauan.md",
+      "title": "Komplikasi Soda dan Rasa Galau Tanpa Logika",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.922093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kegiatan-merambah-pantai.md",
+      "title": "Misteri Fanta Lemon dan Operasi Pantai Terpadu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.922093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kehabisan-persediaan.md",
+      "title": "Soda dan Krisis Persediaan: Hari yang Tidak Terlalu Menyegarkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.923699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kehausan.md",
+      "title": "Strategi Soda dan Kehausan di Tengah Krisis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.924265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kehidupan-santai.md",
+      "title": "Liburan Santai dan Kompetisi Soda Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.924265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kekenyangan.md",
+      "title": "Soda dan Misteri Perut Kekenyangan: Sebuah Cerita Tersendat Gas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.925307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kelaparan.md",
+      "title": "Kompetisi Minuman Soda dan Revolusi Perut Lapar",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.925865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kelelawar.md",
+      "title": "Soda dan Kelelawar dalam Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.925865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kelomanghermit-crab.md",
+      "title": "Saat Kelomang Menjadi Duta Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.925865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kendang-alat-musik.md",
+      "title": "Orkestra Soda dan Kendang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.927338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kepanasan.md",
+      "title": "Strategi Soda dan Kepanasan yang Meleburkan Logika",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.927338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kepiting.md",
+      "title": "Soda Kepiting dan Perselingkuhan di Pasar Lokal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.928491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Bersoda di Festival Kuliner Pantai Utara",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.929030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-keripik.md",
+      "title": "Kompetisi Kombinasi Terhebat di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.929538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kerupuk.md",
+      "title": "Strategi Soda dan Kerupuk dalam Misi Rahasia Terburuk di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.930117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kesepian.md",
+      "title": "Kursi Plastik Penyendiri di Sudut Kafe Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.930117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kisah-petualangan.md",
+      "title": "Fanta dan Misteri Penghilang Gas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.930117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kliping-berita.md",
+      "title": "Misteri Soda Rasa Artikel Koran",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.931341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-koboi.md",
+      "title": "Koboi Soda dan Kompetisi Mengunyah Busa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.931341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-koleksi-perangko.md",
+      "title": "Klub Kolektor Perangko dan Misteri Soda yang Menggelegak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.933191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kombinasi-warna.md",
+      "title": "Revolusi Soda Pelangi di Kota Bising-Biru",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.933675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-komputer-kuantum.md",
+      "title": "Perusahaan Soda dan Misteri Komputer Kuantum",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.934160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kopi-instan.md",
+      "title": "Pemberontakan Soda dan Kopi Instan di Kantor Utama",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.934676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kosmetik.md",
+      "title": "Rahasia Soda Berkilau dan Lipstik yang Meletup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.934676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kota-bawah-tanah.md",
+      "title": "Soda dan Rahasia Kota Bawah Tanah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.935599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kriteria-barang-mewah.md",
+      "title": "Klub Soda dan Keajaiban Mewah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.935599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kuda-terbang.md",
+      "title": "Ramuan Energi dan Kuda Terbang di Tengah Kompetisi Soda Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.936623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-kuliner-ekstrim.md",
+      "title": "Rahasia Soda Durian dan Kompetisi Kuliner Paling Gila",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.937148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kunang-kunang.md",
+      "title": "Persekongkolan Soda dan Kunang-Kunang: Sebuah Petualangan Malam yang Berkilauan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.937641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kura-kura.md",
+      "title": "Revolusi Soda dan Kura-Kura",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.937641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-kursi-yg-nyaman.md",
+      "title": "Kompetisi Soda dan Kursi Ternyaman di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.938559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lagu-pengantar-tidur.md",
+      "title": "Soda dan Lullaby: Revolusi Tidur dalam Gelembung Karbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.939058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-lampu-hemat-energi.md",
+      "title": "Revolusi Soda dan Lampu Hemat Energi di Balai Desa Cemerlang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.939545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lapangan-kosong.md",
+      "title": "Misteri Kompetisi Soda dan Lapangan Kosong",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.939545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lauk-pauk.md",
+      "title": "Kompetisi Kuliner Minuman Soda dan Lauk Pauk",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.939545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-laut-dalam.md",
+      "title": "Misteri Fanta Laut Dalam dan Klub Penyelam Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.940627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-lelucon.md",
+      "title": "Kompetisi Soda Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.940627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lemari-besi.md",
+      "title": "Rahasia Soda Berkarbonasi dan Lemari Besi Berlapis Emas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.941957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Soda yang Menguap",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.941957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Teori Soda Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.943038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-lukisan-abstrak.md",
+      "title": "Galeri Soda di Tengah Kerasnya Kritik Seni",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.943038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lukisan-gua.md",
+      "title": "Misteri Soda Berkarbonasi dan Seni Purba",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.944504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lumba-lumba.md",
+      "title": "Konferensi Rahasia Lumba-Lumba dan Soda yang Tak Biasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.944945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-lupa.md",
+      "title": "Soda yang Membuat Lupa dengan Sangat Profesional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.944945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-makan.md",
+      "title": "Perut Berbunyi dan Soda yang Licik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.945961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-makanan-fermentasi.md",
+      "title": "Pemberontakan Soda dan Revolusi Fermentasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.946368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mandi.md",
+      "title": "Rahasia Efervesen di Balik Bak Mandi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.946867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-manusia-masa-depan.md",
+      "title": "Rahasia Soda yang Mengancam Masa Depan Umat Manusia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.947358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-manusia-purba.md",
+      "title": "Soda Pertama di Dunia dan Kesalahan Minuman Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.947864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-marketing.md",
+      "title": "Kampanye Soda Paling Gagal yang Hampir Berhasil",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.948359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-martabak.md",
+      "title": "Strategi Minuman Soda dan Martabak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.948839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mata-uang-kuno.md",
+      "title": "Minuman Soda dan Koin Perak yang Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.948839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-matahari-terbenam.md",
+      "title": "Soda Senja dan Rencana Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.948839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-matahari-terbit.md",
+      "title": "Matahari Terbit di Atas Soda Berbusa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.950272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-matematika.md",
+      "title": "Bubblenomics: Revolusi Matematika dan Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.950959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-memasak.md",
+      "title": "Resep Rahasia Sup Soda yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.950959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-membaca-terbalik.md",
+      "title": "Kompetisi Membaca Terbalik dan Kebijakan Soda yang Aneh",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.951946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-membaca.md",
+      "title": "Perpustakaan Fizz dan Kutukan Soda Gemericik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.952502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mengantuk.md",
+      "title": "Misteri Soda Penidur dan Kebiasaan Tidur Siang yang Tidak Biasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.952502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mengetik.md",
+      "title": "Balada Mesin Ketik dan Soda Stroberi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.952502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-menguap-ngantuk.md",
+      "title": "Konspirasi di Balik Soda dan Kantuk",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.953968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-mental-baja.md",
+      "title": "Kompetisi Soda dan Kursi Baja yang Tidak Pernah Diduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.953968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-mikroskop.md",
+      "title": "Misteri Gelembung Soda di Laboratorium Mikroskopik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.955087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-mimpi-buruk.md",
+      "title": "Soda dan Sekte Pemimpi Buruk",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.955087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mimpi.md",
+      "title": "Klub Soda dan Misteri Mimpi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.956131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-miniatur-hewan-plastik.md",
+      "title": "Klub Pecinta Soda dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.956131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-minuman-non-alkohol.md",
+      "title": "Kompetisi Soda dan Non-Alkohol yang Berakhir dengan Kekacauan Logis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.957062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-minyak-angin.md",
+      "title": "Kompetisi Minuman Penyegar Nasional",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.957623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-monitor-CRT-hitam-putih.md",
+      "title": "Soda, Monitor, dan Konspirasi Klub Teknologi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.957623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-msg-monosodium-glutamat.md",
+      "title": "Persekongkolan Soda dan Tuan MSG",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.957623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-mumi-mesir.md",
+      "title": "Minuman Bersoda dan Misteri Mumi yang Kering",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.959090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-musik-instrumental.md",
+      "title": "Orkestra Fizz dan Misteri Gas Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.960263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-musim-gugur.md",
+      "title": "Misteri Soda Daun Gugur",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.960263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-nada-musik.md",
+      "title": "Kompetisi Soda Sonata yang Gagal Total",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.961374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-nafsu-makan.md",
+      "title": "Rahasia Soda Penunda Nafsu Makan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.961374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-nasi.md",
+      "title": "Kisah Nasi Soda dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.962378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-naskah-kuno.md",
+      "title": "Rahasia Besar di Balik Soda Kuno",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.962378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-nelayan.md",
+      "title": "Nelayan Soda dan Misteri Gelembung Abadi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.962378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-nostalgia.md",
+      "title": "Kompetisi Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.963742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-novel-klasik.md",
+      "title": "Klub Soda dan Kesedihan Tolstoy",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.964284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-obat-batuk-sirup.md",
+      "title": "Revolusi Rasa di Tangan Dosen Kimia yang Terlalu Inovatif",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.964791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-obat-nyamuk.md",
+      "title": "Seminar Ilmiah Teraneh di Dunia: Soda, Obat Nyamuk, dan Revolusi Anti Nyamuk",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.965338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-olahraga-tinju.md",
+      "title": "Turnamen Tinju Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.965863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-otak-yang-cerdas.md",
+      "title": "Klub Soda dan Persatuan Otak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.965863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Pacuan Siput dan Soda Berkarbonasi Tercepat Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.965863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-papan-reklame.md",
+      "title": "Seminar Soda dan Papan Reklame yang Mengubah Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.967316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-paracetamol.md",
+      "title": "Kisah Gila di Balik Soda dan Paracetamol",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.967316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pasar-tradisional.md",
+      "title": "Strategi Pasar Soda dan Keajaiban Gelembung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.968535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pedang-plastik.md",
+      "title": "Duel Soda di Festival Tahunan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.969097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pejalan-kaki.md",
+      "title": "Soda yang Mengubah Jalur Trotoar Selamanya",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.969675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pelangi-sore.md",
+      "title": "Keajaiban Soda Pelangi dan Konspirasi Warna Langit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.970184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-pembaca-berita.md",
+      "title": "Soda Berkarbonasi dan Krisis Pemberitaan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.970792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-penemuan-bersejarah.md",
+      "title": "Gelembung Revolusi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.970792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pengetahuan-trivia.md",
+      "title": "Klub Soda dan Trivia Malam yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.970792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-penggemukan-ternak.md",
+      "title": "Peternakan Soda dan Misteri Sapi Berbusa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.972229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-penghuni-apartemen.md",
+      "title": "Kompetisi Soda Antar Lantai",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.972229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-penghuni-gua.md",
+      "title": "Revolusi Soda di Zaman Batu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.972229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-penjual-kaki-lima.md",
+      "title": "Penjual Soda dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.973726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-penyakit-karangan.md",
+      "title": "Klub Soda dan Sindrom Gelembung Kronis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.973726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-penyu.md",
+      "title": "Penyu Soda dan Misteri Gelas Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.974727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perang-makanan.md",
+      "title": "Rapat Darurat di Kantor Pusat Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.974727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Soda dengan Gas yang Meresahkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.975924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perbaikan-jalan.md",
+      "title": "Minuman Soda dan Revolusi Perbaikan Jalan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.975924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perbaikan-rumah.md",
+      "title": "Rencana Renovasi dan Revolusi Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.976978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-percabangan-jalan-yang-membingungkan.md",
+      "title": "Soda dan Simfoni Jalan Buntu",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.976978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perikanan.md",
+      "title": "Ketika Sirup Soda Menyelamatkan Dunia Perikanan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.976978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perisa-makanan-buatan.md",
+      "title": "Kompetisi Minuman Soda Rasa Tak Masuk Akal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.978466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perjalaman-antariksa.md",
+      "title": "Soda Luar Angkasa dan Misi Penyelamatan yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.978900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-perjalanan-darat.md",
+      "title": "Rahasia Soda dan Perjalanan Mencari Mesin Pendingin",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.979385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perjalanan-laut.md",
+      "title": "Kapal Selam Soda dan Misteri Gelembung Abadi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.979869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-perjalanan-udara.md",
+      "title": "Strategi Rahasia Maskapai Soda Air",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.980368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-permainan-kartu.md",
+      "title": "Kompetisi Kartu dan Soda di Kafe Seribu Gelembung",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.980368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-permainan-sulap.md",
+      "title": "Pesulap dengan Efek Soda yang Menggelegar",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.980368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-permainan-ular-tangga.md",
+      "title": "Turnamen Soda dan Tangga Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.981370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-permen-coklat.md",
+      "title": "Konspirasi Coklat Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.981370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-permen-rasa-baru.md",
+      "title": "Percobaan Cita Rasa yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.982750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-persaingan-antar-kementrian.md",
+      "title": "Perang Soda Antar Kementerian",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.982750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-persilangan-hewan-antar-spesies.md",
+      "title": "Eksperimen Soda dan Domba Gajah yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.983536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Soda dan Misteri Anggur Bersoda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.983536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pesawat-antik.md",
+      "title": "Pesawat Antik dan Soda yang Berbuih Tak Henti",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.984538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-pesta-tidak-jelas.md",
+      "title": "Festival Soda dan Misteri Sirup yang Tidak Jelas",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.984538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-peta-dunia.md",
+      "title": "Soda yang Mengubah Geografi Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.984538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-petir-menyambar.md",
+      "title": "Ketika Soda dan Petir Bertemu di Kompetisi Minuman Tercepat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.985786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-piano.md",
+      "title": "Kompetisi Piano Berbusa: Sebuah Kekacauan Manis",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.985786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pikiran.md",
+      "title": "Soda Pikiran yang Menggelegak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.985786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pintu-gerbang.md",
+      "title": "Rahasia Soda dan Pintu Gerbang Pengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.987173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-piring-terbang.md",
+      "title": "Kompetisi Soda dan Piring Misterius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.987173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pisau.md",
+      "title": "Kompetisi Soda dan Pisau di Tepi Kehidupan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.987986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pistol-air.md",
+      "title": "Strategi Soda dan Pistol Air di Tengah Kekacauan Festival",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.987986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pizza.md",
+      "title": "Pesta Pizza dan Soda dengan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.988988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-plester-luka.md",
+      "title": "Efek Samping Cola dan Plester Luka dalam Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.988988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Misteri Soda yang Mendidih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.989723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-politik-nasional.md",
+      "title": "Skandal Gelembung Soda dan Pemilu yang Mengguncang Bangsa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.989723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-pomade.md",
+      "title": "Formula Rahasia Soda Berkilau Rambut",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.989723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-poster-pengumuman.md",
+      "title": "Poster Soda dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.991176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-printer-makanan-3D.md",
+      "title": "Soda yang Meledak dan Printer Makanan yang Kebingungan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.991176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-procrastination.md",
+      "title": "Sebuah Petualangan Soda dan Penundaan yang Melelahkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.992486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-protein-shake.md",
+      "title": "Klub Minuman yang Terlalu Serius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.992486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-pupuk-kandang.md",
+      "title": "Revolusi Soda dan Pupuk di Desa Tunjung Asri",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.993479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-putri-duyung.md",
+      "title": "Soda dan Putri Duyung di Balik Masalah Ekologis yang Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.993479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-rakit.md",
+      "title": "Minuman Soda dan Rakit yang Mengubah Liburan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.993479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.994890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rambut-palsu.md",
+      "title": "Pertemuan Rahasia Klub Rambut Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.994890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ramuan-minuman.md",
+      "title": "Soda dan Ramuan Rahasia Klub Barista Bawah Tanah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.995919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-ransum-makanan.md",
+      "title": "Misi Soda dan Ransum: Kisah di Balik Festival Kuliner Darurat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.995919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rasa-malas.md",
+      "title": "Mengapa Mesin Soda di Kantor Harus Dikaji Ulang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.996919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rasa-penasaran.md",
+      "title": "Kompetisi Soda Tersulit di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.997432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rasi-bintang.md",
+      "title": "Rahasia Soda Berkabut dan Konspirasi Rasi Bintang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.997432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rawa-yang-seram.md",
+      "title": "Persekutuan Rawa dan Soda: Sebuah Kisah Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.998346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rejeki-nomplok.md",
+      "title": "Kaget Soda dan Uang dari Langit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.998346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-reklamasi-pantai.md",
+      "title": "Pantai Berbuih dan Soda yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.998346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rempah-rempah.md",
+      "title": "Ramuan Rahasia Soda Rempah Rempah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.999348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rental-kendaraan-aneh.md",
+      "title": "Soda dan Kendaraan yang Diparkir di Akhir Logika",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.999348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-resep-nenek.md",
+      "title": "Soda Rahasia Nenek dan Kompetisi Rasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.000612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-restoran.md",
+      "title": "Restoran Gasifikasi dan Seni Minuman Soda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.000612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ribuan-akun-gmail.md",
+      "title": "Konspirasi Soda dan Gmail: Sebuah Investigasi yang Bikin Haus",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.001456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-robot.md",
+      "title": "Soda Dan Robot Di Tengah Krisis Persaingan Rasa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.001456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rumah-kosong.md",
+      "title": "Soda yang Menyusun Alibi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.002458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-rusa.md",
+      "title": "Rusa dan Soda: Eksperimen yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.002921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sambal-pedas.md",
+      "title": "Kompetisi Minuman Soda dan Sambal Pedas Teraneh di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.003481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Rahasia Soda Legendaris",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.003481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sarung-tangan.md",
+      "title": "Strategi Revolusioner Minuman Soda dan Sarung Tangan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.004616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-science-fiction.md",
+      "title": "Misteri Soda Terakhir di Galaksi Lokal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.004989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sejarah.md",
+      "title": "Misteri Soda Berkarbonasi dan Teori Konspirasi Napoleon",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.004989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Soda dan Seni Kejahatan: Tempat Di Mana Gas Karbonasi Jadi Senjata Mematikan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.005992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-selfie.md",
+      "title": "Kompetisi Selfie Soda Paling Menggelegar",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.005992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-semak-belukar.md",
+      "title": "Ketika Soda dan Semak Belukar Bertemu di Tengah Konferensi Kebun Raya",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.005992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-semboyan-perusahaan.md",
+      "title": "Strategi Pemasaran Soda dan Filosofi Hidup yang Tak Pernah Ditebak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.007329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-senapan-mainan.md",
+      "title": "Perang Soda di Taman Kota",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.008697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-seniman-jalanan.md",
+      "title": "Festival Soda dan Cat Semprot",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.008697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sepatu-berhak-tinggi.md",
+      "title": "Strategi Soda dan Sepatu dalam Perjuangan Melawan Kapitalisme",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.009701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Berhadiah Soda Seumur Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.009701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Soda yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.010708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-serangan-hama.md",
+      "title": "Invasi Serangga di Pabrik Soda dan Rahasia Rasa Semangka",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.010708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-serangga.md",
+      "title": "Rahasia Soda Rasa Serangga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.012076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-siaran-radio.md",
+      "title": "Efek Soda Luar Biasa di Frekuensi Radio",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.012076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sinar-laser.md",
+      "title": "Laboratorium Soda dan Sinar Laser",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.013079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-singkongubi.md",
+      "title": "Kompetisi Minuman Soda dan Singkong Terheboh di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.013079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sinyal-asap.md",
+      "title": "Strategi Sinyal Soda untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.013079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sirkus.md",
+      "title": "Soda Terbang dan Sirkus Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.014080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sistem-operasi-DOS.md",
+      "title": "Petualangan Soda dengan Rasa Nostalgia DOS",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.014080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-sketsa-wajah.md",
+      "title": "Misteri Gelembung Soda dan Wajah yang Berubah-ubah",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.015324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-skripsi-mahasiswa.md",
+      "title": "Soda Penyelamat Skripsi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.015324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-soto-jenis-baru.md",
+      "title": "Soto Buih Soda Penemuan yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.016389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-sound-effects.md",
+      "title": "Sodafonik dan Simfoni Gasifikasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.016389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-spidol-warna.md",
+      "title": "Kompetisi Soda dan Seni Spidol di Balik Warung Pak Harjo",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.017391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-studi-tur-murid-murid-SD.md",
+      "title": "Hari Ketika Minuman Soda Menjadi Ilmu Pengetahuan Serius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.017391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-suara-atau-jejak-hewan.md",
+      "title": "Minuman Soda dan Misteri Jejak Hewan di Pekarangan Belakang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.018392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-suara-bising.md",
+      "title": "Revolusi Soda dan Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.018866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-suara-jangkrik.md",
+      "title": "Efek Samping Soda dan Seminar Jangkrik",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.018866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sumber-energi.md",
+      "title": "Konspirasi Soda dan Krisis Energi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.019868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sumpit.md",
+      "title": "Festival Karbonasi dan Sumpit yang Membingungkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.020318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-sungai.md",
+      "title": "Sungai Gasifikasi dan Masalah Gelembung Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.020318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-sunyi-senyap.md",
+      "title": "Kompetisi Soda Paling Hening di Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.020318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-supermarket.md",
+      "title": "Persekongkolan Soda di Lorong Minuman Supermarket",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.021320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-supernova-bintang.md",
+      "title": "Soda dan Supernova: Sebuah Ramuan yang Mengguncang Alam Semesta",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.021320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-surat-dalam-botol.md",
+      "title": "Kompetisi Soda dalam Botol dan Surat Misterius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.022640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-surplus-panen.md",
+      "title": "Festival Soda dan Surplus Tomat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.023243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-suvenir-wisata.md",
+      "title": "Kejadian Tak Terduga di Toko Suvenir Fizzy-Bub",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.023243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-taman-bunga-liar.md",
+      "title": "Balada Soda dan Taman Bunga yang Terlalu Berwarna",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.024748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tambak-ikan.md",
+      "title": "Soda Dan Tambak Ikan: Sebuah Ekosistem yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.025356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tanaman-karnivora.md",
+      "title": "Petualangan Soda Rasa Cobra di Kebun Eksentrik Bu Lestari",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.025356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tanaman-langka.md",
+      "title": "Rahasia Soda Berbuih dan Tanaman yang Tak Mau Tumbuh",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.026652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Soda dan Bibit Tomat Super",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.026652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tanda-baca-tambahan.md",
+      "title": "Konspirasi Soda dan Tanda Baca Misterius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.027680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tanda-tangan.md",
+      "title": "Konspirasi Soda dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.028249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tarian-hujan.md",
+      "title": "Festival Soda dan Misteri Tarian Hujan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.028818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tas-belanja.md",
+      "title": "Soda, Tas Belanja, dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.029322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tata-bahasa.md",
+      "title": "Seminar Soda dan Tata Bahasa: Sebuah Kisah Berkarbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.029909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-teka-teki.md",
+      "title": "Kompetisi Soda dan Misteri Tutup Botol yang Hilang",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.030457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-telegram.md",
+      "title": "Soda Telegram yang Mengubah Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.030457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-telepati.md",
+      "title": "Kompetisi Minuman Soda dan Rahasia Pikiran",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.031682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-telur-mata-sapi.md",
+      "title": "Pertemuan Rahasia Klub Soda-Telur",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.031682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tenaga-nuklir.md",
+      "title": "Minuman Soda Bermuatan Nuklir dan Kompetisi Penyegaran Terhebat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.031682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-teropong.md",
+      "title": "Klub Soda dan Teropong Paling Aneh di Kota",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.032988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tersandung.md",
+      "title": "Rahasia Soda yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.033562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tidur.md",
+      "title": "Soda Tidur dan Teori Konspirasi Bantal",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.033562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-toko-buku-loak.md",
+      "title": "Rahasia Soda Klasik di Toko Buku Loak",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.034553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tokoh-figuran.md",
+      "title": "Soda dan Konspirasi di Balik Peran Figuran",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.034553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Mengapa Soda dan Tombol Setuju Bisa Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.035686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-traktiran.md",
+      "title": "Traktiran Soda dan Kebenaran yang Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.035686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-traktor.md",
+      "title": "Traktor Soda dan Misteri Ladang Berbuih",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.035686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-trenggiling.md",
+      "title": "Soda dan Trenggiling dalam Konferensi Ilmiah yang Terlalu Serius",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.037058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-tulisan-sandi.md",
+      "title": "Misteri Minuman Soda dan Tulisan Sandi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.037058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-turis-dari-planet-lain.md",
+      "title": "Wisata Soda dan Fenomena Gelembung yang Menggetarkan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.038089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-udara-pegunungan.md",
+      "title": "Strategi Soda di Udara Pegunungan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.038942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-ukiran-tangan.md",
+      "title": "Misteri Soda dan Ukiran Tangan di Desa Karbonasi",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.038942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-vampir.md",
+      "title": "Rahasia Soda Plasma dan Klub Vampir Malam Jumat",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.040002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-vitamin-C.md",
+      "title": "Revolusi Minuman Soda Vitamin C yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.041028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-waktu.md",
+      "title": "Soda dan Detik yang Meletup di Tengah Kebingungan",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.041028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-warung-pojok.md",
+      "title": "Rahasia Soda Berbusa dan Warung Pojok yang Mengubah Hidup",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.042050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Soda di Balik Bulan Purnama",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.042499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman-soda-wisata-alam.md",
+      "title": "Euforia Soda di Taman Wisata Gunung Miring",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.042499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-wisata-kota.md",
+      "title": "Wisata Soda dan Misteri Pabrik yang Menggigit",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.043502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-zebra.md",
+      "title": "Zebra Berbusa dan Misteri Soda yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.043974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-soda-zombie.md",
+      "title": "Soda dan Keabadian yang Tak Terduga",
+      "path": "chatgpt/benda/Minuman Soda/minuman-soda-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:17.044536+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1657,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1657,
+  "lastUpdated": "2025-05-09T03:22:49.908026+00:00"
+}

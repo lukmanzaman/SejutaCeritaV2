@@ -1,0 +1,3512 @@
+{
+  "name": "Mengetik",
+  "path": "chatgpt/benda/Mengetik",
+  "files": [
+    {
+      "name": "mengetik-Ayam.md",
+      "title": "Ayam yang Mengetikkan Nasib",
+      "path": "chatgpt/benda/Mengetik/mengetik-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.213394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Balon-Udara.md",
+      "title": "Balon Udara yang Terbang Karena Typo",
+      "path": "chatgpt/benda/Mengetik/mengetik-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.213394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Ban-Bekas.md",
+      "title": "Perangko Digital dan Ban Bekas di Pinggir Jalan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.214664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Bantal-Guling.md",
+      "title": "Ketikkan dan Rahasia Bantal Guling",
+      "path": "chatgpt/benda/Mengetik/mengetik-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.214664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Batu-Bata.md",
+      "title": "Ketik dan Batu Bata: Sebuah Studi Kasus tentang Absurditas Profesional",
+      "path": "chatgpt/benda/Mengetik/mengetik-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.215669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Bawang-Putih.md",
+      "title": "Kompetisi Mengetik Cepat dan Kehebohan Bawang Putih",
+      "path": "chatgpt/benda/Mengetik/mengetik-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.216673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Bebek.md",
+      "title": "Bebek yang Menghantui Keyboard QWERTY",
+      "path": "chatgpt/benda/Mengetik/mengetik-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.216673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Beras.md",
+      "title": "Klub Pengetik Beras dan Misteri Lembaran Hilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.216673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Botol-Kaca.md",
+      "title": "Konspirasi di Balik Botol Kaca dan Mesin Ketik Tua",
+      "path": "chatgpt/benda/Mengetik/mengetik-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.218074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Buku-Catatan.md",
+      "title": "Kekacauan di Antara Jari dan Halaman",
+      "path": "chatgpt/benda/Mengetik/mengetik-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.218540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Bunga-Mawar.md",
+      "title": "Misteri Bunga Mawar dan Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.218540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Cendol.md",
+      "title": "Ketik Cendol: Sebuah Revolusi yang Tidak Diminta",
+      "path": "chatgpt/benda/Mengetik/mengetik-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.219399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Cermin.md",
+      "title": "Refleksi yang Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.219399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Cokelat-Batangan.md",
+      "title": "Kompetisi Mengetik Paling Manis Sedunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.220281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Daftar-belanja.md",
+      "title": "Petualangan Daftar Belanja dan Keyboard dengan Karakter yang Super Sibuk",
+      "path": "chatgpt/benda/Mengetik/mengetik-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.220281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Dasi Kupu-Kupu dan Mesin Ketik Tua",
+      "path": "chatgpt/benda/Mengetik/mengetik-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.220281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Donat.md",
+      "title": "Donat yang Tak Sengaja Menciptakan Kode Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.221284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Drama-Radio.md",
+      "title": "Ketikkan Naskah Drama Radio yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.221284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Ember-air.md",
+      "title": "Petualangan Absurd di Balik Layar Kantor Pengelola Air",
+      "path": "chatgpt/benda/Mengetik/mengetik-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.222588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Gamelan.md",
+      "title": "Konser Gamelan yang Tertunda karena Komputer Kuno",
+      "path": "chatgpt/benda/Mengetik/mengetik-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.222588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Gelas.md",
+      "title": "Ketika Gelas Menentukan Takdir Dokumen",
+      "path": "chatgpt/benda/Mengetik/mengetik-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.223588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Gudang.md",
+      "title": "Misteri Gudang dan Mesin Ketik Tanpa Henti",
+      "path": "chatgpt/benda/Mengetik/mengetik-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.223588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Halaman-rumah.md",
+      "title": "Misteri Ketikan di Halaman Rumah",
+      "path": "chatgpt/benda/Mengetik/mengetik-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.223588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Ikan-tuna.md",
+      "title": "Pertemuan Tak Terduga di Seminar Pengetikan Tuna Nasional",
+      "path": "chatgpt/benda/Mengetik/mengetik-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.224661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kode Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.226119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Jam-Dinding.md",
+      "title": "Petualangan Mengetik dan Jam Dinding Penuh Ironi",
+      "path": "chatgpt/benda/Mengetik/mengetik-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.226119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Jendela.md",
+      "title": "Petualangan Mengetik di Bawah Jendela Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.227125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Jeruk.md",
+      "title": "Setumpuk Jeruk di Atas Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.227804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kacang.md",
+      "title": "Kebijakan Kacang dan Keyboard: Pertarungan Epik di Kantor Akuntansi",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.228281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kalkulator.md",
+      "title": "Ketika Kalkulator Menjadi Alat Penyunting Naskah",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.228281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kambing.md",
+      "title": "Ketika Kambing Menjadi Editor Freelance",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.229235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kasur.md",
+      "title": "Persekongkolan Antara Kasur dan Pekerjaan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.229235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kebun-binatang.md",
+      "title": "Ketikkan Rahasia Zebra",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.230102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Keju.md",
+      "title": "Ketikkan Keju Itu Sebelum Dunia Meleleh",
+      "path": "chatgpt/benda/Mengetik/mengetik-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.230102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kendi-Tanah-Liat.md",
+      "title": "Misteri Naskah dan Kendi Tanah Liat yang Terlupakan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.231335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kentang-Goreng.md",
+      "title": "Ketik Cepat atau Kentangmu Menghilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.231831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kerajinan-tangan.md",
+      "title": "Sekretariat Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.232323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Keranjang.md",
+      "title": "Keranjang Hilang dan Kekacauan di Kantor Ketikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.232816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kereta-Api.md",
+      "title": "Kereta Api yang Hanya Berangkat Jika Suratnya Selesai Diketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.232816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kertas.md",
+      "title": "Konspirasi Ketikan dan Kertas Bersegi Aneh",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.233684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kipas-Angin.md",
+      "title": "Konspirasi Angin di Balik Layar",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.233684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Kopi-Bubuk.md",
+      "title": "Saat Typo Menjadi Sebuah Fenomena Filosofis",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.233684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Korek-Api.md",
+      "title": "Lomba Mengetik Korek Api Nasional",
+      "path": "chatgpt/benda/Mengetik/mengetik-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.235044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kue-lebaran.md",
+      "title": "Strategi Rahasia di Balik Resep Kue Lebaran Digital",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.235044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Keyboard yang Menguji Logika",
+      "path": "chatgpt/benda/Mengetik/mengetik-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.235044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Lampu-Minyak.md",
+      "title": "Ketikan yang Mengubah Dunia di Bawah Sinar Lampu Minyak",
+      "path": "chatgpt/benda/Mengetik/mengetik-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.236368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Lem-Uhu.md",
+      "title": "Proyek Rahasia Mesin Pengetik dan Lem Uhu",
+      "path": "chatgpt/benda/Mengetik/mengetik-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.236368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Lilin.md",
+      "title": "Misteri Lilin dan Mesin Ketik yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.237260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Lonceng.md",
+      "title": "Ketikan Misterius dan Lonceng Aneh di Kantor Pajak",
+      "path": "chatgpt/benda/Mengetik/mengetik-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.237260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Madu-Murni.md",
+      "title": "Ketikkan Madu Murni",
+      "path": "chatgpt/benda/Mengetik/mengetik-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.238179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Mainan-Anak-anak.md",
+      "title": "Sekretariat Rahasia Para Mainan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.238678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Mangga.md",
+      "title": "Petualangan Mangga dan Mesin Ketik yang Tak Sengaja",
+      "path": "chatgpt/benda/Mengetik/mengetik-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.238678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Meja.md",
+      "title": "Ketika Meja Bergeser Tanpa Permisi",
+      "path": "chatgpt/benda/Mengetik/mengetik-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.239680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Menu-sarapan.md",
+      "title": "Keyboard yang Mengubah Menu Sarapan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.239680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Tuts Keyboard yang Terus Berdenting",
+      "path": "chatgpt/benda/Mengetik/mengetik-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.239680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Nanas-Kaleng.md",
+      "title": "Ketika Nanas Kaleng Menjadi Kunci Perusahaan Teknologi",
+      "path": "chatgpt/benda/Mengetik/mengetik-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.240999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Nyamuk.md",
+      "title": "Perang Dingin Antara Pengetik dan Nyamuk",
+      "path": "chatgpt/benda/Mengetik/mengetik-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.240999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Obeng.md",
+      "title": "Ketika Obeng Menjadi Kunci Penyelesaian Skripsi",
+      "path": "chatgpt/benda/Mengetik/mengetik-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.242023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Oreo.md",
+      "title": "Misteri Dua Jari dan Biskuit Bulat",
+      "path": "chatgpt/benda/Mengetik/mengetik-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.242023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Pakan-Ternak.md",
+      "title": "Peternakan Digital dan Keyboard yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.243547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Paku.md",
+      "title": "Kompetisi Ketik Tercepat dan Sekrup Paku Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.243547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Panci.md",
+      "title": "Ketika Panci dan Mesin Ketik Bertemu Dalam Drama Komedi yang Tidak Terduga",
+      "path": "chatgpt/benda/Mengetik/mengetik-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.244550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Patung.md",
+      "title": "Kode Rahasia di Patung Taman Kota",
+      "path": "chatgpt/benda/Mengetik/mengetik-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.244550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Pelelangan.md",
+      "title": "Lelang Keyboard Legendaris yang Mengetik Sendiri (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Mengetik/mengetik-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.244550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Permen-Karet.md",
+      "title": "Kompetisi Mengetik Cepat dengan Tantangan Permen Karet",
+      "path": "chatgpt/benda/Mengetik/mengetik-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.245977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Piring.md",
+      "title": "Piring yang Terlalu Pintar untuk Diketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.245977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Pisang.md",
+      "title": "Keajaiban Pisang dan Kursus Mengetik Cepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.246875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Pohon-kelapa.md",
+      "title": "Ketika Pohon Kelapa Menjadi Kunci Cepat Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.246875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Roti-Bakar.md",
+      "title": "Klub Penulis dan Roti Bakar Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.247823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Roti-Tawar.md",
+      "title": "Ketik Cepat Demi Roti Tawar",
+      "path": "chatgpt/benda/Mengetik/mengetik-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.247823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sabun.md",
+      "title": "Misteri Keyboard yang Licin",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.247823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Keyboard Ajaib",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.248826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sapi.md",
+      "title": "Sapi-Sapi yang Mengetikkan Nasib Mereka Sendiri",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.248826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi yang Menghilang di Tengah Proyek Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.250005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Selai-Kacang.md",
+      "title": "Rahasia Selai Kacang dan Lomba Mengetik Tercepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.250005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Selang-Air.md",
+      "title": "Lomba Mengetik Cepat di Tengah Kebocoran Selang Air",
+      "path": "chatgpt/benda/Mengetik/mengetik-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.250005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Semangka.md",
+      "title": "Ketikkan Semangka dengan Penuh Perjuangan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.251371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Sendok-garpu.md",
+      "title": "Kompetisi Mengetik dan Sendok Garpu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.251371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Sepatu.md",
+      "title": "Sepatu Sebagai Kunci Produktivitas",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.252303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Setrika.md",
+      "title": "Ketika Setrika Menyelesaikan Masalah Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.252303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sikat-Gigi.md",
+      "title": "Pengakuan Rahasia Sang Sikat Gigi Digital",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.253250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sisir.md",
+      "title": "Ketik Rambut dan Sisir yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.253250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sofa.md",
+      "title": "Petualangan Sofa Biru dan Mesin Ketik Digital",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.254306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Sosis.md",
+      "title": "Misteri Mesin Ketik dan Sosis di Kantor Pemerintah",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.254306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Sprei.md",
+      "title": "Selimut Misteri dan Ketakutan Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.254306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Susu-Kaleng.md",
+      "title": "Kode Rahasia di Balik Susu Kaleng dan Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.255375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Tanaman-hias.md",
+      "title": "Kejadian Tak Terduga di Toko Tanaman dan Lomba Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.255375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Tas-Sekolah.md",
+      "title": "Seminar Nasional Typografi dan Tas Sekolah",
+      "path": "chatgpt/benda/Mengetik/mengetik-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.256586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Teh-Hijau.md",
+      "title": "Kopi Lawan Teh Hijau di Perang Dingin Dunia Pengetikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.257646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Telur-Asin.md",
+      "title": "Telur Asin dan Keyboard yang Mengubah Nasib",
+      "path": "chatgpt/benda/Mengetik/mengetik-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.257646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Tempe-Bacem.md",
+      "title": "Ketikkan Tempe Bacem dan Misteri Pesan Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.258415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Terompet.md",
+      "title": "Suara Terompet di Balik Keyboard Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.258415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Keyboard Ajaib",
+      "path": "chatgpt/benda/Mengetik/mengetik-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.258415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Uang-receh.md",
+      "title": "Keanehan di Balik Layar Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.259447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Udang-Goreng.md",
+      "title": "Rahasia di Balik Lomba Mengetik dan Udang Goreng",
+      "path": "chatgpt/benda/Mengetik/mengetik-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.260470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-Wortel.md",
+      "title": "Misteri Kantor dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Mengetik/mengetik-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.260470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-Yoghurt.md",
+      "title": "Ketikan yang Mengubah Dunia Yoghurt",
+      "path": "chatgpt/benda/Mengetik/mengetik-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.261498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-action-figure.md",
+      "title": "Rahasia di Balik Lomba Mengetik Cepat dan Koleksi Action Figure",
+      "path": "chatgpt/benda/Mengetik/mengetik-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.261498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-akrobat.md",
+      "title": "Ketik Cepat atau Terbang Tinggi",
+      "path": "chatgpt/benda/Mengetik/mengetik-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.262533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-akuarium.md",
+      "title": "Rahasia Pekerjaan Mengetik di Sebuah Akuarium",
+      "path": "chatgpt/benda/Mengetik/mengetik-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.262533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-album-foto.md",
+      "title": "Album Foto yang Mengungkap Teks Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.262533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-alien-miskroskopis.md",
+      "title": "Misteri Ketikan Alien Mikro",
+      "path": "chatgpt/benda/Mengetik/mengetik-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.263559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-alternatif-dari-internet.md",
+      "title": "Alternatif Mengetik untuk Menghindari Kekacauan Digital",
+      "path": "chatgpt/benda/Mengetik/mengetik-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.263559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-alun-alun.md",
+      "title": "Keajaiban Lomba Mengetik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Mengetik/mengetik-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.264586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-alur-cerita.md",
+      "title": "Keberlanjutan Ketik-Ketik Takdir",
+      "path": "chatgpt/benda/Mengetik/mengetik-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.264586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-anggota-DPR.md",
+      "title": "Revolusi Keyboard DPR",
+      "path": "chatgpt/benda/Mengetik/mengetik-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.265613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-angin-ribut.md",
+      "title": "Ketika Angin Ribut Membuat Deadline Lebih Menantang",
+      "path": "chatgpt/benda/Mengetik/mengetik-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.265613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-angin.md",
+      "title": "Angin, Keyboard, dan Konspirasi Tak Terduga",
+      "path": "chatgpt/benda/Mengetik/mengetik-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.265613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-anjing-laut.md",
+      "title": "Anjing Laut dan Ketikan Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.266668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Jari-Jari yang Tak Pernah Istirahat",
+      "path": "chatgpt/benda/Mengetik/mengetik-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.267335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Konspirasi Mesin Tik Berdecit",
+      "path": "chatgpt/benda/Mengetik/mengetik-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.268145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-asam-cuka.md",
+      "title": "Ketik-Ketik Asam Cuka dan Misteri Karir yang Mengharu-Biru",
+      "path": "chatgpt/benda/Mengetik/mengetik-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.268145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-asuransi-yang-tidak-umum.md",
+      "title": "Pelindung Jari dan Polis Ketik Tertinggi",
+      "path": "chatgpt/benda/Mengetik/mengetik-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.269146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-audisi-superhero.md",
+      "title": "Audisi Superhero dan Mesin Ketik yang Menolak Dimengerti",
+      "path": "chatgpt/benda/Mengetik/mengetik-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.269146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-awan-mendung.md",
+      "title": "Ketikkan Kata-kata Lalu Langit Mengeluh",
+      "path": "chatgpt/benda/Mengetik/mengetik-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.270388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ayam-goreng.md",
+      "title": "Dilema Ayam Goreng dan Keyboard Tak Terduga",
+      "path": "chatgpt/benda/Mengetik/mengetik-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.270388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-badai-salju.md",
+      "title": "Ketika Salju Menghalangi Kata-Kata",
+      "path": "chatgpt/benda/Mengetik/mengetik-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.271389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bajak-laut.md",
+      "title": "Petualangan Bajak Laut di Balik Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.271389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-baju-baru.md",
+      "title": "Ketika Pakaian dan Keyboard Bertemu di Balik Kisar Layar",
+      "path": "chatgpt/benda/Mengetik/mengetik-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.272688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-baju-bekas.md",
+      "title": "Lomba Cepat Ketik dan Misteri Jas Hujan Berlubang",
+      "path": "chatgpt/benda/Mengetik/mengetik-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.272688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-baju-hazmat.md",
+      "title": "Dalam Kamar Kedap Virus yang Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.273690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bakso.md",
+      "title": "Bakso dan Mesin Tik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.273690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-balsem-gosok.md",
+      "title": "Persekongkolan di Balik Tuts Keyboard dan Aroma Menthol",
+      "path": "chatgpt/benda/Mengetik/mengetik-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.273690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-banjir.md",
+      "title": "Drama Cakram Ketikan dan Banjir yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mengetik/mengetik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.275127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Revolusi Mesin Ketik Supersonik dan Sandal Kucing USB",
+      "path": "chatgpt/benda/Mengetik/mengetik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.275698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-barang-retro.md",
+      "title": "Kekacauan Retro di Balik Layar",
+      "path": "chatgpt/benda/Mengetik/mengetik-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.275698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-barang-teraneh-yang-dijual-online.md",
+      "title": "Kursus Kilat Mengetik Cepat dan Jualan Absurd",
+      "path": "chatgpt/benda/Mengetik/mengetik-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.275698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bayangan.md",
+      "title": "Bayangan di Balik Layar Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.276700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum di Balik Keyboard Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.277416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bekal-makanan.md",
+      "title": "Bekal Makanan dan Ketikan Misterius di Kantor Lantai 13",
+      "path": "chatgpt/benda/Mengetik/mengetik-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.277416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bekal-piknik.md",
+      "title": "Perusahaan Ketik Bersama dan Insiden Bekal Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.277416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-belalang.md",
+      "title": "Kekacauan Belalang di Lomba Mengetik Antar Desa",
+      "path": "chatgpt/benda/Mengetik/mengetik-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.278418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-belanja-bulanan.md",
+      "title": "Insiden Ketik-Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.278418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-benda-luar-angkasa-supermassive.md",
+      "title": "Galactic Typing dan Misteri Lubang Hitam Berbobot Super",
+      "path": "chatgpt/benda/Mengetik/mengetik-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.279696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-berenang.md",
+      "title": "Petualangan Lintasan Air dan Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.280038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-berita-dunia.md",
+      "title": "Ketikan Berita Dunia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.280038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-berjalan-mundur.md",
+      "title": "Sekretaris Berjalan Mundur",
+      "path": "chatgpt/benda/Mengetik/mengetik-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.281039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-berkedip.md",
+      "title": "Ketik dan Kedip Misterius di Balik Layar Kantor Pemerintah",
+      "path": "chatgpt/benda/Mengetik/mengetik-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.281039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-berkemah.md",
+      "title": "Petualangan Kamping dan Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.281888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-berkeringat.md",
+      "title": "Misteri Keringat di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.281888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-berlari.md",
+      "title": "Maraton Tipografi yang Penuh Intrik",
+      "path": "chatgpt/benda/Mengetik/mengetik-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.281888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bernyanyi.md",
+      "title": "Kontes Lagu dan Ketik Super Absurd",
+      "path": "chatgpt/benda/Mengetik/mengetik-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.282889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bersih-bersih-mingguan.md",
+      "title": "Drama Sosial Ketik dan Pel Penuh Ketegangan",
+      "path": "chatgpt/benda/Mengetik/mengetik-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.282889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bersin.md",
+      "title": "Ketika Bersin Menjadi Kode Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.284183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-beruang.md",
+      "title": "Beruang di Kantor Editor",
+      "path": "chatgpt/benda/Mengetik/mengetik-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.284670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bicara-cepat.md",
+      "title": "Kekacauan di Layanan Pelanggan Online",
+      "path": "chatgpt/benda/Mengetik/mengetik-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.284670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bintang-jatuh.md",
+      "title": "Malam di Antara Tuts dan Meteor",
+      "path": "chatgpt/benda/Mengetik/mengetik-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.285610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bintang-laut.md",
+      "title": "Sekretaris yang Mengkodekan Bintang Laut",
+      "path": "chatgpt/benda/Mengetik/mengetik-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.285610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-biografi.md",
+      "title": "Pengetik Biografi yang Tersandung Ironi",
+      "path": "chatgpt/benda/Mengetik/mengetik-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.286613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-bioluminescence.md",
+      "title": "Cahaya Keyboard dan Misteri Kota Ikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.286613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-biskuit.md",
+      "title": "Rahasia Bisnis Biskuit dan Keyboard yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.286613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bisnis-kripto-abal-abal.md",
+      "title": "Mesin Ketik dan Skema Kripto Sejuta Janji",
+      "path": "chatgpt/benda/Mengetik/mengetik-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.287929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Pengetik yang Hilang Arah",
+      "path": "chatgpt/benda/Mengetik/mengetik-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.287929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bonus-pembelian.md",
+      "title": "Misteri Bonus Satu Tahun Berlangganan Wafel Elektrik",
+      "path": "chatgpt/benda/Mengetik/mengetik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.287929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-buah-ara.md",
+      "title": "Buah Ara dan Misteri Ketikan yang Menghebohkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.289387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-buah-labu.md",
+      "title": "Kompetisi Mengetik Labu yang Aneh",
+      "path": "chatgpt/benda/Mengetik/mengetik-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.289387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-buah-segar.md",
+      "title": "Ketik Cepat dan Jeruk Mandarin Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.290223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-budaya-amerika-americana.md",
+      "title": "Lomba Mengetik Tercepat di Kota Paling Americana",
+      "path": "chatgpt/benda/Mengetik/mengetik-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.290223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-budaya-jepang.md",
+      "title": "Lomba Mengetik Tercepat dengan Sentuhan Samurai",
+      "path": "chatgpt/benda/Mengetik/mengetik-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.291225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-budaya-mesir-kuno.md",
+      "title": "Ketik Hiragana Mesir Kuno: Kisah Penulis Firaun yang Kebingungan",
+      "path": "chatgpt/benda/Mengetik/mengetik-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.291638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Mesopotamia dan Kursus Mengetik Cepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.291638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-budaya-viking.md",
+      "title": "Perang Keyboard Para Viking",
+      "path": "chatgpt/benda/Mengetik/mengetik-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.292640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Keselamatan Mengetik dan Rahasia Tersembunyi di Baliknya",
+      "path": "chatgpt/benda/Mengetik/mengetik-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.292640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Kompetisi Mengetik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.292640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-burung-bangau.md",
+      "title": "Burung Bangau yang Mengoreksi Naskah",
+      "path": "chatgpt/benda/Mengetik/mengetik-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.293889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-burung-merak.md",
+      "title": "Ketika Burung Merak Mengetuk Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.293889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos yang Lulus Sekolah Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.294712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Kompetisi Mengetik Tercepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.294712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-burung-unta.md",
+      "title": "Ketika Burung Unta Mengetik Memoar",
+      "path": "chatgpt/benda/Mengetik/mengetik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.294712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-cabai.md",
+      "title": "Lomba Mengetik Tercepat dengan Cabai Paling Pedas",
+      "path": "chatgpt/benda/Mengetik/mengetik-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.295715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-catatan-kecil.md",
+      "title": "Kunci Rahasia di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.296545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-cegukan.md",
+      "title": "Sekretaris, Mesin Ketik, dan Cegukan Abadi",
+      "path": "chatgpt/benda/Mengetik/mengetik-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.296545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketikkan Sauron: Kisah Absurd di Balik Layar Middle-earth",
+      "path": "chatgpt/benda/Mengetik/mengetik-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.296545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-cerita-pendek.md",
+      "title": "Ketika Mengetik Menjadi Sebuah Kompetisi",
+      "path": "chatgpt/benda/Mengetik/mengetik-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.297892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-cerobong-asap.md",
+      "title": "Pengakuan Cerobong Asap di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.297892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Keyboard Wagyu 3000",
+      "path": "chatgpt/benda/Mengetik/mengetik-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.297892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-danau.md",
+      "title": "Misteri Danau dan Mesin Ketik yang Menggerutu (Tapi Tetap Diam)",
+      "path": "chatgpt/benda/Mengetik/mengetik-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.299370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-daur-ulang.md",
+      "title": "Kekacauan di Balik Keyboard dan Tempat Sampah Kertas",
+      "path": "chatgpt/benda/Mengetik/mengetik-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.299370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-desain-font.md",
+      "title": "Ketikan Misterius di Balik Tipografi",
+      "path": "chatgpt/benda/Mengetik/mengetik-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.300371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-desain-logo.md",
+      "title": "Ketika Logo Menjadi Ketikan yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.300713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-dinding-tembok.md",
+      "title": "Misteri Dinding yang Mengetik Balas",
+      "path": "chatgpt/benda/Mengetik/mengetik-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.300713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-donasisumbangan.md",
+      "title": "Donasi yang Diketik dengan Tata Bahasa Takdir",
+      "path": "chatgpt/benda/Mengetik/mengetik-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.301619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Komputer yang Lelah",
+      "path": "chatgpt/benda/Mengetik/mengetik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.301619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-drama-berseri.md",
+      "title": "Misteri Pengetikan dan Episode yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mengetik/mengetik-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.302621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-drama-sekolah.md",
+      "title": "Kekacauan Festival Drama dan Lomba Mengetik Ekspresif",
+      "path": "chatgpt/benda/Mengetik/mengetik-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.302621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-drum-alat-musik.md",
+      "title": "Simfoni Keyboard dan Paradoks Drum",
+      "path": "chatgpt/benda/Mengetik/mengetik-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.302621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ekonomi-global.md",
+      "title": "Revolusi Keyboard dan Ekonomi Global",
+      "path": "chatgpt/benda/Mengetik/mengetik-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.303835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ensiklopedia.md",
+      "title": "Misteri Tuts yang Hilang di Balik Ensiklopedia",
+      "path": "chatgpt/benda/Mengetik/mengetik-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.304627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-es-krim.md",
+      "title": "Kejadian Aneh di Toko Es Krim dan Kursus Mengetik Cepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.304627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-es-teh.md",
+      "title": "Ketika Es Teh Menjadi Masalah Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.305532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-etalase-toko.md",
+      "title": "Etalase Toko yang Menyimpan Rahasia Ketikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.305532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-fairytaledongeng.md",
+      "title": "Kompetisi Mengetik Paling Aneh di Negeri Dongeng",
+      "path": "chatgpt/benda/Mengetik/mengetik-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.306451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-fans-club.md",
+      "title": "Klub Eksklusif Para Pengagum Typo",
+      "path": "chatgpt/benda/Mengetik/mengetik-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.306451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-fenomena-pasang-surut.md",
+      "title": "Fenomena Pasang Surut dan Keyboard yang Menyesakkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.306451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-film-berbiaya-murah.md",
+      "title": "Ketika Mesin Ketik Menjadi Sutradara",
+      "path": "chatgpt/benda/Mengetik/mengetik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.307839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-film-kartun.md",
+      "title": "Petualangan Pengetikan dan Kartun yang Tidak Terduga",
+      "path": "chatgpt/benda/Mengetik/mengetik-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.307839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-firaun-mesir.md",
+      "title": "Rahasia Mesin Ketik Firaun yang Hilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.308865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-fosil.md",
+      "title": "Fosil yang Mengetikkan Sejarah",
+      "path": "chatgpt/benda/Mengetik/mengetik-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.308865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-funitur-jenis-baru.md",
+      "title": "Meja yang Mengetik Sendiri (Tapi Tidak Sebenarnya)",
+      "path": "chatgpt/benda/Mengetik/mengetik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.309884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-galaksi-bintang.md",
+      "title": "Typo Kosmik dan Konspirasi Bintang",
+      "path": "chatgpt/benda/Mengetik/mengetik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.309884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-game-komputer.md",
+      "title": "Kompetisi Mengetik Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.309884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gang-kecil.md",
+      "title": "Ketik Misterius di Gang Tersembunyi",
+      "path": "chatgpt/benda/Mengetik/mengetik-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.311347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-garam-himalaya.md",
+      "title": "Misteri di Balik Keyboard dan Garam Himalaya",
+      "path": "chatgpt/benda/Mengetik/mengetik-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.311347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gas-mulia.md",
+      "title": "Kursus Mengetik dan Gas Mulia yang Tak Terduga",
+      "path": "chatgpt/benda/Mengetik/mengetik-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.312349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Ketikan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mengetik/mengetik-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.312349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gaya-hidup-alternatif.md",
+      "title": "Revolusi Mengetik dan Kebiasaan Hidup Tanpa Kursi",
+      "path": "chatgpt/benda/Mengetik/mengetik-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.312349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gaya-potongan-rambut.md",
+      "title": "Salon Ketuk-Ketik dan Misi Rambut Sempurna",
+      "path": "chatgpt/benda/Mengetik/mengetik-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.313808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gedung-bertingkat.md",
+      "title": "Ketikkan Gedung Itu Lagi, Frank!",
+      "path": "chatgpt/benda/Mengetik/mengetik-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.313808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gelembung-sabun.md",
+      "title": "Ketika Gelembung Sabun Menjadi Kunci Dokumen Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.314643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-geografi.md",
+      "title": "Peta Misterius dan Mesin Ketik Antik",
+      "path": "chatgpt/benda/Mengetik/mengetik-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.314643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gerakan-lambat.md",
+      "title": "Ketika Dunia Mengetik Menjadi Perlombaan Lambat",
+      "path": "chatgpt/benda/Mengetik/mengetik-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.314643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Keanehan Kompetisi Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.316015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gerimis.md",
+      "title": "Ketika Gerimis Datang Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.316516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gitar.md",
+      "title": "Festival Ketikan dan Gitar yang Berakhir Bencana",
+      "path": "chatgpt/benda/Mengetik/mengetik-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.316516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Mesin Ketik yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Mengetik/mengetik-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.316516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-gosip-selebriti.md",
+      "title": "Kursus Mengetik Cepat dan Rahasia Gelap Selebriti",
+      "path": "chatgpt/benda/Mengetik/mengetik-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.317935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gunung-berapi.md",
+      "title": "Perusahaan Mesin Ketik dan Klub Penyintas Gunung Berapi",
+      "path": "chatgpt/benda/Mengetik/mengetik-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.317935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-halilintar.md",
+      "title": "Ketika Halilintar Menjadi Editor",
+      "path": "chatgpt/benda/Mengetik/mengetik-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.318937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-halte-bus.md",
+      "title": "Halte Bus yang Mengubah Hidup dan Keyboard yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.318937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-hantu.md",
+      "title": "Ketika Mengetik Menjadi Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.318937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-harapan.md",
+      "title": "Mesin Ketik dan Harapan yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Mengetik/mengetik-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.320267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-harmonika.md",
+      "title": "Sekolah Mengetik dan Harmonika: Kisah Hidup George yang Terlalu Sibuk untuk Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.320267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-harta-karun.md",
+      "title": "Harta Karun di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.321503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-helm.md",
+      "title": "Helm Tipe-x 3000 dan Misteri Surat Tanpa Huruf",
+      "path": "chatgpt/benda/Mengetik/mengetik-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.321503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-hewan-purba.md",
+      "title": "Dinosaurus dan Mesin Ketik Tertua di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.321503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-hujan-es.md",
+      "title": "Ketikkan Salju di Tengah Hujan Es",
+      "path": "chatgpt/benda/Mengetik/mengetik-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.322979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-hukum-fisika.md",
+      "title": "Ketika Hukum Fisika Bertemu Mesin Ketik Superkompleks",
+      "path": "chatgpt/benda/Mengetik/mengetik-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.322979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf Baru yang Tidak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Mengetik/mengetik-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.323889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-hutan-lebat.md",
+      "title": "Misteri Lembah Keyboard yang Menghilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.324392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-hutan-yang-lebat.md",
+      "title": "Misteri Pengetikan di Tengah Hutan",
+      "path": "chatgpt/benda/Mengetik/mengetik-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.324392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-ikan-asin.md",
+      "title": "Konspirasi Ikan Asin dan Keyboard Kiamat",
+      "path": "chatgpt/benda/Mengetik/mengetik-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.325394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ikan-hias.md",
+      "title": "Kecepatan Mengetik dan Revolusi Akuarium Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.325845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ikan-hiu.md",
+      "title": "Rahasia Keyboard Anti-Hiu",
+      "path": "chatgpt/benda/Mengetik/mengetik-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.325845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-ikan-mas.md",
+      "title": "Sekolah Mengetik dan Rahasia Ikan Mas",
+      "path": "chatgpt/benda/Mengetik/mengetik-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.326848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-isi-dompet.md",
+      "title": "Misteri Kursi Kantor dan Isi Dompet yang Menghilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.326848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-isi-kulkas.md",
+      "title": "Misi Membongkar Rahasia Kode Kulkas",
+      "path": "chatgpt/benda/Mengetik/mengetik-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.326848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-isyarat-tangan.md",
+      "title": "Kompetisi Mengetik Cepat dan Isyarat Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.328180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-iuran-warga.md",
+      "title": "Kekonyolan Mesin Ketik dan Iuran Warga",
+      "path": "chatgpt/benda/Mengetik/mengetik-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.328180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-jalan-buntu.md",
+      "title": "Jari-Jari yang Terlalu Banyak untuk Dokumen yang Terlalu Sedikit",
+      "path": "chatgpt/benda/Mengetik/mengetik-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.329022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-jasa-pencucian.md",
+      "title": "Mesin Ketik, Mesin Cuci, dan Teori Konspirasi Sabun Cair",
+      "path": "chatgpt/benda/Mengetik/mengetik-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.329022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-jejak-kaki.md",
+      "title": "Jejak Misteri di Ruang Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.330157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-joged-dangdut.md",
+      "title": "Kompetisi Mengetik Sambil Joged Dangdut di Balai Desa",
+      "path": "chatgpt/benda/Mengetik/mengetik-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.330157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-junk-food.md",
+      "title": "Kejadian di Kantor Penyunting Kata-Kata",
+      "path": "chatgpt/benda/Mengetik/mengetik-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.331159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kabut-tebal.md",
+      "title": "Kabut Tebal di Balik Layar Monitor",
+      "path": "chatgpt/benda/Mengetik/mengetik-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.331159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kacamata-baca.md",
+      "title": "Misteri Tipografi dan Kacamata Ajaib di Balik Layar Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.332261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kacamata.md",
+      "title": "Ketik Yang Tak Terbaca",
+      "path": "chatgpt/benda/Mengetik/mengetik-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.332261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kaligrafi.md",
+      "title": "Typografi dan Misteri Kantor Kelurahan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.333291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kamus.md",
+      "title": "Kamus Kesalahan Tipis",
+      "path": "chatgpt/benda/Mengetik/mengetik-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.333291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kantin-sekolah.md",
+      "title": "Misteri Lomba Mengetik Cepat dan Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Mengetik/mengetik-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.334307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Mesin Ketik yang Tidak Pernah Dimatikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.334307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kapal-karam.md",
+      "title": "Karamnya Kapal dan Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.335412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kapal-pesiar.md",
+      "title": "Kapten yang Mengetikkan Arah Angin",
+      "path": "chatgpt/benda/Mengetik/mengetik-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.335412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kapal-selam.md",
+      "title": "Kapal Selam dan Keyboard yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.336416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-karakter-NPC.md",
+      "title": "Kantor Virtual dan Paradoks NPC yang Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.336416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kaset-pita.md",
+      "title": "Misteri Teknologis di Balik Kaset Pita dan Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.337521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-keadaan-distopia.md",
+      "title": "Revolusi Ketik: Takdir di Ujung Jari",
+      "path": "chatgpt/benda/Mengetik/mengetik-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.338105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-keadaan-utopia.md",
+      "title": "Keajaiban Ketikan dan Utopia yang Nyaris Sempurna",
+      "path": "chatgpt/benda/Mengetik/mengetik-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.338105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kebahagiaan.md",
+      "title": "Kebahagiaan yang Tersembunyi di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.338993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kebijakan-pajak-baru.md",
+      "title": "Ketiklah Pajakmu Sebelum Pajakmu Mengetikmu",
+      "path": "chatgpt/benda/Mengetik/mengetik-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.338993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kebingungan.md",
+      "title": "Kompetisi Mengetik Misterius di Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.339995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kebosanan.md",
+      "title": "Kafe Ketik dan Konspirasi Kopi",
+      "path": "chatgpt/benda/Mengetik/mengetik-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.340349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kebun-sayur.md",
+      "title": "Saat Keyboard Bertemu Kebun Sayur",
+      "path": "chatgpt/benda/Mengetik/mengetik-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.340349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kecambah.md",
+      "title": "Hari Kecambah Menaklukkan Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.341351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kedinginan.md",
+      "title": "Tangan Beku dan Deadline Tak Berperasaan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.341351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kegalauan.md",
+      "title": "Penulis yang Selalu Salah Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.341351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Keyboard dan Pasir",
+      "path": "chatgpt/benda/Mengetik/mengetik-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.343112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kehabisan-persediaan.md",
+      "title": "Ketikan Terakhir di Kantor dengan Sumber Daya yang Menipis",
+      "path": "chatgpt/benda/Mengetik/mengetik-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.343112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kehausan.md",
+      "title": "Tugas Mengetik dan Kehausan yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Mengetik/mengetik-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.344058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kehidupan-santai.md",
+      "title": "Klub Pengetik dan Dimensi Kebosanan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.344058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kekenyangan.md",
+      "title": "Kompetisi Mengetik dan Sebuah Perut yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.345061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kelaparan.md",
+      "title": "Keyboard Yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.345405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kelelawar.md",
+      "title": "Tuan Wibowo dan Revolusi Mesin Ketik Kelelawar",
+      "path": "chatgpt/benda/Mengetik/mengetik-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.346087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kelomanghermit-crab.md",
+      "title": "Kelomang dan Kutukan Keyboard Tanda Tanya",
+      "path": "chatgpt/benda/Mengetik/mengetik-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.346087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Keyboard yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.347321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kepanasan.md",
+      "title": "Kafe Panas dan Mesin Ketik Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.347807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kepiting.md",
+      "title": "Kepiting, Keyboard, dan Konspirasi Kecil di Kantor Pinggir Pantai",
+      "path": "chatgpt/benda/Mengetik/mengetik-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.347807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang yang Mengetikkan Takdir",
+      "path": "chatgpt/benda/Mengetik/mengetik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.348809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-keripik.md",
+      "title": "Ketakutan Akan Keripik dan Misteri Tombol Enter",
+      "path": "chatgpt/benda/Mengetik/mengetik-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.349146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kerupuk.md",
+      "title": "Kompetisi Mengetik Paling Serius di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.349146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kesepian.md",
+      "title": "Kursus Mengetik dan Keajaiban Sosial yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Mengetik/mengetik-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.350147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kisah-petualangan.md",
+      "title": "Perjalanan Epik Sang Juru Ketik dan Mesin Ketik yang Tak Pernah Dimatikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.350147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kliping-berita.md",
+      "title": "Klub Rahasia Pengoreksi Berita",
+      "path": "chatgpt/benda/Mengetik/mengetik-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.350147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-koboi.md",
+      "title": "Koboi yang Mengetik Demi Sepatu Boot Baru",
+      "path": "chatgpt/benda/Mengetik/mengetik-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.351426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-koleksi-perangko.md",
+      "title": "Rahasia Pos Ajaib dan Mesin Ketik Tua",
+      "path": "chatgpt/benda/Mengetik/mengetik-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.351426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kombinasi-warna.md",
+      "title": "Rahasia Font Pelangi di Dunia Korporat",
+      "path": "chatgpt/benda/Mengetik/mengetik-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.352429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-komputer-kuantum.md",
+      "title": "Rahasia Tipografi Kuantum",
+      "path": "chatgpt/benda/Mengetik/mengetik-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.352776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kopi-instan.md",
+      "title": "Kopi Instan dan Keajaiban Keyboard: Sebuah Kisah",
+      "path": "chatgpt/benda/Mengetik/mengetik-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.352776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kosmetik.md",
+      "title": "Rahasia Lipstik dan Konspirasi Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.352776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kota-bawah-tanah.md",
+      "title": "Misteri Keyboard dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Mengetik/mengetik-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.354142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kriteria-barang-mewah.md",
+      "title": "Kejadian Aneh di Balik Keyboard Berlian",
+      "path": "chatgpt/benda/Mengetik/mengetik-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.354142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kuda-terbang.md",
+      "title": "Kuda Terbang dan Keajaiban Mesin Ketik Gagal",
+      "path": "chatgpt/benda/Mengetik/mengetik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.355144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kuliner-ekstrim.md",
+      "title": "Resep Terlarang yang Tidak Bisa Diketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.355144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-kunang-kunang.md",
+      "title": "Pengakuan Seorang Juru Ketik dan Sekelompok Kunang-Kunang",
+      "path": "chatgpt/benda/Mengetik/mengetik-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.356183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kura-kura.md",
+      "title": "Kura-Kura Pengetik yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Mengetik/mengetik-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.356183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Drama Pengetikan di Kantor Paling Aneh",
+      "path": "chatgpt/benda/Mengetik/mengetik-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.357014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-lagu-pengantar-tidur.md",
+      "title": "Nyanyian Lembur dan Misteri Jari Menari",
+      "path": "chatgpt/benda/Mengetik/mengetik-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.357494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lampu-hemat-energi.md",
+      "title": "Lampu, Tuts, dan Konspirasi Kantor",
+      "path": "chatgpt/benda/Mengetik/mengetik-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.357494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-lapangan-kosong.md",
+      "title": "Kejadian Aneh Di Lapangan Kosong dan Seorang Tukang Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.357494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lauk-pauk.md",
+      "title": "Kiat Menghindari Bencana Saat Mengetik Resep Lauk Pauk",
+      "path": "chatgpt/benda/Mengetik/mengetik-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.358814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-laut-dalam.md",
+      "title": "Sekolah Pengetik untuk Penyelam Laut Dalam yang Menolak Realitas",
+      "path": "chatgpt/benda/Mengetik/mengetik-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.358814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lelucon.md",
+      "title": "Konspirasi Keyboard yang Berlebihan",
+      "path": "chatgpt/benda/Mengetik/mengetik-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.358814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-lemari-besi.md",
+      "title": "Lemari Besi yang Membenci Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.359816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-libur-panjang.md",
+      "title": "Libur Panjang dan Dewa Kecepatan Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.359816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lorong-bawah-tanah.md",
+      "title": "Sekretariat Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Mengetik/mengetik-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.361021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lukisan-abstrak.md",
+      "title": "Mesin Ketik Edisi Pelukis dan Kebingungan Sang Kurator",
+      "path": "chatgpt/benda/Mengetik/mengetik-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.361440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-lukisan-gua.md",
+      "title": "Misteri Keyboard dan Seni Prasejarah",
+      "path": "chatgpt/benda/Mengetik/mengetik-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.361917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Mengetik Lebih Cepat dari Sekretaris Kantor Pajak",
+      "path": "chatgpt/benda/Mengetik/mengetik-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.361917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-lupa.md",
+      "title": "Keajaiban Mesin Ketik dan Sindrom Lupa Mendadak",
+      "path": "chatgpt/benda/Mengetik/mengetik-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.361917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-makan.md",
+      "title": "Restoran Typografika dan Masalah Hidangan Berbintang Lima",
+      "path": "chatgpt/benda/Mengetik/mengetik-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.362920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-makanan-fermentasi.md",
+      "title": "Ketiklah Asam Laktat dengan Benar",
+      "path": "chatgpt/benda/Mengetik/mengetik-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.363666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-mandi.md",
+      "title": "Misteri Keyboard dan Sabun yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Mengetik/mengetik-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.363666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-manusia-masa-depan.md",
+      "title": "Typing untuk Peradaban",
+      "path": "chatgpt/benda/Mengetik/mengetik-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.363666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-manusia-purba.md",
+      "title": "Era Mengetik di Zaman Batu",
+      "path": "chatgpt/benda/Mengetik/mengetik-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.365024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-marketing.md",
+      "title": "Perang Kata dalam Dunia Marketing yang Absurd",
+      "path": "chatgpt/benda/Mengetik/mengetik-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.365024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-martabak.md",
+      "title": "Martabak dan Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.365024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mata-uang-kuno.md",
+      "title": "Ketika Mesin Ketik Menemukan Harta Karun Numismatik",
+      "path": "chatgpt/benda/Mengetik/mengetik-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.366027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Atas Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.366027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-matahari-terbit.md",
+      "title": "Ketika Matahari Terbit dan Keyboard Membalas",
+      "path": "chatgpt/benda/Mengetik/mengetik-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.366027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-matematika.md",
+      "title": "Keajaiban Algoritma Pengetikan Cepat 2+2=5",
+      "path": "chatgpt/benda/Mengetik/mengetik-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.367734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-memasak.md",
+      "title": "Restoran Resep Rahasia Juru Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.367734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-membaca-terbalik.md",
+      "title": "Misteri Tipografi Terbalik di Kantor Kecil Pak Joko",
+      "path": "chatgpt/benda/Mengetik/mengetik-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.368661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-membaca.md",
+      "title": "Pertemuan Misterius di Kelas Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.368661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mengantuk.md",
+      "title": "Keyboard yang Mengintimidasi",
+      "path": "chatgpt/benda/Mengetik/mengetik-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.368661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-menguap-ngantuk.md",
+      "title": "Efek Samping dari Mengetik Tanpa Henti",
+      "path": "chatgpt/benda/Mengetik/mengetik-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.370030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-mental-baja.md",
+      "title": "Kompetisi Mengetik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.370580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mikroskop.md",
+      "title": "Misteri Kunci Hilang di Laboratorium Typografi-Mikroskopik",
+      "path": "chatgpt/benda/Mengetik/mengetik-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.370580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mimpi-buruk.md",
+      "title": "Typografi Teror: Ketika Mimpi Buruk Menyerang Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.371500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mimpi.md",
+      "title": "Mesin Ketik dalam Mimpi yang Salah",
+      "path": "chatgpt/benda/Mengetik/mengetik-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.371500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-miniatur-hewan-plastik.md",
+      "title": "Klub Riset Rahasia dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Mengetik/mengetik-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.372435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-minuman-non-alkohol.md",
+      "title": "Kopi Detoks dan Keyboard yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Mengetik/mengetik-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.372435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-minuman-soda.md",
+      "title": "Mesin Ketik yang Haus Akan Soda",
+      "path": "chatgpt/benda/Mengetik/mengetik-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.373437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-minyak-angin.md",
+      "title": "Kursus Kilat Mengetik Cepat dan Terapi Minyak Angin",
+      "path": "chatgpt/benda/Mengetik/mengetik-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.373437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-monitor-CRT-hitam-putih.md",
+      "title": "Ketikan Misterius di Monitor CRT",
+      "path": "chatgpt/benda/Mengetik/mengetik-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.373437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-msg-monosodium-glutamat.md",
+      "title": "MSG dan Keyboardisasi: Revolusi Umami Digital",
+      "path": "chatgpt/benda/Mengetik/mengetik-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.374778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-mumi-mesir.md",
+      "title": "Teknologi Ketik Cepat dan Masalah Sang Mumi Kuno",
+      "path": "chatgpt/benda/Mengetik/mengetik-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.374778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-musik-instrumental.md",
+      "title": "Konser Simfoni Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.375595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Kursus Mengetik yang Tak Lagi Ada",
+      "path": "chatgpt/benda/Mengetik/mengetik-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.376102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-nada-musik.md",
+      "title": "Harmoni Ketik dan Nada yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.376638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-nafsu-makan.md",
+      "title": "Kursus Mengetik Cepat Bagi Pecinta Makanan",
+      "path": "chatgpt/benda/Mengetik/mengetik-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.377141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-nasi.md",
+      "title": "Seminar Nasi dan Keyboard Quantum",
+      "path": "chatgpt/benda/Mengetik/mengetik-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.377141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno yang Diketik Ulang",
+      "path": "chatgpt/benda/Mengetik/mengetik-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.377141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-nelayan.md",
+      "title": "Ketika Nelayan Kalah Cepat dengan Mesin Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.378558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-nostalgia.md",
+      "title": "Mesin Ketik dan Kenangan Lama",
+      "path": "chatgpt/benda/Mengetik/mengetik-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.378558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-novel-klasik.md",
+      "title": "Detektif Fiksi dan Keyboard yang Tak Pernah Beristirahat",
+      "path": "chatgpt/benda/Mengetik/mengetik-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.378558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Skrip yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.379879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-obat-nyamuk.md",
+      "title": "Petualangan Typing dan Spiral Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Mengetik/mengetik-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.379879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-olahraga-tinju.md",
+      "title": "Laga Ketik Versus Jab Lurus",
+      "path": "chatgpt/benda/Mengetik/mengetik-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.379879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-otak-yang-cerdas.md",
+      "title": "Ketikan Yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Mengetik/mengetik-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.381188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Turnamen Mengetik dan Pacuan Siput Super",
+      "path": "chatgpt/benda/Mengetik/mengetik-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.381188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-papan-reklame.md",
+      "title": "Sekretaris, Papan Reklame, dan Mesin Ketik yang Tidak Bisa Berhenti",
+      "path": "chatgpt/benda/Mengetik/mengetik-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.382190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-paracetamol.md",
+      "title": "Ketika Produktivitas Bertemu Paracetamol",
+      "path": "chatgpt/benda/Mengetik/mengetik-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.382190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pasar-tradisional.md",
+      "title": "Mesin Ketik di Tengah Pasar",
+      "path": "chatgpt/benda/Mengetik/mengetik-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.382190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pedang-plastik.md",
+      "title": "Duel Epik di Tengah Lomba Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.383605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pejalan-kaki.md",
+      "title": "Keyboard Ajaib dan Konspirasi Zebra Cross",
+      "path": "chatgpt/benda/Mengetik/mengetik-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.383605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pelangi-sore.md",
+      "title": "Pelangi Sore dan Mesin Ketik yang Tidak Mau Berhenti",
+      "path": "chatgpt/benda/Mengetik/mengetik-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.383605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pembaca-berita.md",
+      "title": "Kabar Super Cepat Tersandung Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.384946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-penemuan-bersejarah.md",
+      "title": "Misteri Mesin Ketik Penemu Hebat",
+      "path": "chatgpt/benda/Mengetik/mengetik-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.385376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pengetahuan-trivia.md",
+      "title": "Kompetisi Mengetik dan Misteri Kontes Kode Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.385376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-penggemukan-ternak.md",
+      "title": "Sekretaris Peternakan dan Misteri Sapi yang Tersinggung",
+      "path": "chatgpt/benda/Mengetik/mengetik-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.386317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-penghuni-apartemen.md",
+      "title": "Apartemen dan Surat Elektronik Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.386861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-penghuni-gua.md",
+      "title": "Penghuni Gua dan Mesin Ketik Absurditas",
+      "path": "chatgpt/benda/Mengetik/mengetik-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.386861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-penjual-kaki-lima.md",
+      "title": "Tik-Tik-Tuk di Balik Lapak Si Pak Tejo",
+      "path": "chatgpt/benda/Mengetik/mengetik-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.386861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-penyakit-karangan.md",
+      "title": "Klinik Mengetik dan Epidemik Karangan",
+      "path": "chatgpt/benda/Mengetik/mengetik-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.387863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-penyu.md",
+      "title": "Penyu yang Mengetik di Tengah Konferensi Teknologi",
+      "path": "chatgpt/benda/Mengetik/mengetik-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.387863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perang-makanan.md",
+      "title": "Kantor Pengembangan Rasa dan Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.389227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Balik Keyboard",
+      "path": "chatgpt/benda/Mengetik/mengetik-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.389227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-perbaikan-jalan.md",
+      "title": "Ketika Jalan Rusak dan Keyboard Menentukan Nasib",
+      "path": "chatgpt/benda/Mengetik/mengetik-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.389227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perbaikan-rumah.md",
+      "title": "Ketika Tangan Tukang Ketik Bertemu Masalah Pipa Bocor",
+      "path": "chatgpt/benda/Mengetik/mengetik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.390517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-percabangan-jalan-yang-membingungkan.md",
+      "title": "Ketika Keyboard Menentukan Nasib",
+      "path": "chatgpt/benda/Mengetik/mengetik-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.390517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-perikanan.md",
+      "title": "Kontes Mengetik Cepat Dan Ikan Koi Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.391518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perisa-makanan-buatan.md",
+      "title": "Sekolah Ketik dan Perisa Makanan Paling Kontroversial di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.391843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perjalaman-antariksa.md",
+      "title": "Ketikan Kosmik dan Kesalahan Fatal",
+      "path": "chatgpt/benda/Mengetik/mengetik-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.391843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perjalanan-darat.md",
+      "title": "Perjalanan Mengetik Menuju Keabadian Kilometer Nol",
+      "path": "chatgpt/benda/Mengetik/mengetik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.392844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perjalanan-laut.md",
+      "title": "Petualangan Mengetik di Tengah Samudera",
+      "path": "chatgpt/benda/Mengetik/mengetik-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.392844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-perjalanan-udara.md",
+      "title": "Tik-Tak-Tik di Udara",
+      "path": "chatgpt/benda/Mengetik/mengetik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.392844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-permainan-kartu.md",
+      "title": "Klub Kartu dan Mesin Ketik Takdir",
+      "path": "chatgpt/benda/Mengetik/mengetik-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.394271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-permainan-sulap.md",
+      "title": "Pertunjukan Sulap yang Salah Ketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.394665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga dan Ketikan Terminal Kesalahan",
+      "path": "chatgpt/benda/Mengetik/mengetik-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.394665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-permen-coklat.md",
+      "title": "Pengetik Lapar dan Permen Coklat yang Tak Pernah Bisa Dimakan",
+      "path": "chatgpt/benda/Mengetik/mengetik-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.395667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-permen-rasa-baru.md",
+      "title": "Kekacauan Pabrik Permen dan Keyboard Bermasalah",
+      "path": "chatgpt/benda/Mengetik/mengetik-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.395667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Epik Antar Kementerian dan Keyboard Kuno",
+      "path": "chatgpt/benda/Mengetik/mengetik-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.396447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-persilangan-hewan-antar-spesies.md",
+      "title": "Mesin Ketik dan Ayam Bebek yang Nyaris Menjadi Zebra",
+      "path": "chatgpt/benda/Mengetik/mengetik-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.396447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perusahaan Startup yang Menciptakan Keyboard untuk Tanaman",
+      "path": "chatgpt/benda/Mengetik/mengetik-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.396447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pesawat-antik.md",
+      "title": "Mesin Ketik dan Pesawat yang Tak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Mengetik/mengetik-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.397449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pesta-tidak-jelas.md",
+      "title": "Pesta dan Tuts Keyboard yang Memusingkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.397449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-peta-dunia.md",
+      "title": "Ketikan yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.398769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-petir-menyambar.md",
+      "title": "Petir, Laptop, dan Konspirasi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.399441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-piano.md",
+      "title": "Konspirasi Piano dan Keyboard QWERTY",
+      "path": "chatgpt/benda/Mengetik/mengetik-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.399441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pikiran.md",
+      "title": "Misteri Mesin Ketik dan Pikiran yang Terhubung",
+      "path": "chatgpt/benda/Mengetik/mengetik-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.400348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pintu-gerbang.md",
+      "title": "Keajaiban Pintu Gerbang dan Keahlian Mengetik yang Sia-sia",
+      "path": "chatgpt/benda/Mengetik/mengetik-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.400348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-piring-terbang.md",
+      "title": "Ketik-Ketik dan Piring Terbang di Atas Kantor Kelurahan",
+      "path": "chatgpt/benda/Mengetik/mengetik-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.401255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pisau.md",
+      "title": "Sekretaris Galaksi dan Pisau yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.401255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pistol-air.md",
+      "title": "Kompetisi Mengetik dengan Pistol Air di Kantor Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.401255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-pizza.md",
+      "title": "Lomba Mengetik Pizza Tercepat Se-Belahan Timur Kota",
+      "path": "chatgpt/benda/Mengetik/mengetik-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.402705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-plester-luka.md",
+      "title": "Kebijakan Plester dan Kode Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.402705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pohon-tertinggi.md",
+      "title": "Lomba Mengetik di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Mengetik/mengetik-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.403728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-politik-nasional.md",
+      "title": "Ketika Keyboard Menulis Nasib Bangsa",
+      "path": "chatgpt/benda/Mengetik/mengetik-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.403728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pomade.md",
+      "title": "Pengetik Misterius dan Konspirasi Pomade",
+      "path": "chatgpt/benda/Mengetik/mengetik-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.404731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-poster-pengumuman.md",
+      "title": "Ketika Poster Pengumuman Menciptakan Kekacauan di Dunia Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.404731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-printer-makanan-3D.md",
+      "title": "Saat Kode Rahasia Bertemu Lasagna Virtual",
+      "path": "chatgpt/benda/Mengetik/mengetik-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.405761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-procrastination.md",
+      "title": "Kisah Hebat Tentang Deadline yang Hampir Saja Tertulis",
+      "path": "chatgpt/benda/Mengetik/mengetik-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.405761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-protein-shake.md",
+      "title": "Kompetisi Mengetik dan Protein Shake",
+      "path": "chatgpt/benda/Mengetik/mengetik-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.406970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-pupuk-kandang.md",
+      "title": "Sebuah Kompetisi Mengetik dan Aroma yang Mengganggu",
+      "path": "chatgpt/benda/Mengetik/mengetik-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.406970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-putri-duyung.md",
+      "title": "Sang Putri Duyung dan Kursus Mengetik 10 Jari",
+      "path": "chatgpt/benda/Mengetik/mengetik-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.408039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-rakit.md",
+      "title": "Teka-Teki Rakitan Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.408039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Keyboard Pengisi Formulir",
+      "path": "chatgpt/benda/Mengetik/mengetik-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.408039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rambut-palsu.md",
+      "title": "Ketikkan Rambut Itu Sekarang Juga",
+      "path": "chatgpt/benda/Mengetik/mengetik-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.409477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-ramuan-minuman.md",
+      "title": "Sekolah Mengetik dan Racikan Minuman yang Terlalu Serius untuk Diragukan",
+      "path": "chatgpt/benda/Mengetik/mengetik-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.409477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-ransum-makanan.md",
+      "title": "Kursus Mengetik Cepat untuk Pekerja Gudang Ransum",
+      "path": "chatgpt/benda/Mengetik/mengetik-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.410478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rasa-malas.md",
+      "title": "Sindrom Tangan Malas dan Rencana Mengetik Terbaik Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.410478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rasa-penasaran.md",
+      "title": "Misteri Kursus Online yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Mengetik/mengetik-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.410478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rasi-bintang.md",
+      "title": "Misteri Zodiak dan Mesin Ketik yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Mengetik/mengetik-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.411882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rawa-yang-seram.md",
+      "title": "Misteri Dokumen Hilang di Tengah Rawa",
+      "path": "chatgpt/benda/Mengetik/mengetik-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.411882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rejeki-nomplok.md",
+      "title": "Surat Salah Ketik dan Perkara Uang Miliaran",
+      "path": "chatgpt/benda/Mengetik/mengetik-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.411882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-reklamasi-pantai.md",
+      "title": "Pantai Hilang di Balik Ketikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.412882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rempah-rempah.md",
+      "title": "Kompetisi Mengetik Cepat Bertema Rempah-Rempah",
+      "path": "chatgpt/benda/Mengetik/mengetik-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.412882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-rental-kendaraan-aneh.md",
+      "title": "Ketikan Panik dan Mobil Rental yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.414184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-resep-nenek.md",
+      "title": "Rahasia Resep Nenek yang Hanya Muncul Saat Diketik",
+      "path": "chatgpt/benda/Mengetik/mengetik-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.414184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-restoran.md",
+      "title": "Restoran dan Keyboard yang Mengubah Dunia (Katanya)",
+      "path": "chatgpt/benda/Mengetik/mengetik-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.414184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ribuan-akun-gmail.md",
+      "title": "Proyek Pengetikan Akun Gmail dan Misteri Tangan yang Terlalu Cepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.415643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-robot.md",
+      "title": "Robot yang Menjadi Editor Artikel",
+      "path": "chatgpt/benda/Mengetik/mengetik-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.415643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-rumah-kosong.md",
+      "title": "Misteri Kursi Ketiga di Rumah Kosong",
+      "path": "chatgpt/benda/Mengetik/mengetik-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.416686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-rusa.md",
+      "title": "Perjalanan Epik Sang Rusa dan Pengetikannya",
+      "path": "chatgpt/benda/Mengetik/mengetik-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.416686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sambal-pedas.md",
+      "title": "Ketik Pedas: Kisah Kompetisi Mengetik Terkencang di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.417878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kisah Ninja yang Terjebak dalam Kompetisi Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.417878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan Pengetik Cepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.417878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-science-fiction.md",
+      "title": "Mesin Tik Bergaya Futuristik yang Mengubah Takdir",
+      "path": "chatgpt/benda/Mengetik/mengetik-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.419187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sejarah.md",
+      "title": "Kehilangan Naskah di Balik Mesin Tik Tua",
+      "path": "chatgpt/benda/Mengetik/mengetik-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.419187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Ketikan Jahat dan Seni Dominasi Global",
+      "path": "chatgpt/benda/Mengetik/mengetik-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.420190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-selfie.md",
+      "title": "Kafe Wi-Fiksi dan Perburuan Selfie Rahasia",
+      "path": "chatgpt/benda/Mengetik/mengetik-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.420190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-semak-belukar.md",
+      "title": "Mengetik di Tengah Semak Belukar: Kisah Absurd yang Mengejutkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.420190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-semboyan-perusahaan.md",
+      "title": "Ketika Semboyan Perusahaan Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Mengetik/mengetik-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.421526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-senapan-mainan.md",
+      "title": "Pertemuan Rahasia Klub Penulis dan Senapan Mainan",
+      "path": "chatgpt/benda/Mengetik/mengetik-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.421526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-seniman-jalanan.md",
+      "title": "Tangan Seniman Jalanan dan Keyboard Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.421526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kecepatan Mengetik yang Tak Termaafkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.422528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sepatu-roda.md",
+      "title": "Klub Mengetik Cepat dengan Sepatu Roda",
+      "path": "chatgpt/benda/Mengetik/mengetik-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.422528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sepeda-onthel.md",
+      "title": "Mengetik Cepat Demi Sepeda Onthel yang Melawan Angin",
+      "path": "chatgpt/benda/Mengetik/mengetik-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.422528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-serangan-hama.md",
+      "title": "Ketika Tikus Menjadi Editor",
+      "path": "chatgpt/benda/Mengetik/mengetik-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.423781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-serangga.md",
+      "title": "Kehebohan di Kantor Surat Elektronik Ulat Sutra",
+      "path": "chatgpt/benda/Mengetik/mengetik-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.424515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-siaran-radio.md",
+      "title": "Kekacauan di Studio Radio Frekuensi 88.9",
+      "path": "chatgpt/benda/Mengetik/mengetik-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.424515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sinar-laser.md",
+      "title": "Rahasia Keyboard Berasap dan Sinar Laser Kucing",
+      "path": "chatgpt/benda/Mengetik/mengetik-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.424515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-singkongubi.md",
+      "title": "Misteri Lomba Mengetik Cepat dan Ubi yang Hilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.425517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sinyal-asap.md",
+      "title": "Pertemuan Rahasia di Era Digital Asap",
+      "path": "chatgpt/benda/Mengetik/mengetik-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.425517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sirkus.md",
+      "title": "Ketikkan Sirkus Itu Dalam Hidupmu",
+      "path": "chatgpt/benda/Mengetik/mengetik-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.426836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sistem-operasi-DOS.md",
+      "title": "Perjalanan Epik Seorang Penulis yang Terjebak di Era DOS",
+      "path": "chatgpt/benda/Mengetik/mengetik-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.426836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sketsa-wajah.md",
+      "title": "Kursus Mengetik Cepat dan Sketsa Wajah Ekspresif",
+      "path": "chatgpt/benda/Mengetik/mengetik-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.426836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-skripsi-mahasiswa.md",
+      "title": "Ketikkan Kata Terakhir Sebelum Listrik Mati",
+      "path": "chatgpt/benda/Mengetik/mengetik-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.428095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-soto-jenis-baru.md",
+      "title": "Festival Soto dan Mesin Ketik Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.428095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sound-effects.md",
+      "title": "Kursus Mengetik dan Efek Suara Misterius",
+      "path": "chatgpt/benda/Mengetik/mengetik-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.428095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-spidol-warna.md",
+      "title": "Keajaiban Spidol Warna dan Kompetisi Mengetik Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.429097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Studi Tur Berubah Jadi Kompetisi Mengetik",
+      "path": "chatgpt/benda/Mengetik/mengetik-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.429097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kaki di Kantor Penyunting Naskah",
+      "path": "chatgpt/benda/Mengetik/mengetik-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.430334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-suara-bising.md",
+      "title": "Ketika Mengetik Menjadi Sebuah Perang Saraf",
+      "path": "chatgpt/benda/Mengetik/mengetik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.430334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-suara-jangkrik.md",
+      "title": "Kejadian Misterius di Kantor Penyuntingan",
+      "path": "chatgpt/benda/Mengetik/mengetik-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.430334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sumber-energi.md",
+      "title": "Masalah Ketik-Tenaga di Kantor Energi Nasional",
+      "path": "chatgpt/benda/Mengetik/mengetik-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.431815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sumpit.md",
+      "title": "Sumpit dan Keyboard yang Menyatukan Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.431815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-sungai.md",
+      "title": "Ujian Mengetik di Tepi Sungai yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.431815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-sunyi-senyap.md",
+      "title": "Klub Pengetikan dan Keheningan yang Mematikan",
+      "path": "chatgpt/benda/Mengetik/mengetik-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.432815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-supermarket.md",
+      "title": "Supermarket dan Kursus Mengetik Cepat Revisi Belanja",
+      "path": "chatgpt/benda/Mengetik/mengetik-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.433548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-supernova-bintang.md",
+      "title": "Ketik Ketik Boom: Kisah Supernova dan Kekacauan di Ruang Kerja",
+      "path": "chatgpt/benda/Mengetik/mengetik-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.433548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-surat-dalam-botol.md",
+      "title": "Ketikkan Harapannya Lalu Simpan di Laut",
+      "path": "chatgpt/benda/Mengetik/mengetik-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.433548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-surplus-panen.md",
+      "title": "Panen Jagung dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.434550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-suvenir-wisata.md",
+      "title": "Mesin Tik dan Magnet Kulkas Malapetaka",
+      "path": "chatgpt/benda/Mengetik/mengetik-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.434550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-taman-bunga-liar.md",
+      "title": "Sekolah Mengetik dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Mengetik/mengetik-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.435855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tambak-ikan.md",
+      "title": "Revolusi Tambak dan Keyboard yang Tak Pernah Istirahat",
+      "path": "chatgpt/benda/Mengetik/mengetik-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.436213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tanaman-karnivora.md",
+      "title": "Sekretaris yang Mengetik untuk Tanaman Karnivora",
+      "path": "chatgpt/benda/Mengetik/mengetik-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.436714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tanaman-langka.md",
+      "title": "Kaktus Kumis dan Kompetisi Mengetik Tercepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.436714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Keyboard dan Bayam Super",
+      "path": "chatgpt/benda/Mengetik/mengetik-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.437688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.437688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tanda-tangan.md",
+      "title": "Konspirasi Agung di Balik Keyboard dan Tanda Tangan",
+      "path": "chatgpt/benda/Mengetik/mengetik-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.437688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tarian-hujan.md",
+      "title": "Tarian Hujan di Tengah Kompetisi Mengetik Tercepat",
+      "path": "chatgpt/benda/Mengetik/mengetik-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.438690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tas-belanja.md",
+      "title": "Drama Ketik dan Tas Belanja di Tengah Keruwetan Hidup",
+      "path": "chatgpt/benda/Mengetik/mengetik-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.438690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tata-bahasa.md",
+      "title": "Klub Rahasia Penyuntingan Kata",
+      "path": "chatgpt/benda/Mengetik/mengetik-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.439909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-teka-teki.md",
+      "title": "Ketikkan Jawaban atau Tidak Sama Sekali",
+      "path": "chatgpt/benda/Mengetik/mengetik-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.439909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-telegram.md",
+      "title": "Ketik Telegram Saja Tidak Cukup",
+      "path": "chatgpt/benda/Mengetik/mengetik-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.440723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-telepati.md",
+      "title": "Ketika Mengetik Jadi Ajang Telepati yang Gagal Total",
+      "path": "chatgpt/benda/Mengetik/mengetik-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.440723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-telur-mata-sapi.md",
+      "title": "Kompetisi Mengetik dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Mengetik/mengetik-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.440723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tenaga-nuklir.md",
+      "title": "Ketikan Terakhir dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Mengetik/mengetik-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.442040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-teropong.md",
+      "title": "Klub Pengetik dan Teropong Sore Hari",
+      "path": "chatgpt/benda/Mengetik/mengetik-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.442040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tersandung.md",
+      "title": "Ketika Mengetik Jadi Sebuah Seni Berbahaya",
+      "path": "chatgpt/benda/Mengetik/mengetik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.443042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tidur.md",
+      "title": "Ketika Tidur Menjadi Kompetisi Olahraga dan Mengetik Adalah Strateginya",
+      "path": "chatgpt/benda/Mengetik/mengetik-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.443042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-toko-buku-loak.md",
+      "title": "Misteri Toko Buku Loak dan Mesin Ketik yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mengetik/mengetik-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.443042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tokoh-figuran.md",
+      "title": "Ketik dan Tokoh Figuran yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Mengetik/mengetik-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.444379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Pendaftaran Klub Fans Buaya Berambut Wig",
+      "path": "chatgpt/benda/Mengetik/mengetik-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.444379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-traktiran.md",
+      "title": "Ketik Traktir dan Keajaiban Keyboard yang Membingungkan",
+      "path": "chatgpt/benda/Mengetik/mengetik-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.444379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-traktor.md",
+      "title": "Traktor yang Mengerti Tata Bahasa",
+      "path": "chatgpt/benda/Mengetik/mengetik-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.445757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-trenggiling.md",
+      "title": "Ketika Trenggiling Menjadi Ahli Tipografi",
+      "path": "chatgpt/benda/Mengetik/mengetik-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.445757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-tulisan-sandi.md",
+      "title": "Mesin Ketik, Tulisan Sandi, dan Misteri Kue Stroberi yang Hilang",
+      "path": "chatgpt/benda/Mengetik/mengetik-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.446762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-turis-dari-planet-lain.md",
+      "title": "Wisata Antariksa dan Kursus Kilat Mengetik 10 Jari",
+      "path": "chatgpt/benda/Mengetik/mengetik-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.446762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-udara-pegunungan.md",
+      "title": "Masalah Angin Pegunungan dan Keyboard yang Lapar",
+      "path": "chatgpt/benda/Mengetik/mengetik-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.448220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-ukiran-tangan.md",
+      "title": "Misteri Mesin Ketik dan Ukiran Tangan Paling Tidak Masuk Akal di Ruang Sosial",
+      "path": "chatgpt/benda/Mengetik/mengetik-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.449226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-vampir.md",
+      "title": "Kursus Mengetik Cepat untuk Vampir Modern",
+      "path": "chatgpt/benda/Mengetik/mengetik-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.449226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-vitamin-C.md",
+      "title": "Konspirasi Vitamin C dan Keyboard Antioksidan",
+      "path": "chatgpt/benda/Mengetik/mengetik-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.450233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-waktu.md",
+      "title": "Tuts Keyboard yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Mengetik/mengetik-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.450735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-warung-pojok.md",
+      "title": "Keajaiban Kursus Mengetik Cepat di Warung Pojok",
+      "path": "chatgpt/benda/Mengetik/mengetik-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.451621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Steno dan Seekor Werewolf di Ruang Rapat",
+      "path": "chatgpt/benda/Mengetik/mengetik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.451621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-wisata-alam.md",
+      "title": "Petualangan Mengetik di Taman Nasional",
+      "path": "chatgpt/benda/Mengetik/mengetik-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.452964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-wisata-kota.md",
+      "title": "Tur Misterius Kota dan Kebiasaan Mengetik yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mengetik/mengetik-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.452964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-zebra.md",
+      "title": "Sebuah Zebra di Keyboardku",
+      "path": "chatgpt/benda/Mengetik/mengetik-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.452964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-zombie.md",
+      "title": "Sekretaris Terakhir di Hari Kiamat",
+      "path": "chatgpt/benda/Mengetik/mengetik-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:14.454360+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1724,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1724,
+  "lastUpdated": "2025-05-09T03:22:44.823890+00:00"
+}

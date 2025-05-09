@@ -1,0 +1,3512 @@
+{
+  "name": "Awan Mendung",
+  "path": "chatgpt/benda/Awan Mendung",
+  "files": [
+    {
+      "name": "awan-mendung-Ayam.md",
+      "title": "Awan Mendung dan Ayam yang Mendadak Terkenal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.332922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Balon-Udara.md",
+      "title": "Klub Mendung dan Balon Udara Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.332922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Awan Mendung yang Tak Kunjung Pudar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.334180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Bantal-Guling.md",
+      "title": "Klub Bantal Guling di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.335421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Batu-Bata.md",
+      "title": "Batu Bata dan Ramalan Cuaca yang Selalu Salah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.335869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Bawang-Putih.md",
+      "title": "Misteri Awan Mendung dan Revolusi Bawang Putih",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.335869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Bebek.md",
+      "title": "Strategi Mendung dan Bebek yang Luar Biasa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.336870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Beras.md",
+      "title": "Misteri Beras yang Tak Kunjung Matang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.337419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Botol-Kaca.md",
+      "title": "Konspirasi Meteorologi dan Botol Kaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.337947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Buku-Catatan.md",
+      "title": "Catatan Mendung dan Misteri Hujan yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.338475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Bunga-Mawar.md",
+      "title": "Klub Awan Mendung dan Bunga Mawar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.338475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Cendol.md",
+      "title": "Awan Mendung yang Ingin Berbisnis Cendol",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.338475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Cermin.md",
+      "title": "Hujan, Refleksi, dan Misteri yang Tidak Terlalu Penting",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.339929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Cokelat-Batangan.md",
+      "title": "Ketika Awan Mendung Menjadi Tanda Penjualan Cokelat Terbesar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.340454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Dibawa Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.340454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Dasi-Kupu-kupu.md",
+      "title": "Klub Rahasia Dasi Kupu-Kupu di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.340454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Donat.md",
+      "title": "Donat Hujan dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.341822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Drama-Radio.md",
+      "title": "Ketika Awan Mendung Menjadi Sutradara Radio",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.341822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Ember-air.md",
+      "title": "Ketika Awan Mendung Membawa Krisis Ember Nasional",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.343057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Gamelan.md",
+      "title": "Hujan yang Menolak Turun karena Gamelan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.343057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Gelas.md",
+      "title": "Ketika Awan Mendung dan Gelas Menjadi Tokoh Utama Tanpa Sengaja",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.344076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Gudang.md",
+      "title": "Gudang dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.344076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Halaman-rumah.md",
+      "title": "Misteri Hujan Halaman yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.345661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Ikan-tuna.md",
+      "title": "Strategi Melawan Hujan Tuna",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.346127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Surga Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.346127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Jam-Dinding.md",
+      "title": "Jam Dinding, Awan Mendung, dan Misteri di Kantor Pos",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.347032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Jendela.md",
+      "title": "Konspirasi Jendela dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.347032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Jeruk.md",
+      "title": "Jeruk dan Konferensi Awan yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.347950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kacang.md",
+      "title": "Kacang, Awan Mendung, dan Konspirasi di Toko Kelontong",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.349315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kalkulator.md",
+      "title": "Kebijakan Cuaca dan Kalkulasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.349315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kambing.md",
+      "title": "Kambing yang Membenci Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.350335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Kasur.md",
+      "title": "Awan Mendung yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.350335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kebun-binatang.md",
+      "title": "Hujan Gerimis dan Rahasia Kebun Binatang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.351386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Keju.md",
+      "title": "Ramalan Cuaca dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.351386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Kendi-Tanah-Liat.md",
+      "title": "Hujan yang Terlalu Terlatih untuk Menetes",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.351386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kentang-Goreng.md",
+      "title": "Misteri Makan Siang di Tengah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.352405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kerajinan-tangan.md",
+      "title": "Klub Rajutan dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.352405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Keranjang.md",
+      "title": "Keranjang Misterius di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.353426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kereta-Api.md",
+      "title": "Kereta Api dengan Jadwal yang Dikendalikan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.354209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Kertas.md",
+      "title": "Awan Mendung dan Kertas yang Berusaha Mengubah Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.354209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kipas-Angin.md",
+      "title": "Awan Mendung dan Kipas Angin dalam Konferensi Cuaca Paling Absurd",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.355211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Kopi-Bubuk.md",
+      "title": "Misteri Barista dan Awan yang Selalu Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.355652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Korek-Api.md",
+      "title": "Korek Api yang Menantang Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.356704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Kue-lebaran.md",
+      "title": "Petualangan Mendung dan Kue Nastar yang Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.356704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.356704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Lampu-Minyak.md",
+      "title": "Lampu Minyak yang Memancing Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.358135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Lem-Uhu.md",
+      "title": "Lem Uhu dan Awal dari Ramalan Cuaca yang Berantakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.358135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Lilin.md",
+      "title": "Misteri Awan Mendung dan Lilin Beraroma Stroberi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.359191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Lonceng.md",
+      "title": "Ketika Lonceng Gereja dan Awan Mendung Memutuskan Berkolaborasi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.359898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Madu-Murni.md",
+      "title": "Sebotol Madu Murni dan Konferensi Cuaca Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.359898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Mainan-Anak-anak.md",
+      "title": "Ketika Awan Mendung dan Mainan Anak-Anak Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.360803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Mangga.md",
+      "title": "Mangga yang Tak Pernah Matang di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.360803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Meja.md",
+      "title": "Meja Konferensi dan Awan yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.360803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Menu-sarapan.md",
+      "title": "Sarapan yang Diliputi Mendung dan Misteri",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.362156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Mie-Instan.md",
+      "title": "Awan Mendung dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.362156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Nanas-Kaleng.md",
+      "title": "Nanas Kaleng dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.363375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Nyamuk.md",
+      "title": "Klub Nyamuk dan Misteri Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.363899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Obeng.md",
+      "title": "Obeng, Awan Mendung, dan Kecurigaan yang Menyamar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.364455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Oreo.md",
+      "title": "Misteri Awan Mendung dan Oreo Terkutuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.365505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Pakan-Ternak.md",
+      "title": "Keajaiban Langit Mendung dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.365505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Paku.md",
+      "title": "Misteri Awan Mendung dan Konspirasi Paku",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.365505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Panci.md",
+      "title": "Panci, Awan Mendung, dan Konferensi Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.366508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Patung.md",
+      "title": "Patung, Hujan yang Gagal, dan Sebuah Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.366508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Pelelangan.md",
+      "title": "Pelelangan yang Mendung dan Tidak Masuk Akal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.367851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Permen-Karet.md",
+      "title": "Misteri Awan Mendung dan Permen Karet yang Melekat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.368342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Piring.md",
+      "title": "Misteri Piring dan Awan Mendung yang Tertunda",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.368927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Pisang.md",
+      "title": "Pisang, Awan Mendung, dan Ramalan Cuaca yang Membingungkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.369482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Pohon-kelapa.md",
+      "title": "Konspirasi Kacau antara Awan dan Pohon Kelapa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.370027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Roti-Bakar.md",
+      "title": "Roti Bakar dan Klub Pengamat Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.370596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Roti-Tawar.md",
+      "title": "Misteri Awan Mendung dan Roti Tawar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.370596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Sabun.md",
+      "title": "Langit Suram dan Sabun yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.371855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sandal-Jepit.md",
+      "title": "Penguasa Cuaca dan Sandal Jepit Sakti",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.371855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sapi.md",
+      "title": "Ketika Sapi Mulai Meramal Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.371855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sapu-Lidi.md",
+      "title": "Misteri Klub Kebersihan dan Awan Mendung Yang Licik",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.373254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Selai-Kacang.md",
+      "title": "Selai Kacang dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.374051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Selang-Air.md",
+      "title": "Hujan yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.374542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Semangka.md",
+      "title": "Misteri Awal Musim Hujan dan Teka-Teki Semangka",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.375084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sendok-garpu.md",
+      "title": "Petualangan Sendok Garpu di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.375578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Sepatu.md",
+      "title": "Sepatu, Awan Mendung, dan Konspirasi Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.376081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Setrika.md",
+      "title": "Strategi Setrika di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.376081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Sikat-Gigi.md",
+      "title": "Klub Sikat Gigi dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.377340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sisir.md",
+      "title": "Kebakaran yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.377887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Sofa.md",
+      "title": "Sofa di Bawah Awan Mendung dengan Agenda Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.377887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sosis.md",
+      "title": "Pertemuan Awan dan Sosis di Festival Kuliner",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.378853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Sprei.md",
+      "title": "Sprei yang Membuat Langit Merajuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.379425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Ramalan Cuaca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.379945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.379945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Tas-Sekolah.md",
+      "title": "Tas Sekolah Misterius dan Awan yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.379945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Teh-Hijau.md",
+      "title": "Teh Hijau dan Konspirasi Cuaca Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.381540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Telur-Asin.md",
+      "title": "Klub Telur Asin dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.381540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Tempe-Bacem.md",
+      "title": "Langit Gelap dan Tempe Bacem yang Mencurigakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.382542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Terompet.md",
+      "title": "Terompet Mendung dan Klub Pemain Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.383678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Topi-Jerami.md",
+      "title": "Hari Ketika Topi Jerami Menyelamatkan Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.383678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Uang-receh.md",
+      "title": "Misteri Hujan Mendung dan Koin yang Tak Pernah Hilang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.384690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Udang-Goreng.md",
+      "title": "Hujan Udang dan Ramalan Cuaca yang Salah Kaprah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.384690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-Wortel.md",
+      "title": "Kompetisi Wortel di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.385878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-Yoghurt.md",
+      "title": "Yoghurt dan Awan Mendung yang Kesal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.385878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-action-figure.md",
+      "title": "Awan Mendung yang Enggan Pergi dan Obsesi Kolektor Mainan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.386791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-akrobat.md",
+      "title": "Akrobat yang Bertarung dengan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.387276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-akuarium.md",
+      "title": "Hari Ketika Awan Mendung Membenci Akuarium",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.387276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-album-foto.md",
+      "title": "Album Foto yang Mengungkap Rahasia Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.388278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-alien-miskroskopis.md",
+      "title": "Awan Mendung dan Proyek Alien Mikroskopis yang Gagal Total",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.388278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-alternatif-dari-internet.md",
+      "title": "Langit Kelabu dan Komunitas Wi-Fi Alternatif",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.389524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-alun-alun.md",
+      "title": "Lomba Lari yang Hampir Saja Dikalahkan oleh Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.389524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-alur-cerita.md",
+      "title": "Misteri Awan Mendung dan Teori Konspirasi Cuci Otak",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.390525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-anggota-DPR.md",
+      "title": "Mendung di Langit Senayan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.390905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-angin-ribut.md",
+      "title": "Pertemuan Awan Mendung dan Kursus Angin Ribut",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.390905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-angin.md",
+      "title": "Konspirasi Cuaca yang Mengguncang Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.392087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-anjing-laut.md",
+      "title": "Ketika Anjing Laut Memimpin Parade Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.392087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-arsip-digital.md",
+      "title": "Arsip Digital dan Awan Mendung yang Salah Paham",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.393089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-arsip-rahasia.md",
+      "title": "Misteri Arsip dan Awan Mendung yang Menolak Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.393089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-asam-cuka.md",
+      "title": "Misteri Meteorologi dan Salad Raksasa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.393089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-asuransi-yang-tidak-umum.md",
+      "title": "Awan Mendung dan Polis Asuransi yang Tak Biasa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.394492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-audisi-superhero.md",
+      "title": "Audisi Superhero dan Awan yang Terlalu Overacting",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.394492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-ayam-goreng.md",
+      "title": "Hujan Ayam Goreng dan Keajaiban Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.395377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-badai-salju.md",
+      "title": "Pelatihan Mendung dan Badai Salju untuk Pemula",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.395377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Awan Mendung yang Kurang Kooperatif",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.396419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-baju-baru.md",
+      "title": "Awan Mendung dan Baju Baru yang Terlalu Baru",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.396915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-baju-bekas.md",
+      "title": "Petualangan Baju Bekas dan Awan Mendung yang Tak Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.397403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-baju-hazmat.md",
+      "title": "Konspirasi Awan Mendung dan Klub Baju Hazmat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.397403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bakso.md",
+      "title": "Bakso di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.398406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-balsem-gosok.md",
+      "title": "Balsem Gosok dan Awan Mendung yang Mengubah Nasib",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.398406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-banjir.md",
+      "title": "Kumpulan Hujan yang Sangat Sibuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.399479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Awan Mendung Menjadi Mitra Bisnis yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.399984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-barang-retro.md",
+      "title": "Klub Payung Rusak dan Misteri Langit Abu-Abu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.400484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Awan Mendung Menjadi Pelanggan Online",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.401032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bayangan.md",
+      "title": "Bayangan Misterius di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.401573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.401573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bekal-makanan.md",
+      "title": "Piknik Paling Absurd di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.401573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bekal-piknik.md",
+      "title": "Piknik yang Hampir Membawa Revolusi Meteorologi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.403008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-belalang.md",
+      "title": "Hari Ketika Langit Merasa Tidak Nyaman",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.403008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-belanja-bulanan.md",
+      "title": "Petualangan Belanja di Bawah Awan yang Selalu Mengikuti",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.404027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Awan Mendung dan Lubang Hitam di Tengah Kota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.404027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-berenang.md",
+      "title": "Renungan Hujan di Kolam Renang Kota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.405344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-berita-dunia.md",
+      "title": "Ketika Awan Mendung Menjadi Editor Berita Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.406588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-berjalan-mundur.md",
+      "title": "Awan Mendung Berjalan Mundur di Taman Kota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.406588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-berkedip.md",
+      "title": "Fenomena Awan Berkedip dan Misteri di Kios Gorengan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.407779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-berkemah.md",
+      "title": "Kemah di Tengah Perundingan Awan yang Murung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.407779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-berkeringat.md",
+      "title": "Hujan yang Tak Kunjung Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.408891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-berlari.md",
+      "title": "Awan Yang Terlalu Sibuk untuk Diam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.408891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bernyanyi.md",
+      "title": "Lagu Rahasia di Atas Langit",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.409974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bersih-bersih-mingguan.md",
+      "title": "Ketika Awan Mendung Menjadi Prioritas Utama",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.409974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bersin.md",
+      "title": "Hari Ketika Bersin Mengendalikan Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.411192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-beruang.md",
+      "title": "Beruang yang Menantang Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.411192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bicara-cepat.md",
+      "title": "Pertemuan Awan dan Pakar Linguistik Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.412418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bintang-jatuh.md",
+      "title": "Hujan yang Tawar dan Bintang yang Sok Sibuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.412418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bintang-laut.md",
+      "title": "Ketika Awan Mendung dan Bintang Laut Memutuskan Berteman",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.413503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-biografi.md",
+      "title": "Biografi Singkat Sang Pengamat Awan yang Menyesal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.413503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bioluminescence.md",
+      "title": "Sekolah Awan Mendung dan Cahaya Ajaib",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.414586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-biskuit.md",
+      "title": "Misteri Biskuit yang Tersesat di Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.414586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bisnis-kripto-abal-abal.md",
+      "title": "Awan Mendung dan Skema Kripto Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.414586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.415990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-bonus-pembelian.md",
+      "title": "Diskon Hujan dan Awan Loyalty Program",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.415990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-buah-ara.md",
+      "title": "Ramalan Cuaca dan Buah Ara yang Tak Terkendali",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.415990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-buah-labu.md",
+      "title": "Kompetisi Labu di Tengah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.417470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-buah-segar.md",
+      "title": "Buah Segar di Bawah Awan Mengancam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.417470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-budaya-amerika-americana.md",
+      "title": "Hujan yang Tertunda di Kota Lembab",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.418759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-budaya-jepang.md",
+      "title": "Festival Bayangan di Tengah Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.418759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-budaya-mesir-kuno.md",
+      "title": "Misteri Mendung di Atas Pyramid",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.419780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Awan Mendung di Atas Kota Uruk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.419780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-budaya-viking.md",
+      "title": "Kompetisi Mitos Mendung Viking",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.421944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menghadapi Awan Mendung: Sebuah Manual Surreal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.424022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-bulan-purnama.md",
+      "title": "Klub Pengukur Awan dan Perdebatan Sejarah Bulan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.425060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-burung-bangau.md",
+      "title": "Strategi Burung Bangau dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.426082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-burung-merak.md",
+      "title": "Ramalan Cuaca dan Burung Merak yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.427086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-burung-merpati-pos.md",
+      "title": "Langit Muram dan Burung Merpati Pos yang Sangat Sibuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.427086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Awan yang Salah Paham",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.428119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-burung-unta.md",
+      "title": "Burung Unta, Awan Mendung, dan Konferensi Cuaca Terhebat di Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.429165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-cabai.md",
+      "title": "Semangkuk Cabai dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.429816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.429816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-cegukan.md",
+      "title": "Konspirasi Awan Mendung dan Klub Cegukan Pekanbaru",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.430818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-cerita-The-Lord-of-the-Rings.md",
+      "title": "Awan Mendung dan Cincin yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.430818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-cerita-pendek.md",
+      "title": "Strategi Rahasia Memburu Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.432024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-cerobong-asap.md",
+      "title": "Misteri Asap dan Langit Kelabu di Pabrik Kue Fabel",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.432871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.433574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-danau.md",
+      "title": "Misteri Awan Mendung dan Danau yang Tak Mau Tenang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.434256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-daur-ulang.md",
+      "title": "Misteri Botol Plastik dan Konspirasi Komunitas Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.434943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-desain-font.md",
+      "title": "Ketika Awan Mendung Menjadi Konsultan Desain Font",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.434943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-desain-logo.md",
+      "title": "Klub Desain Logo dan Misteri Awan Mendung yang Berlarian",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.436028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok yang Membenci Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.436028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-donasisumbangan.md",
+      "title": "Donasi Mendung untuk Kebahagiaan Cerah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.437053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Misteri Awan yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.438114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-drama-berseri.md",
+      "title": "Awan Mendung dan Serial Drama yang Membingungkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.438114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-drama-sekolah.md",
+      "title": "Hari Dimana Awan Mendung Menjadi Kepala Sekolah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.439338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-drum-alat-musik.md",
+      "title": "Konser Hujan yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.440344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ekonomi-global.md",
+      "title": "Strategi Bisnis Awan Mendung yang Mengubah Ekonomi Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.440344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-ensiklopedia.md",
+      "title": "Misteri Hujan yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.441170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-es-krim.md",
+      "title": "Langit Cemberut dan Misteri Rasa Es Krim",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.441879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-es-teh.md",
+      "title": "Strategi Terakhir Menyelamatkan Es Teh dari Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.441879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-etalase-toko.md",
+      "title": "Toko Langit Mendung dan Perburuan Kacamata Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.442810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-fairytaledongeng.md",
+      "title": "Hujan yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.442810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-fans-club.md",
+      "title": "Klub Awan Mendung dan Rahasia Langit Suram",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.443812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-fenomena-pasang-surut.md",
+      "title": "Misteri Awan Mendung yang Membenci Hari Senin",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.443812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-film-berbiaya-murah.md",
+      "title": "Awan Mendung dan Sutradara yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.443812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-film-kartun.md",
+      "title": "Hujan Kartun dan Rencana Cerdik Si Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.445199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-firaun-mesir.md",
+      "title": "Firaun Yang Nyaris Menaklukkan Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.445729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-fosil.md",
+      "title": "Fosil yang Menemukan Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.445729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-funitur-jenis-baru.md",
+      "title": "Kursi Hujan dan Penemuan Paling Menyebalkan di Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.446731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-galaksi-bintang.md",
+      "title": "Galaksi Bintang di Balik Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.447145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-game-komputer.md",
+      "title": "Ketika Awan Mendung Masuk Ke Turnamen Esport",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.447767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gang-kecil.md",
+      "title": "Gang Kecil dan Awan Mendung yang Terlalu Pintar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.447767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-garam-himalaya.md",
+      "title": "Perburuan Konyol untuk Awan Mendung dan Garam Himalaya",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.447767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gas-mulia.md",
+      "title": "Klub Pengamat Awan dan Kejahatan Gas Mulia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.449205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gaun-malam.md",
+      "title": "Gaun Malam yang Mencari Makna di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.449728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-gaya-hidup-alternatif.md",
+      "title": "Klub Awan Mendung dan Rahasia Kopi Tanpa Biji",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.450299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gaya-potongan-rambut.md",
+      "title": "Salon di Bawah Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.450809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gedung-bertingkat.md",
+      "title": "Klub Pencinta Awan di Tengah Kota Metropolitan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.451330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gelembung-sabun.md",
+      "title": "Kompetisi Sabun di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.451330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-geografi.md",
+      "title": "Peta, Awan, dan Kesalahpahaman Meteorologi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.451330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-gerakan-lambat.md",
+      "title": "Ketika Desa Terjebak Dalam Gerakan Lambat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.452814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-gerhana-bulan.md",
+      "title": "Klub Diskusi Langit yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.452814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gerimis.md",
+      "title": "Rekayasa Cuaca dan Teori Konspirasi Kantin",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.453826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gitar.md",
+      "title": "Konser Awan Mendung yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.454722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.454722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gosip-selebriti.md",
+      "title": "Gosip Selebriti, Awan Mendung, dan Teori Konspirasi Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.455725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-gunung-berapi.md",
+      "title": "Gunung Berapi yang Malu-Malu dan Awan Mendung yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.455725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-halilintar.md",
+      "title": "Petir yang Memecahkan Persekutuan Sate",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.455725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-halte-bus.md",
+      "title": "Halte yang Menanti Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.456724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hantu.md",
+      "title": "Hantu yang Terkurung dalam Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.456724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-harapan.md",
+      "title": "Langit Mendung dan Sepotong Harapan yang Terselip",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.458008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-harmonika.md",
+      "title": "Simfoni Mendung di Tengah Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.458008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-harta-karun.md",
+      "title": "Harta Karun di Bawah Awan Gelap",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.458008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-helm.md",
+      "title": "Helm dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.459412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hewan-purba.md",
+      "title": "Klub Pencinta Awan Mendung dan Misteri Fosil",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.459916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hujan-es.md",
+      "title": "Klub Cuaca dan Misteri Hujan Es",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.460476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hukum-fisika.md",
+      "title": "Hukum Gravitasi dan Klub Awan Mendung Lokal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.460476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Awan Mendung Mengusulkan Reformasi Alfabet",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.460476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hutan-lebat.md",
+      "title": "Misteri Meteorologi dan Monyet Pemandu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.461905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-hutan-yang-lebat.md",
+      "title": "Klub Pecinta Hutan dan Masalah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.461905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ikan-asin.md",
+      "title": "Hujan Ikan Asin di Kota Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.461905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ikan-hias.md",
+      "title": "Awan Mendung dan Ikan Hias yang Tidak Biasa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.462907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ikan-hiu.md",
+      "title": "Hiu yang Salah Tempat di Tengah Langit Suram",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.463727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ikan-mas.md",
+      "title": "Misteri Hujan dan Ikan Mas yang Aneh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.464239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-isi-dompet.md",
+      "title": "Keajaiban Awan Mendung dan Dompet Kosong",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.464799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-isi-kulkas.md",
+      "title": "Kulkas dan Awan Mendung yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.465453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-isyarat-tangan.md",
+      "title": "Lomba Menyambut Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.465453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-iuran-warga.md",
+      "title": "Awan Mendung dan Iuran Warga: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.466454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-jalan-buntu.md",
+      "title": "Petualangan di Antara Awan Mendung dan Jalan Buntu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.466454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-jasa-pencucian.md",
+      "title": "Awan Mendung dan Dilema Jasa Pencucian",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.466454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Taman Kota Saat Hujan Tak Pernah Turun",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.467894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-joged-dangdut.md",
+      "title": "Tarik Selimut, Jogetlah di Bawah Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.467894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-junk-food.md",
+      "title": "Ketika Awan Mendung Memesankan Sebuah Kentang Goreng",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.469093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kabut-tebal.md",
+      "title": "Klub Kabut dan Kejadian Aneh di Balik Bukit",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.469093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kacamata-baca.md",
+      "title": "Pertemuan Tak Terduga di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.470052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kacamata.md",
+      "title": "Kacamata Hujan dan Misteri Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.470052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kaligrafi.md",
+      "title": "Seni Mendung yang Tidak Sengaja Mengubah Dunia Kaligrafi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.470052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kamus.md",
+      "title": "Penemuan Kamus Hujan di Kota Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.471506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kantin-sekolah.md",
+      "title": "Misteri Awan Mendung di Kantin Sekolah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.471506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kantong-baju.md",
+      "title": "Kantong Baju yang Menyimpan Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.472683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kapal-karam.md",
+      "title": "Ramalan Cuaca dan Kapal Karam yang Tak Direncanakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.472683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kapal-pesiar.md",
+      "title": "Liburan Eksplorasi Awan untuk Orang-Orang yang Sangat Bosan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.473686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kapal-selam.md",
+      "title": "Petualangan Awan Mendung dan Kapal Selam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.474094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-karakter-NPC.md",
+      "title": "Konspirasi Awan Mendung di Desa Kodingan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.474618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.474618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-keadaan-distopia.md",
+      "title": "Langit Kelabu dan Revolusi Payung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.475576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-keadaan-utopia.md",
+      "title": "Utopia yang Terganggu oleh Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.475576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kebahagiaan.md",
+      "title": "Kebahagiaan di Bawah Bayang-Bayang Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.476687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kebijakan-pajak-baru.md",
+      "title": "Kenaikan Pajak dan Perkara Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.476687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kebingungan.md",
+      "title": "Klub Pemikir Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.477654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kebosanan.md",
+      "title": "Klub Pengamat Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.478256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kebun-sayur.md",
+      "title": "Misteri Pertanian dan Langit yang Terlalu Emosional",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.478762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kecambah.md",
+      "title": "Konspirasi Langit Kelabu dan Benih-Benih Harapan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.478762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kedinginan.md",
+      "title": "Persekongkolan Liar di Balik Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.479741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kegalauan.md",
+      "title": "Klub Awan Mendung dan Filosofi Kegalauan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.479741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kegiatan-merambah-pantai.md",
+      "title": "Ketika Awan Mendung Menjadi Juru Bicara Cuaca Pantai",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.480864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kehabisan-persediaan.md",
+      "title": "Kompetisi Payung Terakhir di Tengah Krisis Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.481564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kehausan.md",
+      "title": "Misteri Kehausan di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.482094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kehidupan-santai.md",
+      "title": "Hari Libur di Bawah Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.482649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kekenyangan.md",
+      "title": "Awan Mendung, Kekenyangan, dan Misteri Restoran Tak Berujung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.483224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kelaparan.md",
+      "title": "Langit Kelabu dan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.483224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kelelawar.md",
+      "title": "Kelelawar yang Mengelola Layanan Cuaca Pribadi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.483224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kelomanghermit-crab.md",
+      "title": "Kelomang yang Tidak Mau Pindah Rumah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.484653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kendang-alat-musik.md",
+      "title": "Konser Kendang dalam Bayang-Bayang Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.484653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kepanasan.md",
+      "title": "Ketika Awan Mendung Memutuskan Libur",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.486001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kepiting.md",
+      "title": "Kepiting-Kepiting yang Menyalahkan Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.486001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Petualangan Kerang di Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.487024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-keripik.md",
+      "title": "Keripik yang Direnggut Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.487532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kerupuk.md",
+      "title": "Kerupuk yang Menyerap Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.488056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kesepian.md",
+      "title": "Klub Penikmat Awan yang Tidak Punya Anggota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.488553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kisah-petualangan.md",
+      "title": "Petualangan di Bawah Bayang-Bayang Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.488553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kliping-berita.md",
+      "title": "Klub Pecinta Awan Mendung dan Kehebohan Kliping Berita",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.489555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-koboi.md",
+      "title": "Koboi dan Awan Mendung yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.489555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-koleksi-perangko.md",
+      "title": "Misteri Awan Mendung dan Perangko yang Hilang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.490640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kombinasi-warna.md",
+      "title": "Seminar Awan Mendung dan Revolusi Kombinasi Warna",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.491214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-komputer-kuantum.md",
+      "title": "Misteri Awan Mendung dan Komputer Kuantum",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.491722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.491722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kosmetik.md",
+      "title": "Keajaiban Kosmetik Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.492724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kota-bawah-tanah.md",
+      "title": "Kota Awan Mendung di Bawah Tanah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.493104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Para Kolektor Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.493663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kuda-terbang.md",
+      "title": "Kuda Terbang, Awan Mendung, dan Sebuah Konferensi Cuaca yang Gagal Total",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.493663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kuliner-ekstrim.md",
+      "title": "Restoran Hujan dan Eksperimen Sup Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.494710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-kunang-kunang.md",
+      "title": "Ketika Awan Mendung Memiliki Rencana Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.494710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kura-kura.md",
+      "title": "Langit Mendung dan Kura-Kura yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.495907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-kursi-yg-nyaman.md",
+      "title": "Kursi Kemewahan di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.496409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur untuk Awan yang Terjebak di Perempatan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.496911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-lampu-hemat-energi.md",
+      "title": "Fenomena Misterius di Balik Awan Mendung dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.496911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Memancing Kerumunan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.497894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lauk-pauk.md",
+      "title": "Menu Mendung dan Keajaiban Santapan Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.498449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-laut-dalam.md",
+      "title": "Konspirasi Awan Mendung dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.498449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lelucon.md",
+      "title": "Klub Awan Mendung dan Lelucon yang Kelewat Jauh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.498449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lemari-besi.md",
+      "title": "Kode Rahasia di Balik Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.499716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-libur-panjang.md",
+      "title": "Libur Panjang, Awan Mendung, dan Teori Konspirasi Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.499716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lorong-bawah-tanah.md",
+      "title": "Awan Mendung yang Memiliki Hobi Lari Maraton dan Lorong Bawah Tanah Tersesat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.499716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lukisan-abstrak.md",
+      "title": "Pameran Tunggal dan Konspirasi Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.501143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lukisan-gua.md",
+      "title": "Klub Lukisan Gua dan Awan Mendung yang Pemarah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.501143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Mengajar Awan Mendung Cara Tersenyum",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.502410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-lupa.md",
+      "title": "Ketika Awan Mendung Menjadi Alasan Lupa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.502410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-makan.md",
+      "title": "Makan Siang di Bawah Awan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.502410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-makanan-fermentasi.md",
+      "title": "Saat Awan Mendung dan Tempe Menciptakan Revolusi Kuliner",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.504050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-mandi.md",
+      "title": "Hujan yang Mandi di Tengah Kota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.504607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-manusia-masa-depan.md",
+      "title": "Awan Mendung yang Mengelola Kebijakan Hujan Masa Depan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.505159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-manusia-purba.md",
+      "title": "Strategi Perang Manusia Purba dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.505654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-marketing.md",
+      "title": "Strategi Pemasaran Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.505654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-martabak.md",
+      "title": "Ketika Martabak Menjadi Solusi Meteorologi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.506633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-mata-uang-kuno.md",
+      "title": "Misteri Uang Kuno dan Ramalan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.506633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-matahari-terbenam.md",
+      "title": "Senja yang Dikorupsi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.506633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-matahari-terbit.md",
+      "title": "Pertempuran Tidak Terlihat di Langit Subuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.508166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-matematika.md",
+      "title": "Persamaan Cuaca dengan Angka yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.508952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-memasak.md",
+      "title": "Resep Rahasia Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.508952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-membaca-terbalik.md",
+      "title": "Awan Mendung dan Buku Terbalik di Festival Sastra Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.510025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-membaca.md",
+      "title": "Awan Mendung dan Dilema Buku Tertutup",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.510622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-mengantuk.md",
+      "title": "Mendung Mengantuk dan Misteri Kantor Terpencil",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.511187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-mengetik.md",
+      "title": "Awan Mendung dan Pertemuan Rahasia di Kafe Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.511187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-menguap-ngantuk.md",
+      "title": "Masalah Awan Mendung yang Mengantuk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.512203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-mental-baja.md",
+      "title": "Awan Mendung dan Tiga Orang dengan Mental Baja di Kafe Kopi Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.512741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-mikroskop.md",
+      "title": "Misteri Awan Mendung dan Mikroskop di Tangan Ahli Meteorologi Amatir",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.513299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-mimpi-buruk.md",
+      "title": "Ketika Awan Mendung Memiliki Selera Humor Buruk",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.513870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-mimpi.md",
+      "title": "Konspirasi Awan Mendung dan Klub Mimpi Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.514362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-miniatur-hewan-plastik.md",
+      "title": "Sebuah Misteri di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.514362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Pecinta Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.515364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-minuman-soda.md",
+      "title": "Strategi Rahasia Klub Soda dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.515364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-minyak-angin.md",
+      "title": "Hujan yang Ditunda dan Aroma Menthol Sedunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.515364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-monitor-CRT-hitam-putih.md",
+      "title": "Klub Awan Mendung dan Misteri Monitor CRT",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.516832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-msg-monosodium-glutamat.md",
+      "title": "Misteri Awan Gurih di Atas Desa Kapurung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.516832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-mumi-mesir.md",
+      "title": "Konspirasi Hujan Mendung dan Mumi yang Tertinggal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.518325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-musik-instrumental.md",
+      "title": "Konser Mendung Paling Dramatis dalam Sejarah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.518325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-musim-gugur.md",
+      "title": "Penghuni Taman dan Dilema Musim Gugur",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.519366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-nada-musik.md",
+      "title": "Konser Simfoni Mendung Paling Tidak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.519366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-nafsu-makan.md",
+      "title": "Restoran Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.520368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-nasi.md",
+      "title": "Awan Mendung dan Nasi di Balik Konspirasi Kantin Desa Sukamendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.520368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-naskah-kuno.md",
+      "title": "Misteri Mendung di Atas Perpustakaan Tua",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.520368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-nelayan.md",
+      "title": "Nelayan dan Konferensi Awan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.521711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-nostalgia.md",
+      "title": "Hujan yang Hampir Saja Turun",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.521711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-novel-klasik.md",
+      "title": "Klub Sastra dan Awan yang Tidak Pernah Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.522638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Klub Pengamat Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.523346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-obat-nyamuk.md",
+      "title": "Awan Mendung dan Obat Nyamuk: Sebuah Kisah Perang Tanpa Logika",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.523856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-olahraga-tinju.md",
+      "title": "Petinju yang Takut Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.524355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-otak-yang-cerdas.md",
+      "title": "Awan Mendung dan Otak yang Pura-Pura Paling Cerdas",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.524355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.525359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-papan-reklame.md",
+      "title": "Langit Mendung dan Misteri Papan Reklame",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.525359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-paracetamol.md",
+      "title": "Paracetamol di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.526426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pasar-tradisional.md",
+      "title": "Ketika Awan Mendung Menawar Ikan di Pasar Tradisional",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.526977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pedang-plastik.md",
+      "title": "Duel Epik di Balik Warung Soto",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.527491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pejalan-kaki.md",
+      "title": "Langit Muram dan Sepatu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.528028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pelangi-sore.md",
+      "title": "Pertemuan Rahasia di Bawah Pelangi yang Malu-Malu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.528593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pembaca-berita.md",
+      "title": "Awan Mendung dan Pembaca Berita yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.529090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-penemuan-bersejarah.md",
+      "title": "Penemuan Awan Mendung yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.529090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pengetahuan-trivia.md",
+      "title": "Mendung Trivia Club dan Misteri Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.530093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-penggemukan-ternak.md",
+      "title": "Strategi Awan Mendung dan Ternak Super Jumbo",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.530093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-penghuni-apartemen.md",
+      "title": "Apartemen Mendung dan Kehebohan di Lantai Enam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.530093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-penghuni-gua.md",
+      "title": "Persekongkolan Awan Mendung dan Penghuni Gua yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.531531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-penjual-kaki-lima.md",
+      "title": "Langit Mendung dan Misteri Umbrella Goreng",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.531531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-penyakit-karangan.md",
+      "title": "Klinik Langit Mendung dan Penyakit Misterius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.532661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-penyu.md",
+      "title": "Penyu dan Awan Mendung yang Tidak Saling Kenal Tapi Terjebak Dalam Drama Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.533207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perang-makanan.md",
+      "title": "Perang Makanan di Bawah Awan Mendung yang Tidak Pernah Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.533207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.534185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perbaikan-jalan.md",
+      "title": "Awan Mendung dan Lubang Jalan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.534185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perbaikan-rumah.md",
+      "title": "Renovasi Genteng dan Ramalan Cuaca yang Terlalu Akurat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.534185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Mendung di Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.535534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-perikanan.md",
+      "title": "Nelayan yang Memancing Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.535534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-perisa-makanan-buatan.md",
+      "title": "Awan Mendung di Atas Pabrik Perisa Buatan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.535534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-perjalaman-antariksa.md",
+      "title": "Klub Awan Mendung dan Ambisi Galaksi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.537279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perjalanan-darat.md",
+      "title": "Perjalanan Paling Mendung Sepanjang Sejarah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.537279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perjalanan-laut.md",
+      "title": "Badai yang Tidak Pernah Jadi dan Kapal dengan Ambisi Berlebihan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.538263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-perjalanan-udara.md",
+      "title": "Pesawat, Awan, dan Kepanikan yang Sangat Tidak Perlu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.538930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-permainan-kartu.md",
+      "title": "Klub Kartu dan Awan yang Tak Pernah Pindah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.539413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-permainan-sulap.md",
+      "title": "Ilusi Mendung dan Misteri Hujan yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.539413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-permainan-ular-tangga.md",
+      "title": "Lomba Ular Tangga Terbesar di Dunia yang Dihentikan oleh Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.539413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-permen-coklat.md",
+      "title": "Hujan Coklat dan Konspirasi Meteorologi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.541110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-permen-rasa-baru.md",
+      "title": "Rasanya Langit Lebih Gelap Ketika Permen Itu Hadir",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.541110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-persaingan-antar-kementrian.md",
+      "title": "Perang Awan dan Kebijakan Langit Suram",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.541110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Cuaca dan Kelinci Bebek yang Menggemparkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.542112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tanaman yang Membuat Langit Lesu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.542112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pesawat-antik.md",
+      "title": "Awan Mendung dan Pesawat Antik yang Tak Pernah Mendarat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.543383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pesta-tidak-jelas.md",
+      "title": "Langit Mendung dan Pesta yang Tidak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.543906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-peta-dunia.md",
+      "title": "Petualangan Awan Mendung dan Peta Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.543906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-petir-menyambar.md",
+      "title": "Perusahaan Jasa Penyewaan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.545113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-piano.md",
+      "title": "Konser Mendung yang Terlalu Serius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.545113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pikiran.md",
+      "title": "Pikiran yang Selalu Tertinggal di Bawah Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.545113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pintu-gerbang.md",
+      "title": "Gerbang Menuju Langit yang Salah Pilih",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.546517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-piring-terbang.md",
+      "title": "Misteri Awan Mendung dan Piring Terbang di Desa Cumulonimbus",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.546517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pisau.md",
+      "title": "Pisau dan Awan yang Mengatur Hidup Warga Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.547517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pistol-air.md",
+      "title": "Hujan yang Berperilaku Aneh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.547517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pizza.md",
+      "title": "Pizza dan Hujan yang Hampir Turun",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.547517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-plester-luka.md",
+      "title": "Misteri Plester Luka yang Membawa Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.549011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Awan Mendung yang Salah Paham",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.549011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-politik-nasional.md",
+      "title": "Kabinet Mendung dan Konspirasi Cuaca Nasional",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.550013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pomade.md",
+      "title": "Rahasia Pomade yang Membuat Awan Mendung Tertawa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.550013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-poster-pengumuman.md",
+      "title": "Poster Awan Mendung dan Kebijakan Antisipasi yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.551296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-printer-makanan-3D.md",
+      "title": "Ketika Awan Mendung Menjadi Inspirasi Kuliner",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.551851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-procrastination.md",
+      "title": "Langit Mendung dan Rencana yang Tak Kunjung Rampung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.552367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-protein-shake.md",
+      "title": "Langit Suram dan Protein Shake Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.552902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-pupuk-kandang.md",
+      "title": "Ketika Awan Mendung Menjadi Konsultan Pupuk Kandang",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.552902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-putri-duyung.md",
+      "title": "Putri Duyung dan Konferensi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.553875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rakit.md",
+      "title": "Rakit di Tengah Amukan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.553875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Membingungkan dan Awan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.555156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.555583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ramuan-minuman.md",
+      "title": "Ramuan Rahasia di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.556198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-ransum-makanan.md",
+      "title": "Ransum Mendung dan Masalah Logistik yang Aneh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.556703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rasa-malas.md",
+      "title": "Ketika Awan Mendung Memutuskan untuk Libur",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.556703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rasa-penasaran.md",
+      "title": "Misteri Awan Mendung di Atas Taman Kota",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.557705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rasi-bintang.md",
+      "title": "Nebula dan Sore yang Menyebalkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.558126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rawa-yang-seram.md",
+      "title": "Misteri Rawa Mendung yang Berbisik Diam-Diam",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.558126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rejeki-nomplok.md",
+      "title": "Awan Mendung dan Rejeki Nomplok: Kronik Di Bawah Langit Suram",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.559227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-reklamasi-pantai.md",
+      "title": "Pantai, Awan Mendung, dan Rencana Reklamasi yang Hampir Sukses",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.559227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-rempah-rempah.md",
+      "title": "Misteri Awan Mendung dan Rempah-Rempah Rahasia",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.560228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-rental-kendaraan-aneh.md",
+      "title": "Rental Kendaraan dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.560766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-resep-nenek.md",
+      "title": "Resep Rahasia dan Awan yang Tak Kunjung Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.561296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-restoran.md",
+      "title": "Restoran Khusus Langit yang Selalu Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.561820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-ribuan-akun-gmail.md",
+      "title": "Awan Mendung dan Konspirasi Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.561820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-robot.md",
+      "title": "Robot dan Awan Mendung yang Salah Paham Tentang Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.561820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-rumah-kosong.md",
+      "title": "Rumah Kosong dan Ramalan Cuaca yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.563217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-rusa.md",
+      "title": "Rusa dan Awan Mendung yang Menghantui Perjalanan Sore",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.563217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sambal-pedas.md",
+      "title": "Rahasia Langit Mendung dan Sambal Api-Api",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.564231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Strategi Menawan di Tengah Awan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.565114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sarung-tangan.md",
+      "title": "Sarung Tangan yang Membuat Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.565685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-science-fiction.md",
+      "title": "Penemuan Berbahaya yang Berhasil Membuat Langit Mupeng",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.566245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sejarah.md",
+      "title": "Misteri Awan Mendung yang Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.566825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Awan Mendung yang Overthinking",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.566825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-selfie.md",
+      "title": "Selfie di Bawah Awan Mendung yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.566825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-semak-belukar.md",
+      "title": "Konspirasi Awan Mendung dan Semak Belukar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.568290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-semboyan-perusahaan.md",
+      "title": "Semboyan di Bawah Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.568290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-senapan-mainan.md",
+      "title": "Perburuan Liar di Tengah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.569427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Awan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.569940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Ramalan Cuaca yang Tidak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.570495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misteri Awan yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.571000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.571564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-serangan-hama.md",
+      "title": "Langit Kelabu dan Koloni Kacau",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.572120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-serangga.md",
+      "title": "Komunitas Serangga dan Awan yang Sulit Dipahami",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.572120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-siaran-radio.md",
+      "title": "Ramalan Cuaca dan Domba Lintas Frekuensi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.572120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-sinar-laser.md",
+      "title": "Awan Mendung dan Konspirasi Laser di Lapangan Golf",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.573294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-singkongubi.md",
+      "title": "Misteri Awan Mendung dan Konspirasi Kentang Tropis",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.573294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sinyal-asap.md",
+      "title": "Klub Cuaca dan Kebingungan Sinyal Asap",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.574477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sirkus.md",
+      "title": "Sirkus Mendung yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.575478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sistem-operasi-DOS.md",
+      "title": "Langit Berawan dan Sistem Operasi yang Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.575478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sketsa-wajah.md",
+      "title": "Awan Mendung dan Sketsa Wajah di Balik Konspirasi Lomba Seni Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.576479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Awan Mendung yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.576479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-soto-jenis-baru.md",
+      "title": "Soto Awan Mendung dan Rahasia di Balik Sup Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.577806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sound-effects.md",
+      "title": "Awan Mendung dan Simfoni Takdir yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.578326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-spidol-warna.md",
+      "title": "Hujan Warna-Warni dan Misteri Spidol Ajaib",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.578326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur dan Misteri Awan Mendung yang Terlalu Pintar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.578326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tengah Hujan yang Tak Jadi Turun",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.579984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-suara-bising.md",
+      "title": "Awan Mendung dan Misteri Mesin Fotokopi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.580569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-suara-jangkrik.md",
+      "title": "Pertemuan Akbar Klub Penyuka Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.580569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sumber-energi.md",
+      "title": "Teknologi Energi dari Awan Mendung dan Misteri Mengerikan di Baliknya",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.581809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-sumpit.md",
+      "title": "Ketika Sumpit Bertemu Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.581809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-sungai.md",
+      "title": "Sungai yang Terlalu Sopan dan Awan yang Berlebihan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.581809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-sunyi-senyap.md",
+      "title": "Klub Pecinta Hujan yang Tak Pernah Turun",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.583380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-supermarket.md",
+      "title": "Misteri Awan Mendung di Atas Supermarket",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.583380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-supernova-bintang.md",
+      "title": "Ketika Awan Mendung Memutuskan untuk Mengubah Karirnya",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.584335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-surat-dalam-botol.md",
+      "title": "Ramalan Cuaca dan Botol Misterius",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.584335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-surplus-panen.md",
+      "title": "Panen Mendung yang Tak Terduga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.585342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-suvenir-wisata.md",
+      "title": "Hujan Suvenir di Kota Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.585854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-taman-bunga-liar.md",
+      "title": "Misteri Awan Mendung di Taman Bunga Liar",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.585854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tambak-ikan.md",
+      "title": "Konspirasi Hujan di Tambak Ikan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.585854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora yang Mengejar Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.587351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-tanaman-langka.md",
+      "title": "Tanaman Langka yang Menggerutu di Tengah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.587351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Awan Mendung dan Tanaman GMO Berkolaborasi Menyelamatkan Desa",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.588431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tanda-baca-tambahan.md",
+      "title": "Klub Awan Mendung dan Tanda Tanya Berlebihan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.588977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tanda-tangan.md",
+      "title": "Tanda Tangan di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.588977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tarian-hujan.md",
+      "title": "Festival Hujan dan Awan yang Tak Tahu Malu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.589981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-tas-belanja.md",
+      "title": "Tas Belanja yang Terjebak dalam Drama Cuaca",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.589981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Awan Mendung yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.589981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-teka-teki.md",
+      "title": "Misteri Langit Kelabu dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.591526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-telegram.md",
+      "title": "Telegram Mendung dan Kode Rahasia Langit Kelabu",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.592093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-telepati.md",
+      "title": "Ramalan Cuaca dan Pikiran Tetangga",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.592624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-telur-mata-sapi.md",
+      "title": "Ramalan Cuaca dan Revolusi Telur",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.593132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-tenaga-nuklir.md",
+      "title": "Awan Mendung dan Reaktor Nuklir yang Tak Pernah Dihitung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.593690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-teropong.md",
+      "title": "Teropong dan Awan Mendung yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.593690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tersandung.md",
+      "title": "Awan Mendung yang Kehilangan Fokus",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.593690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-tidur.md",
+      "title": "Sebuah Petualangan Tidur dan Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.595136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.595136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tokoh-figuran.md",
+      "title": "Klub Orang-Orang yang Tidak Pernah Dianggap Penting",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.596521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Ramalan Cuaca yang Mencurigakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.597038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-traktiran.md",
+      "title": "Traktiran di Bawah Awan yang Merenung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.597560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-traktor.md",
+      "title": "Traktor yang Berlari dari Hujan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.598104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-trenggiling.md",
+      "title": "Trenggiling dan Langit yang Terlalu Sensitif",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.598670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-tulisan-sandi.md",
+      "title": "Awan Mendung dan Misteri Tulisan Sandi di Lahan Parkir",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.599203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Awan Mendung yang Menyeramkan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.599203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-udara-pegunungan.md",
+      "title": "Kegilaan di Balik Kabut Pegunungan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.600367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-ukiran-tangan.md",
+      "title": "Awan Mendung dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.600835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-vampir.md",
+      "title": "Vampir yang Takut Awan Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.601347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-vitamin-C.md",
+      "title": "Misteri Awan Mendung dan Vitamin C yang Terlupakan",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.601347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-waktu.md",
+      "title": "Hujan yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.602314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-warung-pojok.md",
+      "title": "Warung Pojok dan Awan Mendung yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.602884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Pecinta Hujan dan Seekor Werebuaya",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.602884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-wisata-alam.md",
+      "title": "Wisata Alam dan Misteri Awan Mendung yang Terus Mengikuti",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.602884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-wisata-kota.md",
+      "title": "Panduan Wisata dan Misteri Awan Mendung yang Tidak Pernah Pindah",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.604370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-zebra.md",
+      "title": "Zebra di Bawah Awan yang Selalu Mendung",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.604370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "awan-mendung-zombie.md",
+      "title": "Ramalan Cuaca dan Sekumpulan Zombie yang Salah Paham",
+      "path": "chatgpt/benda/Awan Mendung/awan-mendung-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.604370+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1800,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1800,
+  "lastUpdated": "2025-05-09T03:20:30.198075+00:00"
+}

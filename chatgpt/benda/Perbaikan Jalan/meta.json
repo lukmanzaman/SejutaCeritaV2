@@ -1,0 +1,3512 @@
+{
+  "name": "Perbaikan Jalan",
+  "path": "chatgpt/benda/Perbaikan Jalan",
+  "files": [
+    {
+      "name": "perbaikan-jalan-Ayam.md",
+      "title": "Ayam dan Lubang Jalan: Sebuah Kisah Perbaikan yang Menggelikan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.152105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Balon-Udara.md",
+      "title": "Perbaikan Jalan dan Balon Udara yang Nyaris Mengubah Sejarah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.152848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Ban-Bekas.md",
+      "title": "Perbaikan Jalan dan Konspirasi Ban Bekas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.153352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Bantal-Guling.md",
+      "title": "Pekerjaan Jalan yang Mengguncang Dunia Bantal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.153352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Batu-Bata.md",
+      "title": "Batu Bata dan Reformasi Jalan yang Hampir Mengguncang Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.153352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Bawang-Putih.md",
+      "title": "Proyek Jalan dan Bawang Putih: Sebuah Komedi Rekayasa yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.154847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Bebek.md",
+      "title": "Jalan Bebek dan Misteri Lubang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.154847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Beras.md",
+      "title": "Operasi Beras dan Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.155754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.156251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Buku-Catatan.md",
+      "title": "Buku Catatan Misterius di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.156716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Bunga-Mawar.md",
+      "title": "Mawar-Mawar di Tengah Aspal yang Lelah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.156716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Cendol.md",
+      "title": "Jalan Rusak dan Konspirasi Cendol",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.156716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Cermin.md",
+      "title": "Perbaikan Jalan dan Misteri Cermin Super Reflektif",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.157718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Cokelat-Batangan.md",
+      "title": "Revolusi Aspal dan Cokelat Batangan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.157718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Daftar-belanja.md",
+      "title": "Daftar Belanja dan Aspal yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.159076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Dasi-Kupu-kupu.md",
+      "title": "Misteri Besar di Balik Dasi Kupu-Kupu Pak Kepala Proyek",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.160231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Donat.md",
+      "title": "Proyek Jalan Bolong dan Donat Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.161482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Drama-Radio.md",
+      "title": "Drama Radio dan Kisah Lubang Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.161482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Ember-air.md",
+      "title": "Operasi Jalan dan Ember Air yang Sangat Tidak Profesional",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.162493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Gamelan.md",
+      "title": "Harmoni Aspal dan Nada Gamelan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.162493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Gelas.md",
+      "title": "Rahasia Jalan Rusak dan Gelas Pecah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.163506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Gudang.md",
+      "title": "Strategi Krusial Memperbaiki Jalan yang Tidak Ingin Diperbaiki",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.163506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Halaman-rumah.md",
+      "title": "Proyek Perbaikan yang Berakhir dengan Kompetisi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.163506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Ikan-tuna.md",
+      "title": "Tuna dan Lubang Jalan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.164530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Jalan-Setapak.md",
+      "title": "Operasi Jalan Setapak dan Filosofi Aspal Hebat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.164530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Lubang Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.165554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Jendela.md",
+      "title": "Perbaikan Jalan dan Jendela yang Berujung pada Krisis Keseimbangan Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.165554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Jeruk.md",
+      "title": "Jeruk di Tengah Aspal yang Retak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.166579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kacang.md",
+      "title": "Misteri Kacang dan Lubang yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.166579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kalkulator.md",
+      "title": "Misteri Lubang Jalan dan Kalkulator Jenius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.167603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kambing.md",
+      "title": "Jalan Berlubang dan Sekawanan Kambing Filosofis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.167603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kasur.md",
+      "title": "Operasi Kasur Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.167603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Lubang di Jalan yang Menuai Kontroversi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.168633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Keju.md",
+      "title": "Insinyur Jalan dan Misteri Keju Raksasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.168633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat Penyebab Macet Terbesar di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.169657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Lubang Misterius di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.169657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kerajinan-tangan.md",
+      "title": "Jalan Rusak dan Seni yang Salah Sasaran",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.170681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Keranjang.md",
+      "title": "Ketika Perbaikan Jalan Menjadi Seni Instalasi Keranjang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.170681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kereta-Api.md",
+      "title": "Proyek Perbaikan Jalan yang Berakhir di Rel Kereta Api",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.171725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kertas.md",
+      "title": "Jalan Rusak yang Menulis Surat Keluhan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.171725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Kipas-Angin.md",
+      "title": "Operasi Jalan dan Kipas Angin yang Tidak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.172755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kopi-Bubuk.md",
+      "title": "Jalan Rusak dan Bubuk Kopi Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.172755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Korek-Api.md",
+      "title": "Korek Api dan Lubang Jalan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.173785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kue-lebaran.md",
+      "title": "Operasi Aspal dan Kue Nastar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.173785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Kunci-Gembok.md",
+      "title": "Operasi Gembok dan Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.173785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Lampu-Minyak.md",
+      "title": "Jalan Rusak dan Lampu Minyak Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.174809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Lem-Uhu.md",
+      "title": "Operasi Jalan dan Lem Uhu di Tangan Para Ahli",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.175910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Lilin.md",
+      "title": "Jalan Berlubang dan Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.175910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Lonceng.md",
+      "title": "Jalan Rusak dan Lonceng Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.176962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Madu-Murni.md",
+      "title": "Jalan Rusak dan Madu Murni",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.176962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Mainan-Anak-anak.md",
+      "title": "Ketika Jalan Raya dan Mainan Anak-Anak Bertabrakan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.178010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Mangga.md",
+      "title": "Proyek Jalanan dan Mangga yang Terjebak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.178010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Meja.md",
+      "title": "Perbaikan Jalan dan Meja yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.178814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Menu-sarapan.md",
+      "title": "Sarapan Tertunda karena Pekerjaan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.178814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Mie-Instan.md",
+      "title": "Operasi Aspal dan Mie Kuah Darurat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.178814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Nanas-Kaleng.md",
+      "title": "Perbaikan Jalan dan Nanas Kaleng Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.179816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Nyamuk.md",
+      "title": "Dilema Jalan Rusak dan Nyamuk Beraspirasi Tinggi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.179816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Obeng.md",
+      "title": "Obeng dan Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.181121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Oreo.md",
+      "title": "Oreo dan Perbaikan Jalan dalam Dunia yang Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.181652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Pakan-Ternak.md",
+      "title": "Insiden Perbaikan Jalan dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.181652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Paku.md",
+      "title": "Paku dan Lubang di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.182654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Panci.md",
+      "title": "Perbaikan Jalan dan Panci Raksasa yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.183030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Patung.md",
+      "title": "Misteri Aspal dan Monumen",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.183030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Pelelangan.md",
+      "title": "Jalan Rusak dan Kambing Pelelang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.184032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Permen-Karet.md",
+      "title": "Operasi Permen Karet di Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.184032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Piring.md",
+      "title": "Jalan Rusak dan Keajaiban Piring Pecah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.184032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Pisang.md",
+      "title": "Kebijakan Pisang di Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.185385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Pohon-kelapa.md",
+      "title": "Jalan Berlubang, Pohon Kelapa, dan Insinyur yang Kebingungan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.185385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Roti-Bakar.md",
+      "title": "Revolusi Infrastruktur dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.185385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Roti-Tawar.md",
+      "title": "Roti Tawar dan Lubang Jalan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.186904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Sabun.md",
+      "title": "Perbaikan Jalan dan Sabun yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.186904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sandal-Jepit.md",
+      "title": "Insiden Sandal Jepit di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.187860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sapi.md",
+      "title": "Sapi di Tengah Jalur Macet",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.187860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sapu-Lidi.md",
+      "title": "Operasi Sapu Lidi dan Lubang Misterius di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.187860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Selai-Kacang.md",
+      "title": "Revolusi Jalan Asfalt dan Selai Kacang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.189257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Selang-Air.md",
+      "title": "Revolusi Lalu Lintas dan Persekutuan Selang Air",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.189257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Semangka.md",
+      "title": "Semangka di Tengah Jalan yang Tak Tertembus Logika",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.189257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Sendok-garpu.md",
+      "title": "Revolusi Jalan Raya dan Perang Sendok Garpu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.190582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sepatu.md",
+      "title": "Sepatu Yang Menunda Revolusi Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.190582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Setrika.md",
+      "title": "Setrika dan Lubang Jalan yang Mengancam Keharmonisan Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.191758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sikat-Gigi.md",
+      "title": "Jalan Rusak dan Revolusi Kebersihan Gigi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.191758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sisir.md",
+      "title": "Insiden Sisir dan Aspal yang Menentukan Sebuah Takdir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.193310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sofa.md",
+      "title": "Sofa di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.193310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sosis.md",
+      "title": "Rekonstruksi Jalan Raya dan Misteri Sosis Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.194585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Sprei.md",
+      "title": "Ketika Sprei Menjadi Solusi Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.195600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Susu-Kaleng.md",
+      "title": "Konspirasi Aspal dan Susu Kaleng",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.195600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Tanaman-hias.md",
+      "title": "Jalan Bolong dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.196615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Lubang Jalan: Kisah Absurd dari Kota Kecil",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.196615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Teh-Hijau.md",
+      "title": "Konspirasi Asosiasi Peminum Teh Hijau dan Lubang Jalanan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.197628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Telur-Asin.md",
+      "title": "Perbaikan Jalan dan Telur Asin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.197628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Tempe-Bacem.md",
+      "title": "Konspirasi Jalan Berlubang dan Tempe Bacem",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.198649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Terompet.md",
+      "title": "Konspirasi Aspal dan Orkes Jalanan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.198649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-Topi-Jerami.md",
+      "title": "Perbaikan Jalan dan Topi Jerami yang Mengubah Nasib",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.199674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Uang-receh.md",
+      "title": "Jalan Berlubang dan Koin Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.199674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Proyek Jalan Nasional yang Aneh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.200704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Wortel.md",
+      "title": "Proyek Jalan yang Disabotase oleh Wortel",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.200704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-Yoghurt.md",
+      "title": "Revolusi Jalan Aspal Yogurt",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.201847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-action-figure.md",
+      "title": "Jalan Buntu dan Perang Mainan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.202850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-akrobat.md",
+      "title": "Jalan Berlubang dan Akrobat yang Tak Sengaja",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.203854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-akuarium.md",
+      "title": "Masalah Jalan Rusak dan Ikan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.203854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-album-foto.md",
+      "title": "Album Foto di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.203854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-alien-miskroskopis.md",
+      "title": "Jalan Berlubang dan Perselisihan Antar Alien Mikroskopis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.205316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-alternatif-dari-internet.md",
+      "title": "Revolusi Jalan dan Internet Koprolisasi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.205316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-alun-alun.md",
+      "title": "Kekacauan Tata Kota dan Misteri Aspal yang Menghilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.206435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-alur-cerita.md",
+      "title": "Proyek Jalan Aspal yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.207444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-anggota-DPR.md",
+      "title": "Ketika Perbaikan Jalan Jadi Drama Nasional",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.209180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-angin-ribut.md",
+      "title": "Perbaikan Jalan dan Angin Ribut yang Menyusun Konspirasi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.209180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-angin.md",
+      "title": "Keangkuhan Angin dan Jalan yang Selalu Rusak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.210275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-anjing-laut.md",
+      "title": "Jalan Rusak dan Kebijakan Anjing Laut",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.210275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-arsip-digital.md",
+      "title": "Jalan Berlubang dan Arsip Digital yang Malas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.211309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-arsip-rahasia.md",
+      "title": "Konspirasi Jalan Berlubang dan Arsip Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.211309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-asam-cuka.md",
+      "title": "Kisah Heboh Asam Cuka di Tengah Proyek Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.212323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Lubang Jalan dan Insiden yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.212323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-audisi-superhero.md",
+      "title": "Kompetisi Jalanan Superhero",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.213348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-awan-mendung.md",
+      "title": "Awan Mendung dan Lubang Jalan yang Tak Pernah Beres",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.213348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ayam-goreng.md",
+      "title": "Operasi Ayam Goreng di Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.214382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-badai-salju.md",
+      "title": "Jalan Rusak dan Salju yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.214382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bajak-laut.md",
+      "title": "Bajak Laut dan Aspal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.215409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-baju-baru.md",
+      "title": "Konspirasi Aspal dan Jas Abu-Abu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.215409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-baju-bekas.md",
+      "title": "Jalan Berlubang dan Jaket Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.216456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-baju-hazmat.md",
+      "title": "Proyek Jalan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.216456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bakso.md",
+      "title": "Bakso Sempurna di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.217482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-balsem-gosok.md",
+      "title": "Misteri Bau Balsem di Tengah Lubang Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.218138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-banjir.md",
+      "title": "Konspirasi Aspal dan Ikan Gurame",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.218138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mimpi Jalanan dan Sendok Lipat Otomatis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.218138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-barang-retro.md",
+      "title": "Perbaikan Jalan dan Mesin Ketik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.219140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-barang-teraneh-yang-dijual-online.md",
+      "title": "Proyek Jalan dan Misteri Sumpit Raksasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.219898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bayangan.md",
+      "title": "Bayangan yang Tertinggal di Belakang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.220455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bedak-talkum.md",
+      "title": "Konspirasi Jalan Berlubang dan Revolusi Bedak Talkum",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.220455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bekal-makanan.md",
+      "title": "Sandwich, Semen, dan Konspirasi Asfalt",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.221485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bekal-piknik.md",
+      "title": "Piknik di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.221485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-belalang.md",
+      "title": "Jalan Rusak dan Kongres Belalang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.221485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-belanja-bulanan.md",
+      "title": "Jalan Rusak, Dompet Bocor, dan Insiden Trolley Tanpa Roda",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.222846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-benda-luar-angkasa-supermassive.md",
+      "title": "Lubang Hitam di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.222846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-berenang.md",
+      "title": "Proyek Kolam Renang di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.224297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-berita-dunia.md",
+      "title": "Konspirasi Lubang di Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.224297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-berjalan-mundur.md",
+      "title": "Proyek Jalan Rusak dan Parade Mundur",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.225301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-berkedip.md",
+      "title": "Misteri Besar di Tengah Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.225301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-berkemah.md",
+      "title": "Musim Panas, Aspal, dan Paranoia di Hutan Pinus",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.227204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-berkeringat.md",
+      "title": "Mimpi Besar di Tengah Asap Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.227204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-berlari.md",
+      "title": "Jalan Rusak dan Pelari yang Tertipu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.228206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bernyanyi.md",
+      "title": "Perbaikan Jalan dan Paduan Suara Operasional",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.228206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bersih-bersih-mingguan.md",
+      "title": "Jalan Rusak dan Balet Mingguan yang Aneh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.228949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bersin.md",
+      "title": "Jalan Rusak, Bersin, dan Sebuah Konspirasi Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.228949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-beruang.md",
+      "title": "Perbaikan Jalan dan Beruang yang Tidak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.228949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bicara-cepat.md",
+      "title": "Ketika Perbaikan Jalan Menjadi Lintasan Maraton Bicara Cepat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.230336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bintang-jatuh.md",
+      "title": "Jalan Rusak dan Bintang Jatuh di Desa Kado-Kado",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.230904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bintang-laut.md",
+      "title": "Proyek Jalan dan Konspirasi Bintang Laut",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.231414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-biografi.md",
+      "title": "Biografi yang Tertimbun Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.231887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bioluminescence.md",
+      "title": "Operasi Jalan Bercahaya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.231887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-biskuit.md",
+      "title": "Jalan Rusak dan Misteri Biskuit Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.233015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bisnis-kripto-abal-abal.md",
+      "title": "Jalan Rusak dan Token Kripto Palsu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.233015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bola-plastik.md",
+      "title": "Jalan Rusak dan Konspirasi Bola Plastik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.233015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-bonus-pembelian.md",
+      "title": "Diskon Aspal dan Bonus Sepatu Bot Antipeluru",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.234340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-buah-ara.md",
+      "title": "Operasi Aspal dan Konspirasi Rahasia Buah Ara",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.234340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-buah-labu.md",
+      "title": "Labu-Labu dan Aspal: Kisah Perbaikan Jalan yang Terlalu Serius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.234340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-buah-segar.md",
+      "title": "Insiden Jeruk di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.235780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-budaya-amerika-americana.md",
+      "title": "Jalan Rusak dan Misteri Pahlawan Amerika",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.236189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-budaya-jepang.md",
+      "title": "Jalan Rusak, Jepang, dan Ritual Teh Berlapis Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.236721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-budaya-mesir-kuno.md",
+      "title": "Misteri Lubang Jalan dan Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.237204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-budaya-mesopotamia-kuno.md",
+      "title": "Keajaiban Lubang Jalan Raya dan Keberadaan Tablet Sumeria",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.237204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-budaya-viking.md",
+      "title": "Peperangan Aspal dan Helm Bertanduk",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.238205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Perbaikan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.238701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-bulan-purnama.md",
+      "title": "Konspirasi Aspal dan Bulan Purnama",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.238701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-burung-bangau.md",
+      "title": "Jalan Rusak dan Burung yang Bingung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.239704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-burung-merak.md",
+      "title": "Burung Merak yang Mengatur Lalu Lintas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.240735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-burung-merpati-pos.md",
+      "title": "Proyek Jalan Raya dan Burung Merpati yang Tidak Sengaja Menjadi Pahlawan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.241435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-burung-pemakan-bangkai.md",
+      "title": "Revolusi Aspal dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.241435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-burung-unta.md",
+      "title": "Burung Unta dan Konspirasi Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.242466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-cabai.md",
+      "title": "Cabai, Aspal, dan Konspirasi Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.243012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-catatan-kecil.md",
+      "title": "Sebuah Jalan, Sebuah Catatan, dan Komedi yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.243585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-cegukan.md",
+      "title": "Ketika Perbaikan Jalan dan Cegukan Mengubah Sejarah Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.243585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Proyek Aspal Tengah Malam dan Cincin yang Tidak Sengaja Masuk Gorong-Gorong",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.243585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-cerita-pendek.md",
+      "title": "Keajaiban Pekerja Jalanan dan Misteri Lubang Ajaib",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.245009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-cerobong-asap.md",
+      "title": "Insiden Perbaikan Jalan dan Cerobong Asap yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.245747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-daging-sapi-wagyu-termahal.md",
+      "title": "Jalan Berlubang dan Wagyu yang Berkelas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.245747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-danau.md",
+      "title": "Danau yang Menjadi Jalan Pintas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.246713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-daur-ulang.md",
+      "title": "Insiden Aspal Ramah Lingkungan dan Misteri Botol Air yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.247259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-desain-font.md",
+      "title": "Proyek Jalan Rusak dan Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.247259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-desain-logo.md",
+      "title": "Logo Aspal dan Lubang Tanpa Akhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.247259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-dinding-tembok.md",
+      "title": "Jalan Rusak dan Misteri Tembok yang Memanjang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.248946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-donasisumbangan.md",
+      "title": "Jalan Rusak dan Sumbangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.248946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-dosen-filsafat.md",
+      "title": "Filosofi Aspal dan Kubangan Eksistensi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.250020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-drama-berseri.md",
+      "title": "Jalan Rusak dan Opera Sabun",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.250020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-drama-sekolah.md",
+      "title": "Jalan Rusak dan Opera Sabun di Tengah Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.251055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-drum-alat-musik.md",
+      "title": "Simfoni Aspal dan Irama Beton",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.251602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-ekonomi-global.md",
+      "title": "Jalan Berlubang dan Resesi Global: Sebuah Komedi Ekonomi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.251602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ensiklopedia.md",
+      "title": "Ensiklopedia Jalan Raya Terkomprehensif di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.251602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-es-krim.md",
+      "title": "Es Krim dan Perbaikan Jalan yang Berpotongan di Tengah Nasib",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.253095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-es-teh.md",
+      "title": "Teh Dingin dan Aspal Hangat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.253095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-etalase-toko.md",
+      "title": "Etalase Toko dan Lubang Tanpa Akhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.254376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-fairytaledongeng.md",
+      "title": "Proyek Perbaikan Jalan dan Sang Putri Pekerja Kontraktor",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.254944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-fans-club.md",
+      "title": "Klub Penggemar Aspal dan Konspirasi Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.254944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-fenomena-pasang-surut.md",
+      "title": "Jalan Berlubang dan Pasang Surut yang Salah Waktu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.256005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-film-berbiaya-murah.md",
+      "title": "Jalan Rusak, Skrip Rusak, dan Sutradara yang Hampir Rusak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.257065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-film-kartun.md",
+      "title": "Aspal Ajaib dan Episode yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.257065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-firaun-mesir.md",
+      "title": "Firaun Ramses dan Lubang Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.258076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-fosil.md",
+      "title": "Jalan Berlubang dan Fosil T-Rex yang Salah Tempat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.258543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-funitur-jenis-baru.md",
+      "title": "Jalan Raya yang Membingungkan dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.258543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-galaksi-bintang.md",
+      "title": "Perbaikan Jalan Antar Galaksi yang Nyaris Logis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.259505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-game-komputer.md",
+      "title": "Ketika Jalan dan Video Game Bertabrakan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.260156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gang-kecil.md",
+      "title": "Gang Kecil yang Memperbaiki Diri Sendiri",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.260844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-garam-himalaya.md",
+      "title": "Manuver Garam dan Jalan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.260844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gas-mulia.md",
+      "title": "Revolusi Perbaikan Jalan dan Gas Mulia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.260844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gaun-malam.md",
+      "title": "Gaun Malam dan Lubang Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.262258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gaya-hidup-alternatif.md",
+      "title": "Revolusi Yoga di Tengah Aspal yang Baru Mengering",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.262258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-gaya-potongan-rambut.md",
+      "title": "Salon Rambut dan Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.263278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gedung-bertingkat.md",
+      "title": "Proyek Perbaikan Jalan dan Gedung yang Berujung pada Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.263950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-gelembung-sabun.md",
+      "title": "Balada Insinyur Jalan dan Gelembung Sabun Raksasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.263950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-geografi.md",
+      "title": "Jalan Rusak dan Peta yang Berubah-Ubah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.264948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gerakan-lambat.md",
+      "title": "Konspirasi Trotoar Lambat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.264948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-gerhana-bulan.md",
+      "title": "Konspirasi Aspal dan Bayang-Bayang Bulan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.264948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-gerimis.md",
+      "title": "Revolusi Jalan Berlubang di Tengah Gerimis Abadi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.266261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gitar.md",
+      "title": "Simfoni Aspal dan Dilema Senar Gitar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.266261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Strategi Renovasi Aspal dan Swing Golf yang Menyimpang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.267238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-gosip-selebriti.md",
+      "title": "Skandal Aspal dan Pipa Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.267740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-gunung-berapi.md",
+      "title": "Operasi Aspal di Lereng Lava",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.268223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-halilintar.md",
+      "title": "Jalan Rusak dan Halilintar yang Tersinggung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.268223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-halte-bus.md",
+      "title": "Revolusi Aspal dan Kursi Tunggu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.269225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-hantu.md",
+      "title": "Hantu di Tengah Aspal yang Belum Mengering",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.269225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-harapan.md",
+      "title": "Jalan Rusak dan Mimpi yang Tersandung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.269225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-harmonika.md",
+      "title": "Harmoni Jalan Raya yang Tak Pernah Diduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.270658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-harta-karun.md",
+      "title": "Kontraktor Jalan Dan Misteri Lubang Emas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.270658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-helm.md",
+      "title": "Helm Helm dan Jalan yang Selalu Salah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.271967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-hewan-purba.md",
+      "title": "Rencana Perbaikan Jalan dan Misteri Fosil Dinosaurus yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.272970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-hujan-es.md",
+      "title": "Kontraktor Jalan dan Hujan Es yang Mengintai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.272970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-hukum-fisika.md",
+      "title": "Ketika Lubang di Jalan Menantang Hukum Gravitasi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.273998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Jalan Berlubang dan Revolusi Alfabet yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.275058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-hutan-lebat.md",
+      "title": "Proyek Jalan Lurus yang Nyaris Membunuh Semua Orang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.275058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-hutan-yang-lebat.md",
+      "title": "Proyek Jalan Raya dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.276103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ikan-asin.md",
+      "title": "Jalan Aspal dan Misteri Bau Ikan Asin",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.276103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ikan-hias.md",
+      "title": "Jalan Penuh Lubang dan Misteri Ikan Hias",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.276103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ikan-hiu.md",
+      "title": "Jalan Rusak dan Hiu yang Sibuk",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.277466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-ikan-mas.md",
+      "title": "Pengaspalan Jalan dan Ikan Mas yang Tersinggung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.277466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-isi-dompet.md",
+      "title": "Dompet Kosong dan Jalan yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.277466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-isi-kulkas.md",
+      "title": "Kekacauan di Jalan dan Kulkas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.278878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-isyarat-tangan.md",
+      "title": "Jalan Rusak dan Koreografi Tangan Sang Insinyur",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.278878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-iuran-warga.md",
+      "title": "Konspirasi Aspal dan Kebijakan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.278878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-jalan-buntu.md",
+      "title": "Jalan Buntu dan Perbaikan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.280262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-jasa-pencucian.md",
+      "title": "Konstruksi Aspal dan Deterjen: Sebuah Kolaborasi yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.281410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Aspal Baru",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.281410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-joged-dangdut.md",
+      "title": "Rencana Jalan Rusak dan Kompetisi Joged Dangdut",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.281410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-junk-food.md",
+      "title": "Revolusi Junk Food di Tengah Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.282811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kabut-tebal.md",
+      "title": "Misteri Aspal yang Tiba-Tiba Hilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.282811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kacamata-baca.md",
+      "title": "Kacamata Baca dan Lubang Jalan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.283847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kacamata.md",
+      "title": "Jalan Berlubang dan Misteri Kacamata Berkabut",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.283847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kaligrafi.md",
+      "title": "Jalan Rusak dan Kaligrafi Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.283847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kamus.md",
+      "title": "Perbaikan Jalan dan Kamus yang Membingungkan di Tengah Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.285198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kantin-sekolah.md",
+      "title": "Kantin, Jalan, dan Konspirasi Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.285198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kantong-baju.md",
+      "title": "Kantong Baju dan Konspirasi Aspal yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.285198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kapal-karam.md",
+      "title": "Kapal, Aspal, dan Kebijakan Luar Biasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.286544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kapal-pesiar.md",
+      "title": "Ketika Jalan Raya Bertemu Kapal Pesiar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.287647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kapal-selam.md",
+      "title": "Kapal Selam yang Tersesat di Proyek Perbaikan Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.287647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-karakter-NPC.md",
+      "title": "Para Ahli Aspal dan Misteri Lubang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.288651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kaset-pita.md",
+      "title": "Kaset Pita yang Menyebabkan Kemacetan Abadi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.289839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-keadaan-distopia.md",
+      "title": "Jalan Tol Menuju Ketidakwarasan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.290530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-keadaan-utopia.md",
+      "title": "Paradoks Aspal dan Utopia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.290530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kebahagiaan.md",
+      "title": "Jalan Bahagia: Kronik Aspal dan Tawa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.291490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kebijakan-pajak-baru.md",
+      "title": "Jalan Berlubang dan Pajak yang Melelahkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.291490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kebingungan.md",
+      "title": "Lubang Masalah dan Filosofi Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.292500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kebosanan.md",
+      "title": "Jalan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.292500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kebun-sayur.md",
+      "title": "Misteri Kubis dan Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.293717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kecambah.md",
+      "title": "Jalan Rusak dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.293717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kedinginan.md",
+      "title": "Jalan Rusak, Jaket Licik, dan Sekelompok Burung yang Jenius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.293717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kegalauan.md",
+      "title": "Proyek Asfalt dan Kegalauan Sore Hari",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.295162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kegiatan-merambah-pantai.md",
+      "title": "Ketika Jalan dan Pasir Menjadi Masalah Negara",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.295754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kehabisan-persediaan.md",
+      "title": "Jalan Buntu yang Tidak Buntu-Buntu Amat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.296242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kehausan.md",
+      "title": "Kehausan yang Mengguncang Komite Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.296732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kehidupan-santai.md",
+      "title": "Liburan di Tengah Aspal yang Baru Dicampur",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.296732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kekenyangan.md",
+      "title": "Jalan Rusak dan Perut yang Terlalu Penuh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.296732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kelaparan.md",
+      "title": "Jalan Berlubang dan Revolusi Tiga Butir Nasi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.297734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kelelawar.md",
+      "title": "Serangan Kelelawar dan Misteri Lubang Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.297734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kelomanghermit-crab.md",
+      "title": "Rekayasa Jalan dan Kelomang yang Terjebak dalam Drama Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.298986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kendang-alat-musik.md",
+      "title": "Kendang di Tengah Lubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.298986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kepanasan.md",
+      "title": "Proyek Jalan yang Terlalu Panas untuk Ditangani",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.298986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kepiting.md",
+      "title": "Operasi Kepiting Di Tengah Asap Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.300488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Jalan Berlubang dan Kerang yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.300928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-keripik.md",
+      "title": "Revolusi Keripik dan Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.300928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kerupuk.md",
+      "title": "Revolusi Kerupuk di Tengah Jalan Rusak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.302189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kesepian.md",
+      "title": "Jalan Sunyi yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.302849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kisah-petualangan.md",
+      "title": "Akibat Fatal Lubang Kecil di Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.303400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kliping-berita.md",
+      "title": "Komedi Asfalt dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.303400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-koboi.md",
+      "title": "Koboi Asfalt dan Lubang Jalan Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.304491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-koleksi-perangko.md",
+      "title": "Misteri Aspal dan Perangko",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.304491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kombinasi-warna.md",
+      "title": "Festival Perbaikan Jalan dan Seni Warna",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.305530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-komputer-kuantum.md",
+      "title": "Teori Lubang Jalan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.306414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kopi-instan.md",
+      "title": "Kopi Instan dan Revolusi Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.306937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kosmetik.md",
+      "title": "Jalan Mulus dan Wajah Berkilau",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.306937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kota-bawah-tanah.md",
+      "title": "Kontraktor Jalan yang Tersesat di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.307989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kriteria-barang-mewah.md",
+      "title": "Jalan Berlubang dan Filosofi Kursi Kulit Sapi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.308502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kuda-terbang.md",
+      "title": "Jalan Rusak dan Pegasus yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.308502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kuliner-ekstrim.md",
+      "title": "Festival Aspal dan Lada Hitam",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.309534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-kunang-kunang.md",
+      "title": "Malam Panjang di Tengah Jalan Rusak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.309988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kura-kura.md",
+      "title": "Kura-Kura dan Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.310508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-kursi-yg-nyaman.md",
+      "title": "Revolusi Kursi di Proyek Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.310508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lagu-pengantar-tidur.md",
+      "title": "Proyek Tidur Nyenyak di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.311525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-lampu-hemat-energi.md",
+      "title": "Proyek Lampu Jalan Super Cerdas yang Hampir Menghancurkan Peradaban",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.311525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-lapangan-kosong.md",
+      "title": "Proyek Aspal dan Lapangan Kosong Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.312528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lauk-pauk.md",
+      "title": "Revolusi Sambal di Tengah Galian Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.312528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-laut-dalam.md",
+      "title": "Proyek Aspal Laut Dalam yang Nyaris Membuat Semua Orang Menyerah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.312528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lelucon.md",
+      "title": "Konspirasi Aspal dan Kebenaran yang Tertimbun",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.313886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-lemari-besi.md",
+      "title": "Perbaikan Jalan dan Lemari Besi di Tengah Kehidupan yang Kacau",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.313886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-libur-panjang.md",
+      "title": "Drama Asfalt dan Libur Panjang yang Tidak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.314833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lorong-bawah-tanah.md",
+      "title": "Proyek Perbaikan Jalan dan Lorong Bawah Tanah yang Hampir Mengubah Sejarah Katering Lokal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.315392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lukisan-abstrak.md",
+      "title": "Jalan yang Dilukis Ulang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.315953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-lukisan-gua.md",
+      "title": "Proyek Jalan Raya dan Misteri Lukisan yang Terlupakan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.315953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-lumba-lumba.md",
+      "title": "Kisah Lumba-Lumba dan Aspal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.315953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-lupa.md",
+      "title": "Hari di Mana Semua Orang Lupa Mengapa Jalan Ini Diperbaiki",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.317395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-makan.md",
+      "title": "Restoran Jalan Rusak Satu-Satunya di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.318733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-makanan-fermentasi.md",
+      "title": "Revolusi Kimchi di Aspal Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.319741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mandi.md",
+      "title": "Ketika Perbaikan Jalan Mengubah Rutinitas Mandi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.319741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-manusia-masa-depan.md",
+      "title": "Jalan Masa Depan dan Lubang Takdir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.320661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-manusia-purba.md",
+      "title": "Penggalian Jalan dan Misteri Kapak Batu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.320661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-marketing.md",
+      "title": "Ketika Papan Iklan Bertemu Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.321702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-martabak.md",
+      "title": "Proyek Jalan Berlubang dan Martabak Rahasia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.321702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mata-uang-kuno.md",
+      "title": "Kontraktor Jalan dan Koin Empat Ratus Tahun",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.322737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-matahari-terbenam.md",
+      "title": "Jalan Rusak dan Matahari yang Tak Mau Cepat-Cepat Terbenam",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.322737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-matahari-terbit.md",
+      "title": "Asal Muasal Lubang Jalan dan Peristiwa Matahari Terbit Pagi Itu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.323813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-matematika.md",
+      "title": "Jalan Panjang Menuju Persamaan yang Tidak Seimbang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.324321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-memasak.md",
+      "title": "Grand Prix Memasak di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.324321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-membaca-terbalik.md",
+      "title": "Jalan Rusak dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.325264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-membaca.md",
+      "title": "Jalan Rusak dan Novel yang Memakan Waktu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.325264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mengantuk.md",
+      "title": "Ketika Perbaikan Jalan Menjadi Ajang Kompetisi Tidur",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.325264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-mengetik.md",
+      "title": "Typing dengan Helm Konstruksi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.326765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-menguap-ngantuk.md",
+      "title": "Menguap di Tengah Perbaikan Jalan: Sebuah Komedi Tragis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.326765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-mental-baja.md",
+      "title": "Jalan Berlubang dan Mental Baja",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.328192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mikroskop.md",
+      "title": "Mikroskop di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.328192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-mimpi-buruk.md",
+      "title": "Jalan Rusak dan Mimpi Buruk Sang Supervisor",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.329165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mimpi.md",
+      "title": "Jalan Terganggu dan Obsesi Mimpi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.329733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-miniatur-hewan-plastik.md",
+      "title": "Revolusi Miniatur di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.329733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-minuman-non-alkohol.md",
+      "title": "Kopi Tanpa Kafein dan Lubang Tanpa Akhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.329733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-minuman-soda.md",
+      "title": "Jalan Rusak dan Misteri Soda Rasa Beton",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.330736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-minyak-angin.md",
+      "title": "Perbaikan Jalan dan Rahasia Minyak Angin",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.330736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Lubang Jalan Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.332068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-msg-monosodium-glutamat.md",
+      "title": "Jalan Berlubang dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.332068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-mumi-mesir.md",
+      "title": "Proyek Pengaspalan Jalan dan Kejutan Mumi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.333077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-musik-instrumental.md",
+      "title": "Konser Jalanan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.333932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-musim-gugur.md",
+      "title": "Dilema Daun dan Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.333932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-nada-musik.md",
+      "title": "Orkestra Aspal dan Harmoni",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.335003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-nafsu-makan.md",
+      "title": "Jalan Berlubang dan Gurita Raksasa Terakhir di Perempatan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.335003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-nasi.md",
+      "title": "Jalan Rusak dan Nasi yang Menentukan Masa Depan Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.336069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-naskah-kuno.md",
+      "title": "Jalan Rusak dan Rahasia Naskah Tertua",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.336069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-nelayan.md",
+      "title": "Jalan Rusak dan Hobi Nelayan di Tengah Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.337086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-nostalgia.md",
+      "title": "Jalan Rusak dan Masa Lalu yang Rapuh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.337086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-novel-klasik.md",
+      "title": "Jalan Rusak dan Misteri Sastra",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.337086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-obat-batuk-sirup.md",
+      "title": "Operasi Sirup di Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.338100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-obat-nyamuk.md",
+      "title": "Proyek Jalan Raya dan Misteri Obat Nyamuk",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.338100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-olahraga-tinju.md",
+      "title": "Petinju Aspal dan Lubang Jalanan yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.339121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-otak-yang-cerdas.md",
+      "title": "Revolusi Trotoar dan Otak Jenius yang Tak Sengaja",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.339121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ketika Bebek Liar dan Perbaikan Jalan Berbenturan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.340146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-papan-reklame.md",
+      "title": "Papan Reklame yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.340146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-paracetamol.md",
+      "title": "Seminar Paracetamol di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.341162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Lubang Jalan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.341162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pedang-plastik.md",
+      "title": "Duel di Tengah Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.341162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pejalan-kaki.md",
+      "title": "Kisah Jalan Rusak dan Pejalan Kaki Penuh Dendam",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.342192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pelangi-sore.md",
+      "title": "Pelangi Sore dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.342192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pembaca-berita.md",
+      "title": "Laporan Jalan dan Pembaca Berita yang Terseret Takdir Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.343217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-penemuan-bersejarah.md",
+      "title": "Lubang Jalan dan Misteri Reruntuhan yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.343217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pengetahuan-trivia.md",
+      "title": "Konspirasi Aspal dan Keajaiban Fakta Trivia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.344242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-penggemukan-ternak.md",
+      "title": "Jalur Impian dan Sapi Berpikir Positif",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.345267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-penghuni-apartemen.md",
+      "title": "Kekacauan Aspal dan Misteri Lantai Tiga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.345267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-penghuni-gua.md",
+      "title": "Jalan Setapak Menuju Evolusi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.346554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-penjual-kaki-lima.md",
+      "title": "Strategi Aspal dan Sate yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.346554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-penyakit-karangan.md",
+      "title": "Jalan Lubang dan Sindrom Fantasi Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.347556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-penyu.md",
+      "title": "Revolusi Asfalt dan Penyu Pemberontak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.347556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-perang-makanan.md",
+      "title": "Kontraktor Jalan Dan Duel Spaghetti Yang Mengguncang Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.347556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Lubang Jalan yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.348936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perbaikan-rumah.md",
+      "title": "Renovasi Takdir dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.348936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Sebuah Peta Jalan Menuju Kegilaan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.350529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perikanan.md",
+      "title": "Jalan Rusak dan Ikan yang Melintas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.350529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-perisa-makanan-buatan.md",
+      "title": "Aroma Aspal dan Revolusi Rasa",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.351530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perjalaman-antariksa.md",
+      "title": "Jalan Rusak di Mars dan Solusi dari Insinyur Paling Terlupakan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.352621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perjalanan-darat.md",
+      "title": "Jalan Rusak dan Teori Big Bang Pothole",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.352621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perjalanan-laut.md",
+      "title": "Kontraktor Jalan, Kapal Pesiar, dan Misteri Aspal yang Menguap",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.353623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-perjalanan-udara.md",
+      "title": "Penerbangan Tertunda karena Jalan di Langit",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.353623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-permainan-kartu.md",
+      "title": "Jalan Ditutup, Kartu Dibuka",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.353623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-permainan-sulap.md",
+      "title": "Jalan Buntu dan Trik yang Menghilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.354954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-permainan-ular-tangga.md",
+      "title": "Proyek Jalan dan Ular-Tangga Terbesar dalam Sejarah Kemanusiaan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.355388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-permen-coklat.md",
+      "title": "Insiden Manis di Tengah Jalan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.355388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-permen-rasa-baru.md",
+      "title": "Permen Revolusioner dan Lubang di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.356325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-persaingan-antar-kementrian.md",
+      "title": "Perang Aspal: Ketika Dua Kementerian Bertarung di Tengah Lubang Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.356325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-persilangan-hewan-antar-spesies.md",
+      "title": "Jalan Rusak dan Ayam Berbulu Domba",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.357328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Proyek Jalan Lobak dan Mawar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.357328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pesawat-antik.md",
+      "title": "Perjalanan yang Terjebak di Lubang Jalan dan Sayap Pesawat Antik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.357328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pesta-tidak-jelas.md",
+      "title": "Jalan Rusak dan Pesta yang Tidak Pernah Diundang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.358624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-peta-dunia.md",
+      "title": "Jalan Rusak dan Peta yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.358624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-petir-menyambar.md",
+      "title": "Jalan Rusak yang Terlalu Cerdas untuk Diperbaiki",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.359929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-piano.md",
+      "title": "Simfoni Aspal dan Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.359929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pikiran.md",
+      "title": "Revolusi Pikiran dan Lubang Jalanan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.360729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pintu-gerbang.md",
+      "title": "Konspirasi Aspal dan Gerbang Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.361230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-piring-terbang.md",
+      "title": "Insiden Aspal dan Alien yang Salah Sasaran",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.361230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pisau.md",
+      "title": "Pisau yang Terlalu Tajam untuk Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.362185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pistol-air.md",
+      "title": "Operasi Jalan Licin dan Pistol Air",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.362185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pizza.md",
+      "title": "Pizza dan Jalan Berlubang: Sebuah Petualangan Infrastruktur yang Lezat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.363188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-plester-luka.md",
+      "title": "Plester Luka dan Jalan yang Terlalu Banyak Masalah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.363188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-pohon-tertinggi.md",
+      "title": "Operasi Perbaikan Jalan dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.363188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-politik-nasional.md",
+      "title": "Jalan Rusak, Kebijakan Aneh, dan Sepak Terjang Seekor Sepeda Motor",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.364553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pomade.md",
+      "title": "Perbaikan Jalan dan Revolusi Pomade",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.364553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-poster-pengumuman.md",
+      "title": "Kekacauan Aspal dan Poster Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.365687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-printer-makanan-3D.md",
+      "title": "Revolusi Jalan Aspal dan Roti Croissant",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.366706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-procrastination.md",
+      "title": "Jalan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.367706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-protein-shake.md",
+      "title": "Jalan Berlubang dan Revolusi Protein Shake",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.368706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-pupuk-kandang.md",
+      "title": "Teknologi Perbaikan Jalan yang Menggunakan Pupuk Kandang dan Sedikit Keputusasaan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.369706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-putri-duyung.md",
+      "title": "Ketika Putri Duyung Menuntut Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.370707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-rakit.md",
+      "title": "Rakit di Jalan Raya dan Lubang yang Mengkhianati",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.370707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rambu-lalu-lintas-baru.md",
+      "title": "Kisah Perbaikan Jalan dan Polemik Rambu Baru",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.372050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rambut-palsu.md",
+      "title": "Insiden Lalu Lintas dan Rambut Palsu yang Melejit",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.372050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-ramuan-minuman.md",
+      "title": "Resep Rahasia Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.373151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-ransum-makanan.md",
+      "title": "Operasi Lubang Jalan dan Mitos Ransum Sehari",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.373151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-rasa-malas.md",
+      "title": "Jalan Buntu Proyek Tanpa Akhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.374153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-rasa-penasaran.md",
+      "title": "Misteri Aspal yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.374153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rasi-bintang.md",
+      "title": "Galaksi Aspal dan Konspirasi Bintang Tiga Belas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.375245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rawa-yang-seram.md",
+      "title": "Strategi Kacau untuk Perbaikan Jalan di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.375997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rejeki-nomplok.md",
+      "title": "Pekerja Jalan dan Keajaiban di Lubang Aspal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.376738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-reklamasi-pantai.md",
+      "title": "Proyek Jalan yang Tersesat di Pantai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.376738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rempah-rempah.md",
+      "title": "Jalan Berlubang dan Misteri Kapulaga Hilang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.377741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Lubang Jalan dan Kendaraan Rental yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.378084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-resep-nenek.md",
+      "title": "Resep Rahasia Dan Lubang Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.378084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-restoran.md",
+      "title": "Hari Ketika Jalan dan Restoran Berkolaborasi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.379086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Aspal dan Gmail",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.379086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-robot.md",
+      "title": "Robot dan Lubang Jalan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.379086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-rumah-kosong.md",
+      "title": "Renovasi Yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.380544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-rusa.md",
+      "title": "Rusa dan Jalan yang Tak Pernah Rampung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.381066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Lubang Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.381066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Samurai Menjadi Insinyur Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.382668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sarung-tangan.md",
+      "title": "Misteri Jalan Berlubang dan Konspirasi Sarung Tangan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.382668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-science-fiction.md",
+      "title": "Nasib Jalanan dan Revolusi Aspal Pintar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.383671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sejarah.md",
+      "title": "Jalan Berlubang dan Sejarah yang Bocor",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.383671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sekolah-bagi-calon-supervillain.md",
+      "title": "Jalan Berlubang dan Kurikulum Kejahatan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.384727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-selfie.md",
+      "title": "Jalan Rusak dan Pose yang Tragis",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.384727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-semak-belukar.md",
+      "title": "Operasi Semak Belukar Epik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.385756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-semboyan-perusahaan.md",
+      "title": "Jalan Ditutup Demi Masa Depan yang Lebih Baik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.385756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-senapan-mainan.md",
+      "title": "Drama Asfalt dan Senapan Plastik",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.386790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-seniman-jalanan.md",
+      "title": "Jalan Berlubang dan Lukisan Abadi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.386790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Lubang Tak Berujung di Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.386790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda di Tengah Perbaikan Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.387819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Operasi Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.387819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-serangan-hama.md",
+      "title": "Jalan Berlubang dan Invasi Rayap Berhelm",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.388845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-serangga.md",
+      "title": "Kepik yang Memimpin Proyek Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.389871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-siaran-radio.md",
+      "title": "Talk Show di Tengah Jalan Rusak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.389871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sinar-laser.md",
+      "title": "Proyek Jalan Laser yang Nyaris Membakar Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.389871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-singkongubi.md",
+      "title": "Misteri Jalan Berlubang dan Ubi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.390905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sinyal-asap.md",
+      "title": "Jalan Rusak dan Sinyal Asap yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.390905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sirkus.md",
+      "title": "Sirkus Jalan Raya dan Lubang Takdir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.391932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sistem-operasi-DOS.md",
+      "title": "Kegagalan Epik Proyek Jalan dan DOS 6.22",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.391932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sketsa-wajah.md",
+      "title": "Jalan Rusak dan Wajah Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.392960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-skripsi-mahasiswa.md",
+      "title": "Skripsi Di Tengah Lubang Jalan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.392960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-soto-jenis-baru.md",
+      "title": "Revolusi Sumarni dan Misteri Soto Beton",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.393987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sound-effects.md",
+      "title": "Insinyur Jalan Raya dan Simfoni Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.393987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-spidol-warna.md",
+      "title": "Warisan Ciptaan Spidol Merah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.395021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-studi-tur-murid-murid-SD.md",
+      "title": "Jalan Mulus dan Misteri Kerikil Abadi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.395021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-suara-atau-jejak-hewan.md",
+      "title": "Perbaikan Jalan dan Misteri Jejak Kelinci yang Menyesatkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.395021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-suara-bising.md",
+      "title": "Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.396049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-suara-jangkrik.md",
+      "title": "Jalan Rusak Dan Jangkrik Mengganggu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.396049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sumber-energi.md",
+      "title": "Revolusi Energi di Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.397313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-sumpit.md",
+      "title": "Jalan Rusak, Sumpit, dan Revolusi Kecil di Desa Jenggalu",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.397313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sungai.md",
+      "title": "Proyek Pemulihan Jalan dan Sungai yang Berakhir di Kantor Pos",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.398337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-sunyi-senyap.md",
+      "title": "Jalan Rusak di Negeri yang Selalu Sunyi",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.399354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-supermarket.md",
+      "title": "Ketika Perbaikan Jalan dan Supermarket Jadi Satu Masalah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.400035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-supernova-bintang.md",
+      "title": "Jalan Rusak dan Bintang yang Meledak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.400035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-surat-dalam-botol.md",
+      "title": "Jalan yang Bolong dan Pesan yang Menenggelamkan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.401069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-surplus-panen.md",
+      "title": "Rencana Perbaikan Jalan dan Misteri Jagung yang Melimpah",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.401069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-suvenir-wisata.md",
+      "title": "Jalan yang Diakui Sebagai Daya Tarik Wisata",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.401069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-taman-bunga-liar.md",
+      "title": "Perbaikan Jalan dan Misteri Taman Bunga yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.402093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tambak-ikan.md",
+      "title": "Ketika Perbaikan Jalan Bertemu Tambak Ikan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.403120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tanaman-karnivora.md",
+      "title": "Tanaman yang Merampas Proyek Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.403120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tanaman-langka.md",
+      "title": "Tanaman Langka dan Lubang Jalan Takdir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.404177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Aspal dan Kentang Super",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.404177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Menyelamatkan Lalu Lintas",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.405182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tanda-tangan.md",
+      "title": "Jalan Rusak dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.405182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tarian-hujan.md",
+      "title": "Parade Aspal dan Hujan yang Tidak Turun",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.406180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tas-belanja.md",
+      "title": "Perbaikan Jalan dan Tas Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.407179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tata-bahasa.md",
+      "title": "Perbaikan Jalan dan Tata Bahasa di Tengah Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.407179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-teka-teki.md",
+      "title": "Jalan Buntu dan Teka-Teki yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.408181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-telegram.md",
+      "title": "Insiden Telegram dan Lubang Jalan yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.409180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-telepati.md",
+      "title": "Rahasia Aspal dan Pikiran",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.409180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-telur-mata-sapi.md",
+      "title": "Misteri Jalan Berlubang dan Telur Mata Sapi yang Fatal",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.410181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tenaga-nuklir.md",
+      "title": "Jalan Raya yang Lebih Berbahaya dari Reaktor Nuklir",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.410181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-teropong.md",
+      "title": "Konspirasi Lubang Jalan dan Klub Teropong Rahasia",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.411180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tersandung.md",
+      "title": "Proyek Jalan Raya dan Kaki yang Malang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.412181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tidur.md",
+      "title": "Jalan Bergelombang dan Mimpi Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.412181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-toko-buku-loak.md",
+      "title": "Misteri Aspal dan Buku Tua",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.413181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tokoh-figuran.md",
+      "title": "Konspirasi Aspal dan Kebenaran yang Retak",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.414181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.414181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-traktiran.md",
+      "title": "Traktiran di Tengah Perbaikan Jalan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.415182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-traktor.md",
+      "title": "Traktor yang Selalu Salah Belok",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.415182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-trenggiling.md",
+      "title": "Jalan Rusak dan Trenggiling yang Mencari Makna Hidup",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.416182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-tulisan-sandi.md",
+      "title": "Misteri Lubang dan Kode Rahasia di Tengah Jalan",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.416182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-turis-dari-planet-lain.md",
+      "title": "Jalan Rusak dan Wisatawan Antarplanet",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.416182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Misteri Aspal yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.417667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-ukiran-tangan.md",
+      "title": "Jalan Berlubang dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.417667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-vampir.md",
+      "title": "Aspal Baru dan Dilema Vampir Malam Hari",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.418994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-vitamin-C.md",
+      "title": "Konspirasi Vitamin C di Jalanan Berlubang",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.418994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-waktu.md",
+      "title": "Jalan yang Direncanakan dan Waktu yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.418994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-warung-pojok.md",
+      "title": "Proyek Jalan dan Warung yang Hampir Menghancurkan Tata Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.420185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Jalan Rusak dan Masalah Bulan Purnama",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.420185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-wisata-alam.md",
+      "title": "Perbaikan Jalan dan Wisata Alam dalam Kekacauan yang Penuh Humor",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.421369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-jalan-wisata-kota.md",
+      "title": "Tabrakan Jalan Berlubang dan Panduan Wisata Kota",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.421369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-zebra.md",
+      "title": "Zebra di Tengah Aspal yang Mengeluh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.422172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-jalan-zombie.md",
+      "title": "Jalan Rusak dan Zombie yang Terlalu Patuh",
+      "path": "chatgpt/benda/Perbaikan Jalan/perbaikan-jalan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.422172+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1740,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1740,
+  "lastUpdated": "2025-05-09T03:23:12.488659+00:00"
+}

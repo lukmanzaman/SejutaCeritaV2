@@ -1,0 +1,3512 @@
+{
+  "name": "Bioluminescence",
+  "path": "chatgpt/benda/Bioluminescence",
+  "files": [
+    {
+      "name": "bioluminescence-Ayam.md",
+      "title": "Ayam-Ayam Bersinar dan Misteri Ladang Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.894620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Balon-Udara.md",
+      "title": "Terang di Langit: Kisah Balon Udara Bioluminesen",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.894620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Ban-Bekas.md",
+      "title": "Festival Cahaya di Tengah Ladang Ban Bekas",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.894620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Bantal-Guling.md",
+      "title": "Cahaya Bantal Guling di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.895889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Batu-Bata.md",
+      "title": "Luminasi Bata: Misteri Cahaya di Kampung Bata",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.895889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Bawang-Putih.md",
+      "title": "Petualangan Dokter Cahaya dan Klub Vampir Veggie",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.896892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Bebek.md",
+      "title": "Bebek yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.897364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Beras.md",
+      "title": "Rahasia Beras yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.897364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Botol-Kaca.md",
+      "title": "Cahaya Rahasia di Lembah Botol Kaca",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.897364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Buku-Catatan.md",
+      "title": "Cahaya Misterius di Balik Buku Catatan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.898366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Bunga-Mawar.md",
+      "title": "Cahaya Mawar dan Misteri Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.899037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Cendol.md",
+      "title": "Misteri Cendol yang Bersinar dalam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.899037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Cermin.md",
+      "title": "Cermin Cahaya dan Rahasia Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.899037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Cokelat-Batangan.md",
+      "title": "Cokelat dan Cahaya yang Bercahaya di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.900039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Daftar-belanja.md",
+      "title": "Cahaya Keranjang Belanja di Malam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.900039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Bersinar di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.901340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Donat.md",
+      "title": "Kompetisi Donat Bersinar di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.901802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Drama-Radio.md",
+      "title": "Cahaya Biru di Balik Mikrofon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.902377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Ember-air.md",
+      "title": "Misteri Ember Air yang Menolak Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.902377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Gamelan.md",
+      "title": "Festival Cahaya dan Nada",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.902377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Gelas.md",
+      "title": "Misteri Gelas yang Bersinar di Malam Buta",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.903379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Gudang.md",
+      "title": "Gudang Cahaya dan Rahasia Jamur Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.904094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Halaman-rumah.md",
+      "title": "Misteri Cahaya Biru di Halaman Rumah Keluarga Harsono",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.904094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Ikan-tuna.md",
+      "title": "Tuna yang Bersinar di Kegelapan Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.904094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Jalan-Setapak.md",
+      "title": "Cahaya yang Tak Pernah Meminta untuk Dipahami",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.905343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Jam-Dinding.md",
+      "title": "Klub Jam Dinding dan Misteri Kafe Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.905343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Jendela.md",
+      "title": "Misteri Cahaya Biru di Balik Jendela",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.905343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Jeruk.md",
+      "title": "Jeruk Bercahaya dan Kompetisi Ilmiah Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.906833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kacang.md",
+      "title": "Fenomena Kacang Menyala di Desa Malam Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.906833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kalkulator.md",
+      "title": "Klub Rahasia Perencana Cahaya Luminescent",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.907907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kambing.md",
+      "title": "Kambing-Kambing Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.907907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kasur.md",
+      "title": "Kasur Bioluminesensi dan Misteri di Pulau Nyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.908812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kebun-binatang.md",
+      "title": "Kebun Binatang Cahaya Malam dan Masalah dengan Ikan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.908812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Keju.md",
+      "title": "Festival Cahaya dan Keju di Lembah Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.908812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kendi-Tanah-Liat.md",
+      "title": "Cahaya Ajaib di Balik Kendi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.910208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Bersinar di Balik Hutan Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.910208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kerajinan-tangan.md",
+      "title": "Keajaiban Kerajinan Tangan Neon di Desa Gelapgulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.910208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Keranjang.md",
+      "title": "Keranjang Misterius dan Cahaya yang Menari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.911630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kereta-Api.md",
+      "title": "Cahaya Kereta Malam yang Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.911630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kertas.md",
+      "title": "Misteri Berkas Cahaya di Tumpukan Kertas",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.912630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Kipas-Angin.md",
+      "title": "Cahaya Aneh di Balik Kipas Angin",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.912630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.913492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Korek-Api.md",
+      "title": "Misteri Korek Api Bioluminesen di Desa Pendar Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.913492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kue-lebaran.md",
+      "title": "Ketika Kue Lebaran Menyala di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.913492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Kunci-Gembok.md",
+      "title": "Serangan Jamur Bersinar dan Misteri Kunci Gembok yang Hilang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.914495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Lampu-Minyak.md",
+      "title": "Cahaya Ajaib di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.914495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.915843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Lilin.md",
+      "title": "Rahasia Lilin yang Bersinar dalam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.916203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Lonceng.md",
+      "title": "Misteri Lonceng Menyala di Desa Gelapgulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.916917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Madu-Murni.md",
+      "title": "Misteri Cahaya Lebah Neon dan Komunitas Pemanen Madu Murni",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.916917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Mainan-Anak-anak.md",
+      "title": "Cahaya Mainan di Taman Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.916917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Mangga.md",
+      "title": "Mangga Bersinar dan Misteri di Pasar Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.917918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Meja.md",
+      "title": "Meja Bersinar dan Misteri Konferensi Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.918605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Menu-sarapan.md",
+      "title": "Pancake Fosfor yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.918605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Mie-Instan.md",
+      "title": "Keajaiban Cahaya Mie Instan di Tengah Gua",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.918605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Nanas-Kaleng.md",
+      "title": "Misteri Cahaya Hijau dan Nanas Kaleng di Pulau Tak Bernama",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.919847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Nyamuk.md",
+      "title": "Nyamuk Neon dan Konspirasi Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.920624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Obeng.md",
+      "title": "Cahaya Biru dan Obeng Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.920624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Oreo.md",
+      "title": "Misteri Cahaya dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.920624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Pakan-Ternak.md",
+      "title": "Peternakan Cahaya: Revolusi Pakan dan Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.921626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Paku.md",
+      "title": "Cahaya dan Paku di Tengah Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.922403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Panci.md",
+      "title": "Rahasia Cahaya di Dapur Restoran Pinggir Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.922403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Patung.md",
+      "title": "Festival Cahaya dan Patung yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.922403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Pelelangan.md",
+      "title": "Lele Neon dan Dilema Pelelangan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.923850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Permen-Karet.md",
+      "title": "Permen Karet yang Menyala di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.923850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Piring.md",
+      "title": "Kompetisi Piring Bersinar di Desa Gelimang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.923850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Pisang.md",
+      "title": "Pisang Fosfor dan Misteri Cahaya Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.923850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.925297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Roti-Bakar.md",
+      "title": "Roti Bakar Bioluminesen dan Misteri Kafe Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.925297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Roti-Tawar.md",
+      "title": "Rahasia Roti Tawar yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.926510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Sabun.md",
+      "title": "Sabun Cahaya: Revolusi Kamar Mandi yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.926510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Sandal-Jepit.md",
+      "title": "Misteri Cahaya Biru di Desa Sandal Jepit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.926510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sapi.md",
+      "title": "Sapi yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.927513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sapu-Lidi.md",
+      "title": "Misteri Cahaya Sapu di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.927513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Selai-Kacang.md",
+      "title": "Selai Kacang Bercahaya di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.928745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Selang-Air.md",
+      "title": "Misteri Cahaya Biru di Kebun Pak Damin",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.928745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Semangka.md",
+      "title": "Festival Semangka Bercahaya yang Tak Terduga",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.928745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sendok-garpu.md",
+      "title": "Perjamuan Cahaya yang Tersesat",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.930182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sepatu.md",
+      "title": "Sepatu Bioluminesen dan Misteri Malam di Pantai",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.930182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Setrika.md",
+      "title": "Misteri Terang Dalam Gelap Ruang Laundry",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.931184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sikat-Gigi.md",
+      "title": "Cahaya Gigi di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.932041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Sisir.md",
+      "title": "Misteri Sisir Neon di Malam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.932041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sofa.md",
+      "title": "Misteri Cahaya Sofa dan Koloni Udang yang Tersinggung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.933043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sosis.md",
+      "title": "Sosis Fosfor yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.933043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Sprei.md",
+      "title": "Misteri Sprei yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.933043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Susu-Kaleng.md",
+      "title": "Festival Cahaya Susu Kaleng di Pulau Luminaria",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.934277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Tanaman-hias.md",
+      "title": "Misteri Tanaman Glow-in-the-Dark dan Kompetisi Botani Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.934277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Tas-Sekolah.md",
+      "title": "Cahaya Ajaib di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.935279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Teh-Hijau.md",
+      "title": "Festival Cahaya Teh Hijau yang Hampir Membakar Desa",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.935765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Telur-Asin.md",
+      "title": "Malam Misterius di Desa Telur Gemerlap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.935765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Tempe-Bacem.md",
+      "title": "Tempe Bacem yang Bersinar di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.936767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Terompet.md",
+      "title": "Simfoni Cahaya Malam dan Konspirasi Terompet",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.937132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.937132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Uang-receh.md",
+      "title": "Festival Cahaya Receh di Desa Pinggiran",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.938134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-Udang-Goreng.md",
+      "title": "Udang Goreng Fosfor dan Seminar Kuliner yang Nyaris Meledak",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.938134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Wortel.md",
+      "title": "Ketika Wortel Membawa Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.938134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-Yoghurt.md",
+      "title": "Pesta Cahaya di Laboratorium Yoghurt",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.939475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-action-figure.md",
+      "title": "Malam Cahaya Aksi di Kolam Renang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.939475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-akrobat.md",
+      "title": "Sirkus Malam Cerah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.940477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-akuarium.md",
+      "title": "Lomba Akuarium Paling Terang di Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.940477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-album-foto.md",
+      "title": "Misteri Cahaya Biru di Halaman Album",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.941322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-alien-miskroskopis.md",
+      "title": "Cahaya Kecil di Sudut Lab",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.941322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-alternatif-dari-internet.md",
+      "title": "Festival Cahaya di Desa Tanpa Sinyal",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.942324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-alun-alun.md",
+      "title": "Misteri Cahaya Biru di Alun-Alun",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.942324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-alur-cerita.md",
+      "title": "Misteri Kafe Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.942324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-anggota-DPR.md",
+      "title": "Lampu yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.943582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-angin-ribut.md",
+      "title": "Cahaya Kasih Siput Laut di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.944767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-angin.md",
+      "title": "Perang Cahaya dan Angin di Desa Glimmercove",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.945980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-anjing-laut.md",
+      "title": "Ketika Anjing Laut Menjadi Ahli Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.945980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-arsip-digital.md",
+      "title": "Arsip Cahaya di Kabupaten Luminous",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.946993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-arsip-rahasia.md",
+      "title": "Misteri Cahaya Biru di Ruang Bawah Tanah Arsip",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.946993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-asam-cuka.md",
+      "title": "Penemuan Makan Malam yang Terang-Benderang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.948016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Cahaya Malam dan Kejadian yang Mengiluminasi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.948016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-audisi-superhero.md",
+      "title": "Pahlawan Cahaya dan Audisi Terang-Benderang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.948016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-awan-mendung.md",
+      "title": "Festival Cahaya Awan Kelabu",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.949050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-ayam-goreng.md",
+      "title": "Ayam Goreng yang Bersinar di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.949804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-badai-salju.md",
+      "title": "Cahaya Merah Muda di Tengah Salju",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.949804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bajak-laut.md",
+      "title": "Bajak Laut yang Takut Gelap dan Misteri Cahaya Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.949804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-baju-baru.md",
+      "title": "Festival Cahaya dan Baju dengan Keajaiban Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.950806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-baju-bekas.md",
+      "title": "Festival Cahaya dan Baju Bekas",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.950806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-baju-hazmat.md",
+      "title": "Cahaya Misterius di Tengah Kebun Kale",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.952170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bakso.md",
+      "title": "Bakso yang Bersinar dalam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.952170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-balsem-gosok.md",
+      "title": "Terang dalam Tabung dan Aroma Menthol yang Menggoda",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.952170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-banjir.md",
+      "title": "Festival Cahaya di Tengah Banjir",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.953509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Cahaya Misterius dan Kursi Lipat Ketiak",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.953509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-barang-retro.md",
+      "title": "Lampu Neon yang Melampaui Waktu",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.954511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-barang-teraneh-yang-dijual-online.md",
+      "title": "Lampu Malam dan Lintah Pengiriman Ekspres",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.954511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bayangan.md",
+      "title": "Misteri Klub Bayangan dan Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.955511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bedak-talkum.md",
+      "title": "Misteri Parfum Glow-in-the-Dark dan Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.955511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bekal-makanan.md",
+      "title": "Cahaya di Kotak Bekal",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.956536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bekal-piknik.md",
+      "title": "Piknik Malam yang Mengiluminasi Rahasia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.956536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-belalang.md",
+      "title": "Konferensi Ilmiah Belalang dan Cahaya yang Membingungkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.957372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-belanja-bulanan.md",
+      "title": "Lampu Menyala di Pasar Malam Roti Tawar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.957817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-benda-luar-angkasa-supermassive.md",
+      "title": "Operasi Glow-in-the-Dark di Pusat Gravitasi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.957817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-berenang.md",
+      "title": "Klub Renang Malam dan Masalah Cahaya Alami yang Terlalu Serius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.958820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-berita-dunia.md",
+      "title": "Pemberontakan Krill dan Konferensi Pers Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.958820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-berjalan-mundur.md",
+      "title": "Cahaya di Jalan Mundur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.960047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-berkedip.md",
+      "title": "Cahaya Berkedip di Tengah Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.960047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-berkemah.md",
+      "title": "Perkemahan Cahaya Aneh di Tengah Hutan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.961050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-berkeringat.md",
+      "title": "Keringat yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.961496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-berlari.md",
+      "title": "Pelari Fosfor dan Misteri Taman Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.961496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara Fosforik di Danau Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.962498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bersih-bersih-mingguan.md",
+      "title": "Cahaya Pembersih dan Rahasia Mingguan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.962498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bersin.md",
+      "title": "Misteri Bioluminesensi dan Klub Bersin Rahasia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.963348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-beruang.md",
+      "title": "Beruang yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.963348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bicara-cepat.md",
+      "title": "Kafe Rahasia yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.964350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bintang-jatuh.md",
+      "title": "Malam Tersandung Cahaya dan Kericuhan di Pantai Glooma",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.964350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-bintang-laut.md",
+      "title": "Misteri Cahaya Bintang Laut di Festival Pantai Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.964350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-biografi.md",
+      "title": "Cahaya yang Menulis Kisah Hidupku",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.965626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-biskuit.md",
+      "title": "Cahaya Ajaib di Balik Adonan Biskuit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.965626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bisnis-kripto-abal-abal.md",
+      "title": "Skema Terang-Gelap: Bioluminesensi dan Kripto yang Meredup",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.966629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bola-plastik.md",
+      "title": "Kebangkitan Tim Bola Plastik Bioluminesen",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.967091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bonus-pembelian.md",
+      "title": "Diskon Fosfor yang Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.967091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-buah-ara.md",
+      "title": "Misteri Terang di Kebun Buah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.967091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-buah-labu.md",
+      "title": "Labu Cahaya Misterius dan Kebiasaan Buruk Profesor",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.968441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-buah-segar.md",
+      "title": "Persaingan Buah Menyala di Festival Cahaya Tropis",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.968441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-budaya-amerika-americana.md",
+      "title": "Festival Cahaya di Kota Gloomsbury",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.969442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-budaya-jepang.md",
+      "title": "Festival Lentera yang Mengherankan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.969442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-budaya-mesir-kuno.md",
+      "title": "Kejayaan Firaun yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.970443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-budaya-mesopotamia-kuno.md",
+      "title": "Cahaya Hijau di Antara Ziggurat",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.971283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-budaya-viking.md",
+      "title": "Cahaya Ajaib di Fjord Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.971283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menjadi Ahli Bioluminesensi dalam 10 Langkah Singkat",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.972286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-bulan-purnama.md",
+      "title": "Cahaya yang Menyala di Malam Purnama",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.972286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-burung-bangau.md",
+      "title": "Malam Memancar di Rawa Bangau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.972286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-burung-merak.md",
+      "title": "Burung Merak yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.973617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-burung-merpati-pos.md",
+      "title": "Revolusi Surat Malam yang Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.973617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-burung-pemakan-bangkai.md",
+      "title": "Peneliti yang Tersandung Cahaya dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.973617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-burung-unta.md",
+      "title": "Burung Unta yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.975042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-cabai.md",
+      "title": "Fenomena Sambal Bersinar di Desa Kalang-Kabut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.975042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-catatan-kecil.md",
+      "title": "Misteri Cahaya Biru dan Pesan-Pesan Kecil di Pantai",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.976044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-cegukan.md",
+      "title": "Cahaya Cegukan di Desa Kerlap-Kerlip",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.976044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cahaya di Lembah Shire",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.977040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-cerita-pendek.md",
+      "title": "Pesta Bioluminesensi di Tengah Kota",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.977040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-cerobong-asap.md",
+      "title": "Misteri Kilauan Asap dan Belaian Cahaya Aneh di Pabrik Tua",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.978042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu yang Bercahaya di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.978042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-danau.md",
+      "title": "Rahasia Danau yang Bersinar Sendiri",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.978042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-daur-ulang.md",
+      "title": "Cahaya Sampah dan Proyek Malam Gemilang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.979291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-desain-font.md",
+      "title": "Klub Rahasia Desainer Font dan Lumba-Lumba Bercahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.979291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-desain-logo.md",
+      "title": "Cahaya Logo di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.980294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-dinding-tembok.md",
+      "title": "Misteri Cahaya Tembok dan Keanehan Klub Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.980678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-donasisumbangan.md",
+      "title": "Fenomena Menyala di Tengah Gelapnya Donasi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.980678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-dosen-filsafat.md",
+      "title": "Cahaya Biru di Tengah Absurdnya Renungan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.981681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-drama-berseri.md",
+      "title": "Cahaya Palsu di Desa Luminous",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.981681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-drama-sekolah.md",
+      "title": "Cahaya di Lorong Sekolah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.981681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-drum-alat-musik.md",
+      "title": "Rahasia Band Bioluminesensi di Hutan Tropis",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.983113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-ekonomi-global.md",
+      "title": "Keruntuhan Pasar Dunia Akibat Cacing Laut yang Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.983113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ensiklopedia.md",
+      "title": "Ensiklopedia Cahaya dan Misteri di Langit Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.983113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-es-krim.md",
+      "title": "Misteri Cemerlang di Balik Es Krim Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.984855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-es-teh.md",
+      "title": "Konspirasi Cahaya Teh di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.984855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-etalase-toko.md",
+      "title": "Cahaya Biru Ajaib di Toko Barang Antik",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.985857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-fairytaledongeng.md",
+      "title": "Negeri Cahaya Lendir dan Pangeran yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.985857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-fans-club.md",
+      "title": "Klub Cahaya Kelelawar dan Skandal Luminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.986694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Misteri Cahaya di Pantai Nyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.986694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-film-berbiaya-murah.md",
+      "title": "Cahaya yang Tak Sengaja Membintangi Film",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.987696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-film-kartun.md",
+      "title": "Cahaya Ajaib dan Animasi yang Menghancurkan Logika",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.987696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-firaun-mesir.md",
+      "title": "Keajaiban Cahaya Firaun yang Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.987696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-fosil.md",
+      "title": "Misteri Fosil yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.989034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-funitur-jenis-baru.md",
+      "title": "Lampu Duduk yang Bersinar Sendiri",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.989034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-galaksi-bintang.md",
+      "title": "Festival Cahaya Laut dan Langit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.990128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-game-komputer.md",
+      "title": "Kompetisi Cahaya Lendir dan Game yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.990856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gang-kecil.md",
+      "title": "Gang Cahaya di Lorong Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.990856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-garam-himalaya.md",
+      "title": "Petualangan Mencari Cahaya di Balik Garam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.991858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gas-mulia.md",
+      "title": "Klub Rahasia Neon dan Cahaya Bawah Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.991858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gaun-malam.md",
+      "title": "Gaun Malam yang Bersinar di Gelapnya Dataran Lumpur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.991858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gaya-hidup-alternatif.md",
+      "title": "Festival Cahaya dan Keanehan Komunitas Teluk Kemilau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.993151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gaya-potongan-rambut.md",
+      "title": "Salon Cahaya di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.993151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gedung-bertingkat.md",
+      "title": "Cahaya Aneh di Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.994153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gelembung-sabun.md",
+      "title": "Ketika Gua Gelap dan Sabun Bersinar Menjadi Fenomena Wisata",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.994673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-geografi.md",
+      "title": "Peta yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.994673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gerakan-lambat.md",
+      "title": "Petualangan Cahaya Lambat di Danau Glegong",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.995675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gerhana-bulan.md",
+      "title": "Festival Cahaya yang Terlalu Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.995675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gerimis.md",
+      "title": "Gerimis Bioluminesen dan Konspirasi Klub Payung Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.996686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gitar.md",
+      "title": "Konser Cahaya yang Gagal Total",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.996686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kejuaraan Golf Cahaya Biru di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.997688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-gosip-selebriti.md",
+      "title": "Cahaya Rahasia dan Skandal di Teluk Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.997688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-gunung-berapi.md",
+      "title": "Lampu Lava Terbesar di Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.998535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-halilintar.md",
+      "title": "Ketika Kunang-Kunang Menantang Petir",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.998535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-halte-bus.md",
+      "title": "Misteri Cahaya Ajaib di Halte Bus",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:15.999538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-hantu.md",
+      "title": "Misteri Cahaya Biru di Pantai Sumbu Kanan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.000082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-harapan.md",
+      "title": "Kota Cahaya dan Harapan yang Menguap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.000082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-harmonika.md",
+      "title": "Cahaya Hijau dan Nada Sumbang di Desa Lumina",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.001084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-harta-karun.md",
+      "title": "Misteri Cahaya Harta Karun di Gua Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.001084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-helm.md",
+      "title": "Helm Cahaya dan Rahasia di Balik Warna Nyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.001084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-hewan-purba.md",
+      "title": "Dinosaurus Neon dan Sebuah Kolam Renang yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.002446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-hujan-es.md",
+      "title": "Hujan Es yang Menyala di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.002446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-hukum-fisika.md",
+      "title": "Sebuah Malam dan Bola Lampu Ajaib di Desa Gloong",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.003799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Alfabet Bioluminesen",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.003799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-hutan-lebat.md",
+      "title": "Lampu Ajaib di Hutan Belantara",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.004801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-hutan-yang-lebat.md",
+      "title": "Misteri Pemandu Wisata Bioluminesen di Hutan Tak Berujung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.004801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-ikan-asin.md",
+      "title": "Operasi Rahasia Ikan Asin Luminescent",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.004801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ikan-hias.md",
+      "title": "Kompetisi Ikan Hias yang Bersinar di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.006073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ikan-hiu.md",
+      "title": "Klub Renang Malam dan Misteri Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.006073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ikan-mas.md",
+      "title": "Festival Cahaya Ikan Mas di Danau Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.007077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-isi-dompet.md",
+      "title": "Misteri Dompet Bersinar di Malam Kelam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.007781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-isi-kulkas.md",
+      "title": "Misteri Cahaya Biru di Dalam Kulkas",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.007781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-isyarat-tangan.md",
+      "title": "Tampilan Cahaya dan Bahasa Rahasia di Desa Biolumi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.008739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-iuran-warga.md",
+      "title": "Desa Cahaya Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.008739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-jalan-buntu.md",
+      "title": "Misteri Cahaya Hijau di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.009722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-jasa-pencucian.md",
+      "title": "Ketika Lampu Cuci Lebih Pintar dari Anda",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.010201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-jejak-kaki.md",
+      "title": "Misteri Cahaya Hijau di Hutan Rembulan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.011081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-joged-dangdut.md",
+      "title": "Festival Cahaya Lumba-Lumba dan Dangdut Malam Purnama",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.011081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-junk-food.md",
+      "title": "Festival Cahaya Burger Luminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.012123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kabut-tebal.md",
+      "title": "Lomba Lari Malam Penuh Cahaya di Desa Kabut Purnama",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.012123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kacamata-baca.md",
+      "title": "Misteri Cahaya Hijau di Klub Membaca",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.013125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kacamata.md",
+      "title": "Misteri Cahaya Hijau di Desa Tak Berkacamata",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.013565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kaligrafi.md",
+      "title": "Festival Cahaya Tenggelam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.013565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kamus.md",
+      "title": "Kamus Cahaya dan Misteri di Pantai Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.014568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kantin-sekolah.md",
+      "title": "Kantin Sekolah yang Bercahaya di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.014568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kantong-baju.md",
+      "title": "Cahaya Luminous di Kantong Baju",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.015726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Cahaya Aneh di Teluk Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.015726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kapal-pesiar.md",
+      "title": "Pesta Cahaya Alami di Lautan Tropis",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.016727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kapal-selam.md",
+      "title": "Ketika Kapal Selam Peneliti Kebetulan Menemukan Disko Bioluminesen di Laut Dalam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.016727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-karakter-NPC.md",
+      "title": "Misteri Cahaya yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.017542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kaset-pita.md",
+      "title": "Konser Cahaya dan Suara yang Tak Terlupakan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.017542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-keadaan-distopia.md",
+      "title": "Cahaya-Cahaya Kacau di Era Kelam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.018544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-keadaan-utopia.md",
+      "title": "Neon Krustasia dan Rencana Revolusi yang Tak Sengaja",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.018957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kebahagiaan.md",
+      "title": "Festival Cahaya Bahagia di Desa Luminara",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.018957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kebijakan-pajak-baru.md",
+      "title": "Pajak Cahaya di Desa Nyala-Lampu",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.019960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kebingungan.md",
+      "title": "Malam Gelap dan Sinar Tak Masuk Akal",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.019960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kebosanan.md",
+      "title": "Penemuan Cemerlang yang Membosankan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.019960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kebun-sayur.md",
+      "title": "Rahasia Kebun yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.021244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kecambah.md",
+      "title": "Cahaya Ajaib dan Kecambah yang Bingung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.021244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kedinginan.md",
+      "title": "Cahaya Ajaib di Antara Beku",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.022247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kegalauan.md",
+      "title": "Cahaya Sedih di Malam Yang Salah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.022696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kegiatan-merambah-pantai.md",
+      "title": "Para Petualang Pantai dan Rahasia Cahaya Biru yang Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.023229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kehabisan-persediaan.md",
+      "title": "Cahaya Aneh di Gudang Persediaan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.023229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kehausan.md",
+      "title": "Cahaya Malam dan Kehausan Terselubung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.024231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kehidupan-santai.md",
+      "title": "Cahaya Santai di Dunia yang Mengejutkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.024231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kekenyangan.md",
+      "title": "Lampu Perut dan Konspirasi Warung Nasi Uduk",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.024231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kelaparan.md",
+      "title": "Makan Malam di Tengah Laut yang Bercahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.025717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kelelawar.md",
+      "title": "Cahaya Kelelawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.025717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kelomanghermit-crab.md",
+      "title": "Rahasia Cahaya di Karibia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.026649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kendang-alat-musik.md",
+      "title": "Konser Cahaya Kendang di Desa Gelap Gulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.026649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kepanasan.md",
+      "title": "Kompetisi Keringat Neon di Desa Lumilampu",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.027652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kepiting.md",
+      "title": "Parade Cahaya di Desa Kepiting",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.027652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Festival Cahaya Kerang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.028486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-keripik.md",
+      "title": "Misteri Keripik Bioluminesen di Desa Kecil",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.028486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kerupuk.md",
+      "title": "Kerupuk Fosfor dan Konferensi Cahaya Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.028486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kesepian.md",
+      "title": "Cahaya Kesepian di Kolam Luminous",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.029721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kisah-petualangan.md",
+      "title": "Petualangan Cahaya Misterius di Danau Lumina",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.029721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kliping-berita.md",
+      "title": "Cahaya Hijau di Tengah Keputusasaan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.030847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-koboi.md",
+      "title": "Koboi Pendar Cahaya di Lembah Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.030847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-koleksi-perangko.md",
+      "title": "Misteri Prangko Bersinar di Balik Bayang-Bayang Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.031848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kombinasi-warna.md",
+      "title": "Keajaiban Luminosa dan Klub Warna Terselubung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.032258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-komputer-kuantum.md",
+      "title": "Cahaya Kunang-Kunang Kuantum",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.032258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kopi-instan.md",
+      "title": "Kopi Instan yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.033259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kosmetik.md",
+      "title": "Revolusi Kosmetik Cahaya Alamiah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.033259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kota-bawah-tanah.md",
+      "title": "Cahaya Kecil di Bawah Tanah Besar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.033259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kriteria-barang-mewah.md",
+      "title": "Klub Malam Bioluminesen dan Sepatu Berlian Ikan Kecil",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.034644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kuda-terbang.md",
+      "title": "Luminescent Equus dan Misteri Cahaya Langit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.034644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kuliner-ekstrim.md",
+      "title": "Restoran Cahaya Piring",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.036048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-kunang-kunang.md",
+      "title": "Cahaya yang Tak Mau Konsisten",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.036493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kura-kura.md",
+      "title": "Misteri Kura-Kura yang Bersinar di Malam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.036493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-kursi-yg-nyaman.md",
+      "title": "Cahaya Kursi dan Masalah Pencahayaan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.037494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-lagu-pengantar-tidur.md",
+      "title": "Cahaya Kecil yang Menghantarkan Tidur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.037494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lampu-hemat-energi.md",
+      "title": "Si Keong dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.038351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-lapangan-kosong.md",
+      "title": "Misteri Cahaya Hijau di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.038351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-lauk-pauk.md",
+      "title": "Cahaya di Balik Sop Ikan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.038351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-laut-dalam.md",
+      "title": "Klub Riset Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.039352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lelucon.md",
+      "title": "Klub Bioluminesensi dan Rahasia di Balik Kebun Alga",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.039352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-lemari-besi.md",
+      "title": "Operasi Cahaya di Lemari Besi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.040620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-libur-panjang.md",
+      "title": "Liburan Bersinar di Pulau Glowganda",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.040620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lorong-bawah-tanah.md",
+      "title": "Klub Rahasia Pencinta Cahaya Bawah Tanah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.041733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lukisan-abstrak.md",
+      "title": "Festival Cahaya yang Kehilangan Warna",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.042175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lukisan-gua.md",
+      "title": "Cahaya yang Mengungkap Rahasia Guano",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.042175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lumba-lumba.md",
+      "title": "Rahasia Cahaya Lumba-Lumba dan Kompetisi Renang Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.043177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-lupa.md",
+      "title": "Cahaya yang Terlupakan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.043177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-makan.md",
+      "title": "Restoran Luminesens: Kuliner yang Bercahaya dalam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.043177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-makanan-fermentasi.md",
+      "title": "Festival Cahaya Kuliner Rahasia di Desa Lembayung",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.044450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-mandi.md",
+      "title": "Cahaya Mandiku Terlalu Terang Untuk Dunia Ini",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.044450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-manusia-masa-depan.md",
+      "title": "Cahaya Biru di Tengah Kekacauan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.044450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-manusia-purba.md",
+      "title": "Cahaya di Gua yang Tidak Pernah Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.045822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-marketing.md",
+      "title": "Cahaya Ikan di Dunia Marketing",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.045822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-martabak.md",
+      "title": "Martabak Fosfor dan Makhluk Malam yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.046824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-mata-uang-kuno.md",
+      "title": "Misteri Koin Bersinar dan Klub Penyelam Amatir",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.046824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-matahari-terbenam.md",
+      "title": "Cahaya Ajaib di Tepi Senja",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.047689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-matahari-terbit.md",
+      "title": "Misteri Cahaya di Pantai Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.047689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-matematika.md",
+      "title": "Penerangan Ajaib di Festival Matematika Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.048569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-memasak.md",
+      "title": "Hidangan Bioluminescent yang Melawan Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.048569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-membaca-terbalik.md",
+      "title": "Misteri Cahaya Biru dan Klub Membaca Mundur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.049739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-membaca.md",
+      "title": "Lampu Baca Ajaib di Hutan yang Tidak Pernah Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.049739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-mengantuk.md",
+      "title": "Malam Terang dan Rahasia Pencahayaan Manual",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.050741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-mengetik.md",
+      "title": "Cahaya Keyboard yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.050741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-menguap-ngantuk.md",
+      "title": "Klub Insomnia Cahaya Hijau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.050741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-mental-baja.md",
+      "title": "Harapan Terang di Tengah Hutan Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.052070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-mikroskop.md",
+      "title": "Misteri Klub Mikroskop dan Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.052070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-mimpi-buruk.md",
+      "title": "Cahaya Ajaib di Danau Mimpi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.053073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-mimpi.md",
+      "title": "Ketika Lampu Neon Kota Memutuskan untuk Tertidur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.053073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-miniatur-hewan-plastik.md",
+      "title": "Rahasia Gelap di Balik Peternakan Cahaya Miniatur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.053073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-minuman-non-alkohol.md",
+      "title": "Cahaya Soda dan Misteri Bar Pantai",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.054501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-minuman-soda.md",
+      "title": "Klub Malam Neon dan Misteri Karbonasi yang Gemilang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.054501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-minyak-angin.md",
+      "title": "Misteri Cahaya di Balik Aromaterapi Kamar 402",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.055392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Layar yang Bercahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.055392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-msg-monosodium-glutamat.md",
+      "title": "MSG Glow Party di Desa Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.056395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-mumi-mesir.md",
+      "title": "Cahaya Mumi di Tengah Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.056395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-musik-instrumental.md",
+      "title": "Symphony Cahaya di Teluk Hening",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.057304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-musim-gugur.md",
+      "title": "Musim Gugur dan Lampu Aneh di Hutan Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.057304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-nada-musik.md",
+      "title": "Orkestra Cahaya dan Nada di Tengah Danau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.057304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-nafsu-makan.md",
+      "title": "Perang Cahaya di Meja Makan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.058505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-nasi.md",
+      "title": "Nasi yang Bersinar: Revolusi Kuliner Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.059064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-naskah-kuno.md",
+      "title": "Misteri Cahaya Hijau dan Keutamaan Bahasa Latin",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.059064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-nelayan.md",
+      "title": "Cahaya Ikan dan Misteri Jala Nelayan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.059064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-nostalgia.md",
+      "title": "Cahaya Nostalgia di Kolam Keajaiban",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.060066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-novel-klasik.md",
+      "title": "Cahaya Misterius dan Novel yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.061214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-obat-batuk-sirup.md",
+      "title": "Sirup Batuk Neon dan Misteri di Desa Gelap Gulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.061214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-obat-nyamuk.md",
+      "title": "Kegelapan yang Bersinar di Tengah Perang Melawan Nyamuk",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.062217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-olahraga-tinju.md",
+      "title": "Klub Tinju Glow-in-the-Dark dan Pertarungan Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.062217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-otak-yang-cerdas.md",
+      "title": "Cahaya Warna-Warni dan Misteri Otak Paling Brilian di Seluruh Desa Ikan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.062217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Cahaya Siput dan Balapan Keong Super",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.063475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-papan-reklame.md",
+      "title": "Cahaya Iklan dan Ubur-Ubur Kota",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.063475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-paracetamol.md",
+      "title": "Cahaya Ajaib dan Sakit Kepala Nasional",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.064477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pasar-tradisional.md",
+      "title": "Pasar Malam dan Udang yang Bersinar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.064970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pedang-plastik.md",
+      "title": "Misi Rahasia di Festival Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.064970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-pejalan-kaki.md",
+      "title": "Jalan Menyinari Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.065972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-pelangi-sore.md",
+      "title": "Misteri Cahaya di Tepi Desa",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.065972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pembaca-berita.md",
+      "title": "Ketika Lampu Hijau di Kota Mulai Berkedip-kedip",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.065972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penemuan-bersejarah.md",
+      "title": "Rahasia Cahaya di Gua Tua",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.067270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pengetahuan-trivia.md",
+      "title": "Misteri Cahaya Ikan di Kolam Tengah Kota",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.067270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penggemukan-ternak.md",
+      "title": "Sapi-Sapi Neon dan Misteri Pertumbuhan Tak Lazim",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.068272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penghuni-apartemen.md",
+      "title": "Cahaya Aneh dari Apartemen 4B",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.068724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penghuni-gua.md",
+      "title": "Cahaya di Tengah Kegelapan yang Terlalu Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.068724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penjual-kaki-lima.md",
+      "title": "Pedagang Kaki Lima dan Rahasia Terang yang Memancar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.069727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penyakit-karangan.md",
+      "title": "Cahaya Penyakit dan Dilema Lampu Tidur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.069727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-penyu.md",
+      "title": "Penyu yang Terlalu Terang untuk Dibiarkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.070590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perang-makanan.md",
+      "title": "Perang Makanan Berpendar di Festival Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.070590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perayaan-tahun-baru.md",
+      "title": "Cahaya Tahun Baru di Desa Glokglok",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.070590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perbaikan-jalan.md",
+      "title": "Jalan Glowing dan Para Ahli Cahaya",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.071593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-perbaikan-rumah.md",
+      "title": "Cahaya Ajaib di Renovasi Rumah Pak Guntur",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.071593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Bercabang dan Cahaya yang Membingungkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.072824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perikanan.md",
+      "title": "Cahaya Misterius di Kolam Lele",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.073331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perisa-makanan-buatan.md",
+      "title": "Restoran yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.073331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perjalaman-antariksa.md",
+      "title": "Cahaya Lucu dalam Ruang Angkasa",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.074520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-perjalanan-darat.md",
+      "title": "Perjalanan, Luminesensi, dan Sebuah Kue yang Mengkilap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.074520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-perjalanan-laut.md",
+      "title": "Cahaya Misterius di Dasar Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.075522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-perjalanan-udara.md",
+      "title": "Cahaya Misterius di Kabin 33B",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.075522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-permainan-kartu.md",
+      "title": "Turnamen Kartu Fosfor Terang Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.075522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-permainan-sulap.md",
+      "title": "Pertunjukan Cahaya Ajaib di Desa Gelapgulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.076788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-permainan-ular-tangga.md",
+      "title": "Permainan Ular-Tangga Paling Bersinar dalam Sejarah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.076788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-permen-coklat.md",
+      "title": "Permen Coklat dan Cacing Laut yang Bersinar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.077790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-permen-rasa-baru.md",
+      "title": "Misteri Lidah yang Berpendar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.078193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-persaingan-antar-kementrian.md",
+      "title": "Perang Cahaya: Sebuah Kompetisi Antar Kementerian yang Bersinar Terlalu Terang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.078193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Cahaya dalam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.079195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pesta Cahaya Di Kebun Botani Tanpa Logika",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.079195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pesawat-antik.md",
+      "title": "Misteri Cahaya Hijau dan Pesawat Terbang yang Sangat Menolak untuk Meledak",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.080108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pesta-tidak-jelas.md",
+      "title": "Pesta Luminosa di Kebun Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.080108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-peta-dunia.md",
+      "title": "Misteri Peta Dunia yang Menyala di Bawah Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.081110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-petir-menyambar.md",
+      "title": "Cahaya Aneh di Tengah Badai",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.081110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-piano.md",
+      "title": "Konser Cahaya di Gua Tersembunyi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.081110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pikiran.md",
+      "title": "Cahaya Pikiran yang Membingungkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.082463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pintu-gerbang.md",
+      "title": "Gerbang Cahaya dan Keanehan di Kolam Nelayan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.082463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-piring-terbang.md",
+      "title": "Misteri Cahaya Renyah di Atas Ladang Kentang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.083465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pisau.md",
+      "title": "Pisau Menyala dalam Gelap dan Kesalahan yang Sangat Bersinar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.083919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pistol-air.md",
+      "title": "Pesta Cahaya di Taman Basah",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.083919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-pizza.md",
+      "title": "Keberlanjutan Neon dan Pizza yang Bersinar di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.084921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-plester-luka.md",
+      "title": "Cahaya Luka dan Misteri Plester Fosfor",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.084921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-pohon-tertinggi.md",
+      "title": "Festival Cahaya di Tengah Hutan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.085679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-politik-nasional.md",
+      "title": "Revolusi Cahaya di Gedung Parlemen",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.085679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pomade.md",
+      "title": "Misteri Rambut Berkilauan di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.086886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-poster-pengumuman.md",
+      "title": "Cahaya Misterius di Balik Pengumuman",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.087430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-printer-makanan-3D.md",
+      "title": "Festival Cahaya dan Makanan yang Tak Tersangka",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.087430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-procrastination.md",
+      "title": "Cahaya Malas di Tengah Hutan Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.088432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-protein-shake.md",
+      "title": "Klub Malam untuk Kunang-Kunang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.088801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-pupuk-kandang.md",
+      "title": "Cahaya Misterius di Ladang Pak Tarto",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.088801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-putri-duyung.md",
+      "title": "Rahasia Kosmetik Cahaya Bawah Laut",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.089803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rakit.md",
+      "title": "Misteri Cahaya Aneh di Laut Tenang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.089803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rambu-lalu-lintas-baru.md",
+      "title": "Lalu Lintas Malam yang Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.089803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.091076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ramuan-minuman.md",
+      "title": "Barisan Cahaya di Balik Minuman Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.091773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-ransum-makanan.md",
+      "title": "Cahaya Cemerlang dan Ransum yang Menyala di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.092338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rasa-malas.md",
+      "title": "Cahaya Ajaib dan Malas yang Nyaris Mematikan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.092845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rasa-penasaran.md",
+      "title": "Misteri Cahaya Biru di Kolam Renang Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.093419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rasi-bintang.md",
+      "title": "Cahaya Bintang yang Memalukan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.093942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rawa-yang-seram.md",
+      "title": "Rawa Cahaya yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.093942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rejeki-nomplok.md",
+      "title": "Kilau Keberuntungan di Kolam Tua",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.095080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-reklamasi-pantai.md",
+      "title": "Festival Cahaya dan Pasir: Kisah Absurd Pantai Bioluminesens",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.095537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rempah-rempah.md",
+      "title": "Restoran Rahasia yang Hanya Bersinar Saat Malam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.096128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rental-kendaraan-aneh.md",
+      "title": "Petualangan Rental Kendaraan Bioluminesen",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.096644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-resep-nenek.md",
+      "title": "Cahaya Ajaib di Balik Resep Sup Keluarga",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.096644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-restoran.md",
+      "title": "Cahaya Makan Malam: Revolusi Bioluminesensi di Restoran",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.096644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-ribuan-akun-gmail.md",
+      "title": "Rahasia di Balik Ribuan Akun Gmail dan Ikan Menyala di Danau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.098131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-robot.md",
+      "title": "Kafe Kopi dan Robot yang Menyala di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.098131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-rumah-kosong.md",
+      "title": "Rumah Kosong yang Terlalu Terang untuk Ditinggalkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.099627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-rusa.md",
+      "title": "Rusa yang Tersandung di Kegelapan Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.099627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sambal-pedas.md",
+      "title": "Sambal Neon: Kisah di Balik Warung Terang Benderang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.100630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Cahaya Samurai dan Misunderstanding Abadi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.101164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sarung-tangan.md",
+      "title": "Cahaya Ajaib dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.101710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-science-fiction.md",
+      "title": "Misteri Malam di Desa Luminara",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.102269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sejarah.md",
+      "title": "Misteri Cahaya Aneh di Museum",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.102269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Kelelawar yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.103399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-selfie.md",
+      "title": "Selfie Cahaya Aneh di Pantai Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.103958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-semak-belukar.md",
+      "title": "Misteri Cahaya Hijau di Semak Belukar Kedai Pak Budi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.104479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-semboyan-perusahaan.md",
+      "title": "Cahaya Kemenangan di Tempat yang Tak Terduga",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.105000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-senapan-mainan.md",
+      "title": "Perburuan Malam di Desa Neon",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.105590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-seniman-jalanan.md",
+      "title": "Festival Cahaya dan Tangisan Cat Hijau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.106118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Misteri Cahaya Hijau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.106118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sepatu-roda.md",
+      "title": "Cahaya Ajaib di Lintasan Bergulir",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.106118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sepeda-onthel.md",
+      "title": "Sepeda Onthel yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.107757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-serangan-hama.md",
+      "title": "Kegilaan di Kota Kunang-Kunang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.107757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-serangga.md",
+      "title": "Festival Cahaya Serangga dan Penemuan Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.108734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-siaran-radio.md",
+      "title": "Cahaya Hati di Frekuensi Aneh",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.109252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sinar-laser.md",
+      "title": "Cahaya Ajaib di Balik Kompetisi Memancing Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.109769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-singkongubi.md",
+      "title": "Cahaya Ajaib di Ladang Umbi dan Rahasia Festival Bulan Singkong",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.109769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sinyal-asap.md",
+      "title": "Festival Cahaya Asap di Desa Lumerangi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.109769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sirkus.md",
+      "title": "Cahaya Ajaib Sirkus Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.111188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sistem-operasi-DOS.md",
+      "title": "Cahaya Hijau dan Komputer Kuno",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.111188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sketsa-wajah.md",
+      "title": "Cahaya Wajah dan Sketsa Misterius di Teluk Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.111188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-skripsi-mahasiswa.md",
+      "title": "Cahaya Skripsi dan Keajaiban Luminisensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.112646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-soto-jenis-baru.md",
+      "title": "Revolusi Soto yang Menyala di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.113820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sound-effects.md",
+      "title": "Kehebohan Glowfish Choir dan Kejadian Tak Terduga di Teluk Nyalang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.114795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-spidol-warna.md",
+      "title": "Lomba Spidol Warna di Gua Berpendar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.115566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Cahaya Konyol di Laboratorium Bioluminesensi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.115566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-suara-atau-jejak-hewan.md",
+      "title": "Malam Terang karena Kelinci yang Salah Paham",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.116649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-suara-bising.md",
+      "title": "Festival Cahaya dan Bising di Desa Lumineska",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.116649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-suara-jangkrik.md",
+      "title": "Festival Cahaya Jangkrik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.117983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sumber-energi.md",
+      "title": "Cahaya yang Berisik di Desa Lumina",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.118909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sumpit.md",
+      "title": "Misteri Restoran Sumsum Bioluminescent",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.119723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-sungai.md",
+      "title": "Misteri Cahaya Biru di Sungai Gloomsbury",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.120458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-sunyi-senyap.md",
+      "title": "Misteri Cahaya yang Tak Mau Diam",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.120458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-supermarket.md",
+      "title": "Cahaya Diskon di Lorong 7",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.121480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-supernova-bintang.md",
+      "title": "Klub Cahaya Malam dan Kompetisi Ledakan Galaksi",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.122484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-surat-dalam-botol.md",
+      "title": "Misteri Menyala di Pantai Tersesat",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.123002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-surplus-panen.md",
+      "title": "Panen Cahaya yang Membingungkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.123639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-suvenir-wisata.md",
+      "title": "Cahaya Ajaib di Toko Suvenir",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.124241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-taman-bunga-liar.md",
+      "title": "Cahaya Ajaib di Taman Bunga Liar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.124825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tambak-ikan.md",
+      "title": "Misteri Cahaya Hijau di Tambak Pak Jono",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.125410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tanaman-karnivora.md",
+      "title": "Cahaya Aneh dan Taman yang Lapar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.125410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tanaman-langka.md",
+      "title": "Misteri Cahaya Hijau di Kebun Botani Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.126725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Cahaya di Kebun Rahasia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.126725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca yang Bercahaya di Pulau Sirkumsfer",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.127818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Bercahaya di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.127818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tarian-hujan.md",
+      "title": "Festival Cahaya yang Nyasar",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.128820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-tas-belanja.md",
+      "title": "Tas Belanja yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.128820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tata-bahasa.md",
+      "title": "Klub Tatabahasa dan Ikan Menyala",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.129937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-teka-teki.md",
+      "title": "Misteri Cahaya di Kolam Ikan Desa Purnama",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.129937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-telegram.md",
+      "title": "Operasi Gemerlap di Kampung Telegram",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.131562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-telepati.md",
+      "title": "Rahasia Terang dan Pikiran di Desa Gelapgulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.132140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi yang Bersinar di Kegelapan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.132676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tenaga-nuklir.md",
+      "title": "Malam Fosfor dan Reaktor Kecil di Tengah Kota",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.132676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-teropong.md",
+      "title": "Malam Penuh Cahaya dan Rahasia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.133678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tersandung.md",
+      "title": "Malam di Desa Cahaya Kaki",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.133678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tidur.md",
+      "title": "Cahaya Tidur dan Masalah di Balik Kelopak Mata",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.133678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-toko-buku-loak.md",
+      "title": "Cahaya Buku di Toko Loak",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.134990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tokoh-figuran.md",
+      "title": "Malam Luminol di Desa Klenyit",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.134990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Menyala di Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.134990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-traktiran.md",
+      "title": "Traktir Ikan Menyala di Desa Gelap Gulita",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.136352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-traktor.md",
+      "title": "Misteri Traktor yang Bersinar di Tengah Ladang",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.136352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-trenggiling.md",
+      "title": "Trenggiling Glowing yang Mencuri Perhatian Dunia",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.137353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-tulisan-sandi.md",
+      "title": "Misteri Cacing yang Bersinar di Sungai Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.137353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-turis-dari-planet-lain.md",
+      "title": "Pelancong Intergalaksi dan Festival Lentera Laut yang Tak Terencana",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.138246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-udara-pegunungan.md",
+      "title": "Perburuan Cahaya di Gunung Buluk",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.138246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-ukiran-tangan.md",
+      "title": "Kisah Pencuri Kayu Cahaya yang Aneh",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.139247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-vampir.md",
+      "title": "Vampir yang Terang Benderang di Malam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.139247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-vitamin-C.md",
+      "title": "Revolusi Jeruk Neon di Malam Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.139247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-waktu.md",
+      "title": "Waktu dan Cahaya yang Terselip di Antara Tulang Ikan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.140486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Cahaya Biru",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.140486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Cahaya Bulan dan Misteri Serigala Glowing",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.141488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-wisata-alam.md",
+      "title": "Cahaya Cacing di Lembah Gelap",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.142028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-wisata-kota.md",
+      "title": "Tur Malam Kota Dan Misteri Cahaya Hijau",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.142028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bioluminescence-zebra.md",
+      "title": "Zebra yang Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.143030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bioluminescence-zombie.md",
+      "title": "Cahaya Mayat dan Zombie yang Tidak Berusaha Jadi Menakutkan",
+      "path": "chatgpt/benda/Bioluminescence/bioluminescence-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:16.143030+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1734,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1734,
+  "lastUpdated": "2025-05-09T03:20:52.316238+00:00"
+}

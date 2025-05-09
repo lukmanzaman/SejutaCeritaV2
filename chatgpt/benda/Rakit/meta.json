@@ -1,0 +1,3512 @@
+{
+  "name": "Rakit",
+  "path": "chatgpt/benda/Rakit",
+  "files": [
+    {
+      "name": "rakit-Ayam.md",
+      "title": "Rakit Ayam dan Rahasia Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.151116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Balon-Udara.md",
+      "title": "Ekspedisi Lintas Danau dan Angkasa Dalam Satu Perjalanan",
+      "path": "chatgpt/benda/Rakit/rakit-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.151608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Ban-Bekas.md",
+      "title": "Perahu Penyelamat dan Filosofi Ban Bekas",
+      "path": "chatgpt/benda/Rakit/rakit-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.152064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Bantal-Guling.md",
+      "title": "Kejadian Aneh di Sungai Tembelak",
+      "path": "chatgpt/benda/Rakit/rakit-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.152792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Batu-Bata.md",
+      "title": "Konferensi Batu Bata dan Rakit yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.153812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Bawang-Putih.md",
+      "title": "Rakit dan Bawang Putih: Sebuah Petualangan Menghindari Vampir dan Logika Biasa",
+      "path": "chatgpt/benda/Rakit/rakit-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.153812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Bebek.md",
+      "title": "Rahasia Rakit Bebek di Sungai Dengklek",
+      "path": "chatgpt/benda/Rakit/rakit-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.154857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Beras.md",
+      "title": "Strategi Beras untuk Menaklukkan Arus Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.154857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Botol-Kaca.md",
+      "title": "Rakit Botol dan Misteri Surat yang Tak Pernah Ditulis",
+      "path": "chatgpt/benda/Rakit/rakit-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.155889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Buku-Catatan.md",
+      "title": "Misteri Rakit yang Tak Kunjung Bergerak",
+      "path": "chatgpt/benda/Rakit/rakit-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.155889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Bunga-Mawar.md",
+      "title": "Misteri Rakit Mawar di Danau Penuh Rahasia",
+      "path": "chatgpt/benda/Rakit/rakit-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.155889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Cendol.md",
+      "title": "Misteri Rakit Cendol dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.156914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Cermin.md",
+      "title": "Rakit Ambisi dan Cermin Kejujuran",
+      "path": "chatgpt/benda/Rakit/rakit-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.156914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Cokelat-Batangan.md",
+      "title": "Ketika Rakit dan Cokelat Batangan Menjadi Solusi Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.157938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Daftar-belanja.md",
+      "title": "Rakit Belanja dan Keajaiban di Sungai Tersesat",
+      "path": "chatgpt/benda/Rakit/rakit-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.157938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Dasi-Kupu-kupu.md",
+      "title": "Misi Rakit dan Dasi Kupu-kupu yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.158990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Donat.md",
+      "title": "Operasi Penyelamatan Donat di Sungai Sentosa",
+      "path": "chatgpt/benda/Rakit/rakit-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.158990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Drama-Radio.md",
+      "title": "Pelarian Absurd di Tengah Drama Radio",
+      "path": "chatgpt/benda/Rakit/rakit-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.160392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Ember-air.md",
+      "title": "Rakit Logika dan Ember Strategi",
+      "path": "chatgpt/benda/Rakit/rakit-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.161395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Gamelan.md",
+      "title": "Gamelan di Tengah Lautan",
+      "path": "chatgpt/benda/Rakit/rakit-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.161395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Gelas.md",
+      "title": "Kompetisi Rakit dan Gelas di Tengah Kota",
+      "path": "chatgpt/benda/Rakit/rakit-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.161395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Gudang.md",
+      "title": "Misteri Rakit di Gudang Tua",
+      "path": "chatgpt/benda/Rakit/rakit-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.162837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Halaman-rumah.md",
+      "title": "Perjalanan Epik di Halaman Rumah",
+      "path": "chatgpt/benda/Rakit/rakit-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.162837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Ikan-tuna.md",
+      "title": "Rakit Tuna dan Misteri di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.164008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Jalan-Setapak.md",
+      "title": "Petualangan Rakit di Jalan Setapak Menuju Takdir",
+      "path": "chatgpt/benda/Rakit/rakit-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.164361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Jam-Dinding.md",
+      "title": "Jam Dinding yang Selalu Tepat Waktu di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.164823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Jendela.md",
+      "title": "Rakit yang Melarikan Diri Lewat Jendela",
+      "path": "chatgpt/benda/Rakit/rakit-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.164823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Jeruk.md",
+      "title": "Rakit Jeruk dan Konspirasi Pemerasan Global",
+      "path": "chatgpt/benda/Rakit/rakit-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.164823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kacang.md",
+      "title": "Misteri Rakit Tercepat dan Kacang Terlarang",
+      "path": "chatgpt/benda/Rakit/rakit-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.166149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kalkulator.md",
+      "title": "Rakit Kalkulator dan Strategi Bertahan Hidup yang Salah Kaprah",
+      "path": "chatgpt/benda/Rakit/rakit-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.166149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kambing.md",
+      "title": "Rakit Sempurna untuk Kambing yang Tidak Pernah Mau Basah",
+      "path": "chatgpt/benda/Rakit/rakit-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.167032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kasur.md",
+      "title": "Kasur Apung dan Mimpi Bahari",
+      "path": "chatgpt/benda/Rakit/rakit-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.167032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kebun-binatang.md",
+      "title": "Rakit Rahasia di Kebun Binatang",
+      "path": "chatgpt/benda/Rakit/rakit-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.167032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Keju.md",
+      "title": "Rakit Keju yang Terlalu Berambisi",
+      "path": "chatgpt/benda/Rakit/rakit-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.168549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kendi-Tanah-Liat.md",
+      "title": "Misteri di Rakit Kendi Tanah Liat",
+      "path": "chatgpt/benda/Rakit/rakit-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.169008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kentang-Goreng.md",
+      "title": "Misteri Rakit dan Kentang Goreng di Danau Tersesat",
+      "path": "chatgpt/benda/Rakit/rakit-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.169503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kerajinan-tangan.md",
+      "title": "Sekolah Rakit dan Kerajinan di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Rakit/rakit-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.170075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Keranjang.md",
+      "title": "Misteri Keranjang yang Tidak Sengaja Mengapung",
+      "path": "chatgpt/benda/Rakit/rakit-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.170075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kereta-Api.md",
+      "title": "Rakit dan Kereta Api Serta Perjanjian yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.170075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Kertas.md",
+      "title": "Rakit dan Kertas: Sebuah Panduan Hidup yang Tidak Sengaja",
+      "path": "chatgpt/benda/Rakit/rakit-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.171351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kipas-Angin.md",
+      "title": "Ketika Rakit dan Kipas Angin Menjadi Revolusi Transportasi Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.171351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kopi-Bubuk.md",
+      "title": "Perjalanan Satu Rakit, Dua Kantong Kopi Bubuk, dan Tiga Orang yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Rakit/rakit-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.171351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Korek-Api.md",
+      "title": "Rakit Sang Maestro Api",
+      "path": "chatgpt/benda/Rakit/rakit-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.172552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kue-lebaran.md",
+      "title": "Rakit Lebaran dan Misteri Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.172552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Kunci-Gembok.md",
+      "title": "Misteri Rakit dan Kunci Gembok di Sungai Lupa-Nama",
+      "path": "chatgpt/benda/Rakit/rakit-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.173557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Lampu-Minyak.md",
+      "title": "Petualangan Rakit dan Lampu Minyak di Tengah Kompetisi Memancing",
+      "path": "chatgpt/benda/Rakit/rakit-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.173557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Lem-Uhu.md",
+      "title": "Strategi Besar Rakit dan Lem Uhu untuk Kompetisi Eksentrik",
+      "path": "chatgpt/benda/Rakit/rakit-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.173557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Lilin.md",
+      "title": "Perahu Gila dan Misteri Lilin yang Melawan Angin",
+      "path": "chatgpt/benda/Rakit/rakit-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.175029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Lonceng.md",
+      "title": "Misteri Rakit dan Lonceng di Danau Tak Bertuan",
+      "path": "chatgpt/benda/Rakit/rakit-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.175029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Madu-Murni.md",
+      "title": "Rakit Penghantar Madu dan Konspirasi Lebah CEO",
+      "path": "chatgpt/benda/Rakit/rakit-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.176154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Mainan-Anak-anak.md",
+      "title": "Kompetisi Rakit Tercepat dan Insiden Balon Plastik Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.176154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Mangga.md",
+      "title": "Misteri Rakit Mangga yang Tak Sengaja Menjadi Kompetisi Memasak",
+      "path": "chatgpt/benda/Rakit/rakit-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.177158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Meja.md",
+      "title": "Rakit dan Meja di Tengah Konferensi Keselamatan Maritim",
+      "path": "chatgpt/benda/Rakit/rakit-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.177670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Menu-sarapan.md",
+      "title": "Rakit dan Omelet: Sebuah Petualangan Pagi yang Gila",
+      "path": "chatgpt/benda/Rakit/rakit-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.178140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Mie-Instan.md",
+      "title": "Rakit Penyelamat, Mie Instan, dan Sepiring Logika",
+      "path": "chatgpt/benda/Rakit/rakit-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.178140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Nanas-Kaleng.md",
+      "title": "Pelatihan Survival dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Rakit/rakit-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.178140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Nyamuk.md",
+      "title": "Rakit Nyamuk dan Kisah Pelarian Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.179397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Obeng.md",
+      "title": "Rakit Obeng dan Misteri di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.179397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Oreo.md",
+      "title": "Rakit Oreo dan Misi Penyelamatan Gawat Darurat",
+      "path": "chatgpt/benda/Rakit/rakit-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.179397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Pakan-Ternak.md",
+      "title": "Operasi Penyelamatan yang Tak Terduga di Sungai Keabadian",
+      "path": "chatgpt/benda/Rakit/rakit-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.180400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Paku.md",
+      "title": "Rakit Paku dan Konferensi Keputusasaan",
+      "path": "chatgpt/benda/Rakit/rakit-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.180400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Panci.md",
+      "title": "Rakit Panci dan Kompetisi Masak Terhebat di Sungai Tali Rafia",
+      "path": "chatgpt/benda/Rakit/rakit-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.181616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Patung.md",
+      "title": "Rakit Patung dan Rahasia Tersembunyi di Sungai Tersesat",
+      "path": "chatgpt/benda/Rakit/rakit-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.181616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Pelelangan.md",
+      "title": "Lelang Rakit Paling Gagal",
+      "path": "chatgpt/benda/Rakit/rakit-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.182622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Permen-Karet.md",
+      "title": "Petualangan Rakit Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.182622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Piring.md",
+      "title": "Rakit dan Piring: Sebuah Panduan Logis Ke Hidangan Terdampar",
+      "path": "chatgpt/benda/Rakit/rakit-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.183486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Pisang.md",
+      "title": "Strategi Pisang dan Rakit di Tengah Masalah Besar",
+      "path": "chatgpt/benda/Rakit/rakit-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.183486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Pohon-kelapa.md",
+      "title": "Pertemuan Tak Terduga di Lautan Kelapa",
+      "path": "chatgpt/benda/Rakit/rakit-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.183486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Roti-Bakar.md",
+      "title": "Roti Bakar dan Rakit Penyelamat Kompetisi Kuliner",
+      "path": "chatgpt/benda/Rakit/rakit-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.184488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Roti-Tawar.md",
+      "title": "Petualangan Roti Tawar dan Rakit di Danau Percepat",
+      "path": "chatgpt/benda/Rakit/rakit-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.184488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Sabun.md",
+      "title": "Kompetisi Rakit Sabun dan Perubahan Hidup Si Prapto",
+      "path": "chatgpt/benda/Rakit/rakit-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.185726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sandal-Jepit.md",
+      "title": "Rakit Sandal Jepit dan Keajaiban Sungai Belang",
+      "path": "chatgpt/benda/Rakit/rakit-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.185726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Sapi.md",
+      "title": "Sapi, Rakit, dan Eksperimen Paling Gagal di Sungai Cokelat",
+      "path": "chatgpt/benda/Rakit/rakit-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.185726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sapu-Lidi.md",
+      "title": "Petualangan Rakit dan Rahasia Sapu Lidi",
+      "path": "chatgpt/benda/Rakit/rakit-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.187126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Selai-Kacang.md",
+      "title": "Rakit Selai Kacang dan Misteri Sungai Kenari",
+      "path": "chatgpt/benda/Rakit/rakit-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.187126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Selang-Air.md",
+      "title": "Rakit Misterius dan Selang Air Pembawa Harapan",
+      "path": "chatgpt/benda/Rakit/rakit-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.188132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Semangka.md",
+      "title": "Kompetisi Rakit dan Semangka",
+      "path": "chatgpt/benda/Rakit/rakit-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.188132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Sendok-garpu.md",
+      "title": "Perjalanan Epik di Atas Rakit Sendok Garpu",
+      "path": "chatgpt/benda/Rakit/rakit-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.189541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Sepatu.md",
+      "title": "Strategi Pelarian dari Pulau Sepatu",
+      "path": "chatgpt/benda/Rakit/rakit-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.189541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Setrika.md",
+      "title": "Petualangan Rakit dan Setrika di Tengah Danau Pemuda Berani",
+      "path": "chatgpt/benda/Rakit/rakit-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.190544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sikat-Gigi.md",
+      "title": "Ketika Rakit Terjebak dalam Kompetisi Sikat Gigi",
+      "path": "chatgpt/benda/Rakit/rakit-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.190544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sisir.md",
+      "title": "Rakit Sisir dan Misteri Sungai yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Rakit/rakit-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.190544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sofa.md",
+      "title": "Petualangan Sofa dan Rakit di Tengah Perkampungan Tropis",
+      "path": "chatgpt/benda/Rakit/rakit-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.191964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Sosis.md",
+      "title": "Petualangan Kompetisi Rakit dan Sosis yang Ajaib",
+      "path": "chatgpt/benda/Rakit/rakit-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.191964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Sprei.md",
+      "title": "Rakit Sprei dan Misteri Sungai Beraroma Lavender",
+      "path": "chatgpt/benda/Rakit/rakit-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.191964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Susu-Kaleng.md",
+      "title": "Petualangan Rakit Susu di Sungai Penuh Misteri",
+      "path": "chatgpt/benda/Rakit/rakit-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.193230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Tanaman-hias.md",
+      "title": "Rakit Tanaman Hias dan Strategi Bertahan Hidup yang Tidak Sengaja",
+      "path": "chatgpt/benda/Rakit/rakit-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.194021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Tas-Sekolah.md",
+      "title": "Rakit dan Tas Sekolah di Tengah Sungai Kehidupan",
+      "path": "chatgpt/benda/Rakit/rakit-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.194021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Teh-Hijau.md",
+      "title": "Perusahaan Teh Hijau Terapung dan Misteri Rakit yang Tak Mau Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.194021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Telur-Asin.md",
+      "title": "Rakit Telur Asin dan Konspirasi Desa Garam",
+      "path": "chatgpt/benda/Rakit/rakit-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.195023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Tempe-Bacem.md",
+      "title": "Rakit Tempe Bacem dan Filosofi Bertahan Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.195023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Terompet.md",
+      "title": "Rakit Terompet dan Simfoni di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.196298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Topi-Jerami.md",
+      "title": "Musibah di Tengah Sungai dan Konferensi Topi Jerami",
+      "path": "chatgpt/benda/Rakit/rakit-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.196683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Uang-receh.md",
+      "title": "Rakit Misterius dan Ekonomi Receh",
+      "path": "chatgpt/benda/Rakit/rakit-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.197152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Udang-Goreng.md",
+      "title": "Rakit Udang Goreng dan Konspirasi Kuliner",
+      "path": "chatgpt/benda/Rakit/rakit-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.197152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-Wortel.md",
+      "title": "Rakit Wortel dan Filosofi Bertahan Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.198026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-Yoghurt.md",
+      "title": "Petualangan Dilematis di Tengah Danau dan Kesegaran Yoghurt",
+      "path": "chatgpt/benda/Rakit/rakit-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.198520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-action-figure.md",
+      "title": "Operasi Rakit dan Rahasia Action Figure di Sungai Gajah Mungkur",
+      "path": "chatgpt/benda/Rakit/rakit-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.198986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-akrobat.md",
+      "title": "Kompetisi Rakit dan Akrobat di Sungai Penuh Drama",
+      "path": "chatgpt/benda/Rakit/rakit-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.198986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-akuarium.md",
+      "title": "Petualangan Hari Sabtu di Tengah Danau dengan Akuarium dan Keputusasaan",
+      "path": "chatgpt/benda/Rakit/rakit-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.198986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-album-foto.md",
+      "title": "Petualangan Rakit dan Album Foto yang Mencurigakan",
+      "path": "chatgpt/benda/Rakit/rakit-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.200302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-alien-miskroskopis.md",
+      "title": "Misteri Rakit yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.200827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-alternatif-dari-internet.md",
+      "title": "Rakit Fantastis dan Alternatif Internet yang Tidak Disangka",
+      "path": "chatgpt/benda/Rakit/rakit-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.200827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-alun-alun.md",
+      "title": "Alun-Alun, Rakit, dan Seekor Kambing yang Tidak Bersalah",
+      "path": "chatgpt/benda/Rakit/rakit-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.201815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-alur-cerita.md",
+      "title": "Rakit Misteri di Tengah Kota",
+      "path": "chatgpt/benda/Rakit/rakit-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.202305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-anggota-DPR.md",
+      "title": "Rapat Kebijakan di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.202774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-angin-ribut.md",
+      "title": "Rakit, Angin Ribut, dan Kebetulan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.202774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-angin.md",
+      "title": "Rakit Filosofis di Tengah Angin Kencang",
+      "path": "chatgpt/benda/Rakit/rakit-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.203715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-anjing-laut.md",
+      "title": "Rakit Misterius dan Anjing Laut yang Tertukar",
+      "path": "chatgpt/benda/Rakit/rakit-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.203715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-arsip-digital.md",
+      "title": "Kronik Kebocoran Rakit Digital",
+      "path": "chatgpt/benda/Rakit/rakit-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.203715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-arsip-rahasia.md",
+      "title": "Operasi Rahasia di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.205186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-asam-cuka.md",
+      "title": "Resep Rahasia Rakit Asam Cuka",
+      "path": "chatgpt/benda/Rakit/rakit-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.205186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-asuransi-yang-tidak-umum.md",
+      "title": "Rakit dan Asuransi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.206186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-audisi-superhero.md",
+      "title": "Rakit Penyelamat dan Superhero Pengangguran",
+      "path": "chatgpt/benda/Rakit/rakit-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.207590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-awan-mendung.md",
+      "title": "Rakit yang Bersikeras dan Awan Mendung yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Rakit/rakit-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.207590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-ayam-goreng.md",
+      "title": "Petualangan Ayam Goreng dan Rakit di Tengah Danau Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.208591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-badai-salju.md",
+      "title": "Petualangan Terjebak di Sungai Beku",
+      "path": "chatgpt/benda/Rakit/rakit-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.209604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bajak-laut.md",
+      "title": "Bajak Laut Dan Rakit Keabadian",
+      "path": "chatgpt/benda/Rakit/rakit-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.209604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-baju-baru.md",
+      "title": "Rakit Fashionista dan Revolusi Baju Baru",
+      "path": "chatgpt/benda/Rakit/rakit-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.209604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-baju-bekas.md",
+      "title": "Operasi Penyelamatan Rakit Baju Bekas",
+      "path": "chatgpt/benda/Rakit/rakit-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.210621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-baju-hazmat.md",
+      "title": "Operasi Penyelamatan di Tengah Danau Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.210621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bakso.md",
+      "title": "Kompetisi Rakit Bakso Internasional",
+      "path": "chatgpt/benda/Rakit/rakit-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.211654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-balsem-gosok.md",
+      "title": "Misteri Rakit dan Balsem Gosok di Sungai Kuning Kusam",
+      "path": "chatgpt/benda/Rakit/rakit-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.212336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-banjir.md",
+      "title": "Petualangan Rakit di Tengah Kota yang Banjir",
+      "path": "chatgpt/benda/Rakit/rakit-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.212336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Rakit Antara Harapan dan Barang yang Tak Berguna",
+      "path": "chatgpt/benda/Rakit/rakit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.213364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-barang-retro.md",
+      "title": "Misteri Rakit dan Radio Walkman di Sungai Lupa Nama",
+      "path": "chatgpt/benda/Rakit/rakit-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.213364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-barang-teraneh-yang-dijual-online.md",
+      "title": "Rakit Lelucon dan Festival Barang Aneh",
+      "path": "chatgpt/benda/Rakit/rakit-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.213364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bayangan.md",
+      "title": "Rakit Misterius dan Bayangan Penuntun",
+      "path": "chatgpt/benda/Rakit/rakit-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.214822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bedak-talkum.md",
+      "title": "Rakit Bedak Talkum dan Konspirasi Sungai Tropis",
+      "path": "chatgpt/benda/Rakit/rakit-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.214822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bekal-makanan.md",
+      "title": "Petualangan Rakit dan Sandwich Terselubung",
+      "path": "chatgpt/benda/Rakit/rakit-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.214822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bekal-piknik.md",
+      "title": "Piknik di Tengah Sungai yang Malas",
+      "path": "chatgpt/benda/Rakit/rakit-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.215842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-belalang.md",
+      "title": "Persekutuan Misterius Rakit dan Belalang",
+      "path": "chatgpt/benda/Rakit/rakit-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.215842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-belanja-bulanan.md",
+      "title": "Rakit Belanja Bulanan dan Dilema Kebocoran",
+      "path": "chatgpt/benda/Rakit/rakit-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.216866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-benda-luar-angkasa-supermassive.md",
+      "title": "Rakit di Tengah Samudra Kosmik",
+      "path": "chatgpt/benda/Rakit/rakit-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.216866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-berenang.md",
+      "title": "Perjalanan Epik Menuju Pulau yang Salah",
+      "path": "chatgpt/benda/Rakit/rakit-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.217891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-berita-dunia.md",
+      "title": "Rakit Rahasia dan Jurnalis Berseragam Pelikan",
+      "path": "chatgpt/benda/Rakit/rakit-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.217891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-berjalan-mundur.md",
+      "title": "Strategi Konyol untuk Mengelilingi Pulau dengan Rakit dan Langkah Mundur",
+      "path": "chatgpt/benda/Rakit/rakit-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.218916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-berkedip.md",
+      "title": "Operasi Rakit Berkedip",
+      "path": "chatgpt/benda/Rakit/rakit-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.218916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-berkemah.md",
+      "title": "Petualangan Rakit dan Api Unggun yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.218916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-berkeringat.md",
+      "title": "Rakit-Rakit di Tengah Keringat",
+      "path": "chatgpt/benda/Rakit/rakit-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.220016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-berlari.md",
+      "title": "Kompetisi Rakit Lari Sungai Lurus",
+      "path": "chatgpt/benda/Rakit/rakit-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.220016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bernyanyi.md",
+      "title": "Kompetisi Rakit Nyanyi di Sungai Dilema",
+      "path": "chatgpt/benda/Rakit/rakit-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.221041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan dan Rakit Gagal",
+      "path": "chatgpt/benda/Rakit/rakit-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.222093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bersin.md",
+      "title": "Operasi Rakit dan Bersin yang Meledak-ledak",
+      "path": "chatgpt/benda/Rakit/rakit-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.223104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-beruang.md",
+      "title": "Petualangan Rakit dan Beruang di Sungai yang Hampir Tidak Mengalir",
+      "path": "chatgpt/benda/Rakit/rakit-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.223104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bicara-cepat.md",
+      "title": "Diskusi Panik di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.224190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bintang-jatuh.md",
+      "title": "Rakit Terbang di Malam Bintang Jatuh",
+      "path": "chatgpt/benda/Rakit/rakit-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.224190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bintang-laut.md",
+      "title": "Kepanikan Kolektif di Tengah Laut",
+      "path": "chatgpt/benda/Rakit/rakit-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.225038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-biografi.md",
+      "title": "Kisah Rakit Biografi dan Seminar Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.225760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bioluminescence.md",
+      "title": "Rakit Cahaya dan Misteri di Sungai Gelap",
+      "path": "chatgpt/benda/Rakit/rakit-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.225760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-biskuit.md",
+      "title": "Kompetisi Rakit dan Biskuit Terbesar di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.225760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bisnis-kripto-abal-abal.md",
+      "title": "Rakit Kripto di Sungai Ketidakpastian",
+      "path": "chatgpt/benda/Rakit/rakit-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.227251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-bola-plastik.md",
+      "title": "Kompetisi Rakit Super Plastik di Danau Kecil",
+      "path": "chatgpt/benda/Rakit/rakit-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.227251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bonus-pembelian.md",
+      "title": "Bonus Membeli Rakit dan Kejadian Tak Terduga di Sungai Tenang",
+      "path": "chatgpt/benda/Rakit/rakit-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.227251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-buah-ara.md",
+      "title": "Pelatihan Ekspedisi Buah Ara yang Tidak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.228253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-buah-labu.md",
+      "title": "Rakit dan Labu dalam Kompetisi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.228944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-buah-segar.md",
+      "title": "Petualangan Rakit dan Kesegaran Tropis",
+      "path": "chatgpt/benda/Rakit/rakit-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.228944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-budaya-amerika-americana.md",
+      "title": "Petualangan Rakit di Sungai Mississippi yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.229852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-budaya-jepang.md",
+      "title": "Rakit Sushi dan Samurai yang Terjebak di Sungai Kontemplasi",
+      "path": "chatgpt/benda/Rakit/rakit-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.229852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-budaya-mesir-kuno.md",
+      "title": "Petualangan Arkeolog dengan Rakit yang Salah",
+      "path": "chatgpt/benda/Rakit/rakit-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.229852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-budaya-mesopotamia-kuno.md",
+      "title": "Sekoci Mesopotamia dan Misteri Sungai Eufrat",
+      "path": "chatgpt/benda/Rakit/rakit-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.231254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-budaya-viking.md",
+      "title": "Rakit Terlalu Jauh",
+      "path": "chatgpt/benda/Rakit/rakit-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.231254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Rakit Panduan Hidup dan Buku Manual yang Mustahil Dimengerti",
+      "path": "chatgpt/benda/Rakit/rakit-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.232048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Rakit Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.232552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-burung-bangau.md",
+      "title": "Misteri Rakit yang Ditolak Burung Bangau",
+      "path": "chatgpt/benda/Rakit/rakit-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.232552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-burung-merak.md",
+      "title": "Rakit dan Merak di Tengah Kekisruhan Logika",
+      "path": "chatgpt/benda/Rakit/rakit-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.233554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-burung-merpati-pos.md",
+      "title": "Operasi Rakit Merpati: Misi yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.234036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-burung-pemakan-bangkai.md",
+      "title": "Rakit Rahasia dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Rakit/rakit-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.234036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-burung-unta.md",
+      "title": "Balada Rakit dan Burung Unta yang Salah Jalan",
+      "path": "chatgpt/benda/Rakit/rakit-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.235037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-cabai.md",
+      "title": "Strategi Mengapung dan Menghangatkan Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.236254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-catatan-kecil.md",
+      "title": "Rakit Misterius dan Catatan Penting yang Tak Terbaca",
+      "path": "chatgpt/benda/Rakit/rakit-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.236254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-cegukan.md",
+      "title": "Rakit yang Berlayar di Lautan Cegukan",
+      "path": "chatgpt/benda/Rakit/rakit-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.237342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Rakit di Sungai Mordor",
+      "path": "chatgpt/benda/Rakit/rakit-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.237342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-cerita-pendek.md",
+      "title": "Petualangan Rakit dan Klub Cerita Pendek yang Hebat",
+      "path": "chatgpt/benda/Rakit/rakit-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.238426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-cerobong-asap.md",
+      "title": "Rakit Cerobong dan Kompetisi Tingkat Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.238426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-daging-sapi-wagyu-termahal.md",
+      "title": "Petualangan Rakit Wagyu di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.238426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-danau.md",
+      "title": "Petualangan Rakit dan Kelebihan Teknis di Danau",
+      "path": "chatgpt/benda/Rakit/rakit-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.239427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-daur-ulang.md",
+      "title": "Persekutuan Rakit Sampah dan Rahasia Limbah Sirap",
+      "path": "chatgpt/benda/Rakit/rakit-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.239427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-desain-font.md",
+      "title": "Klub Rakit dan Tipografi: Reuni yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.240791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-desain-logo.md",
+      "title": "Rakit Kritis dan Logo yang Tak Terlupakan",
+      "path": "chatgpt/benda/Rakit/rakit-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.241305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-dinding-tembok.md",
+      "title": "Rakit di Tengah Kota dan Tembok yang Tidak Bergeser",
+      "path": "chatgpt/benda/Rakit/rakit-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.241795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-donasisumbangan.md",
+      "title": "Rakit Amal dan Donasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.242269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-dosen-filsafat.md",
+      "title": "Rakit dan Dosen Filsafat yang Mengajarkan Makna Kehidupan di Sungai Berarus Lambat",
+      "path": "chatgpt/benda/Rakit/rakit-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.242269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-drama-berseri.md",
+      "title": "Rakit Drama Klub dan Sepuluh Episode yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.243167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-drama-sekolah.md",
+      "title": "Ketika Festival Sekolah Berubah Jadi Kompetisi Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.243167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-drum-alat-musik.md",
+      "title": "Rakit Gagal Festival Drum",
+      "path": "chatgpt/benda/Rakit/rakit-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.244170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-ekonomi-global.md",
+      "title": "Rakit Kapitalisme dan Sengketa Harga di Lautan Pasifik",
+      "path": "chatgpt/benda/Rakit/rakit-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.244170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ensiklopedia.md",
+      "title": "Misteri Rakit dan Ensiklopedia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.245275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-es-krim.md",
+      "title": "Kompetisi Balap Rakit dan Es Krim Teraneh Sedunia",
+      "path": "chatgpt/benda/Rakit/rakit-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.245275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-es-teh.md",
+      "title": "Rakit dan Es Teh di Sungai Penuh Filosofi",
+      "path": "chatgpt/benda/Rakit/rakit-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.246156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-etalase-toko.md",
+      "title": "Rakit Rahasia di Balik Etalase Toko",
+      "path": "chatgpt/benda/Rakit/rakit-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.246635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-fairytaledongeng.md",
+      "title": "Rakit Ajaib dan Pangeran yang Terjebak di Sungai Logika",
+      "path": "chatgpt/benda/Rakit/rakit-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.246635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-fans-club.md",
+      "title": "Klub Penggemar Rakit dan Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.247536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-fenomena-pasang-surut.md",
+      "title": "Ketika Rakit dan Pasang Surut Menjadi Takdir",
+      "path": "chatgpt/benda/Rakit/rakit-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.247536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-film-berbiaya-murah.md",
+      "title": "Produksi Film Murah dan Misteri Rakit yang Hampir Karam",
+      "path": "chatgpt/benda/Rakit/rakit-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.249003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-film-kartun.md",
+      "title": "Rakit Terakhir dan Film Kartun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rakit/rakit-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.249003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-firaun-mesir.md",
+      "title": "Firaun, Rakit, dan Konferensi Sungai Nil",
+      "path": "chatgpt/benda/Rakit/rakit-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.249003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-fosil.md",
+      "title": "Misteri Fosil dan Rakit di Sungai Kenangan",
+      "path": "chatgpt/benda/Rakit/rakit-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.250347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-funitur-jenis-baru.md",
+      "title": "Revolusi Desain Interior di Tengah Laut",
+      "path": "chatgpt/benda/Rakit/rakit-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.250347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-galaksi-bintang.md",
+      "title": "Rakit Luar Angkasa dan Misi Penyelamatan Galaksi",
+      "path": "chatgpt/benda/Rakit/rakit-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.251367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-game-komputer.md",
+      "title": "Perahu Piksel dan Dunia yang Tak Terkendali",
+      "path": "chatgpt/benda/Rakit/rakit-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.251367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-gang-kecil.md",
+      "title": "Rakit Rahasia dan Gang Kecil yang Terlalu Sempit",
+      "path": "chatgpt/benda/Rakit/rakit-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.251367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-garam-himalaya.md",
+      "title": "Rakit Garam Himalaya dan Kompetisi Paling Mengguncang Desa",
+      "path": "chatgpt/benda/Rakit/rakit-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.252384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-gas-mulia.md",
+      "title": "Rakit Spektakuler dan Gas Mulia yang Terlalu Bangga",
+      "path": "chatgpt/benda/Rakit/rakit-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.252384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gaun-malam.md",
+      "title": "Kompetisi Rakit Glamour di Tengah Danau Pasar Minggu",
+      "path": "chatgpt/benda/Rakit/rakit-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.253449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gaya-hidup-alternatif.md",
+      "title": "Petualangan Rakit dan Gaya Hidup Alternatif Kakek Bino",
+      "path": "chatgpt/benda/Rakit/rakit-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.254474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gaya-potongan-rambut.md",
+      "title": "Kejadian Aneh di Festival Rambut dan Rakit Internasional",
+      "path": "chatgpt/benda/Rakit/rakit-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.255351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gedung-bertingkat.md",
+      "title": "Rakit di Lantai Dua Puluh Lima",
+      "path": "chatgpt/benda/Rakit/rakit-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.256187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gelembung-sabun.md",
+      "title": "Petualangan Rakit dan Gelembung Sabun",
+      "path": "chatgpt/benda/Rakit/rakit-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.256187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-geografi.md",
+      "title": "Kartografi dan Rakit yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Rakit/rakit-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.257190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-gerakan-lambat.md",
+      "title": "Perahu Kayu yang Terjebak dalam Drama Gerakan Lambat",
+      "path": "chatgpt/benda/Rakit/rakit-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.257190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gerhana-bulan.md",
+      "title": "Rakit Misterius dan Gerhana Bulan Sangat Kebetulan",
+      "path": "chatgpt/benda/Rakit/rakit-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.257190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-gerimis.md",
+      "title": "Rakit Filosofis di Tengah Gerimis",
+      "path": "chatgpt/benda/Rakit/rakit-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.258550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-gitar.md",
+      "title": "Konser di Tengah Sungai yang Sebenarnya Tidak Direncanakan",
+      "path": "chatgpt/benda/Rakit/rakit-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.258550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kejuaraan Golf di Sungai yang Tak Mau Diam",
+      "path": "chatgpt/benda/Rakit/rakit-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.258550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gosip-selebriti.md",
+      "title": "Rakit Gosip dan Rahasia di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.259973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-gunung-berapi.md",
+      "title": "Petualangan Rakit di Dekat Gunung Berapi yang Tidak Terlalu Ramah",
+      "path": "chatgpt/benda/Rakit/rakit-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.259973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-halilintar.md",
+      "title": "Rakit Halilintar dan Perjalanan Menuju Kedai Kopi Terdekat",
+      "path": "chatgpt/benda/Rakit/rakit-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.261024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-halte-bus.md",
+      "title": "Rakit Halte dan Keputusasaan Itu Wajar",
+      "path": "chatgpt/benda/Rakit/rakit-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.261024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hantu.md",
+      "title": "Misteri Dunia Arwah dan Rakit Penyelamat yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.261024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-harapan.md",
+      "title": "Rakit Harapan dan Perahu yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Rakit/rakit-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.262378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-harmonika.md",
+      "title": "Rakit Harmoni di Sungai Ketidakpastian",
+      "path": "chatgpt/benda/Rakit/rakit-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.262378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-harta-karun.md",
+      "title": "Misteri Rakit dan Harta Karun yang Terlalu Rumit",
+      "path": "chatgpt/benda/Rakit/rakit-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.263651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-helm.md",
+      "title": "Rakit Helm dan Misteri di Sungai Tirta Gelap",
+      "path": "chatgpt/benda/Rakit/rakit-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.263983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hewan-purba.md",
+      "title": "Rakit Kesalahan dan Petualangan Fosil yang Hidup",
+      "path": "chatgpt/benda/Rakit/rakit-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.264536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hujan-es.md",
+      "title": "Misteri Rakit yang Tidak Mau Berlabuh",
+      "path": "chatgpt/benda/Rakit/rakit-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.265476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hukum-fisika.md",
+      "title": "Sebuah Rakit, Seutas Tali, dan Hukum Fisika yang Terlalu Serius",
+      "path": "chatgpt/benda/Rakit/rakit-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.266082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misi Rakit dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.266082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hutan-lebat.md",
+      "title": "Petualangan Rakit Tersesat di Hutan Lebat",
+      "path": "chatgpt/benda/Rakit/rakit-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.266082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-hutan-yang-lebat.md",
+      "title": "Rakit dan Misteri Hutan Tropis",
+      "path": "chatgpt/benda/Rakit/rakit-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.267545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ikan-asin.md",
+      "title": "Rakit, Ikan Asin, dan Kebingungan di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.267545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-ikan-hias.md",
+      "title": "Rakit Ikan Hias dan Misteri Kecantikan yang Menyesatkan",
+      "path": "chatgpt/benda/Rakit/rakit-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.268645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ikan-hiu.md",
+      "title": "Rakit Absurditas dan Momen Aneh dengan Hiu",
+      "path": "chatgpt/benda/Rakit/rakit-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.269274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ikan-mas.md",
+      "title": "Rakit dan Ikan Mas dalam Konferensi Masalah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.269864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-isi-dompet.md",
+      "title": "Rakit Lupa Arah dan Dompet Penuh Kenangan",
+      "path": "chatgpt/benda/Rakit/rakit-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.269864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-isi-kulkas.md",
+      "title": "Rakit di Sungai Kulkas",
+      "path": "chatgpt/benda/Rakit/rakit-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.271093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-isyarat-tangan.md",
+      "title": "Rakit Diplomasi dan Tarian Tangan Rahasia",
+      "path": "chatgpt/benda/Rakit/rakit-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.271093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-iuran-warga.md",
+      "title": "Ketika Warga Desa Membayar untuk Sebuah Rakit yang Tidak Mau Bergerak",
+      "path": "chatgpt/benda/Rakit/rakit-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.271093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-jalan-buntu.md",
+      "title": "Perdebatan Rakit di Tengah Labirin",
+      "path": "chatgpt/benda/Rakit/rakit-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.272474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-jasa-pencucian.md",
+      "title": "Rakit Laundry dan Misteri Sabun yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.272474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-jejak-kaki.md",
+      "title": "Misteri Rakit yang Tidak Mau Pergi ke Mana-Mana",
+      "path": "chatgpt/benda/Rakit/rakit-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.272474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-joged-dangdut.md",
+      "title": "Rakit Dangdut dan Misteri Festival Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.273934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-junk-food.md",
+      "title": "Rakit Junk Food dan Rahasia Kompetisi Kuliner Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.273934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Rakit yang Gagal Paham",
+      "path": "chatgpt/benda/Rakit/rakit-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.274725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kacamata-baca.md",
+      "title": "Perjalanan Epik Mencari Kacamata Baca di Tengah Lautan",
+      "path": "chatgpt/benda/Rakit/rakit-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.275215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kacamata.md",
+      "title": "Rakit Kacamata dan Misteri Tumpukan Rambutan",
+      "path": "chatgpt/benda/Rakit/rakit-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.275215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kaligrafi.md",
+      "title": "Petualangan Rakit Kaligrafi di Sungai Kecemasan",
+      "path": "chatgpt/benda/Rakit/rakit-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.275215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kamus.md",
+      "title": "Rakit dan Kamus: Manual Bertahan Hidup yang Tak Ingin Anda Pahami",
+      "path": "chatgpt/benda/Rakit/rakit-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.276497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kantin-sekolah.md",
+      "title": "Rakit Misterius dan Kantin Sekolah yang Lapar",
+      "path": "chatgpt/benda/Rakit/rakit-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.277002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kantong-baju.md",
+      "title": "Rakit Kantong dan Ilmu Perjalanan Singkat",
+      "path": "chatgpt/benda/Rakit/rakit-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.278294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kapal-karam.md",
+      "title": "Rakit Filosofis dan Kapal Karam yang Tidak Mau Mengaku Salah",
+      "path": "chatgpt/benda/Rakit/rakit-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.278780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kapal-pesiar.md",
+      "title": "Rakit Penyelamat dan Kapal Pesiar dengan Masalah Eksistensi (Tentu Saja Tidak Ada Dimensi Lain)",
+      "path": "chatgpt/benda/Rakit/rakit-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.278780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kapal-selam.md",
+      "title": "Perlombaan Rakit Tercepat Melawan Kapal Selam",
+      "path": "chatgpt/benda/Rakit/rakit-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.279782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-karakter-NPC.md",
+      "title": "Rakit Pengantar dan Klub NPC yang Tak Menyerah",
+      "path": "chatgpt/benda/Rakit/rakit-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.280336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kaset-pita.md",
+      "title": "Rakit Kaset Pita dan Rahasia di Sungai Pelangi",
+      "path": "chatgpt/benda/Rakit/rakit-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.280336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-keadaan-distopia.md",
+      "title": "Rakit Bencana dan Bubur Gandum yang Mengkhianati",
+      "path": "chatgpt/benda/Rakit/rakit-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.281339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-keadaan-utopia.md",
+      "title": "Pulau Para Visioner dan Rakit Kesempurnaan",
+      "path": "chatgpt/benda/Rakit/rakit-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.281339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kebahagiaan.md",
+      "title": "Kebahagiaan yang Mengambang di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.281339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kebijakan-pajak-baru.md",
+      "title": "Pajak, Rakit, dan Revolusi Sungai Tengah Kota",
+      "path": "chatgpt/benda/Rakit/rakit-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.282811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kebingungan.md",
+      "title": "Rakit yang Terlalu Logis dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Rakit/rakit-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.283813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kebosanan.md",
+      "title": "Dilema Filosofis di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.283813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kebun-sayur.md",
+      "title": "Kebun Sayur Terapung dan Konser Lumba-Lumba",
+      "path": "chatgpt/benda/Rakit/rakit-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.285181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kecambah.md",
+      "title": "Rakit di Tengah Ladang Kecambah",
+      "path": "chatgpt/benda/Rakit/rakit-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.286193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kedinginan.md",
+      "title": "Rakit, Kedinginan, dan Konspirasi Teh Hangat",
+      "path": "chatgpt/benda/Rakit/rakit-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.287219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kegalauan.md",
+      "title": "Ekspedisi Rakit dan Rahasia Kehidupan yang Mengapung",
+      "path": "chatgpt/benda/Rakit/rakit-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.287219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kegiatan-merambah-pantai.md",
+      "title": "Rakit dan Rencana Merambah Pantai yang Berakhir di Tengah Diskusi Filosofi Tentang Pasir",
+      "path": "chatgpt/benda/Rakit/rakit-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.288244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kehabisan-persediaan.md",
+      "title": "Rakit Ekonomis dan Logika Kelaparan",
+      "path": "chatgpt/benda/Rakit/rakit-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.288244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kehausan.md",
+      "title": "Rakit Kehausan dan Misteri Air yang Menghilang",
+      "path": "chatgpt/benda/Rakit/rakit-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.289269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kehidupan-santai.md",
+      "title": "Rakit Santai dan Rahasia Eksistensi Udang",
+      "path": "chatgpt/benda/Rakit/rakit-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.289269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kekenyangan.md",
+      "title": "Misteri Rakit yang Tidak Mau Bergerak",
+      "path": "chatgpt/benda/Rakit/rakit-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.290294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kelaparan.md",
+      "title": "Pernikahan di Atas Laut Biskuit",
+      "path": "chatgpt/benda/Rakit/rakit-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.290294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kelelawar.md",
+      "title": "Kelelawar dan Rakit dalam Kompetisi yang Sama Sekali Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.290294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kelomanghermit-crab.md",
+      "title": "Operasi Penyelamatan Kelomang Terbesar di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.291318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kendang-alat-musik.md",
+      "title": "Opera Rakit dan Kendang di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.291318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kepanasan.md",
+      "title": "Rakit Penyintas dan Kebijakan Matahari",
+      "path": "chatgpt/benda/Rakit/rakit-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.292721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kepiting.md",
+      "title": "Strategi Kepiting di Tengah Laut",
+      "path": "chatgpt/benda/Rakit/rakit-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.292721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kebijakan Transportasi Laut dan Kerang Raksasa",
+      "path": "chatgpt/benda/Rakit/rakit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.292721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-keripik.md",
+      "title": "Petualangan Rakit Kentang dan Misteri Keripik yang Menghilang",
+      "path": "chatgpt/benda/Rakit/rakit-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.294018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kerupuk.md",
+      "title": "Rakit Kerupuk dan Konspirasi Festival Kacau",
+      "path": "chatgpt/benda/Rakit/rakit-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.294018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kesepian.md",
+      "title": "Rakit Kesepian dan Misteri Pulau Kembar",
+      "path": "chatgpt/benda/Rakit/rakit-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.295019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kisah-petualangan.md",
+      "title": "Rakit Misterius di Sungai Tersembunyi",
+      "path": "chatgpt/benda/Rakit/rakit-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.295019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kliping-berita.md",
+      "title": "Misi Rakit dan Kliping Berita di Sungai Informasi",
+      "path": "chatgpt/benda/Rakit/rakit-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.295019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-koboi.md",
+      "title": "Koboi Danau dengan Rakit yang Salah Tafsir",
+      "path": "chatgpt/benda/Rakit/rakit-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.296229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-koleksi-perangko.md",
+      "title": "Misteri Rakit dan Hobi Mahal Pak Mulyadi",
+      "path": "chatgpt/benda/Rakit/rakit-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.296711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kombinasi-warna.md",
+      "title": "Kompetisi Rakit Pelangi di Danau Tak Berwarna",
+      "path": "chatgpt/benda/Rakit/rakit-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.297195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-komputer-kuantum.md",
+      "title": "Rakit Eksperimen dan Kejayaan Komputer Kuantum",
+      "path": "chatgpt/benda/Rakit/rakit-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.297195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kopi-instan.md",
+      "title": "Kisah Rakit dan Kopi Instan di Tengah Kegilaan Kompetisi Survival",
+      "path": "chatgpt/benda/Rakit/rakit-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.298197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kosmetik.md",
+      "title": "Rakit Kosmetik dan Konspirasi Kecantikan di Sungai Kecil",
+      "path": "chatgpt/benda/Rakit/rakit-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.298915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kota-bawah-tanah.md",
+      "title": "Rakit Terakhir di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Rakit/rakit-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.298915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-kriteria-barang-mewah.md",
+      "title": "Ketika Rakit Menjadi Simbol Status Sosial",
+      "path": "chatgpt/benda/Rakit/rakit-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.299975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kuda-terbang.md",
+      "title": "Rakit Ajaib dan Kuda Terbang dalam Kompetisi Teraneh di Desa Tepi Danau",
+      "path": "chatgpt/benda/Rakit/rakit-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.299975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kuliner-ekstrim.md",
+      "title": "Petualangan Masak di Atas Rakit yang Tidak Siap",
+      "path": "chatgpt/benda/Rakit/rakit-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.301033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kunang-kunang.md",
+      "title": "Operasi Penyelamatan Kunang-Kunang yang Terlalu Overthinking",
+      "path": "chatgpt/benda/Rakit/rakit-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.301977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kura-kura.md",
+      "title": "Rakit Misterius dan Sang Kura-Kura",
+      "path": "chatgpt/benda/Rakit/rakit-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.301977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-kursi-yg-nyaman.md",
+      "title": "Petualangan Kursi Nyaman di Tengah Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.302895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lagu-pengantar-tidur.md",
+      "title": "Rakit Insomnia dan Kode Rahasia Lullaby",
+      "path": "chatgpt/benda/Rakit/rakit-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.302895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lampu-hemat-energi.md",
+      "title": "Rakit Canggih Demi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Rakit/rakit-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.303771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lapangan-kosong.md",
+      "title": "Kebingungan di Lapangan Kosong Bersama Rakit Terlalu Canggih",
+      "path": "chatgpt/benda/Rakit/rakit-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.303771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-lauk-pauk.md",
+      "title": "Rakit Lauk Pauk dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.303771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-laut-dalam.md",
+      "title": "Petualangan Konferensi Laut Dalam yang Kacau Balau",
+      "path": "chatgpt/benda/Rakit/rakit-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.305037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lelucon.md",
+      "title": "Rakit Humor dan Lelucon di Sungai Masalah",
+      "path": "chatgpt/benda/Rakit/rakit-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.305037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lemari-besi.md",
+      "title": "Rahasia di Rakit Lemari Besi",
+      "path": "chatgpt/benda/Rakit/rakit-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.306045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Rakit Tersesat",
+      "path": "chatgpt/benda/Rakit/rakit-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.306812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-lorong-bawah-tanah.md",
+      "title": "Petualangan Rakit dan Lorong Bawah Tanah yang Terlalu Rumit untuk Jadi Nyata",
+      "path": "chatgpt/benda/Rakit/rakit-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.306812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-lukisan-abstrak.md",
+      "title": "Kompetisi Seni Abstrak di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.307742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lukisan-gua.md",
+      "title": "Misteri Rakit dan Lukisan Gua yang Mengguncang Desa Pinggiran",
+      "path": "chatgpt/benda/Rakit/rakit-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.307742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-lumba-lumba.md",
+      "title": "Perlawanan Lumba-Lumba di Tengah Laut",
+      "path": "chatgpt/benda/Rakit/rakit-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.307742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-lupa.md",
+      "title": "Misteri Besar Rakit Tanpa Tujuan",
+      "path": "chatgpt/benda/Rakit/rakit-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.309134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-makan.md",
+      "title": "Restoran Terapung dan Chef yang Kelewat Serius",
+      "path": "chatgpt/benda/Rakit/rakit-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.309134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-makanan-fermentasi.md",
+      "title": "Rakit Fermentasi dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.310036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-mandi.md",
+      "title": "Pemandian Rakit dan Misteri Sabun Menghilang",
+      "path": "chatgpt/benda/Rakit/rakit-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.310036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-manusia-masa-depan.md",
+      "title": "Rakit Masa Depan dan Revolusi Transportasi",
+      "path": "chatgpt/benda/Rakit/rakit-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.311133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-manusia-purba.md",
+      "title": "Misteri Rakit dan Evolusi yang Salah Perhitungan",
+      "path": "chatgpt/benda/Rakit/rakit-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.311133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-marketing.md",
+      "title": "Strategi Rakit Revolusioner untuk Menaklukkan Pasar Global",
+      "path": "chatgpt/benda/Rakit/rakit-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.312170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-martabak.md",
+      "title": "Rakit Martabak dan Keputusan Hidup yang Aneh",
+      "path": "chatgpt/benda/Rakit/rakit-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.312170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-mata-uang-kuno.md",
+      "title": "Rakit Misterius dan Dilema Mata Uang Kuno",
+      "path": "chatgpt/benda/Rakit/rakit-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.313323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-matahari-terbenam.md",
+      "title": "Rakit Filosofis dan Matahari Terbenam Terlalu Serius",
+      "path": "chatgpt/benda/Rakit/rakit-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.313323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-matahari-terbit.md",
+      "title": "Rakit dan Matahari Terbit: Petualangan Tak Terduga Nelayan Amatir",
+      "path": "chatgpt/benda/Rakit/rakit-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.314593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-matematika.md",
+      "title": "Perahu Rumus dan Logaritma di Sungai Bertikai",
+      "path": "chatgpt/benda/Rakit/rakit-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.315602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-memasak.md",
+      "title": "Rakit dan Resep Rahasia Sup Penyintas",
+      "path": "chatgpt/benda/Rakit/rakit-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.315602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-membaca-terbalik.md",
+      "title": "Petualangan Rakit dan Buku yang Tak Bisa Dibaca dengan Benar",
+      "path": "chatgpt/benda/Rakit/rakit-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.316619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-membaca.md",
+      "title": "Rakit Literasi di Tengah Sungai Penghalang",
+      "path": "chatgpt/benda/Rakit/rakit-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.316619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-mengantuk.md",
+      "title": "Rakit Mengantuk dan Logika yang Tersesat di Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.316619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-mengetik.md",
+      "title": "Rakit Kecil dan Keyboard yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Rakit/rakit-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.318050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-menguap-ngantuk.md",
+      "title": "Kursus Menguap di Atas Rakit: Sebuah Petualangan Nyaris Tidak Sengaja",
+      "path": "chatgpt/benda/Rakit/rakit-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.318050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-mental-baja.md",
+      "title": "Rakit Rahasia dan Mental Baja yang Teruji",
+      "path": "chatgpt/benda/Rakit/rakit-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.318050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-mikroskop.md",
+      "title": "Petualangan Ilmiah Paling Tidak Masuk Akal di Sungai Berkelok",
+      "path": "chatgpt/benda/Rakit/rakit-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.319424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-mimpi-buruk.md",
+      "title": "Rakit Mimpi Buruk di Tengah Danau yang Tak Mau Diam",
+      "path": "chatgpt/benda/Rakit/rakit-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.319424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-mimpi.md",
+      "title": "Ketika Rakit Menjadi Jawaban Segala Masalah",
+      "path": "chatgpt/benda/Rakit/rakit-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.319424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-miniatur-hewan-plastik.md",
+      "title": "Persekutuan Aneh di Atas Rakit Plastik",
+      "path": "chatgpt/benda/Rakit/rakit-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.320771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-minuman-non-alkohol.md",
+      "title": "Kompetisi Rakit dan Teh Herbal Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.320771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-minuman-soda.md",
+      "title": "Rakit Penyegar di Tengah Kekacauan",
+      "path": "chatgpt/benda/Rakit/rakit-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.321775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-minyak-angin.md",
+      "title": "Rakit Minyak Angin dan Konferensi Para Ahli",
+      "path": "chatgpt/benda/Rakit/rakit-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.321775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-monitor-CRT-hitam-putih.md",
+      "title": "Kompetisi Rakit dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Rakit/rakit-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.323054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-msg-monosodium-glutamat.md",
+      "title": "Rakit Misterius dan Rahasia MSG",
+      "path": "chatgpt/benda/Rakit/rakit-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.323054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-mumi-mesir.md",
+      "title": "Misteri Rakit dan Mumi di Sungai yang Tak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Rakit/rakit-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.324271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-musik-instrumental.md",
+      "title": "Orkestra Rakit di Tengah Danau yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Rakit/rakit-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.324271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-musim-gugur.md",
+      "title": "Musim Gugur dan Rakit yang Hampir Jadi Legenda",
+      "path": "chatgpt/benda/Rakit/rakit-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.325385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-nada-musik.md",
+      "title": "Simfoni Terakhir di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.325385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-nafsu-makan.md",
+      "title": "Rakit Gourmet: Kisah tentang Perut Lapar dan Ambisi yang Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.325385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-nasi.md",
+      "title": "Rakit dan Filosofi Nasi ala Pulau Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.326608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-naskah-kuno.md",
+      "title": "Misteri Rakit dan Naskah Kuno di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.326608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-nelayan.md",
+      "title": "Rakit Super Jenius dan Nelayan yang Terjebak Logika",
+      "path": "chatgpt/benda/Rakit/rakit-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.326608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-nostalgia.md",
+      "title": "Rakit Kenangan dan Misteri Sungai Kecil",
+      "path": "chatgpt/benda/Rakit/rakit-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.328012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-novel-klasik.md",
+      "title": "Petualangan Sastra dan Rakit di Tengah Danau Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.328012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-obat-batuk-sirup.md",
+      "title": "Rakit Sirup Batuk dan Misteri Sungai Besar",
+      "path": "chatgpt/benda/Rakit/rakit-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.329473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-obat-nyamuk.md",
+      "title": "Strategi Rakit dan Obat Nyamuk yang Luar Biasa",
+      "path": "chatgpt/benda/Rakit/rakit-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.329473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-olahraga-tinju.md",
+      "title": "Klub Tinju di Atas Air",
+      "path": "chatgpt/benda/Rakit/rakit-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.330473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-otak-yang-cerdas.md",
+      "title": "Rakit Mencari Logika di Tengah Danau Absurditas",
+      "path": "chatgpt/benda/Rakit/rakit-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.330473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Pacuan Rakun dan Rakit Liar",
+      "path": "chatgpt/benda/Rakit/rakit-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.331503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-papan-reklame.md",
+      "title": "Rakit Ekspedisi dan Papan Reklame yang Menyasar Pasar Ikan",
+      "path": "chatgpt/benda/Rakit/rakit-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.331503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-paracetamol.md",
+      "title": "Rakit Penyelamat dan Misteri Paracetamol yang Tertukar",
+      "path": "chatgpt/benda/Rakit/rakit-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.332507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pasar-tradisional.md",
+      "title": "Strategi Dagang Rakit dan Pasar Tradisional",
+      "path": "chatgpt/benda/Rakit/rakit-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.333123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pedang-plastik.md",
+      "title": "Pertempuran di Danau Taman Kota",
+      "path": "chatgpt/benda/Rakit/rakit-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.333123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pejalan-kaki.md",
+      "title": "Rakit untuk Menyeberang Jalan Raya",
+      "path": "chatgpt/benda/Rakit/rakit-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.334632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pelangi-sore.md",
+      "title": "Petualangan Tak Terduga di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.334632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pembaca-berita.md",
+      "title": "Rakit dan Pembaca Berita yang Berjuang Melawan Gelombang Ketidakpastian",
+      "path": "chatgpt/benda/Rakit/rakit-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.334632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-penemuan-bersejarah.md",
+      "title": "Misteri Arkeologis di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.336081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pengetahuan-trivia.md",
+      "title": "Misi Rakit Trivia di Sungai Penuh Misteri",
+      "path": "chatgpt/benda/Rakit/rakit-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.336081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-penggemukan-ternak.md",
+      "title": "Operasi Rakit Pemberat Lembu",
+      "path": "chatgpt/benda/Rakit/rakit-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.336081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-penghuni-apartemen.md",
+      "title": "Rakit di Atap dan Misteri Penghuni Apartemen",
+      "path": "chatgpt/benda/Rakit/rakit-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.336081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-penghuni-gua.md",
+      "title": "Taktik Brilian Rakit Penghuni Gua yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.337886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-penjual-kaki-lima.md",
+      "title": "Rakit Misterius dan Filosofi Gorengan",
+      "path": "chatgpt/benda/Rakit/rakit-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.337886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-penyakit-karangan.md",
+      "title": "Rakit Penyakit dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.337886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-penyu.md",
+      "title": "Petualangan Rakit dan Penyu di Tengah Kesalahpahaman Geografis",
+      "path": "chatgpt/benda/Rakit/rakit-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.339193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perang-makanan.md",
+      "title": "Perang Makanan di Atas Rakit Kelapa",
+      "path": "chatgpt/benda/Rakit/rakit-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.339692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Tengah Danau dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Rakit/rakit-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.339692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Rakit dalam Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.339692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perbaikan-rumah.md",
+      "title": "Rakit dan Renovasi: Strategi Gila di Tengah Banjir",
+      "path": "chatgpt/benda/Rakit/rakit-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.340694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Rakit di Labirin Sungai yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.340694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perikanan.md",
+      "title": "Rakit Misterius dan Jala yang Tak Tertandingi",
+      "path": "chatgpt/benda/Rakit/rakit-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.341999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perisa-makanan-buatan.md",
+      "title": "Aroma Bahtera dan Rasa yang Hilang",
+      "path": "chatgpt/benda/Rakit/rakit-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.342501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-perjalaman-antariksa.md",
+      "title": "Rakit Galaksi yang Terlalu Sederhana untuk Tidak Gagal",
+      "path": "chatgpt/benda/Rakit/rakit-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.342501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-perjalanan-darat.md",
+      "title": "Rakit Jalanan dan Penemuan Jembatan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rakit/rakit-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.343503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-perjalanan-laut.md",
+      "title": "Rakit dan Misteri Sop Kacang Hijau di Samudra Pasifik",
+      "path": "chatgpt/benda/Rakit/rakit-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.343849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-perjalanan-udara.md",
+      "title": "Ketika Rakit Terbang Menjadi Revolusi Transportasi",
+      "path": "chatgpt/benda/Rakit/rakit-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.343849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-permainan-kartu.md",
+      "title": "Rakit Poker di Tengah Danau Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.344850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-permainan-sulap.md",
+      "title": "Rakit Ajaib dan Trik Sulap yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.344850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-permainan-ular-tangga.md",
+      "title": "Rakit Tangga dan Ular-Ular yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Rakit/rakit-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.345973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-permen-coklat.md",
+      "title": "Rakit Terlarang dan Konspirasi Permen Coklat",
+      "path": "chatgpt/benda/Rakit/rakit-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.347172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-permen-rasa-baru.md",
+      "title": "Rakit Rasa Cokelat dan Drama di Sungai Lurus",
+      "path": "chatgpt/benda/Rakit/rakit-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.347659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-persaingan-antar-kementrian.md",
+      "title": "Rakit yang Menyatukan dan Memecah Belah",
+      "path": "chatgpt/benda/Rakit/rakit-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.348323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-persilangan-hewan-antar-spesies.md",
+      "title": "Sebuah Petualangan Rakitan dan Hibrida yang Mengubah Arti Ekosistem",
+      "path": "chatgpt/benda/Rakit/rakit-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.348323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rakit Genetik dan Klub Botani Rahasia",
+      "path": "chatgpt/benda/Rakit/rakit-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.350092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik di Sungai yang Salah",
+      "path": "chatgpt/benda/Rakit/rakit-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.350092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pesta-tidak-jelas.md",
+      "title": "Petualangan Rakit dan Pesta yang Sedikit Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.350092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-peta-dunia.md",
+      "title": "Ekspedisi Rakit Dunia yang Gagal Total",
+      "path": "chatgpt/benda/Rakit/rakit-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.351174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-petir-menyambar.md",
+      "title": "Petir dan Strategi Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.351174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-piano.md",
+      "title": "Kompetisi Piano di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.352475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pikiran.md",
+      "title": "Rakit Pikiran dan Konferensi Keraguan yang Tidak Berujung",
+      "path": "chatgpt/benda/Rakit/rakit-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.352475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pintu-gerbang.md",
+      "title": "Rakit Rahasia dan Pintu Gerbang yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.352475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-piring-terbang.md",
+      "title": "Rakit dan Piring Terbang yang Mengubah Nasib Desa Nelayan",
+      "path": "chatgpt/benda/Rakit/rakit-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.353737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pisau.md",
+      "title": "Eksperimen yang Berakhir di Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.354233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pistol-air.md",
+      "title": "Pertarungan Sengit di Sungai Terlupakan",
+      "path": "chatgpt/benda/Rakit/rakit-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.354723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-pizza.md",
+      "title": "Misteri Pizza Terapung di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.354723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-plester-luka.md",
+      "title": "Petualangan Rakit Plester Klub Minggu Pagi",
+      "path": "chatgpt/benda/Rakit/rakit-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.355725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pohon-tertinggi.md",
+      "title": "Misteri Rakit di Atas Pohon Tertinggi",
+      "path": "chatgpt/benda/Rakit/rakit-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.355725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-politik-nasional.md",
+      "title": "Rakit Demokrasi: Revolusi di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.355725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pomade.md",
+      "title": "Misteri Pomade yang Menyelamatkan Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.355725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-poster-pengumuman.md",
+      "title": "Rakit Misterius dan Poster Pengumuman yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.357136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-printer-makanan-3D.md",
+      "title": "Hari Di Mana Printer Makanan 3D Menjadi Kapten Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.358508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-procrastination.md",
+      "title": "Rakit Besar di Tengah Danau Kecil",
+      "path": "chatgpt/benda/Rakit/rakit-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.358508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-protein-shake.md",
+      "title": "Kompetisi Rakit Protein Shake di Danau Belimbing",
+      "path": "chatgpt/benda/Rakit/rakit-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.359549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-pupuk-kandang.md",
+      "title": "Petualangan Rakit dan Aroma Pupuk Kandang",
+      "path": "chatgpt/benda/Rakit/rakit-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.359549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-putri-duyung.md",
+      "title": "Strategi Terbaik Menggunakan Rakit di Tengah Drama Putri Duyung",
+      "path": "chatgpt/benda/Rakit/rakit-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.359549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Rakit Penyelamat Kehidupan di Jalan Raya",
+      "path": "chatgpt/benda/Rakit/rakit-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.360565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.361656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-ramuan-minuman.md",
+      "title": "Rakit Bertenaga Jus Stroberi: Sebuah Petualangan Cairan dan Kayu",
+      "path": "chatgpt/benda/Rakit/rakit-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.362667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ransum-makanan.md",
+      "title": "Kompetisi Rakit dan Ransum: Sebuah Ajang yang Menguji Logika dan Kesabaran",
+      "path": "chatgpt/benda/Rakit/rakit-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.363680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rasa-malas.md",
+      "title": "Laki-Laki yang Membangun Rakit Demi Malas Menggunakan Jembatan",
+      "path": "chatgpt/benda/Rakit/rakit-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.363680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rasa-penasaran.md",
+      "title": "Rakit Misterius di Tengah Danau Pengetahuan",
+      "path": "chatgpt/benda/Rakit/rakit-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.364775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rasi-bintang.md",
+      "title": "Rakit dan Rasi Bintang: Petualangan Astronomi yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.366773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rawa-yang-seram.md",
+      "title": "Rakit dan Misteri Rawa yang Menolak Bersikap Wajar",
+      "path": "chatgpt/benda/Rakit/rakit-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.367774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-rejeki-nomplok.md",
+      "title": "Rakit dan Kejutan di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.368774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-reklamasi-pantai.md",
+      "title": "Rencana Besar Rakit Reklamasi",
+      "path": "chatgpt/benda/Rakit/rakit-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.369775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rempah-rempah.md",
+      "title": "Rakit Rempah dan Revolusi di Sungai Bening",
+      "path": "chatgpt/benda/Rakit/rakit-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.370775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-rental-kendaraan-aneh.md",
+      "title": "Petualangan di Rakit Rental dan Bus Berkaki Delapan",
+      "path": "chatgpt/benda/Rakit/rakit-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.371775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-resep-nenek.md",
+      "title": "Keajaiban Rakit Resep Nenek dan Kompetisi Kuliner di Danau Sungsang",
+      "path": "chatgpt/benda/Rakit/rakit-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.372775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-restoran.md",
+      "title": "Restoran Terapung dan Mimpi yang Hampir Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.374775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-ribuan-akun-gmail.md",
+      "title": "Rakit Gmail yang Menyeberangi Samudra Digital",
+      "path": "chatgpt/benda/Rakit/rakit-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.375934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-robot.md",
+      "title": "Rakit Darurat dan Robot yang Terlalu Pintar",
+      "path": "chatgpt/benda/Rakit/rakit-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.377031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Rakit yang Terjebak di Tengah Kota",
+      "path": "chatgpt/benda/Rakit/rakit-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.378046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-rusa.md",
+      "title": "Rusa, Rakit, dan Rencana yang Hampir Brilian",
+      "path": "chatgpt/benda/Rakit/rakit-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.379051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sambal-pedas.md",
+      "title": "Rakit Pedas dan Sambal yang Menyelesaikan Masalah",
+      "path": "chatgpt/benda/Rakit/rakit-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.380073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misi Rakit Samurai yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.381101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sarung-tangan.md",
+      "title": "Persekongkolan Rakit dan Sarung Tangan",
+      "path": "chatgpt/benda/Rakit/rakit-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.382106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-science-fiction.md",
+      "title": "Rakit dan Misteri Teknologi yang Mengapung",
+      "path": "chatgpt/benda/Rakit/rakit-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.382106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sejarah.md",
+      "title": "Misteri Rakit Napoleon dan Granit Tertukar",
+      "path": "chatgpt/benda/Rakit/rakit-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.383134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kebatilan dan Rakit Kayu Misterius",
+      "path": "chatgpt/benda/Rakit/rakit-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.384163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-selfie.md",
+      "title": "Petualangan Rakit Selfie yang Hampir Melibatkan Skandal Internasional",
+      "path": "chatgpt/benda/Rakit/rakit-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.385209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-semak-belukar.md",
+      "title": "Rakit Yang Salah Paham dengan Semak Belukar",
+      "path": "chatgpt/benda/Rakit/rakit-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.386213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-semboyan-perusahaan.md",
+      "title": "Rakit Inovasi dan Semboyan Perusahaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Rakit/rakit-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.387230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-senapan-mainan.md",
+      "title": "Klub Rakit dan Senapan Mainan",
+      "path": "chatgpt/benda/Rakit/rakit-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.388245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-seniman-jalanan.md",
+      "title": "Festival Rakit Terapung yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.389258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sepatu-berhak-tinggi.md",
+      "title": "Perdebatan Fesyen di Tengah Sungai Meluap",
+      "path": "chatgpt/benda/Rakit/rakit-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.390263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sepatu-roda.md",
+      "title": "Petualangan Rakit Sepatu Roda di Sungai yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Rakit/rakit-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.390263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sepeda-onthel.md",
+      "title": "Rakit Sepeda dan Misteri Sungai Serayu",
+      "path": "chatgpt/benda/Rakit/rakit-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.391302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-serangan-hama.md",
+      "title": "Rakit Kecil dan Invasi Serangga: Sebuah Petualangan yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Rakit/rakit-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.392433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-serangga.md",
+      "title": "Rakit Kecil di Laut Tawon",
+      "path": "chatgpt/benda/Rakit/rakit-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.393443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-siaran-radio.md",
+      "title": "Rakit Radio dan Teka-Teki Frekuensi Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.394460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sinar-laser.md",
+      "title": "Operasi Rakit Laser di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.395523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-singkongubi.md",
+      "title": "Petualangan Ubi-Ubi di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.396537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sinyal-asap.md",
+      "title": "Misteri Rakit yang Membandel dan Sinyal Asap yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Rakit/rakit-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.397763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sirkus.md",
+      "title": "Sirkus Terapung di Tengah Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.398768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sistem-operasi-DOS.md",
+      "title": "Rakit dan DOS dalam Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.399789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sketsa-wajah.md",
+      "title": "Rakit dan Wajah Misterius di Sungai Paras",
+      "path": "chatgpt/benda/Rakit/rakit-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.400796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-skripsi-mahasiswa.md",
+      "title": "Rakit Skripsi dan Rahasia Sungai Kampus",
+      "path": "chatgpt/benda/Rakit/rakit-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.402049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-soto-jenis-baru.md",
+      "title": "Misteri Rakit Soto dan Rahasia Kuah Abadi",
+      "path": "chatgpt/benda/Rakit/rakit-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.402671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sound-effects.md",
+      "title": "Rakit Maestro: Simfoni di Atas Arus Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.403247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-spidol-warna.md",
+      "title": "Kompetisi Rakit dan Spidol Warna di Danau Kamuflase",
+      "path": "chatgpt/benda/Rakit/rakit-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.403800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-studi-tur-murid-murid-SD.md",
+      "title": "Rakit dan Studi Tur yang Nyaris Menjadi Legenda Nasional",
+      "path": "chatgpt/benda/Rakit/rakit-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.403800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-suara-atau-jejak-hewan.md",
+      "title": "Rakit Misterius dan Jejak Kaki yang Menggugat",
+      "path": "chatgpt/benda/Rakit/rakit-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.403800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-suara-bising.md",
+      "title": "Proyek Rakit Anti-Bising di Sungai Kegalauan",
+      "path": "chatgpt/benda/Rakit/rakit-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.405270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-suara-jangkrik.md",
+      "title": "Rakit Jenius dan Orkestra Jangkrik Malam",
+      "path": "chatgpt/benda/Rakit/rakit-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.405270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sumber-energi.md",
+      "title": "Rakit Energi dan Teori Matahari yang Malu",
+      "path": "chatgpt/benda/Rakit/rakit-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.405270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-sumpit.md",
+      "title": "Rakit Sumpit dan Misteri Restoran Terapung",
+      "path": "chatgpt/benda/Rakit/rakit-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.406708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sungai.md",
+      "title": "Petualangan Rakit Penuh Drama di Sungai Miring",
+      "path": "chatgpt/benda/Rakit/rakit-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.406708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-sunyi-senyap.md",
+      "title": "Rakit Kecil dan Kebingungan Besar di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.407710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-supermarket.md",
+      "title": "Supermarket Terapung dan Rakit yang Berlayar di Tengah Diskon",
+      "path": "chatgpt/benda/Rakit/rakit-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.408957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-supernova-bintang.md",
+      "title": "Rakit untuk Bertahan dari Supernova",
+      "path": "chatgpt/benda/Rakit/rakit-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.409986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-surat-dalam-botol.md",
+      "title": "Perahu Rakit dan Kompetisi Surat Botol Tahunan",
+      "path": "chatgpt/benda/Rakit/rakit-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.409986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-surplus-panen.md",
+      "title": "Sebuah Misi Epik: Rakit, Surplus Panen, dan Kambing yang Tersinggung",
+      "path": "chatgpt/benda/Rakit/rakit-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.411038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-suvenir-wisata.md",
+      "title": "Misteri Rakit Suvenir dan Pemandu Wisata yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Rakit/rakit-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.412041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-taman-bunga-liar.md",
+      "title": "Misteri Rakit yang Menolak Tenggelam",
+      "path": "chatgpt/benda/Rakit/rakit-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.412041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tambak-ikan.md",
+      "title": "Petualangan Rakit di Tengah Tambak yang Tidak Punya Ikan",
+      "path": "chatgpt/benda/Rakit/rakit-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.412852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tanaman-karnivora.md",
+      "title": "Rakit Misterius dan Tanaman Karnivora yang Terlalu Berkomitmen",
+      "path": "chatgpt/benda/Rakit/rakit-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.412852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tanaman-langka.md",
+      "title": "Petualangan Rakit dan Misteri Kebun Botani Rahasia",
+      "path": "chatgpt/benda/Rakit/rakit-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.412852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rakit dan Tanaman GMO yang Mengubah Desa",
+      "path": "chatgpt/benda/Rakit/rakit-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.413989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tanda-baca-tambahan.md",
+      "title": "Petualangan Rakit dan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.413989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tanda-tangan.md",
+      "title": "Rakit Tanda Tangan dan Kasus Kontrak yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rakit/rakit-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.415410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tarian-hujan.md",
+      "title": "Rakit dan Tarian Hujan yang Membingungkan",
+      "path": "chatgpt/benda/Rakit/rakit-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.415895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tas-belanja.md",
+      "title": "Persekongkolan Rakit dan Tas Belanja",
+      "path": "chatgpt/benda/Rakit/rakit-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.416437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tata-bahasa.md",
+      "title": "Kesalahan Tata Bahasa dan Rakit Keselamatan",
+      "path": "chatgpt/benda/Rakit/rakit-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.416916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-teka-teki.md",
+      "title": "Rakit dan Misteri di Tengah Sungai yang Lupa Arah",
+      "path": "chatgpt/benda/Rakit/rakit-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.417405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-telegram.md",
+      "title": "Rakit Telegram dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Rakit/rakit-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.417894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-telepati.md",
+      "title": "Rakit Pikiran dan Pemuda yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Rakit/rakit-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.417894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-telur-mata-sapi.md",
+      "title": "Rakit Telur dan Rahasia Sungai Kuning",
+      "path": "chatgpt/benda/Rakit/rakit-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.418900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tenaga-nuklir.md",
+      "title": "Rakit Super Nuklir dan Ambisi Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Rakit/rakit-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.418900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-teropong.md",
+      "title": "Petualangan Rakit dan Teropong",
+      "path": "chatgpt/benda/Rakit/rakit-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.419904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tersandung.md",
+      "title": "Rencana Liburan yang Tersandung di Sungai",
+      "path": "chatgpt/benda/Rakit/rakit-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.420369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tidur.md",
+      "title": "Rakit dan Tidur dalam Petualangan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Rakit/rakit-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.420369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-toko-buku-loak.md",
+      "title": "Petualangan Lucu di Rakit Buku Loak",
+      "path": "chatgpt/benda/Rakit/rakit-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.421371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tokoh-figuran.md",
+      "title": "Festival Rakit dan Dilema Tokoh Figuran",
+      "path": "chatgpt/benda/Rakit/rakit-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.421371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Rakit Sebagai Solusi Semua Masalah Digital",
+      "path": "chatgpt/benda/Rakit/rakit-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.422738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-traktiran.md",
+      "title": "Rakit Traktiran dan Pemimpin yang Terjebak di Pesta Air",
+      "path": "chatgpt/benda/Rakit/rakit-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.422738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-traktor.md",
+      "title": "Persekongkolan Rakit dan Traktor di Danau Kecil Desa Pucuk Harapan",
+      "path": "chatgpt/benda/Rakit/rakit-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.422738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-trenggiling.md",
+      "title": "Persekutuan Rakit dan Trenggiling: Sebuah Petualangan Nyaris Serius",
+      "path": "chatgpt/benda/Rakit/rakit-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.423908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-tulisan-sandi.md",
+      "title": "Rakit Sandi dan Misteri di Tengah Danau",
+      "path": "chatgpt/benda/Rakit/rakit-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.423908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-turis-dari-planet-lain.md",
+      "title": "Rakit Wisata dan Turis Luar Angkasa yang Kebingungan",
+      "path": "chatgpt/benda/Rakit/rakit-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.425764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-udara-pegunungan.md",
+      "title": "Petualangan Rakit di Udara Pegunungan",
+      "path": "chatgpt/benda/Rakit/rakit-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.425764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-ukiran-tangan.md",
+      "title": "Rakit Misterius dan Ukiran Tangan yang Menyesatkan",
+      "path": "chatgpt/benda/Rakit/rakit-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.426682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-vampir.md",
+      "title": "Petualangan Rakit Anti-Vampir dan Kebingungan Tengah Malam",
+      "path": "chatgpt/benda/Rakit/rakit-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.426682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-vitamin-C.md",
+      "title": "Rakit Jeruk dan Revolusi Vitamin C",
+      "path": "chatgpt/benda/Rakit/rakit-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.427565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-waktu.md",
+      "title": "Waktu yang Mengambang di Atas Rakit",
+      "path": "chatgpt/benda/Rakit/rakit-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.428066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-warung-pojok.md",
+      "title": "Rakit dan Warung Pojok: Sebuah Perjalanan Menuju Kopi dan Ketidakpastian",
+      "path": "chatgpt/benda/Rakit/rakit-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.428066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Rakit dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Rakit/rakit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.428066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-wisata-alam.md",
+      "title": "Petualangan Rakit dan Filosofi Kacau di Sungai Cemplung",
+      "path": "chatgpt/benda/Rakit/rakit-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.429153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-wisata-kota.md",
+      "title": "Ketika Rakit Menjadi Primadona Wisata Kota",
+      "path": "chatgpt/benda/Rakit/rakit-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.429153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rakit-zebra.md",
+      "title": "Zebra di Tengah Danau yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rakit/rakit-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.430617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rakit-zombie.md",
+      "title": "Rakit Penyelamat dan Dilema Zombie yang Beretika",
+      "path": "chatgpt/benda/Rakit/rakit-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.431514+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1738,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1738,
+  "lastUpdated": "2025-05-09T03:23:33.789823+00:00"
+}

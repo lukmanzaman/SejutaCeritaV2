@@ -1,0 +1,3512 @@
+{
+  "name": "Baju Bekas",
+  "path": "chatgpt/benda/Baju Bekas",
+  "files": [
+    {
+      "name": "baju-bekas-Ayam.md",
+      "title": "Operasi Ayam dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.857375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Balon-Udara.md",
+      "title": "Petualangan Balon Udara dan Baju Bekas yang Tak Direncanakan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.857375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Ban-Bekas.md",
+      "title": "Klub Baju Bekas dan Ban Bekas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.858819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling di Balik Bisnis Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.858819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Batu-Bata.md",
+      "title": "Rahasia Tersembunyi di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.859822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Bawang-Putih.md",
+      "title": "Operasi Rahasia: Dasi Bawang Putih",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.860169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Bebek.md",
+      "title": "Baju Bekas dan Bebek yang Membingungkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.860169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Beras.md",
+      "title": "Festival Bekas dan Beras: Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.861170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Botol-Kaca.md",
+      "title": "Persekongkolan Baju Bekas dan Botol Kaca",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.861170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Buku-Catatan.md",
+      "title": "Misi Rahasia di Toko Baju Bekas dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.861170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Bunga-Mawar.md",
+      "title": "Klub Mawar dan Baju yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.862171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Cendol.md",
+      "title": "Invasi Pasar Loak dan Persekongkolan Cendol Nasional",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.862171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Cermin.md",
+      "title": "Kisah Kaca dan Kain yang Tak Saling Mengenal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.863261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Cokelat-Batangan.md",
+      "title": "Misteri Baju Bekas dan Cokelat Batangan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.863261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Daftar-belanja.md",
+      "title": "Dilema Baju Bekas dan Daftar Belanja yang Menyebalkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.864126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Dasi-Kupu-kupu.md",
+      "title": "Sepatu, Dasi Kupu-kupu, dan Konspirasi Lelang Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.864126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Donat.md",
+      "title": "Strategi Donat untuk Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.864126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Drama-Radio.md",
+      "title": "Baju Bekas dan Drama Radio Rahasia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.865477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Ember-air.md",
+      "title": "Skandal Ember Air dan Baju Bekas di Pasar Minggu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.865477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Gamelan.md",
+      "title": "Transmigrasi Gamelan dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.866478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Gelas.md",
+      "title": "Gelas di Tangan Kiri, Baju Bekas di Tangan Kanan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.866478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Gudang.md",
+      "title": "Misteri Gudang dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.867822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Halaman-rumah.md",
+      "title": "Halaman yang Menyimpan Rahasia Mode",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.867822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Ikan-tuna.md",
+      "title": "Tuna di Gudang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.869068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Jalan-Setapak.md",
+      "title": "Petualangan Epik di Jalan Setapak dan Perburuan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.869068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.870070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Jendela.md",
+      "title": "Strategi Jendela dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.870677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Jeruk.md",
+      "title": "Misteri Jeruk di Balik Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.870677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kacang.md",
+      "title": "Misteri Kacang di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.870677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kalkulator.md",
+      "title": "Koleksi Busana Bekas dan Kalkulator Revolusioner",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.871826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kambing.md",
+      "title": "Petualangan Kambing dan Baju Bekas dalam Kompetisi Fashion Desa",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.871826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kasur.md",
+      "title": "Strategi Bisnis Revolusioner Toko Baju Bekas dan Kasur",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.873181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kebun-binatang.md",
+      "title": "Ketika Baju Bekas Menyelamatkan Kebun Binatang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.873181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Keju.md",
+      "title": "Bisnis Baju Bekas dan Keju yang Tidak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.873181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi dan Baju Bekas di Pasar Minggu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.874680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kentang-Goreng.md",
+      "title": "Persekutuan Misterius Baju Bekas dan Kentang Goreng",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.874680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kerajinan-tangan.md",
+      "title": "Pasar Loak dan Persekutuan Rahasia Pencinta Macrame",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.875964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Keranjang.md",
+      "title": "Drama Keranjang dan Baju Bekas di Balik Layar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.875964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kereta-Api.md",
+      "title": "Perjalanan Kereta Api dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.877372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kertas.md",
+      "title": "Misteri Kaos Bekas dan Kertas yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.878262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kipas-Angin.md",
+      "title": "Misteri Angin Segar di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.878868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Kopi-Bubuk.md",
+      "title": "Petualangan Kopi dan Jaket yang Salah Ukur",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.878868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Korek-Api.md",
+      "title": "Petualangan Korek Api dan Baju Bekas di Tengah Kota",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.879870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kue-lebaran.md",
+      "title": "Misteri Baju Bekas dan Kue Lebaran yang Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.880973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Kunci-Gembok.md",
+      "title": "Misteri Baju Bekas dan Kunci Gembok yang Menggemparkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.880973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Lampu-Minyak.md",
+      "title": "Toko Baju Bekas dan Kompetisi Lampu Minyak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.882177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Lem-Uhu.md",
+      "title": "Persekongkolan Tak Terduga di Balik Gudang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.882177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Lilin.md",
+      "title": "Persekongkolan Rahasia Lilin dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.883179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Lonceng.md",
+      "title": "Klub Baju Bekas dan Misteri Lonceng Tak Bertuan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.883882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Madu-Murni.md",
+      "title": "Baju Bekas dan Madu Murni dalam Konspirasi Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.884435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Mainan-Anak-anak.md",
+      "title": "Misteri Toko Baju Bekas dan Persatuan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.884948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Mangga.md",
+      "title": "Perjuangan Epik Tukang Laundry dan Mangga Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.884948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Meja.md",
+      "title": "Strategi Licik Toko Baju Bekas dan Meja Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.885980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Menu-sarapan.md",
+      "title": "Misteri Omelet dan Jaket Denim Berlubang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.886523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Mie-Instan.md",
+      "title": "Operasi Rahasia Klub Baju Bekas dan Mie Instan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.887008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Nanas-Kaleng.md",
+      "title": "Klub Rahasia Penggemar Baju Bekas dan Nanas Kaleng",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.887008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Nyamuk.md",
+      "title": "Pertempuran Epik di Balik Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.887896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Obeng.md",
+      "title": "Misteri Baju Bekas dan Obeng yang Menyulut Kekacauan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.888483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Oreo.md",
+      "title": "Strategi Bisnis Baju Bekas dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.888987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Pakan-Ternak.md",
+      "title": "Bazuka dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.888987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Paku.md",
+      "title": "Penemuan Revolusioner di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.890165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Panci.md",
+      "title": "Rahasia Panci dan Baju Bekas di Balik Revolusi Kuliner Desa Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.890165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Patung.md",
+      "title": "Misteri Patung dan Lemari Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.891112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Pelelangan.md",
+      "title": "Lelang Baju Bekas yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.891112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Permen-Karet.md",
+      "title": "Revolusi Baju Bekas dan Permen Karet di Pasar Minggu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.892108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Piring.md",
+      "title": "Penukaran Baju Bekas dan Piring yang Nyaris Berujung Revolusi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.892108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Pisang.md",
+      "title": "Pisang, Baju Bekas, dan Revolusi Mode yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.892108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Revolusi Ekonomi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.893492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Roti-Bakar.md",
+      "title": "Sekolah Tinggi Baju Bekas dan Roti Bakar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.893492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Roti-Tawar.md",
+      "title": "Sebuah Kompetisi Antara Baju Bekas dan Roti Tawar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.894634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Sabun.md",
+      "title": "Detektif Laundry dan Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.894634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Baju Bekas di Pasar Minggu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.895679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Sapi.md",
+      "title": "Pasar Loak yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.896084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Sapu-Lidi.md",
+      "title": "Klub Rahasia Pembersih dan Gaya Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.896600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Selai-Kacang.md",
+      "title": "Rahasia Baju Bekas dan Selai Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.897165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Selang-Air.md",
+      "title": "Kompetisi Selang Air dan Fashion Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.897165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Semangka.md",
+      "title": "Kios Semangka dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.897165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sendok-garpu.md",
+      "title": "Kompetisi Baju Bekas dan Sendok Garpu yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.898957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sepatu.md",
+      "title": "Persekutuan Rahasia Tukang Jahit dan Sepatu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.899503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Setrika.md",
+      "title": "Ketegangan di Toko Baju Bekas dan Setrika Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.900051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sikat-Gigi.md",
+      "title": "Perburuan Sikat Gigi di Tengah Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.900608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Sisir.md",
+      "title": "Rahasia Gelap di Balik Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.901168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sofa.md",
+      "title": "Misteri Lembaga Pelelangan Sofa dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.901168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Sosis.md",
+      "title": "Persekongkolan Pasar Loak dan Sosis Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.901168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Sprei.md",
+      "title": "Petualangan Penjual Baju Bekas dan Sprei yang Luar Biasa",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.902701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Susu-Kaleng.md",
+      "title": "Pertemuan Rahasia Di Gudang Barang Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.902701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Tanaman-hias.md",
+      "title": "Operasi Rahasia Tanaman dan Kaos Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.902701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Tas-Sekolah.md",
+      "title": "Klub Baju Bekas dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.903702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Teh-Hijau.md",
+      "title": "Teka-teki Lemari Tua dan Teh Hijau yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.903702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Telur-Asin.md",
+      "title": "Telur Asin dan Revolusi Mode Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.904861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Tempe-Bacem.md",
+      "title": "Misteri Lelang Amal dan Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.904861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Terompet.md",
+      "title": "Simfoni Baju Bekas di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.904861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.905864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Uang-receh.md",
+      "title": "Misteri Baju Bekas dan Uang Receh yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.905864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Baju Bekas di Toko Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.907135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Wortel.md",
+      "title": "Insiden Baju Bekas dan Wortel di Pasar Miring",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.907135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-Yoghurt.md",
+      "title": "Sebuah Rencana Bisnis yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.907135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-action-figure.md",
+      "title": "Misi Rahasia di Toko Barang Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.908478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-akrobat.md",
+      "title": "Akrobat dan Rahasia Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.908478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-akuarium.md",
+      "title": "Akuarium dan Baju Bekas di Tengah Konspirasi Ikan Tropis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.908478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-album-foto.md",
+      "title": "Konspirasi Jahitan di Balik Album Foto Keluarga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.909891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-alien-miskroskopis.md",
+      "title": "Misteri Koloni Alien di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.909891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-alternatif-dari-internet.md",
+      "title": "Revolusi Fashion di Tangan Tukang Jahit Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.910892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-alun-alun.md",
+      "title": "Perang Lelang Alun-Alun dan Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.910892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-alur-cerita.md",
+      "title": "Operasi Rahasia Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.910892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-anggota-DPR.md",
+      "title": "Operasi Rahasia: Jas Bekas dan Legislator Lugu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.912411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-angin-ribut.md",
+      "title": "Ketika Angin Ribut Menyelamatkan Industri Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.912411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-angin.md",
+      "title": "Misteri Angin dan Baju Bekas yang Mengubah Takdir",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.913413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-anjing-laut.md",
+      "title": "Klub Anjing Laut dan Misteri Jaket Denim Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.913859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-arsip-digital.md",
+      "title": "Baju Bekas dan Arsip Digital yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.914382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-arsip-rahasia.md",
+      "title": "Operasi Kode Laundry",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.914937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-asam-cuka.md",
+      "title": "Revolusi Daur Ulang dan Rahasia Asam Cuka",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.914937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-asuransi-yang-tidak-umum.md",
+      "title": "Balada Jaket Kuning dan Asuransi Ketidakberuntungan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.916081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-audisi-superhero.md",
+      "title": "Superhero dan Gudang Risiko Tinggi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.916081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-awan-mendung.md",
+      "title": "Klub Rahasia Penggemar Baju Bekas di Hari Mendung",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.916081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ayam-goreng.md",
+      "title": "Operasi Baju Bekas dan Ayam Goreng Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.917492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-badai-salju.md",
+      "title": "Lelang Baju Bekas di Tengah Badai Salju",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.918024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bajak-laut.md",
+      "title": "Tawaran Luar Biasa di Butik Bajak Laut",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.918527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-baju-baru.md",
+      "title": "Perang Dingin di Lemari Laundry",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.918527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-baju-hazmat.md",
+      "title": "Balada Pasar Baju Bekas dan Klub Pecinta Hazmat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.919491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bakso.md",
+      "title": "Revolusi Baju Bekas dan Bakso: Sebuah Konspirasi Ritel yang Absurd",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.919987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-balsem-gosok.md",
+      "title": "Misteri Aroma Balsem di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.920533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-banjir.md",
+      "title": "Revolusi Baju Bekas di Tengah Banjir",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.920533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Online dan Misteri Kaos Bertanda Tangan Kakek Joni",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.920533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-barang-retro.md",
+      "title": "Rahasia Toko Barang Retro yang Menggetarkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.922254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Loak Digital dan Revolusi Jas Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.922254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bayangan.md",
+      "title": "Misteri Baju Bekas dan Bayangan yang Tersinggung",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.922254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bedak-talkum.md",
+      "title": "Klub Pencinta Debu dan Kain Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.923617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bekal-makanan.md",
+      "title": "Misteri Bekal Makanan dan Baju Bekas di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.923617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bekal-piknik.md",
+      "title": "Piknik Baju Bekas dan Sandwich Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.923617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-belalang.md",
+      "title": "Lelang Baju Bekas dan Serangan Belalang yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.924620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-belanja-bulanan.md",
+      "title": "Misteri Baju Bekas dan Kupon Diskon yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.924620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-benda-luar-angkasa-supermassive.md",
+      "title": "Lelang Kosmik Baju Bekas dan Lubang Hitam",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.925904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-berenang.md",
+      "title": "Klub Renang dan Jas Tweed yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.925904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-berita-dunia.md",
+      "title": "Di Balik Tumpukan Baju Bekas dan Konspirasi Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.927204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-berjalan-mundur.md",
+      "title": "Klub Pertobatan Baju Bekas dan Ritual Langkah Mundur",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.927204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-berkedip.md",
+      "title": "Misteri Kedai Baju Bekas dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.928206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-berkemah.md",
+      "title": "Petualangan Luar Biasa di Pasar Baju Bekas dan Perkemahan Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.928632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-berkeringat.md",
+      "title": "Misteri Peluh di Balik Butik Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.928632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-berlari.md",
+      "title": "Pasar Loak Pelari Tercepat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.929640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bernyanyi.md",
+      "title": "Pesta Baju Bekas dan Kebangkitan Paduan Suara Kejujuran",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.929640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bersih-bersih-mingguan.md",
+      "title": "Operasi Rahasia Klub Penyumbang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.929640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bersin.md",
+      "title": "Misteri Baju Bekas dan Bersin Tak Terkendali",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.931229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-beruang.md",
+      "title": "Peristiwa Aneh di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.931730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bicara-cepat.md",
+      "title": "Rahasia Pakaian Bekas yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.931730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Rahasia Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.932682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bintang-laut.md",
+      "title": "Pasar Loak Tersembunyi dan Misteri Koloni Bintang Laut",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.933167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-biografi.md",
+      "title": "Biografi Seorang Tukang Jahit yang Disabotase Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.933748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bioluminescence.md",
+      "title": "Warisan Cahaya di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.934234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-biskuit.md",
+      "title": "Operasi Rahasia Baju Bekas dan Biskuit di Balik Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.934234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bisnis-kripto-abal-abal.md",
+      "title": "Ketika Jaket Corduroy Menjadi Kunci Keuntungan Kripto",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.935338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-bola-plastik.md",
+      "title": "Misteri Hilangnya Bola Plastik di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.935338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Tidak Disangka",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.935338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-buah-ara.md",
+      "title": "Kompetisi Baju Bekas Buah Ara Terbesar di Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.936728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-buah-labu.md",
+      "title": "Perjalanan Besar Baju Bekas dan Buah Labu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.936728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-buah-segar.md",
+      "title": "Pasar Loak dan Revolusi Tropis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.937730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-budaya-amerika-americana.md",
+      "title": "Misteri Baju Bekas dan Festival Americana",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.938147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-budaya-jepang.md",
+      "title": "Perjalanan Ajaib Seorang Penjual Baju Bekas di Pasar Kyoto",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.938147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-budaya-mesir-kuno.md",
+      "title": "Misteri Firaun dan Jaket Denim Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.939149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-budaya-mesopotamia-kuno.md",
+      "title": "Warisan Mesopotamia di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.939149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-budaya-viking.md",
+      "title": "Invasi Viking ke Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.940175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menjadi Jutawan dengan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.940175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-bulan-purnama.md",
+      "title": "Bisnis Rahasia di Balik Baju Bekas dan Bulan Purnama",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.941320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-burung-bangau.md",
+      "title": "Misteri Klub Baju Bekas dan Bangau yang Menolak Bersarang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.942492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-burung-merak.md",
+      "title": "Perjuangan Elegan Baju Bekas dan Burung Merak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.942492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-burung-merpati-pos.md",
+      "title": "Burung Merpati dan Peradaban Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.943500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-burung-pemakan-bangkai.md",
+      "title": "Pemburu Mode dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.943500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-burung-unta.md",
+      "title": "Penemuan Revolusioner di Pasar Loak dan Burung Unta yang Berkostum",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.944854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-cabai.md",
+      "title": "Persekongkolan Baju Bekas dan Cabai Pedas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.944854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-catatan-kecil.md",
+      "title": "Misteri Baju Bekas Klub Terkutuk",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.945856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-cegukan.md",
+      "title": "Lelang Baju Bekas dan Klub Cegukan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.946685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-cerita-The-Lord-of-the-Rings.md",
+      "title": "Pasar Loak, Baju Bekas, dan Cincin yang Terlalu Pas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.947318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-cerita-pendek.md",
+      "title": "Misteri Baju Bekas dan Naskah Cerita Pendek yang Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.947318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-cerobong-asap.md",
+      "title": "Revolusi Industri dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.947318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Wagyu dan Baju Bekas yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.948800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-danau.md",
+      "title": "Misteri Danau dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.949392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-daur-ulang.md",
+      "title": "Pabrik Baju Bekas Dan Misteri Kancing Berukir",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.949965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-desain-font.md",
+      "title": "Perang Branding di Pasar Loak: Kisah Font dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.950543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-desain-logo.md",
+      "title": "Perusahaan Logo Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.950543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-dinding-tembok.md",
+      "title": "Misi Rahasia di Balik Laundry Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.951545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-donasisumbangan.md",
+      "title": "Misteri Kaos Bertuliskan \"Aku Pernah Jadi Presiden\"",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.951545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-dosen-filsafat.md",
+      "title": "Misteri Baju Bekas dan Dosen Filsafat yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.951545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-drama-berseri.md",
+      "title": "Misteri Toko Baju Bekas dan Plot Drama yang Rumit",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.952878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-drama-sekolah.md",
+      "title": "Misteri Baju Bekas dan Kompetisi Drama Sekolah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.952878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-drum-alat-musik.md",
+      "title": "Festival Baju Bekas dan Kompetisi Drum yang Membingungkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.953708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ekonomi-global.md",
+      "title": "Mode Busana dan Kudeta Ekonomi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.954310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-ensiklopedia.md",
+      "title": "Misteri Baju Bekas dan Ensiklopedia Tiga Volume",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.954310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-es-krim.md",
+      "title": "Baju Bekas dan Es Krim: Sebuah Petualangan di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.955313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-es-teh.md",
+      "title": "Keajaiban Baju Bekas dan Es Teh di Hari Minggu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.955313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-etalase-toko.md",
+      "title": "Etalase, Baju Bekas, dan Konspirasi Mode yang Tidak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.955313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-fairytaledongeng.md",
+      "title": "Petualangan Sang Penjahit dan Kerajaan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.956626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-fans-club.md",
+      "title": "Klub Rahasia Penjahit Fans Club",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.956626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.957874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-film-berbiaya-murah.md",
+      "title": "Dilema Sutradara dan Baju Bekas Berdaya Magis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.957874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-film-kartun.md",
+      "title": "Industri Rahasia di Balik Baju Bekas dan Film Kartun",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.958903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-firaun-mesir.md",
+      "title": "Penjahit Rahasia dan Firaun yang Kehilangan Selera",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.959468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-fosil.md",
+      "title": "Fosil, Baju Bekas, dan Misteri Supermarket 24 Jam",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.959971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa dan Kardigan Berlubang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.960554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-galaksi-bintang.md",
+      "title": "Bintang-Bintang di Antara Jemuran Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.960554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-game-komputer.md",
+      "title": "Kompetisi Berburu Diskon dan Level Rahasia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.960554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gang-kecil.md",
+      "title": "Misteri Baju Bekas di Gang Sempit yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.962289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya dan Baju Bekas di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.962289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gas-mulia.md",
+      "title": "Konspirasi Toko Barang Bekas dan Gas Mulia yang Menguap",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.962289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gaun-malam.md",
+      "title": "Baju Bekas dan Gaun Malam Mimpi Buruk Pesta Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.963672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Kancing dan Kapas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.964251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gaya-potongan-rambut.md",
+      "title": "Salon Misterius dan Baju Bekas yang Berbisik dalam Hati",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.964251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gedung-bertingkat.md",
+      "title": "Revolusi Baju Bekas di Gedung Bertingkat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.964251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gelembung-sabun.md",
+      "title": "Misteri Toko Laundry dan Kompetisi Sabun Sabtu Malam",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.965704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-geografi.md",
+      "title": "Peta Baju Bekas dan Misteri Kerajaan Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.965704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-gerakan-lambat.md",
+      "title": "Malam Minggu di Toko Baju Bekas Lambat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.966819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Misteri Kaus Kaki Menyedihkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.966819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gerimis.md",
+      "title": "Misi Rahasia di Toko Baju Bekas Saat Gerimis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.966819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gitar.md",
+      "title": "Konser Gitar dan Baju Bekas yang Mengubah Dunia (Setidaknya Menurut Mereka)",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.967818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-golf-atau-olahraga-mahal-lain.md",
+      "title": "Perburuan Eksklusif di Lapangan Golf dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.967818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gosip-selebriti.md",
+      "title": "Sepatu Kulit Selebriti dan Misteri Seragam Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.968896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-gunung-berapi.md",
+      "title": "Gunung Berapi dan Baju Bekas yang Mengubah Sejarah Mode Selamanya",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.968896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-halilintar.md",
+      "title": "Baju Bekas dan Halilintar yang Mengubah Sejarah Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.969901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-halte-bus.md",
+      "title": "Perjalanan Aneh Sebuah Mantel di Halte Bus",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.969901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-hantu.md",
+      "title": "Hantu di Balik Rak Diskon",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.970906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-harapan.md",
+      "title": "Harapan di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.970906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-harmonika.md",
+      "title": "Konspirasi Pasar Loak dan Harmonika Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.972076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-harta-karun.md",
+      "title": "Warisan Jaket Denim dan Peta Menuju Caffeinated Gold",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.972076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-helm.md",
+      "title": "Persekutuan Jahit Helm dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.973078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-hewan-purba.md",
+      "title": "Museum Baju Bekas dan Rahasia Dinosaurus yang Tidak Pernah Luntur",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.973455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-hujan-es.md",
+      "title": "Petualangan Konyol di Toko Baju Bekas Saat Hujan Es",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.973455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-hukum-fisika.md",
+      "title": "Dilema Gravitasi di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.973455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Abjad di Pusat Jual Beli Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.974457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-hutan-lebat.md",
+      "title": "Baju Bekas Dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.974457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-hutan-yang-lebat.md",
+      "title": "Perburuan Jaket Bekas di Hutan yang Sepi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.975784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ikan-asin.md",
+      "title": "Baju Bekas dan Ikan Asin dalam Konspirasi Aroma Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.975784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ikan-hias.md",
+      "title": "Pasar Langit-Hitam dan Insiden Jaring Ikan Hias",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.975784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ikan-hiu.md",
+      "title": "Toko Baju Bekas dan Seekor Hiu yang Malang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.976784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-ikan-mas.md",
+      "title": "Rahasia di Balik Baju Bekas dan Ikan Mas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.976784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-isi-dompet.md",
+      "title": "Misteri Baju Bekas dan Dompet yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.977784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-isi-kulkas.md",
+      "title": "Misteri Kulkas Berisi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.977784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-isyarat-tangan.md",
+      "title": "Klub Rahasia Pencinta Baju Bekas dan Kode Isyarat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.978787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-iuran-warga.md",
+      "title": "Revolusi Mode dan Iuran yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.978787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.979794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-jasa-pencucian.md",
+      "title": "Misteri Deterjen yang Menghilangkan Identitas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.979794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.979794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-joged-dangdut.md",
+      "title": "Persekongkolan Misterius di Balik Joged Dangdut dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.981074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-junk-food.md",
+      "title": "Revolusi Mode Junk Food",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.981074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kabut-tebal.md",
+      "title": "Misteri Toko Baju Bekas di Tengah Kabut",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.982033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kacamata-baca.md",
+      "title": "Rahasia Tersembunyi di Balik Baju Bekas dan Kacamata Baca",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.982613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kacamata.md",
+      "title": "Misteri di Toko Amal \"Pandangan Buram\"",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.982613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kaligrafi.md",
+      "title": "Sungai Kain dan Seni Tulisan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.982613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kamus.md",
+      "title": "Petualangan Kamus dan Baju Bekas di Toko Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.983958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kantin-sekolah.md",
+      "title": "Operasi Rahasia Kaos Oblong di Kantin Sekolah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.983958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kantong-baju.md",
+      "title": "Petualangan Detektif di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.985138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kapal-karam.md",
+      "title": "Misteri Celana Kodok yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.985664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kapal-pesiar.md",
+      "title": "Perang Baju Bekas di Kapal Pesiar Mewah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.985664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kapal-selam.md",
+      "title": "Operasi Baju Bekas di Dasar Laut",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.985664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-karakter-NPC.md",
+      "title": "Toko Baju Bekas dan Misteri Para NPC",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.987215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kaset-pita.md",
+      "title": "Eksperimen Revolusi Mode dan Musik di Garasi Pak Yanto",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.987215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-keadaan-distopia.md",
+      "title": "Pasar Bekas di Kota yang Lupa Cara Mencuci",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.988217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-keadaan-utopia.md",
+      "title": "Revolusi Kaus Bekas dan Rahasia Utopia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.988217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kebahagiaan.md",
+      "title": "Kebahagiaan di Kios Nomor Tiga Belas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.989238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kebijakan-pajak-baru.md",
+      "title": "Pajak Baju Bekas dan Revolusi Gaya Hidup Konyol",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.989238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kebingungan.md",
+      "title": "Misteri Luar Biasa di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.989238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kebosanan.md",
+      "title": "Petualangan Epik di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.990555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kebun-sayur.md",
+      "title": "Strategi Hijau dan Pakaian Penuh Cerita",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.991301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kecambah.md",
+      "title": "Misteri Kecambah di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.991892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kedinginan.md",
+      "title": "Konspirasi Rompi Bulu di Tengah Cuaca Beku",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.991892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kegalauan.md",
+      "title": "Petualangan Besar di Dunia Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.991892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kegiatan-merambah-pantai.md",
+      "title": "Misteri Celana Jeans yang Sempurna",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.993241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kehabisan-persediaan.md",
+      "title": "Perang Baju Bekas dan Krisis Stok Keju",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.993241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kehausan.md",
+      "title": "Revolusi Baju Bekas dan Teh yang Tak Kunjung Datang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.994386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kehidupan-santai.md",
+      "title": "Misteri Kaos Bertuliskan \"Aku Pernah di Bali\"",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.994386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kekenyangan.md",
+      "title": "Baju Bekas dan Misteri Perut Penuh",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.995335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kelaparan.md",
+      "title": "Pertemuan Aneh di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.995901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kelelawar.md",
+      "title": "Petualangan Kelelawar dan Revolusi Mode Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.996422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kelomanghermit-crab.md",
+      "title": "Perburuan Kelomang Fashionista",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.996989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Kosmik dan Baju Bekas Rahasia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.996989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kepanasan.md",
+      "title": "Misteri Panas di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.996989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kepiting.md",
+      "title": "Petualangan Luar Biasa di Pasar Loak Kepiting",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.998390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Baju Bekas dan Kerang yang Penuh Intrik",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.998390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-keripik.md",
+      "title": "Revolusi Baju Bekas dan Keripik di Toko Amal Warisan Nenek",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.999178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kerupuk.md",
+      "title": "Klub Kemanusiaan Renyah dan Kostum Penuh Sejarah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:05.999803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kesepian.md",
+      "title": "Kehidupan Rahasia di Toko Barang Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.000312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kisah-petualangan.md",
+      "title": "Petualangan di Toko Baju Bekas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.000868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kliping-berita.md",
+      "title": "Misteri Baju Bekas dan Kliping Berita yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.000868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-koboi.md",
+      "title": "Petualangan Koboi di Pasar Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.000868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-koleksi-perangko.md",
+      "title": "Perangko, Baju Bekas, dan Konspirasi Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.002315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kombinasi-warna.md",
+      "title": "Toko Baju Bekas dan Seni Kombinasi Warna yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.002315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-komputer-kuantum.md",
+      "title": "Persekutuan Baju Bekas dan Keajaiban Kuantum",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.003318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kopi-instan.md",
+      "title": "Rahasia Baju Bekas dan Kopi Instan di Balik Penyelamatan Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.003962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kosmetik.md",
+      "title": "Lelang Takdir di Lapak Baju Bekas dan Kosmetik",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.004785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kota-bawah-tanah.md",
+      "title": "Persekongkolan Baju Bekas dan Rahasia Terpendam di Bawah Kota",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.005362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kriteria-barang-mewah.md",
+      "title": "Mewah Itu Relatif dan Baju Bekas Bisa Sangat Mahal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.005362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kuda-terbang.md",
+      "title": "Balada Toko Baju Bekas dan Jasa Kuda Terbang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.006393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kuliner-ekstrim.md",
+      "title": "Festival Kain Usang dan Mi Ular Pedas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.006393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kunang-kunang.md",
+      "title": "Malam di Pasar Baju Bekas dan Kudeta Kunang-Kunang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.007411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-kura-kura.md",
+      "title": "Perburuan Baju Bekas dan Kura-Kura Tercepat di Kabupaten",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.007411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-kursi-yg-nyaman.md",
+      "title": "Kompetisi Kursi Nyaman untuk Pakaian Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.007411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-lagu-pengantar-tidur.md",
+      "title": "Paduan Nyanyian Lembut dan Kemeja Lusuh",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.008415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-lampu-hemat-energi.md",
+      "title": "Revolusi Mode dan Cahaya di Lemari Rahasia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.009193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lapangan-kosong.md",
+      "title": "Misteri Baju Bekas di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.009755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lauk-pauk.md",
+      "title": "Baju Bekas dan Lauk Pauk dalam Perang Dunia Laundry",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.010331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-laut-dalam.md",
+      "title": "Misteri Celana Jeans di Palung Laut",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.010331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lelucon.md",
+      "title": "Lelang Baju Bekas dan Lelucon yang Terlalu Serius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.011418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-lemari-besi.md",
+      "title": "Kedai Baju Bekas dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.011418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.012532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lorong-bawah-tanah.md",
+      "title": "Misi Rahasia Klub Baju Bekas di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.013122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Toko Baju Bekas di Tengah Kebingungan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.013766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lukisan-gua.md",
+      "title": "Misteri Gua dan Baju Bekas yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.014327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-lumba-lumba.md",
+      "title": "Misteri Lemari dan Lumba-Lumba yang Kesasar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.014862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-lupa.md",
+      "title": "Misteri Toko Baju Bekas yang Tidak Pernah Membuka Diskon",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.015380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-makan.md",
+      "title": "Festival Kuliner Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.015380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-makanan-fermentasi.md",
+      "title": "Ketika Baju Bekas Bertemu dengan Kimchi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.016447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mandi.md",
+      "title": "Persekongkolan Sabun dan Lemari Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.016447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-manusia-masa-depan.md",
+      "title": "Revolusi Baju Bekas di Tangan Manusia Masa Depan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.016447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-manusia-purba.md",
+      "title": "Baju Bekas Zaman Batu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.017848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-marketing.md",
+      "title": "Revolusi Pakaian Bekas dan Strategi Jenius yang Membingungkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.018791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-martabak.md",
+      "title": "Petualangan Tukang Jahit dan Ahli Martabak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.019357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-mata-uang-kuno.md",
+      "title": "Misteri Baju Bekas dan Koin-Koin Rongsok Bernilai Fantastis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.019357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-matahari-terbenam.md",
+      "title": "Perburuan Baju Bekas di Pinggir Senja",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.020465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-matahari-terbit.md",
+      "title": "Misteri Penukaran Baju Bekas di Tepi Fajar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.020465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-matematika.md",
+      "title": "Algoritma Tukar Tambah Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.021466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-memasak.md",
+      "title": "Restoran Baju Bekas dan Resep Revolusi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.022042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-membaca-terbalik.md",
+      "title": "Petualangan Ajaib di Gudang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.022617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-membaca.md",
+      "title": "Perpustakaan Baju Bekas dan Misteri di Antara Lipatan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.023170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mengantuk.md",
+      "title": "Komedi di Balik Tumpukan Baju Bekas dan Kopi yang Tak Pernah Cukup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.023170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mengetik.md",
+      "title": "Misteri Toko Baju Bekas dan Mesin Tik yang Tak Pernah Istirahat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.024521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-menguap-ngantuk.md",
+      "title": "Dilema Ngantuk di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.024521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mental-baja.md",
+      "title": "Operasi Kudeta Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.025685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-mikroskop.md",
+      "title": "Misteri Mikroskop dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.026221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mimpi-buruk.md",
+      "title": "Revolusi Baju Bekas dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.026745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mimpi.md",
+      "title": "Baju Bekas dan Mimpi yang Tidak Sengaja Membongkar Konspirasi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.027258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Baju Bekas dan Miniatur Kuda Nil Plastik",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.027777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman Kaleng dan Baju Kaus Bergaris",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.027777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-minuman-soda.md",
+      "title": "Kompetisi Baju Bekas dan Soda Berkarbonasi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.028707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-minyak-angin.md",
+      "title": "Misi Kemanusiaan yang Membingungkan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.028707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-monitor-CRT-hitam-putih.md",
+      "title": "Toko Barang Bekas dan Monitor CRT yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.028707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-msg-monosodium-glutamat.md",
+      "title": "Pengungkapan Rahasia Klub Rahasia Baju Bekas dan Keajaiban MSG",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.030686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-mumi-mesir.md",
+      "title": "Toko Baju Bekas dan Konspirasi Mumi yang Lupa Diri",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.031282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-musik-instrumental.md",
+      "title": "Orkestra Baju Bekas dan Simfoni Kehidupan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.031282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-musim-gugur.md",
+      "title": "Misteri Baju Bekas di Musim Gugur",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.031282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-nada-musik.md",
+      "title": "Simfoni Daur Ulang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.032686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-nafsu-makan.md",
+      "title": "Misteri Pelanggan Lapar dan Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.032686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-nasi.md",
+      "title": "Nasi Daur Ulang dan Baju Bekas Beraroma Rahasia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.033746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-naskah-kuno.md",
+      "title": "Rahasia di Saku Kemeja Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.035090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-nelayan.md",
+      "title": "Misteri Baju Bekas yang Memancing",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.036350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-nostalgia.md",
+      "title": "Baju Bekas dan Kenangan yang Melekat Keras",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.037133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-novel-klasik.md",
+      "title": "Pusaran Misteri di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.038145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-obat-batuk-sirup.md",
+      "title": "Operasi Rahasia Baju Bekas dan Sirup Batuk",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.038145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-obat-nyamuk.md",
+      "title": "Strategi Luar Biasa untuk Menjual Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.039467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-olahraga-tinju.md",
+      "title": "Klub Tinju dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.039467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-otak-yang-cerdas.md",
+      "title": "Petualangan Cerdas di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.040726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Domba Joki Berbaju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.041728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-papan-reklame.md",
+      "title": "Strategi Iklan Ajaib di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.041728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-paracetamol.md",
+      "title": "Dilema Gudang Baju Bekas dan Ramuan Paracetamol",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.042732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pasar-tradisional.md",
+      "title": "Misteri Kaus Kaki Tak Berpasangan di Pasar Tradisional",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.043742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pedang-plastik.md",
+      "title": "Kapten Gudang dan Konspirasi Pedang Plastik",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.044496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pejalan-kaki.md",
+      "title": "Parade Baju Bekas dan Pejalan Kaki yang Kebingungan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.044496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pelangi-sore.md",
+      "title": "Toko Baju Bekas dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.045515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pembaca-berita.md",
+      "title": "Laporan Cuaca dan Baju Bekas yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.046537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-penemuan-bersejarah.md",
+      "title": "Misteri Kancing Kuno di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.047558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pengetahuan-trivia.md",
+      "title": "Misteri Kaos Oblong Bertuliskan Trivia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.047558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-penggemukan-ternak.md",
+      "title": "Kain Kusut dan Sapi Super",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.048566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-penghuni-apartemen.md",
+      "title": "Misteri Lemari Kejayaan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.049580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-penghuni-gua.md",
+      "title": "Tukar Tambah di Zaman Batu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.050661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-penjual-kaki-lima.md",
+      "title": "Revolusi Baju Bekas di Trotoar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.051668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-penyakit-karangan.md",
+      "title": "Klinik Baju Bekas dan Epidemi Palsu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.052674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-penyu.md",
+      "title": "Penyu yang Menyimpan Rahasia Jahit Tangan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.052674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-perang-makanan.md",
+      "title": "Revolusi Keringat dan Saus Tomat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.053908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misi Rahasia Pakaian Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.054912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.054912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-perbaikan-rumah.md",
+      "title": "Misteri Cat Hijau dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.055915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Simpang dan Jas Bekas yang Mengubah Takdir",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.055915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-perikanan.md",
+      "title": "Rahasia Di Balik Pakaian Ikan Modern",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.057331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-perisa-makanan-buatan.md",
+      "title": "Restoran Baju Bekas dan Rasa Buatan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.057896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-perjalaman-antariksa.md",
+      "title": "Operasi Celana Kargo di Orbit Mars",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.057896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-perjalanan-darat.md",
+      "title": "Perjalanan Epik Tukang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.058852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-perjalanan-laut.md",
+      "title": "Misteri Baju Bekas dan Kapal yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.059361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-perjalanan-udara.md",
+      "title": "Misteri Jaket Hijau dan Penerbangan Ekonomi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.059361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-permainan-kartu.md",
+      "title": "Klub Poker dan Baju Bekas Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.059361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-permainan-sulap.md",
+      "title": "Trik Sulap dan Rahasia Jas Bertambal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.060839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-permainan-ular-tangga.md",
+      "title": "Kompetisi Ular-Tangga Berhadiah Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.060839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-permen-coklat.md",
+      "title": "Operasi Tabungan Baju Bekas dan Permen Coklat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.062137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-permen-rasa-baru.md",
+      "title": "Misteri Baju Bekas dan Permen Rasa Kentang Rebus",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.062697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-persaingan-antar-kementrian.md",
+      "title": "Perang Dingin Lemari Kementerian",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.062697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Lemari Pakaian dan Kambing-Berang-Berang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.063638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Kacau di Pasar Loak dan Lab Botani",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.064212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pesawat-antik.md",
+      "title": "Klub Baju Bekas dan Pesawat Antik yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.064212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pesta-tidak-jelas.md",
+      "title": "Pesta Baju Bekas yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.064212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-peta-dunia.md",
+      "title": "Misteri Baju Bekas dan Peta Dunia yang Tidak Sengaja",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.065700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-petir-menyambar.md",
+      "title": "Petir dan Pertemuan Baju Bekas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.065700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-piano.md",
+      "title": "Konspirasi Kotak Baju Bekas dan Sonata yang Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.066842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pikiran.md",
+      "title": "Pikiran Bekas di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.067364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Klub Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.067944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-piring-terbang.md",
+      "title": "Pasar Loak dan Piring Terbang yang Mendarat Salah Alamat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.068712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pisau.md",
+      "title": "Baju Bekas dan Pisau di Tengah Kekacauan Warung Pecel Lele",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.068712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pistol-air.md",
+      "title": "Operasi Rahasia di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.069715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pizza.md",
+      "title": "Petualangan Pizza dan Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.069715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-plester-luka.md",
+      "title": "Perburuan Plester Luka di Pasar Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.069715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pohon-tertinggi.md",
+      "title": "Misteri Baju Bekas dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.071242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-politik-nasional.md",
+      "title": "Konspirasi Jubah Hebat di Balik Pemilu",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.071790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-pomade.md",
+      "title": "Persekongkolan Pomade dan Baju Bekas di Toko Serba Ada",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.072353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-poster-pengumuman.md",
+      "title": "Festival Baju Bekas dan Poster yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.072923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner dan Fashion di Tangan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.073444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-procrastination.md",
+      "title": "Perang Batin di Lumbung Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.073952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-protein-shake.md",
+      "title": "Rahasia Protein Shake dan Klub Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.073952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-pupuk-kandang.md",
+      "title": "Kebun Kompos Fashionista",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.073952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-putri-duyung.md",
+      "title": "Toko Baju Bekas dan Kasus Sirip yang Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.075581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rakit.md",
+      "title": "Petualangan Ragam Pakaian di Atas Rakit",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.075581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rambu-lalu-lintas-baru.md",
+      "title": "Peraturan Baru dan Kaus Bergaris Tua",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.076519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Baju Bekas di Toko Amal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.076519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.077507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ransum-makanan.md",
+      "title": "Persekutuan Rahasia Tukang Jahit dan Penyelamat Lapar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.077507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rasa-malas.md",
+      "title": "Klub Filosofi Baju Bekas dan Seni Kemalasan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.077507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rasa-penasaran.md",
+      "title": "Misteri Baju Bekas dan Rasa Penasaran yang Menggelitik",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.078919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rasi-bintang.md",
+      "title": "Misteri Celana Leo dan Kemeja Virgo",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.078919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-rawa-yang-seram.md",
+      "title": "Misteri Baju Bekas dan Rawa yang Tak Mempan Dikasihani",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.079979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dari Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.079979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-reklamasi-pantai.md",
+      "title": "Baju Bekas dan Misteri Reklamasi Pantai",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.080997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rempah-rempah.md",
+      "title": "Baju Bekas dan Rempah-Rempah: Petualangan di Balik Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.082069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rental-kendaraan-aneh.md",
+      "title": "Petualangan Luar Biasa Toko Baju Bekas dan Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.082860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-resep-nenek.md",
+      "title": "Strategi Jitu Menyulap Hidup dengan Sentuhan Bau Nafas Nenek",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.082860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-restoran.md",
+      "title": "Restoran Baju Bekas dan Filosofi Rasa yang Tak Terlihat",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.083906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-ribuan-akun-gmail.md",
+      "title": "Rahasia Baju Bekas dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.084921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-robot.md",
+      "title": "Robot dan Revolusi Gaya Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.084921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rumah-kosong.md",
+      "title": "Misteri Lemari dan Rumah yang Tak Pernah Dihuni",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.085790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-rusa.md",
+      "title": "Lelang Mitos Baju Bekas dan Rusa yang Nyaris Jadi Selebriti",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.086396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sambal-pedas.md",
+      "title": "Sambal Pedas dan Perburuan Baju Bekas Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.086396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Baju Bekas di Jalan Setapak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.087399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sarung-tangan.md",
+      "title": "Sarung Tangan Misterius dan Klub Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.087399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-science-fiction.md",
+      "title": "Rahasia Pakaian Bekas di Pasar Antariksa",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.087399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sejarah.md",
+      "title": "Misteri Jas Kusam dan Raja yang Lupa",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.088727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Jahat dan Baju Bekas yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.088727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-selfie.md",
+      "title": "Misteri Baju Bekas dan Selfie Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.089835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-semak-belukar.md",
+      "title": "Perburuan Baju Bekas di Hutan Semak Belukar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.090363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-semboyan-perusahaan.md",
+      "title": "Ketika Baju Bekas Menyelamatkan Dunia Perusahaan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.090888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-senapan-mainan.md",
+      "title": "Kompetisi Baju Bekas dan Senapan Mainan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.090888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-seniman-jalanan.md",
+      "title": "Perburuan Baju Bekas yang Mengubah Dunia Seni",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.091976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sepatu-berhak-tinggi.md",
+      "title": "Klub Sepatu Berhak dan Simposium Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.091976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sepatu-roda.md",
+      "title": "Pesta Amal di Gudang Sepatu Roda",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.091976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sepeda-onthel.md",
+      "title": "Misteri Rahasia Pakaian Bekas dan Sepeda Onthel",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.093394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-serangan-hama.md",
+      "title": "Perang Tikus dan Baju Bekas di Lantai Tiga Belas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.093394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-serangga.md",
+      "title": "Misteri Menjelang Kompetisi Daur Ulang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.094514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-siaran-radio.md",
+      "title": "Siaran Radio dan Misteri Baju Bekas yang Tak Pernah Terjual",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.095150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sinar-laser.md",
+      "title": "Lelang Baju Bekas dan Konspirasi Laser",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.095150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-singkongubi.md",
+      "title": "Perusahaan Konsultan Daur Ulang dan Kasus Singkong Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.095150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sinyal-asap.md",
+      "title": "Klub Sinyal Asap dan Perburuan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.096519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sirkus.md",
+      "title": "Misteri Besar di Toko Baju Bekas dan Sirkus Malam",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.097763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sistem-operasi-DOS.md",
+      "title": "Misi Rahasia di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.098766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sketsa-wajah.md",
+      "title": "Misteri Baju Bekas dan Sketsa Wajah di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.098766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-skripsi-mahasiswa.md",
+      "title": "Toko Baju Bekas dan Skripsi yang Menentukan Nasib",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.098766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-soto-jenis-baru.md",
+      "title": "Keajaiban Baju Bekas dan Soto yang Mencurigakan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.100144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sound-effects.md",
+      "title": "Lelang Baju Bekas yang Berbunyi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.100144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-spidol-warna.md",
+      "title": "Klub Rahasia Kolektor Baju Bekas dan Spidol Warna",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.101148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Baju Bekas di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.101148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-suara-atau-jejak-hewan.md",
+      "title": "Misteri Baju Bekas dan Jejak Kambing Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.101148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-suara-bising.md",
+      "title": "Kedai Bising dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.102589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-suara-jangkrik.md",
+      "title": "Misteri Lelang Malam di Pasar Loak",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.102589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sumber-energi.md",
+      "title": "Revolusi Energi Melalui Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.103700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sumpit.md",
+      "title": "Operasi Sumpit dan Baju Bekas Terbaik di Dunia",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.103700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-sungai.md",
+      "title": "Misteri Penemuan Kaos Bertuliskan \"Saya Ikan\"",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.104872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-sunyi-senyap.md",
+      "title": "Misi Penyelamatan Baju Bekas di Desa Hening",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.104872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-supermarket.md",
+      "title": "Diskon yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.105995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-supernova-bintang.md",
+      "title": "Perdagangan Kosmik Baju Bekas dan Supernova",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.105995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-surat-dalam-botol.md",
+      "title": "Misteri Baju Bekas dan Surat dalam Botol",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.107014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-surplus-panen.md",
+      "title": "Revolusi Baju Bekas dan Pasar Wortel Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.107014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-suvenir-wisata.md",
+      "title": "Petualangan Baju Bekas di Pasar Suvenir",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.108068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-taman-bunga-liar.md",
+      "title": "Perburuan Baju Bekas di Tengah Pemberontakan Bunga Liar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.108068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tambak-ikan.md",
+      "title": "Tambak Ikan yang Membutuhkan Konsultan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.109209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tanaman-karnivora.md",
+      "title": "Petualangan Tukang Jahit dan Tanaman yang Lapar",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.109209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tanaman-langka.md",
+      "title": "Perburuan Tanaman dan Baju Bekas yang Tidak Saling Mengenal",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.110369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Operasi Baju Bekas dan Tomat Super yang Nyeleneh",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.110369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.110369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tanda-tangan.md",
+      "title": "Lelang Amal yang Berakhir dengan Kehancuran Ego",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.111821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tarian-hujan.md",
+      "title": "Festival Baju Bekas dan Misteri Hujan Abadi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.111821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tas-belanja.md",
+      "title": "Misteri di Toko Baju Bekas dan Tas Belanja",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.112822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tata-bahasa.md",
+      "title": "Lelang Baju Bekas dan Tata Bahasa yang Tak Terduga",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.112822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-teka-teki.md",
+      "title": "Misteri Besar di Balik Gudang Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.113995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-telegram.md",
+      "title": "Telegram Rahasia dan Jual Beli Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.113995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-telepati.md",
+      "title": "Telepati di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.115092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-telur-mata-sapi.md",
+      "title": "Perburuan Baju Bekas dan Revolusi Telur Mata Sapi",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.115092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tenaga-nuklir.md",
+      "title": "Revolusi Energi di Tangan Tukang Jahit",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.116182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-teropong.md",
+      "title": "Detektif Baju Bekas dan Misteri Teropong Hilang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.116182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tersandung.md",
+      "title": "Dilema Baju Bekas dan Kejatuhan yang Membawa Petualangan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.117362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tidur.md",
+      "title": "Asal Usul Klub Tidur dan Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.118528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-toko-buku-loak.md",
+      "title": "Misteri Jaket dengan Nama yang Terlalu Panjang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.118528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tokoh-figuran.md",
+      "title": "Petualangan Seorang Figuran dan Lorong Rahasia Toko Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.119531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.119531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-traktiran.md",
+      "title": "Traktiran yang Nyaris Membuat Revolusi Mode",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.120569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-traktor.md",
+      "title": "Revolusi Fashion di Ladang Kentang",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.120569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-trenggiling.md",
+      "title": "Trenggiling, Baju Bekas, dan Kompetisi yang Tak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.121586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-tulisan-sandi.md",
+      "title": "Rahasia di Balik Laundry Misterius",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.121586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.122708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-udara-pegunungan.md",
+      "title": "Kampanye Asing di Pegunungan: Kisah Baju Bekas dan Udara Tipis",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.122708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-ukiran-tangan.md",
+      "title": "Misteri Jaket Bekas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.123873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-vampir.md",
+      "title": "Penjahit Tangan Dingin di Ujung Lorong",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.123873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-vitamin-C.md",
+      "title": "Petualangan Klub Baju Bekas dan Vitamin C",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.123873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-waktu.md",
+      "title": "Misteri Jam Tangan di Saku Kemeja Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.125242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-warung-pojok.md",
+      "title": "Misteri Baju Bekas dan Teh Tarik Ajaib",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.125242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Diskon Gila-Gilaan di Pasar Malam Bulan Purnama",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.126358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-wisata-alam.md",
+      "title": "Wisata Alam dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.126358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-wisata-kota.md",
+      "title": "Tur Kota dan Revolusi Jahitan",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.127594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baju-bekas-zebra.md",
+      "title": "Zebra dalam Ujian Akhir Butik Baju Bekas",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.127594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-zombie.md",
+      "title": "Pasar Loak Berbau Zombie",
+      "path": "chatgpt/benda/Baju Bekas/baju-bekas-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:06.128790+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1796,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1796,
+  "lastUpdated": "2025-05-09T03:20:33.284215+00:00"
+}

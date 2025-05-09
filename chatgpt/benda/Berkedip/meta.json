@@ -1,0 +1,3512 @@
+{
+  "name": "Berkedip",
+  "path": "chatgpt/benda/Berkedip",
+  "files": [
+    {
+      "name": "berkedip-Ayam.md",
+      "title": "Misteri Ayam yang Tidak Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.646862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Balon-Udara.md",
+      "title": "Hari Di Mana Balon Udara Menentukan Pemilihan Ketua RT",
+      "path": "chatgpt/benda/Berkedip/berkedip-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.647863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Ban-Bekas.md",
+      "title": "Misteri Berkedip di Tumpukan Ban Bekas",
+      "path": "chatgpt/benda/Berkedip/berkedip-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.648760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Bantal-Guling.md",
+      "title": "Insiden Berkedip dan Bantal Guling di Hotel Bintang Lima",
+      "path": "chatgpt/benda/Berkedip/berkedip-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.648760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Batu-Bata.md",
+      "title": "Misteri Kedipan di Konstruksi Tiga Lantai",
+      "path": "chatgpt/benda/Berkedip/berkedip-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.649764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Bawang-Putih.md",
+      "title": "Konspirasi Besar Bawang Putih dan Klub Berkedip Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.649764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Bebek.md",
+      "title": "Misteri Berkedip Bebek di Danau Tengah Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.650768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Beras.md",
+      "title": "Misteri Berkedip dan Beras di Warung Pak Sastro",
+      "path": "chatgpt/benda/Berkedip/berkedip-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.650768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Botol-Kaca.md",
+      "title": "Misteri Berkedip dan Botol Kaca di Tengah Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.652189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Buku-Catatan.md",
+      "title": "Hari Di Mana Dunia Bergantung pada Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.652189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Bunga-Mawar.md",
+      "title": "Misteri Kesalahan Berkedip dalam Kompetisi Menanam Mawar",
+      "path": "chatgpt/benda/Berkedip/berkedip-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.653428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Cendol.md",
+      "title": "Cendol dan Kedipan Misterius di Lomba Kuliner Desa",
+      "path": "chatgpt/benda/Berkedip/berkedip-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.653428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Cermin.md",
+      "title": "Misteri Berkedip dan Cermin di Ruang Tunggu Klinik Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.654429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Cokelat-Batangan.md",
+      "title": "Misteri Di Balik Kompetisi Kedipan Cokelat Batangan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.654830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Daftar-belanja.md",
+      "title": "Kegagalan Grandio dalam Berkedip di Supermarket",
+      "path": "chatgpt/benda/Berkedip/berkedip-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.654830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Dasi-Kupu-kupu.md",
+      "title": "Klub Berkedip dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Berkedip/berkedip-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.655832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Donat.md",
+      "title": "Misteri Berkedip dan Donat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.655832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Drama-Radio.md",
+      "title": "Misteri Berkedip yang Membingungkan di Studio Radio",
+      "path": "chatgpt/benda/Berkedip/berkedip-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.657228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Ember-air.md",
+      "title": "Misteri Berkedip dan Ember Air di Kantor Konsultan Hujan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.657228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Gamelan.md",
+      "title": "Konser yang Nyaris Tak Terlihat",
+      "path": "chatgpt/benda/Berkedip/berkedip-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.657228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Gelas.md",
+      "title": "Misteri Berkedip di Balik Gelas Kopi",
+      "path": "chatgpt/benda/Berkedip/berkedip-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.658486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Gudang.md",
+      "title": "Misteri Gudang yang Menantang Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.659029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Halaman-rumah.md",
+      "title": "Misteri Berkedip di Halaman Rumah Pak Harjo",
+      "path": "chatgpt/benda/Berkedip/berkedip-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.659029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Ikan-tuna.md",
+      "title": "Klub Kedipan Tuna dan Revolusi Pasar Ikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.660031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Kebiasaan Berkedip yang Tidak Terkendali",
+      "path": "chatgpt/benda/Berkedip/berkedip-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.660031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Jam-Dinding.md",
+      "title": "Ketika Jam Dinding Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Berkedip/berkedip-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.660031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Jendela.md",
+      "title": "Ketika Jendela Menentukan Nasib Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.661604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Jeruk.md",
+      "title": "Klub Berkedip dan Jeruk yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Berkedip/berkedip-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.662163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kacang.md",
+      "title": "Kompetisi Kacang Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.662673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Kalkulator.md",
+      "title": "Klub Berkedip dan Misteri Kalkulator",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.663171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kambing.md",
+      "title": "Kambing yang Berkedip dengan Frekuensi yang Meresahkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.663710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Kasur.md",
+      "title": "Misteri Berkedip di Balik Kasur Empuk",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.663710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Kebun-binatang.md",
+      "title": "Misteri Berkedip di Kebun Binatang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.663710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Keju.md",
+      "title": "Misteri Kilatan Mata dan Keju Berlubang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.664713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kendi-Tanah-Liat.md",
+      "title": "Misteri Berkedip dan Kendi Tanah Liat yang Tidak Bersalah",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.664713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kentang-Goreng.md",
+      "title": "Misteri Berkedip dan Kentang Goreng yang Tak Pernah Tepat Sasaran",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.666161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Kerajinan-tangan.md",
+      "title": "Klub Sulam Berkedip: Inovasi Kerajinan Tangan yang Menguji Refleks",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.666855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Keranjang.md",
+      "title": "Sang Misteri Keranjang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.666855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kereta-Api.md",
+      "title": "Kereta Api yang Tidak Pernah Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.667853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Kertas.md",
+      "title": "Misteri Berkedip dan Kertas yang Terlalu Bersahaja",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.668401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kipas-Angin.md",
+      "title": "Misteri Berkedip dan Kipas Angin yang Tidak Pernah Dimatikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.668901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kopi-Bubuk.md",
+      "title": "Misteri Berkedip dan Kopi Bubuk yang Mengguncang Dunia Akademik",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.668901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Korek-Api.md",
+      "title": "Kejadian Aneh di Toko Serba Ada",
+      "path": "chatgpt/benda/Berkedip/berkedip-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.669903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kue-lebaran.md",
+      "title": "Ketika Kue Lebaran Menjadi Pemicu Kompetisi Berkedip Paling Aneh",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.669903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Kunci-Gembok.md",
+      "title": "Misteri Berkedip dan Kunci Gembok yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berkedip/berkedip-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.669903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Berkedip/berkedip-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.671310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Lem-Uhu.md",
+      "title": "Misteri Besar di Balik Kompetisi Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.671945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Lilin.md",
+      "title": "Misteri Berkedipnya Lilin di Malam Panjang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.672494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Lonceng.md",
+      "title": "Misteri Berkedip dan Lonceng di Kantor Desa",
+      "path": "chatgpt/benda/Berkedip/berkedip-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.672494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Madu-Murni.md",
+      "title": "Konspirasi Mata Berkedip dan Revolusi Madu Murni",
+      "path": "chatgpt/benda/Berkedip/berkedip-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.672494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Mainan-Anak-anak.md",
+      "title": "Operasi Berkedip Mainan Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.673968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Mangga.md",
+      "title": "Misteri Berkedip Mangga di Pekarangan Pak Udin",
+      "path": "chatgpt/benda/Berkedip/berkedip-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.673968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Meja.md",
+      "title": "Misteri Besar Meja yang Tidak Pernah Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.674969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Menu-sarapan.md",
+      "title": "Masalah Berkedip dan Filosofi Sarapan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.674969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Mie-Instan.md",
+      "title": "Persekongkolan Berkedip dan Mie Instan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.674969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Nanas-Kaleng.md",
+      "title": "Rencana Licik Si Tukang Berkedip dan Nanas Kaleng yang Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.676530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Nyamuk.md",
+      "title": "Petualangan Nyamuk dan Misteri Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.677119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Obeng.md",
+      "title": "Misteri Obeng yang Tertukar dan Kompetisi Berkedip Internasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.677615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Oreo.md",
+      "title": "Krisis Nasional: Berkedip dan Oreo",
+      "path": "chatgpt/benda/Berkedip/berkedip-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.678159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Pakan-Ternak.md",
+      "title": "Peternakan dan Misteri Berkedip Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.678159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Paku.md",
+      "title": "Kompetisi Berkedip Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.679162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Panci.md",
+      "title": "Panci, Berkedip, dan Konspirasi di Dapur Komunitas",
+      "path": "chatgpt/benda/Berkedip/berkedip-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.679162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Patung.md",
+      "title": "Misteri Berkedipnya Patung Tridarma",
+      "path": "chatgpt/benda/Berkedip/berkedip-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.679162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Pelelangan.md",
+      "title": "Misteri Kedipan di Balai Lelang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.680535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Permen-Karet.md",
+      "title": "Misteri Klub Berkedip dan Permen Karet",
+      "path": "chatgpt/benda/Berkedip/berkedip-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.680535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Piring.md",
+      "title": "Rahasia Berkedip di Balik Piring Restoran Mewah",
+      "path": "chatgpt/benda/Berkedip/berkedip-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.681648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Pisang.md",
+      "title": "Konspirasi Pisang dan Frekuensi Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.682717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Pohon-kelapa.md",
+      "title": "Misteri Berkedip di Kebun Kelapa",
+      "path": "chatgpt/benda/Berkedip/berkedip-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.683734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Roti-Bakar.md",
+      "title": "Misteri Klub Berkedip dan Roti Bakar di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.683734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Roti-Tawar.md",
+      "title": "Misteri Kedipan dan Roti Tawar di Kafe \"Satu Mata\"",
+      "path": "chatgpt/benda/Berkedip/berkedip-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.683734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sabun.md",
+      "title": "Konspirasi Sabun dan Kedipan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.685207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Rahasia Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.685207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Sapi.md",
+      "title": "Misteri Berkedip dan Sapi di Ladang Tersembunyi",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.685207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sapu-Lidi.md",
+      "title": "Klub Berkedip dan Sapu Lidi",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.686570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Selai-Kacang.md",
+      "title": "Klub Berkedip dan Selai Kacang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.686570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Selang-Air.md",
+      "title": "Operasi Berkedip dan Selang Air",
+      "path": "chatgpt/benda/Berkedip/berkedip-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.686570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Semangka.md",
+      "title": "Klub Berkedip dan Misteri Semangka",
+      "path": "chatgpt/benda/Berkedip/berkedip-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.687993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Sendok-garpu.md",
+      "title": "Seminar Tentang Teknik Berkedip yang Benar di Restoran",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.687993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sepatu.md",
+      "title": "Misteri Berkedip yang Menguasai Dunia Sepatu",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.687993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Setrika.md",
+      "title": "Misteri Berkedip dan Setrika di Kantor Agen Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.689208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Kompetisi Berkedip Terlama di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.689208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Sisir.md",
+      "title": "Ketika Sisir dan Berkedip Menyelamatkan Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.690261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sofa.md",
+      "title": "Misteri Sofa yang Tak Mau Diajak Kompromi",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.690261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sosis.md",
+      "title": "Misteri Kompetisi Berkedip dan Sosis Teraneh di Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.691281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Sprei.md",
+      "title": "Misteri Berkedip di Penginapan Spreian",
+      "path": "chatgpt/benda/Berkedip/berkedip-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.691281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Susu-Kaleng.md",
+      "title": "Sebuah Rencana Besar yang Hampir Berbahaya",
+      "path": "chatgpt/benda/Berkedip/berkedip-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.692314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Tanaman-hias.md",
+      "title": "Panduan Hidup dari Klub Berkedip dan Tanaman Hias",
+      "path": "chatgpt/benda/Berkedip/berkedip-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.692314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Kedipan yang Menyusahkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.693318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Teh-Hijau.md",
+      "title": "Teh Hijau dan Kompetisi Berkedip Paling Lambat",
+      "path": "chatgpt/benda/Berkedip/berkedip-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.693318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Telur-Asin.md",
+      "title": "Kompetisi Berkedip Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.693318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Tempe-Bacem.md",
+      "title": "Misteri Kedipan dan Tempe Bacem yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.694782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Terompet.md",
+      "title": "Orkestra Rahasia di Tengah Keramaian",
+      "path": "chatgpt/benda/Berkedip/berkedip-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.695303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Topi-Jerami.md",
+      "title": "Kompetisi Berkedip dan Topi Jerami di Desa Cengkir Gading",
+      "path": "chatgpt/benda/Berkedip/berkedip-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.695820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Uang-receh.md",
+      "title": "Teori Konspirasi Klub Berkedip dan Uang Receh",
+      "path": "chatgpt/benda/Berkedip/berkedip-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.695820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-Udang-Goreng.md",
+      "title": "Udang Goreng dan Misteri Berkedip yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Berkedip/berkedip-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.695820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Wortel.md",
+      "title": "Misteri Klub Berkedip dan Kompetisi Wortel Tahunan",
+      "path": "chatgpt/benda/Berkedip/berkedip-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.697302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-Yoghurt.md",
+      "title": "Misteri Yoghurt dan Kedipan Tak Seimbang",
+      "path": "chatgpt/benda/Berkedip/berkedip-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.697302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-action-figure.md",
+      "title": "Rahasia Berkedip dan Konspirasi Action Figure",
+      "path": "chatgpt/benda/Berkedip/berkedip-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.698644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-akrobat.md",
+      "title": "Kompetisi Berkedip Paling Akrobatik Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.698644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-akuarium.md",
+      "title": "Misteri Kedipan Rahasia di Akuarium Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.699649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-album-foto.md",
+      "title": "Misteri Berkedip dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Berkedip/berkedip-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.699649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-alien-miskroskopis.md",
+      "title": "Petualangan Berkedip dan Alien Paling Aneh di Dunia Mikroskopis",
+      "path": "chatgpt/benda/Berkedip/berkedip-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.700700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-alternatif-dari-internet.md",
+      "title": "Perselingkuhan Digital dan Misteri Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.701204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-alun-alun.md",
+      "title": "Misteri Besar Berkedip di Alun-Alun",
+      "path": "chatgpt/benda/Berkedip/berkedip-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.701204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-alur-cerita.md",
+      "title": "Misteri Kedipan Tercepat di Desa Tunjuk",
+      "path": "chatgpt/benda/Berkedip/berkedip-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.702209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-anggota-DPR.md",
+      "title": "Rapat Rahasia dan Misteri Berkedip di Gedung DPR",
+      "path": "chatgpt/benda/Berkedip/berkedip-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.702209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-angin-ribut.md",
+      "title": "Misteri Berkedip dan Angin Ribut di Perpustakaan Desa",
+      "path": "chatgpt/benda/Berkedip/berkedip-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.702209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-angin.md",
+      "title": "Angin, Berkedip, dan Kompetisi Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.703206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-anjing-laut.md",
+      "title": "Misteri Berkedip dan Anjing Laut yang Selalu Sibuk",
+      "path": "chatgpt/benda/Berkedip/berkedip-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.703206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-arsip-digital.md",
+      "title": "Berkedip dan Arsip yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Berkedip/berkedip-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.704517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Misteri Kedipan di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Berkedip/berkedip-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.704517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-asam-cuka.md",
+      "title": "Pekan Olahraga Berkedip Nasional dan Kontroversi Asam Cuka",
+      "path": "chatgpt/benda/Berkedip/berkedip-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.705444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-asuransi-yang-tidak-umum.md",
+      "title": "Perusahaan Asuransi Berkedip dan Misteri Kehilangan Kilat",
+      "path": "chatgpt/benda/Berkedip/berkedip-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.788358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-audisi-superhero.md",
+      "title": "Klub Berkedip Tercepat di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.789685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-awan-mendung.md",
+      "title": "Lomba Berkedip Tercepat di Tengah Ramalan Cuaca yang Salah",
+      "path": "chatgpt/benda/Berkedip/berkedip-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.789685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-ayam-goreng.md",
+      "title": "Klub Berkedip dan Misteri Ayam Goreng Tanpa Jejak",
+      "path": "chatgpt/benda/Berkedip/berkedip-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.790688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-badai-salju.md",
+      "title": "Misteri Kedipan dan Badai Salju di Desa Ujung Timur",
+      "path": "chatgpt/benda/Berkedip/berkedip-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.790688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Kedipan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.791825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-baju-baru.md",
+      "title": "Misteri Berkedip di Toko Baju Baru",
+      "path": "chatgpt/benda/Berkedip/berkedip-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.792906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-baju-bekas.md",
+      "title": "Misteri Tukang Jahit dengan Kedipan Maut",
+      "path": "chatgpt/benda/Berkedip/berkedip-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.792906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-baju-hazmat.md",
+      "title": "Operasi Kedip Darurat di Zona Hazmat",
+      "path": "chatgpt/benda/Berkedip/berkedip-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.794074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bakso.md",
+      "title": "Bakso Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.794074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-balsem-gosok.md",
+      "title": "Misteri Berkedip dan Balsem Gosok yang Menggemparkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.795089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-banjir.md",
+      "title": "Teori Berkedip dan Banjir",
+      "path": "chatgpt/benda/Berkedip/berkedip-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.795089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pertemuan Rahasia Klub Kolektor Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Berkedip/berkedip-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.795089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-barang-retro.md",
+      "title": "Klub Berkedip dan Mesin Ketik Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.796434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-barang-teraneh-yang-dijual-online.md",
+      "title": "Mata yang Berkedip dan Mesin Penjual Keanehan Online",
+      "path": "chatgpt/benda/Berkedip/berkedip-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.796434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bayangan.md",
+      "title": "Bayangan yang Menolak Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.796434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bedak-talkum.md",
+      "title": "Misteri Berkedip dan Bedak Talkum di Balik Layar",
+      "path": "chatgpt/benda/Berkedip/berkedip-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.797831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bekal-makanan.md",
+      "title": "Bekal Makanan dan Kompetisi Berkedip Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.797831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bekal-piknik.md",
+      "title": "Piknik di Taman dan Misteri Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.797831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-belalang.md",
+      "title": "Berkedip dan Belalang di Balik Rahasia Ladang Hijau",
+      "path": "chatgpt/benda/Berkedip/berkedip-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.798832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-belanja-bulanan.md",
+      "title": "Kedipan Misterius di Supermarket Sudut Jalan",
+      "path": "chatgpt/benda/Berkedip/berkedip-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.798832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Berkedip dan Lubang Hitam yang Suka Mencuri Perhatian",
+      "path": "chatgpt/benda/Berkedip/berkedip-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.799917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-berenang.md",
+      "title": "Klub Renang dengan Aturan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.799917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-berita-dunia.md",
+      "title": "Fenomena Berkedip yang Menguasai Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.799917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-berjalan-mundur.md",
+      "title": "Misteri Klub Berkedip Mundur",
+      "path": "chatgpt/benda/Berkedip/berkedip-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.799917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-berkemah.md",
+      "title": "Misteri Berkedip-kedip di Tengah Hutan",
+      "path": "chatgpt/benda/Berkedip/berkedip-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.801301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-berkeringat.md",
+      "title": "Kompetisi Berkedip Paling Lambat di Desa Paling Panas",
+      "path": "chatgpt/benda/Berkedip/berkedip-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.801301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-berlari.md",
+      "title": "Klub Lari Berkedip Cepat",
+      "path": "chatgpt/benda/Berkedip/berkedip-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.802526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bernyanyi.md",
+      "title": "Klub Berkedip Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.802526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bersih-bersih-mingguan.md",
+      "title": "Ketika Berkedip Menjadi Masalah Serius Saat Bersih-Bersih",
+      "path": "chatgpt/benda/Berkedip/berkedip-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.802526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bersin.md",
+      "title": "Klub Berkedip dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.803944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-beruang.md",
+      "title": "Beruang Yang Menyalahkan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.803944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bicara-cepat.md",
+      "title": "Klub Berkedip Cepat di Tengah Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.805195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bintang-jatuh.md",
+      "title": "Klub Kelopak Mata dan Kompetisi Bintang Jatuh",
+      "path": "chatgpt/benda/Berkedip/berkedip-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.805195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bintang-laut.md",
+      "title": "Misteri Berkedip dan Bintang Laut yang Tidak Pernah Terjawab",
+      "path": "chatgpt/benda/Berkedip/berkedip-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.805195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-biografi.md",
+      "title": "Misteri Kehidupan Seorang Berkedip Profesional",
+      "path": "chatgpt/benda/Berkedip/berkedip-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.806519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bioluminescence.md",
+      "title": "Klub Kedip dan Keajaiban Cahaya di Desa Biolumina",
+      "path": "chatgpt/benda/Berkedip/berkedip-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.806519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-biskuit.md",
+      "title": "Klub Biskuit dan Konspirasi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.806519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-bisnis-kripto-abal-abal.md",
+      "title": "Mata Berkedip untuk Masa Depan Finansial",
+      "path": "chatgpt/benda/Berkedip/berkedip-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.807940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bola-plastik.md",
+      "title": "Kompetisi Berkedip dan Bola Plastik di Desa Sepi",
+      "path": "chatgpt/benda/Berkedip/berkedip-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.808423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup (dan Mata yang Berkedip Terlalu Sering)",
+      "path": "chatgpt/benda/Berkedip/berkedip-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.808423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-buah-ara.md",
+      "title": "Klub Berkedip dan Misteri Buah Ara Hilang",
+      "path": "chatgpt/benda/Berkedip/berkedip-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.809326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-buah-labu.md",
+      "title": "Misteri Besar Kompetisi Berkedip Antar Desa",
+      "path": "chatgpt/benda/Berkedip/berkedip-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.809326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-buah-segar.md",
+      "title": "Misteri Berkedip dan Jeruk yang Terlalu Segar",
+      "path": "chatgpt/benda/Berkedip/berkedip-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.809326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-budaya-amerika-americana.md",
+      "title": "Misteri Berkedip di Festival Pie Applewood",
+      "path": "chatgpt/benda/Berkedip/berkedip-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.810683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-budaya-jepang.md",
+      "title": "Klub Berkedip dengan Filosofi Samurai",
+      "path": "chatgpt/benda/Berkedip/berkedip-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.810683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-budaya-mesir-kuno.md",
+      "title": "Misteri Kedipan Sphinx",
+      "path": "chatgpt/benda/Berkedip/berkedip-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.811686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-budaya-mesopotamia-kuno.md",
+      "title": "Dewa Berkedip dan Konferensi Rahasia di Mesopotamia",
+      "path": "chatgpt/benda/Berkedip/berkedip-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.811686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-budaya-viking.md",
+      "title": "Misteri Berkedip dan Kode Kehormatan Viking",
+      "path": "chatgpt/benda/Berkedip/berkedip-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.811686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Berkedip untuk Pemula",
+      "path": "chatgpt/benda/Berkedip/berkedip-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.812686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-bulan-purnama.md",
+      "title": "Malam Berkedip dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Berkedip/berkedip-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.812686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-burung-bangau.md",
+      "title": "Burung Bangau dan Kompetisi Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.814000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-burung-merak.md",
+      "title": "Misteri Kedipan dan Drama Burung Merak",
+      "path": "chatgpt/benda/Berkedip/berkedip-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.814559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-burung-merpati-pos.md",
+      "title": "Misteri Kantor Pos dan Ilmu Berkedip Tingkat Lanjut",
+      "path": "chatgpt/benda/Berkedip/berkedip-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.814559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-burung-pemakan-bangkai.md",
+      "title": "Rahasia Berkedip di Tengah Koloni Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Berkedip/berkedip-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.814559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-burung-unta.md",
+      "title": "Burung Unta dan Konspirasi Klub Berkedip Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.815561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-cabai.md",
+      "title": "Misteri Kompetisi Berkedip Cabai Terpedas",
+      "path": "chatgpt/benda/Berkedip/berkedip-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.815561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-catatan-kecil.md",
+      "title": "Misteri Kedipan dan Catatan yang Mengubah Segala Hal",
+      "path": "chatgpt/benda/Berkedip/berkedip-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.816864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-cegukan.md",
+      "title": "Hari Ketika Berkedip dan Cegukan Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.816864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-cerita-The-Lord-of-the-Rings.md",
+      "title": "Masalah Matematika di Antara Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.817648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-cerita-pendek.md",
+      "title": "Klub Berkedip Terlama di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.817648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-cerobong-asap.md",
+      "title": "Persaingan Berkedip Terbesar di Atas Atap Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.817648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Wagyu dan Kedipan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.819077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-danau.md",
+      "title": "Misteri Berkedip di Danau Pelikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.819077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-daur-ulang.md",
+      "title": "Misteri Berkedip dan Tempat Sampah Terlarang",
+      "path": "chatgpt/benda/Berkedip/berkedip-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.820299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-desain-font.md",
+      "title": "Keajaiban Berkedip Tipografi di Tengah Konferensi Marketing",
+      "path": "chatgpt/benda/Berkedip/berkedip-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.820299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-desain-logo.md",
+      "title": "Perusahaan Logo Kedip dan Revolusi Branding Abad ke-21",
+      "path": "chatgpt/benda/Berkedip/berkedip-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.820299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-dinding-tembok.md",
+      "title": "Teori Revolusi Berkedip di Toko Cat",
+      "path": "chatgpt/benda/Berkedip/berkedip-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.821680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-donasisumbangan.md",
+      "title": "Klub Berkedip dan Sumbangan Tak Terduga",
+      "path": "chatgpt/benda/Berkedip/berkedip-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.821680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-dosen-filsafat.md",
+      "title": "Rahasia Berkedip dan Teori Filsafat yang Terlalu Jauh",
+      "path": "chatgpt/benda/Berkedip/berkedip-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.821680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-drama-berseri.md",
+      "title": "Misteri Kedipan yang Menghebohkan Kampung Halaman",
+      "path": "chatgpt/benda/Berkedip/berkedip-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.823263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-drama-sekolah.md",
+      "title": "Akademi Berkedip Nasional dan Kejadian yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.823263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-drum-alat-musik.md",
+      "title": "Kompetisi Berkedip Cepat dan Misteri Drum Tanpa Henti",
+      "path": "chatgpt/benda/Berkedip/berkedip-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.824404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ekonomi-global.md",
+      "title": "Krisis Mata Berkedip dan Inflasi Global",
+      "path": "chatgpt/benda/Berkedip/berkedip-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.824404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-ensiklopedia.md",
+      "title": "Misteri Berkedip dan Ensiklopedia Berbahasa Kuno",
+      "path": "chatgpt/benda/Berkedip/berkedip-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.824404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-es-krim.md",
+      "title": "Misteri Berkedip dan Es Krim Vanila",
+      "path": "chatgpt/benda/Berkedip/berkedip-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.825425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-es-teh.md",
+      "title": "Konspirasi Berkedip dan Es Teh yang Tidak Pernah Tuntas",
+      "path": "chatgpt/benda/Berkedip/berkedip-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.825425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-etalase-toko.md",
+      "title": "Misteri Berkedip di Toko Kacamata",
+      "path": "chatgpt/benda/Berkedip/berkedip-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.826462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-fairytaledongeng.md",
+      "title": "Kisah Kerajaan Berkedip dan Istana yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Berkedip/berkedip-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.826462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-fans-club.md",
+      "title": "Klub Pengamat Kedipan Tercepat di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.827494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-fenomena-pasang-surut.md",
+      "title": "Misteri Berkedip dan Pasang Surut",
+      "path": "chatgpt/benda/Berkedip/berkedip-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.827494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-film-berbiaya-murah.md",
+      "title": "Mata Berkedip dalam Dunia Film Murah",
+      "path": "chatgpt/benda/Berkedip/berkedip-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.828510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-film-kartun.md",
+      "title": "Misteri Berkedip di Dunia Kartun",
+      "path": "chatgpt/benda/Berkedip/berkedip-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.828510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-firaun-mesir.md",
+      "title": "Misteri Berkedip di Piramida Ketiga",
+      "path": "chatgpt/benda/Berkedip/berkedip-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.829523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-fosil.md",
+      "title": "Fosil yang Berkedip di Museum Kesunyian",
+      "path": "chatgpt/benda/Berkedip/berkedip-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.829523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-funitur-jenis-baru.md",
+      "title": "Revolusi Furnitur dan Seni Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.830544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-galaksi-bintang.md",
+      "title": "Galaksi Berkedip dan Misteri Mata Sang Astronom",
+      "path": "chatgpt/benda/Berkedip/berkedip-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.830544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-game-komputer.md",
+      "title": "Turnamen Berkedip Terpanjang dalam Sejarah Game",
+      "path": "chatgpt/benda/Berkedip/berkedip-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.830544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gang-kecil.md",
+      "title": "Gang Kecil dan Fenomena Berkedip yang Tidak Terkendali",
+      "path": "chatgpt/benda/Berkedip/berkedip-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.831575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Kompetisi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.831575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gas-mulia.md",
+      "title": "Seminar Berkedip dan Gas Mulia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.832583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gaun-malam.md",
+      "title": "Malam Gala dan Misteri Kedipan Tak Terhenti",
+      "path": "chatgpt/benda/Berkedip/berkedip-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.832583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gaya-hidup-alternatif.md",
+      "title": "Klub Berkedip dan Revolusi Gaya Hidup",
+      "path": "chatgpt/benda/Berkedip/berkedip-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.833613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gaya-potongan-rambut.md",
+      "title": "Misteri Saloon yang Tidak Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.833613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gedung-bertingkat.md",
+      "title": "Sekelumit Misteri Gedung Bertingkat dan Berkedip yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.834634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gelembung-sabun.md",
+      "title": "Misteri Mata Berkedip dan Gelembung Sabun",
+      "path": "chatgpt/benda/Berkedip/berkedip-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.835785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-geografi.md",
+      "title": "Misteri Kedipan dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.835785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gerakan-lambat.md",
+      "title": "Klub Lama yang Tidak Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.836809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gerhana-bulan.md",
+      "title": "Misteri Berkedip di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Berkedip/berkedip-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.836809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gerimis.md",
+      "title": "Misteri Gerimis yang Berkedip di Desa Terkutuk",
+      "path": "chatgpt/benda/Berkedip/berkedip-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.837826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gitar.md",
+      "title": "Konser Berkedip Tercepat di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.837826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Berkedip Tiga Kali",
+      "path": "chatgpt/benda/Berkedip/berkedip-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.837826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-gosip-selebriti.md",
+      "title": "Kursus Berkedip Strategis untuk Reporter Gosip",
+      "path": "chatgpt/benda/Berkedip/berkedip-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.838846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-gunung-berapi.md",
+      "title": "Sekutu Misterius di Lembah Kelopak",
+      "path": "chatgpt/benda/Berkedip/berkedip-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.838846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-halilintar.md",
+      "title": "Klub Kedip dan Halilintar",
+      "path": "chatgpt/benda/Berkedip/berkedip-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.839878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-halte-bus.md",
+      "title": "Berkedip di Halte Bus dan Misteri yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Berkedip/berkedip-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.839878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-hantu.md",
+      "title": "Misteri Berkedip dan Hantu yang Tidak Suka Diperhatikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.840894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-harapan.md",
+      "title": "Keajaiban Berkedip di Kompetisi Harapan Terbesar",
+      "path": "chatgpt/benda/Berkedip/berkedip-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.840894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-harmonika.md",
+      "title": "Misteri Harmonika dan Klub Berkedip Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.840894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-harta-karun.md",
+      "title": "Petualangan Berkedip dan Misteri Peta Kusut",
+      "path": "chatgpt/benda/Berkedip/berkedip-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.841930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-helm.md",
+      "title": "Helm Anti-Berkedip dan Konspirasi Lensa Kontak",
+      "path": "chatgpt/benda/Berkedip/berkedip-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.841930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-hewan-purba.md",
+      "title": "Misteri Berkedipnya Dinosaurus Terakhir di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.842954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-hujan-es.md",
+      "title": "Kedip yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.842954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-hukum-fisika.md",
+      "title": "Klub Berkedip dan Kecepatan Cahaya",
+      "path": "chatgpt/benda/Berkedip/berkedip-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.843986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kedipan Misterius dan Abjad yang Hilang",
+      "path": "chatgpt/benda/Berkedip/berkedip-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.843986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-hutan-lebat.md",
+      "title": "Ketika Berkedip Menjadi Mata Uang di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Berkedip/berkedip-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.845059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-hutan-yang-lebat.md",
+      "title": "Petualangan Kelopak Mata di Hutan Lebat",
+      "path": "chatgpt/benda/Berkedip/berkedip-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.845059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-ikan-asin.md",
+      "title": "Misteri Berkedip dan Ikan Asin di Desa Tepi Laut",
+      "path": "chatgpt/benda/Berkedip/berkedip-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.846061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ikan-hias.md",
+      "title": "Klub Berkedip bersama Ikan Hias",
+      "path": "chatgpt/benda/Berkedip/berkedip-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.846061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ikan-hiu.md",
+      "title": "Misteri Berkedip di Akuarium Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.846061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ikan-mas.md",
+      "title": "Misteri Berkedip dan Ikan Mas di Kolam Publik",
+      "path": "chatgpt/benda/Berkedip/berkedip-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.847531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-isi-dompet.md",
+      "title": "Dompet yang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.847531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-isi-kulkas.md",
+      "title": "Misteri Berkedip dan Kulkas Kosong",
+      "path": "chatgpt/benda/Berkedip/berkedip-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.848427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-isyarat-tangan.md",
+      "title": "Klub Rahasia di Balik Kedipan dan Gerakan Jari",
+      "path": "chatgpt/benda/Berkedip/berkedip-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.848906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-iuran-warga.md",
+      "title": "Komunitas Berkedip Terkoreografi dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Berkedip/berkedip-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.848906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-jalan-buntu.md",
+      "title": "Konspirasi Berkedip di Jalan Buntu",
+      "path": "chatgpt/benda/Berkedip/berkedip-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.848906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-jasa-pencucian.md",
+      "title": "Misteri Layanan Berkedip dan Cucian Kilat",
+      "path": "chatgpt/benda/Berkedip/berkedip-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.849909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-jejak-kaki.md",
+      "title": "Misteri Berkedip dan Jejak Kaki di Halaman Belakang",
+      "path": "chatgpt/benda/Berkedip/berkedip-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.851350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-joged-dangdut.md",
+      "title": "Kompetisi Berkedip Dangdut Tingkat Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.852420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-junk-food.md",
+      "title": "Klub Berkedip dan Misteri Junk Food yang Hilang",
+      "path": "chatgpt/benda/Berkedip/berkedip-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.853440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kabut-tebal.md",
+      "title": "Kabut Tebal dan Kompetisi Berkedip Terlama di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.854456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kacamata-baca.md",
+      "title": "Misteri Berkedip dan Kacamata Baca Sang Detektif",
+      "path": "chatgpt/benda/Berkedip/berkedip-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.855479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kacamata.md",
+      "title": "Misteri Kedipan dan Kacamata Ajaib di Kantor Pajak",
+      "path": "chatgpt/benda/Berkedip/berkedip-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.855479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kaligrafi.md",
+      "title": "Misteri Kompetisi Berkedip dan Seni Kaligrafi",
+      "path": "chatgpt/benda/Berkedip/berkedip-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.856547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kamus.md",
+      "title": "Kamus Berkedip dan Misteri Kafe Tengah Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.857571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kantin-sekolah.md",
+      "title": "Misteri Berkedip di Kantin Sekolah",
+      "path": "chatgpt/benda/Berkedip/berkedip-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.858588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Berkedip Terlarang",
+      "path": "chatgpt/benda/Berkedip/berkedip-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.859601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Kompetisi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.859601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kompetisi Berkedip Terlama Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.861084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kapal-selam.md",
+      "title": "Uji Coba Kapal Selam dan Masalah Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.862104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-karakter-NPC.md",
+      "title": "Misteri Kedipan NPC di Game Simulasi Kehidupan",
+      "path": "chatgpt/benda/Berkedip/berkedip-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.863148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Klub Berkedip Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.864463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-keadaan-distopia.md",
+      "title": "Kedipan yang Menentukan Hidup dan Mati",
+      "path": "chatgpt/benda/Berkedip/berkedip-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.865496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-keadaan-utopia.md",
+      "title": "Misteri Berkedip di Negeri Tanpa Masalah",
+      "path": "chatgpt/benda/Berkedip/berkedip-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.865496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kebahagiaan.md",
+      "title": "Kebahagiaan yang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.866599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kebijakan-pajak-baru.md",
+      "title": "Pajak Pada Kedipan dan Drama di Balik Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.867622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kebingungan.md",
+      "title": "Klub Berkedip Abadi",
+      "path": "chatgpt/benda/Berkedip/berkedip-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.868656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kebosanan.md",
+      "title": "Klub Berkedip Sepanjang Hari",
+      "path": "chatgpt/benda/Berkedip/berkedip-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.868656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kebun-sayur.md",
+      "title": "Misteri Berkedip dan Tomat yang Tiba-Tiba Tumbuh",
+      "path": "chatgpt/benda/Berkedip/berkedip-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.869949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kecambah.md",
+      "title": "Misteri Berkedip dan Kecambah di Warung Kopi Pak Joko",
+      "path": "chatgpt/benda/Berkedip/berkedip-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.870559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kedinginan.md",
+      "title": "Klub Kecanggungan Berkedip di Tengah Angin Dingin",
+      "path": "chatgpt/benda/Berkedip/berkedip-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.871095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kegalauan.md",
+      "title": "Kedipan Misterius dan Dilema Kopi Dingin",
+      "path": "chatgpt/benda/Berkedip/berkedip-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.871588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kegiatan-merambah-pantai.md",
+      "title": "Misteri Berkedip di Pantai Pasir Tidak Begitu Putih",
+      "path": "chatgpt/benda/Berkedip/berkedip-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.872069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kehabisan-persediaan.md",
+      "title": "Kiamat Logistik di Balik Frekuensi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.872556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kehausan.md",
+      "title": "Misteri Mata Berkedip yang Membuat Haus",
+      "path": "chatgpt/benda/Berkedip/berkedip-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.872556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kehidupan-santai.md",
+      "title": "Kedipan Misterius dan Sofa Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.873558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kekenyangan.md",
+      "title": "Festival Kekenyangan dan Misteri Kedipan Tak Terkendali",
+      "path": "chatgpt/benda/Berkedip/berkedip-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.873558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kelaparan.md",
+      "title": "Epidemik Berkedip dan Revolusi Sandwich",
+      "path": "chatgpt/benda/Berkedip/berkedip-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.873558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kelelawar.md",
+      "title": "Strategi Berkedip di Tengah Kekacauan Kelelawar",
+      "path": "chatgpt/benda/Berkedip/berkedip-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.875029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kelomanghermit-crab.md",
+      "title": "Rahasia Berkedip dan Kelomang yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Berkedip/berkedip-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.875451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Berkedip/berkedip-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.875451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kepanasan.md",
+      "title": "Klub Berkedip Cepat dan Misteri Pendingin Ruangan",
+      "path": "chatgpt/benda/Berkedip/berkedip-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.876355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kepiting.md",
+      "title": "Misteri Kedipan Kepiting di Pantai Senyap",
+      "path": "chatgpt/benda/Berkedip/berkedip-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.876355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang Menjadi Hakim Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.877284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-keripik.md",
+      "title": "Misteri Berkedip dan Keripik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.877768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kerupuk.md",
+      "title": "Klub Berkedip dan Kerupuk",
+      "path": "chatgpt/benda/Berkedip/berkedip-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.877768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kesepian.md",
+      "title": "Klub Orang-Orang yang Berkedip dengan Sempurna",
+      "path": "chatgpt/benda/Berkedip/berkedip-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.878770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kisah-petualangan.md",
+      "title": "Petualangan Berkedip di Tengah Anomali",
+      "path": "chatgpt/benda/Berkedip/berkedip-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.878770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kliping-berita.md",
+      "title": "Mata Berkedip dan Berita yang Meledak",
+      "path": "chatgpt/benda/Berkedip/berkedip-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.879983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-koboi.md",
+      "title": "Duel Berkedip di Padang Pasir",
+      "path": "chatgpt/benda/Berkedip/berkedip-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.879983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-koleksi-perangko.md",
+      "title": "Klub Berkedip dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.879983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kombinasi-warna.md",
+      "title": "Klub Kombinasi Warna Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.881330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-komputer-kuantum.md",
+      "title": "Berkedip dan Revolusi Komputer Kuantum",
+      "path": "chatgpt/benda/Berkedip/berkedip-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.881330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kopi-instan.md",
+      "title": "Kopi Instan dan Rahasia Berkedip Tiga Kali",
+      "path": "chatgpt/benda/Berkedip/berkedip-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.882364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kosmetik.md",
+      "title": "Revolusi Maskara dengan Instruksi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.882364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kota-bawah-tanah.md",
+      "title": "Kota Berkedip Yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Berkedip/berkedip-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.883405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Berkedip Mahal",
+      "path": "chatgpt/benda/Berkedip/berkedip-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.883405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kuda-terbang.md",
+      "title": "Misteri Berkedip dan Kuda Terbang di Ladang Stroberi",
+      "path": "chatgpt/benda/Berkedip/berkedip-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.883405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kuliner-ekstrim.md",
+      "title": "Misteri Restoran dengan Menu Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.884796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kunang-kunang.md",
+      "title": "Misteri Berkedip di Desa Kunang-Kunang",
+      "path": "chatgpt/benda/Berkedip/berkedip-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.884796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-kura-kura.md",
+      "title": "Berkedip Dua Kali untuk Kura-Kura Cepat",
+      "path": "chatgpt/benda/Berkedip/berkedip-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.885876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-kursi-yg-nyaman.md",
+      "title": "Strategi Berkedip di Kursi Nyaman",
+      "path": "chatgpt/benda/Berkedip/berkedip-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.885876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-lagu-pengantar-tidur.md",
+      "title": "Misteri Berkedip dan Lagu Pengantar Tidur di Klub Insomnia",
+      "path": "chatgpt/benda/Berkedip/berkedip-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.886910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lampu-hemat-energi.md",
+      "title": "Misteri Berkedip di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Berkedip/berkedip-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.886910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Sekejap Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.886910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-lauk-pauk.md",
+      "title": "Misteri Besar Kedipan dan Kari Ayam di Restoran Gelap",
+      "path": "chatgpt/benda/Berkedip/berkedip-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.888309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-laut-dalam.md",
+      "title": "Misteri Berkedip di Kedalaman Laut",
+      "path": "chatgpt/benda/Berkedip/berkedip-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.888309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-lelucon.md",
+      "title": "Misteri Berkedip di Kantor Kabupaten",
+      "path": "chatgpt/benda/Berkedip/berkedip-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.888309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-lemari-besi.md",
+      "title": "Teori Konspirasi Berkedip dan Lemari Besi",
+      "path": "chatgpt/benda/Berkedip/berkedip-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.889731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-libur-panjang.md",
+      "title": "Libur Panjang Ini Dikelola oleh Dewa Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.889731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Misteri Mata Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.890600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lukisan-abstrak.md",
+      "title": "Misteri Kedipan di Galeri Seni",
+      "path": "chatgpt/benda/Berkedip/berkedip-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.890600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Berkedip yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Berkedip/berkedip-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.890600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lumba-lumba.md",
+      "title": "Lumba-Lumba Yang Menyimpan Rahasia Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.892019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-lupa.md",
+      "title": "Klub Ingatan Samar di Balik Kedipan",
+      "path": "chatgpt/benda/Berkedip/berkedip-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.892019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-makan.md",
+      "title": "Restoran dengan Aturan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.892931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-makanan-fermentasi.md",
+      "title": "Rahasia Berkedip di Balik Kimchi yang Meledak",
+      "path": "chatgpt/benda/Berkedip/berkedip-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.892931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mandi.md",
+      "title": "Kekacauan di Balik Berkedip dan Bak Mandi",
+      "path": "chatgpt/benda/Berkedip/berkedip-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.893944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-manusia-masa-depan.md",
+      "title": "Revolusi Berkedip dan Akibatnya yang Menyedihkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.894688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-manusia-purba.md",
+      "title": "Misteri Berkedip dan Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Berkedip/berkedip-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.894688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-marketing.md",
+      "title": "Strategi Berkedip untuk Menjual Sabun Anti-Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.894688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-martabak.md",
+      "title": "Rahasia Berkedip Tiga Kali Sebelum Martabak Matang",
+      "path": "chatgpt/benda/Berkedip/berkedip-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.895690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mata-uang-kuno.md",
+      "title": "Misteri Berkedip dan Koin Kerajaan yang Menggigit",
+      "path": "chatgpt/benda/Berkedip/berkedip-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.895690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-matahari-terbenam.md",
+      "title": "Sekelompok Orang yang Berkedip Bersama di Tepian Matahari Terbenam",
+      "path": "chatgpt/benda/Berkedip/berkedip-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.896891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-matahari-terbit.md",
+      "title": "Rahasia Berkedip yang Mengubah Nasib Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.896891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-matematika.md",
+      "title": "Misteri Matematika di Balik Kompetisi Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.897983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-memasak.md",
+      "title": "Akademi Kuliner Mata Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.898425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-membaca-terbalik.md",
+      "title": "Klub Penggemar Berkedip Terkoreografi",
+      "path": "chatgpt/benda/Berkedip/berkedip-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.898425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-membaca.md",
+      "title": "Klub Berkedip dan Buku yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.899339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-mengantuk.md",
+      "title": "Misteri Kantuk yang Berkedip di Tengah Hari",
+      "path": "chatgpt/benda/Berkedip/berkedip-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.899820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-mengetik.md",
+      "title": "Sekretaris Berkedip dan Misteri Tombol \"Q\"",
+      "path": "chatgpt/benda/Berkedip/berkedip-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.899820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-menguap-ngantuk.md",
+      "title": "Kompetisi Berkedip Terlama di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.900727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mental-baja.md",
+      "title": "Klub Berkedip Tercepat di Timur",
+      "path": "chatgpt/benda/Berkedip/berkedip-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.900727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mikroskop.md",
+      "title": "Mikroskop Misterius dan Kompetisi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.900727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mimpi-buruk.md",
+      "title": "Misteri Kedipan yang Membawa Bencana",
+      "path": "chatgpt/benda/Berkedip/berkedip-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.902078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-mimpi.md",
+      "title": "Kafe Berkedip dan Mimpi yang Menghilang",
+      "path": "chatgpt/benda/Berkedip/berkedip-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.902078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-miniatur-hewan-plastik.md",
+      "title": "Konferensi Rahasia Tentang Berkedip dan Kuda Plastik",
+      "path": "chatgpt/benda/Berkedip/berkedip-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.903080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-minuman-non-alkohol.md",
+      "title": "Misteri Klub Berkedip Tiga Kali",
+      "path": "chatgpt/benda/Berkedip/berkedip-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.903080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-minuman-soda.md",
+      "title": "Kompetisi Berkedip dan Soda Tercepat di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.903866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-minyak-angin.md",
+      "title": "Misteri Berkedip dan Aroma Minyak Angin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berkedip/berkedip-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.904347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-monitor-CRT-hitam-putih.md",
+      "title": "Klub Misterius Berkedip CRT",
+      "path": "chatgpt/benda/Berkedip/berkedip-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.904840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-msg-monosodium-glutamat.md",
+      "title": "Misteri Resep Rahasia dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Berkedip/berkedip-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.904840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-mumi-mesir.md",
+      "title": "Misteri Berkedip dan Kebangkitan Firaun",
+      "path": "chatgpt/benda/Berkedip/berkedip-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.906081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-musik-instrumental.md",
+      "title": "Konduktor Berkedip dan Orkestra yang Bingung",
+      "path": "chatgpt/benda/Berkedip/berkedip-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.906081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-musim-gugur.md",
+      "title": "Klub Berkedip di Tengah Musim Gugur",
+      "path": "chatgpt/benda/Berkedip/berkedip-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.906081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-nada-musik.md",
+      "title": "Konser yang Hampir Membutakan Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.907257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-nafsu-makan.md",
+      "title": "Restoran Dengan Aturan Berkedip yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Berkedip/berkedip-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.907257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-nasi.md",
+      "title": "Misteri Kompetisi Berkedip dan Nasi Goreng",
+      "path": "chatgpt/benda/Berkedip/berkedip-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.908155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-naskah-kuno.md",
+      "title": "Misteri Berkedip dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.908642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-nelayan.md",
+      "title": "Misteri Nelayan yang Tidak Pernah Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.908642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-nostalgia.md",
+      "title": "Klub Berkedip dan Nostalgia yang Tak Terduga",
+      "path": "chatgpt/benda/Berkedip/berkedip-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.909644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-novel-klasik.md",
+      "title": "Misteri Mata Berkedip dan Novel yang Terlalu Klasik",
+      "path": "chatgpt/benda/Berkedip/berkedip-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.909644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-obat-batuk-sirup.md",
+      "title": "Misteri Berkedip dan Sirup Batuk Tersering di Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.909644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-obat-nyamuk.md",
+      "title": "Misteri Berkedip dan Obat Nyamuk di Desa Rimbun",
+      "path": "chatgpt/benda/Berkedip/berkedip-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.911057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-olahraga-tinju.md",
+      "title": "Klub Tinju Berkedip dan Misteri Wasit Berkumis",
+      "path": "chatgpt/benda/Berkedip/berkedip-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.911057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-otak-yang-cerdas.md",
+      "title": "Misteri Klinik Mata dan Otak yang Terlalu Pandai",
+      "path": "chatgpt/benda/Berkedip/berkedip-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.911057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Berkedip Cepat dan Pacuan Siput Listrik",
+      "path": "chatgpt/benda/Berkedip/berkedip-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.912374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-papan-reklame.md",
+      "title": "Kampanye Luar Biasa yang Mengandalkan Kedipan",
+      "path": "chatgpt/benda/Berkedip/berkedip-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.912374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-paracetamol.md",
+      "title": "Misteri Berkedip dan Efek Samping Paracetamol di Ruang Tunggu Klinik",
+      "path": "chatgpt/benda/Berkedip/berkedip-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.913561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pasar-tradisional.md",
+      "title": "Pasar, Kedipan, dan Kompetisi Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.913561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pedang-plastik.md",
+      "title": "Duel Berkedip di Taman Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.913561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pejalan-kaki.md",
+      "title": "Masalah Serius Pejalan Kaki dan Fenomena Berkedip Massal",
+      "path": "chatgpt/benda/Berkedip/berkedip-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.914561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pelangi-sore.md",
+      "title": "Rahasia Berkedip di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Berkedip/berkedip-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.914561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pembaca-berita.md",
+      "title": "Kasus Berkedip yang Mengubah Dunia Berita",
+      "path": "chatgpt/benda/Berkedip/berkedip-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.915806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-penemuan-bersejarah.md",
+      "title": "Penggalian Misteri Kelopak Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.916867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pengetahuan-trivia.md",
+      "title": "Klub Berkedip dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Berkedip/berkedip-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.916867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-penggemukan-ternak.md",
+      "title": "Peternakan Sapi yang Menyalahkan Kedipan Mata",
+      "path": "chatgpt/benda/Berkedip/berkedip-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.916867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-penghuni-apartemen.md",
+      "title": "Penghuni Apartemen yang Berkedip Terlalu Banyak",
+      "path": "chatgpt/benda/Berkedip/berkedip-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.918146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-penghuni-gua.md",
+      "title": "Kompetisi Berkedip Terpanjang di Gua Terlupakan",
+      "path": "chatgpt/benda/Berkedip/berkedip-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.918640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-penjual-kaki-lima.md",
+      "title": "Misteri Kedipan dan Si Penjual Gorengan",
+      "path": "chatgpt/benda/Berkedip/berkedip-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.918640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-penyakit-karangan.md",
+      "title": "Klinik Berkedip dan Misteri Penyakit Fiktif",
+      "path": "chatgpt/benda/Berkedip/berkedip-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.919809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-penyu.md",
+      "title": "Operasi Penyu Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.919809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-perang-makanan.md",
+      "title": "Kedipan Misterius di Kafe Perang Makanan",
+      "path": "chatgpt/benda/Berkedip/berkedip-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.919809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru dan Misteri Kedipan yang Menghebohkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.921301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-perbaikan-jalan.md",
+      "title": "Revolusi Berkedip dan Lubang Jalan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.921651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-perbaikan-rumah.md",
+      "title": "Tukang Rumah dan Misteri Berkedip Tak Berujung",
+      "path": "chatgpt/benda/Berkedip/berkedip-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.922154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Berkedip di Persimpangan Jalan Empat Belokan",
+      "path": "chatgpt/benda/Berkedip/berkedip-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.922638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-perikanan.md",
+      "title": "Misteri Kedipan Ikan di Desa Tepian Laut",
+      "path": "chatgpt/benda/Berkedip/berkedip-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.922638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-perisa-makanan-buatan.md",
+      "title": "Akademi Berkedip dan Rasa Buatan",
+      "path": "chatgpt/benda/Berkedip/berkedip-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.923552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-perjalaman-antariksa.md",
+      "title": "Kisah Kapten Satu Kali Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.924060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-perjalanan-darat.md",
+      "title": "Jalan Raya dan Rahasia Kedipan Sakral",
+      "path": "chatgpt/benda/Berkedip/berkedip-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.924060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-perjalanan-laut.md",
+      "title": "Misteri Kapal Pesiar dan Kompetisi Berkedip Paling Absurdi",
+      "path": "chatgpt/benda/Berkedip/berkedip-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.924060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-perjalanan-udara.md",
+      "title": "Petualangan Terbang dengan Berkedip Tak Terkendali",
+      "path": "chatgpt/benda/Berkedip/berkedip-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.925305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-permainan-kartu.md",
+      "title": "Strategi Berkedip dan Kartu: Panduan Mengalahkan Hidup (dan Musuh)",
+      "path": "chatgpt/benda/Berkedip/berkedip-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.926025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-permainan-sulap.md",
+      "title": "Rahasia Berkedip di Antara Trik Sulap dan Kopi Caffe Latte",
+      "path": "chatgpt/benda/Berkedip/berkedip-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.926503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-permainan-ular-tangga.md",
+      "title": "Turnamen Tangga Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.926503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-permen-coklat.md",
+      "title": "Konspirasi Berkedip dan Permen Coklat di Toko Kelontong Pak Sastro",
+      "path": "chatgpt/benda/Berkedip/berkedip-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.927505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-permen-rasa-baru.md",
+      "title": "Permen Misterius yang Membuat Orang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.927505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-persaingan-antar-kementrian.md",
+      "title": "Perang Berkedip Antar Kementerian",
+      "path": "chatgpt/benda/Berkedip/berkedip-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.928505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Berkedip dan Kejadian Tak Lazim di Peternakan Eksperimental",
+      "path": "chatgpt/benda/Berkedip/berkedip-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.928505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Berkedip dan Kacang Melati yang Menari",
+      "path": "chatgpt/benda/Berkedip/berkedip-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.928505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pesawat-antik.md",
+      "title": "Misteri Berkedip di Kokpit Pesawat Antik",
+      "path": "chatgpt/benda/Berkedip/berkedip-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.929978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pesta-tidak-jelas.md",
+      "title": "Misteri Berkedip dan Pesta Tidak Jelas",
+      "path": "chatgpt/benda/Berkedip/berkedip-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.929978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-peta-dunia.md",
+      "title": "Peta Dunia yang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.929978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-petir-menyambar.md",
+      "title": "Klub Berkedip dan Ancaman Petir Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.931712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-piano.md",
+      "title": "Misteri Berkedip dan Piano yang Tak Pernah Terdengar",
+      "path": "chatgpt/benda/Berkedip/berkedip-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.932209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pikiran.md",
+      "title": "Klub Berkedip dan Pikiran yang Tak Sengaja",
+      "path": "chatgpt/benda/Berkedip/berkedip-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.932688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang yang Hanya Terbuka dengan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.932688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-piring-terbang.md",
+      "title": "Klub Berkedip dan Piring Terbang",
+      "path": "chatgpt/benda/Berkedip/berkedip-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.933690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pisau.md",
+      "title": "Blink dan Pisau dalam Kompetisi Memotong Bawang",
+      "path": "chatgpt/benda/Berkedip/berkedip-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.933690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pistol-air.md",
+      "title": "Klub Berkedip dan Misteri Pistol Air",
+      "path": "chatgpt/benda/Berkedip/berkedip-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.933690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pizza.md",
+      "title": "Misteri Berkedip dan Pizza yang Tak Pernah Dingin",
+      "path": "chatgpt/benda/Berkedip/berkedip-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.935094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-plester-luka.md",
+      "title": "Misteri Kedipan dan Plester Luka dalam Kompetisi Kecantikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.935496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pohon-tertinggi.md",
+      "title": "Teka-Teki Pohon yang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.935982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-politik-nasional.md",
+      "title": "Politik Kedipan dan Seni Memanipulasi Wajah",
+      "path": "chatgpt/benda/Berkedip/berkedip-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.936463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pomade.md",
+      "title": "Misteri Berkedip di Salon Pomade",
+      "path": "chatgpt/benda/Berkedip/berkedip-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.936940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-poster-pengumuman.md",
+      "title": "Perang Poster Pengumuman dan Klub Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.937439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-printer-makanan-3D.md",
+      "title": "Pertemuan Rahasia di Balik Printer Makanan 3D",
+      "path": "chatgpt/benda/Berkedip/berkedip-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.937916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-procrastination.md",
+      "title": "Masalah Kehidupan yang Terlalu Bergantung pada Kedipan",
+      "path": "chatgpt/benda/Berkedip/berkedip-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.937916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-protein-shake.md",
+      "title": "Seminar Protein Shake dan Misteri Kedipan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.937916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-pupuk-kandang.md",
+      "title": "Misteri Berkedip dan Pupuk Kandang",
+      "path": "chatgpt/benda/Berkedip/berkedip-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.939259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-putri-duyung.md",
+      "title": "Misteri di Balik Berkedipnya Putri Duyung",
+      "path": "chatgpt/benda/Berkedip/berkedip-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.939259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rakit.md",
+      "title": "Klub Mata Berkedip dan Rakit Mingguan",
+      "path": "chatgpt/benda/Berkedip/berkedip-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.940260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Berkedip di Simpang Lima",
+      "path": "chatgpt/benda/Berkedip/berkedip-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.940260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Konspirasi Kedipan",
+      "path": "chatgpt/benda/Berkedip/berkedip-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.941092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-ramuan-minuman.md",
+      "title": "Ramuan Rahasia Mister Dodo",
+      "path": "chatgpt/benda/Berkedip/berkedip-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.941092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ransum-makanan.md",
+      "title": "Panduan Praktis Bertahan Hidup di Tengah Perang Ransum dan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.942095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-rasa-malas.md",
+      "title": "Klub Kedipan dan Revolusi Kebosanan",
+      "path": "chatgpt/benda/Berkedip/berkedip-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.943093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rasa-penasaran.md",
+      "title": "Misteri Berkedip yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Berkedip/berkedip-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.943093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-rasi-bintang.md",
+      "title": "Misteri Berkedipnya Rasi Bintang Scorpio",
+      "path": "chatgpt/benda/Berkedip/berkedip-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.944426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-rawa-yang-seram.md",
+      "title": "Misteri Berkedip di Rawa Lesu",
+      "path": "chatgpt/benda/Berkedip/berkedip-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.944924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-rejeki-nomplok.md",
+      "title": "Menang Lotre Karena Berkedip di Waktu yang Salah",
+      "path": "chatgpt/benda/Berkedip/berkedip-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.945537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-reklamasi-pantai.md",
+      "title": "Misteri Kedipan di Pantai Pasir Angin",
+      "path": "chatgpt/benda/Berkedip/berkedip-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.946020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rempah-rempah.md",
+      "title": "Ketika Berkedip Menentukan Takdir Sebuah Kari",
+      "path": "chatgpt/benda/Berkedip/berkedip-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.946519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rental-kendaraan-aneh.md",
+      "title": "Misteri Pelanggan yang Berkedip di Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Berkedip/berkedip-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.946999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-resep-nenek.md",
+      "title": "Resep Rahasia dan Misteri Kedipan Tak Terselesaikan",
+      "path": "chatgpt/benda/Berkedip/berkedip-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.946999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-restoran.md",
+      "title": "Restoran Bintang Lima dengan Kebijakan Berkedip Aneh",
+      "path": "chatgpt/benda/Berkedip/berkedip-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.948001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ribuan-akun-gmail.md",
+      "title": "Sekilas Tentang Berkedip dan Skema Gmail yang Tak Terduga",
+      "path": "chatgpt/benda/Berkedip/berkedip-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.948001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-robot.md",
+      "title": "Berkedip dan Robot dalam Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Berkedip/berkedip-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.948001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Peradaban Berkedip yang Nyaris Menguasai Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.949440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-rusa.md",
+      "title": "Misteri Berkedip di Hutan Pinus",
+      "path": "chatgpt/benda/Berkedip/berkedip-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.949988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sambal-pedas.md",
+      "title": "Misteri Berkedip dan Sambal Pedas di Warung Pak Raji",
+      "path": "chatgpt/benda/Berkedip/berkedip-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.950541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Berkedip Lebih Cepat dari Bayangan",
+      "path": "chatgpt/benda/Berkedip/berkedip-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.951635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sarung-tangan.md",
+      "title": "Misteri Berkedip di Klub Sarung Tangan",
+      "path": "chatgpt/benda/Berkedip/berkedip-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.951635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-science-fiction.md",
+      "title": "Mata Berkedip dan Keajaiban Teknologi",
+      "path": "chatgpt/benda/Berkedip/berkedip-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.951635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sejarah.md",
+      "title": "Misteri Kedipan Napoleon yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.953033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Berkedip Internasional untuk Supervillain Pemula",
+      "path": "chatgpt/benda/Berkedip/berkedip-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.953033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-selfie.md",
+      "title": "Klub Rahasia Berkedip dan Selfie",
+      "path": "chatgpt/benda/Berkedip/berkedip-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.953033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-semak-belukar.md",
+      "title": "Misteri Berkedip di Antara Semak Belukar",
+      "path": "chatgpt/benda/Berkedip/berkedip-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.954494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-semboyan-perusahaan.md",
+      "title": "Revolusi Berkedip dan Slogan Perusahaan",
+      "path": "chatgpt/benda/Berkedip/berkedip-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.954494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-senapan-mainan.md",
+      "title": "Kompetisi Berkedip dan Insiden Senapan Mainan",
+      "path": "chatgpt/benda/Berkedip/berkedip-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.955297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-seniman-jalanan.md",
+      "title": "Rahasia Berkedip di Balik Karya Seni Jalanan",
+      "path": "chatgpt/benda/Berkedip/berkedip-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.955297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kompetisi Berkedip Paling Bergengsi",
+      "path": "chatgpt/benda/Berkedip/berkedip-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.955297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sepatu-roda.md",
+      "title": "Kompetisi Berkedip Sepatu Roda Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.956613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sepeda-onthel.md",
+      "title": "Misteri Berkedip di Balik Sepeda Onthel",
+      "path": "chatgpt/benda/Berkedip/berkedip-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.957151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-serangan-hama.md",
+      "title": "Klub Berkedip Cepat Dan Invasi Kecoak Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.957151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-serangga.md",
+      "title": "Misteri Kedipan dan Serangga yang Terlalu Pintar",
+      "path": "chatgpt/benda/Berkedip/berkedip-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.957151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-siaran-radio.md",
+      "title": "Program Berkedip yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berkedip/berkedip-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.958618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sinar-laser.md",
+      "title": "Teknologi Luar Biasa yang Berkedip dengan Sinar Laser",
+      "path": "chatgpt/benda/Berkedip/berkedip-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.958618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-singkongubi.md",
+      "title": "Berkedip Terlalu Cepat di Tengah Ladang Ubi",
+      "path": "chatgpt/benda/Berkedip/berkedip-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.959758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sinyal-asap.md",
+      "title": "Klub Rahasia Berkedip dan Sinyal Asap",
+      "path": "chatgpt/benda/Berkedip/berkedip-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.960250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sirkus.md",
+      "title": "Misteri Berkedip di Tengah Sirkus",
+      "path": "chatgpt/benda/Berkedip/berkedip-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.960798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sistem-operasi-DOS.md",
+      "title": "Berkedip dan DOS dalam Kejadian yang Penuh Absurd",
+      "path": "chatgpt/benda/Berkedip/berkedip-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.960798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sketsa-wajah.md",
+      "title": "Misteri Berkedip dan Wajah yang Selalu Berubah",
+      "path": "chatgpt/benda/Berkedip/berkedip-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.961731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-skripsi-mahasiswa.md",
+      "title": "Skripsi Berkedip dan Fenomena Mata Mahasiswa",
+      "path": "chatgpt/benda/Berkedip/berkedip-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.962214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-soto-jenis-baru.md",
+      "title": "Misteri Soto yang Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.962214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sound-effects.md",
+      "title": "Misteri Berkedip di Balik Pintu Kantor",
+      "path": "chatgpt/benda/Berkedip/berkedip-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.962214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-spidol-warna.md",
+      "title": "Klub Berkedip dan Spidol Warna",
+      "path": "chatgpt/benda/Berkedip/berkedip-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.963217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Epik Murid SD dan Kompetisi Berkedip Terlama di Museum Kentang Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.963217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-suara-atau-jejak-hewan.md",
+      "title": "Misteri Berkedip dan Jejak Hewan di Taman Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.964558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-suara-bising.md",
+      "title": "Klub Berkedip dan Misteri Mesin Fotokopi",
+      "path": "chatgpt/benda/Berkedip/berkedip-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.964558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-suara-jangkrik.md",
+      "title": "Klub Berkedip dan Suara Jangkrik",
+      "path": "chatgpt/benda/Berkedip/berkedip-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.965362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sumber-energi.md",
+      "title": "Revolusi Berkedip Nasional",
+      "path": "chatgpt/benda/Berkedip/berkedip-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.965362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-sumpit.md",
+      "title": "Misteri Pelatihan Berkedip dan Sumpit di Akademi Pak Gunadi",
+      "path": "chatgpt/benda/Berkedip/berkedip-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.965362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sungai.md",
+      "title": "Sungai yang Berkedip Lebih Sering dari Kita",
+      "path": "chatgpt/benda/Berkedip/berkedip-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.966660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-sunyi-senyap.md",
+      "title": "Misteri Klub Berkedip Senyap",
+      "path": "chatgpt/benda/Berkedip/berkedip-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.966660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-supermarket.md",
+      "title": "Supermarket dan Konspirasi Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.967662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-supernova-bintang.md",
+      "title": "Misteri Berkedip Paling Berbahaya di Alam Semesta",
+      "path": "chatgpt/benda/Berkedip/berkedip-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.967662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-surat-dalam-botol.md",
+      "title": "Misteri Pulau Berkedip dan Surat dalam Botol",
+      "path": "chatgpt/benda/Berkedip/berkedip-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.967662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-surplus-panen.md",
+      "title": "Kebijakan Berkedip dan Panen Jagung yang Membingungkan",
+      "path": "chatgpt/benda/Berkedip/berkedip-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.969055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-suvenir-wisata.md",
+      "title": "Festival Suvenir dan Misteri Berkedip Paralel",
+      "path": "chatgpt/benda/Berkedip/berkedip-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.969055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-taman-bunga-liar.md",
+      "title": "Misteri Besar di Taman Bunga Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.969901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tambak-ikan.md",
+      "title": "Misteri Berkedip di Tambak Lele",
+      "path": "chatgpt/benda/Berkedip/berkedip-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.970387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tanaman-karnivora.md",
+      "title": "Klub Berkedip dan Tanaman yang Lapar",
+      "path": "chatgpt/benda/Berkedip/berkedip-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.971221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tanaman-langka.md",
+      "title": "Misteri Berkedip di Tengah Kebun Botani Rahasia",
+      "path": "chatgpt/benda/Berkedip/berkedip-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.972152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman yang Menyimpan Rahasia di Kedipan Terakhir",
+      "path": "chatgpt/benda/Berkedip/berkedip-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.972152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tanda-baca-tambahan.md",
+      "title": "Ketika Berkedip Jadi Tanda Alarm",
+      "path": "chatgpt/benda/Berkedip/berkedip-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.972152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tanda-tangan.md",
+      "title": "Kompetisi Berkedip Tercepat di Dunia dengan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.973632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tarian-hujan.md",
+      "title": "Klub Kedip-Kedip dan Hujan yang Tak Terkendali",
+      "path": "chatgpt/benda/Berkedip/berkedip-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.974343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tas-belanja.md",
+      "title": "Klub Berkedip dan Misteri Tas Belanja",
+      "path": "chatgpt/benda/Berkedip/berkedip-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.974343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tata-bahasa.md",
+      "title": "Klub Berkedip dan Tata Bahasa yang Misterius",
+      "path": "chatgpt/benda/Berkedip/berkedip-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.975317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-teka-teki.md",
+      "title": "Misteri Kedipan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkedip/berkedip-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.975317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-telegram.md",
+      "title": "Misteri Telegram dan Persekongkolan Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.975317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-telepati.md",
+      "title": "Klub Berkedip dan Strategi Pikiran",
+      "path": "chatgpt/benda/Berkedip/berkedip-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.976708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-telur-mata-sapi.md",
+      "title": "Rahasia Berkedip yang Mengubah Telur Mata Sapi Menjadi Bukti Konspirasi",
+      "path": "chatgpt/benda/Berkedip/berkedip-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.976708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tenaga-nuklir.md",
+      "title": "Misteri Kebetulan Berkedip dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Berkedip/berkedip-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.976708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-teropong.md",
+      "title": "Perburuan Misterius di Taman Kota",
+      "path": "chatgpt/benda/Berkedip/berkedip-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.978143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tersandung.md",
+      "title": "Kesalahan Kecil yang Membuat Besar",
+      "path": "chatgpt/benda/Berkedip/berkedip-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.978143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tidur.md",
+      "title": "Klub Tidur yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Berkedip/berkedip-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.978143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-toko-buku-loak.md",
+      "title": "Petualangan Mata Berkedip di Toko Buku Loak",
+      "path": "chatgpt/benda/Berkedip/berkedip-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.979563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tokoh-figuran.md",
+      "title": "Sebuah Misteri Berkedip di Antara Figuran",
+      "path": "chatgpt/benda/Berkedip/berkedip-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.979563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Persetujuan Berkedip yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Berkedip/berkedip-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.980572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-traktiran.md",
+      "title": "Klub Berkedip dan Traktiran Abadi",
+      "path": "chatgpt/benda/Berkedip/berkedip-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.980572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-traktor.md",
+      "title": "Traktor Berkedip dan Misteri Ladang Ubi",
+      "path": "chatgpt/benda/Berkedip/berkedip-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.981576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-trenggiling.md",
+      "title": "Misteri Berkedip dan Trenggiling yang Memutar Otak",
+      "path": "chatgpt/benda/Berkedip/berkedip-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.981576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-tulisan-sandi.md",
+      "title": "Misteri Kedipan yang Membawa Bencana",
+      "path": "chatgpt/benda/Berkedip/berkedip-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.982757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-turis-dari-planet-lain.md",
+      "title": "Panduan Wisata Intergalaksi dan Masalah Berkedip yang Fatal",
+      "path": "chatgpt/benda/Berkedip/berkedip-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.983238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Insiden Berkedip yang Tak Terduga",
+      "path": "chatgpt/benda/Berkedip/berkedip-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.983722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-ukiran-tangan.md",
+      "title": "Misteri Museum dan Kedipan Tangan Ukiran",
+      "path": "chatgpt/benda/Berkedip/berkedip-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.983722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-vampir.md",
+      "title": "Klub Kedip dan Vampir yang Malang",
+      "path": "chatgpt/benda/Berkedip/berkedip-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.984707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-vitamin-C.md",
+      "title": "Klub Berkedip dan Konspirasi Jeruk",
+      "path": "chatgpt/benda/Berkedip/berkedip-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.985204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-waktu.md",
+      "title": "Petualangan Berkedip dan Jam Waktu yang Saling Membenci",
+      "path": "chatgpt/benda/Berkedip/berkedip-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.985204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-warung-pojok.md",
+      "title": "Warung Pojok dan Fenomena Berkedip yang Tidak Biasa",
+      "path": "chatgpt/benda/Berkedip/berkedip-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.986225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Berkedip Bulan Purnama",
+      "path": "chatgpt/benda/Berkedip/berkedip-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.987242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-wisata-alam.md",
+      "title": "Misteri Berkedip dan Pendakian Bukit Kembar",
+      "path": "chatgpt/benda/Berkedip/berkedip-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.987766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-wisata-kota.md",
+      "title": "Berkedip dan Wisata Kota yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berkedip/berkedip-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.987766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-zebra.md",
+      "title": "Zebra yang Tidak Bisa Berkedip",
+      "path": "chatgpt/benda/Berkedip/berkedip-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.989257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkedip-zombie.md",
+      "title": "Misteri Berkedip di Tengah Serangan Zombie",
+      "path": "chatgpt/benda/Berkedip/berkedip-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.989257+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1737,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1737,
+  "lastUpdated": "2025-05-09T03:20:46.201160+00:00"
+}

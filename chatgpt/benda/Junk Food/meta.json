@@ -1,0 +1,3512 @@
+{
+  "name": "Junk Food",
+  "path": "chatgpt/benda/Junk Food",
+  "files": [
+    {
+      "name": "junk-food-Ayam.md",
+      "title": "Ayam Goreng yang Mengubah Dunia Fast Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.785462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Balon-Udara.md",
+      "title": "Festival Junk Food dan Balon Udara di Langit Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.787205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Keripik Kentang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.788212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Bantal-Guling.md",
+      "title": "Strategi Bantal Guling dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.788212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Batu-Bata.md",
+      "title": "Revolusi Cepat Saji di Tepi Dinding Bata",
+      "path": "chatgpt/benda/Junk Food/junk-food-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.789221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Bawang-Putih.md",
+      "title": "Restoran Cepat Saji yang Takut Vampir",
+      "path": "chatgpt/benda/Junk Food/junk-food-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.789700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Bebek.md",
+      "title": "Misteri Bebek dan Kentang Goreng di Tepi Danau",
+      "path": "chatgpt/benda/Junk Food/junk-food-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.789700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Beras.md",
+      "title": "Persekutuan Rahasia Beras dan Junk Food di Dunia Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.790713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Botol-Kaca.md",
+      "title": "Perang Keripik Kentang dan Botol Kaca yang Terlalu Jujur",
+      "path": "chatgpt/benda/Junk Food/junk-food-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.790713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Buku-Catatan.md",
+      "title": "Konspirasi Burger Misterius dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.791725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Bunga-Mawar.md",
+      "title": "Misteri Burger Mawar dan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.792363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Cendol.md",
+      "title": "Konspirasi Cendol di Balik Burger Raksasa",
+      "path": "chatgpt/benda/Junk Food/junk-food-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.792363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Cermin.md",
+      "title": "Misteri Saus Keju di Balik Cermin",
+      "path": "chatgpt/benda/Junk Food/junk-food-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.793271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Cokelat-Batangan.md",
+      "title": "Konspirasi Rahasia di Balik Junk Food dan Cokelat Batangan",
+      "path": "chatgpt/benda/Junk Food/junk-food-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.793271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Daftar-belanja.md",
+      "title": "Petualangan Epik di Lorong Supermarket",
+      "path": "chatgpt/benda/Junk Food/junk-food-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.794241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Junk Food dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Junk Food/junk-food-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.794241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Donat.md",
+      "title": "Konspirasi Donat di Balik Festival Junk Food Tahunan",
+      "path": "chatgpt/benda/Junk Food/junk-food-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.794241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Drama-Radio.md",
+      "title": "Drama Kentang Goreng dan Siaran Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.795729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Ember-air.md",
+      "title": "Kebangkitan Kerajaan Junk Food dan Ember Kebenaran",
+      "path": "chatgpt/benda/Junk Food/junk-food-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.796953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Gamelan.md",
+      "title": "Festival Burger Gamelan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.797482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Gelas.md",
+      "title": "Gelas Ajaib dan Konferensi Junk Food Sedunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.797962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Gudang.md",
+      "title": "Gudang Rahasia dan Revolusi Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.798562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Halaman-rumah.md",
+      "title": "Misteri Burger dan Barbeku di Halaman Rumah",
+      "path": "chatgpt/benda/Junk Food/junk-food-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.799131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Ikan-tuna.md",
+      "title": "Konspirasi Tuna dalam Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.799627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Jalan-Setapak.md",
+      "title": "Misteri Keripik Kentang di Jalan Setapak",
+      "path": "chatgpt/benda/Junk Food/junk-food-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.799627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Jam-Dinding.md",
+      "title": "Jam Dinding dan Cheeseburger yang Menentukan Nasib",
+      "path": "chatgpt/benda/Junk Food/junk-food-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.800628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Jendela.md",
+      "title": "Rahasia di Balik Jendela Drive-Thru",
+      "path": "chatgpt/benda/Junk Food/junk-food-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.800628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Jeruk.md",
+      "title": "Sebuah Kompetisi Kuliner yang Tak Disangka",
+      "path": "chatgpt/benda/Junk Food/junk-food-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.801641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kacang.md",
+      "title": "Keajaiban Mesin Penjual Otomatis Junk Food Kacang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.801641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kalkulator.md",
+      "title": "Misteri Burger Jumbo dan Kalkulator Ajaib",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.803147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kambing.md",
+      "title": "Kambing Nugget dan Konspirasi Burger Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.803147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kasur.md",
+      "title": "Misteri Kompetisi Kasur dan Nugget Ayam Terbaik",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.804149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kebun-binatang.md",
+      "title": "Rahasia di Balik Burger Gajah dan Pizza Panda",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.804530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Keju.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/benda/Junk Food/junk-food-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.804530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kendi-Tanah-Liat.md",
+      "title": "Junk Food dan Revolusi Kendi Tanah Liat",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.805742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kentang-Goreng.md",
+      "title": "Komite Kentang Goreng dan Misteri Saingan Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.805742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kerajinan-tangan.md",
+      "title": "Seni Menggoreng dan Merangkai: Lomba Kerajinan dari Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.806745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Keranjang.md",
+      "title": "Keranjang Misi Rahasia di Tengah Festival Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.807262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kereta-Api.md",
+      "title": "Misteri Burger Ekspres dan Kereta Api",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.807761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Kertas.md",
+      "title": "Restoran Cepat Saji dan Teknologi Cetak Tercepat",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.808355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kipas-Angin.md",
+      "title": "Konferensi Prasmanan Angin: Revolusi Junk Food dan Kipas Angin",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.808355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kopi-Bubuk.md",
+      "title": "Misteri di Balik Restoran Cepat Saji dan Kopi Bubuk",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.809267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Korek-Api.md",
+      "title": "Misteri Paket Kentang Goreng dan Korek Api yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.809267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kue-lebaran.md",
+      "title": "Kompetisi Junk Food dan Kue Lebaran: Perang Cita Rasa yang Aneh",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.809267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Kunci-Gembok.md",
+      "title": "Gembok Rasa dan Rahasia di Balik Nugget Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.809267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Lampu-Minyak.md",
+      "title": "Festival Junk Food dan Lampu Minyak",
+      "path": "chatgpt/benda/Junk Food/junk-food-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.811166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Lem-Uhu.md",
+      "title": "Revolusi Kuliner Klub Lem dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.811166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Lilin.md",
+      "title": "Festival Lilin dan Burger Terbesar di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.812075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Lonceng.md",
+      "title": "Kompetisi Kebisingan dan Kalori di Festival Lonceng",
+      "path": "chatgpt/benda/Junk Food/junk-food-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.812821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Madu-Murni.md",
+      "title": "Madu Murni dan Junk Food: Revolusi di Dunia Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.812821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Mainan-Anak-anak.md",
+      "title": "Strategi Rahasia di Balik Kerajaan Nugget Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.813840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Mangga.md",
+      "title": "Mangga Misterius di Balik Junk Food Revolusioner",
+      "path": "chatgpt/benda/Junk Food/junk-food-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.813840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Meja.md",
+      "title": "Meja, Junk Food, dan Sebuah Konspirasi Rahasia di Balik Keripik Kentang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.814865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Menu-sarapan.md",
+      "title": "Revolusi Sarapan di Restoran Junk Food Paling Diperdebatkan di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.814865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Mie-Instan.md",
+      "title": "Perjanjian Rahasia di Balik Mie Instan dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.816020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Nanas-Kaleng.md",
+      "title": "Misteri Kompetisi Burger Dan Nanas Kaleng Tahun Ini",
+      "path": "chatgpt/benda/Junk Food/junk-food-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.816521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Nyamuk.md",
+      "title": "Kejadian Luar Biasa di Restoran Cepat Saji Nyamuk Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.817061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Obeng.md",
+      "title": "Misteri Junk Food dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.817061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Oreo.md",
+      "title": "Konspirasi Oreo dan Misteri Saus Keju yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.817061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Pakan-Ternak.md",
+      "title": "Perusahaan yang Menjual Burger untuk Sapi dan Kentang Goreng untuk Ayam",
+      "path": "chatgpt/benda/Junk Food/junk-food-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.818524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Paku.md",
+      "title": "Warisan Misterius Paku dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.818524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Panci.md",
+      "title": "Revolusi Panci dan Junk Food di Tangan Chef Surya",
+      "path": "chatgpt/benda/Junk Food/junk-food-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.819677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Patung.md",
+      "title": "Kompetisi Makanan Cepat Saji dan Estetika Batu Marmer",
+      "path": "chatgpt/benda/Junk Food/junk-food-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.819677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Pelelangan.md",
+      "title": "Lelang Burger Terakhir di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.820787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Permen-Karet.md",
+      "title": "Revolusi Fast Food dan Insiden Permen Karet Tak Terduga",
+      "path": "chatgpt/benda/Junk Food/junk-food-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.821369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Piring.md",
+      "title": "Revolusi Piring Konseptual di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.821933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Pisang.md",
+      "title": "Pisang Goreng di Tengah Kerajaan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.822515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Pohon-kelapa.md",
+      "title": "Misteri Kentang Goreng dan Pohon Kelapa yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Junk Food/junk-food-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.822515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Roti-Bakar.md",
+      "title": "Hidangan Misterius di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Junk Food/junk-food-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.823435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Roti-Tawar.md",
+      "title": "Pertemuan Rahasia Klub Roti Tawar dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.823435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sabun.md",
+      "title": "Rahasia Sabun Goreng dan Revolusi Kuliner Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.823435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sandal-Jepit.md",
+      "title": "Kompetisi Sandal Jepit dan Burger Terbang",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.824985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sapi.md",
+      "title": "Sapi, Burger, dan Revolusi Lingkaran Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.825502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Sapu-Lidi.md",
+      "title": "Junk Food dan Sapu Lidi dalam Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.826003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Selai-Kacang.md",
+      "title": "Operasi Rahasia Selai Kacang di Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.826554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Selang-Air.md",
+      "title": "Kompetisi Junk Food dan Selang Air di Taman Surya",
+      "path": "chatgpt/benda/Junk Food/junk-food-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.827133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Semangka.md",
+      "title": "Misteri Kompetisi Junk Food dan Semangka",
+      "path": "chatgpt/benda/Junk Food/junk-food-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.827722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sendok-garpu.md",
+      "title": "Konferensi Sendok dan Garpu Melawan Invasi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.827722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Sepatu.md",
+      "title": "Sepatu Lari dan Kentang Goreng: Revolusi Gaya Hidup",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.828988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Setrika.md",
+      "title": "Kompetisi Setrika Junk Food yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.829489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sikat-Gigi.md",
+      "title": "Dilema Sikat Gigi dan Junk Food di Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.830038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sisir.md",
+      "title": "Misteri Burger Sisir dan Kompetisi Pelanggan Lapar",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.830671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sofa.md",
+      "title": "Pengakuan Sofa dan Kebiasaan Junk Food yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.830671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Sosis.md",
+      "title": "Sosis dan Revolusi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.831857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Sprei.md",
+      "title": "Misteri Besar Sprei dan Junk Food di Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.831857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Susu-Kaleng.md",
+      "title": "Kompetisi Kuliner Junk Food dengan Sentuhan Susu Kaleng",
+      "path": "chatgpt/benda/Junk Food/junk-food-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.832994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Tanaman-hias.md",
+      "title": "Revolusi Junk Food dan Tanaman Hias di Kafe Pak Darman",
+      "path": "chatgpt/benda/Junk Food/junk-food-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.832994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Tas-Sekolah.md",
+      "title": "Operasi Rahasia Tas dan Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.834069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Teh-Hijau.md",
+      "title": "Strategi Rahasia Kejujuran di Balik Junk Food dan Teh Hijau",
+      "path": "chatgpt/benda/Junk Food/junk-food-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.835207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Telur-Asin.md",
+      "title": "Revolusi Telur Asin dan Burger Jumbo: Sebuah Drama Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.835729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Tempe-Bacem.md",
+      "title": "Misteri Kompetisi Junk Food dan Tempe Bacem",
+      "path": "chatgpt/benda/Junk Food/junk-food-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.836302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Terompet.md",
+      "title": "Festival Terompet dan Burger Jumbo",
+      "path": "chatgpt/benda/Junk Food/junk-food-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.836867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.836867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Uang-receh.md",
+      "title": "Misteri Burger Kembalian Lima Ratus Perak",
+      "path": "chatgpt/benda/Junk Food/junk-food-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.836867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-Udang-Goreng.md",
+      "title": "Udang Goreng dan Konsorsium Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.838410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Wortel.md",
+      "title": "Diet Misterius di Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.838963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-Yoghurt.md",
+      "title": "Perang Dingin di Dunia Kuliner Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.839564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-action-figure.md",
+      "title": "Operasi Rahasia di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.840128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-akrobat.md",
+      "title": "Sirkus Kalori dan Keajaiban Gorengan",
+      "path": "chatgpt/benda/Junk Food/junk-food-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.840668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-akuarium.md",
+      "title": "Misteri Akuarium Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.840668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-album-foto.md",
+      "title": "Rahasia Di Balik Album Foto dan Bau Burger yang Tak Pernah Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.840668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-alien-miskroskopis.md",
+      "title": "Invasi Mikro yang Mengubah Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.842076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-alternatif-dari-internet.md",
+      "title": "Revolusi Burger Pixel",
+      "path": "chatgpt/benda/Junk Food/junk-food-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.842777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-alun-alun.md",
+      "title": "Misteri Burger Raksasa di Alun-Alun Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.842777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-alur-cerita.md",
+      "title": "Persidangan Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.843732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-anggota-DPR.md",
+      "title": "Konspirasi Keripik Rapat dan Reformasi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.844458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-angin-ribut.md",
+      "title": "Kompetisi Burger di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Junk Food/junk-food-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.845026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-angin.md",
+      "title": "Persekongkolan Rahasia Antara Junk Food dan Angin",
+      "path": "chatgpt/benda/Junk Food/junk-food-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.845026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-anjing-laut.md",
+      "title": "Anjing Laut di Balik Revolusi Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.846141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-arsip-digital.md",
+      "title": "Arsip Rahasia Nugget Ayam Terbaik di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.846141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-arsip-rahasia.md",
+      "title": "Operasi Rahasia Burger Kejutan",
+      "path": "chatgpt/benda/Junk Food/junk-food-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.847143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-asam-cuka.md",
+      "title": "Akademi Kuliner Junk Food dan Asam Cuka",
+      "path": "chatgpt/benda/Junk Food/junk-food-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.847786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-asuransi-yang-tidak-umum.md",
+      "title": "Polis Rasa Keju: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Junk Food/junk-food-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.847786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-audisi-superhero.md",
+      "title": "Audisi Superhero dan Burger yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.847786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-awan-mendung.md",
+      "title": "Misteri Junk Food dan Awan Mendung di Kota Wagelaseh",
+      "path": "chatgpt/benda/Junk Food/junk-food-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.849146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ayam-goreng.md",
+      "title": "Konspirasi Ayam Goreng dan Saus Misterius di Balik Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.849707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-badai-salju.md",
+      "title": "Kompetisi Junk Food di Tengah Badai Salju",
+      "path": "chatgpt/benda/Junk Food/junk-food-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.849707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bajak-laut.md",
+      "title": "Bajak Laut dan Kontroversi Nugget Ayam Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.849707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-baju-baru.md",
+      "title": "Menu Selebriti dan Baju Seharga Galaksi",
+      "path": "chatgpt/benda/Junk Food/junk-food-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.851166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-baju-bekas.md",
+      "title": "Revolusi di Toko Baju Bekas dan Burger Unik",
+      "path": "chatgpt/benda/Junk Food/junk-food-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.851731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-baju-hazmat.md",
+      "title": "Operasi Rahasia Burger Nuklir",
+      "path": "chatgpt/benda/Junk Food/junk-food-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.852301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bakso.md",
+      "title": "Misteri Bakso Berkeju di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.852903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-balsem-gosok.md",
+      "title": "Petualangan Junk Food dan Balsem Gosok di Balik Dapur Tersembunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.853429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-banjir.md",
+      "title": "Bencana Gorengan dan Banjir yang Tak Terduga",
+      "path": "chatgpt/benda/Junk Food/junk-food-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.853429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Bisnis Rahasia di Balik Kentang Goreng Tak Pernah Layu dan Kacamata Membesar untuk Semut",
+      "path": "chatgpt/benda/Junk Food/junk-food-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.853429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-barang-retro.md",
+      "title": "Kompetisi Gaya Retro dengan Hadiah Junk Food Tak Terduga",
+      "path": "chatgpt/benda/Junk Food/junk-food-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.854886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-barang-teraneh-yang-dijual-online.md",
+      "title": "Operasi Rahasia Cheetos Rasa Wasabi dan Gaun Berlampu LED",
+      "path": "chatgpt/benda/Junk Food/junk-food-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.854886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bayangan.md",
+      "title": "Rahasia Bayangan Junk Food yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.856155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bedak-talkum.md",
+      "title": "Kompetisi Kuliner Teraneh Sedunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.856155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bekal-makanan.md",
+      "title": "Revolusi Bekal Kantoran dan Misteri Nugget Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.857378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bekal-piknik.md",
+      "title": "Piknik di Dunia Tanpa Saus",
+      "path": "chatgpt/benda/Junk Food/junk-food-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.857931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-belalang.md",
+      "title": "Restoran Cepat Saji dan Revolusi Belalang",
+      "path": "chatgpt/benda/Junk Food/junk-food-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.858523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-belanja-bulanan.md",
+      "title": "Sebuah Keranjang Belanja dan Revolusi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.859024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-benda-luar-angkasa-supermassive.md",
+      "title": "Burger Raksasa di Tengah Alam Semesta",
+      "path": "chatgpt/benda/Junk Food/junk-food-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.859024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-berenang.md",
+      "title": "Kompetisi Renang Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.860158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-berita-dunia.md",
+      "title": "Sosis Misterius dan Konspirasi Berita Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.860618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-berjalan-mundur.md",
+      "title": "Revolusi Berjalan Mundur dan Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.861129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-berkedip.md",
+      "title": "Kompetisi Berkedip Paling Lambat di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.861129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-berkemah.md",
+      "title": "Misteri Kentang Goreng di Perkemahan",
+      "path": "chatgpt/benda/Junk Food/junk-food-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.862097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-berkeringat.md",
+      "title": "Kompetisi Kebugaran Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.862608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-berlari.md",
+      "title": "Perlombaan Lari Cepat Menembus Kalori",
+      "path": "chatgpt/benda/Junk Food/junk-food-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.863163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bernyanyi.md",
+      "title": "Konser Musik dan Kentang Goreng Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.863163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan dan Mitos Keripik Tak Terbatas",
+      "path": "chatgpt/benda/Junk Food/junk-food-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.863163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bersin.md",
+      "title": "Rahasia Burger yang Membuat Orang Bersin",
+      "path": "chatgpt/benda/Junk Food/junk-food-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.864651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-beruang.md",
+      "title": "Strategi Rahasia Beruang dan Junk Food di Taman Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.865177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bicara-cepat.md",
+      "title": "Festival Debate Burger Tercepat di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.865177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bintang-jatuh.md",
+      "title": "Ketika Bintang Jatuh Mendarat di Festival Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.866185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bintang-laut.md",
+      "title": "Revolusi Burger Bintang Laut di Sebuah Kota Pinggir Pantai",
+      "path": "chatgpt/benda/Junk Food/junk-food-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.866745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-biografi.md",
+      "title": "Biografi Raja Burger yang Tak Tertandingi",
+      "path": "chatgpt/benda/Junk Food/junk-food-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.867409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bioluminescence.md",
+      "title": "Restoran Cahaya Gorengan: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.867409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-biskuit.md",
+      "title": "Misteri Biskuit Terlarang dan Keripik Pengkhianat",
+      "path": "chatgpt/benda/Junk Food/junk-food-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.868655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bisnis-kripto-abal-abal.md",
+      "title": "Burgercoin dan Kejayaan Bisnis Kripto Abal-Abal",
+      "path": "chatgpt/benda/Junk Food/junk-food-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.868655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bola-plastik.md",
+      "title": "Klub Rahasia Bola Plastik dan Burger Cinta",
+      "path": "chatgpt/benda/Junk Food/junk-food-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.868655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-bonus-pembelian.md",
+      "title": "Restoran dan Bonus Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Junk Food/junk-food-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.870163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Junk Food di Balik Layar Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.870736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-buah-labu.md",
+      "title": "Konspirasi Labu di Balik Burger Keju Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.871530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-buah-segar.md",
+      "title": "Perang Snek: Junk Food vs Pasukan Buah Segar",
+      "path": "chatgpt/benda/Junk Food/junk-food-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.871530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-budaya-amerika-americana.md",
+      "title": "Festival Burger dan Misteri Cita Rasa",
+      "path": "chatgpt/benda/Junk Food/junk-food-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.872460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-budaya-jepang.md",
+      "title": "Rahasia Takoyaki Burger yang Mencetuskan Perang Kudapan",
+      "path": "chatgpt/benda/Junk Food/junk-food-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.872460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-budaya-mesir-kuno.md",
+      "title": "Misteri Burger Firaun yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.872460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Burger Mesopotamia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.873905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-budaya-viking.md",
+      "title": "Saga Keripik Kentang dan Perjanjian Laut Utara",
+      "path": "chatgpt/benda/Junk Food/junk-food-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.873905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Cara Memakan Burger yang Benar",
+      "path": "chatgpt/benda/Junk Food/junk-food-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.875055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-bulan-purnama.md",
+      "title": "Konspirasi Misterius di Balik Keju Leleh Mematikan",
+      "path": "chatgpt/benda/Junk Food/junk-food-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.875572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-burung-bangau.md",
+      "title": "Bangau dan Perang Burger: Kisah Junk Food Terbaik Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.876076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-burung-merak.md",
+      "title": "Festival Junk Food dan Burung Merak",
+      "path": "chatgpt/benda/Junk Food/junk-food-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.877093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati dan Burger Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.877594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-burung-pemakan-bangkai.md",
+      "title": "Operasi Rahasia Burung Pemakan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.877594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-burung-unta.md",
+      "title": "Lomba Lari Junk Food dan Burung Unta",
+      "path": "chatgpt/benda/Junk Food/junk-food-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.877594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-cabai.md",
+      "title": "Persekutuan Rahasia Pecinta Cabai dan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.879059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-catatan-kecil.md",
+      "title": "Catatan Rahasia di Balik Bungkus Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.879059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-cegukan.md",
+      "title": "Pesta Cegukan di Restoran Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.880661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Cincin Bawang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.880661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-cerita-pendek.md",
+      "title": "Warung Burger yang Membingungkan",
+      "path": "chatgpt/benda/Junk Food/junk-food-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.881779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-cerobong-asap.md",
+      "title": "Revolusi Junk Food dan Cerobong Asap",
+      "path": "chatgpt/benda/Junk Food/junk-food-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.881779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kentang Goreng: Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.881779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-danau.md",
+      "title": "Festival Junk Food dan Misteri Danau Gulali",
+      "path": "chatgpt/benda/Junk Food/junk-food-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.882782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-daur-ulang.md",
+      "title": "Revolusi Burger Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.882782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-desain-font.md",
+      "title": "Misteri Font Rahasia di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.884168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-desain-logo.md",
+      "title": "Perang Logo di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.884779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-dinding-tembok.md",
+      "title": "Rahasia Saus Rahasia di Balik Dinding",
+      "path": "chatgpt/benda/Junk Food/junk-food-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.884779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-donasisumbangan.md",
+      "title": "Revolusi Donasi di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.885725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-dosen-filsafat.md",
+      "title": "Filosofi Hamburger dan Teori Saus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.886229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-drama-berseri.md",
+      "title": "Perang Burger di Kota Mini",
+      "path": "chatgpt/benda/Junk Food/junk-food-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.886229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-drama-sekolah.md",
+      "title": "Festival Keripik Kentang dan Misteri Klub Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.887221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-drum-alat-musik.md",
+      "title": "Rahasia Resep Drumstick Burger yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.887221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ekonomi-global.md",
+      "title": "Konspirasi Nugget Ayam dan Ekonomi Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.888253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-ensiklopedia.md",
+      "title": "Ensiklopedia Nasional dan Misi Rahasia Membuat Burger Terbesar",
+      "path": "chatgpt/benda/Junk Food/junk-food-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.888824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-es-krim.md",
+      "title": "Kompetisi Es Krim dan Junk Food Teraneh di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.889390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-es-teh.md",
+      "title": "Kompetisi Kuliner Junk Food dan Es Teh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.889980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-etalase-toko.md",
+      "title": "Misteri Junk Food di Etalase Toko",
+      "path": "chatgpt/benda/Junk Food/junk-food-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.890484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-fairytaledongeng.md",
+      "title": "Kerajaan Burger dan Kentang Goreng yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.891027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-fans-club.md",
+      "title": "Klub Rahasia Penggemar Keripik Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.891027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-fenomena-pasang-surut.md",
+      "title": "Ketika Burger Melawan Pasang Surut",
+      "path": "chatgpt/benda/Junk Food/junk-food-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.892256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-film-berbiaya-murah.md",
+      "title": "Junk Food dan Film Berbiaya Murah yang Mengecoh Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.892256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-film-kartun.md",
+      "title": "Kompetisi Chef Junk Food dan Misteri Film Kartun yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.892256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-firaun-mesir.md",
+      "title": "Rahasia Junk Food Firaun Mesir",
+      "path": "chatgpt/benda/Junk Food/junk-food-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.893769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-fosil.md",
+      "title": "Misteri Nugget Ayam dan Fosil Megalodon",
+      "path": "chatgpt/benda/Junk Food/junk-food-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.893769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-funitur-jenis-baru.md",
+      "title": "Sofa Ketoprak dan Burger yang Mengubah Hidup",
+      "path": "chatgpt/benda/Junk Food/junk-food-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.894771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-galaksi-bintang.md",
+      "title": "Warung Burger di Tengah Galaksi",
+      "path": "chatgpt/benda/Junk Food/junk-food-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.894771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-game-komputer.md",
+      "title": "Persekutuan Rahasia Pemain Game dan Burger Meleleh",
+      "path": "chatgpt/benda/Junk Food/junk-food-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.894771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-gang-kecil.md",
+      "title": "Operasi Rahasia Keripik Kentang dan Kode Saus Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.896166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-garam-himalaya.md",
+      "title": "Revolusi Snack Garam Himalaya",
+      "path": "chatgpt/benda/Junk Food/junk-food-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.896166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gas-mulia.md",
+      "title": "Misteri Camilan Neon di Laboratorium Kimia",
+      "path": "chatgpt/benda/Junk Food/junk-food-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.897412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gaun-malam.md",
+      "title": "Malam Gala dan Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.897412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-gaya-hidup-alternatif.md",
+      "title": "Revolusi Donat dan Kebangkitan Komunitas Vegan Tak Lazim",
+      "path": "chatgpt/benda/Junk Food/junk-food-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.898600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gaya-potongan-rambut.md",
+      "title": "Rahasia di Balik Burger dan Potongan Rambut Segitiga",
+      "path": "chatgpt/benda/Junk Food/junk-food-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.899196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-gedung-bertingkat.md",
+      "title": "Burger yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Junk Food/junk-food-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.899196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gelembung-sabun.md",
+      "title": "Revolusi Junk Food dan Gelembung Sabun di Taman Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.900198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-geografi.md",
+      "title": "Misteri Burger Gunung Merapi",
+      "path": "chatgpt/benda/Junk Food/junk-food-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.900724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gerakan-lambat.md",
+      "title": "Filosofi Burger dan Perlombaan Gerak Lambat",
+      "path": "chatgpt/benda/Junk Food/junk-food-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.900724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Rahasia Burger Terbesar di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.900724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gerimis.md",
+      "title": "Gerimis Makanan Cepat Saji di Tengah Kompetisi Paling Gila",
+      "path": "chatgpt/benda/Junk Food/junk-food-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.902135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gitar.md",
+      "title": "Festival Junk Rock di Tengah Padang Garing",
+      "path": "chatgpt/benda/Junk Food/junk-food-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.902135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-golf-atau-olahraga-mahal-lain.md",
+      "title": "Sandwich Mewah yang Membawa Bencana",
+      "path": "chatgpt/benda/Junk Food/junk-food-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.903362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-gosip-selebriti.md",
+      "title": "Rahasia Nugget Ayam dan Skandal Selebriti yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.903967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-gunung-berapi.md",
+      "title": "Festival Sosis Lava di Tengah Kehancuran",
+      "path": "chatgpt/benda/Junk Food/junk-food-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.904485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-halilintar.md",
+      "title": "Restoran Cepat Saji di Tengah Badai Halilintar",
+      "path": "chatgpt/benda/Junk Food/junk-food-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.904995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-halte-bus.md",
+      "title": "Halte Bus dan Teori Konspirasi Nugget Ayam",
+      "path": "chatgpt/benda/Junk Food/junk-food-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.905575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-hantu.md",
+      "title": "Misteri Burger di Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.906132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-harapan.md",
+      "title": "Akademi Impian Junk Food dan Misi Kentang Goreng Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.906132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-harmonika.md",
+      "title": "Kompetisi Harmoni Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.907365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-harta-karun.md",
+      "title": "Misteri Peta Nugget Berlapis Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.907365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-helm.md",
+      "title": "Helm Anti-Tetes dan Misteri Cheetos Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.907365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-hewan-purba.md",
+      "title": "Restoran Cepat Saji Zaman Kapur",
+      "path": "chatgpt/benda/Junk Food/junk-food-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.908962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-hujan-es.md",
+      "title": "Rahasia Di Balik Hujan Es dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.909509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-hukum-fisika.md",
+      "title": "Perang Burger dan Hukum Kekekalan Energi",
+      "path": "chatgpt/benda/Junk Food/junk-food-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.910020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Junk Food dan Alfabet Baru",
+      "path": "chatgpt/benda/Junk Food/junk-food-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.910020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-hutan-lebat.md",
+      "title": "Operasi Rahasia Nugget Hutan",
+      "path": "chatgpt/benda/Junk Food/junk-food-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.910020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-hutan-yang-lebat.md",
+      "title": "Petualangan Roti Lapis di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Junk Food/junk-food-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.911575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ikan-asin.md",
+      "title": "Restoran Fast Food Paling Misterius di Kota Ini",
+      "path": "chatgpt/benda/Junk Food/junk-food-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.911575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ikan-hias.md",
+      "title": "Akibat Fatal Kompetisi Burger dan Akuarium",
+      "path": "chatgpt/benda/Junk Food/junk-food-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.911575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ikan-hiu.md",
+      "title": "Rahasia Burger Terbesar di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.912782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-ikan-mas.md",
+      "title": "Restoran Cepat Saji dan Kompetisi Ikan Mas Tercepat",
+      "path": "chatgpt/benda/Junk Food/junk-food-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.912782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-isi-dompet.md",
+      "title": "Junk Food dan Dompet yang Melarikan Diri",
+      "path": "chatgpt/benda/Junk Food/junk-food-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.914144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-isi-kulkas.md",
+      "title": "Persekongkolan Mayones dan Keripik di Malam Sunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.914144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-isyarat-tangan.md",
+      "title": "Rahasia Burger Rahasia yang Tersembunyi di Balik Jari",
+      "path": "chatgpt/benda/Junk Food/junk-food-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.915091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-iuran-warga.md",
+      "title": "Festival Junk Food dan Iuran Warga yang Tak Terlupakan",
+      "path": "chatgpt/benda/Junk Food/junk-food-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.915660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-jalan-buntu.md",
+      "title": "Misteri Nugget Ayam di Ujung Jalan",
+      "path": "chatgpt/benda/Junk Food/junk-food-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.916248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-jasa-pencucian.md",
+      "title": "Revolusi Mesin Cuci dan Keju Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.916826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Toko Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.916826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Junk Food Festival yang Dramatis",
+      "path": "chatgpt/benda/Junk Food/junk-food-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.916826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kabut-tebal.md",
+      "title": "Kabut Misterius di Festival Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.918406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kacamata-baca.md",
+      "title": "Rahasia Junk Food dan Kacamata Baca di Balik Pelatihan Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Junk Food/junk-food-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.919048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kacamata.md",
+      "title": "Revolusi Kacamata Anti Lemak",
+      "path": "chatgpt/benda/Junk Food/junk-food-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.919564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kaligrafi.md",
+      "title": "Restoran Fast Food yang Menawarkan Kursus Kaligrafi Gratis",
+      "path": "chatgpt/benda/Junk Food/junk-food-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.920122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kamus.md",
+      "title": "Kamus Burger dan Drama di Kantin Universitas",
+      "path": "chatgpt/benda/Junk Food/junk-food-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.920685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kantin-sekolah.md",
+      "title": "Kantin Bawah Tanah dan Mitos Nugget Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.921192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kantong-baju.md",
+      "title": "Strategi Terakhir Koki Kantong Baju",
+      "path": "chatgpt/benda/Junk Food/junk-food-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.921192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kapal-karam.md",
+      "title": "Kapal Pesiar dan Misteri Nugget Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.921192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Buffet Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.922708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kapal-selam.md",
+      "title": "Operasi Rahasia Kapal Selam Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.923262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-karakter-NPC.md",
+      "title": "Restoran Cepat Saji untuk NPC yang Hanya Bisa Mengulang Dialog",
+      "path": "chatgpt/benda/Junk Food/junk-food-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.923841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kaset-pita.md",
+      "title": "Festival Kaset Pita dan Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.924484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-keadaan-distopia.md",
+      "title": "Revolusi Burger Kardus di Dunia Tanpa Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.925001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-keadaan-utopia.md",
+      "title": "Revolusi Burger di Kota Tanpa Kalori",
+      "path": "chatgpt/benda/Junk Food/junk-food-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.925001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Satu Bungkus Keripik",
+      "path": "chatgpt/benda/Junk Food/junk-food-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.925001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kebijakan-pajak-baru.md",
+      "title": "Krisis Kentang Goreng dan Pajak yang Membingungkan",
+      "path": "chatgpt/benda/Junk Food/junk-food-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.926412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kebingungan.md",
+      "title": "Kompetisi Rahasia Burger Terkecil di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.926412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kebosanan.md",
+      "title": "Petualangan Absurd di Warung Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.927854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kebun-sayur.md",
+      "title": "Rahasia Burger Terlarang di Kebun Kangkung",
+      "path": "chatgpt/benda/Junk Food/junk-food-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.928380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kecambah.md",
+      "title": "Revolusi Junk Food Hijau di Warung Pak Joko",
+      "path": "chatgpt/benda/Junk Food/junk-food-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.928936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kedinginan.md",
+      "title": "Keajaiban Nugget Beku di Tengah Salju",
+      "path": "chatgpt/benda/Junk Food/junk-food-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.929523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kegalauan.md",
+      "title": "Strategi Junk Food untuk Menenangkan Hati yang Patah",
+      "path": "chatgpt/benda/Junk Food/junk-food-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.929523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kegiatan-merambah-pantai.md",
+      "title": "Misi Mustahil Keripik Pasir",
+      "path": "chatgpt/benda/Junk Food/junk-food-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.930538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kehabisan-persediaan.md",
+      "title": "Kiamat Mini Burger di Kota Lapar",
+      "path": "chatgpt/benda/Junk Food/junk-food-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.930538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kehausan.md",
+      "title": "Kompetisi Keripik Abadi dan Teori Kehilangan Elektrolit",
+      "path": "chatgpt/benda/Junk Food/junk-food-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.931636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kehidupan-santai.md",
+      "title": "Klub Santai dan Ramuan Rahasia Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.931636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kekenyangan.md",
+      "title": "Kompetisi Makan Terbesar di Dunia yang Berakhir dengan Keajaiban",
+      "path": "chatgpt/benda/Junk Food/junk-food-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.932520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kelaparan.md",
+      "title": "Konferensi Darurat Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.933113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kelelawar.md",
+      "title": "Malam di Kedai Fast Food yang Dihantui Kelelawar",
+      "path": "chatgpt/benda/Junk Food/junk-food-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.933113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kelomanghermit-crab.md",
+      "title": "Kelomang Penggemar Junk Food dan Misteri Keju Meleleh",
+      "path": "chatgpt/benda/Junk Food/junk-food-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.934045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kendang-alat-musik.md",
+      "title": "Festival Junk Food dan Kendang Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.934045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kepanasan.md",
+      "title": "Panas, Keripik, dan Kebingungan Kolosal di Festival Junk Food Tropis",
+      "path": "chatgpt/benda/Junk Food/junk-food-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.934045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kepiting.md",
+      "title": "Misteri Burger Kepiting dan Revolusi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.935452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Rasa Kerang di Dunia Fast Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.935452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-keripik.md",
+      "title": "Kompetisi Keripik Ter-renyah di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.936504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kerupuk.md",
+      "title": "Kerupuk dalam Konspirasi Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.937209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kesepian.md",
+      "title": "Kehidupan Rahasia di Kota Burgerstein",
+      "path": "chatgpt/benda/Junk Food/junk-food-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.937709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kisah-petualangan.md",
+      "title": "Perburuan Burger Legendaris di Tengah Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.938303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kliping-berita.md",
+      "title": "Skandal Nugget Ayam dan Teori Konspirasi Media Lokal",
+      "path": "chatgpt/benda/Junk Food/junk-food-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.938913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-koboi.md",
+      "title": "Koboi Terakhir di Kota Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.939454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-koleksi-perangko.md",
+      "title": "Perangko Kenangan dan Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.939454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kombinasi-warna.md",
+      "title": "Revolusi Warna-warni di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.940566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-komputer-kuantum.md",
+      "title": "Kode Rahasia di Balik Keripik Kentang",
+      "path": "chatgpt/benda/Junk Food/junk-food-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.940566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kopi-instan.md",
+      "title": "Revolusi Rasa di Kantor Kecil",
+      "path": "chatgpt/benda/Junk Food/junk-food-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.941568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kosmetik.md",
+      "title": "Konspirasi Gloslip dan Burger Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.941981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kota-bawah-tanah.md",
+      "title": "Burger Raja Bawah Tanah dan Konspirasi Saus Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.941981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kriteria-barang-mewah.md",
+      "title": "Perjamuan Mewah di Kerajaan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.943144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-kuda-terbang.md",
+      "title": "Satu Burger untuk Seekor Kuda",
+      "path": "chatgpt/benda/Junk Food/junk-food-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.943675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kuliner-ekstrim.md",
+      "title": "Perang Burger Abadi di Tepi Kawah Sambal Lava",
+      "path": "chatgpt/benda/Junk Food/junk-food-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.943675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kunang-kunang.md",
+      "title": "Festival Cahaya dan Keju Leleh",
+      "path": "chatgpt/benda/Junk Food/junk-food-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.943675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kura-kura.md",
+      "title": "Sebuah Restoran Cepat Saji dan Pertarungan Epik Kura-Kura",
+      "path": "chatgpt/benda/Junk Food/junk-food-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.945146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Misteri Burger yang Menghilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.945146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lagu-pengantar-tidur.md",
+      "title": "Junk Food Sonata",
+      "path": "chatgpt/benda/Junk Food/junk-food-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.946263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lampu-hemat-energi.md",
+      "title": "Rahasia Besar di Balik Lampu Hemat Energi dan Burger Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.946263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-lapangan-kosong.md",
+      "title": "Perang Keripik dan Lapangan Kosong yang Nyaris Epik",
+      "path": "chatgpt/benda/Junk Food/junk-food-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.947224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lauk-pauk.md",
+      "title": "Perang Sosis dan Nugget: Drama di Kantin Sekolah",
+      "path": "chatgpt/benda/Junk Food/junk-food-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.947793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-laut-dalam.md",
+      "title": "Petualangan Burger di Kedalaman Laut",
+      "path": "chatgpt/benda/Junk Food/junk-food-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.948313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lelucon.md",
+      "title": "Kompetisi Burger Tersembunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.948908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lemari-besi.md",
+      "title": "Misteri Makanan Cepat Saji dan Lemari Besi yang Tertutup Rapat",
+      "path": "chatgpt/benda/Junk Food/junk-food-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.948908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-libur-panjang.md",
+      "title": "Misteri Libur Panjang dan Burger yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.948908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Burger Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.950267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-lukisan-abstrak.md",
+      "title": "Galeri Seni Gorengan dan Keajaiban Minyak Bekas",
+      "path": "chatgpt/benda/Junk Food/junk-food-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.950267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-lukisan-gua.md",
+      "title": "Misteri Keju Meleleh di Dinding Gua",
+      "path": "chatgpt/benda/Junk Food/junk-food-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.951614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-lumba-lumba.md",
+      "title": "Konferensi Rahasia Lumba-Lumba dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.952245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-lupa.md",
+      "title": "Misteri Kebab Hilang dan Efek Sampingnya",
+      "path": "chatgpt/benda/Junk Food/junk-food-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.952771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-makan.md",
+      "title": "Revolusi Junk Food dan Kursi Plastik yang Selalu Rapat",
+      "path": "chatgpt/benda/Junk Food/junk-food-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.952771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-makanan-fermentasi.md",
+      "title": "Perang Suci Antara Junk Food dan Fermentasi",
+      "path": "chatgpt/benda/Junk Food/junk-food-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.953689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-mandi.md",
+      "title": "Mandi dan Junk Food di Tengah Konspirasi Sabun",
+      "path": "chatgpt/benda/Junk Food/junk-food-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.953689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-manusia-masa-depan.md",
+      "title": "Revolusi Kentang Goreng Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.954622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-manusia-purba.md",
+      "title": "Evolusi Rasa dan Kentang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Junk Food/junk-food-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.954622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-marketing.md",
+      "title": "Strategi Marketing Burger Udara dan Kebingungan Konsumen",
+      "path": "chatgpt/benda/Junk Food/junk-food-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.955762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-martabak.md",
+      "title": "Kompetisi Junk Food Melawan Martabak di Sebuah Desa Pinggir Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.955762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-mata-uang-kuno.md",
+      "title": "Junk Food, Mata Uang Kuno, dan Rahasia di Balik Keripik Kentang",
+      "path": "chatgpt/benda/Junk Food/junk-food-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.956800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-matahari-terbenam.md",
+      "title": "Sunset Burger dan Pencarian Keju Tak Kasatmata",
+      "path": "chatgpt/benda/Junk Food/junk-food-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.956800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-matahari-terbit.md",
+      "title": "Sarapan Wajib di Puncak Gunung Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.957808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-matematika.md",
+      "title": "Teori Matematika Junk Food dan Misteri Hamburger Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.957808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-memasak.md",
+      "title": "Revolusi Junk Food dari Dapur Rahasia Pak Darman",
+      "path": "chatgpt/benda/Junk Food/junk-food-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.958862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-membaca-terbalik.md",
+      "title": "Toko Cepat Saji dan Misteri Menu Terbalik",
+      "path": "chatgpt/benda/Junk Food/junk-food-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.958862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-membaca.md",
+      "title": "Perpustakaan Keju dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.960279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-mengantuk.md",
+      "title": "Misteri Kantin Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.960867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-mengetik.md",
+      "title": "Junkfood, Jari-Jari, dan Kompetisi Pengetikan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.961385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-menguap-ngantuk.md",
+      "title": "Dilema Kantin Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.962251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-mental-baja.md",
+      "title": "Kompetisi Junk Food dan Mental Baja di Tepi Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.962769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-mikroskop.md",
+      "title": "Revolusi Junk Food dan Mikroskop di Laboratorium Lezat",
+      "path": "chatgpt/benda/Junk Food/junk-food-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.962769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-mimpi-buruk.md",
+      "title": "Malam di Restoran Cepat Saji yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Junk Food/junk-food-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.962769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-mimpi.md",
+      "title": "Restoran Cepat Saji Berbasis Mimpi",
+      "path": "chatgpt/benda/Junk Food/junk-food-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.964239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-miniatur-hewan-plastik.md",
+      "title": "Revolusi Kuliner dari Miniatur Plastik di Warung Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.964873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-minuman-non-alkohol.md",
+      "title": "Warung Burger Terlarang di Tengah Ladang Tebu",
+      "path": "chatgpt/benda/Junk Food/junk-food-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.965496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-minuman-soda.md",
+      "title": "Strategi Junk Food dan Soda Terbaik Sepanjang Masa",
+      "path": "chatgpt/benda/Junk Food/junk-food-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.966010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-minyak-angin.md",
+      "title": "Petualangan Minyak Angin dan Junk Food di Lintasan Jogging",
+      "path": "chatgpt/benda/Junk Food/junk-food-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.966527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-monitor-CRT-hitam-putih.md",
+      "title": "Konspirasi Keripik Kentang dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Junk Food/junk-food-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.967083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-msg-monosodium-glutamat.md",
+      "title": "Restoran Rahasia di Bawah Supermarket",
+      "path": "chatgpt/benda/Junk Food/junk-food-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.967083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-mumi-mesir.md",
+      "title": "Rahasia Junk Food di Balik Piramida Giza",
+      "path": "chatgpt/benda/Junk Food/junk-food-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.968258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-musik-instrumental.md",
+      "title": "Simfoni Kentang Goreng dan Orkestra Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.968258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-musim-gugur.md",
+      "title": "Musim Gugur dan Burger Terbesar di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.969260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-nada-musik.md",
+      "title": "Harmoni Hamburger di Panggung Kota Kecil",
+      "path": "chatgpt/benda/Junk Food/junk-food-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.969857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-nafsu-makan.md",
+      "title": "Pesta Keju Tak Terduga di Balik Gudang Pizza",
+      "path": "chatgpt/benda/Junk Food/junk-food-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.969857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-nasi.md",
+      "title": "Persaingan Epik Antara Nasi dan Burger di Kantin Loka Jaya",
+      "path": "chatgpt/benda/Junk Food/junk-food-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.970905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-naskah-kuno.md",
+      "title": "Misteri Burger dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Junk Food/junk-food-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.970905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-nelayan.md",
+      "title": "Penyelundup Burger di Tengah Laut",
+      "path": "chatgpt/benda/Junk Food/junk-food-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.970905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-nostalgia.md",
+      "title": "Warisan Keluarga dan Misteri Nugget yang Hilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.972470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-novel-klasik.md",
+      "title": "Donat Shakespeare dan Misteri Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.972470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-obat-batuk-sirup.md",
+      "title": "Sirup Batuk Spesial dan Burger Kejutan",
+      "path": "chatgpt/benda/Junk Food/junk-food-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.973489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-obat-nyamuk.md",
+      "title": "Strategi Menyelamatkan Junk Food dari Kepungan Nyamuk",
+      "path": "chatgpt/benda/Junk Food/junk-food-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.973489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-olahraga-tinju.md",
+      "title": "Turnamen Tinju Burger dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.974694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-otak-yang-cerdas.md",
+      "title": "Keajaiban Burger Pintar dan Revolusi Keju Molten",
+      "path": "chatgpt/benda/Junk Food/junk-food-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.975251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Keong Raksasa dan Burger Kecepatan Mach-2",
+      "path": "chatgpt/benda/Junk Food/junk-food-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.975251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-papan-reklame.md",
+      "title": "Sekte Rahasia di Balik Junk Food dan Papan Reklame",
+      "path": "chatgpt/benda/Junk Food/junk-food-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.976234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-paracetamol.md",
+      "title": "Kompetisi Junk Food dan Pil Sakit Kepala Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.976234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pasar-tradisional.md",
+      "title": "Konspirasi Keripik Singkong dan Pasar Tradisional",
+      "path": "chatgpt/benda/Junk Food/junk-food-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.977496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pedang-plastik.md",
+      "title": "Perang Burger Terakhir di Taman Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.978052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pejalan-kaki.md",
+      "title": "Jalan Raya dan Wabah Keripik Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.978609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pelangi-sore.md",
+      "title": "Kompetisi Burger Pelangi di Sore Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.979175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pembaca-berita.md",
+      "title": "Junk Food Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.979798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penemuan-bersejarah.md",
+      "title": "Misteri Rahasia Burger dan Batu Rosetta",
+      "path": "chatgpt/benda/Junk Food/junk-food-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.979798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pengetahuan-trivia.md",
+      "title": "Kompetisi Keripik Kentang dan Misteri Pengetahuan Trivia",
+      "path": "chatgpt/benda/Junk Food/junk-food-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.979798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penggemukan-ternak.md",
+      "title": "Kebun Ternak Rasa Barbecue",
+      "path": "chatgpt/benda/Junk Food/junk-food-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.980801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penghuni-apartemen.md",
+      "title": "Konspirasi Rahasia di Balik Mesin Penjual Snack Lantai Tiga",
+      "path": "chatgpt/benda/Junk Food/junk-food-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.980801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penghuni-gua.md",
+      "title": "Peradaban Keripik Kentang di Zaman Batu",
+      "path": "chatgpt/benda/Junk Food/junk-food-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.982290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penjual-kaki-lima.md",
+      "title": "Warung Kudapan dari Masa Depan yang Salah Tanggal",
+      "path": "chatgpt/benda/Junk Food/junk-food-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.982851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-penyakit-karangan.md",
+      "title": "Misteri Klinik Penyakit Langka Rasa Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.983366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-penyu.md",
+      "title": "Penyu Penggemar Fast Food dan Misteri Burger Terbalik",
+      "path": "chatgpt/benda/Junk Food/junk-food-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.983964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perang-makanan.md",
+      "title": "Revolusi Junk Food dan Kekacauan Perang Makanan",
+      "path": "chatgpt/benda/Junk Food/junk-food-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.984475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perayaan-tahun-baru.md",
+      "title": "Strategi Cerdas Menyelamatkan Tahun Baru dengan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.985050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perbaikan-jalan.md",
+      "title": "Operasi Keripik Kentang dan Lubang Jalan Strategis",
+      "path": "chatgpt/benda/Junk Food/junk-food-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.985050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Burger yang Selalu Terlambat",
+      "path": "chatgpt/benda/Junk Food/junk-food-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.985050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Lima Cabang dan Nugget Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.986562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-perikanan.md",
+      "title": "Rahasia Burger Ikan Terkutuk di Pasar Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.987139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-perisa-makanan-buatan.md",
+      "title": "Rahasia Dibalik Restoran Cepat Saji Paling Misterius di Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.987683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perjalaman-antariksa.md",
+      "title": "Peluncur Burger dan Rahasia Saus Titan",
+      "path": "chatgpt/benda/Junk Food/junk-food-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.988222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perjalanan-darat.md",
+      "title": "Ekspedisi Fries Terakhir",
+      "path": "chatgpt/benda/Junk Food/junk-food-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.988769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-perjalanan-laut.md",
+      "title": "Kapal Pesiar dengan Menu yang Hampir Membunuh",
+      "path": "chatgpt/benda/Junk Food/junk-food-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.988769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-perjalanan-udara.md",
+      "title": "Krisis Burger di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Junk Food/junk-food-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.988769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-permainan-kartu.md",
+      "title": "Strategi Penuh Kalori di Turnamen Kartu Rasa Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.990227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-permainan-sulap.md",
+      "title": "Misteri Burger yang Menghilang di Udara",
+      "path": "chatgpt/benda/Junk Food/junk-food-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.991298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-permainan-ular-tangga.md",
+      "title": "Strategi Camilan dan Tangga yang Memusingkan",
+      "path": "chatgpt/benda/Junk Food/junk-food-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.992304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-permen-coklat.md",
+      "title": "Revolusi Junk Food yang Membingungkan",
+      "path": "chatgpt/benda/Junk Food/junk-food-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.993040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-permen-rasa-baru.md",
+      "title": "Strategi Besar Membuat Junk Food Jadi Lebih Junk Lagi",
+      "path": "chatgpt/benda/Junk Food/junk-food-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.994071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-persaingan-antar-kementrian.md",
+      "title": "Perebutan Donat Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.995084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-persilangan-hewan-antar-spesies.md",
+      "title": "Burger Ayam Unicorn dan Revolusi di Kota Pangsit",
+      "path": "chatgpt/benda/Junk Food/junk-food-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.995084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Gorengan Genetik di Kota Buncit",
+      "path": "chatgpt/benda/Junk Food/junk-food-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.996114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pesawat-antik.md",
+      "title": "Junk Food dan Pesawat Antik: Kolaborasi Tak Terduga di Langit",
+      "path": "chatgpt/benda/Junk Food/junk-food-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.996114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pesta-tidak-jelas.md",
+      "title": "Pesta Kupon dan Mitos Kebahagiaan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.997405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-peta-dunia.md",
+      "title": "Perburuan Nugget Legendaris di Peta Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.998004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-petir-menyambar.md",
+      "title": "Ketika Junk Food Menjadi Penangkal Petir",
+      "path": "chatgpt/benda/Junk Food/junk-food-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.998532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-piano.md",
+      "title": "Konser Tak Terduga di Tengah Keramaian Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.999053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pikiran.md",
+      "title": "Pikiran yang Terjebak di Antara Keju dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.999053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pintu-gerbang.md",
+      "title": "Misi Rahasia di Balik Pintu Gerbang Burger Z",
+      "path": "chatgpt/benda/Junk Food/junk-food-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.000146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Restoran Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.000653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pisau.md",
+      "title": "Pisau Filosofis dan Mitos Burger Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.001268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pistol-air.md",
+      "title": "Perang Junk Food di Taman Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.001790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pizza.md",
+      "title": "Rahasia Pizza Tanpa Keju di Kota yang Tidak Pernah Tidur Siang",
+      "path": "chatgpt/benda/Junk Food/junk-food-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.002295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-plester-luka.md",
+      "title": "Persekutuan Misterius Antara Burger, Plester Luka, dan Kursi Plastik",
+      "path": "chatgpt/benda/Junk Food/junk-food-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.002295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pohon-tertinggi.md",
+      "title": "Misteri Supermarket dan Pohon Tersembunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.002295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-politik-nasional.md",
+      "title": "Revolusi Kentang Goreng dan Demokrasi Sedikit Renyah",
+      "path": "chatgpt/benda/Junk Food/junk-food-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.003735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-pomade.md",
+      "title": "Misteri Pomade Rasa Keju di Kota Pinggiran",
+      "path": "chatgpt/benda/Junk Food/junk-food-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.003735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-poster-pengumuman.md",
+      "title": "Balada Poster Hamburger Tak Tergapai",
+      "path": "chatgpt/benda/Junk Food/junk-food-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.004824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-printer-makanan-3D.md",
+      "title": "Akademi Kuliner Fast Food 3D dan Revolusi Cetak Cheeseburger",
+      "path": "chatgpt/benda/Junk Food/junk-food-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.004824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-procrastination.md",
+      "title": "Hidup dalam Kecepatan Lambat dan Kalori Tinggi",
+      "path": "chatgpt/benda/Junk Food/junk-food-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.007165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-protein-shake.md",
+      "title": "Rahasia Junk Food Tanpa Dosa di Balik Gym Kaleng Bekas",
+      "path": "chatgpt/benda/Junk Food/junk-food-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.008169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-pupuk-kandang.md",
+      "title": "Revolusi Burger dan Ladang Kentang",
+      "path": "chatgpt/benda/Junk Food/junk-food-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.008169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-putri-duyung.md",
+      "title": "Misteri Rahasia Rasa di Kedai Pinggir Pantai",
+      "path": "chatgpt/benda/Junk Food/junk-food-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.009202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rakit.md",
+      "title": "Taktik Rahasia Rakit Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.009202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rambu-lalu-lintas-baru.md",
+      "title": "Kehidupan Berbahaya Seorang Inspektor Junk Food Lalu Lintas",
+      "path": "chatgpt/benda/Junk Food/junk-food-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.009202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rambut-palsu.md",
+      "title": "Konspirasi Rahasia Rambut dan Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.010662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-ramuan-minuman.md",
+      "title": "Klub Rahasia Penguji Rasa Junk Food dan Alkimia Minuman",
+      "path": "chatgpt/benda/Junk Food/junk-food-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.010662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ransum-makanan.md",
+      "title": "Revolusi Ransum Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.010662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rasa-malas.md",
+      "title": "Strategi Revolusioner Martabak Berlapis Keju di Tengah Malas Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.012088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rasa-penasaran.md",
+      "title": "Konspirasi Keripik yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Junk Food/junk-food-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.012088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-rasi-bintang.md",
+      "title": "Ramalan Bintang dan Burger Triple Keju",
+      "path": "chatgpt/benda/Junk Food/junk-food-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.013122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rawa-yang-seram.md",
+      "title": "Misteri Burger yang Tidak Pernah Habis di Rawa Belantara",
+      "path": "chatgpt/benda/Junk Food/junk-food-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.013122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-rejeki-nomplok.md",
+      "title": "Jackpot Burger dan Misteri Bungkus Emas",
+      "path": "chatgpt/benda/Junk Food/junk-food-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.014222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-reklamasi-pantai.md",
+      "title": "Junkfood dan Ombak yang Salah Paham",
+      "path": "chatgpt/benda/Junk Food/junk-food-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.014222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rempah-rempah.md",
+      "title": "Konspirasi Rempah-Rempah di Balik Kerajaan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.015425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rental-kendaraan-aneh.md",
+      "title": "Bisnis Drive-Thru dan Kendaraan Esok Hari",
+      "path": "chatgpt/benda/Junk Food/junk-food-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.015425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Invasi Junk Food di Kampung Lezat",
+      "path": "chatgpt/benda/Junk Food/junk-food-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.016454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-restoran.md",
+      "title": "Restoran Cepat Saji dengan Filosofi Lambat",
+      "path": "chatgpt/benda/Junk Food/junk-food-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.016454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ribuan-akun-gmail.md",
+      "title": "Revolusi Sosis Terenkripsi di Dunia Digital",
+      "path": "chatgpt/benda/Junk Food/junk-food-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.016454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-robot.md",
+      "title": "Revolusi Burger dan Robot Pemakan Kalori",
+      "path": "chatgpt/benda/Junk Food/junk-food-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.017891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-rumah-kosong.md",
+      "title": "Misteri Pizza yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Junk Food/junk-food-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.018902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-rusa.md",
+      "title": "Junk Food dan Rusa yang Terjebak dalam Dilema Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.018902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-sambal-pedas.md",
+      "title": "Revolusi Sambal Pedas di Dunia Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.018902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Tak Terlihat di Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.020287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sarung-tangan.md",
+      "title": "Kompetisi Sarung Tangan dan Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.020287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-science-fiction.md",
+      "title": "Para Penyelamat Planet Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.021620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sejarah.md",
+      "title": "Burger yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Junk Food/junk-food-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.021620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.022667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-selfie.md",
+      "title": "Revolusi Junk Food di Era Selfie",
+      "path": "chatgpt/benda/Junk Food/junk-food-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.022667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-semak-belukar.md",
+      "title": "Misteri Burger di Semak Belukar",
+      "path": "chatgpt/benda/Junk Food/junk-food-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.023670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-semboyan-perusahaan.md",
+      "title": "Rahasia Marketing di Balik \"Keripik yang Mendefinisikan Takdir\"",
+      "path": "chatgpt/benda/Junk Food/junk-food-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.024230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-senapan-mainan.md",
+      "title": "Hari di Mana Junk Food Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.024793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-seniman-jalanan.md",
+      "title": "Festival Keripik Kaleng dan Grafiti Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.025298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Pizza Keju yang Nyaris Menangis",
+      "path": "chatgpt/benda/Junk Food/junk-food-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.025298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sepatu-roda.md",
+      "title": "Lomba Cepat Saji Beroda",
+      "path": "chatgpt/benda/Junk Food/junk-food-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.026294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sepeda-onthel.md",
+      "title": "Onthel, Burger, dan Klub Bersepeda Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.026294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-serangan-hama.md",
+      "title": "Krisis Keripik Kentang dan Invasi Hamapocalypse",
+      "path": "chatgpt/benda/Junk Food/junk-food-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.026294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-serangga.md",
+      "title": "Misteri Burger Belalang dan Barisan Pemangsa",
+      "path": "chatgpt/benda/Junk Food/junk-food-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.027674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-siaran-radio.md",
+      "title": "Persekongkolan Fries FM dan Burger Rahasia di Tengah Malam",
+      "path": "chatgpt/benda/Junk Food/junk-food-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.027674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-sinar-laser.md",
+      "title": "Festival Junk Food dan Kebetulan Sinar Laser",
+      "path": "chatgpt/benda/Junk Food/junk-food-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.028840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-singkongubi.md",
+      "title": "Perjuangan Junk Food dan Ubi dalam Revolusi Rasa",
+      "path": "chatgpt/benda/Junk Food/junk-food-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.029850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sinyal-asap.md",
+      "title": "Festival Makanan Cepat Saji dan Sinyal Asap Komunitas Gagal Paham",
+      "path": "chatgpt/benda/Junk Food/junk-food-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.029850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sirkus.md",
+      "title": "Sirkus Donut dan Misteri Burger Tanpa Daging",
+      "path": "chatgpt/benda/Junk Food/junk-food-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.030854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sistem-operasi-DOS.md",
+      "title": "Junk Food dan DOS di Era Keemasan Manusia Super Sibuk",
+      "path": "chatgpt/benda/Junk Food/junk-food-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.030854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sketsa-wajah.md",
+      "title": "Kompetisi Sketsa Wajah dan Rahasia Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.031893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Burger yang Mengubah Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.031893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-soto-jenis-baru.md",
+      "title": "Rahasia Soto Junkfood yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Junk Food/junk-food-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.031893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sound-effects.md",
+      "title": "Kebisingan Krispi di Kota Krauk Krauk",
+      "path": "chatgpt/benda/Junk Food/junk-food-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.033386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-spidol-warna.md",
+      "title": "Persekongkolan Warna dan Kentang Goreng di Balik Layar Kantin Sekolah",
+      "path": "chatgpt/benda/Junk Food/junk-food-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.033386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Junk Food Tak Terduga di Pabrik Sosis Berani",
+      "path": "chatgpt/benda/Junk Food/junk-food-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.034457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Nugget Ayam di Hutan Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.035034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-suara-bising.md",
+      "title": "Festival Keripik Kentang dan Orkestra Industri",
+      "path": "chatgpt/benda/Junk Food/junk-food-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.035570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-suara-jangkrik.md",
+      "title": "Kompetisi Makan Malam Sunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.035570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sumber-energi.md",
+      "title": "Konspirasi Besar di Balik Donat dan Listrik",
+      "path": "chatgpt/benda/Junk Food/junk-food-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.035570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sumpit.md",
+      "title": "Junk Food dan Sumpit: Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/benda/Junk Food/junk-food-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.037038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-sungai.md",
+      "title": "Misteri Sungai Saus Tomat dan Burger Mengambang",
+      "path": "chatgpt/benda/Junk Food/junk-food-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.037038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-sunyi-senyap.md",
+      "title": "Restoran Sunyi Rasa Kentang Goreng",
+      "path": "chatgpt/benda/Junk Food/junk-food-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.038536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-supermarket.md",
+      "title": "Strategi Besar di Lorong Cemilan",
+      "path": "chatgpt/benda/Junk Food/junk-food-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.039144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-supernova-bintang.md",
+      "title": "Restoran Cepat Saji di Akhir Sebuah Galaksi",
+      "path": "chatgpt/benda/Junk Food/junk-food-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.039793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-surat-dalam-botol.md",
+      "title": "Misteri Junk Food di Pulau Botol",
+      "path": "chatgpt/benda/Junk Food/junk-food-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.040367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-surplus-panen.md",
+      "title": "Revolusi Burger Labu: Perjuangan di Tengah Surplus Panen",
+      "path": "chatgpt/benda/Junk Food/junk-food-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.040933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-suvenir-wisata.md",
+      "title": "Misteri Burger Berbentuk Menara Eiffel",
+      "path": "chatgpt/benda/Junk Food/junk-food-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.041440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Rasa Keju Nacho",
+      "path": "chatgpt/benda/Junk Food/junk-food-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.041440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tambak-ikan.md",
+      "title": "Rahasia Dapur Nugget Bebek dan Tambak Misterius",
+      "path": "chatgpt/benda/Junk Food/junk-food-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.042541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-tanaman-karnivora.md",
+      "title": "Tanaman Pemakan Hamburger dan Peradaban yang Hampir Runtuh",
+      "path": "chatgpt/benda/Junk Food/junk-food-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.042541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tanaman-langka.md",
+      "title": "Misteri Keripik Kentang Beraroma Tanaman Langka",
+      "path": "chatgpt/benda/Junk Food/junk-food-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.043561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Burger dan Brokoli Genetik",
+      "path": "chatgpt/benda/Junk Food/junk-food-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.044195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tanda-baca-tambahan.md",
+      "title": "Sekte Rahasia dan Misteri Saus ke-14",
+      "path": "chatgpt/benda/Junk Food/junk-food-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.044195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tanda-tangan.md",
+      "title": "Konspirasi Besar Tanda Tangan Burger",
+      "path": "chatgpt/benda/Junk Food/junk-food-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.045197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tarian-hujan.md",
+      "title": "Festival Junk Food dan Tarian Hujan",
+      "path": "chatgpt/benda/Junk Food/junk-food-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.045632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tas-belanja.md",
+      "title": "Tas Belanja Misterius dan Burger yang Menghilang",
+      "path": "chatgpt/benda/Junk Food/junk-food-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.046194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tata-bahasa.md",
+      "title": "Akademi Grammar Fries: Di Mana Junk Food Bertemu Tata Bahasa",
+      "path": "chatgpt/benda/Junk Food/junk-food-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.046194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-teka-teki.md",
+      "title": "Misteri Keripik Kentang yang Menghilang di Udara",
+      "path": "chatgpt/benda/Junk Food/junk-food-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.046194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-telegram.md",
+      "title": "Misteri Keripik Kentang dan Telegram Tersembunyi",
+      "path": "chatgpt/benda/Junk Food/junk-food-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.047564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-telepati.md",
+      "title": "Revolusi Burger dan Pikiran Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.047564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Tengah Junk Food Nasional",
+      "path": "chatgpt/benda/Junk Food/junk-food-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.048964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tenaga-nuklir.md",
+      "title": "Nuklir Burger dan Revolusi Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.049535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-teropong.md",
+      "title": "Spionase Sosis di Taman Kota",
+      "path": "chatgpt/benda/Junk Food/junk-food-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.050109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-tersandung.md",
+      "title": "Misteri Saus Rahasia dan Kaki yang Tersandung",
+      "path": "chatgpt/benda/Junk Food/junk-food-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.050109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-tidur.md",
+      "title": "Strategi Epik untuk Tidur Sempurna dengan Junk Food",
+      "path": "chatgpt/benda/Junk Food/junk-food-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.050109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-toko-buku-loak.md",
+      "title": "Misteri Resep Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Junk Food/junk-food-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.051568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-tokoh-figuran.md",
+      "title": "Misteri Kecap yang Menghilang di Kantin \"Bungkus Cepat\"",
+      "path": "chatgpt/benda/Junk Food/junk-food-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.051568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Junk Food dan Tombol Setuju Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.053131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-traktiran.md",
+      "title": "Traktir Burger untuk Semua, Kecuali yang Tidak Tahu Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.053131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-traktor.md",
+      "title": "Traktor, Junk Food, dan Rahasia di Ladang Jagung",
+      "path": "chatgpt/benda/Junk Food/junk-food-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.054132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-trenggiling.md",
+      "title": "Revolusi Junk Food di Pasar Trenggiling",
+      "path": "chatgpt/benda/Junk Food/junk-food-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.054569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-tulisan-sandi.md",
+      "title": "Misteri Rahasia di Balik Saus Mayones Spesial",
+      "path": "chatgpt/benda/Junk Food/junk-food-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.054569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-turis-dari-planet-lain.md",
+      "title": "Planet Burger dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Junk Food/junk-food-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.055572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-udara-pegunungan.md",
+      "title": "Misteri Burger di Ketinggian 2.300 Meter",
+      "path": "chatgpt/benda/Junk Food/junk-food-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.055572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-ukiran-tangan.md",
+      "title": "Di Balik Layar Kompetisi Ukir Burger Terbesar Dunia",
+      "path": "chatgpt/benda/Junk Food/junk-food-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.055572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-vampir.md",
+      "title": "Donat Bawang Putih dan Kebangkitan Vampir Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Junk Food/junk-food-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.057099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-vitamin-C.md",
+      "title": "Perang Suci Antara Keju Leleh dan Jeruk Nipis",
+      "path": "chatgpt/benda/Junk Food/junk-food-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.057703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-waktu.md",
+      "title": "Rahasia Jam Dinding dan Burger Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.058214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-warung-pojok.md",
+      "title": "Misteri Sempurna di Balik Camilan Warung Pojok",
+      "path": "chatgpt/benda/Junk Food/junk-food-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.058839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Panjang di Restoran Cepat Saji",
+      "path": "chatgpt/benda/Junk Food/junk-food-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.059391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-wisata-alam.md",
+      "title": "Piknik Ayam Goreng di Tengah Hutan yang Membingungkan",
+      "path": "chatgpt/benda/Junk Food/junk-food-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.059391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-wisata-kota.md",
+      "title": "Misteri Nugget Kota dan Turis yang Terobsesi",
+      "path": "chatgpt/benda/Junk Food/junk-food-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.059391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "junk-food-zebra.md",
+      "title": "Zebra dan Junk Food di Tengah Konspirasi Taman Safari",
+      "path": "chatgpt/benda/Junk Food/junk-food-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.060795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk-food-zombie.md",
+      "title": "Invasi Zombie dan Cheetos Abadi",
+      "path": "chatgpt/benda/Junk Food/junk-food-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.060795+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1659,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1659,
+  "lastUpdated": "2025-05-09T03:21:50.204815+00:00"
+}

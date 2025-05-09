@@ -1,0 +1,3848 @@
+{
+  "name": "Sepatu",
+  "path": "chatgpt/benda/Sepatu",
+  "files": [
+    {
+      "name": "Sepatu-Ayam.md",
+      "title": "Kompetisi Lari Sepatu Ayam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.787732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Ayam_1.md",
+      "title": "Sepatu Ayam dan Misteri Kompetisi Lari Desa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ayam_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.787732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Balon-Udara.md",
+      "title": "Balon Udara dan Sepatu yang Mengubah Nasib",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.788856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Balon-Udara_1.md",
+      "title": "Balon Udara dan Sepatu Rahasia Yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Balon-Udara_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.788856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ban-Bekas.md",
+      "title": "Sepatu Ban Bekas dan Kompetisi Lari Paling Absurd di Kota Gumuk Sari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.788856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ban-Bekas_1.md",
+      "title": "Konspirasi Sepatu dan Ban Bekas di Pekarangan Pak Mardiono",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ban-Bekas_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.790574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Bantal-Guling.md",
+      "title": "Sepasang Sepatu dan Konspirasi Bantal Guling",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.791060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Bantal-Guling_1.md",
+      "title": "Konspirasi Sepatu dan Bantal Guling di Kompleks Melati",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bantal-Guling_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.791060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Batu-Bata.md",
+      "title": "Konspirasi Sepatu dan Batu Bata",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.791977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Batu-Bata_1.md",
+      "title": "Batu Bata Dan Sepatu Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Batu-Bata_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.792503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Bawang-Putih.md",
+      "title": "Sepatu, Bawang Putih, dan Kompetisi Memasak Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.792503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Bawang-Putih_1.md",
+      "title": "Konspirasi Sepatu dan Bawang Putih di Kota Kecil",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bawang-Putih_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.793429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Bebek.md",
+      "title": "Sepatu yang Membawa Bebek ke Konferensi Nasional",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.793429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Beras.md",
+      "title": "Misteri Beras di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.793429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Beras_1.md",
+      "title": "Sepatu Beras dan Misteri di Balik Toko Sepatu Sempit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Beras_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.794577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Botol-Kaca.md",
+      "title": "Sepatu Yang Tak Pernah Sama dan Botol Kaca Yang Selalu Ada",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.794577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Botol-Kaca_1.md",
+      "title": "Misteri Sepatu dan Botol Kaca",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Botol-Kaca_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.795674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Buku-Catatan.md",
+      "title": "Konspirasi Sepatu dan Buku Catatan di Kantor Kecil",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.795674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Buku-Catatan_1.md",
+      "title": "Sepatu Berbicara Lewat Buku Catatan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Buku-Catatan_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.796681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Bunga-Mawar.md",
+      "title": "Strategi Cinta, Sepatu, dan Mawar yang Berakhir di Kafe",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.796681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Bunga-Mawar_1.md",
+      "title": "Sepatu, Mawar, dan Konspirasi Lantai Tiga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Bunga-Mawar_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.796681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Cendol.md",
+      "title": "Sepatu Cendol dan Kompetisi Minum Ekstrem",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.798119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Cendol_1.md",
+      "title": "Sepatu dan Cendol di Balik Revolusi Pasar Malam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cendol_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.798119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Cermin.md",
+      "title": "Sepatu dan Cermin yang Mengungkap Kebenaran Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.799126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Cermin_1.md",
+      "title": "Sepatu, Cermin, dan Kasus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cermin_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.799126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Cokelat-Batangan.md",
+      "title": "Sepatu-Sepatu yang Membenci Cokelat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.800136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Cokelat-Batangan_1.md",
+      "title": "Misteri Sepatu Edible dan Dilema Cokelat Batangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Cokelat-Batangan_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.800136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Daftar-belanja.md",
+      "title": "Sepatu yang Membingungkan dan Daftar Belanja yang Tak Pernah Berujung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.800136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Daftar-belanja_1.md",
+      "title": "Sepatu dan Daftar Belanja yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Daftar-belanja_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.801461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Dasi-Kupu-kupu.md",
+      "title": "Misteri Menakjubkan di Balik Sepatu dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.801461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Dasi-Kupu-kupu_1.md",
+      "title": "Misteri Sepatu Hilang dan Dasi Kupu-Kupu Terkutuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Dasi-Kupu-kupu_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.802657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Donat.md",
+      "title": "Konspirasi Sepatu Dan Donat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.802657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Donat_1.md",
+      "title": "Misteri Sepatu yang Hilang di Toko Donat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Donat_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.802657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Drama-Radio.md",
+      "title": "Siaran Rahasia di Balik Rak Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.804023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ember-air.md",
+      "title": "Sepatu dan Ember Air dalam Lomba Maraton yang Kebingungan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.804023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ember-air_1.md",
+      "title": "Misteri Ember Air dan Sepatu Tak Berpasangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ember-air_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.805031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Gamelan.md",
+      "title": "Konser Gamelan dan Sepatu yang Terlalu Jujur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.805031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Gelas.md",
+      "title": "Sepatu yang Terlalu Sopan dan Gelas yang Terlalu Elegan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.805031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Gelas_1.md",
+      "title": "Misteri Sepatu yang Hilang di Festival Gelas",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Gelas_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.806389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Gudang.md",
+      "title": "Gudang Sepatu dan Misteri yang Tak Terlacak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.806389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Gudang_1.md",
+      "title": "Gudang Rahasia Sepatu Lintasan Waktu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Gudang_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.806389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Halaman-rumah.md",
+      "title": "Misteri Sandal Hilang di Halaman yang Terlalu Hijau",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.807650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Halaman-rumah_1.md",
+      "title": "Petualangan Seekor Sepatu dalam Halaman yang Sangat Normal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Halaman-rumah_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.807650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ikan-tuna.md",
+      "title": "Sepatu Tuna dan Konspirasi Pasar Basah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.807650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Ikan-tuna_1.md",
+      "title": "Misteri Sepatu yang Selalu Basah dan Ikan Tuna yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Ikan-tuna_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.808981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jalan-Setapak.md",
+      "title": "Sepatu yang Mengubah Nasib di Jalan Setapak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.808981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jalan-Setapak_1.md",
+      "title": "Sepatu yang Menentukan Nasib di Jalan Setapak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jalan-Setapak_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.808981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jam-Dinding.md",
+      "title": "Misteri Sepatu dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.809983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jendela.md",
+      "title": "Sepatu yang Terjebak di Jendela",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.809983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jendela_1.md",
+      "title": "Sepatu Bermasalah dan Misteri Jendela yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jendela_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.811195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Jeruk.md",
+      "title": "Jeruk di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.811195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Jeruk_1.md",
+      "title": "Jeruk di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Jeruk_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.812347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kacang.md",
+      "title": "Misteri Sepatu di Ladang Kacang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.813483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kacang_1.md",
+      "title": "Misteri Sepatu Kacang di Balik Festival Tahunan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kacang_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.813483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kalkulator.md",
+      "title": "Sepatu dan Kalkulator yang Mengubah Dunia Anggaran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.814774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kambing.md",
+      "title": "Sepatu dan Kambing yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.815251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kambing_1.md",
+      "title": "Kambing, Sepatu, dan Konspirasi di Desa Lereng Tujuh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kambing_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.815938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kasur.md",
+      "title": "Konspirasi Sepatu dan Kasur di Balik Tidur Nyenyak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.815938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kasur_1.md",
+      "title": "Petualangan Sepatu di Atas Kasur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kasur_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.815938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kebun-binatang.md",
+      "title": "Kebun Binatang Sepatu di Tengah Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.816940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kebun-binatang_1.md",
+      "title": "Sepatu dan Kebun Binatang: Sebuah Petualangan yang Salah Jalur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kebun-binatang_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.816940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Keju.md",
+      "title": "Rahasia Kompetisi Sepatu Aroma Keju",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.818185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Keju_1.md",
+      "title": "Sepatu di Balik Misteri Keju Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Keju_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.818185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kendi-Tanah-Liat.md",
+      "title": "Sepatu yang Menyimpan Rahasia Kendi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.819050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kendi-Tanah-Liat_1.md",
+      "title": "Perusahaan Sepatu dan Kendi yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kendi-Tanah-Liat_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.819050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kentang-Goreng.md",
+      "title": "Rahasia Kentang Goreng di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.820064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kentang-Goreng_1.md",
+      "title": "Misteri Sepatu dan Kentang Goreng di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kentang-Goreng_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.820972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kerajinan-tangan.md",
+      "title": "Sepatu Misterius dan Rahasia Tukang Jahit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.820972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Keranjang.md",
+      "title": "Sepatu yang Kehilangan Tujuan Hidup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.820972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Keranjang_1.md",
+      "title": "Operasi Rahasia Sepatu dan Keranjang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Keranjang_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.822188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kereta-Api.md",
+      "title": "Sepatu Dan Stasiun Yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.822188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kertas.md",
+      "title": "Sepatu di Ruang Arsip",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.823191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kipas-Angin.md",
+      "title": "Klub Sepatu dan Kipas Angin Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.823191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kipas-Angin_1.md",
+      "title": "Sepatu, Kipas Angin, dan Konspirasi Pendingin Angin",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kipas-Angin_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.824517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Kopi-Bubuk.md",
+      "title": "Sepatu Kopi dan Konspirasi Kafe Tersembunyi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.825102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kopi-Bubuk_1.md",
+      "title": "Sepatu, Kopi Bubuk, dan Konspirasi di Balik Takdir Kafein",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kopi-Bubuk_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.825809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Korek-Api.md",
+      "title": "Sepatu Sebagai Bukti dan Korek Api yang Nyaris Revolusi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.825809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Korek-Api_1.md",
+      "title": "Sepatu yang Selalu Tersesat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Korek-Api_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.825809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kue-lebaran.md",
+      "title": "Sepatu Kulit dan Kue Nastar: Sebuah Konspirasi Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.827275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kue-lebaran_1.md",
+      "title": "Misteri Sepatu Hilang dan Kue Lebaran Terlalu Banyak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kue-lebaran_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.827275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Sepatu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.828182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Kunci-Gembok_1.md",
+      "title": "Konspirasi Sepatu dan Kunci Gembok di Balik Pagar Taman",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Kunci-Gembok_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.828658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Lampu-Minyak.md",
+      "title": "Misteri Sepatu Hilang dan Lampu Minyak yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.829398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Lampu-Minyak_1.md",
+      "title": "Misteri Sepatu Hilang di Tengah Lampu Minyak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lampu-Minyak_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.830213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Lem-Uhu.md",
+      "title": "Misteri Sepatu yang Terjebak di Lantai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.830213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Lem-Uhu_1.md",
+      "title": "Sepatu dan Lem Uhu di Balik Konspirasi Klub Dance",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lem-Uhu_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.831278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Lilin.md",
+      "title": "Misteri Sepatu dan Lilin di Balik Kompetisi Tari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.831278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Lilin_1.md",
+      "title": "Sepatu dan Lilin Empat Belas Watt",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lilin_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.831278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Lonceng.md",
+      "title": "Misteri Sepatu Lonceng dan Konspirasi di Balik Toko Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.832575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Madu-Murni.md",
+      "title": "Konspirasi Sepatu dan Madu Murni di Desa Cemplung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.832575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Mainan-Anak-anak.md",
+      "title": "Kasus Misteri di Toko Sepatu Anak-Anak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.832575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Mangga.md",
+      "title": "Sepatu Mangga dan Misteri Terselubung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.833785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Meja.md",
+      "title": "Sepatu Lari dan Kode Rahasia Meja Kantor",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.833785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Menu-sarapan.md",
+      "title": "Sepatu yang Menentukan Menu Sarapan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.833785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Menu-sarapan_1.md",
+      "title": "Sepatu Sarapan dan Ahli Gizi yang Bingung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Menu-sarapan_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.835032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Mie-Instan.md",
+      "title": "Sepatu, Mie Instan, dan Misteri yang Tak Terkendali",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.835032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Nanas-Kaleng.md",
+      "title": "Misteri Sepatu Hilang dan Nanas Kaleng yang Licik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.836034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Nyamuk.md",
+      "title": "Sepatu Yang Membenci Aroma Lavender",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.836034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Obeng.md",
+      "title": "Misteri Sepatu yang Tidak Cocok dengan Obeng",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.836034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Oreo.md",
+      "title": "Sepatu Misterius dan Pemburu Oreo",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.837297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Pakan-Ternak.md",
+      "title": "Sepatu di Tengah Konspirasi Pakan Ternak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.837764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Pakan-Ternak_1.md",
+      "title": "Revolusi Sepatu dan Pakan Ternak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pakan-Ternak_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.837764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Paku.md",
+      "title": "Sepatu yang Kehilangan Identitasnya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.837764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Panci.md",
+      "title": "Sepatu dan Panci dalam Dilema Kuliner",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.839057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Patung.md",
+      "title": "Dilema Sepatu dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.839057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Pelelangan.md",
+      "title": "Pelelangan Sepatu Misterius dan Kehebohan di Balik Layar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.840059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Pelelangan_1.md",
+      "title": "Kekacauan Sepatu dan Pelelangan Amal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pelelangan_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.840059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Permen-Karet.md",
+      "title": "Sepasang Sepatu dan Misteri Permen Karet",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.840059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Piring.md",
+      "title": "Seminar Sepatu dan Piring: Kisah Sehari yang Tak Pernah Terlupakan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.841059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Pisang.md",
+      "title": "Sepatu Pisang dan Konferensi Kebetulan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.841059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Pohon-kelapa.md",
+      "title": "Operasi Sandal dan Kelapa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.842224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Pohon-kelapa_1.md",
+      "title": "Misteri Sepatu di Atas Pohon Kelapa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Pohon-kelapa_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.842224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Roti-Bakar.md",
+      "title": "Misteri Sepatu yang Memanggang Roti",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.842224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Roti-Tawar.md",
+      "title": "Sepatu dan Roti Tawar dalam Kekacauan Logistik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.844068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sabun.md",
+      "title": "Sepatu Sabun dan Konspirasi Antar Kamar Mandi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.844068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Sandal-Jepit.md",
+      "title": "Persekutuan Rahasia Sepatu dan Sandal Jepit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.845070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Sapi.md",
+      "title": "Sepatu yang Mengubah Nasib Sapi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.845070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sapu-Lidi.md",
+      "title": "Kejadian Aneh di Toko Sepatu dan Sapu Lidi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.845070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Selai-Kacang.md",
+      "title": "Misteri Sepatu Beraroma Selai Kacang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.846409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Selang-Air.md",
+      "title": "Operasi Sepatu Basah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.846812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Semangka.md",
+      "title": "Sepatu Semangka dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.846812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sendok-garpu.md",
+      "title": "Sepatu dan Sendok Garpu dalam Kompetisi Kuliner Terbesar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.847687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Setrika.md",
+      "title": "Sepatu Emas dan Setrika Berkilat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.848154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sikat-Gigi.md",
+      "title": "Sepatu dan Sikat Gigi dalam Kompetisi Internasional yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.848623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sisir.md",
+      "title": "Sepatu, Sisir, dan Konspirasi Salon Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.848623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Sofa.md",
+      "title": "Misteri di Balik Sepatu dan Sofa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.849492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Sofa_1.md",
+      "title": "Persekutuan Sofa dan Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sofa_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.849492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Sosis.md",
+      "title": "Sepatu dan Sosis dalam Konspirasi Pasar Minggu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.849492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Sprei.md",
+      "title": "Kompetisi Sepak Sprei",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.850931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Susu-Kaleng.md",
+      "title": "Misteri Sepatu dan Susu Kaleng di Balik Lomba Lari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.850931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Tanaman-hias.md",
+      "title": "Misteri Sepatu dan Tanaman Hias di Toko Pak Romli",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.850931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Tanaman-hias_1.md",
+      "title": "Misteri Sepatu dan Tanaman Hias yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Tanaman-hias_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.852216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Tas-Sekolah.md",
+      "title": "Operasi Rahasia Sepatu Bertali Merah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.852800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Teh-Hijau.md",
+      "title": "Sebuah Kasus Teh Hijau dan Sepatu Keramat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.852800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Telur-Asin.md",
+      "title": "Sepatu Berbicara Telur Asin (Dalam Konteks yang Masuk Akal)",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.852800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Tempe-Bacem.md",
+      "title": "Sepatu dan Tempe Bacem yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.853801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Terompet.md",
+      "title": "Kompetisi Sepatu dan Terompet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.853801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-Topi-Jerami.md",
+      "title": "Sepatu Hilang di Balik Topi Jerami",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.855045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Uang-receh.md",
+      "title": "Sepatu, Receh, dan Konspirasi di Balik Kasir",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.855752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Udang-Goreng.md",
+      "title": "Udang Goreng yang Tidak Pernah Salah Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.855752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Wortel.md",
+      "title": "Rahasia Sepatu Wortel di Klub Lari Pagi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.856622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Wortel_1.md",
+      "title": "Sepatu Wortel, Kebohongan Terbaik yang Pernah Dicoba",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Wortel_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.857089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-Yoghurt.md",
+      "title": "Perang Sepatu dan Yoghurt di Toko Kelontong Pak Maman",
+      "path": "chatgpt/benda/Sepatu/Sepatu-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.857089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-action-figure.md",
+      "title": "Misteri Sepatu yang Hilang dan Aksi Figur yang Terkutuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.858091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-akrobat.md",
+      "title": "Misteri Sepatu Akrobatik di Festival Tahunan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.858091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-akuarium.md",
+      "title": "Sepatu Akuarium dan Misteri Sepatu Basah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.858091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-album-foto.md",
+      "title": "Misteri Sepatu yang Menghilang dari Foto Keluarga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.859442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-alien-miskroskopis.md",
+      "title": "Sepatu Ajaib dan Invasi Alien Linting Kecil",
+      "path": "chatgpt/benda/Sepatu/Sepatu-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.860095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-alternatif-dari-internet.md",
+      "title": "Sepatu Pintar dan Dunia Alternatif Yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.860095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-alun-alun.md",
+      "title": "Konspirasi Sepatu di Alun-Alun Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.861000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-alur-cerita.md",
+      "title": "Misi Sepatu Misterius di Klub Sepatu Tertutup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.861000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-anggota-DPR.md",
+      "title": "Sepatu dan Kebijakan yang Tersesat di Lorong Parlemen",
+      "path": "chatgpt/benda/Sepatu/Sepatu-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.861000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-angin-ribut.md",
+      "title": "Hari-Hari Sepatu di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.862003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-angin.md",
+      "title": "Sepatu dan Angin yang Mempermalukan Logika",
+      "path": "chatgpt/benda/Sepatu/Sepatu-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.862003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-anjing-laut.md",
+      "title": "Sepatu Pelindung Anjing Laut dan Misteri Pantai Utara",
+      "path": "chatgpt/benda/Sepatu/Sepatu-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.863180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-arsip-digital.md",
+      "title": "Sepatu yang Menyimpan Rahasia Digital",
+      "path": "chatgpt/benda/Sepatu/Sepatu-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.863180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-arsip-rahasia.md",
+      "title": "Sepatu di Balik Misteri Arsip Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.863180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-asam-cuka.md",
+      "title": "Misteri Sepatu Tak Pernah Bau",
+      "path": "chatgpt/benda/Sepatu/Sepatu-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.864490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-asuransi-yang-tidak-umum.md",
+      "title": "Konspirasi Sepatu dan Polis Asuransi Misterius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.864490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-audisi-superhero.md",
+      "title": "Audisi Superhero dan Sepatu Ajaib yang Mengerikan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.865355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-awan-mendung.md",
+      "title": "Langkah Misterius di Bawah Langit Suram",
+      "path": "chatgpt/benda/Sepatu/Sepatu-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.865858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-ayam-goreng.md",
+      "title": "Misteri Sepatu Ayam Goreng yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.865858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-badai-salju.md",
+      "title": "Sepatu yang Memburu Salju",
+      "path": "chatgpt/benda/Sepatu/Sepatu-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.865858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bajak-laut.md",
+      "title": "Misteri Sepatu di Geladak Bajak Laut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.867427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-baju-baru.md",
+      "title": "Sepatu dan Baju Baru yang Takdirnya Saling Bertabrakan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.867427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-baju-bekas.md",
+      "title": "Misteri Pusat Donasi dan Sepatu yang Tidak Cocok",
+      "path": "chatgpt/benda/Sepatu/Sepatu-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.868494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-baju-hazmat.md",
+      "title": "Sepatu Resmi Hazmat dan Konspirasi Ujian Kebersihan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.868970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bakso.md",
+      "title": "Konspirasi Sepatu dan Bakso di Balik Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.868970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-balsem-gosok.md",
+      "title": "Konspirasi Sepatu dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Sepatu/Sepatu-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.869972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-banjir.md",
+      "title": "Keajaiban Sepatu Kedap Air di Tengah Banjir yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.870332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Sepatu Penentu Takdir dan Sendok Lipat yang Tak Pernah Membuka",
+      "path": "chatgpt/benda/Sepatu/Sepatu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.870823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-barang-retro.md",
+      "title": "Sepatu Retro dan Konspirasi Terselubung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.871307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-barang-teraneh-yang-dijual-online.md",
+      "title": "Sepatu Ajaib dan Misteri Toko Online",
+      "path": "chatgpt/benda/Sepatu/Sepatu-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.871307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bayangan.md",
+      "title": "Misteri Bayangan yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.871307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bedak-talkum.md",
+      "title": "Misteri Sepatu Licin dan Bedak yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.872309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bekal-makanan.md",
+      "title": "Sepatu Ajaib dan Misteri Bekal yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.872309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bekal-piknik.md",
+      "title": "Piknik Sepatu dan Misteri Salad yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.873632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-belalang.md",
+      "title": "Drama Sepatu dan Belalang di Tengah Konferensi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.873632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-belanja-bulanan.md",
+      "title": "Kejadian Aneh di Toko Grosir",
+      "path": "chatgpt/benda/Sepatu/Sepatu-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.874635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-benda-luar-angkasa-supermassive.md",
+      "title": "Sepatu Antigravitasi dan Persoalan Lubang Hitam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.874635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-berenang.md",
+      "title": "Misteri Kompetisi Renang Sepatu Tercepat di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.875607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-berita-dunia.md",
+      "title": "Sepatu yang Menyusun Konferensi Pers",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.876096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-berjalan-mundur.md",
+      "title": "Sepatu yang Membuatmu Melangkah Mundur ke Depan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.876633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-berkedip.md",
+      "title": "Misteri Sepatu yang Memahami Bahasa Kedipan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.876633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-berkemah.md",
+      "title": "Perkemahan Sepatu dan Misteri Tali yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.877636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-berkeringat.md",
+      "title": "Kompetisi Sepatu Berkeringat Terbesar Sejak Zaman Batu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.877994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-berlari.md",
+      "title": "Lari Sepatu Lari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.877994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bernyanyi.md",
+      "title": "Sepatu Bernyanyi Sang Penyelamat Festival",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.878931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bersih-bersih-mingguan.md",
+      "title": "Misteri Sepatu yang Tidak Pernah Kotor",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.879492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bersin.md",
+      "title": "Sepatu Ajaib dan Epidemik Bersin di Kota Kecil",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.879492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-beruang.md",
+      "title": "Sepatu-Sepatu yang Mengubah Hutan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.880397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bicara-cepat.md",
+      "title": "Lomba Bicara Cepat di Toko Sepatu Pak Lulup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.880397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bintang-jatuh.md",
+      "title": "Sepatu Bertuah dan Rahasia Langit Malam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.881669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bintang-laut.md",
+      "title": "Sepatu, Bintang Laut, dan Konspirasi di Pantai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.881669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-biografi.md",
+      "title": "Jejak Sepatu dan Biografi yang Tak Tertuliskan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.882670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bioluminescence.md",
+      "title": "Sepatu Bioluminesen dan Misteri Festival Glow-in-the-Dark",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.883202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-biskuit.md",
+      "title": "Misteri Sepatu yang Menipu dan Biskuit yang Terlalu Serius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.883735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bisnis-kripto-abal-abal.md",
+      "title": "Sepatu Pintar dan Skema Kripto Paling Menguntungkan Sejagat Raya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.884227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-bola-plastik.md",
+      "title": "Sepatu dan Bola Plastik dalam Sekolah Pelatihan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.884723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bonus-pembelian.md",
+      "title": "Diskon Sepatu dan Keajaiban Bonus yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.885255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-buah-ara.md",
+      "title": "Operasi Sepatu dan Buah Ara",
+      "path": "chatgpt/benda/Sepatu/Sepatu-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.885255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-buah-labu.md",
+      "title": "Strategi Sepatu dan Labu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.885255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-buah-segar.md",
+      "title": "Misteri Buah Segar di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.886806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-budaya-amerika-americana.md",
+      "title": "Sepatu Patriot dan Kompetisi Melangkah Paling Amerika",
+      "path": "chatgpt/benda/Sepatu/Sepatu-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.887357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-budaya-jepang.md",
+      "title": "Samurai dengan Sepatu Bertumit Tinggi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.887357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.888242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-budaya-mesopotamia-kuno.md",
+      "title": "Sandal Para Ilahi yang Dicari Orang Mesopotamia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.888817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-budaya-viking.md",
+      "title": "Saga Sandal Thorulfson",
+      "path": "chatgpt/benda/Sepatu/Sepatu-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.888817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Sepatu Pintar dan Manual yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.889820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-bulan-purnama.md",
+      "title": "Sepatu Bermotif Bulan Purnama dan Klub Rahasia Tukang Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.889820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-burung-bangau.md",
+      "title": "Sepatu, Burung Bangau, dan Rahasia di Balik Kebun Teh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.891112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-burung-merak.md",
+      "title": "Sepatu Merak dan Misteri Lari Pagi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.891112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-burung-merpati-pos.md",
+      "title": "Sepatu, Merpati, dan Sistem Pos Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.892055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-burung-pemakan-bangkai.md",
+      "title": "Sepatu Mekanik dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.892609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-burung-unta.md",
+      "title": "Burung Unta dan Sepatu Jalan Kaki 500 Kilometer",
+      "path": "chatgpt/benda/Sepatu/Sepatu-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.893111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-cabai.md",
+      "title": "Sepatu Cabai dan Klub Rahasia di Balik Restoran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.893679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-catatan-kecil.md",
+      "title": "Misteri Sepatu dan Catatan Kecil di Tengah Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.893679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-cegukan.md",
+      "title": "Sepatu Kanan yang Hilang dan Klub Cegukan Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.894957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sepatu Ajaib dan Perjalanan Menuju Gunung Sol",
+      "path": "chatgpt/benda/Sepatu/Sepatu-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.895477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-cerita-pendek.md",
+      "title": "Sepatu dan Misteri Besar di Toko Sepatu “Langkah Lainnya”",
+      "path": "chatgpt/benda/Sepatu/Sepatu-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.895967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-cerobong-asap.md",
+      "title": "Sepatu dan Cerobong Asap: Sebuah Studi Ilmiah yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.895967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu di Balik Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.896911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-danau.md",
+      "title": "Sepatu Hilang di Danau Ujung Tanduk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.896911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-daur-ulang.md",
+      "title": "Revolusi Sepatu dan Senyuman Planet",
+      "path": "chatgpt/benda/Sepatu/Sepatu-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.896911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-desain-font.md",
+      "title": "Sepatu Monogram dan Perang Tipografi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.897913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-desain-logo.md",
+      "title": "Logo dan Sepatu yang Mengubah Sejarah Perusahaan Kecil",
+      "path": "chatgpt/benda/Sepatu/Sepatu-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.897913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-dinding-tembok.md",
+      "title": "Sepatu di Balik Tembok Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.899214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-donasisumbangan.md",
+      "title": "Sepatu Amal dan Pemulung dengan Gelar Doktor",
+      "path": "chatgpt/benda/Sepatu/Sepatu-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.899759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-dosen-filsafat.md",
+      "title": "Sepatu Nietzsche dan Seminar Paling Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.899759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-drama-berseri.md",
+      "title": "Sepatu dan Kejahatan yang Hampir Sempurna",
+      "path": "chatgpt/benda/Sepatu/Sepatu-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.900656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-drama-sekolah.md",
+      "title": "Rahasia Sepatu dan Perang Drama di Sekolah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.900656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-drum-alat-musik.md",
+      "title": "Kompetisi Sepatu dan Drum di Desa Tersesat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.900656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ekonomi-global.md",
+      "title": "Sepatu yang Menginjak Ekonomi Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.902018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-ensiklopedia.md",
+      "title": "Misteri Sepatu yang Hilang dan Ensiklopedia yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.902018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-es-krim.md",
+      "title": "Misteri Sepatu Beraroma Es Krim",
+      "path": "chatgpt/benda/Sepatu/Sepatu-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.903020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-es-teh.md",
+      "title": "Sepatu Yang Dibeli Karena Es Teh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.903020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-etalase-toko.md",
+      "title": "Tragedi Sepatu Ukuran 44 di Etalase Toko",
+      "path": "chatgpt/benda/Sepatu/Sepatu-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.904094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-fairytaledongeng.md",
+      "title": "Hakim Sepatu dan Kejayaan Cinderella",
+      "path": "chatgpt/benda/Sepatu/Sepatu-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.904094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-fans-club.md",
+      "title": "Klub Sepatu Paling Disalahpahami di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.904094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Sepatu di Desa Pantai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.905473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-film-berbiaya-murah.md",
+      "title": "Sepatu yang Menyelamatkan Film",
+      "path": "chatgpt/benda/Sepatu/Sepatu-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.905473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-film-kartun.md",
+      "title": "Sepatu yang Membintangi Layar Lebar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.906474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-firaun-mesir.md",
+      "title": "Sandal Firaun dan Drama Festival Tahunan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.906474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-fosil.md",
+      "title": "Misteri Fosil Sepatu Kuno",
+      "path": "chatgpt/benda/Sepatu/Sepatu-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.906474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-funitur-jenis-baru.md",
+      "title": "Revolusi Sepatu Sofa yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.907800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-galaksi-bintang.md",
+      "title": "Sepatu Gelatik dan Kejayaan Konstelasi Orion",
+      "path": "chatgpt/benda/Sepatu/Sepatu-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.907800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-game-komputer.md",
+      "title": "Teknologi Sepatu Pintar yang Salah Sasaran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.908819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gang-kecil.md",
+      "title": "Sepatu Misterius dan Gang yang Terlalu Sempit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.908819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-garam-himalaya.md",
+      "title": "Ketika Sepatu dan Garam Himalaya Bertemu di Sebuah Konferensi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.909780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gas-mulia.md",
+      "title": "Petualangan Sepatu Anti-Gravitasi dan Gas Bangsawan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.909780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gaun-malam.md",
+      "title": "Sepatu, Gaun Malam, dan Kompetisi Paling Absurd di Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.910716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-gaya-hidup-alternatif.md",
+      "title": "Klub Sepatu Kiri dan Dunia Tanpa Hak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.910716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-gaya-potongan-rambut.md",
+      "title": "Rahasia Sepatu yang Tidak Cocok dan Salon Paling Dicari di Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.911686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-gedung-bertingkat.md",
+      "title": "Sepatu Yang Menapaki Lantai Ke-37",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.911686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gelembung-sabun.md",
+      "title": "Persekongkolan Sabun dan Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.911686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-geografi.md",
+      "title": "Misteri Sepatu Hebat dan Peta yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.912994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gerakan-lambat.md",
+      "title": "Maraton Paling Lambat di Dunia: Sepatu yang Meruntuhkan Harapan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.913482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-gerhana-bulan.md",
+      "title": "Sepatu Hilang di Tengah Gerhana",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.913482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gerimis.md",
+      "title": "Misteri Tetesan Air dan Sepatu yang Selalu Kering",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.913482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-gitar.md",
+      "title": "Kompetisi Sepatu dan Gitar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.914788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-golf-atau-olahraga-mahal-lain.md",
+      "title": "Sepatu Golf dan Rahasia di Balik Klub Elit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.914788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gosip-selebriti.md",
+      "title": "Sepatu Lari dan Gosip yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.914788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-gunung-berapi.md",
+      "title": "Sepatu Yang Mendaki Gunung Berapi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.915790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-halilintar.md",
+      "title": "Petualangan Sepatu Penahan Halilintar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.915790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-halte-bus.md",
+      "title": "Perjalanan Sepatu yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.917143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-hantu.md",
+      "title": "Sepatu Hantu di Toko Kaki Lima",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.917143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-harapan.md",
+      "title": "Harapan di Dalam Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.918011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-harmonika.md",
+      "title": "Sepatu dan Harmonika dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.918011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-harta-karun.md",
+      "title": "Petualangan Sepatu dan Harta Karun Terselip di Kolong Lemari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.918974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-helm.md",
+      "title": "Konspirasi Sepatu dan Helm di Balik Lomba Lari Tahunan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.919465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-hewan-purba.md",
+      "title": "Rahasia Sepatu Berukuran Dinosaurus",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.920467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-hujan-es.md",
+      "title": "Sepatu yang Menangkap Hujan Es",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.920467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-hukum-fisika.md",
+      "title": "Sepatu, Gravitasi, dan Masalah Sepasang yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.920467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sepatu Konsonan dan Vokal yang Tidak Sengaja Menjadi Revolusi Bahasa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.921877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-hutan-lebat.md",
+      "title": "Misteri Sepatu yang Tidak Pernah Berpasangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.921877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-hutan-yang-lebat.md",
+      "title": "Misteri Sepatu Hilang di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.922966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-ikan-asin.md",
+      "title": "Sepatu, Ikan Asin, dan Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.922966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ikan-hias.md",
+      "title": "Rahasia Kolam Sepatu dan Konspirasi Akuarium",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.924000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-ikan-hiu.md",
+      "title": "Sepatu Hiu dan Misteri di Tepi Pelabuhan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.924000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ikan-mas.md",
+      "title": "Sepatu Ikan Mas dan Kompetisi Tak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.924000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-isi-dompet.md",
+      "title": "Misteri Dompet dan Sepatu yang Tidak Pernah Sepadan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.925026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-isi-kulkas.md",
+      "title": "Petualangan Sepatu dan Kulkas yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.925026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-isyarat-tangan.md",
+      "title": "Konspirasi Sepatu dan Simfoni Isyarat Tangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.926053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-iuran-warga.md",
+      "title": "Sepatu dan Iuran Warga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.926053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-jalan-buntu.md",
+      "title": "Jalan Buntu dan Sepatu yang Berjalan Sendiri (Secara Metaforis)",
+      "path": "chatgpt/benda/Sepatu/Sepatu-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.927087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-jasa-pencucian.md",
+      "title": "Sepatu Bertarif Premium di Jasa Cuci Misterius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.927087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-jejak-kaki.md",
+      "title": "Konspirasi Jejak Misterius di Toko Sepatu Tua",
+      "path": "chatgpt/benda/Sepatu/Sepatu-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.928113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-joged-dangdut.md",
+      "title": "Konspirasi Sepatu dan Kompetisi Joged Dangdut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.928113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-junk-food.md",
+      "title": "Sepatu Ajaib di Dunia Junk Food",
+      "path": "chatgpt/benda/Sepatu/Sepatu-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.929139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kabut-tebal.md",
+      "title": "Rahasia Kabut dan Sepatu di Kota Sembilan Belokan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.929139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kacamata-baca.md",
+      "title": "Sepatu, Kacamata Baca, dan Rencana Besar di Balik Rak Buku",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.929139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kacamata.md",
+      "title": "Konspirasi Sepatu dan Kacamata di Balik Penemuan Revolusioner",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.930165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kaligrafi.md",
+      "title": "Sepatu Berhak Tinggi dan Seni Tulisan Tangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.930165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kamus.md",
+      "title": "Sepatu dan Kamus yang Membawa Malapetaka di Perpustakaan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.931218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kantin-sekolah.md",
+      "title": "Misteri Sepatu di Kantin Sekolah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.931218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kantong-baju.md",
+      "title": "Sepatu dan Kantong Baju Misteri Peradaban Modern",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.932245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kapal-karam.md",
+      "title": "Sepatu Misterius dan Kisah Kapal Karam yang Tidak Disangka",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.932245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.933108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kapal-selam.md",
+      "title": "Konspirasi Sepatu dan Kapal Selam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.933108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-karakter-NPC.md",
+      "title": "Sepatu yang Membuka Klub Rahasia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.934308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kaset-pita.md",
+      "title": "Misteri Sepatu Kiri dan Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.934308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-keadaan-distopia.md",
+      "title": "Revolusi Sepatu di Tengah Distopia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.935097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-keadaan-utopia.md",
+      "title": "Negeri Tanpa Alas Kaki",
+      "path": "chatgpt/benda/Sepatu/Sepatu-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.935097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kebahagiaan.md",
+      "title": "Sepatu yang Membawa Senyum",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.935097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak di Negeri Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.936099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kebingungan.md",
+      "title": "Misteri Sepatu Tanpa Pasangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.936099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kebosanan.md",
+      "title": "Sepatu dan Teori Kebosanan Besar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.937341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kebun-sayur.md",
+      "title": "Rahasia di Balik Sepatu Kulit dan Lobak Raksasa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.937341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kebun-sayur_1.md",
+      "title": "Sepatu Hilang di Kebun Sayur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kebun-sayur_1.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.937341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kecambah.md",
+      "title": "Sepatu dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.938698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kedinginan.md",
+      "title": "Sepatu yang Membekukan Hubungan Sosial",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.938698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kegalauan.md",
+      "title": "Sepatu dan Kegalauan di Antara Rak Diskon",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.938698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kegiatan-merambah-pantai.md",
+      "title": "Sepatu dan Misteri Gurun Pasir di Pantai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.939973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kehabisan-persediaan.md",
+      "title": "Sepatu Kulit dan Krisis Nasional",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.939973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kehausan.md",
+      "title": "Kehausan yang Tak Pernah Terpuaskan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.939973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kehidupan-santai.md",
+      "title": "Sepatu dan Filosofi Kebahagiaan yang Tertinggal di Depan Pintu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.941665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kekenyangan.md",
+      "title": "Sepatu dan Restoran yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.941665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kelaparan.md",
+      "title": "Revolusi Sepatu dan Mie Instan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.942700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kelelawar.md",
+      "title": "Operasi Rahasia di Balik Rak Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.942700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kelomanghermit-crab.md",
+      "title": "Kelomang yang Terobsesi dengan Sepatu Mewah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.943853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kendang-alat-musik.md",
+      "title": "Kompetisi Sepatu Kendang di Balik Pasar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.945249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kepanasan.md",
+      "title": "Konspirasi Sepatu di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.945249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kepiting.md",
+      "title": "Misteri Sepatu di Pasar Kepiting",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.946262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang Bersepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.946262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-keripik.md",
+      "title": "Sepatu Kiri yang Selalu Lapar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.947287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kerupuk.md",
+      "title": "Klub Sepatu dan Kerupuk Hari Rabu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.947287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kesepian.md",
+      "title": "Sepatu Kesepian dan Misteri Toko Keliling",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.947287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kisah-petualangan.md",
+      "title": "Sepasang Sol Pembawa Masalah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.948312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kliping-berita.md",
+      "title": "Misteri Hilangnya Sepatu Nomor 37",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.948312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-koboi.md",
+      "title": "Sepatu Koboi Terakhir di Kota Terkutuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.949337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-koleksi-perangko.md",
+      "title": "Misteri Sepatu Hilang di Klub Filateli",
+      "path": "chatgpt/benda/Sepatu/Sepatu-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.949337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kombinasi-warna.md",
+      "title": "Misteri Sepatu dan Keputusan Warna yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.950361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-komputer-kuantum.md",
+      "title": "Sepatu Pintar dan Dilema Kuantum",
+      "path": "chatgpt/benda/Sepatu/Sepatu-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.950361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kopi-instan.md",
+      "title": "Sepatu Kopi dan Konspirasi Kantor",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.950361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kosmetik.md",
+      "title": "Revolusi Sepatu dan Lipstik di Toko Kecantikan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.951386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kota-bawah-tanah.md",
+      "title": "Operasi Sandal di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.951386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kriteria-barang-mewah.md",
+      "title": "Sepatu Mewah dan Konspirasi di Balik Solnya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.952417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kuda-terbang.md",
+      "title": "Sepatu Bertumit Tinggi dan Kuda yang Menolak Terbang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.952417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kuliner-ekstrim.md",
+      "title": "Restoran Sepatu Tiga Rasa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.953442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-kunang-kunang.md",
+      "title": "Sepatu dan Kunang-Kunang Sebagai Kunci Rahasia Desa Kelip",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.953442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kura-kura.md",
+      "title": "Persekongkolan Sepatu dan Kura-Kura di Taman Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.954389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Sepatu yang Suka Melarikan Diri",
+      "path": "chatgpt/benda/Sepatu/Sepatu-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.954389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-lagu-pengantar-tidur.md",
+      "title": "Sepatu Malam dan Lullaby Misterius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.954389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-lampu-hemat-energi.md",
+      "title": "Sepatu dan Lampu Hemat Energi dalam Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.955405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-lapangan-kosong.md",
+      "title": "Sepatu Yang Terlalu Serius di Lapangan Yang Terlalu Kosong",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.955405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lauk-pauk.md",
+      "title": "Persekongkolan Sepatu dan Sup Brokoli di Balik Layar Restoran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.956437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-laut-dalam.md",
+      "title": "Misteri Sepatu di Dasar Laut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.956437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lelucon.md",
+      "title": "Klub Sepatu dan Misteri Lelucon yang Tak Sengaja",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.957448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-lemari-besi.md",
+      "title": "Misteri Sepatu dan Lemari Besi yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.957448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-libur-panjang.md",
+      "title": "Konspirasi Sepatu dan Libur Panjang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.957448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lorong-bawah-tanah.md",
+      "title": "Misteri Sepatu yang Terjebak di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.958462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lukisan-abstrak.md",
+      "title": "Galeri Sepatu dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.958462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lukisan-gua.md",
+      "title": "Misteri Sepatu di Dalam Lukisan Gua",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.959483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-lumba-lumba.md",
+      "title": "Sepatu Lari dan Pertunjukan Lumba-Lumba yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.959483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-lupa.md",
+      "title": "Misteri Sepatu yang Selalu Hilang di Kaki yang Sama",
+      "path": "chatgpt/benda/Sepatu/Sepatu-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.960514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-makan.md",
+      "title": "Sepatu Kuliner dan Misteri Sendok Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.960514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-makanan-fermentasi.md",
+      "title": "Sepatu Fermentasi dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Sepatu/Sepatu-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.960514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mandi.md",
+      "title": "Sepatu yang Menolak Basah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.961553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-manusia-masa-depan.md",
+      "title": "Revolusi Sepatu Masa Depan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.961553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-manusia-purba.md",
+      "title": "Misteri Sepatu dan Manusia Purba",
+      "path": "chatgpt/benda/Sepatu/Sepatu-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.962577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-marketing.md",
+      "title": "Strategi Sepatu Tak Terlihat dan Komedi Marketing Ala Agen Gila",
+      "path": "chatgpt/benda/Sepatu/Sepatu-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.962577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-martabak.md",
+      "title": "Peristiwa Sepatu Hilang dan Martabak Misterius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.963602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-mata-uang-kuno.md",
+      "title": "Misteri Sejarah Sepatu dan Uang Logam Abad Ke-17",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.963602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-matahari-terbenam.md",
+      "title": "Sepatu yang Sempurna untuk Matahari Terbenam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.963602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-matahari-terbit.md",
+      "title": "Kejadian Aneh di Tepi Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.964640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-matematika.md",
+      "title": "Misteri Sepatu yang Tak Pernah Berpasangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.964640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-memasak.md",
+      "title": "Rahasia Tumit Tinggi dan Resep Sup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.965664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-membaca-terbalik.md",
+      "title": "Misteri Membaca Terbalik dan Sepatu Pembawa Petunjuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.965664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-membaca.md",
+      "title": "Klub Baca Sepatu yang Tidak Pernah Dibayangkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.966697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mengantuk.md",
+      "title": "Sepatu yang Mengubah Nasib di Toko 24 Jam",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.966697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-mengetik.md",
+      "title": "Sepatu yang Membuang Waktu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.966697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-menguap-ngantuk.md",
+      "title": "Misteri Menguap yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.967724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mental-baja.md",
+      "title": "Sepatu Baja dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.967724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mikroskop.md",
+      "title": "Misteri Sepatu dan Mikroskop yang Menghebohkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.968755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-mimpi-buruk.md",
+      "title": "Sepatu Sepasang yang Selalu Salah Pasang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.968755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mimpi.md",
+      "title": "Sepatu dan Mimpi yang Terlalu Jauh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.969787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-miniatur-hewan-plastik.md",
+      "title": "Misteri Sepatu Hilang dan Kebun Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.969787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-minuman-non-alkohol.md",
+      "title": "Konferensi Sepatu dan Minuman Soda: Sebuah Kekacauan yang Menyegarkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.969787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-minuman-soda.md",
+      "title": "Kompetisi Sepatu Berkarbonasi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.970790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-minyak-angin.md",
+      "title": "Sepatu, Minyak Angin, dan Konferensi Kebijakan Luar Negeri yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.970790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-monitor-CRT-hitam-putih.md",
+      "title": "Sepatu dan Monitor CRT di Balik Konspirasi Klub Film Hitam Putih",
+      "path": "chatgpt/benda/Sepatu/Sepatu-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.971794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-msg-monosodium-glutamat.md",
+      "title": "Sepatu, MSG, dan Konspirasi Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.971794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-mumi-mesir.md",
+      "title": "Sepatu Misterius di Tengah Piramida",
+      "path": "chatgpt/benda/Sepatu/Sepatu-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.972800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-musik-instrumental.md",
+      "title": "Orkestra Tali Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.972800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-musim-gugur.md",
+      "title": "Misteri Sepatu yang Menghilang di Musim Gugur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.972800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-nada-musik.md",
+      "title": "Simfoni Sepatu di Tengah Keramaian Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.973804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-nafsu-makan.md",
+      "title": "Sepatu yang Menuntut Makan Siang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.973804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-nasi.md",
+      "title": "Sepatu Nasi dan Klub Lari Paling Aneh di Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.974815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-naskah-kuno.md",
+      "title": "Misteri Sepatu yang Mengendus Sejarah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.974815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-nelayan.md",
+      "title": "Nelayan Sepatu dan Misteri Bau Tanpa Akhir",
+      "path": "chatgpt/benda/Sepatu/Sepatu-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.975828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-nostalgia.md",
+      "title": "Sepatu yang Mengingatkan Masa Lalu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.975828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-novel-klasik.md",
+      "title": "Misteri Sepatu yang Hilang di Klub Pembaca Novel Klasik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.975828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-obat-batuk-sirup.md",
+      "title": "Misteri Sepatu yang Hilang di Toko Obat Batuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.976868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-obat-nyamuk.md",
+      "title": "Sepatu Dan Konspirasi Obat Nyamuk",
+      "path": "chatgpt/benda/Sepatu/Sepatu-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.976868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-olahraga-tinju.md",
+      "title": "Sepatu Kejuaraan Tinju yang Terlupakan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.977899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-otak-yang-cerdas.md",
+      "title": "Misteri Sepatu Pintar dan Otak yang Tak Pernah Bosan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.977899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Sepatu dan Kelinci Laut Festival Tahunan Desa Ngalapundung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.977899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-papan-reklame.md",
+      "title": "Misteri Sepatu dan Papan Reklame yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.978924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-paracetamol.md",
+      "title": "Misteri Sepatu Hilang dan Paracetamol yang Melanggar Logika",
+      "path": "chatgpt/benda/Sepatu/Sepatu-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.978924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Sepatu yang (Hampir) Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.979948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pedang-plastik.md",
+      "title": "Duel di Toko Barang Bekas",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.979948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pejalan-kaki.md",
+      "title": "Konspirasi Sepatu Kiri yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.980972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pelangi-sore.md",
+      "title": "Sepatu Pelangi dan Misteri Sore yang Aneh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.980972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pembaca-berita.md",
+      "title": "Sepatu yang Mengubah Dunia Siaran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.980972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-penemuan-bersejarah.md",
+      "title": "Misteri Sol Sepatu dan Penemuan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.982003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pengetahuan-trivia.md",
+      "title": "Sepatu Trivia dan Konspirasi Lantai Polos",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.982003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-penggemukan-ternak.md",
+      "title": "Revolusi Sepatu Dan Sapi Modern",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.983027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-penghuni-apartemen.md",
+      "title": "Misteri Sepatu yang Tak Pernah Pulang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.983027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-penghuni-gua.md",
+      "title": "Sepatu, Penghuni Gua, dan Misteri Besar di Balik Tumpukan Batu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.983027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-penjual-kaki-lima.md",
+      "title": "Misteri Sepatu dan Penjual yang Tahu Segalanya",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.984051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-penyakit-karangan.md",
+      "title": "Sepatu yang Menyembuhkan Penyakit Karangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.984051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-penyu.md",
+      "title": "Sepatu Penyu dan Misteri Lomba Lari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.985147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-perang-makanan.md",
+      "title": "Sepatu Kanvas dan Kue Lapis di Medan Pertempuran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.985147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-perayaan-tahun-baru.md",
+      "title": "Sepatu dan Rahasia Tahun Baru di Ballroom 38",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.986188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-perbaikan-jalan.md",
+      "title": "Revolusi Jalanan dan Sepatu Anti-Gravitasi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.986188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-perbaikan-rumah.md",
+      "title": "Sepatu dan Renovasi: Kisah Tukang yang Berjuang Melawan Logika",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.987203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Sepatu dan Jalan yang Tak Pernah Pulang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.987203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-perikanan.md",
+      "title": "Misteri Sepatu Beraroma Ikan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.988211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-perisa-makanan-buatan.md",
+      "title": "Sepatu, Perisa Buatan, dan Konspirasi di Toko Serbaguna",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.988211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-perjalaman-antariksa.md",
+      "title": "Komplotan Sepatu Antariksa dan Misi ke Planet Solesium",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.988211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-perjalanan-darat.md",
+      "title": "Perjalanan Ajaib Sepatu Nomor Empat Puluh Satu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.989214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-perjalanan-laut.md",
+      "title": "Petualangan Sepatu di Lautan Pasang Surut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.989214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dengan Aturan Sepatu Paling Ketat di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.990245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-permainan-kartu.md",
+      "title": "Sepatu Poker dan Konspirasi Terselubung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.990245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-permainan-sulap.md",
+      "title": "Trik Sulap Yang Membuat Sepatu Lari Sendiri",
+      "path": "chatgpt/benda/Sepatu/Sepatu-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.991275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-permainan-ular-tangga.md",
+      "title": "Sepatu, Tangga, dan Ular-Ular yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sepatu/Sepatu-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.991275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-permen-coklat.md",
+      "title": "Misteri Sepatu dan Permen Coklat di Toko Sepatu Pinggir Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.992290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-permen-rasa-baru.md",
+      "title": "Sepatu yang Mengubah Rasa Permen",
+      "path": "chatgpt/benda/Sepatu/Sepatu-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.992290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-persaingan-antar-kementrian.md",
+      "title": "Intrik Sepatu di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Sepatu/Sepatu-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.993295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Sepatu dan Misteri Genetik Kambing-Bebek",
+      "path": "chatgpt/benda/Sepatu/Sepatu-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.993295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Sepatu dan Tanaman yang Berjalan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.993295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pesawat-antik.md",
+      "title": "Sepatu Kulit dan Pesawat Antik Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.994304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pesta-tidak-jelas.md",
+      "title": "Perjamuan di Balik Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.994304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-peta-dunia.md",
+      "title": "Petualangan Sepatu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sepatu/Sepatu-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.995307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-petir-menyambar.md",
+      "title": "Sepatu Petir dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Sepatu/Sepatu-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.995307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-piano.md",
+      "title": "Kompetisi Sepatu dan Piano di Balik Panggung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.996309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pikiran.md",
+      "title": "Sepatu dan Pikiran yang Terlalu Jujur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.996309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pintu-gerbang.md",
+      "title": "Misteri Sepatu dan Gerbang yang Mengundang Tawa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.996309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-piring-terbang.md",
+      "title": "Sepatu di Tengah Kekacauan Piring Terbang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.997311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pisau.md",
+      "title": "Misteri Sepatu yang Menolak Pisau",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.997311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pistol-air.md",
+      "title": "Kompetisi Sepatu Basah Paling Absurd di Kota",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.998319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pizza.md",
+      "title": "Sepatu yang Memburu Pizza Terbaik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.999323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-plester-luka.md",
+      "title": "Sepatu Baru dan Filsafat Plester Luka",
+      "path": "chatgpt/benda/Sepatu/Sepatu-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:51.999323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pohon-tertinggi.md",
+      "title": "Misteri Sepatu di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.000323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-politik-nasional.md",
+      "title": "Revolusi Sepatu di Tengah Kampanye Pemilu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.001358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-pomade.md",
+      "title": "Sepatu Pomade dan Konferensi Rahasia Tukang Semir",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.001358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-poster-pengumuman.md",
+      "title": "Rahasia Sepatu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sepatu/Sepatu-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.002368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-printer-makanan-3D.md",
+      "title": "Sepatu Gourmet dan Revolusi Cetak Makanan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.002368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-procrastination.md",
+      "title": "Sepatu Terakhir di Lemari dan Janji yang Tak Pernah Jadi Kenyataan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.002368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-protein-shake.md",
+      "title": "Konspirasi Protein Shake dan Sepatu Lari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.003370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-pupuk-kandang.md",
+      "title": "Sepatu Baru dan Musibah di Ladang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.003370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-putri-duyung.md",
+      "title": "Sepatu Putri Duyung dan Misteri Kolam Kaki Empat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.004373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rakit.md",
+      "title": "Misteri Rakit dan Sepatu yang Salah Kaprah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.004373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rambu-lalu-lintas-baru.md",
+      "title": "Sepatu Berkabut dan Rambu Lalu Lintas yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.005376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rambut-palsu.md",
+      "title": "Operasi Rahasia Tukang Semir dan Ahli Wig",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.005376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ramuan-minuman.md",
+      "title": "Sepatu yang Haus di Hari yang Tidak Biasa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.005376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ransum-makanan.md",
+      "title": "Keajaiban Sepatu dan Ransum di Kamp Pelatihan Survival",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.006398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rasa-malas.md",
+      "title": "Sepatu Misterius dan Klub Malas Nasional",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.006398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-rasa-penasaran.md",
+      "title": "Misteri Sepatu yang Selalu Berbelok Kiri",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.007402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rasi-bintang.md",
+      "title": "Konspirasi Sepatu Berdasar Zodiak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.007402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rawa-yang-seram.md",
+      "title": "Sepatu Hilang di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.008405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-rejeki-nomplok.md",
+      "title": "Insiden Sepatu dan Peninggalan Paman yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.008405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-reklamasi-pantai.md",
+      "title": "Sepatu Kesatria di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Sepatu/Sepatu-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.009407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-rempah-rempah.md",
+      "title": "Resep Rahasia dan Sepatu Usang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.009407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rental-kendaraan-aneh.md",
+      "title": "Petualangan Sepatu dan Mobil Pemanggang Roti",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.009407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-resep-nenek.md",
+      "title": "Ketika Sepatu Bertemu dengan Rahasia Resep Nenek",
+      "path": "chatgpt/benda/Sepatu/Sepatu-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.010410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-restoran.md",
+      "title": "Restoran Sepatu dan Filosofi Kuliner yang Licin",
+      "path": "chatgpt/benda/Sepatu/Sepatu-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.010410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ribuan-akun-gmail.md",
+      "title": "Rahasia di Balik Ribuan Akun Gmail dan Sepatu yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.011414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-robot.md",
+      "title": "Revolusi Sepatu Pintar Dan Robot Tukang Sol",
+      "path": "chatgpt/benda/Sepatu/Sepatu-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.011414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-rumah-kosong.md",
+      "title": "Misteri Sepatu di Rumah Kosong",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.012418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-rusa.md",
+      "title": "Sepatu dan Rusa yang Membuka Toko Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.012418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sambal-pedas.md",
+      "title": "Insiden Sepatu dan Sambal Pedas di Warung Makan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.012418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Sepatu Samurai Sang Penjahit yang Salah Jurusan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.013420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sarung-tangan.md",
+      "title": "Kasus Sarung Tangan yang Tersesat di Dunia Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.013420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-science-fiction.md",
+      "title": "Sepatu Mekanik dan Konspirasi Kota Lari",
+      "path": "chatgpt/benda/Sepatu/Sepatu-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.014423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sejarah.md",
+      "title": "Konspirasi Tali Sepatu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.015514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Calon Supervillain dan Sepatu Anti-Kejujuran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.016521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-selfie.md",
+      "title": "Sepatu yang Mengubah Lensa Kehidupan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.016521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-semak-belukar.md",
+      "title": "Operasi Rahasia Sepatu dan Semak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.016521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-semboyan-perusahaan.md",
+      "title": "Strategi Sepatu dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.017834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-senapan-mainan.md",
+      "title": "Operasi Rahasia Sepatu di Toko Mainan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.018346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-seniman-jalanan.md",
+      "title": "Sepatu untuk Seni yang Tak Pernah Dimengerti",
+      "path": "chatgpt/benda/Sepatu/Sepatu-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.018346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Sepatu dan Hak Tinggi di Lapangan Golf",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.018346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sepatu-roda.md",
+      "title": "Misteri Sepatu Hilang di Lintasan Sepatu Roda",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.019517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sepeda-onthel.md",
+      "title": "Sepatu, Sepeda Onthel, dan Misteri di Balik Jalan Menanjak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.019517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-serangan-hama.md",
+      "title": "Sepatu dan Strategi Pertahanan Koloni Semut",
+      "path": "chatgpt/benda/Sepatu/Sepatu-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.020624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-serangga.md",
+      "title": "Misteri Sepatu Berlubang dan Komunitas Serangga Eksentrik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.021119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-siaran-radio.md",
+      "title": "Frekuensi Sepatu 101.7 FM",
+      "path": "chatgpt/benda/Sepatu/Sepatu-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.021609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sinar-laser.md",
+      "title": "Operasi Sepatu Laser di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.021609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-singkongubi.md",
+      "title": "Konspirasi Sepatu dan Ubi di Desa Telapak Kanan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.022498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sinyal-asap.md",
+      "title": "Sepatu Yang Kehilangan Jejak Asap",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.022971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sirkus.md",
+      "title": "Kisah Sepatu Terakhir di Sirkus Berdarah",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.023448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sistem-operasi-DOS.md",
+      "title": "Konspirasi Sepatu Lari dan DOS 6.22",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.023448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sketsa-wajah.md",
+      "title": "Misteri Sepatu Hilang dan Sketsa Wajah yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.023448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-skripsi-mahasiswa.md",
+      "title": "Sepatu Misterius dan Skripsi yang Terjebak",
+      "path": "chatgpt/benda/Sepatu/Sepatu-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.024628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-soto-jenis-baru.md",
+      "title": "Sepatu dan Misteri Soto Berenergi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.024628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sound-effects.md",
+      "title": "Sepatu Misterius dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.025887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-spidol-warna.md",
+      "title": "Sepatu dan Spidol Warna dalam Kompetisi Fesyen yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.025887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Sepatu Tersesat di Museum Nasional",
+      "path": "chatgpt/benda/Sepatu/Sepatu-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.026656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-suara-atau-jejak-hewan.md",
+      "title": "Misteri Sepatu Hutan dan Jejak Ayam Raksasa",
+      "path": "chatgpt/benda/Sepatu/Sepatu-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.027225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-suara-bising.md",
+      "title": "Sepatu Misterius dan Konser Hening",
+      "path": "chatgpt/benda/Sepatu/Sepatu-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.027225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-suara-jangkrik.md",
+      "title": "Misteri Sepatu Berderit dan Jangkrik di Malam Sunyi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.028146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sumber-energi.md",
+      "title": "Sepatu Energi Abadi: Revolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.028708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sumpit.md",
+      "title": "Persekutuan Sepatu dan Sumpit",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.028708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-sungai.md",
+      "title": "Operasi Sepatu Hilang di Sungai Plimperton",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.028708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-sunyi-senyap.md",
+      "title": "Sepatu Sepi di Tengah Sunyi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.030417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-supermarket.md",
+      "title": "Misteri Sepatu Tersesat di Lorong Diskon",
+      "path": "chatgpt/benda/Sepatu/Sepatu-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.030921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-supernova-bintang.md",
+      "title": "Sepatu dan Supernova yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Sepatu/Sepatu-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.031923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-surat-dalam-botol.md",
+      "title": "Sepatu yang Berbicara Lewat Botol",
+      "path": "chatgpt/benda/Sepatu/Sepatu-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.032628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-surplus-panen.md",
+      "title": "Revolusi Sepatu dan Kentang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.032628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-suvenir-wisata.md",
+      "title": "Misteri Sepatu dan Suvenir di Pasar Kaki Lima",
+      "path": "chatgpt/benda/Sepatu/Sepatu-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.032628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-taman-bunga-liar.md",
+      "title": "Misteri Sepatu dan Taman Bunga yang Membingungkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.033675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tambak-ikan.md",
+      "title": "Rahasia Sepatu Anti-Basah di Tambak Ikan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.034733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tanaman-karnivora.md",
+      "title": "Sepatu dan Dilema Kaktus Pemakan Daging",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.035166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tanaman-langka.md",
+      "title": "Sepatu Baru untuk Pohon Wacana",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.035706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Sepatu dan Tanaman Super",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.035706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tanda-baca-tambahan.md",
+      "title": "Sepatu dan Tanda Baca dalam Persekongkolan Lelucon Kosmik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.035706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tanda-tangan.md",
+      "title": "Sepatu Ketat dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.036709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tarian-hujan.md",
+      "title": "Sepatu Hujan dan Tarian yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.037646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tas-belanja.md",
+      "title": "Sepatu dan Konspirasi Tas Belanja",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.037646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tata-bahasa.md",
+      "title": "Sepatu, Tata Bahasa, dan Masalah yang Mengikat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.037646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-teka-teki.md",
+      "title": "Misteri Sepatu Kiri yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.038736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-telegram.md",
+      "title": "Sepatu Telegram dan Misteri di Balik Sol yang Hilang",
+      "path": "chatgpt/benda/Sepatu/Sepatu-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.038736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-telepati.md",
+      "title": "Sepatu Berbicara Lewat Pikiran",
+      "path": "chatgpt/benda/Sepatu/Sepatu-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.039992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-telur-mata-sapi.md",
+      "title": "Sepatu yang Menyukai Telur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.039992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tenaga-nuklir.md",
+      "title": "Sepatu Nuklir dan Komedi Tak Terduga",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.040769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-teropong.md",
+      "title": "Konspirasi Sepatu dan Teropong di Toko Barang Antik",
+      "path": "chatgpt/benda/Sepatu/Sepatu-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.040769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tersandung.md",
+      "title": "Misteri Sepatu Kidal dan Klub Pecinta Tersandung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.041772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tidur.md",
+      "title": "Sepatu yang Mengatur Pola Tidur",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.041772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-toko-buku-loak.md",
+      "title": "Misteri Sepatu Sepasang di Antara Debu Buku",
+      "path": "chatgpt/benda/Sepatu/Sepatu-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.041772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tokoh-figuran.md",
+      "title": "Sepatu Misterius dan Tukang Parkir yang Lembut Hati",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.042966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sepatu Persetujuan dan Bencana Teknologi",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.042966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-traktiran.md",
+      "title": "Tragedi Sepatu di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Sepatu/Sepatu-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.044020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-traktor.md",
+      "title": "Traktor, Sepatu, dan Konspirasi Ladang Jagung",
+      "path": "chatgpt/benda/Sepatu/Sepatu-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.044020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-trenggiling.md",
+      "title": "Sepatu, Trenggiling, dan Konferensi Internasional Peneliti Berjalan Pelan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.045039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-tulisan-sandi.md",
+      "title": "Jejak Sepatu dan Misteri Sandi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sepatu/Sepatu-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.045039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-turis-dari-planet-lain.md",
+      "title": "Sepatu yang Membingungkan dan Turis dari Planet Jauh",
+      "path": "chatgpt/benda/Sepatu/Sepatu-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.046172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-udara-pegunungan.md",
+      "title": "Aroma Sepatu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.046760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-ukiran-tangan.md",
+      "title": "Misteri Ukiran Sepatu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sepatu/Sepatu-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.047250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-vampir.md",
+      "title": "Vampir yang Takut pada Sepatu Kulit Ular",
+      "path": "chatgpt/benda/Sepatu/Sepatu-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.047744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-vitamin-C.md",
+      "title": "Vitamin C dan Sepatu yang Menyembuhkan",
+      "path": "chatgpt/benda/Sepatu/Sepatu-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.047744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-waktu.md",
+      "title": "Misteri Sepatu yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.047744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-warung-pojok.md",
+      "title": "Sepatu Ajaib Warung Pojok",
+      "path": "chatgpt/benda/Sepatu/Sepatu-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.049328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sepatu Lari Tercepat di Desa Lupus",
+      "path": "chatgpt/benda/Sepatu/Sepatu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.049835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-wisata-alam.md",
+      "title": "Petualangan Sepatu Gunung dan Misteri Pemandu Wisata",
+      "path": "chatgpt/benda/Sepatu/Sepatu-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.049835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-wisata-kota.md",
+      "title": "Sepatu, Pemandu Wisata, dan Misteri Trotoar yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Sepatu/Sepatu-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.049835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sepatu-zebra.md",
+      "title": "Sepatu dan Zebra di Pusat Pelatihan Multispesies",
+      "path": "chatgpt/benda/Sepatu/Sepatu-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.051033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sepatu-zombie.md",
+      "title": "Misteri Bau Tak Sedap di Toko Sepatu",
+      "path": "chatgpt/benda/Sepatu/Sepatu-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:52.051033+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 548,
+  "readingTimeMinutes": 1900,
+  "totalFileCount": 548,
+  "totalReadingTimeMinutes": 1900,
+  "lastUpdated": "2025-05-09T03:23:56.469911+00:00"
+}

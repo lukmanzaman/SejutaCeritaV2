@@ -1,0 +1,3512 @@
+{
+  "name": "Perbaikan Rumah",
+  "path": "chatgpt/benda/Perbaikan Rumah",
+  "files": [
+    {
+      "name": "perbaikan-rumah-Ayam.md",
+      "title": "Ayam, Atap Bocor, dan Filosofi Genteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.423043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Balon-Udara.md",
+      "title": "Atap Bocor dan Balon Udara yang Berakselerasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.423043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Ban-Bekas.md",
+      "title": "Renovasi Gila dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.424290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Bantal-Guling.md",
+      "title": "Renovasi Aneh dan Misteri Bantal Guling",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.424290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Batu-Bata.md",
+      "title": "Renovasi Berdarah Dingin dan Batu Bata yang Keras Kepala",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.424290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Bawang-Putih.md",
+      "title": "Renovasi Dapur dan Bawang Putih yang Terlalu Serius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.425372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Bebek.md",
+      "title": "Renovasi yang Terganggu Bebek",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.425372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Beras.md",
+      "title": "Renovasi Rumah dan Revolusi Beras",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.425372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Botol-Kaca.md",
+      "title": "Renovasi yang Membingungkan dan Botol Kaca yang Tersesat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.426711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Buku-Catatan.md",
+      "title": "Misi Renovasi dan Buku Catatan Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.428334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Bunga-Mawar.md",
+      "title": "Renovasi Rumah dan Misteri Mawar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.429377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Cendol.md",
+      "title": "Renovasi Atap dan Misteri Resep Cendol",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.430817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Cermin.md",
+      "title": "Renovasi Cermin yang Hampir Menyebabkan Perang Dunia Kecil",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.432923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Cokelat-Batangan.md",
+      "title": "Renovasi Rumah dan Cokelat Batangan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.433929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Daftar-belanja.md",
+      "title": "Renovasi dan Daftar Belanja yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.433929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Dasi-Kupu-kupu.md",
+      "title": "Renovasi Atap dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.434975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Donat.md",
+      "title": "Renovasi Rumah dan Donat yang Tak Pernah Berbohong",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.434975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Drama-Radio.md",
+      "title": "Renovasi yang Mengudara",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.436218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Ember-air.md",
+      "title": "Renovasi Gila-Gilaan dan Ember Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.436218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Gamelan.md",
+      "title": "Renovasi Rumah dan Simfoni Gamelan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.437436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Gelas.md",
+      "title": "Misi Gelas Terakhir dan Atap Bocor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.437436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Gudang.md",
+      "title": "Gudang Misterius dan Jendela yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.438437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Halaman-rumah.md",
+      "title": "Bencana Renovasi Pagar yang Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.439722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Ikan-tuna.md",
+      "title": "Tukang Pipa dan Ikan Tuna Supermarket",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.439722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Jalan-Setapak.md",
+      "title": "Renovasi dan Jalan Setapak yang Sempit Namun Penuh Drama",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.440724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Jam-Dinding.md",
+      "title": "Renovasi yang Berakhir di Toko Jam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.441746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Jendela.md",
+      "title": "Renovasi Rumah dan Jendela yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.441746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Jeruk.md",
+      "title": "Renovasi Berat dan Jeruk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.442760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kacang.md",
+      "title": "Renovasi, Kacang, dan Misteri Kunci Pas yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.443929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kalkulator.md",
+      "title": "Renovasi Rumah dan Misteri Kalkulator 9000",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.443929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kambing.md",
+      "title": "Renovasi Penuh Kejutan di Balik Pagar Kambing",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.445114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kasur.md",
+      "title": "Kontraktor Kasur dan Misteri Baut yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.445863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kebun-binatang.md",
+      "title": "Renovasi, Zebra, dan Ketel Misterius di Loteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.445863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Keju.md",
+      "title": "Renovasi Rumah dan Misteri Keju Swiss",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.446866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kendi-Tanah-Liat.md",
+      "title": "Renovasi Rumah dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.446866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kentang-Goreng.md",
+      "title": "Renovasi Meja Dapur dan Misteri Kentang Goreng yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.447900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kerajinan-tangan.md",
+      "title": "Renovasi yang Hampir Membawa Peradaban Baru",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.447900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Keranjang.md",
+      "title": "Renovasi Rumah dan Keranjang yang Tidak Kalah Heboh",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.449329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kereta-Api.md",
+      "title": "Renovasi Rel dan Rumah Tangga yang Tidak Sengaja",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.450137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kertas.md",
+      "title": "Renovasi Langit-Langit dan Misteri Kertas Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.450900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kipas-Angin.md",
+      "title": "Perbaikan Rumah yang Berakhir dengan Seminar Filosofi Kipas Angin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.450900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kopi-Bubuk.md",
+      "title": "Renovasi Dapur dan Misteri Kopi Bubuk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.451903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Korek-Api.md",
+      "title": "Renovasi Dapur dan Korek Api yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.451903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Kue-lebaran.md",
+      "title": "Renovasi Dapur dan Misteri Kue Nastar yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.453322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Kunci-Gembok.md",
+      "title": "Pekerjaan Tukang dan Misteri Gembok Abadi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.453322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Lampu-Minyak.md",
+      "title": "Renovasi Berakhir di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.454556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Lem-Uhu.md",
+      "title": "Renovasi Dinding dan Dilema Lem Uhu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.455559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Lilin.md",
+      "title": "Renovasi Ruang Tamu dan Lilin yang Tidak Pernah Redup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.456574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Lonceng.md",
+      "title": "Renovasi dan Lonceng yang Menyebalkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.457076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Madu-Murni.md",
+      "title": "Renovasi Runtuh dan Madu Murni",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.457076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Mainan-Anak-anak.md",
+      "title": "Renovasi Kacau dan Mainan yang Melibatkan Keberuntungan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.458110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Mangga.md",
+      "title": "Renovasi Rumah dan Mangga yang Tidak Sengaja Jadi Kontraktor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.459212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Meja.md",
+      "title": "Rahasia Meja yang Tak Pernah Seimbang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.460219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Menu-sarapan.md",
+      "title": "Pancake dan Paku: Sebuah Renovasi yang Mengenyangkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.462246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Mie-Instan.md",
+      "title": "Renovasi Rumah dan Mie Instan: Sebuah Kekacauan yang Lezat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.463288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Nanas-Kaleng.md",
+      "title": "Renovasi Dapur dan Nanas Kaleng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.464294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Nyamuk.md",
+      "title": "Renovasi Rumah dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.465295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Obeng.md",
+      "title": "Obeng Misterius dan Lubang yang Tidak Mau Menutup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.466294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Oreo.md",
+      "title": "Renovasi Rumah dan Misteri Oreo",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.468535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Pakan-Ternak.md",
+      "title": "Petualangan Renovasi Atap dan Misteri Pakan Ayam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.469567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Paku.md",
+      "title": "Ketika Paku Menemukan Tujuan Hidupnya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.469567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Panci.md",
+      "title": "Renovasi Rumah dan Panci Berlapis Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.471657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Patung.md",
+      "title": "Renovasi dan Patung yang Ditolak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.472658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Pelelangan.md",
+      "title": "Renovasi Penuh Kejutan di Tengah Pelelangan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.473683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Permen-Karet.md",
+      "title": "Renovasi Epik dan Permen Karet",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.474796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Piring.md",
+      "title": "Renovasi Dapur dan Krisis Piring Pecah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.474796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Pisang.md",
+      "title": "Renovasi Dapur dan Pisang yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.476856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Pohon-kelapa.md",
+      "title": "Renovasi yang Terganggu oleh Pohon Kelapa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.477906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Roti-Bakar.md",
+      "title": "Renovasi Dapur dan Dilema Roti Bakar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.478924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Roti-Tawar.md",
+      "title": "Renovasi yang Hampir Membakar Dapur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.480980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sabun.md",
+      "title": "Renovasi Epik dan Sabun Ajaib",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.481986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sandal-Jepit.md",
+      "title": "Petualangan Sandal Jepit dan Paku Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.483006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sapi.md",
+      "title": "Renovasi Rumah dan Sapi yang Punya Preferensi Desain Interior",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.483006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Sapu-Lidi.md",
+      "title": "Renovasi Penuh Kesan dan Sapu Lidi yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.484012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Selai-Kacang.md",
+      "title": "Renovasi Dapur dan Misteri Selai Kacang Tanpa Akhir",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.485076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Selang-Air.md",
+      "title": "Renovasi Kacau dengan Selang Air yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.486150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Semangka.md",
+      "title": "Renovasi Rumah dan Insiden Semangka yang Bersejarah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.487166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Sendok-garpu.md",
+      "title": "Renovasi dan Revolusi Sendok Garpu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.493172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sepatu.md",
+      "title": "Renovasi Semesta dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.494311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Setrika.md",
+      "title": "Setrika dan Langit-langit Bocor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.495309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sikat-Gigi.md",
+      "title": "Renovasi yang Berujung pada Krisis Sikat Gigi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.497083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sisir.md",
+      "title": "Renovasi Dapur dan Perburuan Sisir Terbesar di Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.497083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sofa.md",
+      "title": "Sofa Baru dan Misteri Sekrup yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.498085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Sosis.md",
+      "title": "Renovasi Rumah dan Misteri Sosis Terbakar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.499099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Sprei.md",
+      "title": "Sprei yang Mengubah Hidup Tukang Reparasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.501146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Susu-Kaleng.md",
+      "title": "Renovasi Dapur dan Konspirasi Susu Kaleng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.502171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Tanaman-hias.md",
+      "title": "Renovasi Taman dengan Kejutan Botani",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.503178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Tas-Sekolah.md",
+      "title": "Renovasi Dapur dan Tas Sekolah Termahal di Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.505476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Teh-Hijau.md",
+      "title": "Renovasi Dapur dan Misteri Teko Teh Hijau",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.506489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Telur-Asin.md",
+      "title": "Renovasi Rumah dan Misteri Telur Asin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.507508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Tempe-Bacem.md",
+      "title": "Renovasi Dapur dan Misteri Tempe Bacem",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.509100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Terompet.md",
+      "title": "Renovasi Rumah dan Terompet Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.510113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Topi-Jerami.md",
+      "title": "Renovasi Atap dan Topi Jerami yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.511136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-Uang-receh.md",
+      "title": "Renovasi Penuh Drama dan Uang Receh",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.512240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Udang-Goreng.md",
+      "title": "Renovasi Dapur dan Misteri Udang Goreng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.513469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Wortel.md",
+      "title": "Renovasi Rumah dan Rahasia Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.513469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-Yoghurt.md",
+      "title": "Renovasi Dapur dan Wabah Yoghurt yang Menyebalkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.514471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-action-figure.md",
+      "title": "Renovasi Dapur dan Misteri Lego Ninja",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.514471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-akrobat.md",
+      "title": "Renovasi di Tali Tinggi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.515475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-akuarium.md",
+      "title": "Perbaikan Rumah dan Akuarium dalam Satu Hari yang Sangat Aneh",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.516492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-album-foto.md",
+      "title": "Renovasi Fantastis dan Album Foto Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.516492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-alien-miskroskopis.md",
+      "title": "Renovasi Rumah dan Kejadian yang Sangat, Sangat Kecil",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.517498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-alternatif-dari-internet.md",
+      "title": "Petualangan Renovasi Rumah dan Alternatif Internet yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.517498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-alun-alun.md",
+      "title": "Semua Kekacauan Dimulai dari Sebuah Kursi Lipat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.518501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-alur-cerita.md",
+      "title": "Ketika Perbaikan Rumah Menjadi Lebih Rumit dari Pernikahan Kerabat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.519504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-anggota-DPR.md",
+      "title": "Renovasi Rumah dan Rapat Rahasia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.519504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-angin-ribut.md",
+      "title": "Hari Ketika Angin Ribut Menjadi Mandor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.520567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-angin.md",
+      "title": "Angin dan Renovasi yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.520567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-anjing-laut.md",
+      "title": "Renovasi Rumah dan Perjanjian dengan Anjing Laut",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.542164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-arsip-digital.md",
+      "title": "Renovasi Rumah dan Misteri File yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.543160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-arsip-rahasia.md",
+      "title": "Tugas Merenovasi dan Arsip Rahasia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.543160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-asam-cuka.md",
+      "title": "Renovasi Dapur dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.544169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-asuransi-yang-tidak-umum.md",
+      "title": "Renovasi yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.544169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-audisi-superhero.md",
+      "title": "Superhero dan Tukang Cat yang Terjebak di Konstruksi Keadilan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.545172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-awan-mendung.md",
+      "title": "Renovasi yang Tergantung pada Awan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.545172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ayam-goreng.md",
+      "title": "Rahasia Adonan Ayam Goreng yang Memperbaiki Rumah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.546188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-badai-salju.md",
+      "title": "Renovasi Atap dan Salju yang Lebih Pintar dari Semua Orang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.546188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bajak-laut.md",
+      "title": "Renovasi Rumah dan Rahasia Bajak Laut yang Terkubur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.547194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-baju-baru.md",
+      "title": "Renovasi dan Gaun Berkilau dalam Kekacauan yang Terkendali",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.547576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-baju-bekas.md",
+      "title": "Renovasi dan Romansa Kancing Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.548107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-baju-hazmat.md",
+      "title": "Renovasi Rumah dan Misteri Baju Hazmat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.548625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bakso.md",
+      "title": "Renovasi Rumah dan Bakso Rahasia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.548625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-balsem-gosok.md",
+      "title": "Renovasi yang Menyengat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.548625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-banjir.md",
+      "title": "Drama Genteng Bocor dan Sabotase Pipa Air",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.549627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Renovasi Dapur dan Penemuan Sekrup Berbentuk Kucing",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.549627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-barang-retro.md",
+      "title": "Renovasi Retro dan Dilema Antara Wastafel dan Nostalgia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.550627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-barang-teraneh-yang-dijual-online.md",
+      "title": "Renovasi Atap dan Kucing Keramik Super Kuat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.550627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bayangan.md",
+      "title": "Renovasi Lantai Bayangan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.551788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bedak-talkum.md",
+      "title": "Renovasi Ajaib dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.551788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bekal-makanan.md",
+      "title": "Renovasi Diiringi Bekal Sandwich Ajaib",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.551788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bekal-piknik.md",
+      "title": "Renovasi dan Sandwich: Kombinasi yang Nyaris Mematikan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.552791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-belalang.md",
+      "title": "Renovasi dan Invasi Serangga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.553424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-belanja-bulanan.md",
+      "title": "Renovasi Rumah dan Supermarket yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.553916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-benda-luar-angkasa-supermassive.md",
+      "title": "Tukang Perbaikan dan Supermassive Space Dome",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.554409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-berenang.md",
+      "title": "Kolam Renang di Loteng dan Tukang Ledeng Filosofis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.554409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-berita-dunia.md",
+      "title": "Renovasi Genteng dan Krisis Global",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.554409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-berjalan-mundur.md",
+      "title": "Renovasi Rumah yang Terbalik Secara Logis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.555792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-berkedip.md",
+      "title": "Perbaikan Rumah dan Misteri Kedipan yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.555792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-berkemah.md",
+      "title": "Liburan yang Tertukar Antara Palu dan Tenda",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.556809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-berkeringat.md",
+      "title": "Renovasi Dapur dan Misteri Keringat Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.557151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-berlari.md",
+      "title": "Renovasi dan Lari dari Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.557151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bernyanyi.md",
+      "title": "Renovasi Dapur dan Paduan Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.558058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bersih-bersih-mingguan.md",
+      "title": "Renovasi dan Debu yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.558535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bersin.md",
+      "title": "Renovasi Rumah dan Misteri Bersin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.558535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-beruang.md",
+      "title": "Renovasi Tidak Sesuai Harapan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.559438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bicara-cepat.md",
+      "title": "Renovasi yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.559438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bintang-jatuh.md",
+      "title": "Ketika Atap Bocor dan Bintang Jatuh Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.559438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bintang-laut.md",
+      "title": "Renovasi Kubah dan Bintang Laut yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.560812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-biografi.md",
+      "title": "Riwayat Hidup Tukang dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.561934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bioluminescence.md",
+      "title": "Cahaya Hijau di Ranjang Loteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.561934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-biskuit.md",
+      "title": "Renovasi yang Membutuhkan Biskuit",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.562937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-bisnis-kripto-abal-abal.md",
+      "title": "Renovasi Atap dan Konspirasi Kripto",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.563653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bola-plastik.md",
+      "title": "Renovasi Penuh Gaya dengan Bola Plastik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.563653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bonus-pembelian.md",
+      "title": "Renovasi dengan Bonus Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.564670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-buah-ara.md",
+      "title": "Renovasi Kamar Mandi dan Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.565673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-buah-labu.md",
+      "title": "Renovasi Ekstrem dan Misteri Labu Raksasa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.565673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-buah-segar.md",
+      "title": "Renovasi Dapur dan Persengketaan Jeruk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.566679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-budaya-amerika-americana.md",
+      "title": "Renovasi Serius di Negeri Barbekyu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.566679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-budaya-jepang.md",
+      "title": "Renovasi Rumah dan Samurai Gagal",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.567949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-budaya-mesir-kuno.md",
+      "title": "Renovasi Firaun dan Rahasia Cat Dapur Emas",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.567949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-budaya-mesopotamia-kuno.md",
+      "title": "Renovasi Rumah dan Misteri Batu Bata Mesopotamia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.567949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-budaya-viking.md",
+      "title": "Renovasi Rumah dan Kebangkitan Klub Viking",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.568951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Renovasi dan Kunci Pas yang Membingungkan Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.568951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-bulan-purnama.md",
+      "title": "Renovasi Atap dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.570262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-burung-bangau.md",
+      "title": "Misteri Renovasi Atap dan Burung Bangau yang Tak Terkesan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.570614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-burung-merak.md",
+      "title": "Renovasi Atap dan Konspirasi Burung Merak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.570614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-burung-merpati-pos.md",
+      "title": "Renovasi Atap dan Revolusi Merpati",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.571527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-burung-pemakan-bangkai.md",
+      "title": "Renovasi dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.572295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-burung-unta.md",
+      "title": "Renovasi Rumah dan Burung Unta Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.572295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-cabai.md",
+      "title": "Renovasi Dapur dan Cabai Supernova",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.573201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-catatan-kecil.md",
+      "title": "Tukang Catatan dan Paku yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.573201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-cegukan.md",
+      "title": "Renovasi Dinding dan Hiccup yang Nyaris Menggulingkan Peradaban",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.573201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Renovasi Rumah dengan Sentuhan Middle-Earth",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.574265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-cerita-pendek.md",
+      "title": "Renovasi Terkutuk dengan Tukang Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.574265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-cerobong-asap.md",
+      "title": "Renovasi Cerobong Asap dan Misteri Cat yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.575507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-daging-sapi-wagyu-termahal.md",
+      "title": "Renovasi Dapur dan Steak Wagyu yang Berujung Kacau",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.575507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-danau.md",
+      "title": "Renovasi Rumah dan Danau yang Sulit Dipercaya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.576419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-daur-ulang.md",
+      "title": "Renovasi Rumah dan Daur Ulang yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.576419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-desain-font.md",
+      "title": "Renovasi Rumah dan Font yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.577421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-desain-logo.md",
+      "title": "Renovasi Rumah dan Logo yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.577752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-dinding-tembok.md",
+      "title": "Renovasi dan Rahasia Dinding yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.577752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-donasisumbangan.md",
+      "title": "Renovasi Atap dan Krisis Amal yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.578754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-dosen-filsafat.md",
+      "title": "Renovasi Rumah dan Paradoks Paku yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.578754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-drama-berseri.md",
+      "title": "Renovasi dan Akhir Sebuah Rahasia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.578754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-drama-sekolah.md",
+      "title": "Renovasi dan Romansa Panggung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.580058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-drum-alat-musik.md",
+      "title": "Renovasi Gubuk dan Simfoni Ketukan Tak Sengaja",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.580470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ekonomi-global.md",
+      "title": "Renovasi Kamar Mandi dan Krisis Moneter Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.580470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ensiklopedia.md",
+      "title": "Ensiklopedia Tukang dan Dilema Paku Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.581472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-es-krim.md",
+      "title": "Renovasi Dapur dan Misteri Es Krim yang Meleleh",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.581472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-es-teh.md",
+      "title": "Strategi Renovasi dan Es Teh yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.581472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-etalase-toko.md",
+      "title": "Renovasi yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.582811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-fairytaledongeng.md",
+      "title": "Kastil Bocor dan Pangeran Tukang Cat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.582811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-fans-club.md",
+      "title": "Klub Penggemar dan Paku yang Menghilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.583813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-fenomena-pasang-surut.md",
+      "title": "Renovasi Rumah dan Pasang Surut yang Berakhir di Festival Lumpur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.583813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-film-berbiaya-murah.md",
+      "title": "Komedi Renovasi Rumah dan Film Berbiaya Pasrah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.585135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-film-kartun.md",
+      "title": "Renovasi Rumah dan Kartun: Sebuah Tragedi yang Disebut Hiburan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.585135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-firaun-mesir.md",
+      "title": "Renovasi Rumah Ala Firaun dan Sekop Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.586060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-fosil.md",
+      "title": "Renovasi yang Mengungkap Rahasia Purba",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.586557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-funitur-jenis-baru.md",
+      "title": "Kursi Yang Tidak Pernah Duduk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.586557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-galaksi-bintang.md",
+      "title": "Renovasi Atap dan Konstelasi Orion",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.587559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-game-komputer.md",
+      "title": "Kode Rahasia Cat Dinding dan Level Bos Akhir",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.587889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gang-kecil.md",
+      "title": "Cat Rumah yang Mengguncang Dunia Miniatur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.587889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-garam-himalaya.md",
+      "title": "Renovasi Dapur dan Misteri Garam Himalaya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.588891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gas-mulia.md",
+      "title": "Pengelasan yang Membingungkan dan Kebocoran Helium",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.588891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gaun-malam.md",
+      "title": "Gaun Malam di Tengah Debu Renovasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.588891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gaya-hidup-alternatif.md",
+      "title": "Renovasi Rumah untuk Hidup Minimalis yang Kebablasan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.590251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gaya-potongan-rambut.md",
+      "title": "Renovasi Dapur dan Revolusi Rambut",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.590719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gedung-bertingkat.md",
+      "title": "Perbaikan Rumah dan Gedung Bertingkat yang Nyaris Membawa Peradaban ke Titik Nol",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.591211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gelembung-sabun.md",
+      "title": "Renovasi yang Membuat Busa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.591211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-geografi.md",
+      "title": "Ketika Peta Dunia Menentukan Cat Dinding",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.592139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gerakan-lambat.md",
+      "title": "Renovasi Rumah dan Klub Slow Motion",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.592647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Kekacauan Renovasi Atap Rumah Pak Darmin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.592647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gerimis.md",
+      "title": "Memperbaiki Atap Sambil Menunggu Gerimis yang Tak Kunjung Berhenti",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.593650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gitar.md",
+      "title": "Gitar yang Tidak Pernah Dimainkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.593650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Renovasi Rumah dan Pukulan Hole-in-One yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.594718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-gosip-selebriti.md",
+      "title": "Renovasi Dapur dan Rahasia Gosip Partisi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.594718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-gunung-berapi.md",
+      "title": "Tukang Bangunan dan Gunung Berapi yang Sumbang Saran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.594718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-halilintar.md",
+      "title": "Perbaikan Rumah dan Halilintar yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.595991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-halte-bus.md",
+      "title": "Halte Bus dan Kebocoran Atap yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.595991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-hantu.md",
+      "title": "Renovasi Rumah dan Hantu Tukang Cat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.597191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-harapan.md",
+      "title": "Tugas Papan Lantai dan Mimpi yang Tertunda",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.597191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-harmonika.md",
+      "title": "Renovasi Atap dan Harmonika Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.598193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-harta-karun.md",
+      "title": "Rahasia di Balik Lantai Kayu Jati",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.598193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-helm.md",
+      "title": "Helm dan Renovasi Kusut di Jalan Buntu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.599614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-hewan-purba.md",
+      "title": "Renovasi Rumah dan Rahasia Kadal Raksasa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.600051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-hujan-es.md",
+      "title": "Renovasi Rumah dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.600051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-hukum-fisika.md",
+      "title": "Ketika Hukum Fisika Menolak Paku di Dinding",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.600951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Renovasi Abjad dan Paku Tajam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.601453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-hutan-lebat.md",
+      "title": "Renovasi yang Tersesat di Hutan Gelap",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.601453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-hutan-yang-lebat.md",
+      "title": "Misteri Renovasi Rumah di Tengah Hutan yang Tidak Biasa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.602456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-ikan-asin.md",
+      "title": "Renovasi yang Berbau Ikan Asin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.602456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ikan-hias.md",
+      "title": "Renovasi yang Membuat Sirip Bergoyang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.602456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ikan-hiu.md",
+      "title": "Renovasi Kolam Renang yang Berujung pada Seminar Motivasi Ikan Hiu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.603797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-ikan-mas.md",
+      "title": "Renovasi Danau di Tengah Ruang Tamu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.603797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-isi-dompet.md",
+      "title": "Renovasi Rumah dan Dompet yang Sama-Sama Bocor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.603797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-isi-kulkas.md",
+      "title": "Renovasi Dapur dan Misteri Keju yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.605085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-isyarat-tangan.md",
+      "title": "Renovasi Pintar dan Bahasa Rahasia Tukang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.605085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-iuran-warga.md",
+      "title": "Komedi Serius dan Paku yang Salah Tempat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.606046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-jalan-buntu.md",
+      "title": "Renovasi yang Terjebak di Jalan Buntu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.606046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-jasa-pencucian.md",
+      "title": "Renovasi dan Laundry: Sebuah Kolaborasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.607048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-jejak-kaki.md",
+      "title": "Renovasi yang Berujung pada Misteri Tapak Kaki",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.607048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-joged-dangdut.md",
+      "title": "Renovasi Rumah dan Joged Dangdut: Sebuah Tarian Menuju Kesempurnaan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.607048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-junk-food.md",
+      "title": "Renovasi Dapur dan Misteri Keripik yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.608334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kabut-tebal.md",
+      "title": "Problem Kabut dan Tukang Cat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.608334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kacamata-baca.md",
+      "title": "Kacamata Baca dan Lubang Misterius di Langit-Langit",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.608334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kacamata.md",
+      "title": "Renovasi Tangga dan Kasus Kacamata yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.609639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kaligrafi.md",
+      "title": "Renovasi yang Terinspirasi oleh Tinta",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.609639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kamus.md",
+      "title": "Kamus dan Perbaikan Rumah yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.610563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kantin-sekolah.md",
+      "title": "Renovasi Rumah dan Kantin yang Nyaris Menghancurkan Tata Surya Lokal",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.610563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kantong-baju.md",
+      "title": "Renovasi Rumah dan Kantong Baju yang Mencurigakan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.611564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kapal-karam.md",
+      "title": "Renovasi Atap dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.611564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kapal-pesiar.md",
+      "title": "Renovasi di Kapal Pesiar yang Hampir Tidak Sengaja",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.612627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kapal-selam.md",
+      "title": "Renovasi Terhebat dalam Sejarah Maritim",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.612627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-karakter-NPC.md",
+      "title": "Renovasi di Tengah Kekacauan NPC",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.612627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kaset-pita.md",
+      "title": "Renovasi Rumah dan Kaset Pita yang Sulit Dimengerti",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.614112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-keadaan-distopia.md",
+      "title": "Tukang Cat, Tukang Gas, dan Sebuah Kebocoran Keberadaban",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.614112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-keadaan-utopia.md",
+      "title": "Renovasi Rumah di Tengah Utopia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.614112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kebahagiaan.md",
+      "title": "Renovasi yang Membahagiakan Tapi Tidak Secara Tradisional",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.615485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kebijakan-pajak-baru.md",
+      "title": "Renovasi Rumah dan Pajak Jendela: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.615485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kebingungan.md",
+      "title": "Renovasi Dinding dan Misteri Pipa Tak Kasatmata",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.615485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kebosanan.md",
+      "title": "Renovasi Dapur dan Drama Tirai yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.616488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kebun-sayur.md",
+      "title": "Panduan Praktis Memperbaiki Rumah Sambil Menanam Kebun Sayur yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.616488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kecambah.md",
+      "title": "Renovasi Dapur dan Kecambah yang Tak Sengaja Menjadi Pahlawan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.616488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kedinginan.md",
+      "title": "Renovasi Anti Beku: Kisah Lantai yang Tak Mau Menghangat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.618109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kegalauan.md",
+      "title": "Perbaikan Rumah dan Kekacauan Pikiran: Sebuah Petualangan Tidak Masuk Akal",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.618109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kegiatan-merambah-pantai.md",
+      "title": "Renovasi Atap dan Sandal Jepit yang Tertinggal di Pantai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.619111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kehabisan-persediaan.md",
+      "title": "Renovasi Dapur dan Misteri Siku-Siku yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.619111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kehausan.md",
+      "title": "Renovasi Dapur dan Kehausan Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.619931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kehidupan-santai.md",
+      "title": "Renovasi Dapur dan Misteri Kursi Lipat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.619931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kekenyangan.md",
+      "title": "Tukang, Cat Dinding, dan Sepiring Lasagna",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.619931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kelaparan.md",
+      "title": "Renovasi Dapur dan Masalah Sandwich yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.620933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kelelawar.md",
+      "title": "Renovasi Rumah dan Kelelawar yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.620933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kelomanghermit-crab.md",
+      "title": "Renovasi Rumah dan Kelomang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.622303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kendang-alat-musik.md",
+      "title": "Renovasi Rumah dan Kendang Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.622303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kepanasan.md",
+      "title": "Renovasi Panas yang Membakar Logika",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.623246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kepiting.md",
+      "title": "Renovasi Rumah dan Kepiting-Kepiting Revolusioner",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.623970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Renovasi Rumah dan Revolusi Kerang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.623970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-keripik.md",
+      "title": "Renovasi Atap dan Keripik Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.624972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kerupuk.md",
+      "title": "Renovasi Dapur dan Konspirasi Kerupuk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.624972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kesepian.md",
+      "title": "Renovasi Kesepian: Kisah Tukang dan Tukang Cerita",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.624972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kisah-petualangan.md",
+      "title": "Petualangan Tangga Ketiga Puluh Dua dan Sekrup Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.626232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kliping-berita.md",
+      "title": "Renovasi Rumah dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.626232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-koboi.md",
+      "title": "Petualangan Koboi dalam Renovasi Rumah Paling Absurd di Kota Prairie",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.626232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-koleksi-perangko.md",
+      "title": "Renovasi Atap yang Mengungkap Masa Lalu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.627670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kombinasi-warna.md",
+      "title": "Drama Renovasi dan Rahasia Warna-Warna yang Tak Terbayangkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.627670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-komputer-kuantum.md",
+      "title": "Renovasi Dinding dan Keberuntungan Kuantum",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.627670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kopi-instan.md",
+      "title": "Renovasi Dapur dan Keajaiban Kopi Instan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.629015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kosmetik.md",
+      "title": "Renovasi dan Bedak Wajah di Tengah Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.629015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kota-bawah-tanah.md",
+      "title": "Renovasi Atap yang Menggali Akar Kota Bawah Tanah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.629015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kriteria-barang-mewah.md",
+      "title": "Renovasi Rumah dan Barang Mewah yang Didefinisikan Ulang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.630470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kuda-terbang.md",
+      "title": "Renovasi Atap dan Kuda yang Terbang di Atasnya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.630470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-kuliner-ekstrim.md",
+      "title": "Renovasi Rumah dan Resep Supreme Sambal yang Sempurna",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.630470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kunang-kunang.md",
+      "title": "Perbaikan Rumah dan Persidangan Kunang-Kunang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.631843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kura-kura.md",
+      "title": "Renovasi Nyeleneh dan Kura-Kura yang Berpikir Panjang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.631843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-kursi-yg-nyaman.md",
+      "title": "Renovasi Sofa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.631843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lagu-pengantar-tidur.md",
+      "title": "Renovasi Tengah Malam dan Lullaby",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.633146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lampu-hemat-energi.md",
+      "title": "Renovasi Rumah dan Lampu Hemat Energi yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.633146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lapangan-kosong.md",
+      "title": "Renovasi dan Lapangan yang Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.634049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lauk-pauk.md",
+      "title": "Renovasi Dapur dan Ayam Goreng yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.634546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-laut-dalam.md",
+      "title": "Renovasi Rumah dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.635042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-lelucon.md",
+      "title": "Hari Renovasi dan Sebuah Lubang Masalah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.635042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-lemari-besi.md",
+      "title": "Renovasi dengan Plot Twist Berlapis Baja",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.635966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-libur-panjang.md",
+      "title": "Renovasi Liburan dan Kebetulan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.635966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lorong-bawah-tanah.md",
+      "title": "Renovasi Rumah dan Lorong Misterius di Ruang Tamu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.637149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lukisan-abstrak.md",
+      "title": "Renovasi Rumah dan Seni Abstrak yang Menguji Akal Sehat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.638119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lukisan-gua.md",
+      "title": "Renovasi Rumah dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.638607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-lumba-lumba.md",
+      "title": "Renovasi Gila dan Lumba-Lumba yang Salah Alamat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.638607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-lupa.md",
+      "title": "Renovasi yang Hampir Membawa Kehancuran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.639539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-makan.md",
+      "title": "Renovasi Dapur dan Misteri Resep Terlarang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.640152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-makanan-fermentasi.md",
+      "title": "Renovasi Dapur dan Misteri Kimchi yang Meledak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.640152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mandi.md",
+      "title": "Renovasi Bak Mandi yang Berujung Kekacauan Filsafat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.640152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-manusia-masa-depan.md",
+      "title": "Renovasi Rumah dalam Era Pintar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.641634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-manusia-purba.md",
+      "title": "Renovasi Gua Zaman Batu: Sebuah Karya Agung DIY Primitif",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.641634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-marketing.md",
+      "title": "Renovasi Rumah dan Kampanye Iklan yang Hampir Menghancurkan Alam Semesta (Tapi Tidak)",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.642656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-martabak.md",
+      "title": "Tukang, Tukang, dan Rahasia Martabak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.642656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mata-uang-kuno.md",
+      "title": "Renovasi Atap dan Koin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.643577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-matahari-terbenam.md",
+      "title": "Renovasi di Tengah Drama Matahari Terbenam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.643577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-matahari-terbit.md",
+      "title": "Renovasi dan Drama Matahari yang Terlambat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.643577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-matematika.md",
+      "title": "Ketika Tukang Bangunan Bertemu Persamaan Kuadrat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.645033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-memasak.md",
+      "title": "Renovasi Dapur yang Hampir Memasak Kesabaran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.645033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-membaca-terbalik.md",
+      "title": "Renovasi yang Membaca Terbalik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.645033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-membaca.md",
+      "title": "Renovasi, Buku, dan Kursi yang Tidak Bisa Dihapus dari Lantai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.646365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-mengantuk.md",
+      "title": "Renovasi Yang Membawa Kantuk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.646365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mengetik.md",
+      "title": "Renovasi Atap dan Drama Pengetikan di Era Digital",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.647326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-menguap-ngantuk.md",
+      "title": "Renovasi yang Menguap",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.647326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mental-baja.md",
+      "title": "Renovasi Dapur dan Kesabaran Seorang Samurai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.648266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mikroskop.md",
+      "title": "Mikroskop dan Misteri Renovasi Dapur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.648266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-mimpi-buruk.md",
+      "title": "Renovasi Ala Kiamat Pribadi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.649211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mimpi.md",
+      "title": "Papan Gipsum dan Filosofi Tidur Nyenyak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.649211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-miniatur-hewan-plastik.md",
+      "title": "Renovasi Rumah dan Konspirasi Miniatur Kuda Plastik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.650368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-minuman-non-alkohol.md",
+      "title": "Renovasi Dapur dan Misteri Jus Jeruk yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.650368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-minuman-soda.md",
+      "title": "Renovasi Dapur dan Misteri Soda yang Meledak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.650368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-minyak-angin.md",
+      "title": "Perbaikan Rumah dan Minyak Angin Sang Pahlawan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.651750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-monitor-CRT-hitam-putih.md",
+      "title": "Renovasi Rumah dan Monitor CRT Hitam Putih yang Ajaib",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.651750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-msg-monosodium-glutamat.md",
+      "title": "Renovasi Rumah dan Keajaiban MSG",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.652752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-mumi-mesir.md",
+      "title": "Renovasi Rumah dan Misteri Mumi di Loteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.653121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-musik-instrumental.md",
+      "title": "Renovasi Rumah dan Orkestra Gaya Sendiri",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.653121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-musim-gugur.md",
+      "title": "Renovasi Gudang dan Misteri Daun yang Tak Berhenti Gugur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.654124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-nada-musik.md",
+      "title": "Renovasi Nada Minor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.654124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-nafsu-makan.md",
+      "title": "Renovasi Dapur dan Misteri Sosis yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.654124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-nasi.md",
+      "title": "Renovasi Rumah Dengan Bumbu Rahasia Nasi Goreng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.655385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-naskah-kuno.md",
+      "title": "Renovasi Dapur dan Misteri Huruf Kuno",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.655385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-nelayan.md",
+      "title": "Catatan Renovasi dan Nelayan yang Terjebak di Ruang Tamu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.655385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-nostalgia.md",
+      "title": "Renovasi Rumah dan Kenangan yang Terjebak di Loteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.656387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-novel-klasik.md",
+      "title": "Proyek Renovasi dan Misteri Karya Sastra yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.656387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-obat-batuk-sirup.md",
+      "title": "Renovasi Rumah dan Rahasia Sirup Batuk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.657626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-obat-nyamuk.md",
+      "title": "Renovasi dan Nyamuk dengan Sentuhan Kejeniusan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.657968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-olahraga-tinju.md",
+      "title": "Pertarungan di Atas Papan Gipsum",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.657968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-otak-yang-cerdas.md",
+      "title": "Renovasi Otak dan Rumah: Kisah Tukang dan Profesor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.658970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balap Siput di Tengah Renovasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.659350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-papan-reklame.md",
+      "title": "Renovasi Rumah dan Papan Reklame yang Salah Kaprah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.659350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-paracetamol.md",
+      "title": "Renovasi Rumah dan Pil Ajaib yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.659350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pasar-tradisional.md",
+      "title": "Tukang, Pasar, dan Rahasia di Balik Batu Bata Murah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.660391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pedang-plastik.md",
+      "title": "Renovasi Rumah dan Pedang Plastik: Kombinasi Paling Logis Tahun Ini",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.660391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pejalan-kaki.md",
+      "title": "Selamat Datang di Jalan Tukang dan Misteri Paku yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.661695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pelangi-sore.md",
+      "title": "Renovasi Rumah dan Fenomena Pelangi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.662090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pembaca-berita.md",
+      "title": "Renovasi Impian dan Fakta Berita yang Melenceng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.662822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-penemuan-bersejarah.md",
+      "title": "Proyek Renovasi yang Terlalu Bersejarah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.662822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pengetahuan-trivia.md",
+      "title": "Tukang Ledeng yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.663824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-penggemukan-ternak.md",
+      "title": "Renovasi Kandang dan Misteri Bobot Sapi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.664176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-penghuni-apartemen.md",
+      "title": "Renovasi Lantai Dua yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.664176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-penghuni-gua.md",
+      "title": "Renovasi Prasejarah dan Tukang yang Berjiwa Seni",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.665178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-penjual-kaki-lima.md",
+      "title": "Ketika Paku Longgar dan Pedagang Tahu Bertemu Takdir",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.665178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-penyakit-karangan.md",
+      "title": "Renovasi Dapur dan Virus yang Terlalu Ramah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.665178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-penyu.md",
+      "title": "Renovasi Kamar Mandi dan Penyu Anti-Gravitasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.666499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-perang-makanan.md",
+      "title": "Membangun Dapur dan Menyulut Perang Lasagna",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.666499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-perayaan-tahun-baru.md",
+      "title": "Renovasi Tahun Baru yang Hampir Membinasakan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.666499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-perbaikan-jalan.md",
+      "title": "Renovasi yang Mengaspal Logika",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.667814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Renovasi Atap dan Simfoni Jalan Buntu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.667814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-perikanan.md",
+      "title": "Renovasi Atap dan Lele yang Menghilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.668816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-perisa-makanan-buatan.md",
+      "title": "Renovasi Dapur dan Misteri Aroma Ayam Panggang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.668816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-perjalaman-antariksa.md",
+      "title": "Renovasi Dapur dan Koloni Mars",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.668816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-perjalanan-darat.md",
+      "title": "Paku-paku dan Jalan Raya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.670240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-perjalanan-laut.md",
+      "title": "Kapal Layar di Halaman Belakang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.670240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-perjalanan-udara.md",
+      "title": "Merenovasi Rumah dan Mendarat di Bandara Salah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.670240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-permainan-kartu.md",
+      "title": "Renovasi Ulang dan Strategi Flush Royal",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.671614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-permainan-sulap.md",
+      "title": "Renovasi Sulap dan Misteri Tangga Tak Berujung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.671614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-permainan-ular-tangga.md",
+      "title": "Lomba Renovasi Rumah dan Ular-Tangga Epik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.672616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-permen-coklat.md",
+      "title": "Renovasi yang Memakan Korban Manis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.672616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-permen-rasa-baru.md",
+      "title": "Revolusi Cat Rumah dan Permen Rasa Gado-Gado",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.672616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-persaingan-antar-kementrian.md",
+      "title": "Renovasi Kabinet dan Kementerian yang Tersinggung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.673899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-persilangan-hewan-antar-spesies.md",
+      "title": "Kambing dengan Sayap dan Tukang Ledeng Filosofis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.673899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Renovasi Rumah dan Tomat yang Bisa Berbicara dengan Selada (Namun Tidak Akan)",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.675090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pesawat-antik.md",
+      "title": "Ketika Perbaikan Rumah Berujung pada Pesawat Antik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.675090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pesta-tidak-jelas.md",
+      "title": "Tukang Cat dan Simfoni Salad",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.675090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-peta-dunia.md",
+      "title": "Renovasi Dapur dan Kejatuhan Kekaisaran Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.676093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-petir-menyambar.md",
+      "title": "Tukang Cat, Petir, dan Papan Nama Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.676093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-piano.md",
+      "title": "Renovasi Rumah dan Piano yang Terjebak di Loteng",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.677393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pikiran.md",
+      "title": "Tukang Bangunan dan Konsultan Jiwa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.677777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pintu-gerbang.md",
+      "title": "Renovasi, Gerbang Ajaib, dan Tetangga yang Sangat Curiga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.677777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-piring-terbang.md",
+      "title": "Tukang Bangunan dan Piring Terbang di Atap",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.678780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pisau.md",
+      "title": "Pisau Tumpul dan Misi Renovasi yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.678780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pistol-air.md",
+      "title": "Renovasi yang Membasahi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.680084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pizza.md",
+      "title": "Renovasi Dapur dan Misteri Adonan Pizza Abadi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.680660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-plester-luka.md",
+      "title": "Renovasi Rumah dan Insiden Plester Luka yang Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.681248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Renungan Tentang Atap Bocor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.681800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-politik-nasional.md",
+      "title": "Cat Rumah, Demokrasi, dan Seekor Ayam",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.681800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pomade.md",
+      "title": "Renovasi yang Berminyak dan Berkilau",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.682719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-poster-pengumuman.md",
+      "title": "Renovasi Kacau dan Poster yang (Nyaris) Mengubah Dunia",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.682719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-printer-makanan-3D.md",
+      "title": "Renovasi Rumah dan Kejutan Printer Makanan 3D",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.682719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-procrastination.md",
+      "title": "Renovasi yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.684445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-protein-shake.md",
+      "title": "Renovasi Rumah dan Protein Shake yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.684948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-pupuk-kandang.md",
+      "title": "Renovasi Dapur dan Pupuk Kandang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.685491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-putri-duyung.md",
+      "title": "Renovasi Atap dan Masalah Plumbing di Kolam Sirena",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.686067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rakit.md",
+      "title": "Renovasi Rumah dan Rakit di Tengah Kekacauan Logis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.686597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru di Depan Rumah Pak Joyo",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.686597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-rambut-palsu.md",
+      "title": "Renovasi Rumah dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.686597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ramuan-minuman.md",
+      "title": "Renovasi Dapur dan Ramuan Pekat yang Berbahaya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.688283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-ransum-makanan.md",
+      "title": "Renovasi Dapur dan Misteri Ransum yang Hilang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.688283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rasa-malas.md",
+      "title": "Renovasi Dapur dan Konspirasi Kulkas Kosong",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.689310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rasa-penasaran.md",
+      "title": "Rahasia Besar di Balik Pipa Bocor Sederhana",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.689310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rasi-bintang.md",
+      "title": "Renovasi Genteng dan Konspirasi Rasi Bintang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.690657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rawa-yang-seram.md",
+      "title": "Renovasi Dapur dan Hantu Tukang Rawa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.690657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rejeki-nomplok.md",
+      "title": "Pemilik Rumah dan Rahasia Balik Dinding Retak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.691658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-reklamasi-pantai.md",
+      "title": "Proyek Rumah dan Pantai: Sebuah Kesalahan yang Nyaris Terencana",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.691658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rempah-rempah.md",
+      "title": "Renovasi Dapur dan Misteri Rempah-Rempah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.692755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rental-kendaraan-aneh.md",
+      "title": "Ketika Tukang dan Kendaraan Rental Bertemu Takdir yang Kacau",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.692755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-resep-nenek.md",
+      "title": "Renovasi Dapur dan Misteri Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.694106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-restoran.md",
+      "title": "Renovasi Rumah dan Restoran dengan Teknik Serba Salah yang Nyaris Benar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.694712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-ribuan-akun-gmail.md",
+      "title": "Renovasi Rumah dan Misteri Ribuan Gmail",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.695244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-robot.md",
+      "title": "Renovasi Kacau dengan Asisten Robotik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.695816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-rumah-kosong.md",
+      "title": "Renovasi dan Misteri di Rumah Tanpa Pemilik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.696404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-rusa.md",
+      "title": "Renovasi Atap dan Drama Rusa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.696404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sambal-pedas.md",
+      "title": "Renovasi Dapur dan Sambal Paling Pedas di Jagad Raya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.696404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Renovasi Rumah dan Samurai Tukang Kayu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.698079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sarung-tangan.md",
+      "title": "Renovasi dan Sarung Tangan: Sebuah Kekacauan Logis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.698695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-science-fiction.md",
+      "title": "Obeng Plasma dan Proyek Rumah Tangga yang Nyaris Memusnahkan Kota",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.699212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sejarah.md",
+      "title": "Renovasi Rumah dan Misteri Sejarah yang Terkubur",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.699780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sekolah-bagi-calon-supervillain.md",
+      "title": "Renovasi Jenius dan Sekolah Kejahatan Tingkat Lanjut",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.700298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-selfie.md",
+      "title": "Renovasi Rumah dan Kegilaan Selfie",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.700866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-semak-belukar.md",
+      "title": "Bencana Renovasi dan Misteri Semak yang Menginvasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.700866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-semboyan-perusahaan.md",
+      "title": "Renovasi Rumah dan Semboyan yang Tak Bisa Dielakkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.700866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-senapan-mainan.md",
+      "title": "Renovasi Rumah dan Perselisihan Senapan Mainan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.702082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-seniman-jalanan.md",
+      "title": "Renovasi Epik dan Mural Misterius",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.702082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sepatu-berhak-tinggi.md",
+      "title": "Renovasi Rumah dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.703335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sepatu-roda.md",
+      "title": "Renovasi dan Roda yang Membingungkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.703988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sepeda-onthel.md",
+      "title": "Tukang Kayu, Sepeda Onthel, dan Misteri Jendela yang Melayang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.703988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-serangan-hama.md",
+      "title": "Renovasi dan Tikus yang Berkonspirasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.704990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-serangga.md",
+      "title": "Renovasi Rumah dan Revolusi Kumbang Kayu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.704990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-siaran-radio.md",
+      "title": "Renovasi Rumah dan Frekuensi FM yang Bermasalah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.704990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sinar-laser.md",
+      "title": "Renovasi Laser dan Kesalahpahaman Teknologi Tinggi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.706334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-singkongubi.md",
+      "title": "Misi Renovasi Atap dan Misteri Ubi-ubi Raksasa",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.706817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sinyal-asap.md",
+      "title": "Ketika Tukang Kayu Bertemu dengan Sinyal Asap yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.706817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sirkus.md",
+      "title": "Renovasi Atap dan Badut Berjalan di Tali",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.707819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sistem-operasi-DOS.md",
+      "title": "Renovasi Rumah dan DOS yang Membangkang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.707819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sketsa-wajah.md",
+      "title": "Renovasi Gagal dan Sketsa yang Berujung Kacau",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.707819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-skripsi-mahasiswa.md",
+      "title": "Skripsi Bocor dan Tukang Pengebor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.709285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-soto-jenis-baru.md",
+      "title": "Renovasi Dapur dan Revolusi Soto",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.709285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sound-effects.md",
+      "title": "Renovasi Rumah dan Simfoni yang Tak Direncanakan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.710526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-spidol-warna.md",
+      "title": "Renovasi Elegan dan Bencana Spidol Warna",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.710526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-studi-tur-murid-murid-SD.md",
+      "title": "Tur SD ke Rumah yang Memperbaiki Dirinya Sendiri",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.711601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-suara-atau-jejak-hewan.md",
+      "title": "Rahasia di Balik Jejak Misterius di Plafon",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.711601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-suara-bising.md",
+      "title": "Renovasi dan Simfoni Bor Listrik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.712608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-suara-jangkrik.md",
+      "title": "Misi Renovasi dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.713117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sumber-energi.md",
+      "title": "Renovasi Rumah dan Misteri Panel Surya yang Filosofis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.713117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sumpit.md",
+      "title": "Renovasi yang Tersumpit",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.713117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-sungai.md",
+      "title": "Renovasi Sungai dengan Bonus Rumah",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.714529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-sunyi-senyap.md",
+      "title": "Renovasi yang Membisu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.715098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-supermarket.md",
+      "title": "Cat Rumah dan Promosi Beli Satu Gratis Satu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.715098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-supernova-bintang.md",
+      "title": "Renovasi Atap dan Ledakan Bintang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.716100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-surat-dalam-botol.md",
+      "title": "Rumah Tua, Botol, dan Tukang yang Filosofis",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.716507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-surplus-panen.md",
+      "title": "Kebun Kentang dan Pengecatan Rumah yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.717018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-suvenir-wisata.md",
+      "title": "Renovasi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.717790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-taman-bunga-liar.md",
+      "title": "Renovasi Rumah dan Kebun Bunga Liar yang Hampir Mengakhiri Peradaban",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.717790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tambak-ikan.md",
+      "title": "Renovasi Atap dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.717790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tanaman-karnivora.md",
+      "title": "Renovasi Rumah dan Dilema Daun Berduri",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.719604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tanaman-langka.md",
+      "title": "Renovasi Unik dan Tanaman yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.720212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Renovasi Rumah dan Tanaman GMO yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.720778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tanda-baca-tambahan.md",
+      "title": "Renovasi Rumah dan Krisis Tanda Baca",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.721529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tanda-tangan.md",
+      "title": "Renovasi Rumah dan Keajaiban Tanda Tangan Tak Terduga",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.722067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tarian-hujan.md",
+      "title": "Renovasi Atap dan Konspirasi Tarian Hujan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.722067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tas-belanja.md",
+      "title": "Renovasi, Tas Belanja, dan Konspirasi Keran Bocor",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.722067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tata-bahasa.md",
+      "title": "Renovasi Rumah dan Tata Bahasa yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.723294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-teka-teki.md",
+      "title": "Renovasi Dapur dan Misteri Sekrup Panjang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.723294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-telegram.md",
+      "title": "Renovasi Telegram: Kisah Seorang Pemahat Dinding dengan Kabel Morse",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.724554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-telepati.md",
+      "title": "Renovasi Pikiran di Ruang Tamu",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.724554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-telur-mata-sapi.md",
+      "title": "Renovasi Dapur dan Konspirasi Telur Mata Sapi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.725600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tenaga-nuklir.md",
+      "title": "Renovasi Dapur dan Reaktor Nuklir Mini",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.725600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-teropong.md",
+      "title": "Teropong yang Mengintip Masa Depan Renovasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.726753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tersandung.md",
+      "title": "Renovasi Dapur dan Misteri Tangga yang Licin",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.726753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tidur.md",
+      "title": "Tidur dan Renovasi: Sebuah Simfoni Kekeliruan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.727817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-toko-buku-loak.md",
+      "title": "Makelar Cat Rumah dan Misteri Kertas Kuno",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.728419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-tokoh-figuran.md",
+      "title": "Renovasi Rumah dan Figuran yang Terjebak dalam Kekacauan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.728971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Renovasi Rumah dan Tombol Setuju Aplikasi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.728971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-traktiran.md",
+      "title": "Cat dan Pizza yang Tidak Pernah Saling Sepakat",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.730023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-traktor.md",
+      "title": "Renovasi Rumah dan Traktor Pemberontak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.730023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-trenggiling.md",
+      "title": "Renovasi Lantai dan Tragedi Trenggiling",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.730023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-tulisan-sandi.md",
+      "title": "Tukang Pipa dan Rahasia Sandi di Balik Wastafel",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.731440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-turis-dari-planet-lain.md",
+      "title": "Tukang Renovasi dan Turis yang Bingung",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.731440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-udara-pegunungan.md",
+      "title": "Renovasi Kabin dan Misteri Filter Udara Pegunungan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.732781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-ukiran-tangan.md",
+      "title": "Renovasi yang Tersangkut di Ukiran",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.732781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-vampir.md",
+      "title": "Renovasi Absurditas dengan Sentuhan Drakula",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.733787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-vitamin-C.md",
+      "title": "Renovasi Dapur dan Revolusi Jeruk",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.733787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-waktu.md",
+      "title": "Renovasi dan Jam Dinding yang Tak Pernah Berhenti Berdetak",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.734789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-warung-pojok.md",
+      "title": "Renovasi Rumah dan Warung Pojok yang Membawa Petaka",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.735222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Renovasi Atap dan Bebek Vampir: Kombinasi yang Tidak diinginkan",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.735781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-wisata-alam.md",
+      "title": "Kemah di Loteng dan Hutan di Halaman Belakang",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.735781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-wisata-kota.md",
+      "title": "Tur Kota yang Terganggu oleh Cat Anti-Gravitasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.736785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perbaikan-rumah-zebra.md",
+      "title": "Zebra Di Loteng dan Tukang yang Terlalu Berani",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.737295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perbaikan-rumah-zombie.md",
+      "title": "Renovasi Dapur dan Zombie di Garasi",
+      "path": "chatgpt/benda/Perbaikan Rumah/perbaikan-rumah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.737802+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1735,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1735,
+  "lastUpdated": "2025-05-09T03:23:12.981865+00:00"
+}

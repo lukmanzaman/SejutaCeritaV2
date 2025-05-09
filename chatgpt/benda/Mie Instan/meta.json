@@ -1,0 +1,3526 @@
+{
+  "name": "Mie Instan",
+  "path": "chatgpt/benda/Mie Instan",
+  "files": [
+    {
+      "name": "Mie-Instan-Ayam.md",
+      "title": "Ayam yang Benci Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.252042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Balon-Udara.md",
+      "title": "Balon Udara dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.252042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Ban-Bekas.md",
+      "title": "Pertukaran Ban Bekas dan Mie Instan di Pasar Gelap Lingkungan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.253084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Bantal-Guling.md",
+      "title": "Konspirasi Lembut di Malam yang Renyah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.253631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Batu-Bata.md",
+      "title": "Konspirasi Batu Bata dan Mie Instan yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.253631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Bawang-Putih.md",
+      "title": "Mie Instan dan Bawang Putih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.254579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Bebek.md",
+      "title": "Resep Rahasia di Balik Kudeta Bebek",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.254579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Beras.md",
+      "title": "Persekutuan Rahasia Mie Instan dan Beras",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.255464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Botol-Kaca.md",
+      "title": "Misteri Besar di Balik Ramuan Mie Instan dan Botol Kaca",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.255929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Buku-Catatan.md",
+      "title": "Rahasia Mie Instan yang Ditulis di Buku Catatan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.255929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Bunga-Mawar.md",
+      "title": "Pesan Rahasia di Antara Mie Instan dan Mawar",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.256931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Cendol.md",
+      "title": "Konflik Diplomasi di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.256931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Cermin.md",
+      "title": "Ramuan Rahasia di Balik Cermin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.256931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Cokelat-Batangan.md",
+      "title": "Restoran Eksperimental dan Revolusi Lidah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.258287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Daftar-belanja.md",
+      "title": "Konspirasi Mie Instan di Balik Daftar Belanja",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.258287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu dan Kutukan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.258287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Donat.md",
+      "title": "Grand Prix Mie Donat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.259655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Drama-Radio.md",
+      "title": "Rahasia di Balik Suara Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.260246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Ember-air.md",
+      "title": "Petualangan Ember dan Mie Instan di Pusat Pelatihan Survival",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.260818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Gamelan.md",
+      "title": "Orkestra Mie Instan di Tengah Kehebohan Desa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.261281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Gelas.md",
+      "title": "Konspirasi Gelas dan Mie Instan di Dunia Perkantoran",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.261281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Gudang.md",
+      "title": "Gudang Rahasia dan Mie Instan Terlarang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.261281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Halaman-rumah.md",
+      "title": "Rapat Rahasia di Halaman dengan Agenda Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.262565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Ikan-tuna.md",
+      "title": "Konspirasi Rahasia di Balik Klub Pecinta Tuna Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.262565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Jalan-Setapak.md",
+      "title": "Sepaket Mie Instan dan Keajaiban Jalan Setapak",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.262565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Jam-Dinding.md",
+      "title": "Strategi Mie Instan dan Jam Dinding di Tengah Konspirasi Kantin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.263843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Jendela.md",
+      "title": "Sebuah Mie Instan dan Jendela yang Bersahabat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.264313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Jeruk.md",
+      "title": "Jeruk yang Membuat Mie Instan Menangis",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.264785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kacang.md",
+      "title": "Revolusi Mie Instan dan Kacang di Desa Sentosa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.265250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kalkulator.md",
+      "title": "Kalkulator dan Mie Instan dalam Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.265250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kambing.md",
+      "title": "Perburuan Panci Emas di Tengah Padang Rumput",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.265250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kasur.md",
+      "title": "Kasur, Mie Instan, dan Misteri Kehidupan yang Mengenyangkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.266570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kebun-binatang.md",
+      "title": "Rahasia Kebun Binatang dan Kompetisi Mie Instan Terbesar Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.266570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Keju.md",
+      "title": "Konspirasi Besar di Balik Mie Instan Keju",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.267474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Besar Mie Instan di Kendi Tanah Liat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.267945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Kentang-Goreng.md",
+      "title": "Konferensi Nasional Ahli Karbohidrat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.267945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Kerajinan-tangan.md",
+      "title": "Warung Mie Instan dan Klub Kerajinan Tangan Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.268834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Keranjang.md",
+      "title": "Strategi Pemasaran Mie Instan dan Keranjang yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.269307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kereta-Api.md",
+      "title": "Kereta Api Gourmet dan Legenda Kaldu Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.269307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Kertas.md",
+      "title": "Misi Rahasia Kertas dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.270308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Kipas-Angin.md",
+      "title": "Rahasia Mie Instan dan Kipas Angin di Balik Kompetisi Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.270308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kopi-Bubuk.md",
+      "title": "Revolusi Sarapan di Kantor Lembaga Standarisasi Nasional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.271578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Korek-Api.md",
+      "title": "Mie Instan dan Korek Api di Balik Misteri Asrama Mahasiswa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.272157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kue-lebaran.md",
+      "title": "Petualangan Kuliner di Tengah Kalutnya Lebaran",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.272723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Kunci-Gembok.md",
+      "title": "Misteri Mie Instan dan Kunci Gembok yang Mengunci Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.273413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Lampu-Minyak.md",
+      "title": "Konspirasi Mie Instan dan Lampu Minyak di Desa Terpencil",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.273413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Lem-Uhu.md",
+      "title": "Konspirasi Rapat Rahasia Klub Penemu Muda",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.274415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Lilin.md",
+      "title": "Malam di Balik Warung Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.274415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Lonceng.md",
+      "title": "Pertarungan Epik Sang Pencinta Mie Instan di Balik Lonceng Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.274415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Madu-Murni.md",
+      "title": "Konspirasi Rasa di Balik Mie Instan dan Madu Murni",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.276098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Mainan-Anak-anak.md",
+      "title": "Petualangan Ramen dan Robot Kecil",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.276720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Mangga.md",
+      "title": "Ketika Mie Instan Bertemu Mangga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.277215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Meja.md",
+      "title": "Konspirasi Kacau di Balik Mie Instan dan Meja",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.277784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Menu-sarapan.md",
+      "title": "Revolusi Sarapan di Dunia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.278278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Nanas-Kaleng.md",
+      "title": "Misteri Mie Instan dan Nanas Kaleng di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.278763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Nyamuk.md",
+      "title": "Operasi Rahasia Paket Mie dan Nyamuk Berani Mati",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.278763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Obeng.md",
+      "title": "Obeng dan Mie Instan dalam Drama Tingkat Nasional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.278763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Oreo.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.280243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Pakan-Ternak.md",
+      "title": "Ketika Mie Instan Bertemu Pakan Ternak: Sebuah Perjalanan Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.280734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Paku.md",
+      "title": "Ketika Mie Instan Menjadi Kunci Renovasi Rumah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.281438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Panci.md",
+      "title": "Mie Instan dan Konspirasi Panci Berdesakan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.281989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Patung.md",
+      "title": "Mie Instan dan Patung di Tengah Konspirasi Warung Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.282475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Pelelangan.md",
+      "title": "Pelelangan Mie Instan Paling Bersejarah di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.283009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Permen-Karet.md",
+      "title": "Keajaiban Restoran Mie Instan dan Permen Karet",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.283009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Piring.md",
+      "title": "Kompetisi Piring Mie Instan Paling Elegan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.283009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Pisang.md",
+      "title": "Klub Mie Instan dan Pisang: Sebuah Eksperimen Kuliner yang Gagal",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.284245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Pohon-kelapa.md",
+      "title": "Rahasia Besar di Balik Pohon Kelapa dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.284245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Roti-Bakar.md",
+      "title": "Konspirasi Sarapan dan Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.285365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Roti-Tawar.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.285365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sabun.md",
+      "title": "Perusahaan Sabun yang Memproduksi Mie Instan secara Tidak Sengaja",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.286367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Sandal-Jepit.md",
+      "title": "Misteri Besar di Balik Mie Instan dan Sandal Jepit",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.286723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sapi.md",
+      "title": "Akademi Sapi Penguji Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.286723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sapu-Lidi.md",
+      "title": "Kompetisi Masak yang Berubah Menjadi Bencana Kebersihan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.287702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Selai-Kacang.md",
+      "title": "Simposium Mie Instan dan Selai Kacang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.288254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Selang-Air.md",
+      "title": "Mie Instan dan Selang Air Sebagai Penyelamat Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.288254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Semangka.md",
+      "title": "Konspirasi Mie Instan dan Semangka di Balik Layar Kompetisi Memasak",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.288254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sendok-garpu.md",
+      "title": "Sekte Mie Instan dan Perburuan Sendok Garpu",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.289685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sepatu.md",
+      "title": "Mie Instan dan Sepatu: Sebuah Investigasi yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.289685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sepeda.md",
+      "title": "Mie Instan dan Sepeda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.290688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Setrika.md",
+      "title": "Konspirasi Mie Instan dan Setrika",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.290688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sikat-Gigi.md",
+      "title": "Hari Ketika Mie Instan dan Sikat Gigi Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.291881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Sisir.md",
+      "title": "Rahasia di Balik Mie Instan dan Sisir yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.291881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Sofa.md",
+      "title": "Misteri Mie Instan dan Sofa yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.292883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Sosis.md",
+      "title": "Persidangan Mie Instan dan Sosis yang Mengguncang Kantin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.292883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Sprei.md",
+      "title": "Petualangan Sprei dan Mie Instan di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.294069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Susu-Kaleng.md",
+      "title": "Konspirasi Supremasi Kuliner: Mie Instan vs Susu Kaleng",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.294769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Tanaman-hias.md",
+      "title": "Rahasia Tanaman Hias dan Mie Instan di Taman Tropis Bu Tati",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.294769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Tas-Sekolah.md",
+      "title": "Tas Sekolah Berisi Rahasia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.295771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Teh-Hijau.md",
+      "title": "Strategi Pemasaran Anti-Mainstream Restoran Mie Instan dan Teh Hijau",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.296292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Telur-Asin.md",
+      "title": "Strategi Rahasia di Balik Mie Instan dan Telur Asin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.296292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Tempe-Bacem.md",
+      "title": "Misteri Restoran dengan Menu yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.297294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Terompet.md",
+      "title": "Orkestra Mie Instan dan Misteri Bunyi Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.297294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Rahasia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.297294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Uang-receh.md",
+      "title": "Petualangan Filosofis di Warung Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.298781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Udang-Goreng.md",
+      "title": "Revolusi Rasa di Bawah Atap Warteg",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.299462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-Wortel.md",
+      "title": "Perdebatan Epik di Dunia Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.300106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-Yoghurt.md",
+      "title": "Revolusi Mie Instan dan Yoghurt yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.300106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-action-figure.md",
+      "title": "Aksi Mie Instan di Balik Jendela Minimarket",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.301250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-akrobat.md",
+      "title": "Akrobat di Dunia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.301250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-akuarium.md",
+      "title": "Misteri Akuarium dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.302251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-album-foto.md",
+      "title": "Rahasia Album Foto dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.302251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-alien-miskroskopis.md",
+      "title": "Rahasia Mie Instan dan Koloni Alien Tak Terlihat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.303373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-alternatif-dari-internet.md",
+      "title": "Ketika Dunia Dikendalikan oleh Mi Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.303373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-alun-alun.md",
+      "title": "Mie Instan dan Rahasia Alun-Alun",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.304375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-alur-cerita.md",
+      "title": "Klub Rahasia di Balik Dapur Kos",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.304375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-anggota-DPR.md",
+      "title": "Mie Instan Dalam Rapat Anggota DPR",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.305696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-angin-ribut.md",
+      "title": "Resep Rahasia untuk Angin Ribut",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.305696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-angin.md",
+      "title": "Mie Instan dan Angin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.306698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-anjing-laut.md",
+      "title": "Misteri Mie Instan dan Koloni Anjing Laut yang Terlalu Pintar",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.306698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-arsip-digital.md",
+      "title": "Arsip Digital dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.307711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-arsip-rahasia.md",
+      "title": "Misteri Mie Instan dan Arsip Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.307711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-asam-cuka.md",
+      "title": "Warisan Mie Instan dan Cuka di Balik Kompetisi Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.308809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Kuah Kari",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.308809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Mie Instan Tercecer",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.309720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-awan-mendung.md",
+      "title": "Mie Instan dan Rahasia di Balik Langit Mendung",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.310199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ayam-goreng.md",
+      "title": "Petualangan Epik Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.310674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-badai-salju.md",
+      "title": "Ketika Badai Salju Menguji Kesabaran Pecinta Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.310674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Mie Instan Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.310674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-baju-baru.md",
+      "title": "Rahasia Mie Instan dan Baju Baru di Balik Perusahaan Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.312018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-baju-bekas.md",
+      "title": "Misteri mi instan di balik lemari pakaian",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.312512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-baju-hazmat.md",
+      "title": "Konspirasi Mie Instan dan Baju Hazmat di Kota Sampingan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.313019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-bakso.md",
+      "title": "Misteri Restoran Mie Instan dan Bakso Langka",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.313513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-balsem-gosok.md",
+      "title": "Ramuan Mie Instan dan Rahasia di Balik Aroma Balsem Gosok",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.313513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-banjir.md",
+      "title": "Resep Rahasia Banjir Terbesar",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.313513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mie Instan dan Misteri Alat Pengupas Pisang Elektrik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.314516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-barang-retro.md",
+      "title": "Mie Instan, Kaset VHS, dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.314516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Pedas di Dunia Belanja Online",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.315798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-bayangan.md",
+      "title": "Misteri Bayangan dan Mie Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.315798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bedak-talkum.md",
+      "title": "Peristiwa Epik di Kamar 14B: Mie Instan dan Bedak Talkum",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.315798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bekal-makanan.md",
+      "title": "Persekongkolan Mie Instan di Kantin Sekolah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.317207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-bekal-piknik.md",
+      "title": "Piknik Yang Terkendala Oleh Sumpit Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.317207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-belalang.md",
+      "title": "Misteri Mie Instan dan Belalang di Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.318055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-belanja-bulanan.md",
+      "title": "Persekongkolan Rahasia di Lorong Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.318537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Mangkuk Raksasa di Langit",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.318537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-berenang.md",
+      "title": "Kolam Renang dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.319456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-berita-dunia.md",
+      "title": "Revolusi Mie Instan dan Konferensi Perdamaian Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.319456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-berjalan-mundur.md",
+      "title": "Kompetisi Jalan Mundur dan Mie Instan Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.319456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-berkedip.md",
+      "title": "Kompetisi Berkedip Nasional dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.320881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-berkemah.md",
+      "title": "Misteri Tenda Besar dan Kecelakaan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.320881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-berkeringat.md",
+      "title": "Kompetisi Chef Mie Instan Basah Keringat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.320881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-berlari.md",
+      "title": "Lomba Lari dan Keajaiban Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.322273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-bernyanyi.md",
+      "title": "Festival Lagu dan Mie Instan Nasional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.322273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bersih-bersih-mingguan.md",
+      "title": "Resep Rahasia Pembersihan Akhir Pekan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.322273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bersin.md",
+      "title": "Konspirasi Mie Instan dan Bersin di Desa Cangkir Bolong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.323745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-beruang.md",
+      "title": "Beruang yang Tergila-gila pada Garpu Plastik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.324825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bicara-cepat.md",
+      "title": "Festival Mie Instan yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.324825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Semangkuk Mie yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.325830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bintang-laut.md",
+      "title": "Perburuan Bumbu Rahasia di Tepi Laut",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.325830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-biografi.md",
+      "title": "Rahasia Hidup dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.326834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bioluminescence.md",
+      "title": "Malam di Pulau Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.327242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-biskuit.md",
+      "title": "Klub Rahasia Penggemar Mie Instan dan Biskuit",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.327856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bisnis-kripto-abal-abal.md",
+      "title": "Mie Instan dan Dunia Kripto yang Menggelikan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.328360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bola-plastik.md",
+      "title": "Kompetisi Terselubung Mie dan Bola Plastik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.328846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bonus-pembelian.md",
+      "title": "Promosi Mie Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.329342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-buah-ara.md",
+      "title": "Klub Pecinta Mie Instan dan Kejadian di Balik Buah Ara",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.329342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-buah-labu.md",
+      "title": "Persekutuan Rahasia Mie Instan dan Labu",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.329342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-buah-segar.md",
+      "title": "Konspirasi Buah Tropis dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.330838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-budaya-amerika-americana.md",
+      "title": "Petualangan Mie Instan di Kafe Jalan 66",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.330838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-budaya-jepang.md",
+      "title": "Mie Instan Samurai dan Kejayaan Festival Udon",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.331717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-budaya-mesir-kuno.md",
+      "title": "Misteri Mie Instan Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.332201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-budaya-mesopotamia-kuno.md",
+      "title": "Penemuan Mie Instan di Mesopotamia Kuno",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.332681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-budaya-mseopotamia-kuno.md",
+      "title": "Rahasia Hidangan Suci dari Zaman Mesopotamia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.333184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-budaya-viking.md",
+      "title": "Perjamuan Agung di Valhalla Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.333184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Mie Instan dan Buku Manual yang Terlalu Rumit",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.334186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-bulan-purnama.md",
+      "title": "Konspirasi Rahasia Mie Instan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.334186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-burung-bangau.md",
+      "title": "Misi Bangau dan Mie Instan di Tengah Kota",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.334186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-burung-merak.md",
+      "title": "Persekongkolan Mie Instan dan Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.335512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-burung-merpati-pos.md",
+      "title": "Burung Merpati dan Misi Rahasia Kuah Mie",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.335512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-burung-pemakan-bangkai.md",
+      "title": "Rahasia Mie Instan dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.335512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-burung-unta.md",
+      "title": "Burung Unta yang Menyesap Kuah Kehidupan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.336868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-cabai.md",
+      "title": "Rahasia Mie Instan dan Cabai Terakhir di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.337376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-catatan-kecil.md",
+      "title": "Konspirasi Mie Instan dan Catatan Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.337869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-cegukan.md",
+      "title": "Misteri Mie Instan dan Cegukan yang Tak Kunjung Henti",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.337869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Mie Instan di Lembah Maggi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.338871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-cerita-pendek.md",
+      "title": "Mie Instan dan Rahasia Konspirasi Tersembunyi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.338871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-cerobong-asap.md",
+      "title": "Mie Instan Di Tengah Asap",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.338871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-daging-sapi-wagyu-termahal.md",
+      "title": "Mie Instan dan Wagyu: Sebuah Revolusi Kuliner yang Tidak Ada yang Minta",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.340360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-danau.md",
+      "title": "Danau Ajaib dan Konferensi Mie Instan Sedunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.340814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-daur-ulang.md",
+      "title": "Strategi Revolusi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.340814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-desain-font.md",
+      "title": "Misteri Font Helvetica Rasa Ayam Bawang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.341713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-desain-logo.md",
+      "title": "Perusahaan Mie Instan dan Insiden Logo yang Menyesatkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.341713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-dinding-tembok.md",
+      "title": "Mie Instan dan Misteri Tembok Tercemar",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.341713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-donasisumbangan.md",
+      "title": "Revolusi Mie Instan untuk Kemanusiaan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.342716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-dosen-filsafat.md",
+      "title": "Seminar Mie Instan dan Makna Hidup",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.342716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-drama-berseri.md",
+      "title": "Aroma Misteri di Balik Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.343926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-drama-sekolah.md",
+      "title": "Perang Mie Instan di Kantin Sekolah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.343926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-drum-alat-musik.md",
+      "title": "Simfoni Mie Instan dan Dentuman Takdir",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.343926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-ekonomi-global.md",
+      "title": "Krisis Ekonomi dari Sebungkus Mie",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.345272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ensiklopedia.md",
+      "title": "Ensiklopedia Rasa Kari Ayam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.345272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-es-krim.md",
+      "title": "Konspirasi di Balik Rasa Ayam Bawang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.346171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-es-teh.md",
+      "title": "Konspirasi Mie Instan dan Es Teh di Balik Layar Kantin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.346171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-etalase-toko.md",
+      "title": "Petualangan Di Balik Etalase dan Aroma Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.347173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-fairytaledongeng.md",
+      "title": "Kerajaan Tiga Bungkus dan Pencarian Air Rebusan Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.347173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-fans-club.md",
+      "title": "Klub Mie Instan dan Misteri Paling Mengenyangkan di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.347173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.348173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-film-berbiaya-murah.md",
+      "title": "Produksi Film dengan Mie Instan Sebagai Aktor Utama",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.348173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-film-kartun.md",
+      "title": "Mie Instan dan Film Kartun dalam Petualangan Tidak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.349336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-firaun-mesir.md",
+      "title": "Misteri Resep Agung Sang Firaun",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.349832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-fosil.md",
+      "title": "Misteri Fosil yang Mengidamkan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.349832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-funitur-jenis-baru.md",
+      "title": "Perabotan Revolusioner dan Mie Instan yang Mengubah Takdir",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.350834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-galaksi-bintang.md",
+      "title": "Rahasia Kosmik di Dalam Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.350834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-game-komputer.md",
+      "title": "Petualangan Mie Instan dan Turnamen Game Paling Membingungkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.351660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gang-kecil.md",
+      "title": "Mie Instan, Gang Sempit, dan Rahasia Keakraban",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.351660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.351660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gas-mulia.md",
+      "title": "Strategi Memasak Mie Instan Menggunakan Gas Mulia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.352662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gaun-malam.md",
+      "title": "Gaun Malam dan Dilema Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.352662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gaya-hidup-alternatif.md",
+      "title": "Revolusi Mie Instan dan Kebangkitan Gaya Hidup Minimalis",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.354233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-gaya-potongan-rambut.md",
+      "title": "Salon Mie Instan dan Misteri Potongan Rambut Al-Dente",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.354816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-gedung-bertingkat.md",
+      "title": "Mie Instan di Puncak Menara: Sebuah Drama Logistik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.354816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gelembung-sabun.md",
+      "title": "Klub Rahasia Pecinta Mie dan Gelembung Sabun",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.355711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-geografi.md",
+      "title": "Peta Mie Instan dan Misteri Garis Kontur",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.355711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gerakan-lambat.md",
+      "title": "Festival Mie Instan Gerak Lambat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.356610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gerhana-bulan.md",
+      "title": "Mie Instan di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.356610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-gerimis.md",
+      "title": "Gerimis, Mie Instan, dan Rahasia Terselubung di Balik Kios Kecil",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.356610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-gitar.md",
+      "title": "Mie Instan dan Sebuah Konser yang Gagal Total",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.358050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kecemburuan Mie Instan di Lapangan Golf",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.358050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gosip-selebriti.md",
+      "title": "Mie Instan dan Konspirasi Selebriti",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.358050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-gunung-berapi.md",
+      "title": "Bencana Vulkanik dan Mie Instan Termahal di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.359522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-halilintar.md",
+      "title": "Mie Instan dan Halilintar dalam Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.359522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-halte-bus.md",
+      "title": "Halte Bus dan Misteri Mie Instan yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.360353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hantu.md",
+      "title": "Misteri Maggi Malam Jumat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.360353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-harapan.md",
+      "title": "Harapan di Balik Panci Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.360353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-harmonika.md",
+      "title": "Harmoni Mie dan Harmonika",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.361712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-harta-karun.md",
+      "title": "Misteri Mie Instan dan Harta Karun Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.361712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-helm.md",
+      "title": "Helm dan Mie Instan di Balik Revolusi Katering",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.362714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-hewan-purba.md",
+      "title": "Kembalinya Megalodon dan Mie Instan Rasa Serba Salah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.362714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hujan-es.md",
+      "title": "Misteri Hujan Es dan Mie Instan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.362714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hukum-fisika.md",
+      "title": "Misteri Kecepatan Rebusan dan Keseimbangan Alam Semesta",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.364042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Mie Instan Tercepat Sedunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.364042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hutan-lebat.md",
+      "title": "Misteri Hutan dan Pabrik Mie Instan Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.365044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hutan-yang-lebat.md",
+      "title": "Petualangan Chef Mie Instan di Hutan Tropis",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.365376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ikan-asin.md",
+      "title": "Misteri di Balik Mie Instan dan Ikan Asin yang Menghilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.365925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-ikan-hias.md",
+      "title": "Ketika Mie Instan Menjadi Dalang di Balik Kehidupan Akuarium",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.365925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ikan-hiu.md",
+      "title": "Misteri Mie Instan dan Hiu yang Tidak Pernah Kelaparan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.366832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-ikan-mas.md",
+      "title": "Rahasia Besar di Balik Kolam dan Dapur Warung Bakso",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.366832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-isi-dompet.md",
+      "title": "Dompet Kosong dan Mie Instan: Sebuah Konspirasi Bumbu Rasa Ayam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.366832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-isi-kulkas.md",
+      "title": "Misteri Mie Instan dan Kulkas yang Selalu Kosong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.368046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-isyarat-tangan.md",
+      "title": "Kompetisi Rahasia Guru Mie Instan dan Isyarat Tangan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.368046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-iuran-warga.md",
+      "title": "Persekutuan Mie Instan dan Dilema Iuran Warga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.369137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Mie Instan yang Menantang Logika",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.369137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-jasa-pencucian.md",
+      "title": "Kebijakan Rasa dan Mesin Cuci",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.370139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pabrik Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.370692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-joged-dangdut.md",
+      "title": "Mie Instan dan Konspirasi Joged Dangdut di Balik Warung Sederhana",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.370692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-junk-food.md",
+      "title": "Perang Rahasia Antara Mie Instan dan Junk Food",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.371679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kabut-tebal.md",
+      "title": "Kabut Mie Instan dan Misi Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.371679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kacamata-baca.md",
+      "title": "Kacamata Baca dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.371679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kacamata.md",
+      "title": "Seminar Mie Instan dan Kacamata Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.373141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kaligrafi.md",
+      "title": "Rahasia Kuah Suci dan Seni Tinta",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.373553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kamus.md",
+      "title": "Kamus Rasa Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.373553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kantin-sekolah.md",
+      "title": "Revolusi Mie Instan di Kantin Sekolah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.374555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kantong-baju.md",
+      "title": "Perburuan Mie Instan yang Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.374888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kapal-karam.md",
+      "title": "Tragedi Kapal Karam dan Mie Instan Termahal di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.374888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kapal-pesiar.md",
+      "title": "Kompetisi Mie Instan di Tengah Samudra",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.375801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kapal-selam.md",
+      "title": "Kapal Selam, Mie Instan, dan Konspirasi Kuah Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.375801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-karakter-NPC.md",
+      "title": "Petualangan Mie Instan dan NPC di Dunia Simulasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.375801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kaset-pita.md",
+      "title": "Kejadian Aneh di Toko Kelontong Pak Surya",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.377320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-keadaan-distopia.md",
+      "title": "Revolusi Mie Instan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.377320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-keadaan-utopia.md",
+      "title": "Utopia yang Dihuni oleh Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.378321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kebahagiaan.md",
+      "title": "Filosofi Kebahagiaan dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.378774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kebijakan-pajak-baru.md",
+      "title": "Reformasi Pajak dan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.379272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kebingungan.md",
+      "title": "Konspirasi Mie Instan dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.379272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kebosanan.md",
+      "title": "Revolusi Mie Instan di Tengah Kebosanan Kosmik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.380203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kebun-sayur.md",
+      "title": "Strategi Mie Instan dan Kubis Kritis",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.381300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kecambah.md",
+      "title": "Mie Instan Kecambah dan Konspirasi Kopi Bubuk",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.381300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kedinginan.md",
+      "title": "Petualangan Mie Instan di Puncak Beku",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.382320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kegalauan.md",
+      "title": "Galau di Antara Uap Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.382320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kegiatan-merambah-pantai.md",
+      "title": "Operasi Mie Instan dan Pasir Pantai",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.383351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kehabisan-persediaan.md",
+      "title": "Bencana Mie Instan di Kota Paling Rutin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.383351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kehausan.md",
+      "title": "Mie Instan dan Misteri Kehausan Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.384387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kehidupan-santai.md",
+      "title": "Sore yang Terjebak dalam Filosofi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.384387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kekenyangan.md",
+      "title": "Filosofi Mie Instan dan Rahasia di Balik Kekenyangan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.385456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kelaparan.md",
+      "title": "Revolusi Serius di Dunia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.386075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kelelawar.md",
+      "title": "Rahasia Kelelawar dan Mie Instan di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.386075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kelomanghermit-crab.md",
+      "title": "Festival Kelomang dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.386075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kendang-alat-musik.md",
+      "title": "Kompetisi Mie Instan Kendang Sedunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.387681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kepanasan.md",
+      "title": "Aroma Mie Instan dan Kebijakan Pengendalian Suhu",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.388222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kepiting.md",
+      "title": "Klub Kepiting dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.388780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Kerang dan Mie Instan di Kota Pinggir Pantai",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.389307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-keripik.md",
+      "title": "Strategi Mie Instan untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.389881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kerupuk.md",
+      "title": "Revolusi Mie Instan dan Kerupuk di Desa Tanpa Nama",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.390377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kesepian.md",
+      "title": "Filosofi Mie Instan dan Dua Bungkus Kesepian",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.390377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kisah-petualangan.md",
+      "title": "Perburuan Mie Instan Legendaris",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.391380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kliping-berita.md",
+      "title": "Mie Instan yang Membongkar Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.391380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-koboi.md",
+      "title": "Duel Maut di Kota Kaldu",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.391380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-koleksi-perangko.md",
+      "title": "Sepiring Mie Instan dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.392842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kombinasi-warna.md",
+      "title": "Strategi Luar Biasa di Balik Mie Instan Pelangi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.393356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-komputer-kuantum.md",
+      "title": "Kejahatan Mie Instan di Laboratorium Kuantum",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.393356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kopi-instan.md",
+      "title": "Kopi Instan dan Mie Instan: Sebuah Konspirasi Meja Dapur",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.394358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kosmetik.md",
+      "title": "Rahasia Mie Instan untuk Kulit Glowing",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.394701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kota-bawah-tanah.md",
+      "title": "Petualangan Mie Instan di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.395279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kriteria-barang-mewah.md",
+      "title": "Mie Instan dan Revolusi Barang Mewah: Kisah Sukses yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.395279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kuda-terbang.md",
+      "title": "Misteri Hidup Sehari-hari di Warung Mie Instan dan Kuda Perak",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.395279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kuliner-ekstrim.md",
+      "title": "Perburuan Mie Instan Ultra Ekstrim",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.396693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kunang-kunang.md",
+      "title": "Kekacauan di Malam Festival Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.396693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-kura-kura.md",
+      "title": "Kura-Kura dan Misteri Mangkuk Kuning",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.397856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kursi-yg-nyaman.md",
+      "title": "Ketika Mie Instan dan Kursi Nyaman Memutuskan Nasib Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.398438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lagu-pengantar-tidur.md",
+      "title": "Simfoni Mie Instan di Tengah Insomnia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.398438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lampu-hemat-energi.md",
+      "title": "Konspirasi di Balik Paket Mie Instan dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.398438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-lapangan-kosong.md",
+      "title": "Mie Instan dan Misteri Lapangan Kosong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.399859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-lauk-pauk.md",
+      "title": "Rahasia Besar di Balik Festival Mie Instan dan Lauk Pauknya",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.400536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-laut-dalam.md",
+      "title": "Mie Instan dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.400536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lelucon.md",
+      "title": "Misteri Hilangnya Sendok Emas di Warung Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.400536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-lemari-besi.md",
+      "title": "Persekutuan Rahasia Mie Instan dan Lemari Besi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.401917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Mie Instan yang Tak Pernah Matang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.402493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lorong-bawah-tanah.md",
+      "title": "Misteri Mie Instan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.403000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-lukisan-abstrak.md",
+      "title": "Pameran Seni dan Mie Instan: Sebuah Kesalahan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.403000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-lukisan-gua.md",
+      "title": "Rahasia Mie Instan dan Lukisan Gua",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.403908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lumba-lumba.md",
+      "title": "Resep Rahasia Mie Instan dan Lumba-Lumba",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.404408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-lupa.md",
+      "title": "Misteri Mie Instan yang Hilang dari Ingatan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.404408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-makan.md",
+      "title": "Mie Instan dan Rahasia Klub Malam Senin",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.405410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-makanan-fermentasi.md",
+      "title": "Perang Dingin di Lemari Dapur",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.405410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mandi.md",
+      "title": "Mandi Mie Instan: Sebuah Revolusi Kebersihan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.405410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-manusia-masa-depan.md",
+      "title": "Revolusi Mie Instan dan Drama Masa Depan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.406815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-manusia-purba.md",
+      "title": "Mie Instan dan Rahasia Evolusi Manusia Purba",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.407898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-marketing.md",
+      "title": "Keajaiban Mie Instan dan Strategi Pemasaran yang Melampaui Logika",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.407898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-martabak.md",
+      "title": "Misteri Resep Rahasia Mie Martabak",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.408901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mata-uang-kuno.md",
+      "title": "Mie Instan dan Rahasia Mata Uang Kuno",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.408901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-matahari-terbenam.md",
+      "title": "Mie Instan dan Matahari Terbenam di Tepian Tebing",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.409940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-matahari-terbit.md",
+      "title": "Pagi-Pagi, Mie Instan, dan Warisan Leluhur",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.409940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-matematika.md",
+      "title": "Rahasia Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.409940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-memasak.md",
+      "title": "Revolusi Mie Instan dan Sebuah Kompetisi Memasak yang Membingungkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.411349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-membaca-terbalik.md",
+      "title": "Misteri Resep Mie Instan Terbalik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.411349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-membaca.md",
+      "title": "Klub Literasi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.411349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mengantuk.md",
+      "title": "Strategi Menangkap Mie Instan di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.412351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mengetik.md",
+      "title": "Kode Rahasia pada Bungkus Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.413306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-menguap-ngantuk.md",
+      "title": "Mie Instan dan Misteri Menguap di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.413306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-mental-baja.md",
+      "title": "Mie Instan dan Mental Baja: Perjuangan di Balik Sebungkus Keajaiban",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.413306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mikroskop.md",
+      "title": "Misteri Mie Instan dan Mikroskop di Laboratorium Sekolah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.414308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Balik Panci Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.414308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-mimpi.md",
+      "title": "Mimpi Indah di Antara Uap Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.415627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Kuliner Miniatur yang Tidak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.415627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-minuman-non-alkohol.md",
+      "title": "Duel Epik di Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.416718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-minuman-soda.md",
+      "title": "Sekolah Tinggi Mie dan Soda: Revolusi Kuliner yang Meledak di Tempat Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.417293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-minyak-angin.md",
+      "title": "Rahasia Dibalik Kompetisi Mie Instan Terpanas",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.417293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-monitor-CRT-hitam-putih.md",
+      "title": "Kompetisi Mie Instan dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.418296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Mie Instan di Balik Pintu Dapur Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.418296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-mumi-mesir.md",
+      "title": "Misteri Mie Instan dan Kutukan Mumi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.418296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-musik-instrumental.md",
+      "title": "Orkestra Rahasia dalam Sebungkus Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.419666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-musim-gugur.md",
+      "title": "Aroma Musim Gugur dan Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.419666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-nada-musik.md",
+      "title": "Simfoni Mie Instan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.420671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-nafsu-makan.md",
+      "title": "Klub Rahasia Para Pecinta Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.421506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-nasi.md",
+      "title": "Revolusi Kuliner di Kantin Kampus",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.421506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.422407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-nelayan.md",
+      "title": "Nelayan Filosofis dan Mie Instan Pengubah Hidup",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.422407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-nostalgia.md",
+      "title": "Rahasia Mie Instan yang Dikenang Masa Lalu",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.423384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-novel-klasik.md",
+      "title": "Mie Instan dan Misteri Sastra di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.423384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-obat-batuk-sirup.md",
+      "title": "Rahasia Makaroni Sirup Penyembuh Batuk",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.423384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-obat-nyamuk.md",
+      "title": "Misi Rahasia di Balik Aroma Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.424786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-olahraga-tinju.md",
+      "title": "Mie Instan Rahasia dan Kejuaraan Tinju Teraneh di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.424786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-otak-yang-cerdas.md",
+      "title": "Otak Jenius dan Misi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.425800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Strategi Balapan Siput dan Rahasia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.426316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-papan-reklame.md",
+      "title": "Mie Instan dan Papan Reklame yang Menentukan Takdir",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.426821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-paracetamol.md",
+      "title": "Resep Rahasia Penyembuh Segala Penyakit",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.426821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pasar-tradisional.md",
+      "title": "Mie Instan dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.427843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pedang-plastik.md",
+      "title": "Duel Epik di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.427843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pejalan-kaki.md",
+      "title": "Konspirasi Mie Instan dan Pejalan Kaki di Zebra Cross",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.427843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pelangi-sore.md",
+      "title": "Mie Instan dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.429248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pembaca-berita.md",
+      "title": "Petualangan Epik Seorang Pembaca Berita dan Mie Instan Terakhirnya",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.429248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-penemuan-bersejarah.md",
+      "title": "Penemuan Besar dalam Sejarah Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.430250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Misteri di Balik Mie Instan Rasa Stroberi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.430250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-penggemukan-ternak.md",
+      "title": "Revolusi Mie Instan dan Sapi Super Jumbo",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.430250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-penghuni-apartemen.md",
+      "title": "Misteri Aroma Mie Instan di Lantai Tiga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.431499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-penghuni-gua.md",
+      "title": "Rahasia Kuah Mewah di Gua Kegelapan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.431499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-penjual-kaki-lima.md",
+      "title": "Misteri Kuah Kehidupan di Warung Kaki Lima",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.431499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-penyakit-karangan.md",
+      "title": "Misteri Epidemi Mie Instan yang Membingungkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.432884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-penyu.md",
+      "title": "Misteri Penyu dan Penemuan Mie Instan Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.432884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perang-makanan.md",
+      "title": "Perang Piring Terbang di Festival Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.432884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.434196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Mie Instan sebagai Solusi Lintas Kemacetan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.434982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-perbaikan-rumah.md",
+      "title": "Renovasi Sempurna dengan Kuah Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.434982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Mie Instan di Labirin Jalan Tersesat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.435984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-perikanan.md",
+      "title": "Operasi Rahasia di Pasar Ikan dan Kios Mie",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.436385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perisa-makanan-buatan.md",
+      "title": "Perisa Rahasia yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.436385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perjalaman-antariksa.md",
+      "title": "Ekspedisi Besar untuk Menyelamatkan Rasa Kuah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.436385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perjalanan-darat.md",
+      "title": "Perjalanan Besar Demi Mie Instan Terakhir",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.437388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perjalanan-laut.md",
+      "title": "Rahasia Sup Lautan dan Perburuan Mie Instan yang Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.437388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-perjalanan-udara.md",
+      "title": "Petualangan Chef di Angkasa yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.437388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-permainan-kartu.md",
+      "title": "Kejuaraan Poker dan Sekte Mie Instan Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.438700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-permainan-sulap.md",
+      "title": "Trik Sulap Tanpa Kuah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.438700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-permainan-ular-tangga.md",
+      "title": "Kejuaraan Dunia Strategi Mie Ular Tangga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.439922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-permen-coklat.md",
+      "title": "Rahasia Resep Mie Instan Paling Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.440430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-permen-rasa-baru.md",
+      "title": "Misteri Rasa Gurih di Balik Lantai Dua",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.440917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-persaingan-antar-kementrian.md",
+      "title": "Perang Dingin Mie Instan di Tengah Gedung Kementerian",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.440917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-persilangan-hewan-antar-spesies.md",
+      "title": "Persekongkolan Mie Instan dan Ayam Bermuka Ikan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.441920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Mie Instan dan Tomat Pisang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.441920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pesawat-antik.md",
+      "title": "Rahasia Terbang dan Rebusan Mie",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.441920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pesta-tidak-jelas.md",
+      "title": "Perjalanan Mie Instan Menuju Kedamaian Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.443425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-peta-dunia.md",
+      "title": "Konspirasi Besar Peta Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.443425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-petir-menyambar.md",
+      "title": "Kisah Mie Instan dan Petir yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.443425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-piano.md",
+      "title": "Sonata Mie Instan di Tengah Malam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.444728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pikiran.md",
+      "title": "Pikiran yang Tertukar di Balik Semangkuk Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.444728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Mie Instan yang Tidak Pernah Matang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.445641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-piring-terbang.md",
+      "title": "Mie Instan dan Piring Terbang yang Tak Sengaja Membentuk Aliansi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.445641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pisau.md",
+      "title": "Pisau Takdir dan Mie Instan yang Sempurna",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.446732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pistol-air.md",
+      "title": "Operasi Rahasia Pistol Air dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.446732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pizza.md",
+      "title": "Persekutuan Rahasia Mie Instan dan Pizza",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.447860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-plester-luka.md",
+      "title": "Misi Rahasia di Balik Cerita Mie Instan dan Plester Luka",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.448306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pohon-tertinggi.md",
+      "title": "Rahasia Mie Instan di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.448306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-politik-nasional.md",
+      "title": "Revolusi Mie Instan di Tengah Gejolak Politik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.449216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-pomade.md",
+      "title": "Misteri Rambut Licin dan Mie yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.449216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-poster-pengumuman.md",
+      "title": "Poster Pengumuman Hilang dan Sekotak Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.450218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-printer-makanan-3D.md",
+      "title": "Mencetak Mie Instan dalam Dimensi Rasa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.450603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-procrastination.md",
+      "title": "Perjalanan Epik Menuju Sebungkus Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.450603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-protein-shake.md",
+      "title": "Klub Rahasia Para Pecinta Mie Instan dan Protein Shake",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.451605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-pupuk-kandang.md",
+      "title": "Revolusi Kuliner di Tengah Ladang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.451605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-putri-duyung.md",
+      "title": "Mie Instan dan Putri Duyung: Konspirasi di Kedalaman Laut",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.451605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-rakit.md",
+      "title": "Rakit Penyelamat dan Dilema Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.453044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rambu-lalu-lintas-baru.md",
+      "title": "Warisan Mie dan Rambu Bermasalah di Kota Sendun",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.453044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-rambut-palsu.md",
+      "title": "Perang Mie dan Mahkota Rambut",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.453044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ramuan-minuman.md",
+      "title": "Rahasia di Balik Warung Mie Instan dan Ramuan Legendaris",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.454045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-ransum-makanan.md",
+      "title": "Restoran Mewah di Tengah Perang Ransum",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.454739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rasa-malas.md",
+      "title": "Revolusi Malas dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.454739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rasa-penasaran.md",
+      "title": "Misteri Rasa Mie Instan yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.455653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-rasi-bintang.md",
+      "title": "Rasi Bintang Ala Kuah Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.455653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Mie Instan yang Terlalu Berani",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.455653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-rejeki-nomplok.md",
+      "title": "Sebuah Ide yang Direbus dengan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.457048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-reklamasi-pantai.md",
+      "title": "Mie Instan dan Reklamasi Pantai: Kisah Penuh Garam dan Rasa Ayam Bawang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.457048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rempah-rempah.md",
+      "title": "Kompetisi Memasak Teraneh di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.457048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rental-kendaraan-aneh.md",
+      "title": "Persekutuan Mie Instan dan Kendaraan yang Luar Biasa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.458451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-resep-nenek.md",
+      "title": "Mie Instan Rasa Kenangan Nenek",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.458451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-restoran.md",
+      "title": "Restoran dengan Menu Mie Instan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.459456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia: Kolaborasi Mie Instan dan Gmail",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.459456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-robot.md",
+      "title": "Revolusi Mie Instan dan Robot yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.460458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rumah-kosong.md",
+      "title": "Petualangan Mie Instan di Rumah Kosong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.460933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-rusa.md",
+      "title": "Rusa dan Rahasia Mie Instan yang Menghebohkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.460933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sambal-pedas.md",
+      "title": "Kompetisi Mie Instan Terpedas dan Sekte Sambal Rahasia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.461936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Mie Instan dan Duel Paling Mengejutkan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.461936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sarung-tangan.md",
+      "title": "Sarung Tangan Ajaib dan Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.461936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-science-fiction.md",
+      "title": "Mie Instan dan Rahasia Teknologi Quantum",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.463296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sejarah.md",
+      "title": "Misteri Mie Instan dan Rahasia Dinasti Kuah",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.463296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Makaroni Malapetaka dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.463296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-selfie.md",
+      "title": "Misi Besar Mie Instan dan Selfie di Tengah Krisis Nasional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.464667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-semak-belukar.md",
+      "title": "Mie Instan dan Semak Belukar yang Menjadi Pahlawan Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.465117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-semboyan-perusahaan.md",
+      "title": "Operasi Rahasia Mie Instan dan Semboyan yang Menggugah Jiwa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.465117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-senapan-mainan.md",
+      "title": "Kompetisi Mie dan Senapan Plastik di Balik Larangan Aneh",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.466119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-seniman-jalanan.md",
+      "title": "Festival Mie Instan dan Misteri Kaleng Cat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.466119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Mie Instan di Tengah Konferensi Kecerdasan Buatan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.467119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sepatu-roda.md",
+      "title": "Sepatu Roda dan Mie Instan: Sebuah Perjalanan Logis yang Nyaris Tidak Logis",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.467119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sepeda-onthel.md",
+      "title": "Misi Rahasia Sepeda Onthel ke Festival Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.468139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-serangan-hama.md",
+      "title": "Invasi Kecoak dan Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.468139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-serangga.md",
+      "title": "Konferensi Akbar Mie Instan dan Serangga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.468139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-siaran-radio.md",
+      "title": "Kehebohan Mie Instan Frekuensi FM",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.469489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sinar-laser.md",
+      "title": "Rahasia Tersembunyi di Balik Kuah Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.469489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-singkongubi.md",
+      "title": "Konspirasi Makaroni Mie dan Revolusi Singkong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.469489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sinyal-asap.md",
+      "title": "Sinyal Asap dan Mie Instan: Panduan Bertahan Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.471101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sirkus.md",
+      "title": "Sirkus Mie Instan dan Rahasia Kaldu Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.471101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sistem-operasi-DOS.md",
+      "title": "Operasi DOS dan Rahasia Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.472142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sketsa-wajah.md",
+      "title": "Misteri Mie Instan dan Sketsa Wajah di Balik Layar",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.472142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-skripsi-mahasiswa.md",
+      "title": "Mie Instan dan Skripsi Mahasiswa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.472142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-soto-jenis-baru.md",
+      "title": "Revolusi Soto Instan dan Rahasia Pak Badrun",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.473536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sound-effects.md",
+      "title": "Rahasia Mie Instan dan Orkestra Suara di Dapur Nomor 42",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.473536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-spidol-warna.md",
+      "title": "Kompetisi Seni yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.474340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Mie Instan di Pabrik Tersembunyi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.474340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Dapur Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.475238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-suara-bising.md",
+      "title": "Kompetisi Mie Instan dan Kebisingan Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.475238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-suara-jangkrik.md",
+      "title": "Misteri Mie Instan dan Orkestra Jangkrik",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.475238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sumber-energi.md",
+      "title": "Revolusi Energi Berbasis Kuah Mie",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.476241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sumpit.md",
+      "title": "Kompetisi Mie Instan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.476241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-sungai.md",
+      "title": "Sungai Rahasia dan Ramalan Bumbu Rasa Ayam",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.476241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-sunyi-senyap.md",
+      "title": "Mie Kehidupan dan Keheningan Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.477553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-supermarket.md",
+      "title": "Perburuan Mie Instan Terlarang di Lorong 9",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.478489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-supernova-bintang.md",
+      "title": "Ketika Mie Instan Menyelamatkan Alam Semesta",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.478489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol dan Mie Instan Tersesat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.479492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-surplus-panen.md",
+      "title": "Revolusi Mie Instan di Tengah Krisis Panen Berlebih",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.479492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-suvenir-wisata.md",
+      "title": "Misi Mustahil Seorang Kolektor Suvenir dan Sekotak Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.480251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-taman-bunga-liar.md",
+      "title": "Mie Instan, Taman Bunga Liar, dan Sebuah Konferensi yang Tersesat",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.480251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tambak-ikan.md",
+      "title": "Misteri Mie Instan di Tambak Ikan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.480251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tanaman-karnivora.md",
+      "title": "Resep Rahasia Tanaman Karnivora dan Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.481557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tanaman-langka.md",
+      "title": "Misteri Sup Mi Instan dan Anggrek Biru Terlarang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.482133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Mie Instan di Lembah GMO",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.482630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tanda-baca-tambahan.md",
+      "title": "Kompetisi Mie Instan dan Tanda Baca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.483407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tanda-tangan.md",
+      "title": "Misteri Mie Instan dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.483914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tarian-hujan.md",
+      "title": "Ketika Mie Instan Menjadi Kunci Ritual Hujan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.483914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tas-belanja.md",
+      "title": "Persekongkolan Mie Instan dan Tas Belanja",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.483914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tata-bahasa.md",
+      "title": "Ketika Mie Instan dan Tata Bahasa Bertemu di Sebuah Kompetisi Nasional",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.485349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-teka-teki.md",
+      "title": "Misteri di Balik Bumbu Mie Instan yang Hilang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.485349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-telegram.md",
+      "title": "Rahasia Telegram dan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.486453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-telepati.md",
+      "title": "Rahasia Mie Instan dan Pikiran yang Terbaca di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.487408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-telur-mata-sapi.md",
+      "title": "Resep Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.487408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tenaga-nuklir.md",
+      "title": "Eksperimen Mie Instan yang Meledak",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.488578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-teropong.md",
+      "title": "Operasi Rahasia di Warung Mie Instan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.488578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tersandung.md",
+      "title": "Akademi Mie Instan dan Kasus Kaki Tersandung Misterius",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.489580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tidur.md",
+      "title": "Mie Instan dan Misteri Langit Tidur",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.489580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-toko-buku-loak.md",
+      "title": "Pencarian Resep Mie Instan Tertua di Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.490675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-tokoh-figuran.md",
+      "title": "Insiden Mie Instan di Tengah Pengambilan Film",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.490675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pengguna, Mie Instan, dan Tombol Setuju: Sebuah Epos Digital",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.491544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-traktiran.md",
+      "title": "Traktiran Mie Instan dan Konspirasi Kulkas Kosong",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.491544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-traktor.md",
+      "title": "Traktor dan Mie Instan Sang Penyelamat Desa",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.491544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-trenggiling.md",
+      "title": "Rahasia Mie Instan dan Trenggiling yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.492546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-tulisan-sandi.md",
+      "title": "Konspirasi Mie Instan dan Kode Rahasia di Balik Bungkusnya",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.492546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Kuah Rasa Ayam Bawang",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.493866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-udara-pegunungan.md",
+      "title": "Petualangan Filosofis Paket Mie di Lereng Gunung",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.493866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-ukiran-tangan.md",
+      "title": "Misteri Mie Instan dan Ukiran Tangan",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.494880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-vampir.md",
+      "title": "Mie Instan dan Vampir di Tengah Malam Sial",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.495373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-vitamin-C.md",
+      "title": "Rahasia Di Balik Mie Instan Rasa Jeruk",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.495373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-waktu.md",
+      "title": "Perjalanan Mie Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.496309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-warung-pojok.md",
+      "title": "Warung Pojok dan Mie Instan Berfrekuensi Tinggi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.496309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kisah Malam Kelabu dan Mie Instan yang Abadi",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.497200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-wisata-alam.md",
+      "title": "Mie Instan dan Misteri Gunung Punggung Ular",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.497200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-wisata-kota.md",
+      "title": "Wisata Konyol dan Mie Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.498202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-zebra.md",
+      "title": "Zebra dan Mie Instan dalam Sebuah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.498202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-zombie.md",
+      "title": "Kehebohan di Toko Kelontong Pak Dino",
+      "path": "chatgpt/benda/Mie Instan/Mie-Instan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.499342+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1752,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1752,
+  "lastUpdated": "2025-05-09T03:22:46.884650+00:00"
+}

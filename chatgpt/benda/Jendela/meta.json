@@ -1,0 +1,3540 @@
+{
+  "name": "Jendela",
+  "path": "chatgpt/benda/Jendela",
+  "files": [
+    {
+      "name": "Jendela-Ayam.md",
+      "title": "Ayam yang Bernegosiasi dengan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.003326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Balon-Udara.md",
+      "title": "Jendela yang Tidak Sebaiknya Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.004719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Jendela yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Jendela/Jendela-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.004719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Bantal-Guling.md",
+      "title": "Ketika Jendela dan Bantal Guling Merencanakan Kudeta",
+      "path": "chatgpt/benda/Jendela/Jendela-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.005722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Batu-Bata.md",
+      "title": "Operasi Batu Bata dan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.005722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Bawang-Putih.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup dan Bawang Putih yang Terlalu Banyak",
+      "path": "chatgpt/benda/Jendela/Jendela-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.006806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Bebek.md",
+      "title": "Jendela yang Selalu Terbuka dan Bebek yang Selalu Tersesat",
+      "path": "chatgpt/benda/Jendela/Jendela-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.006806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Beras.md",
+      "title": "Misteri Beras yang Melompat dari Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.007833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Botol-Kaca.md",
+      "title": "Konspirasi Botol Kaca di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.007833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Buku-Catatan.md",
+      "title": "Misteri Jendela yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.008856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Bunga-Mawar.md",
+      "title": "Kejadian Luar Biasa di Antara Jendela dan Bunga Mawar",
+      "path": "chatgpt/benda/Jendela/Jendela-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.008856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Cendol.md",
+      "title": "Cendol Jendela dan Teori Konspirasi Terbesar di Warung Pak Udin",
+      "path": "chatgpt/benda/Jendela/Jendela-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.009859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Cermin.md",
+      "title": "Misteri Jendela yang Tidak Bisa Dibuka dan Cermin yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.009859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Cokelat-Batangan.md",
+      "title": "Misteri Jendela dan Cokelat Batangan di Kantor Pak Ronald",
+      "path": "chatgpt/benda/Jendela/Jendela-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.009859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Daftar-belanja.md",
+      "title": "Jendela Palsu dan Daftar Belanja yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Jendela/Jendela-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.011278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Menolak Terbang",
+      "path": "chatgpt/benda/Jendela/Jendela-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.011278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Donat.md",
+      "title": "Donat di Balik Jendela yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.012281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Drama-Radio.md",
+      "title": "Jendela dan Drama Radio dalam Dunia yang Saling Salah Paham",
+      "path": "chatgpt/benda/Jendela/Jendela-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.012281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Ember-air.md",
+      "title": "Pertemuan Dramatis Jendela dan Ember Air",
+      "path": "chatgpt/benda/Jendela/Jendela-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.013706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Gamelan.md",
+      "title": "Konser Gamelan yang Menghancurkan Jendela Kota",
+      "path": "chatgpt/benda/Jendela/Jendela-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.014177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Gelas.md",
+      "title": "Misteri Jendela yang Menolak Dibuka dan Gelas yang Terlalu Pintar",
+      "path": "chatgpt/benda/Jendela/Jendela-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.014653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Gudang.md",
+      "title": "Gudang dengan Jendela yang Tidak Berguna",
+      "path": "chatgpt/benda/Jendela/Jendela-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.015206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Halaman-rumah.md",
+      "title": "Sebuah Halaman, Jendela, dan Misteri yang (Tidak) Perlu",
+      "path": "chatgpt/benda/Jendela/Jendela-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.015206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Ikan-tuna.md",
+      "title": "Ikan Tuna di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.016284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Jalan-Setapak.md",
+      "title": "Kejadian Aneh di Jendela dan Jalan Setapak",
+      "path": "chatgpt/benda/Jendela/Jendela-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.016284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Jam-Dinding.md",
+      "title": "Konspirasi Jam Dinding dan Jendela yang Tidak Mau Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.017304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Jeruk.md",
+      "title": "Jeruk di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.017304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kacang.md",
+      "title": "Perdebatan Filosofis Jendela dan Kacang di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Jendela/Jendela-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.018343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kalkulator.md",
+      "title": "Perselingkuhan Jendela dan Kalkulator dalam Sebuah Drama Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.018343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kambing.md",
+      "title": "Kambing yang Punya Masalah dengan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.019467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kasur.md",
+      "title": "Kasur yang Ingin Melamar Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.019467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Kebun-binatang.md",
+      "title": "Misteri Jendela Kebun Binatang yang Selalu Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.020523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Keju.md",
+      "title": "Misteri Keju yang Membenci Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.020523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kendi-Tanah-Liat.md",
+      "title": "Misteri Jendela dan Kendi Tanah Liat yang Tidak Berhubungan",
+      "path": "chatgpt/benda/Jendela/Jendela-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.021548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.022533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kerajinan-tangan.md",
+      "title": "Lomba Kerajinan Tangan dan Misteri Jendela yang Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.023014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Keranjang.md",
+      "title": "Keranjang yang Mencari Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.023995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kereta-Api.md",
+      "title": "Ketika Jendela Membawa Kita ke Stasiun yang Salah",
+      "path": "chatgpt/benda/Jendela/Jendela-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.024523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Kertas.md",
+      "title": "Jendela yang Melihat Kertas",
+      "path": "chatgpt/benda/Jendela/Jendela-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.024523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kipas-Angin.md",
+      "title": "Kompetisi Epik Antara Jendela dan Kipas Angin",
+      "path": "chatgpt/benda/Jendela/Jendela-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.024523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kopi-Bubuk.md",
+      "title": "Petualangan Bubuk Kopi dan Misteri Jendela yang Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.026010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Korek-Api.md",
+      "title": "Jendela yang Membuka Rahasia Korek Api",
+      "path": "chatgpt/benda/Jendela/Jendela-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.026555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kue-lebaran.md",
+      "title": "Jendela yang Lapar dan Kue Lebaran yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Jendela/Jendela-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.027095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Kunci-Gembok.md",
+      "title": "Misteri Jendela dan Kunci Gembok yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Jendela/Jendela-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.027636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Lampu-Minyak.md",
+      "title": "Misteri Jendela yang Tidak Mau Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.028163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Lem-Uhu.md",
+      "title": "Konspirasi Jendela dan Lem Uhu",
+      "path": "chatgpt/benda/Jendela/Jendela-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.028653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Lilin.md",
+      "title": "Kehebohan Jendela dan Lilin di Malam yang Terlalu Tenang",
+      "path": "chatgpt/benda/Jendela/Jendela-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.028653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Lonceng.md",
+      "title": "Lonceng yang Selalu Berbunyi di Depan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.029657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Madu-Murni.md",
+      "title": "Nasib Jendela yang Terobsesi dengan Madu",
+      "path": "chatgpt/benda/Jendela/Jendela-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.029657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Mainan-Anak-anak.md",
+      "title": "Jendela yang Melihat Segalanya",
+      "path": "chatgpt/benda/Jendela/Jendela-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.030664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Mangga.md",
+      "title": "Kasus Misterius Jendela yang Makan Mangga",
+      "path": "chatgpt/benda/Jendela/Jendela-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.031302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Meja.md",
+      "title": "Konspirasi Meja dan Jendela di Kantor Paling Membosankan Sedunia",
+      "path": "chatgpt/benda/Jendela/Jendela-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.031302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Menu-sarapan.md",
+      "title": "Jendela yang Berbicara dan Menu Sarapan yang Terlalu Banyak Pilihan",
+      "path": "chatgpt/benda/Jendela/Jendela-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.032307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Mie-Instan.md",
+      "title": "Mie Instan dan Jendela yang Membingungkan",
+      "path": "chatgpt/benda/Jendela/Jendela-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.032307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Nanas-Kaleng.md",
+      "title": "Penyebab Perang Dingin di Kantor Akuntan Kecil",
+      "path": "chatgpt/benda/Jendela/Jendela-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.033311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Nyamuk.md",
+      "title": "Dunia Nyamuk dan Jendela yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Jendela/Jendela-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.033311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Obeng.md",
+      "title": "Misteri Jendela yang Membutuhkan Obeng",
+      "path": "chatgpt/benda/Jendela/Jendela-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.033311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Oreo.md",
+      "title": "Biskuit yang Mengintip dari Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.034810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Pakan-Ternak.md",
+      "title": "Konspirasi Peternak dan Jendela yang Selalu Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.034810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Paku.md",
+      "title": "Misteri Jendela yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.036335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Panci.md",
+      "title": "Misteri Panci yang Mencintai Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.036798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Patung.md",
+      "title": "Misteri Jendela yang Berbisik dan Patung yang Terlalu Jujur",
+      "path": "chatgpt/benda/Jendela/Jendela-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.037326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Pelelangan.md",
+      "title": "Lelang Jendela yang Tidak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.037881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Permen-Karet.md",
+      "title": "Operasi Penyelamatan Kaca Jendela yang Absurd",
+      "path": "chatgpt/benda/Jendela/Jendela-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.038417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Piring.md",
+      "title": "Misteri Jendela yang Tidak Pernah Pecah dan Piring yang Selalu Terisi",
+      "path": "chatgpt/benda/Jendela/Jendela-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.038899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Pisang.md",
+      "title": "Pisang di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.038899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Melihat Segalanya",
+      "path": "chatgpt/benda/Jendela/Jendela-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.039900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Roti-Bakar.md",
+      "title": "Konspirasi Jendela dan Roti Bakar",
+      "path": "chatgpt/benda/Jendela/Jendela-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.039900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Roti-Tawar.md",
+      "title": "Jendela dan Roti Tawar yang Memicu Revolusi Sarapan",
+      "path": "chatgpt/benda/Jendela/Jendela-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.039900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sabun.md",
+      "title": "Sabun yang Ingin Menjadi Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.041539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sandal-Jepit.md",
+      "title": "Ketika Sandal Jepit Menuntut Keadilan",
+      "path": "chatgpt/benda/Jendela/Jendela-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.042031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Sapi.md",
+      "title": "Sapi yang Menatap Jendela dengan Maksud Terselubung",
+      "path": "chatgpt/benda/Jendela/Jendela-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.042580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Sapu-Lidi.md",
+      "title": "Misteri Jendela yang Tidak Pernah Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.043228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Selai-Kacang.md",
+      "title": "Perkara Jendela dan Selai Kacang di Tengah Konspirasi Kafe",
+      "path": "chatgpt/benda/Jendela/Jendela-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.043785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Selang-Air.md",
+      "title": "Selang Air, Jendela, dan Konspirasi Taman Kompleks",
+      "path": "chatgpt/benda/Jendela/Jendela-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.044286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Semangka.md",
+      "title": "Misteri Semangka dan Jendela yang Bermasalah",
+      "path": "chatgpt/benda/Jendela/Jendela-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.044286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sendok-garpu.md",
+      "title": "Ketika Jendela dan Sendok Garpu Menjadi Tokoh Utama",
+      "path": "chatgpt/benda/Jendela/Jendela-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.045329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sepatu.md",
+      "title": "Sepatu di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.045845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Sepeda.md",
+      "title": "Sepeda dan Jendela Sebagai Problem Sosial",
+      "path": "chatgpt/benda/Jendela/Jendela-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.046326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Setrika.md",
+      "title": "Ketika Jendela dan Setrika Mengubah Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.046813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sikat-Gigi.md",
+      "title": "Misteri Jendela yang Tak Mau Dibuka dan Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.047364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sisir.md",
+      "title": "Misteri Jendela dan Revolusi Sisir",
+      "path": "chatgpt/benda/Jendela/Jendela-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.047364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Sofa.md",
+      "title": "Sofa dan Jendela di Tengah Konspirasi Perumahan",
+      "path": "chatgpt/benda/Jendela/Jendela-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.047364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Sosis.md",
+      "title": "Misteri Jendela yang Meneror Penjual Sosis",
+      "path": "chatgpt/benda/Jendela/Jendela-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.048816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Sprei.md",
+      "title": "Jendela Yang Mencintai Sprei",
+      "path": "chatgpt/benda/Jendela/Jendela-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.048816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Susu-Kaleng.md",
+      "title": "Jendela yang Berbicara dan Susu Kaleng yang Licik",
+      "path": "chatgpt/benda/Jendela/Jendela-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.048816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Tanaman-hias.md",
+      "title": "Ketika Tanaman Hias Membuka Jendela Hidupnya",
+      "path": "chatgpt/benda/Jendela/Jendela-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.049819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Tas-Sekolah.md",
+      "title": "Masalah Jendela yang Terlalu Jujur dan Tas Sekolah yang Terlalu Pintar",
+      "path": "chatgpt/benda/Jendela/Jendela-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.049819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-Teh-Hijau.md",
+      "title": "Misteri Jendela dan Teh Hijau",
+      "path": "chatgpt/benda/Jendela/Jendela-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.051042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Telur-Asin.md",
+      "title": "Telur Asin dan Jendela yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Jendela/Jendela-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.051510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Tempe-Bacem.md",
+      "title": "Jendela dan Tempe Bacem: Sebuah Krisis yang Tidak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.052059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Terompet.md",
+      "title": "Konspirasi Jendela dan Terompet di Kantor Kecamatan",
+      "path": "chatgpt/benda/Jendela/Jendela-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.052059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Topi-Jerami.md",
+      "title": "Sebuah Topi yang Melawan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.052059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Uang-receh.md",
+      "title": "Jendela Ajaib dan Kekacauan Uang Receh",
+      "path": "chatgpt/benda/Jendela/Jendela-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.053421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Udang-Goreng.md",
+      "title": "Jendela Perdebatan dan Udang Goreng yang Terlalu Serius",
+      "path": "chatgpt/benda/Jendela/Jendela-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.053421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Wortel.md",
+      "title": "Misteri Jendela dan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.053421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-Yoghurt.md",
+      "title": "Misteri Jendela yang Menolak Yoghurt",
+      "path": "chatgpt/benda/Jendela/Jendela-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.054805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-action-figure.md",
+      "title": "Malapetaka di Balik Kaca",
+      "path": "chatgpt/benda/Jendela/Jendela-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.055357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-akrobat.md",
+      "title": "Akrobat di Balik Kaca Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.055859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-akuarium.md",
+      "title": "Misteri Ikan yang Jatuh Cinta pada Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.056388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-album-foto.md",
+      "title": "Konspirasi Jendela dan Album Foto yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Jendela/Jendela-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.056388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-alien-miskroskopis.md",
+      "title": "Misteri Jendela yang Mendukung Revolusi Alien Mikroskopis",
+      "path": "chatgpt/benda/Jendela/Jendela-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.056388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-alternatif-dari-internet.md",
+      "title": "Jendela dan Jaringan Eterik: Revolusi di Desa Kelontong",
+      "path": "chatgpt/benda/Jendela/Jendela-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.057738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-alun-alun.md",
+      "title": "Kekacauan Jendela dan Alun-Alun",
+      "path": "chatgpt/benda/Jendela/Jendela-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.057738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-alur-cerita.md",
+      "title": "Ketika Jendela Menjadi Saksi Utama",
+      "path": "chatgpt/benda/Jendela/Jendela-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.058809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-anggota-DPR.md",
+      "title": "Rapat Anggota DPR dan Jendela dengan Kehendak Sendiri",
+      "path": "chatgpt/benda/Jendela/Jendela-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.059168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-angin-ribut.md",
+      "title": "Angin Ribut, Jendela, dan Kucing yang Pura-Pura Tuli",
+      "path": "chatgpt/benda/Jendela/Jendela-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.059168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-angin.md",
+      "title": "Jendela, Angin, dan Kesepakatan yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.060040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-anjing-laut.md",
+      "title": "Ketika Anjing Laut Menjadi Konsultan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.060543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-antimo-obat-mabuk.md",
+      "title": "Jendela yang Memiliki Fobia Ketinggian dan Antimo yang Merasa Iri",
+      "path": "chatgpt/benda/Jendela/Jendela-antimo-obat-mabuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.061077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-arsip-digital.md",
+      "title": "Arsip Digital dan Jendela yang Tidak Mau Menutup",
+      "path": "chatgpt/benda/Jendela/Jendela-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.061606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Jendela Berkicau",
+      "path": "chatgpt/benda/Jendela/Jendela-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.061606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-asam-cuka.md",
+      "title": "Masalah Asam Cuka dan Jendela yang Selalu Berembun",
+      "path": "chatgpt/benda/Jendela/Jendela-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.061606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Jendela dan Tragedi Tirai yang Salah Paham",
+      "path": "chatgpt/benda/Jendela/Jendela-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.062811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Jendela yang Tak Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.062811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-awan-mendung.md",
+      "title": "Jendela yang Membenci Awan",
+      "path": "chatgpt/benda/Jendela/Jendela-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.064402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ayam-goreng.md",
+      "title": "Resep Rahasia Ayam Goreng dari Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.064402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-badai-salju.md",
+      "title": "Jendela yang Menolak Menutup di Tengah Badai Salju",
+      "path": "chatgpt/benda/Jendela/Jendela-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.064402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bajak-laut.md",
+      "title": "Bajak Laut dan Jendela yang Melarikan Diri",
+      "path": "chatgpt/benda/Jendela/Jendela-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.065700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-baju-baru.md",
+      "title": "Jendela yang Dipasang Terbalik dan Baju Baru yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Jendela/Jendela-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.065700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-baju-bekas.md",
+      "title": "Jendela yang Menyimpan Rahasia dan Baju Bekas yang Mengungkapnya",
+      "path": "chatgpt/benda/Jendela/Jendela-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.066703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-baju-hazmat.md",
+      "title": "Jendela yang Sulit Dimengerti dan Baju Hazmat yang Berbau Stroberi",
+      "path": "chatgpt/benda/Jendela/Jendela-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.067054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bakso.md",
+      "title": "Misteri Bakso yang Hilang di Balik Jendela Kaca",
+      "path": "chatgpt/benda/Jendela/Jendela-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.067054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-balsem-gosok.md",
+      "title": "Misteri Jendela Ajaib dan Balsem Pengusir Burung",
+      "path": "chatgpt/benda/Jendela/Jendela-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.067054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-banjir.md",
+      "title": "Teka-teki Jendela yang Tidak Mau Menutup",
+      "path": "chatgpt/benda/Jendela/Jendela-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.068341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Jendela dan Misteri Tali Pengubah Rasa Susu",
+      "path": "chatgpt/benda/Jendela/Jendela-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.068341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-barang-retro.md",
+      "title": "Jendela yang Kekeh dan Mesin Ketik yang Merajuk",
+      "path": "chatgpt/benda/Jendela/Jendela-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.069247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-barang-teraneh-yang-dijual-online.md",
+      "title": "Jendela dan Revolusi Belanja Digital yang Aneh",
+      "path": "chatgpt/benda/Jendela/Jendela-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.069795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bayangan.md",
+      "title": "Bayangan yang Enggan Menempel",
+      "path": "chatgpt/benda/Jendela/Jendela-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.069795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Balik Jendela Lantai Dua",
+      "path": "chatgpt/benda/Jendela/Jendela-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.070691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-bekal-makanan.md",
+      "title": "Petualangan Bekal dan Jendela Ajaib",
+      "path": "chatgpt/benda/Jendela/Jendela-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.071177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bekal-piknik.md",
+      "title": "Piknik yang Berujung di Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.071177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-belalang.md",
+      "title": "Operasi Rahasia Jendela dan Belalang",
+      "path": "chatgpt/benda/Jendela/Jendela-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.072178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-belanja-bulanan.md",
+      "title": "Jendela Belanja dan Keajaiban Detergen",
+      "path": "chatgpt/benda/Jendela/Jendela-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.072178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-benda-luar-angkasa-supermassive.md",
+      "title": "Peristiwa Jendela dan Lubang Supermassive yang Tidak Sengaja",
+      "path": "chatgpt/benda/Jendela/Jendela-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.072178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-berenang.md",
+      "title": "Kolam Renang di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.073639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-berita-dunia.md",
+      "title": "Jendela Berita Dunia dan Keanehan di Baliknya",
+      "path": "chatgpt/benda/Jendela/Jendela-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.074128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-berjalan-mundur.md",
+      "title": "Misteri Jendela Yang Memahami Bahasa Mundur",
+      "path": "chatgpt/benda/Jendela/Jendela-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.074601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-berkedip.md",
+      "title": "Misteri Berkedip di Balik Jendela Kaca",
+      "path": "chatgpt/benda/Jendela/Jendela-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.074601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-berkemah.md",
+      "title": "Misteri di Balik Jendela Tenda Berkemah",
+      "path": "chatgpt/benda/Jendela/Jendela-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.075572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-berkeringat.md",
+      "title": "Kompetisi Berkeringat di Bawah Jendela yang Tidak Mau Menutup",
+      "path": "chatgpt/benda/Jendela/Jendela-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.075572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-berlari.md",
+      "title": "Misteri Jendela yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.076446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bernyanyi.md",
+      "title": "Konspirasi Bernyanyi Lewat Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.076446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bersih-bersih-mingguan.md",
+      "title": "Misteri di Balik Sinar Jendela yang Selalu Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.076446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-bersin.md",
+      "title": "Hari Ketika Jendela Memutuskan Bersin",
+      "path": "chatgpt/benda/Jendela/Jendela-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.077643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-beruang.md",
+      "title": "Beruang di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.077643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-bicara-cepat.md",
+      "title": "Jendela Yang Merajuk dan Obrolan Secepat Peluru",
+      "path": "chatgpt/benda/Jendela/Jendela-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.078873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bintang-jatuh.md",
+      "title": "Jendela yang Tidak Pernah Ditutup dan Bintang Jatuh yang Lupa Jatuh",
+      "path": "chatgpt/benda/Jendela/Jendela-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.078873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-bintang-laut.md",
+      "title": "Misteri Jendela Terkunci dan Bintang Laut yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Jendela/Jendela-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.078873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-biografi.md",
+      "title": "Biografi Seorang Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.080307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bioluminescence.md",
+      "title": "Misteri Jendela Cahaya yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Jendela/Jendela-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.080711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-biskuit.md",
+      "title": "Jendela yang Lapar dan Biskuit yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.081180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bisnis-kripto-abal-abal.md",
+      "title": "Operasi Jendela dan Mata Uang Digital Palsu",
+      "path": "chatgpt/benda/Jendela/Jendela-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.081663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bola-plastik.md",
+      "title": "Bola Plastik dan Jendela yang Menolak Realitas",
+      "path": "chatgpt/benda/Jendela/Jendela-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.081663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-bonus-pembelian.md",
+      "title": "Jendela Diskon dan Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jendela/Jendela-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.082665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-buah-ara.md",
+      "title": "Misteri Buah Ara di Balik Jendela Apartemen 4B",
+      "path": "chatgpt/benda/Jendela/Jendela-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.082665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-buah-labu.md",
+      "title": "Misteri Jendela yang Tidak Suka Labu",
+      "path": "chatgpt/benda/Jendela/Jendela-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.082665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-buah-segar.md",
+      "title": "Misteri Buah Segar dan Jendela yang Terbuka di Tengah Malam",
+      "path": "chatgpt/benda/Jendela/Jendela-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.084037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-budaya-amerika-americana.md",
+      "title": "Sebuah Jendela untuk Amerika",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.084037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-budaya-jepang.md",
+      "title": "Jendela yang Tidak Pernah Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.085046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-budaya-mesir-kuno.md",
+      "title": "Rahasia Firaun dan Jendela Tertutup Rapat",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.085562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Jendela Babel yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.086133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-budaya-mseopotamia-kuno.md",
+      "title": "Peninggalan Mesopotamia di Balik Jendela Apartemen Pak Hasan",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.086678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-budaya-viking.md",
+      "title": "Fenomena Jendela Viking yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.086678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Memasang Jendela yang Tidak Ingin Dipasang",
+      "path": "chatgpt/benda/Jendela/Jendela-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.086678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-bulan-purnama.md",
+      "title": "Malam Purnama dan Kompetisi Pembersih Jendela Terbaik",
+      "path": "chatgpt/benda/Jendela/Jendela-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.088213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-burung-bangau.md",
+      "title": "Misteri Jendela dan Burung Bangau yang Tidak Pernah Terbang",
+      "path": "chatgpt/benda/Jendela/Jendela-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.088724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-burung-merak.md",
+      "title": "Ketika Burung Merak Mencari Arah di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.089277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-burung-merpati-pos.md",
+      "title": "Konspirasi Burung Merpati di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.089844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Jendela Kantor Bernama Maurice",
+      "path": "chatgpt/benda/Jendela/Jendela-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.090398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-burung-unta.md",
+      "title": "Burung Unta di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.090944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-cabai.md",
+      "title": "Jendela Cabai dan Revolusi Rasa",
+      "path": "chatgpt/benda/Jendela/Jendela-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.090944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.090944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-cegukan.md",
+      "title": "Jendela Cegukan dan Teori Kaca Pecah",
+      "path": "chatgpt/benda/Jendela/Jendela-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.092216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-cerita-The-Lord-of-the-Rings.md",
+      "title": "Jendela Ajaib dan Nasib Gandalf yang Terlupakan",
+      "path": "chatgpt/benda/Jendela/Jendela-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.093136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-cerita-pendek.md",
+      "title": "Jendela yang Membingungkan dan Cerita Pendek yang Terlalu Pendek",
+      "path": "chatgpt/benda/Jendela/Jendela-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.093622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap yang Tidak Pernah Merokok",
+      "path": "chatgpt/benda/Jendela/Jendela-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.094114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-daging-sapi-wagyu-termahal.md",
+      "title": "Jendela yang Memutuskan Nasib Wagyu",
+      "path": "chatgpt/benda/Jendela/Jendela-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.094114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-danau.md",
+      "title": "Misteri Jendela yang Dilelang dan Danau yang Mencurigakan",
+      "path": "chatgpt/benda/Jendela/Jendela-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.095118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-daur-ulang.md",
+      "title": "Jendela yang Menyimpan Rahasia Dunia Daur Ulang",
+      "path": "chatgpt/benda/Jendela/Jendela-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.095118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-desain-font.md",
+      "title": "Misteri Jendela Helvetica dan Pemberontakan Times New Roman",
+      "path": "chatgpt/benda/Jendela/Jendela-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.096123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-desain-logo.md",
+      "title": "Desain Logo yang Menembus Jendela Logika",
+      "path": "chatgpt/benda/Jendela/Jendela-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.096123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-dinding-tembok.md",
+      "title": "Jendela yang Melawan Konvensi",
+      "path": "chatgpt/benda/Jendela/Jendela-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.097611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-donasisumbangan.md",
+      "title": "Misi Amal Jendela Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.098169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-dosen-filsafat.md",
+      "title": "Seminar Filsafat di Bawah Ancaman Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.098657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-drama-berseri.md",
+      "title": "Kejadian Janggal di Balik Jendela Depan",
+      "path": "chatgpt/benda/Jendela/Jendela-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.098657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-drama-sekolah.md",
+      "title": "Klub Drama Jendela dan Misteri yang Mengudara",
+      "path": "chatgpt/benda/Jendela/Jendela-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.099568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-drum-alat-musik.md",
+      "title": "Jendela dan Drum: Simfoni Ketukan yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.100058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ekonomi-global.md",
+      "title": "Jendela dan Para Ekonom yang Tertipu",
+      "path": "chatgpt/benda/Jendela/Jendela-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.100058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ensiklopedia.md",
+      "title": "Perpustakaan dan Jendela yang Sangat Tidak Strategis",
+      "path": "chatgpt/benda/Jendela/Jendela-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.101059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-es-krim.md",
+      "title": "Es Krim Yang Menolak Meleleh",
+      "path": "chatgpt/benda/Jendela/Jendela-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.101059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-es-teh.md",
+      "title": "Jendela Pecah dan Misteri Gelas Es Teh",
+      "path": "chatgpt/benda/Jendela/Jendela-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.101059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-etalase-toko.md",
+      "title": "Kejadian Aneh di Toko Kaca dan Piringan Hitam",
+      "path": "chatgpt/benda/Jendela/Jendela-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.102497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-fairytaledongeng.md",
+      "title": "Jendela yang Mengeluh dan Dongeng yang Tersesat",
+      "path": "chatgpt/benda/Jendela/Jendela-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.102995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-fans-club.md",
+      "title": "Klub Jendela dan Misteri Kaca Pecah",
+      "path": "chatgpt/benda/Jendela/Jendela-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.102995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-fenomena-pasang-surut.md",
+      "title": "Jendela yang Mengatur Pasang Surut",
+      "path": "chatgpt/benda/Jendela/Jendela-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.102995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-film-berbiaya-murah.md",
+      "title": "Misteri Jendela yang Membikin Bangkrut",
+      "path": "chatgpt/benda/Jendela/Jendela-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.104332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-film-kartun.md",
+      "title": "Jendela yang Selalu Menayangkan Film Kartun",
+      "path": "chatgpt/benda/Jendela/Jendela-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.104332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-firaun-mesir.md",
+      "title": "Firaun, Jendela, dan Insiden yang Memalukan di Giza",
+      "path": "chatgpt/benda/Jendela/Jendela-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.105239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-fosil.md",
+      "title": "Fosil di Jendela Apartemen 14B",
+      "path": "chatgpt/benda/Jendela/Jendela-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.105239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-funitur-jenis-baru.md",
+      "title": "Jendela Transparan yang Tidak Transparan dan Furnitur yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Jendela/Jendela-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.105239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-galaksi-bintang.md",
+      "title": "Jendela Galaksi yang Tak Pernah Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.106765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-game-komputer.md",
+      "title": "Turnamen Jendela Terhebat Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.107316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gang-kecil.md",
+      "title": "Misteri Jendela yang Berdiskusi dan Gang Kecil yang Menanggung Beban Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.107857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-garam-himalaya.md",
+      "title": "Konspirasi di Balik Jendela dan Garam Himalaya",
+      "path": "chatgpt/benda/Jendela/Jendela-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.108466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gas-mulia.md",
+      "title": "Konspirasi Jendela dan Gas Mulia",
+      "path": "chatgpt/benda/Jendela/Jendela-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.108958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gaun-malam.md",
+      "title": "Kaca Jendela dan Gaun Malam yang Membuat Kehebohan",
+      "path": "chatgpt/benda/Jendela/Jendela-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.109543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gaya-hidup-alternatif.md",
+      "title": "Jendela yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.109543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-gaya-potongan-rambut.md",
+      "title": "Konspirasi Salon dan Misteri Jendela yang Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.110768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gedung-bertingkat.md",
+      "title": "Konspirasi Jendela yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.110768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-gelembung-sabun.md",
+      "title": "Misteri Jendela yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Jendela/Jendela-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.110768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-geografi.md",
+      "title": "Pelatih Geografi yang Tak Pernah Membuka Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.112123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gerakan-lambat.md",
+      "title": "Perlombaan Waktu yang Tertunda oleh Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.112844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-gerhana-bulan.md",
+      "title": "Konspirasi Jendela dan Gerhana: Sebuah Malam yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Jendela/Jendela-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.113352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gerimis.md",
+      "title": "Jendela yang Tidak Mau Lagi Menepi",
+      "path": "chatgpt/benda/Jendela/Jendela-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.113352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gitar.md",
+      "title": "Gitar dan Jendela yang Mengubah Nasib",
+      "path": "chatgpt/benda/Jendela/Jendela-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.113352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Jendela yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.114881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-gosip-selebriti.md",
+      "title": "Misteri Jendela yang Suka Bergosip",
+      "path": "chatgpt/benda/Jendela/Jendela-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.114881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-gunung-berapi.md",
+      "title": "Jendela yang Mengawasi dan Gunung Berapi yang Tersinggung",
+      "path": "chatgpt/benda/Jendela/Jendela-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.115906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-halilintar.md",
+      "title": "Jendela Pintar Dan Halilintar Yang Salah Sasaran",
+      "path": "chatgpt/benda/Jendela/Jendela-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.115906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-halte-bus.md",
+      "title": "Rapat Rahasia di Halte Bus",
+      "path": "chatgpt/benda/Jendela/Jendela-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.116912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-hantu.md",
+      "title": "Hantu di Balik Jendela Kaca Ganda",
+      "path": "chatgpt/benda/Jendela/Jendela-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.117435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-harapan.md",
+      "title": "Jendela Harapan yang Tak Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.117932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-harmonika.md",
+      "title": "Harmonika dan Jendela yang Mengundang Kekacauan",
+      "path": "chatgpt/benda/Jendela/Jendela-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.118512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-harta-karun.md",
+      "title": "Jendela yang Mengintip Harta Karun",
+      "path": "chatgpt/benda/Jendela/Jendela-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.118512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-helm.md",
+      "title": "Jendela Helm dan Rahasia Keamanan Tingkat Tinggi",
+      "path": "chatgpt/benda/Jendela/Jendela-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.118512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-hewan-purba.md",
+      "title": "Kompetisi Jendela Purba dan Misteri Iguana",
+      "path": "chatgpt/benda/Jendela/Jendela-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.119909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-hujan-es.md",
+      "title": "Ketika Jendela Menyimpan Rahasia Hujan Es",
+      "path": "chatgpt/benda/Jendela/Jendela-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.120469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-hukum-fisika.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.120991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-huruf-huruf-baru-di-alfabet.md",
+      "title": "Jendela yang Berbisik dan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.121491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-hutan-lebat.md",
+      "title": "Misteri Jendela yang Tidak Mau Menutup di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Jendela/Jendela-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.122063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-hutan-yang-lebat.md",
+      "title": "Jendela yang Berpikir dan Hutan yang Berisik",
+      "path": "chatgpt/benda/Jendela/Jendela-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.122597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ikan-asin.md",
+      "title": "Perang Dingin Jendela dan Ikan Asin",
+      "path": "chatgpt/benda/Jendela/Jendela-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.122597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-ikan-hias.md",
+      "title": "Misteri Jendela dan Strategi Ikan Hias",
+      "path": "chatgpt/benda/Jendela/Jendela-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.122597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ikan-hiu.md",
+      "title": "Ketika Jendela Membutuhkan Asuransi terhadap Ikan Hiu",
+      "path": "chatgpt/benda/Jendela/Jendela-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.123913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-ikan-mas.md",
+      "title": "Ikan Mas di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.123913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-isi-dompet.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.125208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-isi-kulkas.md",
+      "title": "Strategi Jitu Melawan Jendela yang Cemburu",
+      "path": "chatgpt/benda/Jendela/Jendela-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.125208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-isyarat-tangan.md",
+      "title": "Jendela dan Isyarat Tangan dalam Sebuah Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.126227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-iuran-warga.md",
+      "title": "Jendela yang Menuntut Iuran Warga",
+      "path": "chatgpt/benda/Jendela/Jendela-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.126227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-jalan-buntu.md",
+      "title": "Dilema Jendela yang Tidak Bisa Dibuka dan Jalan Buntu yang Terlalu Ramah",
+      "path": "chatgpt/benda/Jendela/Jendela-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.127235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-jasa-pencucian.md",
+      "title": "Kisah Luar Biasa dari Jendela yang Selalu Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.127235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-jejak-kaki.md",
+      "title": "Jejak Kaki di Jendela Lantai Tiga",
+      "path": "chatgpt/benda/Jendela/Jendela-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.128262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-joged-dangdut.md",
+      "title": "Misteri Jendela yang Tidak Mau Menutup dan Joged Dangdut Massal",
+      "path": "chatgpt/benda/Jendela/Jendela-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.128262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-junk-food.md",
+      "title": "Jendela dan Misteri Junk Food: Sebuah Petualangan Tanpa Kalori",
+      "path": "chatgpt/benda/Jendela/Jendela-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.128262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kabut-tebal.md",
+      "title": "Jendela yang Tak Pernah Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.129352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Jendela yang Tak Mau Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.129352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kacamata.md",
+      "title": "Sebuah Kacamata dan Jendela yang Menolak Kerjasama",
+      "path": "chatgpt/benda/Jendela/Jendela-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.130382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kaligrafi.md",
+      "title": "Misteri Kaligrafi di Jendela Kaca",
+      "path": "chatgpt/benda/Jendela/Jendela-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.130382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kamus.md",
+      "title": "Jendela yang Berdebat dengan Kamus",
+      "path": "chatgpt/benda/Jendela/Jendela-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.131407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kantin-sekolah.md",
+      "title": "Jendela Kantin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.132136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kantong-baju.md",
+      "title": "Perusahaan Jendela yang Terganggu oleh Kantong Baju",
+      "path": "chatgpt/benda/Jendela/Jendela-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.132136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kapal-karam.md",
+      "title": "Jendela yang Menyelamatkan Kapal Karam",
+      "path": "chatgpt/benda/Jendela/Jendela-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.133354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kapal-pesiar.md",
+      "title": "Jendela Jutaan Dollar dan Kapal Pesiar yang Terlalu Jujur",
+      "path": "chatgpt/benda/Jendela/Jendela-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.133354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kapal-selam.md",
+      "title": "Jendela dan Kapal Selam yang Salah Tempat",
+      "path": "chatgpt/benda/Jendela/Jendela-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.134568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-karakter-NPC.md",
+      "title": "Jendela yang Tidak Pernah Dibuka dan NPC yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Jendela/Jendela-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.135215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kaset-pita.md",
+      "title": "Misteri Jendela yang Bersaksi Melalui Kaset Pita",
+      "path": "chatgpt/benda/Jendela/Jendela-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.135769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-keadaan-distopia.md",
+      "title": "Jendela Terakhir di Kota Tanpa Langit",
+      "path": "chatgpt/benda/Jendela/Jendela-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.136308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-keadaan-utopia.md",
+      "title": "Jendela Masa Depan yang Selalu Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.136851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kebahagiaan.md",
+      "title": "Jendela yang Menolak Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.136851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kebijakan-pajak-baru.md",
+      "title": "Pajak Jendela dan Revolusi Tirai Nasional",
+      "path": "chatgpt/benda/Jendela/Jendela-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.137853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kebingungan.md",
+      "title": "Misteri Jendela yang Selalu Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.137853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kebosanan.md",
+      "title": "Jendela dan Kebosanan",
+      "path": "chatgpt/benda/Jendela/Jendela-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.137853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kebun-sayur.md",
+      "title": "Misteri Jendela Ajaib dan Kebun Sayur yang Terlalu Produktif",
+      "path": "chatgpt/benda/Jendela/Jendela-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.139303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kecambah.md",
+      "title": "Jendela dan Kecambah: Drama Botani yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.139823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kedinginan.md",
+      "title": "Pemburu Jendela yang Membeku",
+      "path": "chatgpt/benda/Jendela/Jendela-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.140368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kegalauan.md",
+      "title": "Jendela Kegalauan dan Pertanyaan yang Tak Berujung",
+      "path": "chatgpt/benda/Jendela/Jendela-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.140890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kegiatan-merambah-pantai.md",
+      "title": "Jendela Berkaca Pasir dan Perburuan Kepiting yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.141494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kehabisan-persediaan.md",
+      "title": "Klub Jendela dan Misteri Kerupuk Terakhir",
+      "path": "chatgpt/benda/Jendela/Jendela-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.142011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kehausan.md",
+      "title": "Jendela yang Haus dan Kesalahpahaman yang Menggelikan",
+      "path": "chatgpt/benda/Jendela/Jendela-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.142011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kehidupan-santai.md",
+      "title": "Klub Jendela dan Seni Menatap yang Tak Tertandingi",
+      "path": "chatgpt/benda/Jendela/Jendela-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.142011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kekenyangan.md",
+      "title": "Jendela Berbicara dan Perut yang Tidak Pernah Puas",
+      "path": "chatgpt/benda/Jendela/Jendela-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.143308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kelaparan.md",
+      "title": "Jendela Yang Tidak Bisa Dibuka dan Episode Kelaparan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Jendela/Jendela-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.143308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kelelawar.md",
+      "title": "Kelelawar yang Mengatur Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.144550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kelomanghermit-crab.md",
+      "title": "Perjuangan Kelomang dan Jendela yang Menolak Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.144550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kendang-alat-musik.md",
+      "title": "Rapat Rahasia di Ruang Jendela Kendang",
+      "path": "chatgpt/benda/Jendela/Jendela-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.144550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kepanasan.md",
+      "title": "Jendela yang Memutuskan untuk Tidak Berguna",
+      "path": "chatgpt/benda/Jendela/Jendela-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.145933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kepiting.md",
+      "title": "Kepiting dan Jendela yang Berunding",
+      "path": "chatgpt/benda/Jendela/Jendela-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.146935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Jendela dan Kerang",
+      "path": "chatgpt/benda/Jendela/Jendela-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.146935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-keripik.md",
+      "title": "Misteri Keripik di Jendela Kantor Pusat Keanehan",
+      "path": "chatgpt/benda/Jendela/Jendela-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.148032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kerupuk.md",
+      "title": "Misteri Jendela dan Kerupuk yang Tidak Pernah Retak",
+      "path": "chatgpt/benda/Jendela/Jendela-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.148032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kesepian.md",
+      "title": "Jendela Tetangga yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.148967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kisah-petualangan.md",
+      "title": "Petualangan Luar Biasa Melalui Jendela yang Salah",
+      "path": "chatgpt/benda/Jendela/Jendela-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.149512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kliping-berita.md",
+      "title": "Misteri Jendela yang Tak Mau Tutup dan Kliping Berita yang Melunak",
+      "path": "chatgpt/benda/Jendela/Jendela-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.149512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-koboi.md",
+      "title": "Jendela Pecah di Kota Koboi",
+      "path": "chatgpt/benda/Jendela/Jendela-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.149512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-koleksi-perangko.md",
+      "title": "Misteri Jendela yang Haus Koleksi Perangko",
+      "path": "chatgpt/benda/Jendela/Jendela-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.150878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kombinasi-warna.md",
+      "title": "Jendela dan Warna yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Jendela/Jendela-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.150878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-komputer-kuantum.md",
+      "title": "Jendela Pintar dan Komputer Kuantum yang Tidak Mau Bekerja",
+      "path": "chatgpt/benda/Jendela/Jendela-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.151879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kopi-instan.md",
+      "title": "Perdebatan Kopi Instan di Depan Jendela Terlarang",
+      "path": "chatgpt/benda/Jendela/Jendela-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.151879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kosmetik.md",
+      "title": "Rahasia Kecantikan Toko Jendela Sempurna",
+      "path": "chatgpt/benda/Jendela/Jendela-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.151879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-kota-bawah-tanah.md",
+      "title": "Misteri Jendela yang Menghadap ke Langit di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Jendela/Jendela-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.152880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kriteria-barang-mewah.md",
+      "title": "Jendela dengan Harga Mewah",
+      "path": "chatgpt/benda/Jendela/Jendela-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.152880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kuda-terbang.md",
+      "title": "Kuda Terbang di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.152880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kuliner-ekstrim.md",
+      "title": "Jendela Rasa dan Restoran Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.154484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kunang-kunang.md",
+      "title": "Rahasia Jendela yang Membenci Kunang-Kunang",
+      "path": "chatgpt/benda/Jendela/Jendela-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.155025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kura-kura.md",
+      "title": "Jendela yang Terlalu Jujur di Tengah Kompetisi Kura-Kura",
+      "path": "chatgpt/benda/Jendela/Jendela-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.155025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kursi-yg-nyaman.md",
+      "title": "Teka-Teki Jendela dan Kursi Nyaman yang Tidak Bisa Dipahami",
+      "path": "chatgpt/benda/Jendela/Jendela-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.155025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lagu-pengantar-tidur.md",
+      "title": "Insomnia, Jendela, dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Jendela/Jendela-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.156449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lampu-hemat-energi.md",
+      "title": "Cahaya Terang di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.156449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-lapangan-kosong.md",
+      "title": "Kejadian Aneh di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.156449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lauk-pauk.md",
+      "title": "Jendela Warung dan Konspirasi Lauk Pauk yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.157695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-laut-dalam.md",
+      "title": "Jendela yang Membawa Kehidupan Baru",
+      "path": "chatgpt/benda/Jendela/Jendela-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.157695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lelucon.md",
+      "title": "Jendela dan Lelucon: Sebuah Kisah Tentang Kerangka Logika yang Pecah",
+      "path": "chatgpt/benda/Jendela/Jendela-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.157695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lemari-besi.md",
+      "title": "Misteri Jendela yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.159037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-libur-panjang.md",
+      "title": "Libur Panjang dan Jendela yang Menentukan Nasib",
+      "path": "chatgpt/benda/Jendela/Jendela-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.159037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-lorong-bawah-tanah.md",
+      "title": "Jendela yang Tidak Masuk Akal di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Jendela/Jendela-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.160062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lukisan-abstrak.md",
+      "title": "Jendela yang Menolak Melihat Lukisan Abstrak",
+      "path": "chatgpt/benda/Jendela/Jendela-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.160062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-lukisan-gua.md",
+      "title": "Jendela di Gua dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.161162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-lumba-lumba.md",
+      "title": "Jendela Jenius dan Konspirasi Lumba-lumba",
+      "path": "chatgpt/benda/Jendela/Jendela-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.161162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-lupa.md",
+      "title": "Jendela yang Lupa Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.161162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-makan.md",
+      "title": "Restoran Jendela Rasa",
+      "path": "chatgpt/benda/Jendela/Jendela-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.162186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-makanan-fermentasi.md",
+      "title": "Jendela Kejujuran: Kisah Sebuah Warung Fermentasi",
+      "path": "chatgpt/benda/Jendela/Jendela-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.163042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mandi.md",
+      "title": "Kejanggalan Jendela Kamar Mandi dan Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.163042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-manusia-masa-depan.md",
+      "title": "Jendela Masa Depan dan Krisis Transparansi",
+      "path": "chatgpt/benda/Jendela/Jendela-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.164045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-manusia-purba.md",
+      "title": "Jendela Masa Lalu di Apartemen Nomor 404",
+      "path": "chatgpt/benda/Jendela/Jendela-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.164395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-marketing.md",
+      "title": "Strategi Jendela untuk Memasarkan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.164395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-martabak.md",
+      "title": "Ramalan Jendela dan Martabak yang Memecah Logika",
+      "path": "chatgpt/benda/Jendela/Jendela-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mata-uang-kuno.md",
+      "title": "Misteri Jendela yang Terlalu Jujur dan Koin yang Tidak Religius",
+      "path": "chatgpt/benda/Jendela/Jendela-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-matahari-terbenam.md",
+      "title": "Jendela yang Selalu Menghadap Matahari Terbenam",
+      "path": "chatgpt/benda/Jendela/Jendela-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.165396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-matahari-terbit.md",
+      "title": "Misteri Jendela yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Jendela/Jendela-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.166826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-matematika.md",
+      "title": "Misteri di Balik Jendela yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Jendela/Jendela-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.166826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-memasak.md",
+      "title": "Resep Rahasia di Balik Jendela Dapur",
+      "path": "chatgpt/benda/Jendela/Jendela-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.166826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-membaca-terbalik.md",
+      "title": "Misteri Jendela dan Buku yang Membaca Balik",
+      "path": "chatgpt/benda/Jendela/Jendela-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.168242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-membaca.md",
+      "title": "Klub Jendela dan Pembaca Misterius",
+      "path": "chatgpt/benda/Jendela/Jendela-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.168242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mengantuk.md",
+      "title": "Jendela yang Mengantuk",
+      "path": "chatgpt/benda/Jendela/Jendela-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.169105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mengetik.md",
+      "title": "Jendela yang Mengetik Surat Pengunduran Diri",
+      "path": "chatgpt/benda/Jendela/Jendela-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.169105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-menguap-ngantuk.md",
+      "title": "Persekutuan Rahasia Klub Jendela yang Selalu Menguap",
+      "path": "chatgpt/benda/Jendela/Jendela-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.170107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mental-baja.md",
+      "title": "Jendela Terkuat di Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.170107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mikroskop.md",
+      "title": "Petualangan Ilmiah Di Balik Jendela Berdebu",
+      "path": "chatgpt/benda/Jendela/Jendela-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.170107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-mimpi-buruk.md",
+      "title": "Jendela yang Tahu Semua Ketakutan Anda",
+      "path": "chatgpt/benda/Jendela/Jendela-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.171492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-mimpi.md",
+      "title": "Mimpi Menerobos Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.171492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-miniatur-hewan-plastik.md",
+      "title": "Misteri Jendela dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Jendela/Jendela-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.172329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-minuman-non-alkohol.md",
+      "title": "Perjuangan Hebat di Balik Jendela dan Soda Jeruk",
+      "path": "chatgpt/benda/Jendela/Jendela-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.172816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-minuman-soda.md",
+      "title": "Misteri Jendela yang Haus",
+      "path": "chatgpt/benda/Jendela/Jendela-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.172816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-minyak-angin.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.173818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-monitor-CRT-hitam-putih.md",
+      "title": "Pemrograman Jendela dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Jendela/Jendela-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.174155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-msg-monosodium-glutamat.md",
+      "title": "Misteri Jendela yang Berkeringat MSG",
+      "path": "chatgpt/benda/Jendela/Jendela-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.174155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-mumi-mesir.md",
+      "title": "Misteri Jendela yang Berdengung dan Mumi yang Gelisah",
+      "path": "chatgpt/benda/Jendela/Jendela-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.175157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-musik-instrumental.md",
+      "title": "Orkestra Di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.175157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-musim-gugur.md",
+      "title": "Jendela yang Tak Mau Menutup di Musim Gugur",
+      "path": "chatgpt/benda/Jendela/Jendela-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.176217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-nada-musik.md",
+      "title": "Konser Sonata untuk Jendela Pecah",
+      "path": "chatgpt/benda/Jendela/Jendela-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.176732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-nafsu-makan.md",
+      "title": "Strategi Jendela Dan Sandwich yang Tertukar",
+      "path": "chatgpt/benda/Jendela/Jendela-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.176732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-nasi.md",
+      "title": "Jendela dan Nasi: Sebuah Komedi Filosofis",
+      "path": "chatgpt/benda/Jendela/Jendela-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.177734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-naskah-kuno.md",
+      "title": "Misteri Jendela yang Tak Sengaja Menulis Naskah Kuno",
+      "path": "chatgpt/benda/Jendela/Jendela-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.178069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-nelayan.md",
+      "title": "Nelayan dan Jendela yang Dimengerti Separuh",
+      "path": "chatgpt/benda/Jendela/Jendela-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.178069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-nostalgia.md",
+      "title": "Jendela Keluarga dan Sepiring Kenangan",
+      "path": "chatgpt/benda/Jendela/Jendela-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.178069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-novel-klasik.md",
+      "title": "Misteri di Balik Jendela yang Membaca",
+      "path": "chatgpt/benda/Jendela/Jendela-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.179071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-obat-batuk-sirup.md",
+      "title": "Konspirasi Jendela Buka-Tutup dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Jendela/Jendela-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.179071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-obat-nyamuk.md",
+      "title": "Jendela Kaca dan Obat Nyamuk yang Berbisik",
+      "path": "chatgpt/benda/Jendela/Jendela-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.180380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-olahraga-tinju.md",
+      "title": "Tinju, Jendela, dan Revolusi Kaca Palsu",
+      "path": "chatgpt/benda/Jendela/Jendela-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.180906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-otak-yang-cerdas.md",
+      "title": "Percakapan Jendela dengan Otak Paling Cerdas di Kota",
+      "path": "chatgpt/benda/Jendela/Jendela-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.181377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Domba Merpati dan Jendela Yang Berbicara",
+      "path": "chatgpt/benda/Jendela/Jendela-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.181377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-papan-reklame.md",
+      "title": "Papan Reklame yang Menolak Dilihat Lewat Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.182379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-paracetamol.md",
+      "title": "Jendela yang Menolak Dibuka dan Misteri Paracetamol Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.182710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pasar-tradisional.md",
+      "title": "Jendela yang Membenci Pasar",
+      "path": "chatgpt/benda/Jendela/Jendela-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.183187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pedang-plastik.md",
+      "title": "Duel Epik di Depan Jendela Toko Perabot",
+      "path": "chatgpt/benda/Jendela/Jendela-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.183187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pejalan-kaki.md",
+      "title": "Misteri Jendela Sempurna di Trotoar Kota",
+      "path": "chatgpt/benda/Jendela/Jendela-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.183187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pelangi-sore.md",
+      "title": "Dilema Jendela dan Fenomena Pelangi Sore yang Terlalu Pemilih",
+      "path": "chatgpt/benda/Jendela/Jendela-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.184510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pembaca-berita.md",
+      "title": "Laporan Langsung dari Jendela Misterius",
+      "path": "chatgpt/benda/Jendela/Jendela-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.185058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-penemuan-bersejarah.md",
+      "title": "Penemuan Jendela yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Jendela/Jendela-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.185699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Jendela yang Nakal",
+      "path": "chatgpt/benda/Jendela/Jendela-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.185699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-penggemukan-ternak.md",
+      "title": "Jendela Peternakan dan Misteri Bobot Sapi yang Aneh",
+      "path": "chatgpt/benda/Jendela/Jendela-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.186714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-penghuni-apartemen.md",
+      "title": "Jendela Misterius dan Fenomena Penghuni yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Jendela/Jendela-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.186714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-penghuni-gua.md",
+      "title": "Jendela yang Membingungkan dan Penghuni Gua yang Keukeuh",
+      "path": "chatgpt/benda/Jendela/Jendela-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.187718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-penjual-kaki-lima.md",
+      "title": "Keajaiban di Balik Jendela Tukang Pentol",
+      "path": "chatgpt/benda/Jendela/Jendela-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.187718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-penyakit-karangan.md",
+      "title": "Misteri Jendela Sakit yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.188919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-penyu.md",
+      "title": "Dilema Penyu di Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.188919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perang-makanan.md",
+      "title": "Perang Makanan dan Jendela yang Tidak Bersalah",
+      "path": "chatgpt/benda/Jendela/Jendela-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.189918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-perayaan-tahun-baru.md",
+      "title": "Jendela yang Hilang di Malam Tahun Baru",
+      "path": "chatgpt/benda/Jendela/Jendela-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.189918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Jendela yang Berbicara dalam Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.189918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-perbaikan-rumah.md",
+      "title": "Jendela yang Tidak Pernah Mau Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.191390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jendela Menuju Jalan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Jendela/Jendela-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.191390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perikanan.md",
+      "title": "Jendela Rahasia dan Konspirasi Ikan Herring",
+      "path": "chatgpt/benda/Jendela/Jendela-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.192392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perisa-makanan-buatan.md",
+      "title": "Jendela dan Perisa Makanan Buatan dalam Revolusi Kuliner",
+      "path": "chatgpt/benda/Jendela/Jendela-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.192392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-perjalaman-antariksa.md",
+      "title": "Petualangan Insinyur Jendela di Kapal Antariksa",
+      "path": "chatgpt/benda/Jendela/Jendela-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.192392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perjalanan-darat.md",
+      "title": "Perjalanan Melelahkan dan Jendela yang Selalu Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.193757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-perjalanan-laut.md",
+      "title": "Sebuah Jendela ke Lautan Masalah",
+      "path": "chatgpt/benda/Jendela/Jendela-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.193757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-perjalanan-udara.md",
+      "title": "Petualangan Udara dan Jendela yang Aneh",
+      "path": "chatgpt/benda/Jendela/Jendela-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.194643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-permainan-kartu.md",
+      "title": "Klub Jendela dan Revolusi Permainan Kartu",
+      "path": "chatgpt/benda/Jendela/Jendela-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.195122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-permainan-sulap.md",
+      "title": "Trik Sulap dan Jendela yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Jendela/Jendela-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.195596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-permainan-ular-tangga.md",
+      "title": "Misteri Ular Tangga dan Jendela Melayang",
+      "path": "chatgpt/benda/Jendela/Jendela-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.196080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-permen-coklat.md",
+      "title": "Ketika Jendela Menjadi Licik dan Permen Coklat Membawa Masalah",
+      "path": "chatgpt/benda/Jendela/Jendela-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.196561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-permen-rasa-baru.md",
+      "title": "Jendela yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Jendela/Jendela-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.196561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-persaingan-antar-kementrian.md",
+      "title": "Insiden Jendela Misterius di Kementerian Tirai dan Kementerian Sinar",
+      "path": "chatgpt/benda/Jendela/Jendela-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.196561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-persilangan-hewan-antar-spesies.md",
+      "title": "Konspirasi Jendela dan Seekor Kalemingo",
+      "path": "chatgpt/benda/Jendela/Jendela-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.197761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Jendela Ajaib dan Perkebunan Eksperimen yang Tak Sengaja",
+      "path": "chatgpt/benda/Jendela/Jendela-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.197761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pesawat-antik.md",
+      "title": "Misteri Jendela yang Tidak Bisa Dibuka di Pesawat Antik",
+      "path": "chatgpt/benda/Jendela/Jendela-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.198996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pesta-tidak-jelas.md",
+      "title": "Misteri Jendela yang Tidak Pernah Ditutup Saat Pesta",
+      "path": "chatgpt/benda/Jendela/Jendela-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.198996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-peta-dunia.md",
+      "title": "Peta Dunia di Jendela Kamar Kos",
+      "path": "chatgpt/benda/Jendela/Jendela-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.199998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-petir-menyambar.md",
+      "title": "Jendela yang Menuntut Pemanasan Global dan Petir yang Sensitif",
+      "path": "chatgpt/benda/Jendela/Jendela-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.200325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-piano.md",
+      "title": "Ketika Jendela Adalah Sebuah Instrumen Piano",
+      "path": "chatgpt/benda/Jendela/Jendela-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.200795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pikiran.md",
+      "title": "Jendela Pikiran dan Pertemuan dengan Logika yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Jendela/Jendela-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.200795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Jendela yang Terlalu Jujur",
+      "path": "chatgpt/benda/Jendela/Jendela-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.200795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-piring-terbang.md",
+      "title": "Jendela Kantor dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Jendela/Jendela-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.201797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pisau.md",
+      "title": "Pisau yang Tertinggal di Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.201797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pistol-air.md",
+      "title": "Pelarian Jendela dan Pistol Air",
+      "path": "chatgpt/benda/Jendela/Jendela-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.203263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pizza.md",
+      "title": "Jendela Pizza dan Konspirasi Adonan yang Membeku",
+      "path": "chatgpt/benda/Jendela/Jendela-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.203263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-plester-luka.md",
+      "title": "Misteri Jendela dan Plester Luka yang Sama-Sama Tidak Mau Mengalah",
+      "path": "chatgpt/benda/Jendela/Jendela-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.203263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-pohon-tertinggi.md",
+      "title": "Jendela Laba-Laba dan Pohon Tertinggi yang Tersinggung",
+      "path": "chatgpt/benda/Jendela/Jendela-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.204288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-politik-nasional.md",
+      "title": "Konspirasi Jendela yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Jendela/Jendela-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.204288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pomade.md",
+      "title": "Rahasia Pomade dan Jendela yang Tak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.205307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-poster-pengumuman.md",
+      "title": "Pengumuman di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.205307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-printer-makanan-3D.md",
+      "title": "Jendela Baru Untuk Dunia Kuliner",
+      "path": "chatgpt/benda/Jendela/Jendela-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.206328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-procrastination.md",
+      "title": "Jendela yang Menginspirasi Pengunduran Tugas",
+      "path": "chatgpt/benda/Jendela/Jendela-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.206328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-promag-obat-maag.md",
+      "title": "Misteri Jendela yang Membuat Maag Kumat",
+      "path": "chatgpt/benda/Jendela/Jendela-promag-obat-maag.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.207512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-protein-shake.md",
+      "title": "Misteri Protein Shake dan Jendela yang Terlalu Bersih",
+      "path": "chatgpt/benda/Jendela/Jendela-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.207512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pupuk-kandang.md",
+      "title": "Misteri Jendela yang Bau",
+      "path": "chatgpt/benda/Jendela/Jendela-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.208411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-putri-duyung.md",
+      "title": "Klub Diskusi Jendela dan Putri Duyung",
+      "path": "chatgpt/benda/Jendela/Jendela-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.208411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-rakit.md",
+      "title": "Ketika Jendela Menjadi Petunjuk dan Rakit Menjadi Pelarian",
+      "path": "chatgpt/benda/Jendela/Jendela-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.209574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-rambu-lalu-lintas-baru.md",
+      "title": "Insiden Jendela dan Rambu Lalu Lintas yang Baru",
+      "path": "chatgpt/benda/Jendela/Jendela-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.210087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rambut-palsu.md",
+      "title": "Misteri Jendela yang Selalu Tertutup dan Bisnis Rambut Palsu Tersukses di Kota",
+      "path": "chatgpt/benda/Jendela/Jendela-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.210087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ramuan-minuman.md",
+      "title": "Jendela Warisan dan Ramuan yang Mencurigakan",
+      "path": "chatgpt/benda/Jendela/Jendela-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.210087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ransum-makanan.md",
+      "title": "Jendela Ransum dan Konspirasi Kaca Buram",
+      "path": "chatgpt/benda/Jendela/Jendela-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.211576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-rasa-malas.md",
+      "title": "Kebijakan Jendela yang Malas",
+      "path": "chatgpt/benda/Jendela/Jendela-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.211576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rasa-penasaran.md",
+      "title": "Misteri Jendela yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.212481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rasi-bintang.md",
+      "title": "Jendela yang Menatap Rasi Bintang",
+      "path": "chatgpt/benda/Jendela/Jendela-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.212962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rawa-yang-seram.md",
+      "title": "Misteri Jendela yang Membenci Rawa",
+      "path": "chatgpt/benda/Jendela/Jendela-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.213448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rejeki-nomplok.md",
+      "title": "Jendela yang Membuka Jalan ke Kekayaan",
+      "path": "chatgpt/benda/Jendela/Jendela-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.213448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-reklamasi-pantai.md",
+      "title": "Jendela Jendela Yang Menghitung Pasir",
+      "path": "chatgpt/benda/Jendela/Jendela-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.214567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rempah-rempah.md",
+      "title": "Resep Rahasia di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.214567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rental-kendaraan-aneh.md",
+      "title": "Jendela yang Selalu Terbuka dan Rental Kendaraan yang Tak Biasa",
+      "path": "chatgpt/benda/Jendela/Jendela-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.215579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-resep-nenek.md",
+      "title": "Resep Rahasia Jendela Nenek",
+      "path": "chatgpt/benda/Jendela/Jendela-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.216034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-restoran.md",
+      "title": "Restoran dengan Pemandangan ke Arah yang Salah",
+      "path": "chatgpt/benda/Jendela/Jendela-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.216034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ribuan-akun-gmail.md",
+      "title": "Operasi Jendela Gmail Besar-Besaran",
+      "path": "chatgpt/benda/Jendela/Jendela-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.216034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-robot.md",
+      "title": "Jendela yang Tidak Mau Terbuka dan Robot yang Terlalu Sopan",
+      "path": "chatgpt/benda/Jendela/Jendela-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.217319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-rumah-kosong.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Jendela/Jendela-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.217319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-rusa.md",
+      "title": "Rusa yang Mencari Jendela yang Sempurna",
+      "path": "chatgpt/benda/Jendela/Jendela-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.218241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sambal-pedas.md",
+      "title": "Jendela Retak dan Sambal Terpedas di Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.218241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Jendela yang Menjadi Saksi Kejayaan Ninja",
+      "path": "chatgpt/benda/Jendela/Jendela-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.218241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sarung-tangan.md",
+      "title": "Insiden Sarung Tangan dan Jendela yang Menolak Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.219609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-science-fiction.md",
+      "title": "Jendela yang Mengintip Masa Depan",
+      "path": "chatgpt/benda/Jendela/Jendela-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.219609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sejarah.md",
+      "title": "Misteri Jendela yang Menceritakan Masa Lalu",
+      "path": "chatgpt/benda/Jendela/Jendela-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.220611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sekolah-bagi-calon-supervillain.md",
+      "title": "Supervillain Akademi dan Jendela Berbicara",
+      "path": "chatgpt/benda/Jendela/Jendela-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.220611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-selfie.md",
+      "title": "Misteri Jendela yang Berselfie",
+      "path": "chatgpt/benda/Jendela/Jendela-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.220611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-semak-belukar.md",
+      "title": "Insiden Jendela dan Misteri Semak-Semak",
+      "path": "chatgpt/benda/Jendela/Jendela-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.221925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-semboyan-perusahaan.md",
+      "title": "Manajer Pemasaran yang Terlalu Serius dan Jendela yang Memiliki Semboyan",
+      "path": "chatgpt/benda/Jendela/Jendela-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.221925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-senapan-mainan.md",
+      "title": "Jangan Ketuk Kaca Sebelum Menimbang Konsekuensi",
+      "path": "chatgpt/benda/Jendela/Jendela-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.221925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Jendela Terlarang",
+      "path": "chatgpt/benda/Jendela/Jendela-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.223354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi di Balik Jendela Kebenaran",
+      "path": "chatgpt/benda/Jendela/Jendela-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.223354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sepatu-roda.md",
+      "title": "Petualangan Sepatu Roda di Balik Jendela Kantor",
+      "path": "chatgpt/benda/Jendela/Jendela-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.223354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sepeda-onthel.md",
+      "title": "Jendela Yang Dikendarai dan Sepeda Onthel Yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.224784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-serangan-hama.md",
+      "title": "Jendela yang Menyimpan Rahasia Hama",
+      "path": "chatgpt/benda/Jendela/Jendela-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.224784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-serangga.md",
+      "title": "Jendela yang Berdamai dengan Lebah",
+      "path": "chatgpt/benda/Jendela/Jendela-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.224784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-siaran-radio.md",
+      "title": "Ketika Jendela Menjadi Pangkal Segala Kekacauan",
+      "path": "chatgpt/benda/Jendela/Jendela-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.226071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sinar-laser.md",
+      "title": "Misteri Jendela yang Suka Menghancurkan Diri Sendiri",
+      "path": "chatgpt/benda/Jendela/Jendela-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.226071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-singkongubi.md",
+      "title": "Misteri Jendela yang Menyukai Ubi",
+      "path": "chatgpt/benda/Jendela/Jendela-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.227402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sinyal-asap.md",
+      "title": "Petunjuk Terbakar di Lantai Dua",
+      "path": "chatgpt/benda/Jendela/Jendela-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.227402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sirkus.md",
+      "title": "Misteri Jendela Sirkus yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Jendela/Jendela-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.228404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sistem-operasi-DOS.md",
+      "title": "Jendela DOS yang Menolak untuk Menutup",
+      "path": "chatgpt/benda/Jendela/Jendela-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.228404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sketsa-wajah.md",
+      "title": "Misteri Jendela dan Wajah yang Tercetak di Udara",
+      "path": "chatgpt/benda/Jendela/Jendela-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.228404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Membuka Jendela Dunia Baru",
+      "path": "chatgpt/benda/Jendela/Jendela-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.229837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-soto-jenis-baru.md",
+      "title": "Jendela Rahasia dan Soto Revolusi",
+      "path": "chatgpt/benda/Jendela/Jendela-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.230406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sound-effects.md",
+      "title": "Konspirasi Jendela dan Efek Suara Mengusik Ketenteraman Ruang Tamu",
+      "path": "chatgpt/benda/Jendela/Jendela-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.230917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-spidol-warna.md",
+      "title": "Drama Spidol dan Jendela Kaca Terkutuk",
+      "path": "chatgpt/benda/Jendela/Jendela-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.230917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Paling Absurd yang Pernah Ada",
+      "path": "chatgpt/benda/Jendela/Jendela-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.231861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jendela yang Menolak Dibersihkan",
+      "path": "chatgpt/benda/Jendela/Jendela-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.232362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-suara-bising.md",
+      "title": "Jendela yang Bersikeras dan Konferensi Suara Bising",
+      "path": "chatgpt/benda/Jendela/Jendela-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.232362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-suara-jangkrik.md",
+      "title": "Sebuah Kejadian Aneh di Antara Jangkrik dan Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.232362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sumber-energi.md",
+      "title": "Jendela yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.233914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sumpit.md",
+      "title": "Misteri Jendela Berisik dan Sumpit yang Hilang",
+      "path": "chatgpt/benda/Jendela/Jendela-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.233914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-sungai.md",
+      "title": "Misteri Jendela Tua dan Sungai yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Jendela/Jendela-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.234915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-sunyi-senyap.md",
+      "title": "Jendela Berbicara dan Sunyi yang Bergema",
+      "path": "chatgpt/benda/Jendela/Jendela-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.235528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-supermarket.md",
+      "title": "Jendela Supermarket yang Membuka Rahasia",
+      "path": "chatgpt/benda/Jendela/Jendela-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.236039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-supernova-bintang.md",
+      "title": "Jendela Kaca dan Supernova di Atas Atap Toko Roti",
+      "path": "chatgpt/benda/Jendela/Jendela-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.236543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-surat-dalam-botol.md",
+      "title": "Surat dalam Botol dan Jendela Berbicara",
+      "path": "chatgpt/benda/Jendela/Jendela-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.236543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-surplus-panen.md",
+      "title": "Jendela yang Menyimak dan Surplus Panen Kentang",
+      "path": "chatgpt/benda/Jendela/Jendela-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.237545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-suvenir-wisata.md",
+      "title": "Misteri Jendela yang Tidak Bisa Ditutup di Toko Suvenir",
+      "path": "chatgpt/benda/Jendela/Jendela-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.237545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-taman-bunga-liar.md",
+      "title": "Misteri Jendela yang Tidak Mau Membuka dan Taman yang Berbisik",
+      "path": "chatgpt/benda/Jendela/Jendela-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.238550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tambak-ikan.md",
+      "title": "Misteri Jendela yang Menonton Tambak Ikan",
+      "path": "chatgpt/benda/Jendela/Jendela-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.238550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tanaman-karnivora.md",
+      "title": "Kisah Tanaman Karnivora yang Tumbuh di Jendela Dapur Sonia",
+      "path": "chatgpt/benda/Jendela/Jendela-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.239562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tanaman-langka.md",
+      "title": "Tanaman Langka di Jendela Kaca",
+      "path": "chatgpt/benda/Jendela/Jendela-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.239562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Jendela yang Menolak Dibuka dan Tanaman yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Jendela/Jendela-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.240878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tanda-baca-tambahan.md",
+      "title": "Petualangan Tanda Baca di Toko Jendela Paling Misterius",
+      "path": "chatgpt/benda/Jendela/Jendela-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.241442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tanda-tangan.md",
+      "title": "Konspirasi Jendela dan Tanda Tangan",
+      "path": "chatgpt/benda/Jendela/Jendela-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.241906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tarian-hujan.md",
+      "title": "Hujan, Jendela, dan Gerakan Tari yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Jendela/Jendela-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.242560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tas-belanja.md",
+      "title": "Misteri Jendela yang Selalu Tertutup dan Tas Belanja yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Jendela/Jendela-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.242560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tata-bahasa.md",
+      "title": "Jendela Terkutuk dan Kekacauan Tata Bahasa",
+      "path": "chatgpt/benda/Jendela/Jendela-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.243623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-teka-teki.md",
+      "title": "Jendela Dan Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Jendela/Jendela-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.244183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-telegram.md",
+      "title": "Telegram yang Mendarat di Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.244684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-telepati.md",
+      "title": "Ketika Jendela Mengungkapkan Rahasia Pikiran",
+      "path": "chatgpt/benda/Jendela/Jendela-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.245176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-telur-mata-sapi.md",
+      "title": "Misteri Jendela dan Telur Mata Sapi yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Jendela/Jendela-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.245176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-tenaga-nuklir.md",
+      "title": "Ketika Jendela Menjadi Solusi Energi Nuklir",
+      "path": "chatgpt/benda/Jendela/Jendela-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.246189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-teropong.md",
+      "title": "Visibilitas Balkon dan Misteri Kaca Buram",
+      "path": "chatgpt/benda/Jendela/Jendela-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.246189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tersandung.md",
+      "title": "Pelajaran Hidup dari Jendela dan Tersandung",
+      "path": "chatgpt/benda/Jendela/Jendela-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.246189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tidur.md",
+      "title": "Cara Jendela Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Jendela/Jendela-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.247631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-toko-buku-loak.md",
+      "title": "Misteri Jendela yang Mengubah Harga Buku Loak",
+      "path": "chatgpt/benda/Jendela/Jendela-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.247631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tokoh-figuran.md",
+      "title": "Jendela yang Menyimpan Rahasia Figuran",
+      "path": "chatgpt/benda/Jendela/Jendela-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.248611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Jendela Aplikasi yang Menawarkan Keputusan Hidup dan Mati",
+      "path": "chatgpt/benda/Jendela/Jendela-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.249176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-traktiran.md",
+      "title": "Jendela yang Memesan Traktiran",
+      "path": "chatgpt/benda/Jendela/Jendela-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.249681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-traktor.md",
+      "title": "Misteri Jendela Traktor dan Kebijakan Parkir yang Membingungkan",
+      "path": "chatgpt/benda/Jendela/Jendela-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.250177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-trenggiling.md",
+      "title": "Trenggiling yang Mencari Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.250177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-tulisan-sandi.md",
+      "title": "Misteri Jendela Berkode di Apartemen 3B",
+      "path": "chatgpt/benda/Jendela/Jendela-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.250177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Jendela yang Mengundang Pertanyaan",
+      "path": "chatgpt/benda/Jendela/Jendela-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.251179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-udara-pegunungan.md",
+      "title": "Petualangan Kaca Jendela yang Beraroma Pegunungan",
+      "path": "chatgpt/benda/Jendela/Jendela-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.251179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-ukiran-tangan.md",
+      "title": "Misteri Jendela yang Dapat Mengukir Tangan",
+      "path": "chatgpt/benda/Jendela/Jendela-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.252467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-vampir.md",
+      "title": "Vampir Dan Jendela Yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Jendela/Jendela-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.252467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-vitamin-C.md",
+      "title": "Jendela dan Vitamin C yang Mengubah Dunia (Tapi Tidak Terlalu Drastis)",
+      "path": "chatgpt/benda/Jendela/Jendela-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.253789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-waktu.md",
+      "title": "Jendela yang Berdetak Seperti Jam",
+      "path": "chatgpt/benda/Jendela/Jendela-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.254412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-warung-pojok.md",
+      "title": "Misteri Jendela yang Terjebak di Warung Pojok",
+      "path": "chatgpt/benda/Jendela/Jendela-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.254412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sebuah Jendela, Seekor Werewolf, dan Sebuah Kesalahan Administrasi",
+      "path": "chatgpt/benda/Jendela/Jendela-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.255436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-wisata-alam.md",
+      "title": "Petualangan Jendela dan Gunung yang Terlalu Jujur",
+      "path": "chatgpt/benda/Jendela/Jendela-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.255436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-wisata-kota.md",
+      "title": "Jendela Misterius dan Tur Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Jendela/Jendela-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.256470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-zebra.md",
+      "title": "Zebra di Balik Jendela",
+      "path": "chatgpt/benda/Jendela/Jendela-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.256470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jendela-zombie.md",
+      "title": "Jendela yang Membuka Jalan ke Masalah Zombie",
+      "path": "chatgpt/benda/Jendela/Jendela-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:45.257746+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 504,
+  "readingTimeMinutes": 1703,
+  "totalFileCount": 504,
+  "totalReadingTimeMinutes": 1703,
+  "lastUpdated": "2025-05-09T03:21:48.665620+00:00"
+}

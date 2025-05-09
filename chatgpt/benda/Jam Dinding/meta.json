@@ -1,0 +1,3526 @@
+{
+  "name": "Jam Dinding",
+  "path": "chatgpt/benda/Jam Dinding",
+  "files": [
+    {
+      "name": "Jam-Dinding-Ayam.md",
+      "title": "Ayam yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.205273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Balon-Udara.md",
+      "title": "Balon Udara yang Menolak Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.206611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Ban-Bekas.md",
+      "title": "Jam Dinding yang Berlari dan Ban Bekas yang Mengejar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.207159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Bantal-Guling.md",
+      "title": "Keajaiban Jam Dinding dan Bantal Guling dalam Misi Menyelamatkan Tidur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.207159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Batu-Bata.md",
+      "title": "Strategi Jam Dinding dan Batu Bata dalam Kompetisi Arsitektur Absurdis",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.208141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Bawang-Putih.md",
+      "title": "Jam Dinding dan Bawang Putih Sang Ahli Detik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.208616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Bebek.md",
+      "title": "Jam Dinding Bebek dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.208616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Beras.md",
+      "title": "Resep Rahasia Jam Dinding dan Beras",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.209618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Botol-Kaca.md",
+      "title": "Insiden Misterius di Ruang Tamu Pak Guntoro",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.209618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Buku-Catatan.md",
+      "title": "Insiden Jam Dinding dan Buku Catatan yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.209618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Bunga-Mawar.md",
+      "title": "Jam Dinding dan Misteri Mawar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.210950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Cendol.md",
+      "title": "Jam Dinding dan Cendol yang Membawa Masalah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.210950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Cermin.md",
+      "title": "Jam Dinding dan Cermin yang Memecahkan Ujian Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.211757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Cokelat-Batangan.md",
+      "title": "Ketika Jam Dinding dan Cokelat Batangan Menjadi Alat Detektif",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.211757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Daftar-belanja.md",
+      "title": "Jam Dinding dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.212673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Dasi-Kupu-kupu.md",
+      "title": "Pertemuan Tak Terduga di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.212673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Donat.md",
+      "title": "Ketika Jam Dinding Menentukan Harga Donat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.213609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Drama-Radio.md",
+      "title": "Jam Dinding yang Selalu Berdetak di Tengah Drama Radio",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.213609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Ember-air.md",
+      "title": "Waktu Tersendat di Dapur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.213609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Gamelan.md",
+      "title": "Konspirasi Jam Dinding dan Gamelan di Balai Desa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.214954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Gelas.md",
+      "title": "Waktu dalam Gelas",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.214954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Gudang.md",
+      "title": "Sebuah Jam Dinding dan Gudang yang Terlalu Besar untuk Tujuannya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.214954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Halaman-rumah.md",
+      "title": "Misteri Jam Dinding dan Kompetisi Halaman Terbaik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.216408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Ikan-tuna.md",
+      "title": "Ketika Jam Dinding Bertemu Ikan Tuna",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.216936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Jalan-Setapak.md",
+      "title": "Jam Dinding di Tengah Jalan Setapak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.217498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Jendela.md",
+      "title": "Kejahatan Jam Dinding dan Jendela yang Tak Terlihat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.217986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Jeruk.md",
+      "title": "Operasi Jeruk dan Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.218462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kacang.md",
+      "title": "Jam Dinding Yang Hanya Berdetik untuk Kacang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.218928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kalkulator.md",
+      "title": "Operasi Matematika di Waktu yang Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.219398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kambing.md",
+      "title": "Jam Dinding dan Kambing dalam Kasus Penculikan yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.219398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kasur.md",
+      "title": "Jam Dinding Yang Selalu Salah dan Kasur Yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.220411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kebun-binatang.md",
+      "title": "Misteri Jam Dinding Pengatur Jadwal Kebun Binatang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.220411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Keju.md",
+      "title": "Misteri Jam Dinding dan Keju Gouda yang Melolong",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.221308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kendi-Tanah-Liat.md",
+      "title": "Misteri Jam Dinding dan Kendi Tanah Liat di Kantor Pengawasan Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.221856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kentang-Goreng.md",
+      "title": "Misteri Jam Dinding dan Kentang Goreng di Kantin Kampus",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.221856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kerajinan-tangan.md",
+      "title": "Jam Dinding dan Seni Merakit Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.222764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Keranjang.md",
+      "title": "Jam Dinding yang Terobsesi Tepat Waktu dan Keranjang yang Berkonspirasi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.223270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kereta-Api.md",
+      "title": "Kereta Api yang Mengikuti Waktu Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.223270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kertas.md",
+      "title": "Konspirasi Jam Dinding dan Kertas: Sebuah Kekacauan Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.223270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kipas-Angin.md",
+      "title": "Misteri Jam Dinding yang Selalu Tepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.224415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Kopi-Bubuk.md",
+      "title": "Misteri Bubuk Kopi dan Persekongkolan Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.224415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Korek-Api.md",
+      "title": "Konspirasi Jam Dinding dan Korek Api di Kantor Pos Pak Budi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.224415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kue-lebaran.md",
+      "title": "Jam Dinding dan Kue Lebaran yang Mengubah Takdir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.226037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Kunci-Gembok.md",
+      "title": "Penemuan Jam Dinding Anti-Pencuri dan Paradoks Kunci Gembok",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.226037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Lampu-Minyak.md",
+      "title": "Petualangan Jam Dinding dan Lampu Minyak di Malam Lelang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.226910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Lem-Uhu.md",
+      "title": "Insiden Jam Dinding dan Lem Uhu di Ruang Rapat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.226910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Lilin.md",
+      "title": "Misteri Waktu dan Aroma Lilin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.227912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Lonceng.md",
+      "title": "Jam Dinding dan Lonceng di Balik Misteri Klub Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.228392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Madu-Murni.md",
+      "title": "Perkara Jam Dinding dan Madu Murni di Balik Insiden Klub Apikultur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.228392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Mainan-Anak-anak.md",
+      "title": "Kompetisi Jam Dinding dan Mainan Terpintar Sejagat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.229393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Mangga.md",
+      "title": "Mangga Misterius dan Jam Dinding yang Serba Tahu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.229393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Meja.md",
+      "title": "Jam Dinding dan Meja dalam Kasus Hilangnya Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.229393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Menu-sarapan.md",
+      "title": "Misteri Sarapan Lima Menit",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.230666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Mie-Instan.md",
+      "title": "Konspirasi Jam Dinding dan Mie Instan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.230666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Nanas-Kaleng.md",
+      "title": "Misteri Jam Dinding yang Selalu Telat 17 Menit",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.230666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Nyamuk.md",
+      "title": "Jam Dinding dan Nyamuk di Tengah Malam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.232124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Obeng.md",
+      "title": "Akibat Sepele Dari Jam Dinding dan Obeng",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.232124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Oreo.md",
+      "title": "Konspirasi Jam Dinding dan Oreo di Kantor Konsultan Anti-Stres",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.232124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Pakan-Ternak.md",
+      "title": "Seminar Jam Dinding dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.233125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Paku.md",
+      "title": "Jam Dinding yang Menunda Revolusi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.233125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Panci.md",
+      "title": "Jam Dinding dan Panci di Tengah Konspirasi Dapur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.234445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Patung.md",
+      "title": "Ketika Jam Dinding Bergeser dan Patung Bergaya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.234445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Pelelangan.md",
+      "title": "Lelang Jam Dinding dan Misteri Waktu yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.235512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Permen-Karet.md",
+      "title": "Misteri Jam Dinding yang Terhenti dan Permen Karet yang Terjebak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.236099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Piring.md",
+      "title": "Misteri Jam Dinding dan Piring yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.236667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Pisang.md",
+      "title": "Jam Dinding Pisang Klub dan Misteri Waktu Lapar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.236667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Pohon-kelapa.md",
+      "title": "Ketika Jam Dinding dan Pohon Kelapa Menjadi Kunci Masalah Perkotaan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.237564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Roti-Bakar.md",
+      "title": "Ketika Jam Dinding dan Roti Bakar Membentuk Perjanjian Sarapan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.238212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Roti-Tawar.md",
+      "title": "Misteri Jam Dinding dan Roti Tawar di Kantor Pak Wardi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.238212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sabun.md",
+      "title": "Rahasia Kegagalan Jam dan Sabun di Klub Eksklusif Waktu dan Kebersihan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.238212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sandal-Jepit.md",
+      "title": "Misteri Jam Dinding dan Revolusi Sandal Jepit",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.239671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sapi.md",
+      "title": "Konspirasi Jam Dinding dan Sapi yang Tak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.240147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sapu-Lidi.md",
+      "title": "Waktu dan Sapu Lidi yang Tertukar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.240621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Selai-Kacang.md",
+      "title": "Konspirasi Jam Dinding dan Selai Kacang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.241131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Selang-Air.md",
+      "title": "Ketika Jam Dinding dan Selang Air Mengubah Nasib Turnamen Mancing",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.241610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Semangka.md",
+      "title": "Misteri Jam Dinding dan Semangka Detektif Partikelir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.241610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sendok-garpu.md",
+      "title": "Ketika Jam Dinding dan Sendok Garpu Menjadi Kunci Rahasia Katering",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.241610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sepatu.md",
+      "title": "Sepatu yang Mencari Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.242612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Sepeda.md",
+      "title": "Ketika Jam Dinding dan Sepeda Bertemu di Jalan Takdir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.242612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Setrika.md",
+      "title": "Ketika Jam Dinding dan Setrika Memutuskan Nasib Kota Kecil",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.244124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sikat-Gigi.md",
+      "title": "Konspirasi di Balik Jam Dinding dan Sikat Gigi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.244124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Sisir.md",
+      "title": "Misteri Jam Dinding dan Sisir dalam Salon Elite",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.245126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sofa.md",
+      "title": "Strategi Jam Dinding dan Sofa di Tengah Konferensi Rahasia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.245441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Sosis.md",
+      "title": "Kompetisi Sosis dan Jam Dinding yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.245441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Sprei.md",
+      "title": "Perjalanan Epik Sprei dan Jam Dinding di Persidangan Akbar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.246443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Susu-Kaleng.md",
+      "title": "Misteri Jam Dinding dan Susu Kaleng di Warung Pak Jono",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.246443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Tanaman-hias.md",
+      "title": "Misteri Jam Dinding yang Selalu Berdentang di Jam 10",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.246443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Tas-Sekolah.md",
+      "title": "Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.247443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Teh-Hijau.md",
+      "title": "Jam Dinding dan Teh Hijau: Sebuah Misteri Daun Kering di Pojok Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.247443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Telur-Asin.md",
+      "title": "Misteri Jam Dinding dan Telur Asin di Kantor Pos Kecamatan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.248623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Tempe-Bacem.md",
+      "title": "Jam Dinding yang Menolak Waktu dan Tempe Bacem yang Terlalu Populer",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.248969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Terompet.md",
+      "title": "Simfoni Jam Dinding dan Konspirasi Terompet",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.249461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Topi-Jerami.md",
+      "title": "Misteri Jam Dinding dan Topi Jerami di Tengah Kota",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.249461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Uang-receh.md",
+      "title": "Misteri Jam Dinding dan Koin yang Terus Menghilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.250407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Udang-Goreng.md",
+      "title": "Strategi Kuliner Jam Dinding dan Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.250407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-Wortel.md",
+      "title": "Klub Jam Dinding dan Misteri Wortel Parut",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.251331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Yoghurt.md",
+      "title": "Misi Yoghurt di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.251331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-action-figure.md",
+      "title": "Persekongkolan Jam Dinding dan Pasukan Miniatur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.251331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-akrobat.md",
+      "title": "Jam Dinding dan Rahasia Akrobatik Klub Senin Malam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.252627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-akuarium.md",
+      "title": "Jam Dinding dan Akuarium dalam Drama Lomba Ikan Hias",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.252627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-album-foto.md",
+      "title": "Masalah Waktu dan Kenangan yang Terlalu Tepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.254011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-alien-miskroskopis.md",
+      "title": "Jam Dinding dan Alien Mikroskopis: Sebuah Konspirasi Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.254479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-alternatif-dari-internet.md",
+      "title": "Revolusi Jam Dinding dan Alternatif Internet",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.254975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-alun-alun.md",
+      "title": "Misteri Jam Dinding dan Alun-Alun yang Mengatur Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.254975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-alur-cerita.md",
+      "title": "Waktu di Tangan Tuan Genta",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.255872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-anggota-DPR.md",
+      "title": "Komisi Jam Dinding dan Sidang Abadi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.255872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-angin-ribut.md",
+      "title": "Jam Dinding dan Angin Ribut yang Mengubah Jalan Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.255872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-angin.md",
+      "title": "Jam Dinding yang Menyebabkan Angin Panik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.256874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-anjing-laut.md",
+      "title": "Misteri Jam Dinding dan Anjing Laut di Kantor Pelayanan Pajak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.256874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-arsip-digital.md",
+      "title": "Kronologi Jam Dinding dan Arsip Digital yang Terlalu Tepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.258087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-arsip-rahasia.md",
+      "title": "Operasi Jam Dinding dan Arsip Rahasia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.258087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-asam-cuka.md",
+      "title": "Jam Dinding dan Konspirasi Asam Cuka",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.259300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Jam Dinding dan Kehidupan yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.259823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Jam Dinding yang Berdetak Mundur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.259823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-awan-mendung.md",
+      "title": "Jam Dinding yang Terjebak dalam Ramalan Cuaca",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.260829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ayam-goreng.md",
+      "title": "Misteri Jam Dinding dan Ayam Goreng yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.260829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-badai-salju.md",
+      "title": "Jam Dinding dan Badai Salju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.262089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bajak-laut.md",
+      "title": "Kapten Bajak Laut dan Misteri Jam Dinding yang Tertinggal di Pelabuhan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.262089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-baju-baru.md",
+      "title": "Jam Dinding yang Menghancurkan Reputasi Keluarga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.263215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-baju-bekas.md",
+      "title": "Jam Dinding yang Selalu Lima Menit Lambat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.263215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-baju-hazmat.md",
+      "title": "Konspirasi Jam Dinding dan Baju Hazmat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.264217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bakso.md",
+      "title": "Bakso Jam Dinding: Kejutan di Ruang Tamu Pak Suryo",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.264217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-balsem-gosok.md",
+      "title": "Jam Dinding dan Aroma Balsem yang Mengubah Takdir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.264217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-banjir.md",
+      "title": "Jam Dinding dan Strategi Evakuasi Banjir yang Tak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.265702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Jam Dinding dan Revolusi Barang Tak Berguna",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.265702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-barang-retro.md",
+      "title": "Klub Jam Dinding dan Retro yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.266703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-barang-teraneh-yang-dijual-online.md",
+      "title": "Jam Dinding dan Misteri Barang Aneh Online",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.266703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bayangan.md",
+      "title": "Misteri Jam Dinding yang Membuat Bayangan Berpikir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.267811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bedak-talkum.md",
+      "title": "Bedak Talkum dan Jam Dinding di Tengah Krisis Klub Kebugaran",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.267811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bekal-makanan.md",
+      "title": "Revolusi Jam Dinding Kantin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.268819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bekal-piknik.md",
+      "title": "Piknik Jam Dinding di Tengah Ladang Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.268819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-belalang.md",
+      "title": "Belalang di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.270163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-belanja-bulanan.md",
+      "title": "Keajaiban Jam Dinding dan Kupon Diskon",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.270163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-benda-luar-angkasa-supermassive.md",
+      "title": "Jam Dinding dan Rencana Besar Lubang Hitam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.271165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-berenang.md",
+      "title": "Klub Renang Pukul Dua Belas",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.271165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-berita-dunia.md",
+      "title": "Jam Dinding yang Mengerti Politik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.271165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-berjalan-mundur.md",
+      "title": "Jam Dinding yang Menyebabkan Kemacetan Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.272635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-berkedip.md",
+      "title": "Jam Dinding Berkedip dan Konspirasi Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.273114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-berkemah.md",
+      "title": "Petualangan Jam Dinding di Tengah Hutan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.273114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-berkeringat.md",
+      "title": "Jam Dinding dalam Ruang Rapat yang Tidak Pernah Dingin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.274033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-berlari.md",
+      "title": "Kejar-kejaran dengan Waktu di Balik Kacamata Terbalik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.274033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bernyanyi.md",
+      "title": "Konspirasi Jam Dinding di Ruang Karaoke",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.274969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bersih-bersih-mingguan.md",
+      "title": "Jadwal Sempurna yang Hampir Membunuh",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.275600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bersin.md",
+      "title": "Misteri Jam Dinding dan Bersin Beruntun",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.275600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-beruang.md",
+      "title": "Jam Dinding Terakhir di Dunia dan Seekor Beruang yang Salah Paham",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.276637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bicara-cepat.md",
+      "title": "Seminar Jam Dinding dan Seni Bicara Cepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.276637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bintang-jatuh.md",
+      "title": "Jam Dinding dan Bintang Jatuh di Tengah Malam yang Kacau",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.276637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bintang-laut.md",
+      "title": "Konspirasi Jam Dinding dan Bintang Laut",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.277988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-biografi.md",
+      "title": "Jam Dinding dan Biografi Seorang Tukang Jam yang Menghilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.277988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bioluminescence.md",
+      "title": "Misteri Cahaya Biru dan Jam Dinding yang Terburu-Buru",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.279141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-biskuit.md",
+      "title": "Misteri Jam Dinding dan Biskuit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.279141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bisnis-kripto-abal-abal.md",
+      "title": "Jam Dinding dan Skema Kripto yang Nyaris Menghancurkan Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.279141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bola-plastik.md",
+      "title": "Kejadian Aneh di Rapat Perencanaan Desa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.280383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bonus-pembelian.md",
+      "title": "Bonus Jam Dinding yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.280383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-buah-ara.md",
+      "title": "Jam Dinding dan Buah Ara Membentuk Konspirasi Kecil di Desa Tenang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.280383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-buah-labu.md",
+      "title": "Misteri Jam Dinding dan Kompetisi Labu Tahunan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.281385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-buah-segar.md",
+      "title": "Keajaiban Jam Dinding dan Persaingan Buah Segar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.281385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-budaya-amerika-americana.md",
+      "title": "Kronologi Mustahil di Diner Kuno",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.282678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-budaya-jepang.md",
+      "title": "Jam Dinding dan Samurai Keterlambatan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.282678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-budaya-mesir-kuno.md",
+      "title": "Jam Dinding Firaun dan Rahasia Kalender yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.283512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Jam Dinding dan Tablet Sumeria yang Hilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.283512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Jam Dinding di Lembah Mesopotamia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.284435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-budaya-viking.md",
+      "title": "Jam Dinding Viking yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.284435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ajaib Jam Dinding yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.285361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-bulan-purnama.md",
+      "title": "Misteri Jam Dinding dan Bulan Purnama",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.285361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-burung-bangau.md",
+      "title": "Kronologi Burung Bangau dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.285361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-burung-merak.md",
+      "title": "Kekacauan Jam Dinding dan Burung Merak di Konferensi Burung Tahunan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.286682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-burung-merpati-pos.md",
+      "title": "Misteri Surat Terbang dan Detak Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.286682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-burung-pemakan-bangkai.md",
+      "title": "Jam Dinding Burung dan Sekolah Kepribadian",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.287947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-burung-unta.md",
+      "title": "Konspirasi Burung Unta dan Jam Dinding di Ruang Tunggu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.288518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-cabai.md",
+      "title": "Ketika Jam Dinding dan Cabai Menjadi Alasan Kiamat Kecil di Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.288518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-catatan-kecil.md",
+      "title": "Kasus Hilangnya Jam Dinding Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.289509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-cegukan.md",
+      "title": "Misteri Cegukan Tak Kunjung Usai dan Jam Dinding yang Mengatur Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.289509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sebuah Jam Dinding dan Rahasia di Balik Peta Middle-earth",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.290429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-cerita-pendek.md",
+      "title": "Jam Dinding di Ruang Rapat Pegawai Negeri",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.290916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-cerobong-asap.md",
+      "title": "Konspirasi Waktu dan Asap di Rumah Kecil Tepi Kota",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.290916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Waktu yang Tidak Tepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.291918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-danau.md",
+      "title": "Misteri Jam Dinding di Tepi Danau",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.291918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-daur-ulang.md",
+      "title": "Jam Dinding dan Revolusi Daur Ulang yang Tak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.293006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-desain-font.md",
+      "title": "Konspirasi Font Helvetica dan Jam Dinding Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.293006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-desain-logo.md",
+      "title": "Dilema Logo dan Waktu yang Selalu Tertunda",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.293928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-dinding-tembok.md",
+      "title": "Misteri Jam Dinding dan Konspirasi Tembok",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.293928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-donasisumbangan.md",
+      "title": "Jam Dinding Amal dan Misteri Tik Tik Tik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.294885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-dosen-filsafat.md",
+      "title": "Jam Dinding yang Menghitung Kebahagiaan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.295372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-drama-berseri.md",
+      "title": "Jam Dinding dan Rahasia Episode yang Hilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.295372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-drama-sekolah.md",
+      "title": "Jam Dinding yang Lari dari Drama",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.296374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-drum-alat-musik.md",
+      "title": "Misi Rahasia Jam Dinding dan Drum",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.296374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ekonomi-global.md",
+      "title": "Jam Dinding dan Teori Konspirasi Ekonomi Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.297448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ensiklopedia.md",
+      "title": "Misteri Jam Dinding dan Ensiklopedia yang Terlupakan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.297854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-es-krim.md",
+      "title": "Waktu Es Krim dan Lomba yang Tak Berujung",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.297854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-es-teh.md",
+      "title": "Konspirasi Jam Dinding dan Es Teh di Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.298743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-etalase-toko.md",
+      "title": "Jam Dinding yang Menemukan Jati Diri",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.298743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-fairytaledongeng.md",
+      "title": "Jam Dinding dan Rahasia di Balik Dongeng Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.299675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-fans-club.md",
+      "title": "Klub Jam Dinding dan Misi Waktu yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.299675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.299675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-film-berbiaya-murah.md",
+      "title": "Jam Dinding di Balik Layar Film Murahan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.301065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-film-kartun.md",
+      "title": "Waktu yang Tak Pernah Tepat di Sinema Animasi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.301065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-firaun-mesir.md",
+      "title": "Konspirasi Waktu di Pasar Giza",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.302508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-fosil.md",
+      "title": "Misteri Fosil dan Jam Dinding yang Tak Pernah Berdetak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.302508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-funitur-jenis-baru.md",
+      "title": "Jam Dinding dan Sofa yang Memicu Revolusi Sosial",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.303590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-galaksi-bintang.md",
+      "title": "Jam Dinding yang Mengukur Waktu Galaksi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.303590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-game-komputer.md",
+      "title": "Petualangan Jam Dinding yang Tidak Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.304624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-gang-kecil.md",
+      "title": "Sekumpulan Jam Dinding dan Gang Kecil",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.304624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-garam-himalaya.md",
+      "title": "Jam Dinding dan Garam Himalaya dalam Perburuan Resep Rahasia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.304624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-gas-mulia.md",
+      "title": "Eksperimen Waktu dan Gas Mulia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.305648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gaun-malam.md",
+      "title": "Gaun Malam, Jam Dinding, dan Konspirasi Gala Tahunan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.305648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gaya-hidup-alternatif.md",
+      "title": "Klub Jam Dinding dan Revolusi Waktu di Ruang Tamu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.306673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-gaya-potongan-rambut.md",
+      "title": "Salon Waktu dan Jam yang Terlambat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.306673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gedung-bertingkat.md",
+      "title": "Jam Dinding di Lantai Ke-47",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.307765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun dan Jam Dinding yang Tergesa-gesa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.307765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-geografi.md",
+      "title": "Misteri Jam Dinding di Desa Bujur Timur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.308789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-gerakan-lambat.md",
+      "title": "Kecepatan Waktu dan Misteri Klub Pengamat Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.308789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gerhana-bulan.md",
+      "title": "Jam Dinding yang Terjebak di Tengah Gerhana",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.308789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gerimis.md",
+      "title": "Jam Dinding yang Membingungkan di Tengah Gerimis",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.310021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-gitar.md",
+      "title": "Konser Akbar Jam Dinding dan Duka Gitar yang Terlupakan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.310021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-golf-atau-olahraga-mahal-lain.md",
+      "title": "Rahasia Klub Golf Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.311282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gosip-selebriti.md",
+      "title": "Ketika Jam Dinding Menjadi Alibi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.312437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gunung-berapi.md",
+      "title": "Misteri Jam Dinding dan Gunung Berapi yang Menolak Meletus",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.312931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-halilintar.md",
+      "title": "Kehebohan Jam Dinding dan Halilintar di Tengah Malam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.313447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-halte-bus.md",
+      "title": "Jam Dinding yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.313447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-hantu.md",
+      "title": "Jam Dinding di Balik Misteri Hantu Pukul Tiga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.313447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-harapan.md",
+      "title": "Jam Dinding di Toko Harapan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.314848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-harmonika.md",
+      "title": "Konser Waktu di Toko Jam Pak Guntoro",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.314848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-harta-karun.md",
+      "title": "Jam Tiga dan Perburuan Harta yang Tidak Ada",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.316291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-helm.md",
+      "title": "Jam Dinding dan Helm di Balik Misteri Kantor Perpajakan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.316805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-hewan-purba.md",
+      "title": "Jam Dinding dan Rahasia Fosil Ayam Raksasa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.316805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-hujan-es.md",
+      "title": "Misteri Jam Dinding dan Hujan Es di Musim Panas",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.317721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-hukum-fisika.md",
+      "title": "Jam Dinding dan Hukum Entropi yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.317721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Jam Dinding Menjadi Guru Bahasa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.318696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-hutan-lebat.md",
+      "title": "Rahasia Jam Dinding di Tengah Hutan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.318696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-hutan-yang-lebat.md",
+      "title": "Jam Dinding dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.318696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ikan-asin.md",
+      "title": "Teka-Teki Jam Dinding dan Ikan Asin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.320180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ikan-hias.md",
+      "title": "Misteri Jam Dinding dan Klub Rahasia Pecinta Ikan Hias",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.320656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ikan-hiu.md",
+      "title": "Operasi Rahasia Jam Dinding dan Kolam Hiu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.321140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-ikan-mas.md",
+      "title": "Misteri Waktu yang Terjebak dalam Akuarium",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.321619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-isi-dompet.md",
+      "title": "Jam Dinding dan Isi Dompet yang Mengubah Takdir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.322111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-isi-kulkas.md",
+      "title": "Komedi Seorang Detektif dan Misteri Isi Kulkas",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.322111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-isyarat-tangan.md",
+      "title": "Jam Dinding dan Rahasia Pergerakan Tangan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.323113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-iuran-warga.md",
+      "title": "Jam Dinding dan Iuran yang Menghancurkan Logika",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.323113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-jalan-buntu.md",
+      "title": "Jam Dinding yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.323113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-jasa-pencucian.md",
+      "title": "Satu Hari di Jasa Pencucian dengan Jam Dinding yang Tak Pernah Salah Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.324722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.324722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-joged-dangdut.md",
+      "title": "Misteri Jam Dinding dan Joget Dangdut dalam Kompetisi Tari",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.325752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-junk-food.md",
+      "title": "Penemuan Revolusioner di Dunia Junk Food",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.326801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kabut-tebal.md",
+      "title": "Kabut Tebal dan Jam Dinding yang Tak Berdaya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.327314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kacamata-baca.md",
+      "title": "Strategi Menaklukkan Seminar Menggunakan Jam Dinding dan Kacamata Baca",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.327314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kacamata.md",
+      "title": "Rahasia Besar di Balik Jam Dinding dan Kacamata",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.328347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kaligrafi.md",
+      "title": "Waktu yang Tergores Indah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.328347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kamus.md",
+      "title": "Jam Dinding dan Kamus yang Menentukan Nasib",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.329652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kantin-sekolah.md",
+      "title": "Ketika Jam Dinding Menjadi Sumber Konflik Kantin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.330260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kantong-baju.md",
+      "title": "Kantong Ajaib dan Jam Dinding yang Hampir Selalu Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.330794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kapal-karam.md",
+      "title": "Misteri Jam Dinding Kapal Karam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.331357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kapal-pesiar.md",
+      "title": "Jam Dinding yang Terlambat ke Kapal Pesiar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.331357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kapal-selam.md",
+      "title": "Operasi Jam Dinding dalam Kapal Selam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.332297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-karakter-NPC.md",
+      "title": "Jam Dinding dan Misteri Tugas Abadi di Kantor NPC",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.332297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kaset-pita.md",
+      "title": "Misteri Jam Dinding dengan Kaset Pita yang Tak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.333641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-keadaan-distopia.md",
+      "title": "Kekacauan Terjadwal di Era Jam yang Tak Berdetik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.333641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-keadaan-utopia.md",
+      "title": "Jam Dinding dan Revolusi Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.334555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kebahagiaan.md",
+      "title": "Konspirasi Jam Dinding dan Kebahagiaan Abadi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.335067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kebijakan-pajak-baru.md",
+      "title": "Jam Dinding dan Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.335612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kebingungan.md",
+      "title": "Misteri Jam Dinding di Ruang Rapat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.336277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kebosanan.md",
+      "title": "Kejadian Tak Terduga di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.336277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kebun-sayur.md",
+      "title": "Kebun Sayur Paling Tepat Waktu di Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.337382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kecambah.md",
+      "title": "Misteri Jam Dinding yang Suka Menghitung Kecambah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.337382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kedinginan.md",
+      "title": "Jam Dinding dan Musim Dingin yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.338500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kegalauan.md",
+      "title": "Galau di Jam Tiga Lewat Dua Puluh Tiga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.338500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kegiatan-merambah-pantai.md",
+      "title": "Jam Dinding yang Selalu Tepat di Pantai yang Selalu Berubah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.338500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kehabisan-persediaan.md",
+      "title": "Jam Dinding di Toko Kelontong Tersedih",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.339950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kehausan.md",
+      "title": "Jam Dinding dan Kehausan yang Tak Terduga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.339950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kehidupan-santai.md",
+      "title": "Jam Dinding yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.340971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kekenyangan.md",
+      "title": "Waktu, Kekenyangan, dan Masalah yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.340971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kelaparan.md",
+      "title": "Jam Dinding dan Hidangan yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.342239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kelelawar.md",
+      "title": "Konspirasi Jam Dinding dan Kelelawar di Malam Jumat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.342816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kelomanghermit-crab.md",
+      "title": "Misteri Jam Dinding dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.343380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kendang-alat-musik.md",
+      "title": "Jam Dinding Menentukan Takdir Kendang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.343998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kepanasan.md",
+      "title": "Jam Dinding yang Bertahan di Tengah Kekacauan Tropis",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.344784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kepiting.md",
+      "title": "Kepiting, Jam Dinding, dan Konspirasi Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.344784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Waktu dan Kerang Bertemu di Restoran Pinggir Laut",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.345786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-keripik.md",
+      "title": "Misteri Keripik dan Jam Dinding di Kantor Kelurahan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.345786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kerupuk.md",
+      "title": "Konspirasi di Balik Jam Dinding dan Kerupuk",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.346888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kesepian.md",
+      "title": "Waktu yang Terjebak di Dapur Kecil",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.347443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kisah-petualangan.md",
+      "title": "Petualangan Jam Dinding dan Misteri Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.347443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kliping-berita.md",
+      "title": "Jam Dinding, Kliping Berita, dan Misteri di Ruang Tunggu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.348375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-koboi.md",
+      "title": "Duel Jam Dinding di Kota Tanpa Detik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.348938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-koleksi-perangko.md",
+      "title": "Klub Jam Dinding dan Perangko yang Menolak Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.349487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kombinasi-warna.md",
+      "title": "Klub Jam Dinding dan Teori Konspirasi Warna",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.349487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-komputer-kuantum.md",
+      "title": "Jam Dinding dan Komputer Kuantum di Balik Perpustakaan Kota",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.349487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kopi-instan.md",
+      "title": "Misteri Jam Dinding dan Kopi Instan di Ruang Rapat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.350791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kosmetik.md",
+      "title": "Waktu dan Lipstik: Sebuah Skandal di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.350791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kota-bawah-tanah.md",
+      "title": "Jam Dinding dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.352122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kriteria-barang-mewah.md",
+      "title": "Seminar Barang Mewah: Revolusi Eksklusivitas Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.352527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kuda-terbang.md",
+      "title": "Kuda Terbang dan Jam Dinding yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.353033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kuliner-ekstrim.md",
+      "title": "Restoran Waktu dan Menu Tanpa Ampun",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.353033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kunang-kunang.md",
+      "title": "Saat Jam Dinding dan Kunang-Kunang Menjadi Alasan Warga Desa Tidak Tidur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.353949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-kura-kura.md",
+      "title": "The Kura-Kura Conundrum",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.353949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-kursi-yg-nyaman.md",
+      "title": "Misteri Jam Dinding Dan Kursi Yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.354951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lagu-pengantar-tidur.md",
+      "title": "Kelas Menyanyi di Jam yang Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.354951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lampu-hemat-energi.md",
+      "title": "Rencana Jam Dinding dan Lampu Hemat Energi yang Gagal Total",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.354951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lapangan-kosong.md",
+      "title": "Jam Dinding di Lapangan Kosong",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.356326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lauk-pauk.md",
+      "title": "Jam Dinding dan Lauk Pauk dalam Perang Dapur yang Absurd",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.356843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-laut-dalam.md",
+      "title": "Kronometer Selam dan Misteri Kedalaman",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.357411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-lelucon.md",
+      "title": "Ketika Jam Dinding Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.357920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-lemari-besi.md",
+      "title": "Misteri Jam Dinding dan Lemari Besi yang Tak Mau Terbuka",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.358636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-libur-panjang.md",
+      "title": "Libur Panjang dan Jam Dinding yang Terlalu Jujur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.358636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lorong-bawah-tanah.md",
+      "title": "Jam Dinding dan Lorong Misteri Stasiun Kereta Bawah Tanah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.358636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lukisan-abstrak.md",
+      "title": "Misteri Waktu dan Seni yang Terjebak di Galeri Hening",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.360098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lukisan-gua.md",
+      "title": "Jam Dinding yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.360098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Jam Dinding: Kasus Klub Renang Terlantar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.360098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-lupa.md",
+      "title": "Ketika Jam Dinding Menentukan Hidup dan Lupa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.361456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-makan.md",
+      "title": "Makan Siang di Antara Detik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.361456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-makanan-fermentasi.md",
+      "title": "Jam Dinding dan Rahasia Fermentasi di Balik Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.362462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mandi.md",
+      "title": "Waktu Adalah Sabun yang Licin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.362462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-manusia-masa-depan.md",
+      "title": "Waktu yang Selalu Tertinggal Lima Menit",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.363392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-manusia-purba.md",
+      "title": "Waktu yang Terjebak di Gua",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.363898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-marketing.md",
+      "title": "Revolusi Jam Dinding dan Strategi Marketing yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.363898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-martabak.md",
+      "title": "Konspirasi Jam Dinding dan Martabak di Ruang Tamu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.364899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mata-uang-kuno.md",
+      "title": "Misteri Jam Dinding yang Tak Ramah Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.364899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-matahari-terbenam.md",
+      "title": "Jam Dinding yang Mengatur Jadwal Matahari",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.364899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-matahari-terbit.md",
+      "title": "Jam Dinding Terakhir dan Matahari yang Tertawa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.366330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-matematika.md",
+      "title": "Klub Jam Dinding dan Teori Bilangan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.366778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-memasak.md",
+      "title": "Resep Rahasia yang Mengatur Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.366778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-membaca-terbalik.md",
+      "title": "Misteri Jam Dinding dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.367780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-membaca.md",
+      "title": "Misteri Jam Dinding yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.368184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-mengantuk.md",
+      "title": "Jam Dinding yang Melawan Kantuk",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.368184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-mengetik.md",
+      "title": "Jam Dinding dan Ketikan Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.369186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-menguap-ngantuk.md",
+      "title": "Jam Dinding yang Menghitung Dosa Tidur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.369186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-mental-baja.md",
+      "title": "Detik-Detik Menuju Seminar Kiamat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.369186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mikroskop.md",
+      "title": "Misteri Waktu yang Terlupakan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.370645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mimpi-buruk.md",
+      "title": "Jam Dinding Yang Membenci Konferensi Pagi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.370645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mimpi.md",
+      "title": "Jam Dinding Berhenti Saat Tidur Beraksi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.372036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-miniatur-hewan-plastik.md",
+      "title": "Petualangan Jam Dinding dan Kebun Miniatur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.372036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-minuman-non-alkohol.md",
+      "title": "Klub Jam dan Sirup Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.373037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-minuman-soda.md",
+      "title": "Dilema Kronologis di Toko Minuman Soda",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.374225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-minyak-angin.md",
+      "title": "Seminar Jam Dinding dan Minyak Angin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.374225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT yang Membuat Jam Dinding Terlambat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.375229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-msg-monosodium-glutamat.md",
+      "title": "Misteri Jam Dinding di Restoran Rasa Jamur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.375229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-mumi-mesir.md",
+      "title": "Misteri Waktu dan Mumi Sultan Ramses",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.376181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-musik-instrumental.md",
+      "title": "Konser Jam Dinding di Tengah Kegilaan Kota",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.376763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-musim-gugur.md",
+      "title": "Misteri Jam Dinding yang Terobsesi dengan Daun Kering",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.377332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-nada-musik.md",
+      "title": "Simfoni Waktu untuk Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.377904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-nafsu-makan.md",
+      "title": "Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.377904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-nasi.md",
+      "title": "Misteri Kecil di Kantin dan Jam Dinding yang Tertunda",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.377904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-naskah-kuno.md",
+      "title": "Misteri Jam Dinding dan Manuskrip yang Tak Terjamah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.379616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-nelayan.md",
+      "title": "Kronik Jam Dinding Nelayan dan Misteri Waktu yang Hilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.380121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-nostalgia.md",
+      "title": "Jam Dinding dan Kenangan Simpanan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.381027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-novel-klasik.md",
+      "title": "Misteri Jam Dinding dan Kebiasaan Konyol Pembaca Klasik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.381513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Jam Dinding Berdetik Terlalu Cepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.382016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-obat-nyamuk.md",
+      "title": "Pertandingan Epik Antara Jam Dinding dan Asap Obat Nyamuk",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.382016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-olahraga-tinju.md",
+      "title": "Misteri Jam Dinding dalam Turnamen Tinju",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.383236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-otak-yang-cerdas.md",
+      "title": "Persekongkolan Waktu di Balik Dinding Kantor",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.383655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Landak dan Jam Dinding yang Tak Pernah Berdetak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.384207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-papan-reklame.md",
+      "title": "Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.384207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-paracetamol.md",
+      "title": "Jam Dinding dan Paracetamol yang Terjebak dalam Waktu Kritis",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.385201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pasar-tradisional.md",
+      "title": "Misteri Jam Dinding di Pasar Pagi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.385201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pedang-plastik.md",
+      "title": "Duel Epik di Ruang Tamu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.386133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pejalan-kaki.md",
+      "title": "Jam Dinding dan Misteri Langkah Kaki",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.386133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pelangi-sore.md",
+      "title": "Rahasia Jam Dinding yang Tak Pernah Terlambat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.387205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pembaca-berita.md",
+      "title": "Jam Dinding yang Tepat Waktu Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.387205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-penemuan-bersejarah.md",
+      "title": "Misteri Jam Dinding yang Tak Pernah Berdetak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.388716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pengetahuan-trivia.md",
+      "title": "Misteri Jam Dinding yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.389221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-penggemukan-ternak.md",
+      "title": "Revolusi Penggemukan Ternak dan Jam Dinding Digital",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.389752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-penghuni-apartemen.md",
+      "title": "Misteri Jam Dinding dan Penghuni Blok C",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.390250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-penghuni-gua.md",
+      "title": "Jam Dinding dan Keajaiban Penghuni Gua",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.390810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-penjual-kaki-lima.md",
+      "title": "Jam Dinding Penjual dan Misi yang Menggelikan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.391361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-penyakit-karangan.md",
+      "title": "Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.391361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-penyu.md",
+      "title": "Misteri Jam Dinding Yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.392498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-perang-makanan.md",
+      "title": "Jam Dinding dan Revolusi Spaghetti",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.392994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-perayaan-tahun-baru.md",
+      "title": "Jam Dinding Terakhir di Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.393608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perbaikan-jalan.md",
+      "title": "Konspirasi Jam Dinding dan Lubang Aspal",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.394164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-perbaikan-rumah.md",
+      "title": "Proyek Jam Dinding dan Ilusi Kehebatan Tukang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.394660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jam Dinding dan Misteri Jalan yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.395187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perikanan.md",
+      "title": "Rahasia Jam Dinding di Kantor Perikanan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.395187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perisa-makanan-buatan.md",
+      "title": "Jam Dinding dan Misteri Rasa Stroberi Abadi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.395187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perjalaman-antariksa.md",
+      "title": "Jam Dinding Kapal Luar Angkasa dan Konspirasi Waktu yang Kacau",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.396693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perjalanan-darat.md",
+      "title": "Perjalanan Tak Terduga Menuju Jam Dinding Terbaik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.396693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-perjalanan-laut.md",
+      "title": "Misteri Kapal dan Jam Dinding yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.397694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-perjalanan-udara.md",
+      "title": "Waktu Terbang dalam Kelebihan Bagasi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.398287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-permainan-kartu.md",
+      "title": "Jam Dinding yang Menyiksa Kesabaran",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.398831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-permainan-sulap.md",
+      "title": "Trik Sulap Jam Dinding yang Nyaris Membawa Bencana",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.399382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-permainan-ular-tangga.md",
+      "title": "Mimpi Besar Jam Dinding dan Ular Tangga di Kantor Desa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.399939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-permen-coklat.md",
+      "title": "Misteri Jam Dinding dan Coklat yang Terlalu Manis untuk Jadi Kebetulan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.400486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-permen-rasa-baru.md",
+      "title": "Sebuah Jam Dinding yang Menciptakan Revolusi Permen",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.400486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-persaingan-antar-kementrian.md",
+      "title": "Jam Dinding dan Drama Kementerian",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.401697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-persilangan-hewan-antar-spesies.md",
+      "title": "Jam Dinding dan Kebun Binatang Eksperimental",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.401697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Jam Dinding dan Tumbuhan Persilangan yang Menunggu Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.401697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pesawat-antik.md",
+      "title": "Tik Tok di Balik Mesin Pesawat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.403180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pesta-tidak-jelas.md",
+      "title": "Jam Dinding dan Pesta yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.403767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-peta-dunia.md",
+      "title": "Konspirasi Jam Dinding dan Peta Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.403767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-petir-menyambar.md",
+      "title": "Misteri Jam Dinding dan Petir yang Tidak Mau Kompromi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.404769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-piano.md",
+      "title": "Simfoni Jam Dinding dan Piano",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.405769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pikiran.md",
+      "title": "Jam Dinding Dalam Pikiran yang Berisik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.405769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pintu-gerbang.md",
+      "title": "Jam Dinding dan Misteri Pintu Gerbang yang Mengunci Diri Sendiri",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.406769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-piring-terbang.md",
+      "title": "Misteri Jam Dinding dan Piring Terbang di Balik Kedai Kopi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.407769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pisau.md",
+      "title": "Ketika Jam Dinding Adalah Saksi Mata",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.407769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pistol-air.md",
+      "title": "Duel Air dan Waktu di Toko Barang Antik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.408770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pizza.md",
+      "title": "Misteri Jam Dinding dan Pizza yang Hampir Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.409770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-plester-luka.md",
+      "title": "Kejadian Aneh di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.409770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pohon-tertinggi.md",
+      "title": "Misteri Jam Dinding dan Pohon Tertinggi di Desa Klokwo",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.410770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-politik-nasional.md",
+      "title": "Jam Dinding dan Konspirasi Politik yang Tertunda",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.410770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-pomade.md",
+      "title": "Misteri Jam Dinding yang Berdetak dengan Gaya Rambut Licin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.411771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-poster-pengumuman.md",
+      "title": "Pengumuman yang Mengubah Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.412710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-printer-makanan-3D.md",
+      "title": "Jam Dinding dan Printer Makanan 3D yang Memicu Revolusi Kantin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.412710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-procrastination.md",
+      "title": "Ketika Jam Dinding Menjadi Saksi Penundaan Terbesar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.413768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-protein-shake.md",
+      "title": "Jam Dinding dan Protein Shake: Sebuah Revolusi Waktu yang Kesehatan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.414293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-pupuk-kandang.md",
+      "title": "Jam Dinding dan Pupuk Kandang dalam Kompetisi Waktu Tercepat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.414293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-putri-duyung.md",
+      "title": "Jam Dinding dan Putri Duyung: Sebuah Kisah Logis (Hampir)",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.414293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rakit.md",
+      "title": "Operasi Penyelamatan Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.415940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Jam Dinding di Balik Simpang Jalan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.416938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-rambut-palsu.md",
+      "title": "Konspirasi Jam Dinding dan Rambut Palsu di Balik Lomba Tari Salsa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.417445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ramuan-minuman.md",
+      "title": "Jam Dinding dan Ramuan Minuman di Toko Antik Pak Tulus",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.417445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ransum-makanan.md",
+      "title": "Jam Dinding dan Ransum di Balik Persekutuan Rahasia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.417445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-rasa-malas.md",
+      "title": "Jam Dinding dan Misteri Malasnya Sebuah Kota",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.418942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rasa-penasaran.md",
+      "title": "Misteri Jam Dinding yang Tak Terganggu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.420144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rasi-bintang.md",
+      "title": "Konspirasi Jam Dinding dan Klub Astrologi Rahasia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.420144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rawa-yang-seram.md",
+      "title": "Misteri Jam Dinding di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.421072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rejeki-nomplok.md",
+      "title": "Jam Dinding yang Tak Mau Diam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.421072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-reklamasi-pantai.md",
+      "title": "Jam Dinding dan Pantai yang Tidak Pernah Mengerti Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.421991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-rempah-rempah.md",
+      "title": "Resep Rahasia Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.422495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rental-kendaraan-aneh.md",
+      "title": "Jam Dinding dan Rental Kendaraan Aneh di Tengah Kekacauan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.423095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-resep-nenek.md",
+      "title": "Rahasia Jam Dinding dan Resep Warisan Nenek",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.423095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-restoran.md",
+      "title": "Restoran Jam Tertunda",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.424584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ribuan-akun-gmail.md",
+      "title": "Investigasi Jam Dinding dan Ribuan Gmail",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.424584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-robot.md",
+      "title": "Jam Dinding yang Mencatat Waktu untuk Robot yang Gagal Paham",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.425514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rumah-kosong.md",
+      "title": "Jam Dinding dan Rahasia Rumah Kosong",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.426011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-rusa.md",
+      "title": "Jam Dinding Pukul Tujuh Belas dan Rusa yang Bingung",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.426011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sambal-pedas.md",
+      "title": "Sambal Pedas Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.426925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kisah Ninja yang Terjebak Dalam Waktu (Secara Harfiah)",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.426925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sarung-tangan.md",
+      "title": "Jam Dinding Sarung Tangan dan Teori Waktu yang Licin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.426925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-science-fiction.md",
+      "title": "Operasi Jam Dinding dan Anomali Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.428408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sejarah.md",
+      "title": "Kronologi Kericuhan Klub Sejarah dan Dilema Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.428408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sekolah-bagi-calon-supervillain.md",
+      "title": "Jam Dinding dan Akademi Supervillain",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.429231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-selfie.md",
+      "title": "Ketika Jam Dinding Menjadi Penentu Selfie Terbaik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.429231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-semak-belukar.md",
+      "title": "Misteri Jam Dinding di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.430191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-semboyan-perusahaan.md",
+      "title": "Jam Dinding dan Semboyan Perusahaan di Tengah Kekacauan Konferensi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.431000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-senapan-mainan.md",
+      "title": "Kejadian di Balik Jam Dinding dan Senapan Mainan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.431000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-seniman-jalanan.md",
+      "title": "Jam Dinding dan Konspirasi Kapur Warna-Warni",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.432001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Jam Dinding dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.432001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sepatu-roda.md",
+      "title": "Klub Sepatu Roda dan Jam Dinding yang Menentukan Nasib",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.432001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.433445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-serangan-hama.md",
+      "title": "Jam Dinding dan Persekongkolan Tikus Pengatur Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.433445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-serangga.md",
+      "title": "Waktu dan Kecil-Kecilan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.433445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-siaran-radio.md",
+      "title": "Pertemuan Rahasia Klub Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.434888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sinar-laser.md",
+      "title": "Misteri Jam Dinding dan Konferensi Laser Internasional",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.435447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-singkongubi.md",
+      "title": "Dilema Jam Dinding dan Singkong yang Terlupakan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.435447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sinyal-asap.md",
+      "title": "Konspirasi Jam Dinding dan Sinyal Asap di Desa Tanpa WiFi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.436359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sirkus.md",
+      "title": "Tuan Penjaga Waktu dan Sirkus yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.436359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sistem-operasi-DOS.md",
+      "title": "Jam yang Selalu Salah di Kantor IT Paling Aneh",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.436359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sketsa-wajah.md",
+      "title": "Kejadian Aneh di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.437779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-skripsi-mahasiswa.md",
+      "title": "Jam Dinding yang Menakar Waktu Skripsi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.437779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-soto-jenis-baru.md",
+      "title": "Jam Dinding dan Keajaiban Soto Kunyit Masam",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.437779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sound-effects.md",
+      "title": "Konspirasi Jam Dinding dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.439195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-spidol-warna.md",
+      "title": "Misteri Jam Dinding dan Spidol Warna di Ruang Rapat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.439195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Jam Dinding dan Studi Tur yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.440208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing dan Jam Dinding yang Selalu Berdetik Dua Kali",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.440731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-suara-bising.md",
+      "title": "Perang Jam Dinding dan Kecemasan Tetangga",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.441225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-suara-jangkrik.md",
+      "title": "Misteri Seminar Jam Dinding dan Jangkrik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.441736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sumber-energi.md",
+      "title": "Jam Dinding dan Krisis Energi Kota Kecil",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.441736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sumpit.md",
+      "title": "Jam Dinding dan Sumpit dalam Kasus Restoran yang Membingungkan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.441736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-sungai.md",
+      "title": "Misteri Waktu yang Mengalir",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.443294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-sunyi-senyap.md",
+      "title": "Keheningan yang Berisik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.443294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-supermarket.md",
+      "title": "Supermarket dan Jam Dinding yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.444499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-supernova-bintang.md",
+      "title": "Jam Dinding di Tengah Supernova",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.444499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-surat-dalam-botol.md",
+      "title": "Misteri Waktu dan Pesan dalam Botol",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.445446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-surplus-panen.md",
+      "title": "Panen Waktu di Desa Jamberkah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.445446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-suvenir-wisata.md",
+      "title": "Misteri Jam Dinding di Toko Suvenir Pinggir Laut",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.446385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-taman-bunga-liar.md",
+      "title": "Jam Dinding yang Selalu Tepat di Taman yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.446385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tambak-ikan.md",
+      "title": "Jam Dinding dan Tambak Rahasia Ikan Puyau",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.446385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tanaman-karnivora.md",
+      "title": "Jam Dinding dan Tanaman yang Lapar",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.447387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tanaman-langka.md",
+      "title": "Jam Dinding dan Tanaman yang Memulai Perang Dingin",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.447387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Jam Dinding dan Tanaman GMO yang Mengubah Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.448767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tanda-baca-tambahan.md",
+      "title": "Detektif, Jam Dinding, dan Misteri Tanda Baca",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.449264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tanda-tangan.md",
+      "title": "Tanda Tangan Waktu di Kantor Notaris Kronometrik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.449264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tarian-hujan.md",
+      "title": "Tari Hujan dan Jam Dinding yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.450266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tas-belanja.md",
+      "title": "Perburuan Jam Dinding di Toko Serba Ada",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.450737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tata-bahasa.md",
+      "title": "Jam Dinding dan Seminar Tata Bahasa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.451263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-teka-teki.md",
+      "title": "Klub Jam Dinding dan Misteri yang Tak Berdetik",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.451263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-telegram.md",
+      "title": "Telegram Rahasia Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.452207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-telepati.md",
+      "title": "Jam Dinding Di Kepala Pak Edi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.452207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-telur-mata-sapi.md",
+      "title": "Seminar Jam Dinding dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.453298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tenaga-nuklir.md",
+      "title": "Jam Dinding Nuklir dan Konspirasi Teh Pagi",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.453918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-teropong.md",
+      "title": "Detektif Jam Dinding dan Misteri Teropong Hilang",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.454775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tersandung.md",
+      "title": "Lomba Lari dan Jam Dinding Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.454775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tidur.md",
+      "title": "Jam Dinding Tercepat di Dunia",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.455686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-toko-buku-loak.md",
+      "title": "Misteri Jam Dinding di Toko Buku Loak",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.456209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tokoh-figuran.md",
+      "title": "Misteri Jam Dinding di Kantor Penyewaan Kostum",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.456209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Mengetik Takdir di Aplikasi Kantor: Sebuah Komedi Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.457301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-traktiran.md",
+      "title": "Perjamuan Waktu yang Menghancurkan Dompet",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.457936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-traktor.md",
+      "title": "Traktor dan Jam Dinding yang Memicu Perdebatan Desa",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.458423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-trenggiling.md",
+      "title": "Trenggiling dan Jam Dinding di Balik Misteri Kantor Pos",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.458920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tulisan-sandi.md",
+      "title": "Jam Dinding yang Menghitung Mundur Keabsurdan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.459425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-turis-dari-planet-lain.md",
+      "title": "Ekskursi Planet Selasa dan Jam Dinding Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.459924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-udara-pegunungan.md",
+      "title": "Misteri Jam Dinding dan Seminar Pernafasan",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.460457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-ukiran-tangan.md",
+      "title": "Misteri Jam Dinding dan Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.460457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-vampir.md",
+      "title": "Jam Dinding yang Dicurigai",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.461628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-vitamin-C.md",
+      "title": "Waktu yang Terjebak dalam Jeruk",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.462022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-waktu.md",
+      "title": "Jam Dinding dan Misteri Waktu yang Berputar Mundur",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.462536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-warung-pojok.md",
+      "title": "Jam Dinding yang Selalu Tepat dan Warung Pojok Misterius",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.463036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Jam Dinding dan Misteri Lembur di Hari Purnama",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.463585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-wisata-alam.md",
+      "title": "Jam Dinding di Atas Bukit",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.464099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-wisata-kota.md",
+      "title": "Wisata Kota yang Terjebak Waktu",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.464596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-zebra.md",
+      "title": "Zebra di Balik Jam Dinding",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.464596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-zombie.md",
+      "title": "Jam Dinding yang Menentukan Hari Kiamat",
+      "path": "chatgpt/benda/Jam Dinding/Jam-Dinding-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:44.465598+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1801,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1801,
+  "lastUpdated": "2025-05-09T03:21:47.116378+00:00"
+}

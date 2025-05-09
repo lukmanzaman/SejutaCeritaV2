@@ -1,0 +1,3526 @@
+{
+  "name": "Kunci Gembok",
+  "path": "chatgpt/benda/Kunci Gembok",
+  "files": [
+    {
+      "name": "Kunci-Gembok-Ayam.md",
+      "title": "Misteri Kunci Gembok dan Ayam yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.759403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Balon-Udara.md",
+      "title": "Teka-Teki Kunci Gembok dan Balon Udara",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.759403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Kunci Gembok yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.760646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Bantal-Guling.md",
+      "title": "Konspirasi Gembok dan Restu Bantal Guling",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.760646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Kunci Gembok Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.761648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Bawang-Putih.md",
+      "title": "Misteri Gembok dan Aroma Bawang Putih",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.761648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Bebek.md",
+      "title": "Misteri Kunci Gembok dan Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.761648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Beras.md",
+      "title": "Misteri Beras dan Kunci Gembok di Pasar Tradisional",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.762943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Botol-Kaca.md",
+      "title": "Misteri Kunci Gembok dan Botol Kaca di Kantor Pinjaman",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.763324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Buku-Catatan.md",
+      "title": "Misteri Kunci Gembok dan Catatan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.763324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Bunga-Mawar.md",
+      "title": "Misteri Kunci Gembok dan Mawar yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.764204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Cendol.md",
+      "title": "Misteri Gembok yang Membeku di Warung Cendol",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.765080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Cermin.md",
+      "title": "Misteri Kunci Gembok di Depan Cermin",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.765080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Cokelat-Batangan.md",
+      "title": "Misteri Gembok Rasa Cokelat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.766082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.766082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu, Kunci Gembok, dan Misteri Pesta Pernikahan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.767129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Donat.md",
+      "title": "Misteri Kunci Gembok dan Donat yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.767663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Drama-Radio.md",
+      "title": "Misteri Kunci Gembok dan Drama Radio yang Tak Pernah Mengudara",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.767663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Ember-air.md",
+      "title": "Misteri Ember Air dan Kunci Gembok yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.768533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Gamelan.md",
+      "title": "Simfoni di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.768533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Gelas.md",
+      "title": "Misteri Gelas yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.769422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Gudang.md",
+      "title": "Misteri Kunci Gembok dan Gudang yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.769422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Halaman-rumah.md",
+      "title": "Misteri Kunci Gembok dan Halaman Rumah Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.769422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Ikan-tuna.md",
+      "title": "Misteri Kunci Gembok dan Ikan Tuna di Pasar Ikan Pak Tarjo",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.770424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Kunci Gembok yang Sebenarnya Tidak Penting",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.770424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Jam-Dinding.md",
+      "title": "Misteri Besar Jam Dinding dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.771638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Jendela.md",
+      "title": "Misteri Kunci Gembok dan Jendela yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.772030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Jeruk.md",
+      "title": "Misteri Jeruk dan Kunci Gembok di Pasar Minggu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.772030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kacang.md",
+      "title": "Misteri Kunci Gembok dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.772030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Kalkulator.md",
+      "title": "Misteri Kalkulator dan Kunci Gembok di Balik Toko Kunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.773032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kambing.md",
+      "title": "Misteri Kunci Gembok dan Kambing yang Tidak Pernah Dijelaskan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.773032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Kasur.md",
+      "title": "Misteri Kunci Gembok dan Kasur Hotel Nomor Dua Belas",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.774333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kebun-binatang.md",
+      "title": "Misteri Kunci Gembok di Kebun Binatang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.774333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Keju.md",
+      "title": "Misteri Kunci Gembok dan Keju Meleleh",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.774333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi dan Kunci yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.775801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Kentang-Goreng.md",
+      "title": "Misteri Kunci Gembok dan Kentang Goreng",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.775801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Kerajinan-tangan.md",
+      "title": "Klub Gembok dan Papan Kayu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.775801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Keranjang.md",
+      "title": "Misteri Gembok dan Keranjang yang Menguji Akal Sehat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.777213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Kereta-Api.md",
+      "title": "Kunci Gembok Terakhir di Stasiun Tengah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.777690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kertas.md",
+      "title": "Misteri Kunci Gembok dan Kertas yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.777690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kipas-Angin.md",
+      "title": "Misteri Kunci Gembok dan Kipas Angin di Toko Barang Tak Berguna",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.778692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kopi-Bubuk.md",
+      "title": "Misteri Kunci Gembok dan Kopi Bubuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.779193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Korek-Api.md",
+      "title": "Misteri Detektif Klub Korek Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.779193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Kue-lebaran.md",
+      "title": "Misteri Kunci Gembok dan Kue Lebaran yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.779193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Lampu-Minyak.md",
+      "title": "Kunci Gembok dan Lampu Minyak dalam Kasus Misterius di Gudang Tua",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.780195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Lem-Uhu.md",
+      "title": "Kunci Gembok Lem Uhu dan Konspirasi Parkiran Kantor",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.780195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Lilin.md",
+      "title": "Persekutuan Rahasia Kunci Gembok dan Lilin",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.780195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Lonceng.md",
+      "title": "Misteri Kunci Gembok dan Lonceng di Desa Glembuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.781963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Madu-Murni.md",
+      "title": "Misteri Klub Pemecah Kunci dan Keanehan Madu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.782436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Mainan-Anak-anak.md",
+      "title": "Misteri Kotak Mainan yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.782436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Mangga.md",
+      "title": "Rahasia Mangga yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.782436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Meja.md",
+      "title": "Kunci Gembok yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.783731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Menu-sarapan.md",
+      "title": "Kunci Misteri dan Omelet yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.783731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Mie-Instan.md",
+      "title": "Misteri Gembok dan Mie Instan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.783731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Nanas-Kaleng.md",
+      "title": "Kunci Gembok dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.784733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Nyamuk.md",
+      "title": "Nyamuk, Kunci Gembok, dan Misteri yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.784733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Obeng.md",
+      "title": "Misteri Kunci Gembok yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.785940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Oreo.md",
+      "title": "Misteri Kunci Gembok dan Biskuit Oreo yang Terlalu Penting",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.785940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Pakan-Ternak.md",
+      "title": "Misteri Kunci Gembok dan Lumbung yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.786773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Paku.md",
+      "title": "Misteri Kunci Gembok dan Paku yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.786773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Panci.md",
+      "title": "Kunci Gembok dan Panci dalam Kasus yang Memusingkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.786773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Patung.md",
+      "title": "Misteri Patung yang Terlalu Aman",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.787775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Pelelangan.md",
+      "title": "Misteri Lelang Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.788748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Permen-Karet.md",
+      "title": "Misteri Kunci Gembok dan Permen Karet",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.788748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Piring.md",
+      "title": "Misteri Piring Terkunci dan Kunci yang Menghilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.789761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Pisang.md",
+      "title": "Pisang, Kunci Gembok, dan Teori Keamanan Revolusioner",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.789761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Pohon-kelapa.md",
+      "title": "Misteri Kunci Gembok dan Pohon Kelapa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.790951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Roti-Bakar.md",
+      "title": "Roti Bakar Kunci Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.790951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Roti-Tawar.md",
+      "title": "Misteri Kunci Gembok dan Roti Tawar di Balik Lemari Besi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.791761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sabun.md",
+      "title": "Sabun, Kunci Gembok, dan Konspirasi Tukang Ledeng",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.791761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.792763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sapi.md",
+      "title": "Misteri Kunci Gembok dan Sapi yang Sangat Tidak Biasa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.792763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sapu-Lidi.md",
+      "title": "Strategi Kunci Gembok dan Sapu Lidi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.793534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Selai-Kacang.md",
+      "title": "Misteri Kunci Gembok dan Selai Kacang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.793534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Selang-Air.md",
+      "title": "Misteri Kunci Gembok dan Selang Air di Taman Kota",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.793534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Semangka.md",
+      "title": "Misteri Kunci Gembok dan Kompetisi Semangka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.794953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sendok-garpu.md",
+      "title": "Misteri Kunci Gembok dan Sendok Garpu di Restoran Le Grande",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.795510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sepatu.md",
+      "title": "Misteri Kunci yang Tersesat di Sepatu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.795510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sepeda.md",
+      "title": "Misteri Sepeda yang Terkunci Sendiri",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.796512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Setrika.md",
+      "title": "Misteri Kunci Gembok dan Setrika di Balik Pintu Kamar 127",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.796923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sikat-Gigi.md",
+      "title": "Misteri Kunci Gembok dan Sikat Gigi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.796923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sisir.md",
+      "title": "Misteri Sisir yang Menggembok Hati",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.797925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sofa.md",
+      "title": "Misteri Epik di Toko Perabot Bekas",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.797925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Sosis.md",
+      "title": "Misteri Kunci Gembok dan Sosis di Pasar Minggu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.797925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Sprei.md",
+      "title": "Misteri Sprei dan Kunci Gembok dalam Kehidupan Sehari-hari",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.797925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Susu-Kaleng.md",
+      "title": "Misteri Gembok dan Susu Kaleng di Desa Lemuru",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.799560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Tanaman-hias.md",
+      "title": "Teka-Teki Kunci Gembok dan Misteri Tanaman Hias",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.799560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Tas-Sekolah.md",
+      "title": "Misteri Gembok yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.800562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Teh-Hijau.md",
+      "title": "Rahasia Kunci Gembok dan Teh Hijau Sang Detektif",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.800908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Telur-Asin.md",
+      "title": "Misteri Kunci Gembok dan Telur Asin di Toko Serba Ada",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.800908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Tempe-Bacem.md",
+      "title": "Misteri Gembok dan Tempe Bacem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.801796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Terompet.md",
+      "title": "Konspirasi Kunci Gembok dan Simfoni Terompet",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.801796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Kunci Gembok yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.801796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Uang-receh.md",
+      "title": "Uang Receh dan Kunci Gembok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.803248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-Udang-Goreng.md",
+      "title": "Misteri Kunci Gembok dan Udang Goreng yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.803248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Wortel.md",
+      "title": "Misteri Wortel yang Dikunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.804407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-Yoghurt.md",
+      "title": "Misteri Kunci Gembok dan Yoghurt yang Tidak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.804407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-action-figure.md",
+      "title": "Penjahat Misterius dan Kunci Gembok Ajaib",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.805571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-akrobat.md",
+      "title": "Akrobat di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.805571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-akuarium.md",
+      "title": "Kunci Gembok Akuarium dan Rahasia Besar Klub Pecinta Ikan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.806662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-album-foto.md",
+      "title": "Misteri Album Foto dan Kunci Gembok yang Mustahil",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.806662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-alien-miskroskopis.md",
+      "title": "Misteri Gembok dan Alien yang Menyukai Keju",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.806662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-alternatif-dari-internet.md",
+      "title": "Misteri Kunci Gembok dan Alternatif Internet yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.808151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-alun-alun.md",
+      "title": "Misteri Kunci Gembok di Alun-alun Kota",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.808151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-alur-cerita.md",
+      "title": "Misteri Kunci Gembok yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.809319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-anggota-DPR.md",
+      "title": "Kunci Gembok dan Parlemen yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.809850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-angin-ribut.md",
+      "title": "Misteri Kunci Gembok di Tengah Badai",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.809850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-angin.md",
+      "title": "Misteri Kunci Gembok dan Angin yang Suka Ngatur",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.809850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-anjing-laut.md",
+      "title": "Misteri Gembok yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.811219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Kunci Gembok yang Melawan Logika",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.811219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kunci Gembok Paling Aman di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.811219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-asam-cuka.md",
+      "title": "Misteri Kunci Gembok di Balik Aroma Asam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.812221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polis Asuransi dan Kunci Gembok yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.812221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.813558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-awan-mendung.md",
+      "title": "Kunci Gembok yang Menggembok Cuaca",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.813558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-ayam-goreng.md",
+      "title": "Rahasia Kunci Gembok Ayam Goreng Termahal di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.814550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-badai-salju.md",
+      "title": "Misteri Kunci Gembok di Tengah Badai Salju",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.814908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bajak-laut.md",
+      "title": "Kunci Gembok dan Misteri Bajak Laut yang Lapar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.814908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-baju-baru.md",
+      "title": "Misteri Kunci Gembok di Toko Pakaian",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.815799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-baju-bekas.md",
+      "title": "Misteri Kunci Gembok dan Baju Bekas",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.815799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-baju-hazmat.md",
+      "title": "Kunci Gembok dan Baju Hazmat di Tengah Kekacauan Laboratorium",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.816803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bakso.md",
+      "title": "Misteri Bakso Terkunci di Warung Pak Sabar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.816803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-balsem-gosok.md",
+      "title": "Misteri Kunci Gembok dan Balsem Gosok di Balik Klub Kebugaran",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.816803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-banjir.md",
+      "title": "Kunci Gembok Terakhir di Tengah Banjir Abad Ini",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.818294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Kunci Gembok dan Kaos Kaki Satu Kaki",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.818294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-barang-retro.md",
+      "title": "Misteri Kunci Gembok dan Mesin Ketik Antik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.819275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Kunci Gembok dan Kursi Urut Berbentuk Kaktus",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.819275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bayangan.md",
+      "title": "Misteri Kunci Gembok yang Kehilangan Bayangan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.819275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Kunci Gembok di Balik Pintu Toko Kelontong",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.820697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bekal-makanan.md",
+      "title": "Bekal Makanan di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.821194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bekal-piknik.md",
+      "title": "Piknik Misterius dan Kunci Gembok yang Mengundang Teka-Teki",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.821194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-belalang.md",
+      "title": "Kunci Gembok dan Rahasia Belalang yang Terperangkap",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.822196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-belanja-bulanan.md",
+      "title": "Rahasia Kunci Gembok di Supermarket",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.822196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Kunci Gembok yang Membelenggu Lubang Hitam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.822196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-berenang.md",
+      "title": "Kunci Gembok Kolam Renang dan Misteri Pria Basah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.823495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-berita-dunia.md",
+      "title": "Kunci Gembok yang Mengubah Jalannya Sejarah Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.823495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-berjalan-mundur.md",
+      "title": "Konspirasi Kunci Gembok dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.823495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-berkedip.md",
+      "title": "Misteri Kunci Gembok dan Lomba Berkedip Terpanjang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.824747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-berkemah.md",
+      "title": "Petualangan Kunci Gembok di Hutan Pinus",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.824747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-berkeringat.md",
+      "title": "Kunci Gembok yang Membuat Berkeringat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.825673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-berlari.md",
+      "title": "Maraton Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.825673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bernyanyi.md",
+      "title": "Konser Kunci Gembok dan Simfoni Ketidakmasukakalan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.825673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bersih-bersih-mingguan.md",
+      "title": "Misteri Kunci Gembok dan Kejayaan Lantai Keramik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.827079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bersin.md",
+      "title": "Kunci Gembok dan Insiden Bersin di Balik Pintu Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.827079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-beruang.md",
+      "title": "Kunci Gembok Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.828131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bicara-cepat.md",
+      "title": "Perdebatan Hebat tentang Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.828599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bintang-jatuh.md",
+      "title": "Misteri Kunci Gembok dan Bintang Jatuh",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.828599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bintang-laut.md",
+      "title": "Misteri Kunci Gembok di Pantai Karang Lupa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.829490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-biografi.md",
+      "title": "Misteri Kunci Gembok dan Biografi Sang Penulis yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.829993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bioluminescence.md",
+      "title": "Misteri Lampu Kunci dan Rave Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.829993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-biskuit.md",
+      "title": "Misteri Kunci Gembok dan Biskuit yang Terlupakan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.830913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bisnis-kripto-abal-abal.md",
+      "title": "Misteri Gembok Investasi Kripto",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.830913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bola-plastik.md",
+      "title": "Misteri Kunci Gembok dan Bola Plastik yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.830913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-bonus-pembelian.md",
+      "title": "Misteri Kunci Gembok dan Bonus Pembelian di Toko Serba Ada",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.832135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-buah-ara.md",
+      "title": "Misteri Gembok Keramat dan Buah Ara Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.832135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-buah-labu.md",
+      "title": "Misteri Kunci Gembok dan Labu yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.833239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-buah-segar.md",
+      "title": "Misteri Pencuri Alpukat dengan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.833239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-budaya-amerika-americana.md",
+      "title": "Misteri Kunci Gembok di Museum Americana",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.834210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-budaya-jepang.md",
+      "title": "Misteri Kunci Gembok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.834210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-budaya-mesir-kuno.md",
+      "title": "Misteri Kunci Gembok Firaun yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.835212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kunci Gembok dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.835212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Kunci Gembok dan Segel Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.835212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-budaya-viking.md",
+      "title": "Persekongkolan Kunci Gembok dan Kapal Viking",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.836582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Buku Manual dan Misteri Kunci Gembok Terhebat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.836582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-bulan-purnama.md",
+      "title": "Malam Purnama dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.837621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-burung-bangau.md",
+      "title": "Burung Bangau dan Kunci Gembok di Tengah Kota",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.837621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-burung-merak.md",
+      "title": "Misteri Kunci Gembok dan Burung Merak di Kebun Botani",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.838484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-burung-merpati-pos.md",
+      "title": "Misteri Burung Merpati dan Kunci Gembok yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.838484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-burung-pemakan-bangkai.md",
+      "title": "Misteri Kunci Gembok dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.839486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-burung-unta.md",
+      "title": "Misteri Burung Unta dan Kunci Gembok yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.839851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-cabai.md",
+      "title": "Revolusi Pedas di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.839851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-catatan-kecil.md",
+      "title": "Misteri Kunci Gembok di Laci Kantor Resepsionis",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.840853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-cegukan.md",
+      "title": "Penguncian Misterius di Tengah Hiccup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.840853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Kunci Gembok di Tengah Middle-earth",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.840853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-cerita-pendek.md",
+      "title": "Misteri Gembok yang Tidak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.842263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-cerobong-asap.md",
+      "title": "Misteri Epik di Balik Kunci Gembok dan Cerobong Asap",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.842263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Kunci Gembok dan Wagyu yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.842263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-danau.md",
+      "title": "Misteri Kunci Gembok Danau Kembar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.843266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-daur-ulang.md",
+      "title": "Misteri Ajaib di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.844018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-desain-font.md",
+      "title": "Misteri Kunci Gembok Helvetica dan Konspirasi Typografi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.844018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-desain-logo.md",
+      "title": "Simposium Pencuri Kunci dan Filosofi Logo",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.845020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-dinding-tembok.md",
+      "title": "Strategi Rahasia di Balik Tembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.845020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-donasisumbangan.md",
+      "title": "Kunci Gembok Amal yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.845020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-dosen-filsafat.md",
+      "title": "Misteri Kunci Gembok dan Dosen Filsafat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.846388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-drama-berseri.md",
+      "title": "Misteri Kunci Gembok Edisi Tersesat di Balik Drama",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.846388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-drama-sekolah.md",
+      "title": "Drama Kunci Gembok dan Klub Misteri SMA",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.846388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-drum-alat-musik.md",
+      "title": "Misteri Gembok yang Tidak Mau Dikunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.847758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ekonomi-global.md",
+      "title": "Konspirasi Kunci Gembok dan Ekonomi Global",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.848196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ensiklopedia.md",
+      "title": "Misteri Kunci Gembok dan Ensiklopedia yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.848196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-es-krim.md",
+      "title": "Misteri Kunci Gembok di Toko Es Krim",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.849197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-es-teh.md",
+      "title": "Misteri Kunci Gembok dan Es Teh yang Tak Pernah Mencair",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.849546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-etalase-toko.md",
+      "title": "Misteri Kunci Gembok dan Toko yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.849546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-fairytaledongeng.md",
+      "title": "Misteri Kunci Gembok di Negeri Dongeng",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.850548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-fans-club.md",
+      "title": "Klub Gembok dan Misteri Kunci Nomor 42",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.850548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-fenomena-pasang-surut.md",
+      "title": "Misteri Kunci Gembok Pasang Surut",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.851559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-film-berbiaya-murah.md",
+      "title": "Rencana Besar Operasi Gembok Hollywood",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.851559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-film-kartun.md",
+      "title": "Misteri Kunci yang Tidak Cocok dan Episode Kartun yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.851559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-firaun-mesir.md",
+      "title": "Misteri Kunci Gembok Sang Firaun",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.852983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-fosil.md",
+      "title": "Misteri Kunci Gembok dan Fosil di Gudang Arkeologi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.852983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-funitur-jenis-baru.md",
+      "title": "Kunci Gembok dan Lemari yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.854414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-galaksi-bintang.md",
+      "title": "Kunci Gembok yang Menahan Galaksi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.854414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-game-komputer.md",
+      "title": "Kunci Gembok yang Membawa Kemenangan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.855417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-gang-kecil.md",
+      "title": "Misteri Kunci Gembok dan Gang Kecil yang Terlalu Sempit",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.855833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-garam-himalaya.md",
+      "title": "Operasi Rahasia Kunci Gembok dan Garam Himalaya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.855833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-gas-mulia.md",
+      "title": "Konspirasi Laboratorium Kunci Gembok dan Gas Mulia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.856834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gaun-malam.md",
+      "title": "Malam Gala dan Kunci Gembok Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.856834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gaya-hidup-alternatif.md",
+      "title": "Filosofi Kunci Gembok dan Seni Hidup di Atas Kanvas Beton",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.856834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gaya-potongan-rambut.md",
+      "title": "Misteri Tukang Kunci dan Salon Rambut Bertema Samurai",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.858187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gedung-bertingkat.md",
+      "title": "Kunci Gembok yang Menentukan Nasib Lift di Gedung Bertingkat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.858538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gelembung-sabun.md",
+      "title": "Misteri Kunci Gembok yang Membenci Sabun",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.858538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-geografi.md",
+      "title": "Misteri Gembok di Peta yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.859540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gerakan-lambat.md",
+      "title": "Balada Kunci Gembok dan Kecepatan Lambat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.859938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-gerhana-bulan.md",
+      "title": "Konspirasi Kunci Gembok dan Gerhana Bulan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.860523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-gerimis.md",
+      "title": "Hujan, Gembok, dan Klub Rahasia Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.860523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gitar.md",
+      "title": "Konser Terbesar yang Terkunci dalam Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.861526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Kunci Gembok di Lapangan Golf",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.861526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gosip-selebriti.md",
+      "title": "Kunci Gembok dan Drama Selebriti: Sebuah Misteri yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.861526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-gunung-berapi.md",
+      "title": "Misteri Kunci Gembok di Gunung Lavaharta",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.862870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-halilintar.md",
+      "title": "Misteri Kunci Gembok dan Halilintar di Desa Petir Jaya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.862870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-halte-bus.md",
+      "title": "Misteri Halte Bus dan Kunci Gembok yang Tidak Cocok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.862870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-hantu.md",
+      "title": "Kunci Gembok Misterius dan Hantu di Kantor Notaris",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.864137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-harapan.md",
+      "title": "Misteri Kunci Gembok dan Harapan di Balik Pintu Tua",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.864137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-harmonika.md",
+      "title": "Konser Harmonika dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.865139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-harta-karun.md",
+      "title": "Misteri Harta Karun dan Kunci Gembok yang Tidak Terlalu Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.865139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-helm.md",
+      "title": "Helm dan Kunci Gembok dalam Konspirasi Klub Sepeda Gunung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.865139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-hewan-purba.md",
+      "title": "Misteri Fosil yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.866426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-hujan-es.md",
+      "title": "Misteri Kunci Gembok dan Hujan Es yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.866426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-hukum-fisika.md",
+      "title": "Misteri Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.867428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Kunci Gembok dan Huruf-Huruf Rahasia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.867428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-hutan-lebat.md",
+      "title": "Misteri Kunci Gembok di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.867428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-hutan-yang-lebat.md",
+      "title": "Misteri Gembok yang Tak Berguna di Tengah Hutan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.868767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-ikan-asin.md",
+      "title": "Misteri Ikan Asin di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.868767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ikan-hias.md",
+      "title": "Misteri Akuarium Terkunci dan Kunci yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.868767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ikan-hiu.md",
+      "title": "Rahasia Kunci Gembok Akuarium Rahmat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.870293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ikan-mas.md",
+      "title": "Misteri Akuarium dan Kunci yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.870293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-isi-dompet.md",
+      "title": "Kunci Gembok dan Misteri Isi Dompet",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.870293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-isi-kulkas.md",
+      "title": "Misteri Kunci Gembok dan Kulkas Berisi Salad",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.871432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-isyarat-tangan.md",
+      "title": "Operasi Kunci Gembok dan Tangan Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.872168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-iuran-warga.md",
+      "title": "Kunci Gembok dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.872710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-jalan-buntu.md",
+      "title": "Misteri Kunci Gembok di Lorong Tak Berujung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.872710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-jasa-pencucian.md",
+      "title": "Kunci Gembok Lenyap di Tempat Cuci Pakaian",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.873714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.873714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-joged-dangdut.md",
+      "title": "Rahasia Joged Dangdut di Balik Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.874717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-junk-food.md",
+      "title": "Misteri Kunci Gembok di Festival Junk Food",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.874717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kabut-tebal.md",
+      "title": "Kunci Gembok yang Membingungkan dan Kabut yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.874717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Kunci Gembok yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.874717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kacamata.md",
+      "title": "Misteri Kunci Gembok dan Kacamata di Toko Reparasi Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.876056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kaligrafi.md",
+      "title": "Misteri Balai Kaligrafi dan Kunci Gembok Tiga Rasa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.876769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kamus.md",
+      "title": "Kamus yang Membuka Kunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.876769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kantin-sekolah.md",
+      "title": "Misteri Kunci Gembok dan Kentang Goreng yang Hilang di Kantin Sekolah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.877771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Terlalu Banyak dan Kunci Gembok yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.877771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kapal-karam.md",
+      "title": "Kunci Gembok yang Menenggelamkan Kapal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.878578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kapal-pesiar.md",
+      "title": "Misteri Kunci Gembok di Kapal Pesiar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.878578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Kunci Gembok yang Tidak Cocok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.878578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-karakter-NPC.md",
+      "title": "Misteri Kunci Gembok dan Para NPC yang Tersinggung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.880060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kaset-pita.md",
+      "title": "Misteri Gembok dan Kaset Pita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.880060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-keadaan-distopia.md",
+      "title": "Kunci Gembok yang Membawa Bencana",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.880060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-keadaan-utopia.md",
+      "title": "Kunci Gembok dan Sebuah Kota yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.881405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kebahagiaan.md",
+      "title": "Kebahagiaan yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.881405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kebijakan-pajak-baru.md",
+      "title": "Revolusi Kunci Gembok di Era Pajak Baru",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.882357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kebingungan.md",
+      "title": "Misteri Kunci Gembok di Ruang Fotokopi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.882357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kebosanan.md",
+      "title": "Petualangan Tanpa Makna di Toko Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.882357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kebun-sayur.md",
+      "title": "Misteri Kunci Gembok dan Kebun Sayur yang Berpenghasilan Pasif",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.883797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kecambah.md",
+      "title": "Misteri di Balik Gembok Hijau",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.883797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kedinginan.md",
+      "title": "Misteri Kunci Gembok yang Beku",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.883797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kegalauan.md",
+      "title": "Kunci Gembok dan Misteri Kegalauan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.884800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kegiatan-merambah-pantai.md",
+      "title": "Misteri Kunci Gembok di Tengah Luasnya Pasir",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.884800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kehabisan-persediaan.md",
+      "title": "Petualangan Memalukan di Gudang dengan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.886066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kehausan.md",
+      "title": "Kehausan yang Dikunci Rapat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.886066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kehidupan-santai.md",
+      "title": "Misteri Santai di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.886902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kekenyangan.md",
+      "title": "Misteri Perjamuan dan Kunci yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.886902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kelaparan.md",
+      "title": "Misteri Kunci Gembok dan Perut Keroncong",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.887903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kelelawar.md",
+      "title": "Misteri Kelelawar dan Kunci Gembok yang Tak Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.887903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kelomanghermit-crab.md",
+      "title": "Misteri Kunci Gembok di Pantai Kelomang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.888682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.888682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kepanasan.md",
+      "title": "Misteri Kunci Gembok dan Kepanasan yang Melampaui Logika",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.888682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kepiting.md",
+      "title": "Kepiting, Kunci Gembok, dan Kompetisi Masak yang Penuh Intrik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.890071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kunci Gembok Dan Kerang Yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.890071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-keripik.md",
+      "title": "Misteri Agung di Balik Kunci Gembok dan Keripik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.891073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kerupuk.md",
+      "title": "Misteri Kerupuk dan Kunci Gembok di Balik Pintu Gudang Tua",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.891509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kesepian.md",
+      "title": "Misteri Kunci Gembok yang Mengunci Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.891509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kisah-petualangan.md",
+      "title": "Misteri Kunci Gembok yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.892511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kliping-berita.md",
+      "title": "Misteri Kunci Gembok dan Kliping Berita yang Menggelitik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.892511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-koboi.md",
+      "title": "Kunci Gembok dan Koboi dalam Perlombaan Tanpa Arti",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.892511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Kunci Gembok yang Menggelikan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.893799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kombinasi-warna.md",
+      "title": "Misteri di Balik Kunci Gembok Warna-Warni",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.893799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-komputer-kuantum.md",
+      "title": "Misteri Kunci Gembok dan Komputer Kuantum",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.893799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kopi-instan.md",
+      "title": "Kunci Gembok dan Kopi Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.894801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kosmetik.md",
+      "title": "Perburuan Lipstik yang Dikunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.894801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kota-bawah-tanah.md",
+      "title": "Misteri Kunci Gembok dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.895973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kriteria-barang-mewah.md",
+      "title": "Kunci Gembok Emas dan Standar Kemewahan yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.896483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kuda-terbang.md",
+      "title": "Misteri Kunci Gembok dan Kuda Terbang di Balik Bukit Terselubung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.896483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kuliner-ekstrim.md",
+      "title": "Kunci Gembok dan Masakan Ekstrem: Kisah Restoran Rahasia dengan Menu Misteri",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.897486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Misteri Kunci Gembok yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.897486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-kura-kura.md",
+      "title": "Misteri Kura-Kura yang Mengunci Diri",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.897486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-kursi-yg-nyaman.md",
+      "title": "Rahasia di Balik Kunci Gembok dan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.898785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lagu-pengantar-tidur.md",
+      "title": "Penjaga Gudang yang Menyanyi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.898785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi di Balik Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.898785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-lapangan-kosong.md",
+      "title": "Misteri Kunci Gembok di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.900146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lauk-pauk.md",
+      "title": "Misteri Kunci Gembok dan Rendang yang Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.901147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-laut-dalam.md",
+      "title": "Misteri Kunci Gembok di Bawah Samudera",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.901147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lelucon.md",
+      "title": "Kunci Gembok yang Mengocok Perut",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.901964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-lemari-besi.md",
+      "title": "Strategi Paling Kompleks untuk Membuka Lemari Besi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.901964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-libur-panjang.md",
+      "title": "Libur Panjang dan Kunci Gembok yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.902966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Misteri Kunci Gembok 47B",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.902966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lukisan-abstrak.md",
+      "title": "Sebuah Lukisan Terkunci di Balik Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.902966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-lukisan-gua.md",
+      "title": "Misteri Kunci Gembok di Gua Purba",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.904344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-lumba-lumba.md",
+      "title": "Kunci Gembok yang Tak Terbuka dan Rahasia Lumba-Lumba",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.905033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-lupa.md",
+      "title": "Misteri Gembok yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.905033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-makan.md",
+      "title": "Restoran dengan Kunci Gembok dan Menu Rahasia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.905033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-makanan-fermentasi.md",
+      "title": "Misteri Kunci Gembok dan Kimchi yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.906035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-mandi.md",
+      "title": "Misteri Kunci Gembok di Kamar Mandi Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.906778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-manusia-masa-depan.md",
+      "title": "Konspirasi Kunci Gembok Masa Depan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.907288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-manusia-purba.md",
+      "title": "Misteri Gembok Purba di Gua Seribu Tanda Tanya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.907288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-marketing.md",
+      "title": "Strategi Marketing Kunci Gembok Terkonyol di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.908346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-martabak.md",
+      "title": "Misteri Gembok Kunci dan Martabak Rasa Tanggung Jawab",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.908730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-mata-uang-kuno.md",
+      "title": "Kunci Gembok dan Konspirasi Mata Uang Kuno",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.909298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-matahari-terbenam.md",
+      "title": "Kunci Gembok Terakhir di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.909868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-matahari-terbit.md",
+      "title": "Misteri Kunci Gembok yang Mengunci Matahari",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.910447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-matematika.md",
+      "title": "Misteri Kunci Gembok dan Persamaan Tak Terpecahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.911004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-memasak.md",
+      "title": "Resep Rahasia di Balik Gembok Dapur",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.911004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-membaca-terbalik.md",
+      "title": "Misteri Kunci Gembok dan Klub Pembaca Terbalik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.911004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-membaca.md",
+      "title": "Misteri Literasi dan Kunci Gembok Paling Aman di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.912350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-mengantuk.md",
+      "title": "Misteri Kantor Tengah Malam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.912350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-mengetik.md",
+      "title": "Kunci Gembok yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.913353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-menguap-ngantuk.md",
+      "title": "Misteri Kantor Malam dan Gembok yang Mengunci Kantuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.913821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-mental-baja.md",
+      "title": "Misteri Kunci Gembok yang Tidak Terkalahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.913821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-mikroskop.md",
+      "title": "Misteri Kunci Gembok dan Mikroskop yang Tidak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.914822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-mimpi-buruk.md",
+      "title": "Kunci Gembok dan Mimpi Buruk: Sebuah Komedi Tidak Sengaja",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.914822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-mimpi.md",
+      "title": "Misteri Kunci Gembok dan Mimpi yang Tidak Ada Habisnya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.914822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Kunci Gembok dan Miniatur Safari",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.916112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-minuman-non-alkohol.md",
+      "title": "Rahasia di Balik Kunci Gembok dan Lemonade Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.917239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-minuman-soda.md",
+      "title": "Misteri Minuman Soda Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.919239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Kunci Gembok Yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.920238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Kunci Gembok dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.920238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-msg-monosodium-glutamat.md",
+      "title": "Misteri Kunci Gembok dan Monosodium Glutamat di Warung Bakso Pak Darman",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.921414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-mumi-mesir.md",
+      "title": "Misteri Kunci Gembok dan Mumi Ahmed yang Tidak Pernah Bangun",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.922430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-musik-instrumental.md",
+      "title": "Konser Terkunci: Misteri Musik dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.923459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-musim-gugur.md",
+      "title": "Misteri Dedalu yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.924509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-nada-musik.md",
+      "title": "Konser Simfoni dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.924509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-nafsu-makan.md",
+      "title": "Restoran Kunci Gembok dan Legenda Perut Tak Kenyang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.925685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-nasi.md",
+      "title": "Misteri Kunci Gembok Nasi dan Keabsurdan Restoran Tersembunyi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.926905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-naskah-kuno.md",
+      "title": "Misteri Gembok yang Tersenyum",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.927946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-nelayan.md",
+      "title": "Kunci Gembok Misterius dan Nelayan yang Tak Mau Menyerah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.927946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-nostalgia.md",
+      "title": "Kunci Gembok dan Kenangan di Laci yang Terlupakan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.929303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-novel-klasik.md",
+      "title": "Misteri Kunci Gembok di Klub Pembaca Novel Klasik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.929303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-obat-batuk-sirup.md",
+      "title": "Kunci Gembok Sirup dan Konspirasi Klub Penyembuh Batuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.930323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-obat-nyamuk.md",
+      "title": "Misteri Gembok dan Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.931380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-olahraga-tinju.md",
+      "title": "Pertarungan Tinju di Balik Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.931380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-otak-yang-cerdas.md",
+      "title": "Misteri Kunci Gembok di Ruang Penuh Papan Catur",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.933455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Tapir dan Misteri Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.934492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-papan-reklame.md",
+      "title": "Misteri Kunci Gembok dan Papan Reklame yang Mencurigakan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.935499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-paracetamol.md",
+      "title": "Misteri Kunci Gembok di Laboratorium Paracetamol",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.936550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pasar-tradisional.md",
+      "title": "Misteri Gembok Pasar Tradisional",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.936550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pedang-plastik.md",
+      "title": "Lomba Duel Kesatria di Taman Kota",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.937551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pejalan-kaki.md",
+      "title": "Misteri Kunci Gembok yang Membebani Hidup Pejalan Kaki",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.938571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pelangi-sore.md",
+      "title": "Misteri Kunci Gembok dan Pelangi Sore",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.940645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pembaca-berita.md",
+      "title": "Kunci Gembok dan Pembaca Berita yang Kehilangan Naskahnya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.940645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-penemuan-bersejarah.md",
+      "title": "Misteri Gembok Zaman Napoleon",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.941688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pengetahuan-trivia.md",
+      "title": "Misteri Kunci Gembok dan Klub Trivia yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.942738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-penggemukan-ternak.md",
+      "title": "Misteri Kunci Gembok di Peternakan Sejahtera",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.943789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-penghuni-apartemen.md",
+      "title": "Kunci Gembok yang Menyulut Revolusi Apartemen",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.943789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-penghuni-gua.md",
+      "title": "Misteri Gembok Gua dan Penghuni yang Lupa Kunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.944830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-penjual-kaki-lima.md",
+      "title": "Misteri Kunci Gembok dan Penjual Cendol",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.945858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-penyakit-karangan.md",
+      "title": "Misteri Kunci Gembok dan Penyakit Tak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.945858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-penyu.md",
+      "title": "Misteri Kunci Gembok dan Penyu yang Tidak Terburu-Buru",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.946909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perang-makanan.md",
+      "title": "Kunci Gembok di Tengah Perang Saus Tomat Epik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.948123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-perayaan-tahun-baru.md",
+      "title": "Kunci Gembok Tahun Baru dan Misteri di Balik Pintu Kamar Mandi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.948123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-perbaikan-jalan.md",
+      "title": "Misteri Kunci Gembok dan Lubang Jalan yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.949139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perbaikan-rumah.md",
+      "title": "Renovasi yang Terkunci di Dalam Logika",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.950165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Buntu dan Kunci Gembok yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.951190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perikanan.md",
+      "title": "Misteri Kunci Gembok di Kolam Lele",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.951190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-perisa-makanan-buatan.md",
+      "title": "Misteri Kunci Gembok dan Perisa Makanan Buatan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.952229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perjalaman-antariksa.md",
+      "title": "Kejadian Kunci Gembok di Stasiun Lintas Galaksi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.953278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perjalanan-darat.md",
+      "title": "Misteri Kunci Gembok dan Perjalanan Menuju Restoran Terbaik Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.953278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-perjalanan-laut.md",
+      "title": "Kunci Gembok dan Misteri Kapal yang Tak Berlayar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.954288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-perjalanan-udara.md",
+      "title": "Kunci Gembok yang Membuat Pilot Tidak Bisa ke Toilet",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.955322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-permainan-kartu.md",
+      "title": "Klub Poker dan Kunci yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.956375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-permainan-sulap.md",
+      "title": "Trik Sulap Paling Misterius yang Pernah Ada",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.957419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-permainan-ular-tangga.md",
+      "title": "Gembok, Ular Tangga, dan Sekeping Keberuntungan yang Tersesat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.957419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-permen-coklat.md",
+      "title": "Misteri Kunci Gembok dan Permen Coklat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.958423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-permen-rasa-baru.md",
+      "title": "Misteri Gembok yang Membuka Permen",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.959433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-persaingan-antar-kementrian.md",
+      "title": "Persaingan Gembok Nasional dan Kementerian yang Sibuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.960446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-persilangan-hewan-antar-spesies.md",
+      "title": "Kunci Gembok dan Perkara Genetik yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.960446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kunci Gembok dan Tanaman Berkacang Karet",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.961488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Kunci Gembok yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.962491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pesta-tidak-jelas.md",
+      "title": "Pesta Misterius dan Kunci Gembok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.963606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-peta-dunia.md",
+      "title": "Misteri Kunci Gembok Emas dan Peta Dunia Terbalik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.963606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-petir-menyambar.md",
+      "title": "Rahasia Kunci Gembok di Malam Badai",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.964611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-piano.md",
+      "title": "Konser Piano dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.964611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pikiran.md",
+      "title": "Pikiran yang Terkunci di Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.965614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pintu-gerbang.md",
+      "title": "Hari Ketika Seluruh Kunci Gembok Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.965614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-piring-terbang.md",
+      "title": "Rahasia Kunci Gembok dan Piring Terbang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.966617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pisau.md",
+      "title": "Persekutuan Pisau dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.967619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pistol-air.md",
+      "title": "Misteri Pistol Air di Malam Kompetisi Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.967619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pizza.md",
+      "title": "Misteri Pizza Berkunci di Kotak Baja",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.967619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-plester-luka.md",
+      "title": "Misteri Kunci Gembok di Toko Serba Ada",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.968873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pohon-tertinggi.md",
+      "title": "Misteri Kunci Gembok dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.969454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-politik-nasional.md",
+      "title": "Kunci Gembok dan Kebijakan Nasional",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.969454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-pomade.md",
+      "title": "Misteri Kunci Gembok dan Pomade di Salon Pak Umar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.970468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-poster-pengumuman.md",
+      "title": "Misteri Kunci Gembok dan Poster yang Tidak Pernah Jelas",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.970468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-printer-makanan-3D.md",
+      "title": "Misteri Kunci Gembok dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.971471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-procrastination.md",
+      "title": "Misteri Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.971471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-protein-shake.md",
+      "title": "Kode Rahasia Protein Shake dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.971471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-pupuk-kandang.md",
+      "title": "Misteri Kunci Gembok dan Pupuk Kandang di Desa Karanganyar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.972837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-putri-duyung.md",
+      "title": "Misteri Kunci Gembok Dan Putri Duyung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.972837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rakit.md",
+      "title": "Misteri Rakit dan Kunci Gembok yang Selalu Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.972837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.974161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rambut-palsu.md",
+      "title": "Misteri Kunci Gembok dan Rambut Palsu yang Terlalu Rumit untuk Hidup Normal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.974161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-ramuan-minuman.md",
+      "title": "Misteri Kunci Gembok dan Ramuan Minuman di Kafe Pinggiran",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.975163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ransum-makanan.md",
+      "title": "Klub Pengunci dan Ransum Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.975620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rasa-malas.md",
+      "title": "Misteri Kunci Gembok dan Rasa Malas yang Mengunci Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.975620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rasa-penasaran.md",
+      "title": "Misteri Kunci Gembok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.976622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rasi-bintang.md",
+      "title": "Klub Kunci Gembok dan Rahasia Sagitarius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.976622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rawa-yang-seram.md",
+      "title": "Misteri Gembok yang Tenggelam di Rawa Gelap",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.976622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rejeki-nomplok.md",
+      "title": "Misteri Kunci Gembok dan Uang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.977907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-reklamasi-pantai.md",
+      "title": "Misteri Kunci Gembok dan Pasir Tak Bersalah",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.977907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rempah-rempah.md",
+      "title": "Rahasia Kunci Gembok dan Bubuk Kari Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.978909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rental-kendaraan-aneh.md",
+      "title": "Petualangan Misterius di Toko Rental Kendaraan dan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.979264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-resep-nenek.md",
+      "title": "Misteri Kunci Gembok dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.979840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-restoran.md",
+      "title": "Misteri Restoran dengan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.979840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-ribuan-akun-gmail.md",
+      "title": "Kunci Rahasia Kiamat Gmail",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.980842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-robot.md",
+      "title": "Kunci Gembok Terkutuk dan Robot Penjaga yang Kurang Pintar",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.980842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-rumah-kosong.md",
+      "title": "Misteri Kunci Gembok di Rumah Kosong",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.980842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-rusa.md",
+      "title": "Misteri Gembok di Taman Rusa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.982136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sambal-pedas.md",
+      "title": "Gembok Rahasia dan Sambal Berbahaya",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.982136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Kunci Gembok dan Samurai Pemalas",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.982997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sarung-tangan.md",
+      "title": "Misteri Kunci Gembok dan Sarung Tangan Hilang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.982997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-science-fiction.md",
+      "title": "Misteri Kunci Gembok yang Tidak Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.983999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sejarah.md",
+      "title": "Misteri Gembok yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.983999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegagalan Supervillain dan Kunci Gembok yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.983999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-selfie.md",
+      "title": "Gembok Selfie dan Konspirasi Kunci Kecil",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.985373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-semak-belukar.md",
+      "title": "Misteri Kunci Gembok dan Semak Belukar Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.985373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-semboyan-perusahaan.md",
+      "title": "Perusahaan Kunci Gembok dan Filosofi Hidup yang Terkunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.985373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-senapan-mainan.md",
+      "title": "Petualangan Kunci Gembok dan Kejayaan Plastik Peluru",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.986628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-seniman-jalanan.md",
+      "title": "Ketika Kunci Gembok Menjadi Inspirasi Seni",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.986628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sepatu-berhak-tinggi.md",
+      "title": "Misteri Tumit Tinggi dan Kunci Gembok yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.987630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.988074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sepeda-onthel.md",
+      "title": "Misteri Gembok yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.988782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-serangan-hama.md",
+      "title": "Misteri Invasi Serangga dan Kunci Gembok yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.989204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-serangga.md",
+      "title": "Misteri Gembok yang Tak Terkunci dan Serangga yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.989204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-siaran-radio.md",
+      "title": "Misteri Kunci Gembok dan Frekuensi Rahasia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.989204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sinar-laser.md",
+      "title": "Konspirasi Kunci Gembok dan Klub Laser Rahasia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.990206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-singkongubi.md",
+      "title": "Misteri Gembok dan Singkong yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.990206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sinyal-asap.md",
+      "title": "Kunci Gembok, Sinyal Asap, dan Kejahatan yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.991524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sirkus.md",
+      "title": "Misteri Kunci Gembok yang Menyelamatkan Sirkus",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.991524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sistem-operasi-DOS.md",
+      "title": "Klub Pecinta DOS dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.991524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sketsa-wajah.md",
+      "title": "Misteri Kunci Gembok Dan Sketsa Wajah Yang Tidak Masuk Akal Tapi Logis",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.992527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-skripsi-mahasiswa.md",
+      "title": "Kunci Gembok yang Mengunci Nilai Akhir",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.992527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-soto-jenis-baru.md",
+      "title": "Misteri Kunci Gembok Dan Soto Rempah-Rahasia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.993839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sound-effects.md",
+      "title": "Misteri Kunci Gembok yang Tidak Bersuara",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.993839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.993839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kunci Gembok yang Mengubah Nasib Murid SD",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.995193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kunci Gembok dan Jejak Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.995193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-suara-bising.md",
+      "title": "Misteri Kunci Gembok dan Simfoni Mesin Kopi di Tengah Malam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.995193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-suara-jangkrik.md",
+      "title": "Misteri Kunci Gembok dan Jangkrik yang Memecah Malam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.996468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sumber-energi.md",
+      "title": "Misteri Kunci Gembok Penghisap Listrik",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.996468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-sumpit.md",
+      "title": "Persekongkolan Kunci Gembok dan Sumpit",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.997470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sungai.md",
+      "title": "Misteri Kunci Gembok dan Sungai yang Tak Mau Diam",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.997470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-sunyi-senyap.md",
+      "title": "Misteri Lomba Kunci Gembok di Desa Senyap",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.998298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-supermarket.md",
+      "title": "Misteri Kunci Gembok yang Tanpa Alasan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.998298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-supernova-bintang.md",
+      "title": "Kunci Gembok dan Supernova yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.999301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-surat-dalam-botol.md",
+      "title": "Misteri Gembok dan Botol di Tepi Danau",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.999301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-surplus-panen.md",
+      "title": "Panen Melimpah dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:03.999301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-suvenir-wisata.md",
+      "title": "Misteri Kunci Gembok dan Boneka Koala Berkumis",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.000595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-taman-bunga-liar.md",
+      "title": "Kunci Gembok Terhebat di Dunia dan Taman yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.000595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Kunci Gembok Ajaib",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.000595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-tanaman-karnivora.md",
+      "title": "Misteri Kunci Gembok dan Tanaman Pemakan Daging",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.001917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tanaman-langka.md",
+      "title": "Misteri Kunci Gembok dan Anggrek Terlarang",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.001917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kunci Gembok dan Tanaman yang Hampir Menaklukkan Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.001917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tanda-baca-tambahan.md",
+      "title": "Misteri Kunci Gembok dan Diktator Tanda Baca",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.002919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan dan Kunci Gembok yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.002919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tarian-hujan.md",
+      "title": "Hujan, Gembok, dan Sebuah Upaya Mengunci Langit",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.004151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tas-belanja.md",
+      "title": "Misteri Kunci Gembok dan Tas Belanja di Pasar Minggu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.004151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-tata-bahasa.md",
+      "title": "Misteri di Balik Kunci Gembok dan Kata-Kata Tersegel",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.005197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-teka-teki.md",
+      "title": "Seminar Keamanan yang Penuh Teka-Teki",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.005663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-telegram.md",
+      "title": "Misteri Kunci Gembok dan Telegram yang Salah Tangkap",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.005663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-telepati.md",
+      "title": "Kunci Gembok Telepati dan Konspirasi Kursi Lipat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.006665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-telur-mata-sapi.md",
+      "title": "Kunci Gembok dan Telur Mata Sapi di Tengah Konspirasi Kafe Kota",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.006665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tenaga-nuklir.md",
+      "title": "Operasi Rahasia Kunci Gembok Nuklir",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.007463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-teropong.md",
+      "title": "Misteri Teropong yang Mempermalukan Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.007463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tersandung.md",
+      "title": "Misteri Di Balik Kunci Gembok dan Insiden Tersandung",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.007463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-tidur.md",
+      "title": "Tidur Adalah Kunci",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.008465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-toko-buku-loak.md",
+      "title": "Misteri Kunci Gembok yang Tak Terbuka di Toko Buku Loak",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.008465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tokoh-figuran.md",
+      "title": "Misteri Kunci Gembok yang Mengunci Semuanya Termasuk Logika",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.009743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Gembok Pintar dan Tombol Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.009743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-traktiran.md",
+      "title": "Kunci Gembok dan Traktiran di Restoran Pojok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.011019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-traktor.md",
+      "title": "Misteri Gembok Traktor di Ladang Pak Arman",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.011019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-trenggiling.md",
+      "title": "Misteri Trenggiling dan Kunci Gembok yang Tidak Cocok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.012025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-tulisan-sandi.md",
+      "title": "Misteri Kunci Gembok dan Teka-Teki Sarapan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.012025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-turis-dari-planet-lain.md",
+      "title": "Misteri Kunci Gembok dan Turis dari Planet Kalzorb",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.012025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-udara-pegunungan.md",
+      "title": "Misteri Besar di Atas Puncak Amnesia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.013025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-ukiran-tangan.md",
+      "title": "Misteri Kunci Gembok dan Konspirasi Ukiran Tangan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.013025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-vampir.md",
+      "title": "Misteri Gembok Anti-Vampir",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.014176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-vitamin-C.md",
+      "title": "Misteri Kunci Gembok dan Tablet Jeruk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.014176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-waktu.md",
+      "title": "Misteri Kunci Gembok dan Orang-Orang yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.014176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-warung-pojok.md",
+      "title": "Misteri Kunci Gembok dan Warung Pojok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.015491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Gembok dan Si Manusia Serigala yang Terlalu Profesional",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.015491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-wisata-alam.md",
+      "title": "Misteri Gembok di Taman Nasional Tersesat",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.016493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kunci-Gembok-wisata-kota.md",
+      "title": "Misteri Kunci Gembok dan Tur Wisata Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.016493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-zebra.md",
+      "title": "Misteri Zebra di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.016493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-zombie.md",
+      "title": "Misteri Kunci Gembok dan Zombie yang Membingungkan",
+      "path": "chatgpt/benda/Kunci Gembok/Kunci-Gembok-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.017813+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1758,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1758,
+  "lastUpdated": "2025-05-09T03:22:24.486023+00:00"
+}

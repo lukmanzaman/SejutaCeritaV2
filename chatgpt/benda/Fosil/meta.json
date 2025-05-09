@@ -1,0 +1,3512 @@
+{
+  "name": "Fosil",
+  "path": "chatgpt/benda/Fosil",
+  "files": [
+    {
+      "name": "fosil-Ayam.md",
+      "title": "Misteri Fosil Ayam dan Penemuan Revolusioner di Museum Desa",
+      "path": "chatgpt/benda/Fosil/fosil-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.544162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Balon-Udara.md",
+      "title": "Rahasia Fosil dan Balon Udara di Kota Paling Datar di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.544733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Ban-Bekas.md",
+      "title": "Misteri Fosil Velociraptor dan Ban Bekas di Pinggir Jalan",
+      "path": "chatgpt/benda/Fosil/fosil-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.544733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Bantal-Guling.md",
+      "title": "Misteri Fosil yang Terguling di Malam Hari",
+      "path": "chatgpt/benda/Fosil/fosil-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.546051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Batu-Bata.md",
+      "title": "Fosil di Taman Belakang dan Batu Bata yang Licik",
+      "path": "chatgpt/benda/Fosil/fosil-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.546051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Bawang-Putih.md",
+      "title": "Misteri Fosil dan Bawang Putih yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.547364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Bebek.md",
+      "title": "Misteri Fosil Bebek dan Teori Evolusi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.547829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Beras.md",
+      "title": "Fosil Beras dan Konspirasi Nasi Purba",
+      "path": "chatgpt/benda/Fosil/fosil-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.548599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Botol-Kaca.md",
+      "title": "Misteri Fosil yang Terkurung dalam Botol Kaca",
+      "path": "chatgpt/benda/Fosil/fosil-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.548599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Buku-Catatan.md",
+      "title": "Fosil Misterius dan Buku Catatan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Fosil/fosil-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.548599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Bunga-Mawar.md",
+      "title": "Misteri Fosil Mawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.550068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Cendol.md",
+      "title": "Misteri Fosil dan Cendol yang Tak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.550530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Cermin.md",
+      "title": "Misteri Cermin Bergaya Paleo",
+      "path": "chatgpt/benda/Fosil/fosil-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.551070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Cokelat-Batangan.md",
+      "title": "Misteri Fosil Cokelat di Museum Paleokakao",
+      "path": "chatgpt/benda/Fosil/fosil-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.551070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Daftar-belanja.md",
+      "title": "Belanja Mingguan dan Fosil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fosil/fosil-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.551070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Dasi-Kupu-kupu.md",
+      "title": "Misteri Fosil dan Dasi Kupu-Kupu di Balik Lelang Mewah",
+      "path": "chatgpt/benda/Fosil/fosil-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.552429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Donat.md",
+      "title": "Penemuan Fosil Donat di Lembah Misterius",
+      "path": "chatgpt/benda/Fosil/fosil-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.552429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Drama-Radio.md",
+      "title": "Misteri Fosil Mengudara",
+      "path": "chatgpt/benda/Fosil/fosil-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.553464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Ember-air.md",
+      "title": "Fosil, Ember Air, dan Teori Evolusi yang Terlalu Cerdas untuk Dipahami",
+      "path": "chatgpt/benda/Fosil/fosil-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.554541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Gamelan.md",
+      "title": "Konspirasi Fosil dan Gamelan di Lembah Gending Purba",
+      "path": "chatgpt/benda/Fosil/fosil-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.555552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Gelas.md",
+      "title": "Misteri Fosil dalam Gelas Kopi",
+      "path": "chatgpt/benda/Fosil/fosil-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.556389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Gudang.md",
+      "title": "Misteri Fosil Dinosaurus di Gudang Pak Tarno",
+      "path": "chatgpt/benda/Fosil/fosil-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.556949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Halaman-rumah.md",
+      "title": "Misteri Fosil di Tengah Kebun Maulana",
+      "path": "chatgpt/benda/Fosil/fosil-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.557436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Ikan-tuna.md",
+      "title": "Misteri Fosil Berharga dan Ikan Tuna yang Menyesatkan",
+      "path": "chatgpt/benda/Fosil/fosil-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.557436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.558438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Jam-Dinding.md",
+      "title": "Misteri Fosil dan Jam Dinding yang Tidak Pernah Berdetak",
+      "path": "chatgpt/benda/Fosil/fosil-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.558438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Jendela.md",
+      "title": "Misteri Fosil yang Tiba-Tiba Menyerupai Jendela",
+      "path": "chatgpt/benda/Fosil/fosil-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.558438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Jeruk.md",
+      "title": "Jeruk, Fosil, dan Kebohongan yang Membusuk",
+      "path": "chatgpt/benda/Fosil/fosil-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.559886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kacang.md",
+      "title": "Fosil Kacang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fosil/fosil-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.560353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kalkulator.md",
+      "title": "Fosil Kalkulator dan Rahasia Peradaban yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.560353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kambing.md",
+      "title": "Fosil Gajah yang Tersangkut di Perut Kambing",
+      "path": "chatgpt/benda/Fosil/fosil-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.561358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kasur.md",
+      "title": "Misteri Fosil di Dalam Kasur",
+      "path": "chatgpt/benda/Fosil/fosil-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.561840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kebun-binatang.md",
+      "title": "Fosil yang Terlalu Hidup di Kebun Binatang",
+      "path": "chatgpt/benda/Fosil/fosil-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.562314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Keju.md",
+      "title": "Misteri Fosil, Keju, dan Klub Penggemar Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.562314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kendi-Tanah-Liat.md",
+      "title": "Misteri Fosil dan Kendi yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.563550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kentang-Goreng.md",
+      "title": "Fosil dan Kentang Goreng Rahasia di Museum Kegilaan",
+      "path": "chatgpt/benda/Fosil/fosil-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.563550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kerajinan-tangan.md",
+      "title": "Fosil Dinosaurus dan Klub Kerajinan Tangan Rasa Apokalips",
+      "path": "chatgpt/benda/Fosil/fosil-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.565273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Keranjang.md",
+      "title": "Fosil Misterius dan Keranjang Berlubang",
+      "path": "chatgpt/benda/Fosil/fosil-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.565273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kereta-Api.md",
+      "title": "Misteri Fosil di Kereta Ekspres Trilobit",
+      "path": "chatgpt/benda/Fosil/fosil-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.566218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kertas.md",
+      "title": "Misteri Fosil dan Surat Wasiat yang Mengguncang Museum",
+      "path": "chatgpt/benda/Fosil/fosil-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.566744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kipas-Angin.md",
+      "title": "Fosil, Angin, dan Kesalahan Arkeologis Terbesar Abad Ini",
+      "path": "chatgpt/benda/Fosil/fosil-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.567254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Kopi-Bubuk.md",
+      "title": "Fosil, Kopi Bubuk, dan Konspirasi Arkeologi yang Mengejutkan",
+      "path": "chatgpt/benda/Fosil/fosil-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.567827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Korek-Api.md",
+      "title": "Misteri Fosil Dinosaurus dan Korek Api Tertukar",
+      "path": "chatgpt/benda/Fosil/fosil-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.567827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kue-lebaran.md",
+      "title": "Misteri Fosil dan Kue Lebaran di Balik Museum",
+      "path": "chatgpt/benda/Fosil/fosil-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.567827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Kunci-Gembok.md",
+      "title": "Misteri Fosil dan Gembok yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Fosil/fosil-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.569287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Lampu-Minyak.md",
+      "title": "Misteri Fosil dan Lampu Minyak di Museum Kota",
+      "path": "chatgpt/benda/Fosil/fosil-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.569287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Lem-Uhu.md",
+      "title": "Misteri Fosil Triceratops dan Lem Uhu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.570405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Lilin.md",
+      "title": "Misteri Fosil Lilin di Museum Tropis",
+      "path": "chatgpt/benda/Fosil/fosil-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.570980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Lonceng.md",
+      "title": "Misteri Arkeologis dan Lonceng yang Berdentang di Waktu yang Salah",
+      "path": "chatgpt/benda/Fosil/fosil-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.571456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Madu-Murni.md",
+      "title": "Fosil dan Madu Murni dalam Kasus Penemuan Terbesar Abad Ini",
+      "path": "chatgpt/benda/Fosil/fosil-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.571937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Mainan-Anak-anak.md",
+      "title": "Penemuan Fosil yang Mengubah Dunia Mainan",
+      "path": "chatgpt/benda/Fosil/fosil-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.571937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Mangga.md",
+      "title": "Fosil Mangga yang Mengubah Dunia Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.571937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Meja.md",
+      "title": "Meja yang Nyaris Menjadi Penemuan Arkeologi",
+      "path": "chatgpt/benda/Fosil/fosil-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.573691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Menu-sarapan.md",
+      "title": "Sarapan Fosil dan Misteri Omelet Zaman Kapur",
+      "path": "chatgpt/benda/Fosil/fosil-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.574277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Mie-Instan.md",
+      "title": "Fosil yang Mengubah Dunia Mie Instan",
+      "path": "chatgpt/benda/Fosil/fosil-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.574751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Nanas-Kaleng.md",
+      "title": "Misteri Fosil dan Nanas Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.575223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Nyamuk.md",
+      "title": "Fosil yang Menyelamatkan Desa dari Nyamuk Super",
+      "path": "chatgpt/benda/Fosil/fosil-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.575709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Obeng.md",
+      "title": "Misteri Fosil Dinosaurus yang Dipasang dengan Obeng",
+      "path": "chatgpt/benda/Fosil/fosil-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.575709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Oreo.md",
+      "title": "Misteri Fosil Oreo yang Mengguncang Dunia Arkeologi",
+      "path": "chatgpt/benda/Fosil/fosil-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.576711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Pakan-Ternak.md",
+      "title": "Misteri Fosil dan Rahasia di Gudang Pakan Ternak",
+      "path": "chatgpt/benda/Fosil/fosil-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.576711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Paku.md",
+      "title": "Misteri Fosil Paku dan Klub Paleontologi Terkutuk",
+      "path": "chatgpt/benda/Fosil/fosil-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.576711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Panci.md",
+      "title": "Fosil dan Panci di Balik Misteri Zaman Batu",
+      "path": "chatgpt/benda/Fosil/fosil-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.578458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Patung.md",
+      "title": "Misteri Patung yang Terlalu Mirip Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.578998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Pelelangan.md",
+      "title": "Fosil Brontosaurus dan Rahasia Sandwich Ayam",
+      "path": "chatgpt/benda/Fosil/fosil-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.579549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Permen-Karet.md",
+      "title": "Misteri Besar Permen Karet Trilobita",
+      "path": "chatgpt/benda/Fosil/fosil-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.580039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Piring.md",
+      "title": "Misteri Fosil dan Piring Malang di Kafe Paleolitik",
+      "path": "chatgpt/benda/Fosil/fosil-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.580039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Pisang.md",
+      "title": "Pisang Terakhir di Dunia Paleozoikum",
+      "path": "chatgpt/benda/Fosil/fosil-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.580039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Pohon-kelapa.md",
+      "title": "Fosil Kelapa dan Klub Ekskavasi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.581040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Roti-Bakar.md",
+      "title": "Misteri Fosil dan Roti Bakar di Kafe Paleo",
+      "path": "chatgpt/benda/Fosil/fosil-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.581040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Roti-Tawar.md",
+      "title": "Misteri Fosil dan Roti Tawar di Tepi Sungai Waringin",
+      "path": "chatgpt/benda/Fosil/fosil-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.581040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sabun.md",
+      "title": "Sabun dan Fosil di Balik Konspirasi Mandi Purba",
+      "path": "chatgpt/benda/Fosil/fosil-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.583032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sandal-Jepit.md",
+      "title": "Skandal Arkeologi dan Sandal Jepit Warisan Leluhur",
+      "path": "chatgpt/benda/Fosil/fosil-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.583032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sapi.md",
+      "title": "Misteri Fosil Sapi Purba di Tengah Padang",
+      "path": "chatgpt/benda/Fosil/fosil-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.584053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Sapu-Lidi.md",
+      "title": "Misteri Fosil dan Sapu Lidi di Desa Tersembunyi",
+      "path": "chatgpt/benda/Fosil/fosil-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.584053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Selai-Kacang.md",
+      "title": "Fosil yang Mengubah Dunia Selai Kacang",
+      "path": "chatgpt/benda/Fosil/fosil-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.585079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Selang-Air.md",
+      "title": "Misteri Fosil Selang Air yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.585079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Semangka.md",
+      "title": "Misteri Fosil yang Terjebak di Kebun Semangka",
+      "path": "chatgpt/benda/Fosil/fosil-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.586165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sendok-garpu.md",
+      "title": "Misteri Forkosaurus dan Sendok-Garpu Paling Purba",
+      "path": "chatgpt/benda/Fosil/fosil-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.587179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sepatu.md",
+      "title": "Museum Sepatu dan Fosil Misterius",
+      "path": "chatgpt/benda/Fosil/fosil-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.587179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Setrika.md",
+      "title": "Perburuan Fosil dan Setrika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.588089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Sikat-Gigi.md",
+      "title": "Klub Fosil dan Sikat Gigi: Sebuah Misteri Arkeologi yang Menggelitik",
+      "path": "chatgpt/benda/Fosil/fosil-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.588089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sisir.md",
+      "title": "Fosil, Sisir, dan Klub Penggali Rahasia",
+      "path": "chatgpt/benda/Fosil/fosil-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.589042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Sofa.md",
+      "title": "Misteri Sofa dan Fosil yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.589626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Sosis.md",
+      "title": "Fosil Yang Menemukan Sosis",
+      "path": "chatgpt/benda/Fosil/fosil-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.590155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Sprei.md",
+      "title": "Fosil di Bawah Sprei Hotel",
+      "path": "chatgpt/benda/Fosil/fosil-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.590155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Susu-Kaleng.md",
+      "title": "Fosil Susu Kaleng yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.591184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Tanaman-hias.md",
+      "title": "Misteri Fosil dan Tanaman yang Tidak Sengaja Tumbuh di Museum",
+      "path": "chatgpt/benda/Fosil/fosil-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.591807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Tas-Sekolah.md",
+      "title": "Misteri Fosil di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Fosil/fosil-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.592265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Teh-Hijau.md",
+      "title": "Fosil Rahasia di Dalam Kotak Teh Hijau",
+      "path": "chatgpt/benda/Fosil/fosil-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.592265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Telur-Asin.md",
+      "title": "Misteri Fosil Ayam Telur Asin",
+      "path": "chatgpt/benda/Fosil/fosil-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.593388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Tempe-Bacem.md",
+      "title": "Petualangan Fosil dan Tempe Bacem di Balik Lab Rahasia",
+      "path": "chatgpt/benda/Fosil/fosil-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.593917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Terompet.md",
+      "title": "Fosil dan Terompet di Tengah Konspirasi Arkeologi",
+      "path": "chatgpt/benda/Fosil/fosil-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.593917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Topi-Jerami.md",
+      "title": "Misteri Fosil dan Topi Jerami yang Mengguncang Museum",
+      "path": "chatgpt/benda/Fosil/fosil-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.593917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Uang-receh.md",
+      "title": "Misteri Fosil dan Koin Lima Puluh Rupiah",
+      "path": "chatgpt/benda/Fosil/fosil-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.595480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Udang-Goreng.md",
+      "title": "Fosil Udang Goreng dan Misteri Kemajuan Evolusi",
+      "path": "chatgpt/benda/Fosil/fosil-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.595973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-Wortel.md",
+      "title": "Klub Fosil dan Misteri Wortel Raksasa",
+      "path": "chatgpt/benda/Fosil/fosil-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.596502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-Yoghurt.md",
+      "title": "Fosil Tertua dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Fosil/fosil-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.597051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-action-figure.md",
+      "title": "Misteri Fosil Palsu dan Pahlawan Plastik",
+      "path": "chatgpt/benda/Fosil/fosil-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.597526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-akrobat.md",
+      "title": "Fosil, Akrobat, dan Manusia Paling Malang di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.598008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-akuarium.md",
+      "title": "Fosil Purba dan Akuarium Masa Kini",
+      "path": "chatgpt/benda/Fosil/fosil-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.598008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-album-foto.md",
+      "title": "Misteri Fosil dalam Album Kenangan",
+      "path": "chatgpt/benda/Fosil/fosil-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.599191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-alien-miskroskopis.md",
+      "title": "Penemuan Fosil yang Membawa Masalah Besar",
+      "path": "chatgpt/benda/Fosil/fosil-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.599191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-alternatif-dari-internet.md",
+      "title": "Fosil Fosil Palsu dan Internet Alternatif Bernama Tukik-Net",
+      "path": "chatgpt/benda/Fosil/fosil-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.599191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-alun-alun.md",
+      "title": "Misteri Fosil Megalodon di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Fosil/fosil-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.600478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-alur-cerita.md",
+      "title": "Fosil yang Menyebabkan Kebingungan Nasional",
+      "path": "chatgpt/benda/Fosil/fosil-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.600478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-anggota-DPR.md",
+      "title": "Rahasia Fosil yang Mengguncang Gedung DPR",
+      "path": "chatgpt/benda/Fosil/fosil-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.601619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-angin-ribut.md",
+      "title": "Penemuan Fosil di Tengah Angin Ribut yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Fosil/fosil-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.602171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-angin.md",
+      "title": "Angin Fosil dan Kebingungan Arkeolog",
+      "path": "chatgpt/benda/Fosil/fosil-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.602654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-anjing-laut.md",
+      "title": "Fosil Anjing Laut dan Misteri di Pantai Seribu Tebing",
+      "path": "chatgpt/benda/Fosil/fosil-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.603302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-arsip-digital.md",
+      "title": "Arsip Digital Era Paleozoikum",
+      "path": "chatgpt/benda/Fosil/fosil-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.603302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-arsip-rahasia.md",
+      "title": "Fosil Misterius dan Arsip Rahasia di Ruang Bawah Tanah Perpustakaan",
+      "path": "chatgpt/benda/Fosil/fosil-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.603302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-asam-cuka.md",
+      "title": "Misteri Fosil yang Terlalu Tajam untuk Digigit",
+      "path": "chatgpt/benda/Fosil/fosil-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.604482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-asuransi-yang-tidak-umum.md",
+      "title": "Polis Fosil yang Menebar Bencana",
+      "path": "chatgpt/benda/Fosil/fosil-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.604482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-audisi-superhero.md",
+      "title": "Superhero dan Misteri Fosil Karbonisasi",
+      "path": "chatgpt/benda/Fosil/fosil-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.605749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-awan-mendung.md",
+      "title": "Klub Fosil dan Awan Mendung",
+      "path": "chatgpt/benda/Fosil/fosil-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.606310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-ayam-goreng.md",
+      "title": "Penemuan Fosil Ayam Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.606310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-badai-salju.md",
+      "title": "Fosil Misterius dan Hujan Salju yang Mengejutkan",
+      "path": "chatgpt/benda/Fosil/fosil-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.607198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bajak-laut.md",
+      "title": "Bajak Laut dan Fosil Misterius di Pantai Ketidakpastian",
+      "path": "chatgpt/benda/Fosil/fosil-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.607198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-baju-baru.md",
+      "title": "Misteri Fosil dan Baju Baru di Desa Gadingpurba",
+      "path": "chatgpt/benda/Fosil/fosil-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.607198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-baju-bekas.md",
+      "title": "Misteri Fosil di Toko Baju Bekas",
+      "path": "chatgpt/benda/Fosil/fosil-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.608555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-baju-hazmat.md",
+      "title": "Penemuan Fosil Termahal di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.608555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bakso.md",
+      "title": "Misteri Fosil Bakso Terbesar di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.609556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-balsem-gosok.md",
+      "title": "Penemuan Fosil Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.610048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-banjir.md",
+      "title": "Misteri Fosil Ikan yang Selamat dari Banjir Besar",
+      "path": "chatgpt/benda/Fosil/fosil-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.610583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Fosil dan Penemuan Online Paling Absurd Sepanjang Masa",
+      "path": "chatgpt/benda/Fosil/fosil-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.611116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-barang-retro.md",
+      "title": "Sekolah Fosil dan Retro: Di Mana Zaman Prasejarah Bertemu dengan Masa Lampau yang Dekat",
+      "path": "chatgpt/benda/Fosil/fosil-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.611671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-barang-teraneh-yang-dijual-online.md",
+      "title": "Fosil Dodo dan Sendok Ajaib Penjual Online",
+      "path": "chatgpt/benda/Fosil/fosil-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.611671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bayangan.md",
+      "title": "Misteri Fosil yang Tidak Mau Difoto",
+      "path": "chatgpt/benda/Fosil/fosil-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.611671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bedak-talkum.md",
+      "title": "Misteri Fosil dan Bedak Talkum di Balik Ruang Seminar",
+      "path": "chatgpt/benda/Fosil/fosil-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.613147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bekal-makanan.md",
+      "title": "Misteri Fosil Ayam Panggang di Ladang Piknik",
+      "path": "chatgpt/benda/Fosil/fosil-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.613147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bekal-piknik.md",
+      "title": "Fosil Ayam Bekal dan Misteri Mayones Purba",
+      "path": "chatgpt/benda/Fosil/fosil-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.614197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-belalang.md",
+      "title": "Fosil Belalang dan Misteri Cangkir Kopi",
+      "path": "chatgpt/benda/Fosil/fosil-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.614197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-belanja-bulanan.md",
+      "title": "Diskon Fosil yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.614197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-benda-luar-angkasa-supermassive.md",
+      "title": "Fosil Diplodokus dan Lubang Hitam yang Lapar",
+      "path": "chatgpt/benda/Fosil/fosil-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.615669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-berenang.md",
+      "title": "Misteri Fosil dan Kolam Renang",
+      "path": "chatgpt/benda/Fosil/fosil-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.616098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-berita-dunia.md",
+      "title": "Penemuan Fosil yang Membuat Dunia Meragukan Segala Sesuatu",
+      "path": "chatgpt/benda/Fosil/fosil-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.616680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-berjalan-mundur.md",
+      "title": "Fosil Berjalan Mundur dan Misteri Paleontologi Terbalik",
+      "path": "chatgpt/benda/Fosil/fosil-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.617181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-berkedip.md",
+      "title": "Fosil Itu Tidak Berkedip",
+      "path": "chatgpt/benda/Fosil/fosil-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.617181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-berkemah.md",
+      "title": "Fosil Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Fosil/fosil-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.618201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-berkeringat.md",
+      "title": "Misteri Fosil Berkeringat di Museum Pinggiran Kota",
+      "path": "chatgpt/benda/Fosil/fosil-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.618201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-berlari.md",
+      "title": "Misteri Fosil dan Sepatu Lari Tercepat di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.619382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bernyanyi.md",
+      "title": "Kompetisi Karaoke Fosil Nasional",
+      "path": "chatgpt/benda/Fosil/fosil-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.619920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bersih-bersih-mingguan.md",
+      "title": "Fosil di Tengah Debu",
+      "path": "chatgpt/benda/Fosil/fosil-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.620453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bersin.md",
+      "title": "Fosil Dinosaurus dan Bersin Arkeologis yang Menentukan",
+      "path": "chatgpt/benda/Fosil/fosil-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.620453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-beruang.md",
+      "title": "Fosil Beruang dan Misteri Paleontologi yang Tak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.621400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bicara-cepat.md",
+      "title": "Fosil yang Berbicara Tapi Bukan Secara Harfiah",
+      "path": "chatgpt/benda/Fosil/fosil-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.621882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bintang-jatuh.md",
+      "title": "Petualangan Fosil yang Tersesat di Jalur Bintang",
+      "path": "chatgpt/benda/Fosil/fosil-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.621882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bintang-laut.md",
+      "title": "Museum Fosil dan Bintang Laut yang Meresahkan",
+      "path": "chatgpt/benda/Fosil/fosil-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.622887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-biografi.md",
+      "title": "Biografi Sang Penemu Fosil Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.622887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bioluminescence.md",
+      "title": "Cahaya Fosil dan Misteri Gua Luminescent",
+      "path": "chatgpt/benda/Fosil/fosil-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.624023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-biskuit.md",
+      "title": "Revolusi Paleontologis di Toko Biskuit",
+      "path": "chatgpt/benda/Fosil/fosil-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.624579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bisnis-kripto-abal-abal.md",
+      "title": "Fosil, Kripto, dan Obrolan Tentang Triceratops yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Fosil/fosil-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.625064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bola-plastik.md",
+      "title": "Misteri Fosil dan Bola Plastik di Pusat Kebugaran",
+      "path": "chatgpt/benda/Fosil/fosil-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.625064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-bonus-pembelian.md",
+      "title": "Fosil Megalomania di Toko Serba Ada",
+      "path": "chatgpt/benda/Fosil/fosil-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.625971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-buah-ara.md",
+      "title": "Fosil Buah Ara dan Misteri Besar di Museum Lupa Ingatan",
+      "path": "chatgpt/benda/Fosil/fosil-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.626511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-buah-labu.md",
+      "title": "Misteri Fosil Labu Tertua di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.627020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-buah-segar.md",
+      "title": "Dinosaurus Salad dan Fosil yang Menimbulkan Kekacauan",
+      "path": "chatgpt/benda/Fosil/fosil-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.627020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-budaya-amerika-americana.md",
+      "title": "Misteri Fosil Truk Es Krim yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.627020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-budaya-jepang.md",
+      "title": "Rahasia Fosil Samurai dan Kehebohan di Museum Kota",
+      "path": "chatgpt/benda/Fosil/fosil-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.628407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-budaya-mesir-kuno.md",
+      "title": "Fosil Firaun dan Misteri Sandal Kuno",
+      "path": "chatgpt/benda/Fosil/fosil-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.628407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-budaya-mesopotamia-kuno.md",
+      "title": "Fosil, Tablet Kuno, dan Konspirasi di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Fosil/fosil-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.629543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-budaya-viking.md",
+      "title": "Ekskavasi Fosil dan Konspirasi Helm Bertanduk",
+      "path": "chatgpt/benda/Fosil/fosil-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.629543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Fosil dan Manual yang Mengubah Hidup",
+      "path": "chatgpt/benda/Fosil/fosil-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.630545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-bulan-purnama.md",
+      "title": "Fosil, Bulan Purnama, dan Teori Evolusi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fosil/fosil-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.630545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-burung-bangau.md",
+      "title": "Bangau, Fosil, dan Klub Misteri Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.630545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-burung-merak.md",
+      "title": "Fosil Merak yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.631908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-burung-merpati-pos.md",
+      "title": "Fosil Merpati Pos yang Memecahkan Misteri Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.631908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-burung-pemakan-bangkai.md",
+      "title": "Fosil Tertawa dan Simposium Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Fosil/fosil-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.633286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-burung-unta.md",
+      "title": "Fosil yang Tak Sengaja Mengubah Nasib Burung Unta",
+      "path": "chatgpt/benda/Fosil/fosil-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.633778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-cabai.md",
+      "title": "Rahasia Fosil dan Cabai: Misteri Pedas di Museum Lokal",
+      "path": "chatgpt/benda/Fosil/fosil-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.633778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-catatan-kecil.md",
+      "title": "Misteri Fosil dan Catatan Kecil yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.634740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-cegukan.md",
+      "title": "Fosil Misterius dan Cegukan Abadi",
+      "path": "chatgpt/benda/Fosil/fosil-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.634740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-cerita-The-Lord-of-the-Rings.md",
+      "title": "Fosil Cincin dan Klub Pecinta Tolkien yang Lupa Pulang",
+      "path": "chatgpt/benda/Fosil/fosil-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.635646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-cerita-pendek.md",
+      "title": "Rahasia Fosil di Kedai Kopi Tepi Jalan",
+      "path": "chatgpt/benda/Fosil/fosil-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.635646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-cerobong-asap.md",
+      "title": "Misteri Fosil di Puncak Cerobong Asap",
+      "path": "chatgpt/benda/Fosil/fosil-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.635646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu dan Fosil yang Salah Tempat",
+      "path": "chatgpt/benda/Fosil/fosil-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.636953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-danau.md",
+      "title": "Fosil Rahasia di Dasar Danau",
+      "path": "chatgpt/benda/Fosil/fosil-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.636953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-daur-ulang.md",
+      "title": "Klub Fosil dan Plastik Bekas",
+      "path": "chatgpt/benda/Fosil/fosil-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.637956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-desain-font.md",
+      "title": "Fosil Helvetica dan Misteri Tipografi Purba",
+      "path": "chatgpt/benda/Fosil/fosil-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.637956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-desain-logo.md",
+      "title": "Logo Dinosaurus dan Fosil yang Terselip di Sandwich",
+      "path": "chatgpt/benda/Fosil/fosil-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.638904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-dinding-tembok.md",
+      "title": "Misteri Fosil di Tembok Tetangga",
+      "path": "chatgpt/benda/Fosil/fosil-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.639450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-donasisumbangan.md",
+      "title": "Museum Fosil Teraneh di Dunia dan Konspirasi Donasi Besar-Besaran",
+      "path": "chatgpt/benda/Fosil/fosil-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.639450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-dosen-filsafat.md",
+      "title": "Seminar Fosil dan Kebenaran Abadi",
+      "path": "chatgpt/benda/Fosil/fosil-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.639450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-drama-berseri.md",
+      "title": "Fosil dan Kekacauan Museum: Drama Berseri Terabsurd",
+      "path": "chatgpt/benda/Fosil/fosil-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.640845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-drama-sekolah.md",
+      "title": "Penggalian Fosil dan Kasus Misteri Klub Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.640845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-drum-alat-musik.md",
+      "title": "Penemuan Fosil Drum yang Mengubah Dunia Musik Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.641951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ekonomi-global.md",
+      "title": "Fosil Ekonomikal dan Kehancuran Pasar Global",
+      "path": "chatgpt/benda/Fosil/fosil-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.642430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ensiklopedia.md",
+      "title": "Misteri Fosil Berbentuk Sendok dan Ensiklopedia yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Fosil/fosil-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.642968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-es-krim.md",
+      "title": "Misteri Fosil di Toko Es Krim",
+      "path": "chatgpt/benda/Fosil/fosil-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.643443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-es-teh.md",
+      "title": "Es Teh dan Fosil Megalodon: Sebuah Misteri di Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Fosil/fosil-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.644004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-etalase-toko.md",
+      "title": "Misteri Fosil di Etalase Toko",
+      "path": "chatgpt/benda/Fosil/fosil-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.644568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-fairytaledongeng.md",
+      "title": "Ketika Fosil Menjadi Tiket ke Dunia Dongeng",
+      "path": "chatgpt/benda/Fosil/fosil-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.644568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-fans-club.md",
+      "title": "Klub Fans Fosil dan Misteri Dinosaurus yang Salah Kaprah",
+      "path": "chatgpt/benda/Fosil/fosil-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.644568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-fenomena-pasang-surut.md",
+      "title": "Misteri Fosil Gajah Laut dan Pasang Surut yang Menyesatkan",
+      "path": "chatgpt/benda/Fosil/fosil-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.645954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-film-berbiaya-murah.md",
+      "title": "Sutradara dan Fosil Palsu yang Mengguncang Dunia Perfilman",
+      "path": "chatgpt/benda/Fosil/fosil-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.645954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-film-kartun.md",
+      "title": "Fosil Misterius dan Film Kartun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.645954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-firaun-mesir.md",
+      "title": "Misteri Fosil dan Firaun yang Lupa Nama",
+      "path": "chatgpt/benda/Fosil/fosil-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.647570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-funitur-jenis-baru.md",
+      "title": "Fosil di Sofa dan Keajaiban Desain Modern",
+      "path": "chatgpt/benda/Fosil/fosil-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.648132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-galaksi-bintang.md",
+      "title": "Fosil Purbakala dan Teka-Teki Konstelasi",
+      "path": "chatgpt/benda/Fosil/fosil-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.648685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-game-komputer.md",
+      "title": "Museum Game dan Dinosaurus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Fosil/fosil-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.648685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gang-kecil.md",
+      "title": "Misteri Fosil di Gang Sempit",
+      "path": "chatgpt/benda/Fosil/fosil-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.648685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-garam-himalaya.md",
+      "title": "Misteri Fosil Dinosaurus dan Konspirasi Garam Himalaya",
+      "path": "chatgpt/benda/Fosil/fosil-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.649958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gas-mulia.md",
+      "title": "Penemuan Fosil yang Membawa Gelak Tawa",
+      "path": "chatgpt/benda/Fosil/fosil-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.649958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gaun-malam.md",
+      "title": "Fosil di Balik Gaun Malam",
+      "path": "chatgpt/benda/Fosil/fosil-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.651167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-gaya-hidup-alternatif.md",
+      "title": "Klub Fosil dan Revolusi Hidup Tanpa Sofa",
+      "path": "chatgpt/benda/Fosil/fosil-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.651675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gaya-potongan-rambut.md",
+      "title": "Salon Arkeologi dan Dilema Gaya Rambut Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.651675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gedung-bertingkat.md",
+      "title": "Fosil Dinosaurus di Basement Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Fosil/fosil-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.651675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gelembung-sabun.md",
+      "title": "Misteri Sabun Prasejarah di Museum Palung Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.652991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-geografi.md",
+      "title": "Misteri Fosil Dinosaurus di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Fosil/fosil-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.653533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-gerakan-lambat.md",
+      "title": "Misteri Fosil dan Klub Jalan Pelan",
+      "path": "chatgpt/benda/Fosil/fosil-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.653533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gerhana-bulan.md",
+      "title": "Fosil, Gerhana Bulan, dan Teori Tentang Ayam Raksasa yang Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.653533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-gerimis.md",
+      "title": "Fosil yang Kehilangan Wajahnya di Tengah Gerimis",
+      "path": "chatgpt/benda/Fosil/fosil-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.654535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-gitar.md",
+      "title": "Gitar Fosil di Tengah Kekacauan Lelang Arkeologi",
+      "path": "chatgpt/benda/Fosil/fosil-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.654535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Fosil dan Fairway",
+      "path": "chatgpt/benda/Fosil/fosil-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.656023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gosip-selebriti.md",
+      "title": "Fosil Dinosaurus dan Skandal Selebriti: Ketika Sejarah Jadi Bahan Gosip",
+      "path": "chatgpt/benda/Fosil/fosil-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.656516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-gunung-berapi.md",
+      "title": "Misteri Fosil Gajah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Fosil/fosil-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.656516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-halilintar.md",
+      "title": "Guntur di Tengah Museum Purba",
+      "path": "chatgpt/benda/Fosil/fosil-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.657491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-halte-bus.md",
+      "title": "Fosil Misterius di Halte Bus Tersibuk",
+      "path": "chatgpt/benda/Fosil/fosil-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.657491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-hantu.md",
+      "title": "Klub Fosil dan Misteri Hantu Penyu Purba",
+      "path": "chatgpt/benda/Fosil/fosil-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.657491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-harapan.md",
+      "title": "Klub Fosil dan Harapan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Fosil/fosil-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.659049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-harmonika.md",
+      "title": "Harmoni Fosil dan Harmonika di Balik Ladang Kentang",
+      "path": "chatgpt/benda/Fosil/fosil-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.659396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-harta-karun.md",
+      "title": "Misteri Fosil Ayam dan Harta Karun Tertukar",
+      "path": "chatgpt/benda/Fosil/fosil-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.660026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-helm.md",
+      "title": "Fosil, Helm, dan Konspirasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Fosil/fosil-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.660026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-hewan-purba.md",
+      "title": "Penemuan Fosil Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.661236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-hujan-es.md",
+      "title": "Hujan Es, Fosil, dan Rahasia di Balik Kebun Mangga",
+      "path": "chatgpt/benda/Fosil/fosil-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.661236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-hukum-fisika.md",
+      "title": "Seminar Fosil dan Paradoks Gravitasi",
+      "path": "chatgpt/benda/Fosil/fosil-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.662238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-huruf-huruf-baru-di-alfabet.md",
+      "title": "Fosil Fosfor dan Huruf yang Hilang dari Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.662238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-hutan-lebat.md",
+      "title": "Misteri Fosil dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Fosil/fosil-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.662238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-hutan-yang-lebat.md",
+      "title": "Misteri Fosil di Hutan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Fosil/fosil-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.663684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ikan-asin.md",
+      "title": "Fosil di Antara Kita yang Berbau Ikan Asin",
+      "path": "chatgpt/benda/Fosil/fosil-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.663684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ikan-hias.md",
+      "title": "Rahasia Fosil di Akuarium Terkutuk",
+      "path": "chatgpt/benda/Fosil/fosil-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.664777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-ikan-hiu.md",
+      "title": "Fosil Hiu yang Menolak Dimuseumkan",
+      "path": "chatgpt/benda/Fosil/fosil-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.664777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-ikan-mas.md",
+      "title": "Fosil dan Ikan Mas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.664777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-isi-dompet.md",
+      "title": "Dompet Purba dan Rahasia di Balik Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.666195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-isi-kulkas.md",
+      "title": "Fosil di Kulkas dan Misteri Makanan Beku",
+      "path": "chatgpt/benda/Fosil/fosil-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.666195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-isyarat-tangan.md",
+      "title": "Konferensi Fosil dan Tarian Tangan",
+      "path": "chatgpt/benda/Fosil/fosil-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.666195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-iuran-warga.md",
+      "title": "Fosil Misterius dan Polemik Iuran Warga",
+      "path": "chatgpt/benda/Fosil/fosil-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.667519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-jalan-buntu.md",
+      "title": "Fosil Misterius dan Jalan Buntu Arkeolog",
+      "path": "chatgpt/benda/Fosil/fosil-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.668006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-jasa-pencucian.md",
+      "title": "Bisnis Fosil dan Mesin Cuci yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/benda/Fosil/fosil-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.668006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-jejak-kaki.md",
+      "title": "Jejak Kaki yang Membingungkan Para Paleontolog",
+      "path": "chatgpt/benda/Fosil/fosil-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.669151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-joged-dangdut.md",
+      "title": "Fosil Dangdut dan Misteri Tari Goyang Purba",
+      "path": "chatgpt/benda/Fosil/fosil-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.669151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-junk-food.md",
+      "title": "Fosil Burger dan Roti Zaman Paleo",
+      "path": "chatgpt/benda/Fosil/fosil-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.670198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kabut-tebal.md",
+      "title": "Museum Kecelakaan Arkeologi Kabut Tebal",
+      "path": "chatgpt/benda/Fosil/fosil-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.671341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kacamata-baca.md",
+      "title": "Rahasia Fosil yang Terungkap di Balik Kacamata Baca",
+      "path": "chatgpt/benda/Fosil/fosil-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.671341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kacamata.md",
+      "title": "Klub Fosil dan Kacamata di Balik Misteri Museum",
+      "path": "chatgpt/benda/Fosil/fosil-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.672501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kaligrafi.md",
+      "title": "Fosil Misterius dan Catatan Tulis Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fosil/fosil-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.673026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kamus.md",
+      "title": "Kamus Purbakala dan Misteri Fosil yang Tergelincir",
+      "path": "chatgpt/benda/Fosil/fosil-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.673026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kantin-sekolah.md",
+      "title": "Misteri Fosil di Balik Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Fosil/fosil-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.674202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kantong-baju.md",
+      "title": "Misteri Fosil dalam Kantong Baju yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.674202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kapal-karam.md",
+      "title": "Penemuan Fosil di Dek Kapal Karam",
+      "path": "chatgpt/benda/Fosil/fosil-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.675304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kapal-pesiar.md",
+      "title": "Misteri Fosil Tersenyum di Kapal Pesiar Mewah",
+      "path": "chatgpt/benda/Fosil/fosil-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.676470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kapal-selam.md",
+      "title": "Fosil Yang Diburu di Dalam Laut",
+      "path": "chatgpt/benda/Fosil/fosil-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.676470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-karakter-NPC.md",
+      "title": "Misi Fosil dan Misteri NPC di Museum Megah",
+      "path": "chatgpt/benda/Fosil/fosil-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.677603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kaset-pita.md",
+      "title": "Konspirasi Fosil dan Kaset Pita di Balik Pelajaran Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.677603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-keadaan-distopia.md",
+      "title": "Klub Fosil Terakhir di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.678606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-keadaan-utopia.md",
+      "title": "Fosil dan Utopia Fosilistik",
+      "path": "chatgpt/benda/Fosil/fosil-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.678606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kebahagiaan.md",
+      "title": "Fosil Bahagia di Taman Nasional Sumbangan Warga",
+      "path": "chatgpt/benda/Fosil/fosil-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.680006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kebijakan-pajak-baru.md",
+      "title": "Fosil Dinosaurus dan Pajak Tulang Tak Terbayangkan",
+      "path": "chatgpt/benda/Fosil/fosil-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.680006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kebingungan.md",
+      "title": "Misteri Fosil yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.681090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kebosanan.md",
+      "title": "Misteri Fosil yang Membosankan",
+      "path": "chatgpt/benda/Fosil/fosil-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.681090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kebun-sayur.md",
+      "title": "Misteri Fosil Brokoli Purba di Kebun Sayur Pak Raji",
+      "path": "chatgpt/benda/Fosil/fosil-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.682165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kecambah.md",
+      "title": "Misteri Fosil yang Menumbuhkan Kecambah",
+      "path": "chatgpt/benda/Fosil/fosil-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.682165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kedinginan.md",
+      "title": "Misteri Fosil dan Kedinginan yang Membeku di Tengah Keabsurdan",
+      "path": "chatgpt/benda/Fosil/fosil-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.683186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kegalauan.md",
+      "title": "Klub Fosil dan Kegalauan di Tepi Pantai",
+      "path": "chatgpt/benda/Fosil/fosil-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.683186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kegiatan-merambah-pantai.md",
+      "title": "Fosil Misterius dan Perburuan Pantai yang Menggelikan",
+      "path": "chatgpt/benda/Fosil/fosil-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.684204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kehabisan-persediaan.md",
+      "title": "Fosil Ayam dan Krisis Sup Ayam",
+      "path": "chatgpt/benda/Fosil/fosil-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.684905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kehausan.md",
+      "title": "Fosil Misterius dan Air Minum yang Terlalu Pintar",
+      "path": "chatgpt/benda/Fosil/fosil-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.685561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kehidupan-santai.md",
+      "title": "Fosil yang Menyukai Teh Sore",
+      "path": "chatgpt/benda/Fosil/fosil-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.686141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kekenyangan.md",
+      "title": "Fosil Tersesat di Pesta Kekenyangan",
+      "path": "chatgpt/benda/Fosil/fosil-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.686678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kelaparan.md",
+      "title": "Misteri Fosil di Tengah Kelaparan Desa",
+      "path": "chatgpt/benda/Fosil/fosil-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.687223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kelelawar.md",
+      "title": "Fosil Kelelawar dan Misteri Kekeliruan Arkeologis",
+      "path": "chatgpt/benda/Fosil/fosil-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.687223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kelomanghermit-crab.md",
+      "title": "Misteri Fosil yang Membuat Kelomang Gelisah",
+      "path": "chatgpt/benda/Fosil/fosil-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.687223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kendang-alat-musik.md",
+      "title": "Misteri Kendang Fosil di Balik Museum",
+      "path": "chatgpt/benda/Fosil/fosil-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.688694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kepanasan.md",
+      "title": "Klub Fosil di Tengah Gurun",
+      "path": "chatgpt/benda/Fosil/fosil-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.689337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kepiting.md",
+      "title": "Fosil Fosil Kepiting dan Konferensi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.689911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Fosil Kerang yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.690483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-keripik.md",
+      "title": "Misteri Fosil Kentang Purbakala",
+      "path": "chatgpt/benda/Fosil/fosil-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.690483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kerupuk.md",
+      "title": "Perkara Fosil Hilang di Museum dan Misteri Kerupuk Renyah",
+      "path": "chatgpt/benda/Fosil/fosil-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.691461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kesepian.md",
+      "title": "Klub Fosil dan Kebetulan yang Sangat Tidak Terencana",
+      "path": "chatgpt/benda/Fosil/fosil-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.691461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kisah-petualangan.md",
+      "title": "Petualangan Fosil dan Misteri Sup Ayam",
+      "path": "chatgpt/benda/Fosil/fosil-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.692698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kliping-berita.md",
+      "title": "Penemuan Fosil yang Mengubah Karir Jurnalisme Lokal",
+      "path": "chatgpt/benda/Fosil/fosil-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.693245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-koboi.md",
+      "title": "Fosil Raksasa dan Koboi Yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Fosil/fosil-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.693805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-koleksi-perangko.md",
+      "title": "Museum Fosil dan Perangko Terbesar di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.694359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kombinasi-warna.md",
+      "title": "Rahasia Palet Purba di Balik Museum Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.694359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-komputer-kuantum.md",
+      "title": "Penemuan Fosil yang Mengubah Dunia (dan Juga Membingungkannya)",
+      "path": "chatgpt/benda/Fosil/fosil-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.694359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kopi-instan.md",
+      "title": "Fosil Kopi dan Misteri Mesin Waktu yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Fosil/fosil-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.695833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kosmetik.md",
+      "title": "Rahasia Fosil dalam Industri Kecantikan",
+      "path": "chatgpt/benda/Fosil/fosil-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.695833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kota-bawah-tanah.md",
+      "title": "Di Balik Fosil dan Kota yang Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.696988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kriteria-barang-mewah.md",
+      "title": "Fosil, Berlian, dan Kucing Bermata Tajam",
+      "path": "chatgpt/benda/Fosil/fosil-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.697384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kuda-terbang.md",
+      "title": "Kerangka Misteri Fosil yang Melibatkan Seekor Kuda Terbang",
+      "path": "chatgpt/benda/Fosil/fosil-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.697384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kuliner-ekstrim.md",
+      "title": "Restoran Paleo dan Fosil Steak yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.697384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kunang-kunang.md",
+      "title": "Fosil Kunang-Kunang dan Misteri Cahaya Purba",
+      "path": "chatgpt/benda/Fosil/fosil-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.698700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-kura-kura.md",
+      "title": "Misteri Fosil Kura-Kura yang Mengubah Hidup Pak Joko",
+      "path": "chatgpt/benda/Fosil/fosil-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.698700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-kursi-yg-nyaman.md",
+      "title": "Misi Fosil di Kursi Empuk",
+      "path": "chatgpt/benda/Fosil/fosil-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.699701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lagu-pengantar-tidur.md",
+      "title": "Lullaby dan Fosil: Misteri di Balik Gua Menyanyikan",
+      "path": "chatgpt/benda/Fosil/fosil-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.699701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-lampu-hemat-energi.md",
+      "title": "Fosil Misterius dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Fosil/fosil-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.699701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-lapangan-kosong.md",
+      "title": "Misteri Fosil di Lapangan Tak Bertuan",
+      "path": "chatgpt/benda/Fosil/fosil-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.701231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lauk-pauk.md",
+      "title": "Misteri Fosil dan Lauk Pauk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Fosil/fosil-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.701231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-laut-dalam.md",
+      "title": "Misteri Fosil Purba di Laut Dalam",
+      "path": "chatgpt/benda/Fosil/fosil-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.702244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lelucon.md",
+      "title": "Klub Fosil yang Tertukar",
+      "path": "chatgpt/benda/Fosil/fosil-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.702244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-lemari-besi.md",
+      "title": "Misteri Fosil yang Terkunci di Lemari Besi",
+      "path": "chatgpt/benda/Fosil/fosil-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.703680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-libur-panjang.md",
+      "title": "Fosil Dinosaurus dan Libur Panjang yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Fosil/fosil-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.703680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lorong-bawah-tanah.md",
+      "title": "Misteri Fosil dan Lorong Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.704683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-lukisan-abstrak.md",
+      "title": "Misteri Fosil yang Tersenyum di Galeri Seni",
+      "path": "chatgpt/benda/Fosil/fosil-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.704683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lukisan-gua.md",
+      "title": "Lukisan Gua dan Fosil yang Mungkin Salah Tafsir",
+      "path": "chatgpt/benda/Fosil/fosil-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.704683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-lumba-lumba.md",
+      "title": "Fosil yang Bercerita di Tengah Laut",
+      "path": "chatgpt/benda/Fosil/fosil-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.706012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-lupa.md",
+      "title": "Misteri Fosil yang Terlupakan dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.706398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-makan.md",
+      "title": "Restoran Purba dan Dilema Sup Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.706869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-makanan-fermentasi.md",
+      "title": "Museum Fosil dan Kegilaan Kimchi",
+      "path": "chatgpt/benda/Fosil/fosil-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.707352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mandi.md",
+      "title": "Misteri Sabun Paleolitik di Penginapan Tepi Bukit",
+      "path": "chatgpt/benda/Fosil/fosil-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.707352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-manusia-masa-depan.md",
+      "title": "Misteri Fosil yang Menyelamatkan Masa Depan",
+      "path": "chatgpt/benda/Fosil/fosil-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.708354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-manusia-purba.md",
+      "title": "Misteri Tulang Belakang yang Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.708354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-marketing.md",
+      "title": "Fosil Dinosaurus Diskon 50 Persen",
+      "path": "chatgpt/benda/Fosil/fosil-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.708354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-martabak.md",
+      "title": "Martabak, Fosil, dan Misteri di Balik Penemuan Besar",
+      "path": "chatgpt/benda/Fosil/fosil-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.709737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mata-uang-kuno.md",
+      "title": "Uang Purba dan Rahasia Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.709737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-matahari-terbenam.md",
+      "title": "Fosil Terakhir di Dunia dan Matahari Terbenam yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.709737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-matahari-terbit.md",
+      "title": "Fosil Misterius dan Matahari Terbit yang Salah Harap",
+      "path": "chatgpt/benda/Fosil/fosil-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.711046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-matematika.md",
+      "title": "Klub Matematika dan Fosil Dinosaurus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.711826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-memasak.md",
+      "title": "Spinosaurus Steak dan Gulungan Trilobit: Restoran Paleokulinari Pak Gunawan",
+      "path": "chatgpt/benda/Fosil/fosil-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.712345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-membaca-terbalik.md",
+      "title": "Fosil Tersesat Dan Misteri Membaca Terbalik",
+      "path": "chatgpt/benda/Fosil/fosil-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.712819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-membaca.md",
+      "title": "Klub Fosil dan Misteri Buku Sembilan Ribu Tahun",
+      "path": "chatgpt/benda/Fosil/fosil-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.713293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mengantuk.md",
+      "title": "Misteri Fosil Dinosaurus yang Tidak Sengaja Tertidur",
+      "path": "chatgpt/benda/Fosil/fosil-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.713770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mengetik.md",
+      "title": "Fosil yang Mengetik Memoar",
+      "path": "chatgpt/benda/Fosil/fosil-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.713770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-menguap-ngantuk.md",
+      "title": "Klub Fosil dan Misteri Ngantuk Tak Terpecahkan",
+      "path": "chatgpt/benda/Fosil/fosil-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.714772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mental-baja.md",
+      "title": "Klub Fosil dan Ujian Mental Baja",
+      "path": "chatgpt/benda/Fosil/fosil-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.714772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-mikroskop.md",
+      "title": "Rahasia Fosil yang Tidak Pernah Tertawa",
+      "path": "chatgpt/benda/Fosil/fosil-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.714772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-mimpi-buruk.md",
+      "title": "Fosil yang Tidak Pernah Dimimpikan",
+      "path": "chatgpt/benda/Fosil/fosil-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.716141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mimpi.md",
+      "title": "Fosil Tertawa di Tengah Malam",
+      "path": "chatgpt/benda/Fosil/fosil-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.716482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-miniatur-hewan-plastik.md",
+      "title": "Seminar Fosil dan Konspirasi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Fosil/fosil-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.716482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-minuman-non-alkohol.md",
+      "title": "Misteri Fosil Teh Hijau Purba",
+      "path": "chatgpt/benda/Fosil/fosil-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.716482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-minuman-soda.md",
+      "title": "Rahasia Fosil dan Soda dengan Gelembung Abadi",
+      "path": "chatgpt/benda/Fosil/fosil-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.717484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-minyak-angin.md",
+      "title": "Misteri Minyak Angin Paleozoikum",
+      "path": "chatgpt/benda/Fosil/fosil-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.718234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-monitor-CRT-hitam-putih.md",
+      "title": "Fosil Dinosaurus dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Fosil/fosil-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.718234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-msg-monosodium-glutamat.md",
+      "title": "Fosil T-Rex dan Kebangkitan Dunia Kuliner",
+      "path": "chatgpt/benda/Fosil/fosil-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.718234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-mumi-mesir.md",
+      "title": "Petualangan Fosil dan Mumi yang Tak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.719235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-musik-instrumental.md",
+      "title": "Simfoni Paleolitik di Aula Museum",
+      "path": "chatgpt/benda/Fosil/fosil-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.719235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-musim-gugur.md",
+      "title": "Misteri Fosil Dinosaurus Musim Gugur",
+      "path": "chatgpt/benda/Fosil/fosil-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.720518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-nada-musik.md",
+      "title": "Simfoni Pemaknaan Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.720901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-nafsu-makan.md",
+      "title": "Restoran Paleo dan Misteri Steak Zaman Kapur",
+      "path": "chatgpt/benda/Fosil/fosil-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.720901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-nasi.md",
+      "title": "Fosil Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.720901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-naskah-kuno.md",
+      "title": "Misteri Fosil dan Naskah Kuno di Balik Lemari Arsip Berdebu",
+      "path": "chatgpt/benda/Fosil/fosil-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.722205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-nelayan.md",
+      "title": "Fosil Purba dan Nelayan dengan Dilema Kecil",
+      "path": "chatgpt/benda/Fosil/fosil-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.722774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-nostalgia.md",
+      "title": "Museum Dino dan Rindu Masa Lalu",
+      "path": "chatgpt/benda/Fosil/fosil-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.722774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-novel-klasik.md",
+      "title": "Klub Fosil dan Novel Klasik yang Hampir Meruntuhkan Peradaban",
+      "path": "chatgpt/benda/Fosil/fosil-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.723775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-obat-batuk-sirup.md",
+      "title": "Rahasia Sirup Batuk dan Fosil Misterius",
+      "path": "chatgpt/benda/Fosil/fosil-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.723775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-obat-nyamuk.md",
+      "title": "Fosil Nyamuk dan Misi Penyelamatan Anti-Gatal",
+      "path": "chatgpt/benda/Fosil/fosil-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.723775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-olahraga-tinju.md",
+      "title": "Turnamen Tinju dan Misteri Tulang Belulang",
+      "path": "chatgpt/benda/Fosil/fosil-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.725109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-otak-yang-cerdas.md",
+      "title": "Fosil dan Otak Jenius dalam Perburuan Pizza Abadi",
+      "path": "chatgpt/benda/Fosil/fosil-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.725109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Fosil dan Kuda Laut Bersepatu Roda",
+      "path": "chatgpt/benda/Fosil/fosil-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.726147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-papan-reklame.md",
+      "title": "Fosil Pengiklan Revolusi",
+      "path": "chatgpt/benda/Fosil/fosil-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.726762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-paracetamol.md",
+      "title": "Misteri Fosil Palsu dan Perburuan Paracetamol",
+      "path": "chatgpt/benda/Fosil/fosil-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.727273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pasar-tradisional.md",
+      "title": "Fosil Misterius dan Pedagang Tempe di Blok Timur",
+      "path": "chatgpt/benda/Fosil/fosil-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.727775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pedang-plastik.md",
+      "title": "Misteri Fosil Dinosaurus dan Pedang Plastik di Balik Museum",
+      "path": "chatgpt/benda/Fosil/fosil-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.727775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-pejalan-kaki.md",
+      "title": "Misteri Fosil di Trotoar Jalan Raya",
+      "path": "chatgpt/benda/Fosil/fosil-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.727775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-pelangi-sore.md",
+      "title": "Fosil dan Pelangi Sore",
+      "path": "chatgpt/benda/Fosil/fosil-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.729112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-pembaca-berita.md",
+      "title": "Fosil Dinosaurus dan Pembaca Berita di Pusat Perhatian",
+      "path": "chatgpt/benda/Fosil/fosil-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.729112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-penemuan-bersejarah.md",
+      "title": "Klub Fosil dan Misteri Dinosaurus yang Hampir Makan Pizza",
+      "path": "chatgpt/benda/Fosil/fosil-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.729112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pengetahuan-trivia.md",
+      "title": "Fosil Terlupakan dan Tragedi Kecil di Balik Kue Ulang Tahun",
+      "path": "chatgpt/benda/Fosil/fosil-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.730571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-penggemukan-ternak.md",
+      "title": "Sekolah Fosil dan Sapi Gemuk Reinkarnasi",
+      "path": "chatgpt/benda/Fosil/fosil-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.730972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-penghuni-apartemen.md",
+      "title": "Fosil Misterius di Balkon Apartemen",
+      "path": "chatgpt/benda/Fosil/fosil-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.731449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-penghuni-gua.md",
+      "title": "Fosil Tertawa dan Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Fosil/fosil-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.731935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-penjual-kaki-lima.md",
+      "title": "Misteri Fosil dan Penjual Kaki Lima yang Terjebak di Tengah-tengahnya",
+      "path": "chatgpt/benda/Fosil/fosil-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.732491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-penyakit-karangan.md",
+      "title": "Fosil Tulang Belakang dan Wabah Tawa Kontemporer",
+      "path": "chatgpt/benda/Fosil/fosil-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.732491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-penyu.md",
+      "title": "Penyu Purba dan Rahasia Fosil Misterius",
+      "path": "chatgpt/benda/Fosil/fosil-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.733400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perang-makanan.md",
+      "title": "Perang Makanan di Museum Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.733400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Fosil yang Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.733400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perbaikan-jalan.md",
+      "title": "Fosil di Jalan Raya dan Misteri Aspal yang Pecah",
+      "path": "chatgpt/benda/Fosil/fosil-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.734575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perbaikan-rumah.md",
+      "title": "Rahasia Fosil di Balik Dinding Kamar Mandi",
+      "path": "chatgpt/benda/Fosil/fosil-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.734575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jejak Fosil dan Jalan Memilih Takdir",
+      "path": "chatgpt/benda/Fosil/fosil-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.735578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perikanan.md",
+      "title": "Rahasia Fosil Ikan yang Mengubah Bisnis Perikanan Selamanya",
+      "path": "chatgpt/benda/Fosil/fosil-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.736256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perisa-makanan-buatan.md",
+      "title": "Fosil Rasa di Museum Kuliner",
+      "path": "chatgpt/benda/Fosil/fosil-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.736859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-perjalaman-antariksa.md",
+      "title": "Fosil Alien dan Keberangkatan ke Planet Pengangguran",
+      "path": "chatgpt/benda/Fosil/fosil-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.737416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-perjalanan-darat.md",
+      "title": "Fosil Misterius dan Perjalanan ke Tempat Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.737416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-perjalanan-laut.md",
+      "title": "Fosil Legendaris dan Perburuan di Laut Lepas",
+      "path": "chatgpt/benda/Fosil/fosil-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.738578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-perjalanan-udara.md",
+      "title": "Fosil Dinosaurus di Bagasi Kabin: Sebuah Kesalahpahaman Paleontologis",
+      "path": "chatgpt/benda/Fosil/fosil-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.738578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-permainan-kartu.md",
+      "title": "Klub Fosil dan Strategi Kartu Rahasia",
+      "path": "chatgpt/benda/Fosil/fosil-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.738578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-permainan-sulap.md",
+      "title": "Seminar Fosil dan Misteri Kartu Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.740167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-permainan-ular-tangga.md",
+      "title": "Fosil Dinosaurus dan Ular-Tangga Terakhir",
+      "path": "chatgpt/benda/Fosil/fosil-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.740167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-permen-coklat.md",
+      "title": "Temuan Fosil dan Misteri Pabrik Permen",
+      "path": "chatgpt/benda/Fosil/fosil-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.741169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-permen-rasa-baru.md",
+      "title": "Penemuan Fosil dan Permen dengan Rasa Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.741169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-persaingan-antar-kementrian.md",
+      "title": "Fosil Misterius dan Rivalitas Kementerian",
+      "path": "chatgpt/benda/Fosil/fosil-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.742446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Fosil Ayam-Tukik di Tepi Pantai",
+      "path": "chatgpt/benda/Fosil/fosil-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.742998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penelitian Fosil Bunga yang Berujung pada Bencana Salad",
+      "path": "chatgpt/benda/Fosil/fosil-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.742998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pesawat-antik.md",
+      "title": "Fosil yang Salah Tempat dan Pilot yang Tak Pernah Terbang",
+      "path": "chatgpt/benda/Fosil/fosil-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.742998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pesta-tidak-jelas.md",
+      "title": "Fosil dan Pesta yang Tidak Pernah Jelas",
+      "path": "chatgpt/benda/Fosil/fosil-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.744409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-peta-dunia.md",
+      "title": "Fosil yang Mengubah Arah Sejarah Geografis",
+      "path": "chatgpt/benda/Fosil/fosil-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.744901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-petir-menyambar.md",
+      "title": "Fosil di Tengah Badai",
+      "path": "chatgpt/benda/Fosil/fosil-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.745455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-piano.md",
+      "title": "Konser Piano Paleontologi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.746023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pikiran.md",
+      "title": "Pikiran yang Tersesat di Museum Fosil",
+      "path": "chatgpt/benda/Fosil/fosil-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.746511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pintu-gerbang.md",
+      "title": "Rahasia Fosil di Balik Pintu Gerbang",
+      "path": "chatgpt/benda/Fosil/fosil-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.746511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-piring-terbang.md",
+      "title": "Fosil yang Membingungkan dan Misteri di Ladang Jagung",
+      "path": "chatgpt/benda/Fosil/fosil-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.747464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pisau.md",
+      "title": "Misteri Pisau dan Fosil Dinosaurus yang Tidak Sengaja Terseret ke Kompetisi Memasak",
+      "path": "chatgpt/benda/Fosil/fosil-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.747464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pistol-air.md",
+      "title": "Profesor, Fosil, dan Pistol Air yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.747464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pizza.md",
+      "title": "Misteri Fosil yang Memesan Pizza",
+      "path": "chatgpt/benda/Fosil/fosil-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.748945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-plester-luka.md",
+      "title": "Penemuan Fosil dan Misteri Plester Luka",
+      "path": "chatgpt/benda/Fosil/fosil-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.749428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-pohon-tertinggi.md",
+      "title": "Misteri Fosil dan Pohon yang Hampir Menyentuh Awan",
+      "path": "chatgpt/benda/Fosil/fosil-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.749428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-politik-nasional.md",
+      "title": "Skandal Fosil dan Politik dalam Negeri",
+      "path": "chatgpt/benda/Fosil/fosil-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.750327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-pomade.md",
+      "title": "Rahasia Fosil Berkilau dan Pomade Purba",
+      "path": "chatgpt/benda/Fosil/fosil-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.750327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-poster-pengumuman.md",
+      "title": "Poster Hilang dan Fosil yang Tak Lagi Tenang",
+      "path": "chatgpt/benda/Fosil/fosil-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.751326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-printer-makanan-3D.md",
+      "title": "Fosil Trilobit dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Fosil/fosil-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.751867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-procrastination.md",
+      "title": "Misteri Fosil yang Tak Pernah Digarap",
+      "path": "chatgpt/benda/Fosil/fosil-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.751867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-protein-shake.md",
+      "title": "Fosil Dinosaurus dan Protein Shake: Revolusi Gizi Purba",
+      "path": "chatgpt/benda/Fosil/fosil-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.752948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-pupuk-kandang.md",
+      "title": "Misteri Fosil di Balik Peternakan Pupuk Kandang",
+      "path": "chatgpt/benda/Fosil/fosil-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.753399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-putri-duyung.md",
+      "title": "Fosil Palsu dan Putri Duyung yang Terlalu Serius",
+      "path": "chatgpt/benda/Fosil/fosil-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.753943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-rakit.md",
+      "title": "Misteri Fosil di Rakit Terapung",
+      "path": "chatgpt/benda/Fosil/fosil-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.754487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-rambu-lalu-lintas-baru.md",
+      "title": "Fosil Mengeram di Tengah Kota",
+      "path": "chatgpt/benda/Fosil/fosil-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.754487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rambut-palsu.md",
+      "title": "Misteri Fosil dan Rahasia Rambut Palsu",
+      "path": "chatgpt/benda/Fosil/fosil-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.755419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ramuan-minuman.md",
+      "title": "Rahasia Fosil di Dalam Gelas",
+      "path": "chatgpt/benda/Fosil/fosil-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.755976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ransum-makanan.md",
+      "title": "Kompetisi Fosil dan Bekal Survival yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.755976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-rasa-malas.md",
+      "title": "Misteri Fosil yang Tidak Pernah Selesai Digali",
+      "path": "chatgpt/benda/Fosil/fosil-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.755976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rasa-penasaran.md",
+      "title": "Fosil T-Rex dan Misteri Lubang Tusukan",
+      "path": "chatgpt/benda/Fosil/fosil-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.757472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rasi-bintang.md",
+      "title": "Klub Fosil dan Konstelasi yang Hampir Membahayakan Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.758235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rawa-yang-seram.md",
+      "title": "Misteri Fosil Raksasa di Rawa Terkutuk",
+      "path": "chatgpt/benda/Fosil/fosil-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.758800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rejeki-nomplok.md",
+      "title": "Fosil Dinosaurus dan Uang Receh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.759353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-reklamasi-pantai.md",
+      "title": "Fosil yang Tertukar dan Pantai yang Tertipu",
+      "path": "chatgpt/benda/Fosil/fosil-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.759353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-rempah-rempah.md",
+      "title": "Penemuan Fosil dan Rempah-Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.760503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-rental-kendaraan-aneh.md",
+      "title": "Misteri Fosil di Balik Rental Mobil Paling Aneh di Kota",
+      "path": "chatgpt/benda/Fosil/fosil-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.760503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-resep-nenek.md",
+      "title": "Fosil Rahasia dan Resep Nenek yang Terlupakan",
+      "path": "chatgpt/benda/Fosil/fosil-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.760503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-restoran.md",
+      "title": "Restoran Purba dan Dilema T-Rex",
+      "path": "chatgpt/benda/Fosil/fosil-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.761978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-ribuan-akun-gmail.md",
+      "title": "Misteri Fosil dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Fosil/fosil-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.762478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-robot.md",
+      "title": "Fosil T-Rex dan Robot Pengasuh yang Salah Sasaran",
+      "path": "chatgpt/benda/Fosil/fosil-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.762478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rumah-kosong.md",
+      "title": "Fosil yang Tidak Sengaja Menjadi Masalah Hukum",
+      "path": "chatgpt/benda/Fosil/fosil-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.763506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-rusa.md",
+      "title": "Misteri Fosil Rusa yang Membingungkan",
+      "path": "chatgpt/benda/Fosil/fosil-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.763982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sambal-pedas.md",
+      "title": "Rahasia Fosil dan Sambal Pedas Legendaris",
+      "path": "chatgpt/benda/Fosil/fosil-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.764498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Fosil yang Salah Tempat",
+      "path": "chatgpt/benda/Fosil/fosil-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.765030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sarung-tangan.md",
+      "title": "Fosil, Sarung Tangan, dan Misteri Lembah Gagal Paham",
+      "path": "chatgpt/benda/Fosil/fosil-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.765030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-science-fiction.md",
+      "title": "Misteri Fosil Dinosaurus yang Memakai Jam Tangan",
+      "path": "chatgpt/benda/Fosil/fosil-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.765030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sejarah.md",
+      "title": "Konspirasi Fosil dan Klub Arkeolog Tersesat",
+      "path": "chatgpt/benda/Fosil/fosil-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.766417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Fosil Penuh Rahasia",
+      "path": "chatgpt/benda/Fosil/fosil-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.766969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-selfie.md",
+      "title": "Fosil yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Fosil/fosil-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.767542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-semak-belukar.md",
+      "title": "Misteri Fosil Dinosaurus dan Semak Belukar yang Lupa Diri",
+      "path": "chatgpt/benda/Fosil/fosil-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.768084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-semboyan-perusahaan.md",
+      "title": "Fosil, Filosofi, dan Kebijakan Perusahaan",
+      "path": "chatgpt/benda/Fosil/fosil-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.768637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-senapan-mainan.md",
+      "title": "Museum Fosil dan Insiden Senapan Mainan",
+      "path": "chatgpt/benda/Fosil/fosil-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.769143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-seniman-jalanan.md",
+      "title": "Fosil Misterius dan Doodle di Trotoar",
+      "path": "chatgpt/benda/Fosil/fosil-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.769143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sepatu-berhak-tinggi.md",
+      "title": "Fosil Stiletto dan Misteri Museum yang Pecah Telur",
+      "path": "chatgpt/benda/Fosil/fosil-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.770419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sepatu-roda.md",
+      "title": "Fosil yang Bersepatu Roda",
+      "path": "chatgpt/benda/Fosil/fosil-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.770419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sepeda-onthel.md",
+      "title": "Misteri Fosil Tersenyum dan Sepeda Onthel yang Tak Kunjung Kembali",
+      "path": "chatgpt/benda/Fosil/fosil-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.770419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-serangan-hama.md",
+      "title": "Fosil yang Menggigit dan Hama yang Mencuri Perhatian",
+      "path": "chatgpt/benda/Fosil/fosil-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.771847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-serangga.md",
+      "title": "Penemuan Fosil yang Mengubah Dunia Serangga",
+      "path": "chatgpt/benda/Fosil/fosil-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.771847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-siaran-radio.md",
+      "title": "Fosil yang Mengudara",
+      "path": "chatgpt/benda/Fosil/fosil-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.772929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sinar-laser.md",
+      "title": "Rahasia Fosil dan Sinar Laser di Balik Museum Paleontologi",
+      "path": "chatgpt/benda/Fosil/fosil-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.772929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-singkongubi.md",
+      "title": "Fosil Tertawa dan Singkong yang Membuatnya Terjadi",
+      "path": "chatgpt/benda/Fosil/fosil-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.774116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sinyal-asap.md",
+      "title": "Fosil-Fosil dan Sinyal Asap di Festival Purba",
+      "path": "chatgpt/benda/Fosil/fosil-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.774116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sirkus.md",
+      "title": "Fosil Rahasia dan Sirkus yang Terjebak di Tengahnya",
+      "path": "chatgpt/benda/Fosil/fosil-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.775124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sistem-operasi-DOS.md",
+      "title": "Misteri Arkeolog yang Kebetulan Juga Ahli IT",
+      "path": "chatgpt/benda/Fosil/fosil-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.775124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sketsa-wajah.md",
+      "title": "Fosil dan Wajah yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Fosil/fosil-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.776246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-skripsi-mahasiswa.md",
+      "title": "Fosil dan Skripsi Mahasiswa yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.776246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-soto-jenis-baru.md",
+      "title": "Fosil Rahasia dan Soto Revolusi Rasa",
+      "path": "chatgpt/benda/Fosil/fosil-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.776246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sound-effects.md",
+      "title": "Klub Fosil dan Orkestra Tersembunyi",
+      "path": "chatgpt/benda/Fosil/fosil-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.777735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-spidol-warna.md",
+      "title": "Misteri Fosil dan Spidol Warna",
+      "path": "chatgpt/benda/Fosil/fosil-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.777735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Fosil yang Tidak Tertahan Tawa",
+      "path": "chatgpt/benda/Fosil/fosil-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.777735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-suara-atau-jejak-hewan.md",
+      "title": "Rahasia Fosil yang Mengerang",
+      "path": "chatgpt/benda/Fosil/fosil-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.779111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-suara-bising.md",
+      "title": "Misteri Fosil dan Orkestra Jalanan yang Menghancurkan Kedamaian",
+      "path": "chatgpt/benda/Fosil/fosil-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.779111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-suara-jangkrik.md",
+      "title": "Malam Fosil dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Fosil/fosil-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.780119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sumber-energi.md",
+      "title": "Energi Fosil dan Kasus Misterius Cangkir Kopi",
+      "path": "chatgpt/benda/Fosil/fosil-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.780119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-sumpit.md",
+      "title": "Fosil T-Rex dan Sumpit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.780119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sungai.md",
+      "title": "Misteri Fosil yang Mengambang di Sungai Kecil",
+      "path": "chatgpt/benda/Fosil/fosil-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.781507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-sunyi-senyap.md",
+      "title": "Seminar Fosil yang Mendadak Ribut",
+      "path": "chatgpt/benda/Fosil/fosil-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.781507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-supermarket.md",
+      "title": "Fosil di Tumpukan Diskon",
+      "path": "chatgpt/benda/Fosil/fosil-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.781507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-supernova-bintang.md",
+      "title": "Fosil Supernova yang Tidak Sengaja Ditemukan di Kebun Belakang",
+      "path": "chatgpt/benda/Fosil/fosil-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.782941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-surat-dalam-botol.md",
+      "title": "Misteri Fosil dan Botol yang Tidak Sengaja Mengubah Sejarah",
+      "path": "chatgpt/benda/Fosil/fosil-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.782941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-surplus-panen.md",
+      "title": "Fosil Kentang dan Masalah Lumbung yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Fosil/fosil-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.784062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-suvenir-wisata.md",
+      "title": "Fosil Dinosaurus dan Koper yang Salah Beli",
+      "path": "chatgpt/benda/Fosil/fosil-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.784062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-taman-bunga-liar.md",
+      "title": "Misteri Bunga-Bunga Fosil dan Klub Botani yang Nyeleneh",
+      "path": "chatgpt/benda/Fosil/fosil-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.784062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tambak-ikan.md",
+      "title": "Misteri Fosil dan Tambak Ikan yang Hampir Menjadi Film Laga",
+      "path": "chatgpt/benda/Fosil/fosil-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.785063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tanaman-karnivora.md",
+      "title": "Seminar Fosil dan Tanaman Karnivora yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/benda/Fosil/fosil-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.785063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tanaman-langka.md",
+      "title": "Fosil dan Tanaman Langka dalam Perburuan Arkeobotani yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Fosil/fosil-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.786587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Fosil yang Menanam Tomat",
+      "path": "chatgpt/benda/Fosil/fosil-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.786587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tanda-baca-tambahan.md",
+      "title": "Fosil, Tanda Baca, dan Seminar Paleontologi yang Bikin Kepala Pusing",
+      "path": "chatgpt/benda/Fosil/fosil-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.787591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tanda-tangan.md",
+      "title": "Penemuan Fosil yang Mendeklarasikan Hak Cipta",
+      "path": "chatgpt/benda/Fosil/fosil-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.787591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tarian-hujan.md",
+      "title": "Tarian Fosil di Bawah Hujan Langka",
+      "path": "chatgpt/benda/Fosil/fosil-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.788595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tas-belanja.md",
+      "title": "Misteri Fosil di Supermarket Lokal",
+      "path": "chatgpt/benda/Fosil/fosil-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.789122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tata-bahasa.md",
+      "title": "Fosil dan Tata Bahasa di Balik Misteri Museum Berkabut",
+      "path": "chatgpt/benda/Fosil/fosil-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.789122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-teka-teki.md",
+      "title": "Misteri Fosil dan Kursi Taman yang Hilang",
+      "path": "chatgpt/benda/Fosil/fosil-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.789122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-telegram.md",
+      "title": "Telegram Misterius dan Fosil yang Canggung",
+      "path": "chatgpt/benda/Fosil/fosil-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.790590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-telepati.md",
+      "title": "Misteri Surat Kabar dan Fosil yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Fosil/fosil-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.790590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-telur-mata-sapi.md",
+      "title": "Museum Telur dan Fosil: Petualangan di Balik Wajan",
+      "path": "chatgpt/benda/Fosil/fosil-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.791790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tenaga-nuklir.md",
+      "title": "Fosil dan Kesalahpahaman Energi Nuklir",
+      "path": "chatgpt/benda/Fosil/fosil-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.791790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-teropong.md",
+      "title": "Klub Fosil dan Teropong",
+      "path": "chatgpt/benda/Fosil/fosil-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.792795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tersandung.md",
+      "title": "Misteri Fosil dan Sandungan Arkeolog yang Tak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.793494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tidur.md",
+      "title": "Fosil Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.793494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-toko-buku-loak.md",
+      "title": "Fosil Dinosaurus dan Perkara Buku Usang",
+      "path": "chatgpt/benda/Fosil/fosil-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.794593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-tokoh-figuran.md",
+      "title": "Fosil di Balik Kursi Lipat",
+      "path": "chatgpt/benda/Fosil/fosil-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.794593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Fosil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.794593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-traktiran.md",
+      "title": "Fosil Misterius dan Traktiran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.796103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-traktor.md",
+      "title": "Fosil di Ladang Traktor",
+      "path": "chatgpt/benda/Fosil/fosil-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.796592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-trenggiling.md",
+      "title": "Misteri Trenggiling dan Fosil yang Tidak Pernah Menyerah",
+      "path": "chatgpt/benda/Fosil/fosil-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.797128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-tulisan-sandi.md",
+      "title": "Misteri Fosil Bertulisan Sandi di Gua Tersembunyi",
+      "path": "chatgpt/benda/Fosil/fosil-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.797606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-turis-dari-planet-lain.md",
+      "title": "Misteri Fosil dan Turis Alien: Panduan Wisata yang Tidak Terduga",
+      "path": "chatgpt/benda/Fosil/fosil-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.798191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-udara-pegunungan.md",
+      "title": "Misteri Fosil dan Udara Tipis di Puncak Gunung Tertinggi Kedua Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.798689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-ukiran-tangan.md",
+      "title": "Misteri Fosil yang Dianggap Ukiran",
+      "path": "chatgpt/benda/Fosil/fosil-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.798689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-vampir.md",
+      "title": "Vampir, Fosil, dan Klub Paleontologi yang Tak Berguna",
+      "path": "chatgpt/benda/Fosil/fosil-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.799691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-vitamin-C.md",
+      "title": "Penemuan Fosil Jeruk Purba yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fosil/fosil-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.799691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-waktu.md",
+      "title": "Misteri Fosil dan Kalender yang Tidak Konsisten",
+      "path": "chatgpt/benda/Fosil/fosil-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.799691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-warung-pojok.md",
+      "title": "Fosil di Sudut Warung Pojok",
+      "path": "chatgpt/benda/Fosil/fosil-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.801376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Fosil Rahasia di Balik Kegemparan Desa",
+      "path": "chatgpt/benda/Fosil/fosil-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.801872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-wisata-alam.md",
+      "title": "Rahasia Fosil dan Panduan Wisata Penuh Konspirasi",
+      "path": "chatgpt/benda/Fosil/fosil-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.802369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-wisata-kota.md",
+      "title": "Misteri Fosil dan Tur Kota yang Terlalu Serius",
+      "path": "chatgpt/benda/Fosil/fosil-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.802369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fosil-zebra.md",
+      "title": "Geng Fosil dan Misteri Garis Hitam di Kebun Binatang",
+      "path": "chatgpt/benda/Fosil/fosil-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.803371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil-zombie.md",
+      "title": "Fosil Trilobit dan Kebangkitan Zombie Museum",
+      "path": "chatgpt/benda/Fosil/fosil-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.804263+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1727,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1727,
+  "lastUpdated": "2025-05-09T03:21:22.106145+00:00"
+}
